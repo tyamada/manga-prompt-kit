@@ -1,0 +1,26 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "nagi-new-front-head-angle-v3.moc3",
+    "Textures": [
+      "nagi-new-front-head-angle-v3.2048/texture_00.png"
+    ],
+    "DisplayInfo": "nagi-new-front-head-angle-v3.cdi3.json",
+    "Motions": {
+      "Narration": [
+        {
+          "File": "nagi-new-front-head-angle-v3.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "HeadAngleCheck": [
+        {
+          "File": "nagi-new-front-head-angle-v3-check.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  }
+}

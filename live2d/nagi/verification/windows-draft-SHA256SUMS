@@ -97,7 +97,7 @@ f97ae6bfee4a7815710140d89c7739b35f60eda4278ca225f2e9208aec0e9a56  development/fr
 819fe8b80cfc92447419bfe444a848f2bb595cd2ea2f04ef11656ae3c44bf5e2  development/voice-audition/nagi-no7-query.json
 92515bd1fde7752834526105f36c3d5f888b7559d1673b344b10395a4a97e9b4  development/voice-audition/script.txt
 f712cda14db6390fcf2e359879c9381aaf4a6f092fb5a7a7043e3a4db3b09899  development/voice-audition/vowel-motion-check.json
-9e313a544d360dbae9d4031c902462234b6e7754d366b1e981bdad6d2a473d8b  docs/windows-production-start.md
+8f97a73a085329d4fc2f61e7305f3c580a06da0330c45201c7a9700fc5010bd0  docs/windows-production-start.md
 462ef47835091cd06520dac05df2ba45c3ea2c27114468f5e5db937565b84fcf  development/voice-audition/narration-v2.txt
 eafb19860268ac8573e2f8c715022228112386b78d71bbfbd37d28ef6786659c  development/front-separation/nagi-narration-v2/nagi-gaze-lipsync-v2.cmo3
 c40610b46f9b0829c9fbe66bd1e9320def56c8a2e72f7574fd5ff453c8680a38  development/front-separation/nagi-narration-v2/nagi-gaze-plates.psd
@@ -369,3 +369,12 @@ f83f53a0ad510b5fc3cf1f856cc40baa528e8abba4138fea8b55ea4f36aeafb6  development/na
 3a6fc07af28cce1ef5fb20cf7bb3eab8d8ec0625729dbe2ffd5acfee855dd132  development/nagi-new-front-head-angle-v2/runtime/nagi-new-front-head-angle-v2.moc3
 14ac71b11ad238c8648b19515e9889c026ab304bb5a209c840bdf6d759783aaf  development/nagi-new-front-head-angle-v2/runtime/nagi-new-front-head-angle-v2.model3.json
 a506dcddf4f4f90a9fc94f6ff25ec221ba01f87cc3092380e0a1cfd707f11c42  development/nagi-new-front-head-angle-v2/runtime/nagi-new-front-head-angle-v2.motion3.json
+cec4c416b06eb4b52ef4c7695a091dcbe0dff8d8af96b18cf3251b5b94697196  development/nagi-new-front-head-angle-v3/nagi-head-angle-overlap-layers-v3.psd
+e7fb63cd50a850ccc0aee7cf9163cb1c2dbbfffaa10d4ee26201f825fd7bb2e3  development/nagi-new-front-head-angle-v3/nagi-new-front-head-angle-v3.cmo3
+9878d1823e4dd15b0bfbbd49435f880dbfff8d239b22766c11e6ca17f918fc10  development/nagi-new-front-head-angle-v3/README.md
+bd4c61ceb051fa5d04a64b6551dabb293af33106a91511e0071299ec75306444  development/nagi-new-front-head-angle-v3/runtime/nagi-new-front-head-angle-v3-check.motion3.json
+69ee8f6e4db37b3c43725b4e4b72ef1b9d3e22decc888526aaf2e860caf6ddd5  development/nagi-new-front-head-angle-v3/runtime/nagi-new-front-head-angle-v3.2048/texture_00.png
+3ac4d844307ef74aca6797f490be619c2a718d2c36fecedd8615f25a5bc47f4f  development/nagi-new-front-head-angle-v3/runtime/nagi-new-front-head-angle-v3.cdi3.json
+3a6fc07af28cce1ef5fb20cf7bb3eab8d8ec0625729dbe2ffd5acfee855dd132  development/nagi-new-front-head-angle-v3/runtime/nagi-new-front-head-angle-v3.moc3
+eb3516f5bcb56d106ee91233bb4512e4a1705a9c7bb0d0dd09a97cbeff9e5e45  development/nagi-new-front-head-angle-v3/runtime/nagi-new-front-head-angle-v3.model3.json
+a506dcddf4f4f90a9fc94f6ff25ec221ba01f87cc3092380e0a1cfd707f11c42  development/nagi-new-front-head-angle-v3/runtime/nagi-new-front-head-angle-v3.motion3.json

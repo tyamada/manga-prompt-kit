@@ -369,3 +369,7 @@ Cubism Viewerで0–0.92秒、2.52–5.43秒、7.27–8.63秒、8.92–10.40秒�
 ## 新規正面モデルの顔角度 XYZ v2
 
 左右端に傾きを重ねたときに出ていた髪と襟の間の細線を修正した。襟と肩を髪の奥まで描き足し、首元に肌色の下地を追加した。Cubism Viewerで HeadAngleCheck と Narration を再生し、左右端・傾きとまばたき・視線・眉・口パクの組み合わせを目視確認した。MOC3とモーションは v1 と同じ内容を使用した。[編集用・Viewer用モデル](../development/nagi-new-front-head-angle-v2/)
+
+## 新規正面モデルの顔角度 XYZ v3
+
+左右端に傾きを重ねたときの襟の付け根の淡い色差を調整した。露出する布地を襟の陰影になじませ、首について動いていた襟色と縁線を取り除いた。Cubism Viewerで HeadAngleCheck と Narration を再生し、左右端・傾きとまばたき・視線・眉・口パクの組み合わせを目視確認した。MOC3とモーションは v2 と同じ内容を使用した。[編集用・Viewer用モデル](../development/nagi-new-front-head-angle-v3/)
