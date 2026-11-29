@@ -1,0 +1,21 @@
+video	start_s	end_s	title	screen
+Windows Store	0.000	7.000	WindowsでPDFを編集	案内役 小坂こよみ
+Windows Store	7.000	13.500	サンプルPDFを開く	『ためし部』第4話 日本語版
+Windows Store	13.500	17.500	第4話を表示	全8ページをサムネイルで確認
+Windows Store	17.500	22.000	右綴じ・見開きを設定	PDFの初期表示設定
+Windows Store	22.000	29.633	サムネイルでページを編集	並べ替え・回転に対応
+Windows Store	29.633	35.000	Folimeld	Microsoft Storeで配信中
+Ubuntu	0.000	4.800	UbuntuでPDFを編集	案内役 小坂こよみ
+Ubuntu	4.800	10.500	サンプルPDFを開く	『ためし部』第4話 日本語版
+Ubuntu	10.500	12.000	第4話を表示	全8ページを読み込み
+Ubuntu	12.000	15.800	編集するページを選ぶ	サムネイルから2ページ目を選択
+Ubuntu	15.800	20.200	ページを左に90度回転	「左に回転」をクリック
+Ubuntu	20.200	22.600	回転を元に戻す	「元に戻す」で縦向きに
+Ubuntu	22.600	26.200	Folimeld	Ubuntu向けパッケージはGitHubへ
+FreeBSD	0.000	5.800	FreeBSDでPDFを編集	案内役 小坂こよみ
+FreeBSD	5.800	11.000	サンプルPDFを開く	『ためし部』第4話 日本語版
+FreeBSD	11.000	12.500	第4話を表示	第4話のサムネイルを表示
+FreeBSD	12.500	14.833	編集するページを選ぶ	サムネイルから2ページ目を選択
+FreeBSD	14.833	17.800	ページを左に90度回転	「編集」メニューから「左に回転」
+FreeBSD	17.800	21.400	回転を元に戻す	「元に戻す」で縦向きに
+FreeBSD	21.400	27.500	Folimeld	FreeBSD向けの配布情報はGitHubへ
