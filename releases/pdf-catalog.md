@@ -1,6 +1,6 @@
 # 公開PDF一覧
 
-第1〜3話51冊（14言語・17言語地域区分）と第4話5冊の計56冊です。第4話は日本語・英語・韓国語・中国語（簡体字／繁体字・台湾）です。各PDFは固定Releaseで配布し、既存51冊のURL・内容は保持しています。[最新版JSON](pdf-manifest.json)・[ダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/)。旧2配布先の移行対応表は既存第1〜3話の[pdf-migration.csv](pdf-migration.csv)です。
+第1〜3話51冊（14言語・17言語地域区分）と第4話17冊（14言語・17言語地域区分）の計68冊です。各PDFは固定Releaseで配布し、既存51冊のURL・内容は保持しています。[最新版JSON](pdf-manifest.json)・[ダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/)。旧2配布先の移行対応表は既存第1〜3話の[pdf-migration.csv](pdf-migration.csv)です。
 
 | 話 | 言語キー | 地域 | 配布PDF | ページ | バイト数 |
 |---|---|---|---|---|---|
@@ -60,3 +60,15 @@
 | 4 | ko | ko-KR | [tameshibu_episode4_ko.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261128-ep4-translations-v1/tameshibu_episode4_ko.pdf) | 8 | 59,347,536 |
 | 4 | zh_cn | zh-Hans-CN | [tameshibu_episode4_zh_cn.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261128-ep4-translations-v1/tameshibu_episode4_zh_cn.pdf) | 8 | 59,358,006 |
 | 4 | zh_tw | zh-Hant-TW | [tameshibu_episode4_zh_tw.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261128-ep4-translations-v1/tameshibu_episode4_zh_tw.pdf) | 8 | 62,696,293 |
+| 4 | de | de-DE | [tameshibu_episode4_de.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_de.pdf) | 8 | 59,360,390 |
+| 4 | fr | fr-FR | [tameshibu_episode4_fr.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_fr.pdf) | 8 | 59,360,903 |
+| 4 | es | es-ES | [tameshibu_episode4_es.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_es.pdf) | 8 | 59,360,874 |
+| 4 | es_419 | es-419 | [tameshibu_episode4_es_419.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_es_419.pdf) | 8 | 59,360,884 |
+| 4 | pt | pt-BR | [tameshibu_episode4_pt.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_pt.pdf) | 8 | 59,360,606 |
+| 4 | pt_pt | pt-PT | [tameshibu_episode4_pt_pt.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_pt_pt.pdf) | 8 | 59,360,697 |
+| 4 | it | it-IT | [tameshibu_episode4_it.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_it.pdf) | 8 | 59,359,767 |
+| 4 | vi | vi-VN | [tameshibu_episode4_vi.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_vi.pdf) | 8 | 59,334,796 |
+| 4 | fil | fil-PH | [tameshibu_episode4_tl.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_tl.pdf) | 8 | 59,359,426 |
+| 4 | id | id-ID | [tameshibu_episode4_id.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_id.pdf) | 8 | 59,360,335 |
+| 4 | ne | ne-NP | [tameshibu_episode4_ne.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_ne.pdf) | 8 | 60,223,405 |
+| 4 | zh_hk | zh-Hant-HK | [tameshibu_episode4_zh_hk.pdf](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_zh_hk.pdf) | 8 | 62,697,728 |

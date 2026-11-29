@@ -2,7 +2,7 @@
 
 公開先：<https://tyamada.github.io/manga-prompt-kit/samples/>。
 
-14言語の静的ページを、公開済み[PDF一覧](../releases/pdf-manifest.json)と`scripts/sample-page-locales.json`から生成します。PDF実体は固定版のGitHub Releasesに置き、`docs/`へコピーしません。JavaScriptを使わず全56冊へ到達できます。
+14言語の静的ページを、公開済み[PDF一覧](../releases/pdf-manifest.json)と`scripts/sample-page-locales.json`から生成します。PDF実体は固定版のGitHub Releasesに置き、`docs/`へコピーしません。JavaScriptを使わず全68冊へ到達できます。
 
 ## 更新手順
 
@@ -30,3 +30,5 @@ GitHub Pagesはmainブランチの`/docs`をソースとし、`.nojekyll`で静�
 2026年11月27日追加：当日の第4話追加は日本語1冊。既存51冊の固定URLを維持し、同一schemaの最新版JSONへep4_jaを追加しました。PDF添付の古いmanifestは当時の固定版で、現在の集約一覧はリポジトリのJSONを参照します。
 
 2026年11月28日、第4話の[翻訳版4冊](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261128-ep4-translations-v1)を正式公開しました。第4話は日本語・英語・韓国語・中国語（簡体字／繁体字・台湾）の5冊、集約一覧は全56冊です。
+
+2026年11月29日、第4話の[翻訳版12点](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261129-ep4-translations-v1)を正式公開しました。第4話は14言語・17言語地域区分がそろい、配布一覧は全68冊です。

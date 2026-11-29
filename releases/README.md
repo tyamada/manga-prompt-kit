@@ -12,7 +12,7 @@
 
 | 対象 | 新しい配布先の状態 | 内容 | タグ候補 |
 |---|---|---|---|
-| アプリ用公開版PDF | 公開済み・匿名取得検証済み | 第1〜3話51冊＋第4話5冊、計56冊 | manga-pdf-20261103-v1 / manga-pdf-20261127-ep4-ja-v1 / manga-pdf-20261128-ep4-translations-v1 |
+| アプリ用公開版PDF | 公開済み・匿名取得検証済み | 第1〜3話51冊＋第4話17冊、計68冊 | manga-pdf-20261103-v1 / manga-pdf-20261127-ep4-ja-v1 / manga-pdf-20261128-ep4-translations-v1 / manga-pdf-20261129-ep4-translations-v1 |
 | ためし部 pixiv本文 | 公開済み・全18添付検証済み | 11月11日採用版の表紙1枚と全13回、計14枚 | pixiv-tameshibu-ep01-20261111-v1 |
 | ためし部 人物紹介 | 公開済み | こよみv10、凪・くるみ・すみれv1、計4枚 | pixiv-tameshibu-characters-20261109-v1 |
 | 瀬尾家 pixiv本文 | 公開予定 | 三姉妹の中心v2、最後のアイスv2、お風呂の順番v6、宿題の先生v12、休日の予定v2、しっかり者のお願いv2、計6枚 | pixiv-seo-strips01-06-20261108-v1 |
@@ -32,7 +32,7 @@ Utility側はアプリ最新版との混同を避けるためプレリリース�
 
 [PDF一覧](pdf-manifest.json)には話数・言語・地域・ファイル名・ページ数・サイズ・SHA-256を、[移行対応表](pdf-migration.csv)には旧2配布先の102件から新しい51冊への対応を収録しています。リポジトリ名はtyamada/manga-prompt-kitで確定し、PDF Releaseの固定URLはJSONとCSVへ反映済みです。第1話本文画像と人物紹介のダウンロードURLは確定し、画像一覧に収録しています。瀬尾家の画像Releaseは未作成です。
 
-読みやすい[全56冊の一覧表](pdf-catalog.md)も収録しています。
+読みやすい[全68冊の一覧表](pdf-catalog.md)も収録しています。
 
 全51冊のローカル原本を、両旧ReleaseのAPIメタデータにあるバイト数とSHA-256へ照合しました。PDF本体約1.25GBは確認用ZIPへ重複同梱していません。新しいReleaseには各PDFを個別添付済みです。公開後に全51冊と付属4件を匿名ダウンロードし、最終HTTP 200、HTTPS、サイズ、SHA-256、PDF実体と8ページ構成を確認しました。[全件検証記録](pdf-public-verification.json)を参照してください。
 
@@ -157,3 +157,5 @@ PDFの公開と全件取得検証まで完了しました。次は[アプリ側�
 各版の取得先と組版・検証の記録は[翻訳版の制作資料](../examples/published/ep04-translations/README.md)を参照してください。
 
 2026年11月28日、第2話第8回「最短の方法」のpixiv公開報告と制作資料を[公開記録](pixiv-publication-status.md)に反映しました。
+
+2026年11月29日、第4話の[翻訳版12点](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261129-ep4-translations-v1)を正式公開しました。第4話は14言語・17言語地域区分がそろい、配布一覧は全68冊です。

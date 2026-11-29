@@ -6,7 +6,7 @@
 
 プロンプトを一度送って完成を待つだけでなく、試作を読んで修正し、採用稿を選ぶ工程を重視しています。画像生成AIを使い、作品を自分で確認しながら作りたい方を対象にしています。
 
-**初版 2026年11月12日**。[GitHubリポジトリ](https://github.com/tyamada/manga-prompt-kit)で制作資料を公開しています。アプリ用PDF56冊（第1〜3話51冊＋第4話5冊）をReleasesで公開しています。人物紹介4枚はReleasesで公開済み、[第1話本文画像14枚](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)もReleasesで公開済みです。
+**初版 2026年11月12日**。[GitHubリポジトリ](https://github.com/tyamada/manga-prompt-kit)で制作資料を公開しています。アプリ用PDF68冊（第1〜3話51冊＋第4話17冊）をReleasesで公開しています。人物紹介4枚はReleasesで公開済み、[第1話本文画像14枚](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)もReleasesで公開済みです。
 
 ![こよみの人物紹介](examples/01-character/assets/adopted.jpg)
 
@@ -93,7 +93,7 @@
 
 - [第1話の表紙と全13回のカラー画像・ZIPをダウンロード](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)
 
-- [最新版アプリ用PDF56冊をダウンロード](https://tyamada.github.io/manga-prompt-kit/samples/)
+- [最新版アプリ用PDF68冊をダウンロード](https://tyamada.github.io/manga-prompt-kit/samples/)
 - [第4話「風と、なかよく。」日本語版](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261127-ep4-ja-v1)
 
 - [ためし部の第1回をpixivで読む](https://www.pixiv.net/artworks/151828086)
@@ -195,3 +195,5 @@
 各版の取得先と組版・検証の記録は[翻訳版の制作資料](examples/published/ep04-translations/README.md)を参照してください。
 
 2026年11月28日、第2話第8回「最短の方法」のpixiv公開報告と制作資料を[公開記録](releases/pixiv-publication-status.md)に反映しました。
+
+2026年11月29日、第4話の[翻訳版12点](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261129-ep4-translations-v1)を正式公開しました。第4話は14言語・17言語地域区分がそろい、配布一覧は全68冊です。

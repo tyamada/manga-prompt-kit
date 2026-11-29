@@ -1,16 +1,14 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "language_pages": 14,
-  "pdf_links_per_page": 56,
+  "pdf_links_per_page": 68,
   "local_links_checked": 224,
   "source": "releases/pdf-manifest.json",
-  "source_sha256": "c5909876d3823bc2c16d632035bd321f0671acf1711212c5732a56d1082273c9",
+  "source_sha256": "e00114ffc82e259b0b5f8e0673cd9abbe38d9e82fc0bb1c87ed28b04ff2cc063",
   "pdf_files_added_to_docs": 0,
   "legacy_51_entries_unchanged": true,
   "new_pdf_anonymous_download_verified": true,
-  "public_language_pages_verification": "passed_14_pages_and_latest_json",
-  "prior_verification": "verification-20261128-ep4-ja.json",
-  "public_pages_match_local": true,
-  "public_verified_on": "2026-11-28",
-  "raw_main_alias_matches": true
+  "public_language_pages_verification": "pending_after_deployment",
+  "prior_verification": "verification-20261128-ep4-translations.json",
+  "public_pages_match_local": false
 }

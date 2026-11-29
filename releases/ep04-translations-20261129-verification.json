@@ -1,0 +1,255 @@
+{
+  "date": "2026-11-29",
+  "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261129-ep4-translations-v1",
+  "pdfs": {
+    "de": {
+      "filename": "tameshibu_episode4_de.pdf",
+      "bytes": 59360390,
+      "sha256": "8cb2a32c04923942744d57e4ebd2442d13859577800551fcbce4a7155b5f51bb",
+      "pages": 8,
+      "title": "DER PROBIERCLUB / Folge 4 / Mit dem Wind anfreunden",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "de-DE",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "fr": {
+      "filename": "tameshibu_episode4_fr.pdf",
+      "bytes": 59360903,
+      "sha256": "861b5a8da25011735ae0ca1c2cbe51c1d5f4d35cc5a421da2b11aaa12dec3122",
+      "pages": 8,
+      "title": "LE CLUB DES ESSAIS / Épisode 4 / On apprivoise le vent",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "fr-FR",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "es": {
+      "filename": "tameshibu_episode4_es.pdf",
+      "bytes": 59360874,
+      "sha256": "fb1a3c57480f47b81a394ad4f9a0c15aeee69377b690f12eb1f0738a743685e3",
+      "pages": 8,
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 4 / Hacer las paces con el viento",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "es-ES",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "es_419": {
+      "filename": "tameshibu_episode4_es_419.pdf",
+      "bytes": 59360884,
+      "sha256": "f962bac16d8b7ed3ceef39d0963dace80861b57a3d57550befdd56d27acb5679",
+      "pages": 8,
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 4 / Hacer las paces con el viento",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "es-419",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "pt": {
+      "filename": "tameshibu_episode4_pt.pdf",
+      "bytes": 59360606,
+      "sha256": "38c15c552fea43c4371e960f9d625420befb9c76b9c979e495ecc32f1542a5a1",
+      "pages": 8,
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 4 / Amigas do vento",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "pt-BR",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "pt_pt": {
+      "filename": "tameshibu_episode4_pt_pt.pdf",
+      "bytes": 59360697,
+      "sha256": "0afa9f7bfe46e11f9e0efef63ec3d37fea44b89a14f346ac92f8e7de12b64a92",
+      "pages": 8,
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 4 / Amigas do vento",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "pt-PT",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "it": {
+      "filename": "tameshibu_episode4_it.pdf",
+      "bytes": 59359767,
+      "sha256": "591df81a149ac05b07ffa816f35ed5d67d7122c7383eee64fc3446bca2f74444",
+      "pages": 8,
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 4 / Amiche del vento",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "it-IT",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "vi": {
+      "filename": "tameshibu_episode4_vi.pdf",
+      "bytes": 59334796,
+      "sha256": "9268f5050601d09475b9cf42426b11fbaa38742e85db16b9cc9f33afa3a33cb1",
+      "pages": 8,
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 4 / Làm bạn với gió",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "vi-VN",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "tl": {
+      "filename": "tameshibu_episode4_tl.pdf",
+      "bytes": 59359426,
+      "sha256": "9c4b4bec3376af00fda4ebd2d15bf33be213b643b95f474be560c24b13cf71e2",
+      "pages": 8,
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 4 / Kaibigan ang Hangin",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "fil-PH",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "id": {
+      "filename": "tameshibu_episode4_id.pdf",
+      "bytes": 59360335,
+      "sha256": "47a890cf9e23fc40809fe1901ff4371daf4506dbd4189c54ecff819de3dfeca1",
+      "pages": 8,
+      "title": "KLUB COBA-COBA / Episode 4 / Bersahabat dengan Angin",
+      "author": "Komairo Hiyori",
+      "pdf_lang": "id-ID",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "ne": {
+      "filename": "tameshibu_episode4_ne.pdf",
+      "bytes": 60223405,
+      "sha256": "a777d6969f296290c3254dabd1b8a800b8bb130509f376b4f7bfd16ce71c1ede",
+      "pages": 8,
+      "title": "प्रयोग क्लब / भाग 4 / हावासँग मित्रता",
+      "author": "कोमाइरो हियोरी",
+      "pdf_lang": "ne-NP",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    },
+    "zh_hk": {
+      "filename": "tameshibu_episode4_zh_hk.pdf",
+      "bytes": 62697728,
+      "sha256": "2e77a5f88079dbb8b97c2b86a0e6cf334edf64304947a2637008734255d74d72",
+      "pages": 8,
+      "title": "試試社 / 第4話 / 和風做朋友",
+      "author": "小舞樓日和",
+      "pdf_lang": "zh-HK",
+      "searchable": 65,
+      "embedded_fonts": true,
+      "layout": "TwoPageRight",
+      "direction": "R2L"
+    }
+  },
+  "anonymous_downloads": [
+    {
+      "filename": "LICENSE.md",
+      "bytes": 2535,
+      "sha256": "c45989dcedd0a3a6c23730250cde6996ecef7c7116c9e105069cb3ecdf97bebb",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/LICENSE.md"
+    },
+    {
+      "filename": "SHA256SUMS",
+      "bytes": 1271,
+      "sha256": "ddc9c6282c341b7ef4f3ad76de372ff4d930facbb273b1ba86e356a5e223cd74",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/SHA256SUMS"
+    },
+    {
+      "filename": "manifest.json",
+      "bytes": 9464,
+      "sha256": "c093881cfc0b5c363f059e8439b1be47ed731eae503cc2251a948c7bfb1e9734",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/manifest.json"
+    },
+    {
+      "filename": "tameshibu_episode4_de.pdf",
+      "bytes": 59360390,
+      "sha256": "8cb2a32c04923942744d57e4ebd2442d13859577800551fcbce4a7155b5f51bb",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_de.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_es.pdf",
+      "bytes": 59360874,
+      "sha256": "fb1a3c57480f47b81a394ad4f9a0c15aeee69377b690f12eb1f0738a743685e3",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_es.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_es_419.pdf",
+      "bytes": 59360884,
+      "sha256": "f962bac16d8b7ed3ceef39d0963dace80861b57a3d57550befdd56d27acb5679",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_es_419.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_fr.pdf",
+      "bytes": 59360903,
+      "sha256": "861b5a8da25011735ae0ca1c2cbe51c1d5f4d35cc5a421da2b11aaa12dec3122",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_fr.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_id.pdf",
+      "bytes": 59360335,
+      "sha256": "47a890cf9e23fc40809fe1901ff4371daf4506dbd4189c54ecff819de3dfeca1",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_id.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_it.pdf",
+      "bytes": 59359767,
+      "sha256": "591df81a149ac05b07ffa816f35ed5d67d7122c7383eee64fc3446bca2f74444",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_it.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_ne.pdf",
+      "bytes": 60223405,
+      "sha256": "a777d6969f296290c3254dabd1b8a800b8bb130509f376b4f7bfd16ce71c1ede",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_ne.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_pt.pdf",
+      "bytes": 59360606,
+      "sha256": "38c15c552fea43c4371e960f9d625420befb9c76b9c979e495ecc32f1542a5a1",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_pt.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_pt_pt.pdf",
+      "bytes": 59360697,
+      "sha256": "0afa9f7bfe46e11f9e0efef63ec3d37fea44b89a14f346ac92f8e7de12b64a92",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_pt_pt.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_tl.pdf",
+      "bytes": 59359426,
+      "sha256": "9c4b4bec3376af00fda4ebd2d15bf33be213b643b95f474be560c24b13cf71e2",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_tl.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_vi.pdf",
+      "bytes": 59334796,
+      "sha256": "9268f5050601d09475b9cf42426b11fbaa38742e85db16b9cc9f33afa3a33cb1",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_vi.pdf"
+    },
+    {
+      "filename": "tameshibu_episode4_zh_hk.pdf",
+      "bytes": 62697728,
+      "sha256": "2e77a5f88079dbb8b97c2b86a0e6cf334edf64304947a2637008734255d74d72",
+      "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_zh_hk.pdf"
+    }
+  ],
+  "visual_review": "全96ページを実PDFから描画して確認。表紙、人物紹介、奥付、吹き出しと第13回4コマ目の凪→みつきの配置を照合。"
+}
