@@ -61,6 +61,8 @@
 
 追加資料として、[瀬尾家の設定と制作例](series/seo/README.md)に三姉妹の設定画、リビング、ギャグ表現、4コマ「宿題の先生」の最新版を収録しています。
 
+[Folimeld macOS Homebrew版ショートの制作記録](examples/shorts/folimeld-macos-homebrew-20261129/README.md)では、小坂こよみ Live2D v38の口パク、画面構成、カット割り、確認記録を紹介しています。
+
 ## 資料の案内
 
 - [プロンプト一覧](prompts/README.md)：他作品にも使える編集済みテンプレート9本。
