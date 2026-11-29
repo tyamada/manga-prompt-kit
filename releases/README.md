@@ -159,3 +159,5 @@ PDFの公開と全件取得検証まで完了しました。次は[アプリ側�
 2026年11月28日、第2話第8回「最短の方法」のpixiv公開報告と制作資料を[公開記録](pixiv-publication-status.md)に反映しました。
 
 2026年11月29日、第4話の[翻訳版12点](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261129-ep4-translations-v1)を正式公開しました。第4話は14言語・17言語地域区分がそろい、配布一覧は全68冊です。
+
+2026年11月29日10:30（JST）、[@tyamada22で翻訳版12点の公開を案内](https://x.com/tyamada22/status/2126851198984831275)しました。

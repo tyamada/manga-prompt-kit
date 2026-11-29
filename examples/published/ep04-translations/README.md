@@ -39,3 +39,5 @@
 | zh_hk | zh-Hant-HK | [PDF](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261129-ep4-translations-v1/tameshibu_episode4_zh_hk.pdf) |
 
 [翻訳版12点の最終確認・匿名取得記録](../../../releases/ep04-translations-20261129-verification.json)。
+
+2026年11月29日10:30（JST）、[@tyamada22で翻訳版12点の公開を案内](https://x.com/tyamada22/status/2126851198984831275)しました。
