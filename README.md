@@ -63,6 +63,8 @@
 
 [Folimeld macOS Homebrew版ショートの制作記録](examples/shorts/folimeld-macos-homebrew-20261129/README.md)では、小坂こよみ Live2D v38の口パク、画面構成、カット割り、確認記録を紹介しています。
 
+[Mihiraki iOS・Android紹介ショートの制作記録](examples/shorts/mihiraki-mobile-20261129/README.md)では、見開きPDFビューア2本とiOS版PDF Utilityの撮影・編集・確認記録を紹介しています。
+
 ## 資料の案内
 
 - [プロンプト一覧](prompts/README.md)：他作品にも使える編集済みテンプレート9本。
