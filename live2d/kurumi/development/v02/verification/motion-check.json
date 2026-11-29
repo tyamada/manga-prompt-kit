@@ -1,0 +1,42 @@
+{
+  "frames": 900,
+  "fps": 30,
+  "duration_seconds": 30.0,
+  "sample_rate_hz": 24000,
+  "samples_per_frame": 800,
+  "blink_minimum_frames": [
+    50,
+    159,
+    271,
+    384,
+    470,
+    606,
+    747,
+    863
+  ],
+  "mouth_open_frames": 358,
+  "correlation_rms_and_mouth": 0.9867,
+  "algorithm": "frame-aligned RMS, draft opening intensity, no measured render/audio latency",
+  "video": {
+    "filename": "kurumi-v02-front-speech.mp4",
+    "format": "H.264 + AAC",
+    "size": [
+      720,
+      760
+    ],
+    "fps": 30,
+    "frames": 900,
+    "duration_seconds": 30,
+    "stream_start_seconds": {
+      "video": 0.0,
+      "audio": 0.0
+    },
+    "decoded_audio_best_offset_samples_24khz": 0,
+    "decoded_audio_pearson_r": 0.99994,
+    "same_render_timeline": true,
+    "separate_audio_delay_applied": false,
+    "render": "Cubism Core ArtMesh vertices and opacity sampled from motion3 for each frame; independent offline rasterization",
+    "live_viewer_capture": false,
+    "sha256": "ccd26d6aa6413791a0adef919359b8c7e7c1f960a32c25860b1a19213653a490"
+  }
+}

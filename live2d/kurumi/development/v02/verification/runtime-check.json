@@ -1,0 +1,217 @@
+{
+  "moc3_consistency": "pass",
+  "model_initialization": "pass",
+  "drawable_count": 21,
+  "parameter_count": 27,
+  "active_parameter_ids_at_single_parameter_extremes": [
+    "ParamEyeLOpen",
+    "ParamEyeROpen",
+    "ParamMouthOpenY"
+  ],
+  "texture_dimensions": [
+    2048,
+    2048
+  ],
+  "references_resolve": true,
+  "drawables": [
+    {
+      "id": "Bang_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Bang_C",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Bang_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "SideHair_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "SideHair_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "FrontHair",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Scrunchie",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "MouthOpen",
+      "vertices": 4,
+      "default_opacity": 0.0
+    },
+    {
+      "id": "MouthClosed",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "EyeClosed_L",
+      "vertices": 4,
+      "default_opacity": 0.0
+    },
+    {
+      "id": "EyeOpen_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "EyeClosed_R",
+      "vertices": 4,
+      "default_opacity": 0.0
+    },
+    {
+      "id": "EyeOpen_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Face",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Ear_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Ear_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Ribbon",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Collar",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Blouse",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Neck",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Ponytail",
+      "vertices": 4,
+      "default_opacity": 1.0
+    }
+  ],
+  "readiness": "frontal controls development model",
+  "independent_core_render": {
+    "canvas": [
+      1088,
+      1094
+    ],
+    "alpha_mask_iou": 0.99229,
+    "opaque_rgb_mean_absolute_error_8bit": 5.1565,
+    "preview": "kurumi-v02-runtime-front.png"
+  },
+  "frontal_control_sweep": {
+    "ParamEyeLOpen": [
+      {
+        "value": 0,
+        "EyeClosed_L": 1.0,
+        "EyeOpen_L": 0.0
+      },
+      {
+        "value": 0.25,
+        "EyeClosed_L": 0.75,
+        "EyeOpen_L": 0.25
+      },
+      {
+        "value": 0.5,
+        "EyeClosed_L": 0.5,
+        "EyeOpen_L": 0.5
+      },
+      {
+        "value": 0.75,
+        "EyeClosed_L": 0.25,
+        "EyeOpen_L": 0.75
+      },
+      {
+        "value": 1,
+        "EyeClosed_L": 0.0,
+        "EyeOpen_L": 1.0
+      }
+    ],
+    "ParamEyeROpen": [
+      {
+        "value": 0,
+        "EyeClosed_R": 1.0,
+        "EyeOpen_R": 0.0
+      },
+      {
+        "value": 0.25,
+        "EyeClosed_R": 0.75,
+        "EyeOpen_R": 0.25
+      },
+      {
+        "value": 0.5,
+        "EyeClosed_R": 0.5,
+        "EyeOpen_R": 0.5
+      },
+      {
+        "value": 0.75,
+        "EyeClosed_R": 0.25,
+        "EyeOpen_R": 0.75
+      },
+      {
+        "value": 1,
+        "EyeClosed_R": 0.0,
+        "EyeOpen_R": 1.0
+      }
+    ],
+    "ParamMouthOpenY": [
+      {
+        "value": 0,
+        "MouthClosed": 1.0,
+        "MouthOpen": 0.0
+      },
+      {
+        "value": 0.25,
+        "MouthClosed": 0.75,
+        "MouthOpen": 0.25
+      },
+      {
+        "value": 0.5,
+        "MouthClosed": 0.5,
+        "MouthOpen": 0.5
+      },
+      {
+        "value": 0.75,
+        "MouthClosed": 0.25,
+        "MouthOpen": 0.75
+      },
+      {
+        "value": 1,
+        "MouthClosed": 0.0,
+        "MouthOpen": 1.0
+      }
+    ]
+  },
+  "unchanged_unrelated_drawables": true
+}

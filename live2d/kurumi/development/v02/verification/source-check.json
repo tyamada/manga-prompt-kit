@@ -1,0 +1,223 @@
+{
+  "version": "v02",
+  "use": "front controls study",
+  "canvas": [
+    1088,
+    1094
+  ],
+  "layers": [
+    {
+      "name": "Ponytail",
+      "bounds": [
+        127,
+        36,
+        1020,
+        1050
+      ],
+      "visible": true
+    },
+    {
+      "name": "Neck",
+      "bounds": [
+        473,
+        677,
+        653,
+        935
+      ],
+      "visible": true
+    },
+    {
+      "name": "Blouse",
+      "bounds": [
+        129,
+        719,
+        955,
+        1050
+      ],
+      "visible": true
+    },
+    {
+      "name": "Collar",
+      "bounds": [
+        361,
+        721,
+        741,
+        945
+      ],
+      "visible": true
+    },
+    {
+      "name": "Ribbon",
+      "bounds": [
+        365,
+        851,
+        755,
+        1050
+      ],
+      "visible": true
+    },
+    {
+      "name": "Ear_R",
+      "bounds": [
+        311,
+        559,
+        391,
+        661
+      ],
+      "visible": true
+    },
+    {
+      "name": "Ear_L",
+      "bounds": [
+        743,
+        461,
+        793,
+        593
+      ],
+      "visible": true
+    },
+    {
+      "name": "Face",
+      "bounds": [
+        339,
+        239,
+        771,
+        741
+      ],
+      "visible": true
+    },
+    {
+      "name": "EyeOpen_R",
+      "bounds": [
+        351,
+        445,
+        499,
+        601
+      ],
+      "visible": true
+    },
+    {
+      "name": "EyeClosed_R",
+      "bounds": [
+        335,
+        501,
+        483,
+        539
+      ],
+      "visible": false
+    },
+    {
+      "name": "EyeOpen_L",
+      "bounds": [
+        559,
+        413,
+        717,
+        563
+      ],
+      "visible": true
+    },
+    {
+      "name": "EyeClosed_L",
+      "bounds": [
+        571,
+        453,
+        727,
+        503
+      ],
+      "visible": false
+    },
+    {
+      "name": "MouthClosed",
+      "bounds": [
+        487,
+        625,
+        615,
+        687
+      ],
+      "visible": true
+    },
+    {
+      "name": "MouthOpen",
+      "bounds": [
+        499,
+        629,
+        599,
+        696
+      ],
+      "visible": false
+    },
+    {
+      "name": "Scrunchie",
+      "bounds": [
+        553,
+        53,
+        783,
+        237
+      ],
+      "visible": true
+    },
+    {
+      "name": "FrontHair",
+      "bounds": [
+        333,
+        89,
+        669,
+        239
+      ],
+      "visible": true
+    },
+    {
+      "name": "SideHair_R",
+      "bounds": [
+        117,
+        150,
+        355,
+        839
+      ],
+      "visible": true
+    },
+    {
+      "name": "SideHair_L",
+      "bounds": [
+        641,
+        109,
+        799,
+        829
+      ],
+      "visible": true
+    },
+    {
+      "name": "Bang_R",
+      "bounds": [
+        319,
+        199,
+        473,
+        847
+      ],
+      "visible": true
+    },
+    {
+      "name": "Bang_C",
+      "bounds": [
+        425,
+        217,
+        575,
+        509
+      ],
+      "visible": true
+    },
+    {
+      "name": "Bang_L",
+      "bounds": [
+        551,
+        217,
+        723,
+        823
+      ],
+      "visible": true
+    }
+  ],
+  "reopened_layer_count": 21,
+  "sha256_psd": "b849b68d4f9cbf655d2a080bc073dcebeb6bea32539ae69530884f27e98c1d83",
+  "source_sha256": "8b0c75f4dd2094b2ec7a325269ed31dd0803f279943f1f9ec02bfe88fea12b7a"
+}
