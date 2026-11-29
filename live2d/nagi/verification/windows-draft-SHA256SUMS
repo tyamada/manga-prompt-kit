@@ -97,7 +97,7 @@ f97ae6bfee4a7815710140d89c7739b35f60eda4278ca225f2e9208aec0e9a56  development/fr
 819fe8b80cfc92447419bfe444a848f2bb595cd2ea2f04ef11656ae3c44bf5e2  development/voice-audition/nagi-no7-query.json
 92515bd1fde7752834526105f36c3d5f888b7559d1673b344b10395a4a97e9b4  development/voice-audition/script.txt
 f712cda14db6390fcf2e359879c9381aaf4a6f092fb5a7a7043e3a4db3b09899  development/voice-audition/vowel-motion-check.json
-e11be00181c2f1ad49a8af1c975702547d49a0eec821e26195671b3f1f91e6a2  docs/windows-production-start.md
+fafed69650221498414022dff2c77b241960a4d0c28ab80798ea5870dabba7bc  docs/windows-production-start.md
 462ef47835091cd06520dac05df2ba45c3ea2c27114468f5e5db937565b84fcf  development/voice-audition/narration-v2.txt
 eafb19860268ac8573e2f8c715022228112386b78d71bbfbd37d28ef6786659c  development/front-separation/nagi-narration-v2/nagi-gaze-lipsync-v2.cmo3
 c40610b46f9b0829c9fbe66bd1e9320def56c8a2e72f7574fd5ff453c8680a38  development/front-separation/nagi-narration-v2/nagi-gaze-plates.psd
@@ -321,10 +321,15 @@ f41b80a04bb3fb31a3c28ffa2b31fcf307abbd9c23dbac4e71c02dd4258040e2  development/na
 f5a1fd61b60fa47c207623229522fcb3213bdfe5f5b7c20a29e0ebd9b68f15ef  development/nagi-new-front-ritsu-preview-v1/nagi-ritsu-v4-preview.mp4
 4b11e7c21abdecbf97e073d9ccaf0b3906459e146fc13f43bea549c9f18dd45c  development/nagi-new-front-ritsu-preview-v1/README.md
 f1e29aab7771793b70ffa04f9deb7e340867ad3567e3f34992596857fa94cd85  development/nagi-new-front-ritsu-lipsync-v5/nagi-ritsu-v5-preview.mp4
-59403ae86065e8273e160d989bf6f62f79e1b63497371ae2a1801cc67fcbbad9  development/nagi-new-front-ritsu-lipsync-v5/README.md
+50567ffc05c13cafba8c405632216b4306437aeb9b976ab3338af52d90d468d0  development/nagi-new-front-ritsu-lipsync-v5/README.md
 4fa4cd755624999914f356f9420ce314496516c5a41841352535529122e26315  development/nagi-new-front-ritsu-lipsync-v5/runtime/nagi-new-front-ritsu-lipsync-v1.2048/texture_00.png
 46f693beb7ea44d19af1f8152b36b2d21957c3127c11274ccc1dbdd53334a646  development/nagi-new-front-ritsu-lipsync-v5/runtime/nagi-new-front-ritsu-lipsync-v1.cdi3.json
 7c28ad0c6ce999b559b1a58cf957657dd45a783dd3dcd860903081da485b619a  development/nagi-new-front-ritsu-lipsync-v5/runtime/nagi-new-front-ritsu-lipsync-v1.moc3
 5abc22d31531e34a42e31fd8abf47bcede0bd70040074f28c3623edb4397acaf  development/nagi-new-front-ritsu-lipsync-v5/runtime/nagi-new-front-ritsu-lipsync-v5.model3.json
 c0934548b6f092f133a36dfaa7256ba2d76d4968d772a6177d7d6acb7f509f4d  development/nagi-new-front-ritsu-lipsync-v5/runtime/nagi-new-front-ritsu-lipsync-v5.motion3.json
 ab0e55d57a78018b7dc16c8fbe273194fb0919e0ba6c07d7b7b146e2030a110d  development/nagi-new-front-ritsu-lipsync-v5/timing-adjustments.csv
+c5b9dc322a7344f7a4e84126dca9eff66bc10ca72fc7cdd6d66e3dd2e1b86730  development/nagi-new-front-ritsu-comparison-v1/01-itta.mp4
+0b6019d1ae8aa37b2037ffbd8f7de5ca3fb50a753a6a77aac4df96bba4869e0e  development/nagi-new-front-ritsu-comparison-v1/02-hikka.mp4
+7126878c03db6c87b85f94ff74f132f3ff6a4b7b4c15fefb5997beeaea628b61  development/nagi-new-front-ritsu-comparison-v1/03-katta.mp4
+8930edca3b0bd13a40b43ccc8e45d78231b6d8dbab0bee8084b76e51eb513ef1  development/nagi-new-front-ritsu-comparison-v1/04-tsuzuki-o.mp4
+3d776d58c55953dbe61ea037758a5f03da29bc7834ceacf5bbc136977b39f449  development/nagi-new-front-ritsu-comparison-v1/README.md

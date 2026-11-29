@@ -2,6 +2,8 @@
 
 [音声付き通し再生動画（約13秒）](nagi-ritsu-v5-preview.mp4) · [Viewer用モデル](runtime/nagi-new-front-ritsu-lipsync-v5.model3.json) · [口パクモーション](runtime/nagi-new-front-ritsu-lipsync-v5.motion3.json) · [口パク v4](../nagi-new-front-ritsu-lipsync-v4/)
 
+[調整4箇所の v4・v5 音声付き比較動画](../nagi-new-front-ritsu-comparison-v1/)で、通常速度と0.5倍速を確認できます。
+
 アクセント試聴版3の音声を短い区間に分け、波形とスペクトルの変化を v4 の口の開閉・口幅のカーブと照合しました。「いった」「ひっかかった」の計3箇所で、促音の無音を保ちながら後続母音への開きを早めました。「つづきを」の「き→お」では口を狭める切り替えを早めています。[4箇所の比較値](timing-adjustments.csv)
 
 | 区間（秒） | 台詞 | 変更 |
