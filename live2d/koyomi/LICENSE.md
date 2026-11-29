@@ -79,3 +79,6 @@ v49と組み合わせる採用音声Iには[音声の例外](development/v49-mid
 
 
 v50と組み合わせる採用音声Iには[音声の例外](development/v50-collar-clip-study/LICENSE.md)を適用します。
+
+
+v53の独自素材と動画の映像部分には[個別の利用条件](development/v53-far-eye-study/LICENSE.md)が適用されます。v53の確認動画に含まれる合成音声はCC BY 4.0の対象外です。

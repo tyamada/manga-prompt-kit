@@ -1,0 +1,47 @@
+{
+  "eye_scale": 0.9,
+  "tested_eye_open": [
+    0,
+    0.025,
+    0.05,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "masks_preserved": {
+    "ArtMesh7": [
+      "ArtMesh10"
+    ],
+    "ArtMesh8": [
+      "ArtMesh10"
+    ],
+    "ArtMesh9": [
+      "ArtMesh10"
+    ],
+    "ArtMesh13": [
+      "ArtMesh16"
+    ],
+    "ArtMesh14": [
+      "ArtMesh16"
+    ],
+    "ArtMesh15": [
+      "ArtMesh16"
+    ],
+    "R39_EyeTexture": [
+      "R39_EyeAperture"
+    ],
+    "R42_HeadUnderpaint": [
+      "R50_CollarClip"
+    ],
+    "R42_NearEyeTexture": [
+      "R42_NearAperture"
+    ],
+    "R42_FarEyeTexture": [
+      "R42_FarAperture"
+    ]
+  },
+  "atlas_pixels_changed": 0,
+  "atlas_changed_rectangle": null,
+  "atlas_alpha_unchanged": true
+}
