@@ -1,0 +1,5 @@
+phrase,transition,parameter,audio_sample_s,edit_start_s,edit_end_s,rms,periodicity,spectral_peaks_hz,v4,v5
+いった,t→a,ParamMouthOpenY,6.304,6.290667,6.326,0.06214,0.701,525/1825/3300,0.0,0.23
+ひっか,k→a,ParamMouthOpenY,7.621,7.602667,7.636,0.03412,0.707,525/1850/3000,0.17678,0.28
+かった,t→a,ParamMouthOpenY,7.92,7.908,7.934667,0.04348,0.429,550/1800/2825,0.20129,0.31
+つづきを,i→o,ParamMouthForm,12.006,11.980187,12.037974,0.08516,0.993,500/1850/2900,0.17436,-0.14
