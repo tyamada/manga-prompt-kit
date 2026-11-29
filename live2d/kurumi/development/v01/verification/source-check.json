@@ -1,0 +1,348 @@
+{
+  "stage": "Layered frontal art study",
+  "canvas": [
+    1088,
+    1094
+  ],
+  "layer_count": 33,
+  "layers": [
+    {
+      "name": "Ponytail",
+      "bounds": [
+        126,
+        36,
+        1022,
+        1050
+      ],
+      "visible": true
+    },
+    {
+      "name": "Neck",
+      "bounds": [
+        465,
+        669,
+        659,
+        933
+      ],
+      "visible": true
+    },
+    {
+      "name": "Blouse",
+      "bounds": [
+        129,
+        721,
+        955,
+        1050
+      ],
+      "visible": true
+    },
+    {
+      "name": "Collar",
+      "bounds": [
+        361,
+        723,
+        741,
+        943
+      ],
+      "visible": true
+    },
+    {
+      "name": "Ribbon",
+      "bounds": [
+        365,
+        851,
+        755,
+        1050
+      ],
+      "visible": true
+    },
+    {
+      "name": "Ear_R",
+      "bounds": [
+        311,
+        538,
+        395,
+        657
+      ],
+      "visible": true
+    },
+    {
+      "name": "Ear_L",
+      "bounds": [
+        719,
+        463,
+        793,
+        603
+      ],
+      "visible": true
+    },
+    {
+      "name": "Face",
+      "bounds": [
+        341,
+        241,
+        769,
+        751
+      ],
+      "visible": true
+    },
+    {
+      "name": "EyeWhite_R",
+      "bounds": [
+        337,
+        453,
+        487,
+        591
+      ],
+      "visible": true
+    },
+    {
+      "name": "Iris_R",
+      "bounds": [
+        393,
+        467,
+        479,
+        577
+      ],
+      "visible": true
+    },
+    {
+      "name": "UpperLash_R",
+      "bounds": [
+        347,
+        455,
+        481,
+        533
+      ],
+      "visible": true
+    },
+    {
+      "name": "Brow_R",
+      "bounds": [
+        359,
+        389,
+        427,
+        429
+      ],
+      "visible": true
+    },
+    {
+      "name": "LidClosed_R",
+      "bounds": [
+        345,
+        499,
+        479,
+        537
+      ],
+      "visible": false
+    },
+    {
+      "name": "LidHappy_R",
+      "bounds": [
+        344,
+        489,
+        478,
+        536
+      ],
+      "visible": false
+    },
+    {
+      "name": "EyeWhite_L",
+      "bounds": [
+        569,
+        421,
+        723,
+        551
+      ],
+      "visible": true
+    },
+    {
+      "name": "Iris_L",
+      "bounds": [
+        599,
+        449,
+        675,
+        551
+      ],
+      "visible": true
+    },
+    {
+      "name": "UpperLash_L",
+      "bounds": [
+        573,
+        425,
+        719,
+        523
+      ],
+      "visible": true
+    },
+    {
+      "name": "Brow_L",
+      "bounds": [
+        559,
+        363,
+        637,
+        407
+      ],
+      "visible": true
+    },
+    {
+      "name": "LidClosed_L",
+      "bounds": [
+        571,
+        471,
+        713,
+        503
+      ],
+      "visible": false
+    },
+    {
+      "name": "LidHappy_L",
+      "bounds": [
+        568,
+        459,
+        716,
+        506
+      ],
+      "visible": false
+    },
+    {
+      "name": "Nose",
+      "bounds": [
+        513,
+        553,
+        551,
+        605
+      ],
+      "visible": true
+    },
+    {
+      "name": "MouthClosed",
+      "bounds": [
+        495,
+        631,
+        605,
+        679
+      ],
+      "visible": true
+    },
+    {
+      "name": "MouthOpen",
+      "bounds": [
+        497,
+        637,
+        599,
+        699
+      ],
+      "visible": false
+    },
+    {
+      "name": "MouthTeeth",
+      "bounds": [
+        505,
+        643,
+        593,
+        673
+      ],
+      "visible": false
+    },
+    {
+      "name": "MouthTongue",
+      "bounds": [
+        515,
+        660,
+        585,
+        695
+      ],
+      "visible": false
+    },
+    {
+      "name": "MouthRound",
+      "bounds": [
+        519,
+        633,
+        583,
+        707
+      ],
+      "visible": false
+    },
+    {
+      "name": "Scrunchie",
+      "bounds": [
+        557,
+        53,
+        783,
+        235
+      ],
+      "visible": true
+    },
+    {
+      "name": "FrontHair",
+      "bounds": [
+        273,
+        89,
+        769,
+        369
+      ],
+      "visible": true
+    },
+    {
+      "name": "SideHair_R",
+      "bounds": [
+        114,
+        141,
+        353,
+        839
+      ],
+      "visible": true
+    },
+    {
+      "name": "SideHair_L",
+      "bounds": [
+        641,
+        109,
+        799,
+        829
+      ],
+      "visible": true
+    },
+    {
+      "name": "Bang_R",
+      "bounds": [
+        319,
+        199,
+        471,
+        847
+      ],
+      "visible": true
+    },
+    {
+      "name": "Bang_C",
+      "bounds": [
+        425,
+        219,
+        575,
+        509
+      ],
+      "visible": true
+    },
+    {
+      "name": "Bang_L",
+      "bounds": [
+        551,
+        217,
+        723,
+        823
+      ],
+      "visible": true
+    }
+  ],
+  "source_art": {
+    "kurumi_standing_v1.png": "e7913f19efb44820b941295be539e6fc3dbca4251537f12a4a1c8c72faccdba2",
+    "kurumi_expressions_v1.png": "8b0c75f4dd2094b2ec7a325269ed31dd0803f279943f1f9ec02bfe88fea12b7a"
+  },
+  "sha256_psd": "946f990d24c8b82c183eaca91118450fb7ddbdee318f67d7b7577121d100856b",
+  "reopened_layer_order_matches": true,
+  "reopened_layer_visibility_matches": true,
+  "masks_are_front_study": true
+}

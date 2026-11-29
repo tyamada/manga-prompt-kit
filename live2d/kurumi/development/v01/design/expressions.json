@@ -1,0 +1,126 @@
+{
+  "status": "design targets, pending keyform tuning and runtime verification",
+  "side_convention": "character perspective",
+  "gaze_x_positive": "character left",
+  "verification_angles_degrees": {
+    "front": 0,
+    "right_intermediate": 60
+  },
+  "speech_opening": "independently animated above the expression resting value",
+  "expressions": [
+    {
+      "key": "Neutral",
+      "label": "通常",
+      "eye_open": {
+        "L": 1.0,
+        "R": 1.0
+      },
+      "gaze": {
+        "x": 0,
+        "y": 0
+      },
+      "brow_height": {
+        "L": 0,
+        "R": 0
+      },
+      "mouth_form": 0.12,
+      "rest_mouth_open": 0,
+      "happy_lid": false
+    },
+    {
+      "key": "Happy",
+      "label": "嬉しい",
+      "eye_open": {
+        "L": 0,
+        "R": 0
+      },
+      "gaze": {
+        "x": 0,
+        "y": 0
+      },
+      "brow_height": {
+        "L": 0.22,
+        "R": 0.22
+      },
+      "mouth_form": 0.85,
+      "rest_mouth_open": 0.3,
+      "happy_lid": true
+    },
+    {
+      "key": "Surprised",
+      "label": "驚き",
+      "eye_open": {
+        "L": 1.15,
+        "R": 1.15
+      },
+      "gaze": {
+        "x": 0,
+        "y": 0.05
+      },
+      "brow_height": {
+        "L": 0.75,
+        "R": 0.75
+      },
+      "mouth_form": -0.85,
+      "rest_mouth_open": 0.3,
+      "happy_lid": false
+    },
+    {
+      "key": "Idea",
+      "label": "ひらめき",
+      "eye_open": {
+        "L": 1.05,
+        "R": 1.0
+      },
+      "gaze": {
+        "x": 0.13,
+        "y": 0.48
+      },
+      "brow_height": {
+        "L": 0.64,
+        "R": 0.1
+      },
+      "mouth_form": 0.62,
+      "rest_mouth_open": 0.1,
+      "happy_lid": false
+    },
+    {
+      "key": "Determined",
+      "label": "意気込み",
+      "eye_open": {
+        "L": 0.86,
+        "R": 0.89
+      },
+      "gaze": {
+        "x": 0,
+        "y": 0.02
+      },
+      "brow_height": {
+        "L": -0.27,
+        "R": -0.35
+      },
+      "mouth_form": 0.48,
+      "rest_mouth_open": 0.12,
+      "happy_lid": false
+    },
+    {
+      "key": "Notice",
+      "label": "気づき",
+      "eye_open": {
+        "L": 1.04,
+        "R": 0.93
+      },
+      "gaze": {
+        "x": -0.65,
+        "y": 0.07
+      },
+      "brow_height": {
+        "L": 0.12,
+        "R": 0.52
+      },
+      "mouth_form": -0.28,
+      "rest_mouth_open": 0.14,
+      "happy_lid": false
+    }
+  ]
+}

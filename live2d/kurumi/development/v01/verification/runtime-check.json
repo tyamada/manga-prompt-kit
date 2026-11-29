@@ -1,0 +1,159 @@
+{
+  "moc3_consistency": "pass",
+  "model_initialization": "pass",
+  "drawable_count": 25,
+  "parameter_count": 27,
+  "active_parameter_ids_at_single_parameter_extremes": [],
+  "texture_dimensions": [
+    2048,
+    2048
+  ],
+  "references_resolve": true,
+  "drawables": [
+    {
+      "id": "Bang_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Bang_C",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Bang_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "SideHair_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "SideHair_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "FrontHair",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Scrunchie",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "MouthClosed",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Nose",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Brow_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "UpperLash_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Iris_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "EyeWhite_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Brow_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "UpperLash_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Iris_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "EyeWhite_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Face",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Ear_L",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Ear_R",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Ribbon",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Collar",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Blouse",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Neck",
+      "vertices": 4,
+      "default_opacity": 1.0
+    },
+    {
+      "id": "Ponytail",
+      "vertices": 4,
+      "default_opacity": 1.0
+    }
+  ],
+  "readiness": "static reference only",
+  "independent_core_render": {
+    "canvas": [
+      1088,
+      1094
+    ],
+    "alpha_mask_iou": 0.98539,
+    "opaque_rgb_mean_absolute_error_8bit": 5.3886,
+    "preview": "kurumi-v01-runtime-front.png"
+  },
+  "viewer_check": {
+    "version": "Cubism Viewer (for OW) 5.3.05",
+    "runtime_export_matches_workspace_files": true,
+    "neutral_facing_visible": true,
+    "mode": "static, no audio",
+    "remaining_visual_issues": [
+      "visible separation lines around the eyes, nose, mouth, fringe and neck",
+      "underpaint boundaries require cleanup before articulation"
+    ]
+  }
+}
