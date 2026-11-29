@@ -1,0 +1,26 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "nagi-new-front-eye-brow-v1.moc3",
+    "Textures": [
+      "nagi-new-front-eye-brow-v1.2048/texture_00.png"
+    ],
+    "DisplayInfo": "nagi-new-front-eye-brow-v1.cdi3.json",
+    "Motions": {
+      "Narration": [
+        {
+          "File": "nagi-new-front-eye-brow-v1.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "IndependenceCheck": [
+        {
+          "File": "nagi-new-front-eye-brow-v1-independence.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  }
+}
