@@ -1,0 +1,133 @@
+{
+  "version": "v03",
+  "scope": "offline front-only preview evaluated with Cubism Core; v03 facial patches applied during rendering",
+  "neutral_pixels_equal_to_native_v02_render": true,
+  "single_parameter_steps": [
+    0.0,
+    0.05,
+    0.1,
+    0.15,
+    0.2,
+    0.25,
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95,
+    1.0
+  ],
+  "parameters": {
+    "left_eye": {
+      "changed_pixels_from_neutral": [
+        16224,
+        16130,
+        15717,
+        15274,
+        14830,
+        14401,
+        13956,
+        13496,
+        13075,
+        12621,
+        12159,
+        11753,
+        11290,
+        10841,
+        10395,
+        9987,
+        9542,
+        9097,
+        8690,
+        8251,
+        0
+      ],
+      "outside_feature_changes": 0
+    },
+    "right_eye": {
+      "changed_pixels_from_neutral": [
+        16288,
+        16202,
+        15837,
+        15434,
+        15020,
+        14642,
+        14227,
+        13821,
+        13439,
+        13014,
+        12597,
+        12218,
+        11804,
+        11400,
+        10987,
+        10620,
+        10198,
+        9793,
+        9427,
+        9023,
+        0
+      ],
+      "outside_feature_changes": 0
+    },
+    "mouth": {
+      "changed_pixels_from_neutral": [
+        0,
+        4449,
+        4452,
+        4451,
+        4454,
+        4460,
+        4468,
+        4467,
+        4465,
+        4469,
+        4475,
+        4484,
+        4492,
+        4513,
+        4524,
+        4536,
+        4546,
+        4554,
+        4556,
+        4565,
+        5183
+      ],
+      "outside_feature_changes": 0
+    }
+  },
+  "video": {
+    "width": 720,
+    "height": 760,
+    "fps": 30,
+    "frames": 900,
+    "duration_seconds": 30.0,
+    "stream_start_seconds": {
+      "video": 0.0,
+      "audio": 0.0
+    },
+    "full_blink_frames": [
+      50,
+      159,
+      271,
+      384,
+      470,
+      606,
+      747,
+      863
+    ],
+    "audio_alignment_samples_at_24khz": 0,
+    "decoded_audio_pearson_r": 0.999942,
+    "separate_audio_delay_applied": false,
+    "sha256": "82bb7bc0e33c6bee68e2dc89d8770d82075110b1730858195ae9a391bd150765"
+  }
+}

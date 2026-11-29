@@ -1,0 +1,121 @@
+{
+  "version": "v03",
+  "scope": "frontal art and mask prototype",
+  "base_psd_sha256": "b849b68d4f9cbf655d2a080bc073dcebeb6bea32539ae69530884f27e98c1d83",
+  "study_psd_sha256": "cb126cd357ffaaa8958eded645da236f856b7fd9780605b8755a1db18db79ee2",
+  "layer_count": 42,
+  "neutral_psd_composite_pixel_equal_to_v02": true,
+  "opaque_iris_aperture_tests": [
+    {
+      "side": "R",
+      "opening": 0.25,
+      "pixels_outside_aperture": 0,
+      "opaque_eye_pixels": 1933
+    },
+    {
+      "side": "R",
+      "opening": 0.5,
+      "pixels_outside_aperture": 0,
+      "opaque_eye_pixels": 3981
+    },
+    {
+      "side": "R",
+      "opening": 0.75,
+      "pixels_outside_aperture": 0,
+      "opaque_eye_pixels": 6047
+    },
+    {
+      "side": "L",
+      "opening": 0.25,
+      "pixels_outside_aperture": 0,
+      "opaque_eye_pixels": 2159
+    },
+    {
+      "side": "L",
+      "opening": 0.5,
+      "pixels_outside_aperture": 0,
+      "opaque_eye_pixels": 4428
+    },
+    {
+      "side": "L",
+      "opening": 0.75,
+      "pixels_outside_aperture": 0,
+      "opaque_eye_pixels": 6575
+    }
+  ],
+  "partial_mouth": "one vector lip contour per checked opening",
+  "eye_bezier_template_pixels": {
+    "R": {
+      "open_top": [
+        355,
+        526,
+        379,
+        455,
+        443,
+        452,
+        480,
+        506
+      ],
+      "closed_top": [
+        355,
+        526,
+        392,
+        539,
+        448,
+        529,
+        480,
+        506
+      ],
+      "lower_interior": [
+        355,
+        526,
+        386,
+        581,
+        453,
+        581,
+        480,
+        506
+      ]
+    },
+    "L": {
+      "open_top": [
+        573,
+        491,
+        595,
+        426,
+        658,
+        424,
+        704,
+        472
+      ],
+      "closed_top": [
+        573,
+        491,
+        610,
+        506,
+        670,
+        501,
+        704,
+        472
+      ],
+      "lower_interior": [
+        573,
+        491,
+        600,
+        553,
+        662,
+        566,
+        704,
+        472
+      ]
+    }
+  },
+  "eye_bezier_point_order": [
+    "start",
+    "control_1",
+    "control_2",
+    "end"
+  ],
+  "cubism_keys_applied": false,
+  "runtime_export_verified": false
+}
