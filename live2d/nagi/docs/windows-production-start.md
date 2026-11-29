@@ -341,3 +341,7 @@ Cubism Viewerで0–0.92秒、2.52–5.43秒、7.27–8.63秒、8.92–10.40秒�
 ## 新規正面モデルの波音リツ口パク v4
 
 隣り合う母音6箇所の口幅と開きの補間を調整した。Cubism Viewerで音声を割り当て、口形の変化と終端の閉口を目視確認した。[Viewer用モデルと再生手順](../development/nagi-new-front-ritsu-lipsync-v4/)
+
+## 新規正面モデルの音声付き通し再生 v1
+
+口パク v4 を Cubism Core で30fps描画し、アクセント試聴版3の音声を合わせて約13秒の動画にした。発話中の口形と終端の閉口を映像で確認した。[音声付き通し再生動画](../development/nagi-new-front-ritsu-preview-v1/nagi-ritsu-v4-preview.mp4)
