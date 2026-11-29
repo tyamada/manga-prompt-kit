@@ -97,7 +97,7 @@ f97ae6bfee4a7815710140d89c7739b35f60eda4278ca225f2e9208aec0e9a56  development/fr
 819fe8b80cfc92447419bfe444a848f2bb595cd2ea2f04ef11656ae3c44bf5e2  development/voice-audition/nagi-no7-query.json
 92515bd1fde7752834526105f36c3d5f888b7559d1673b344b10395a4a97e9b4  development/voice-audition/script.txt
 f712cda14db6390fcf2e359879c9381aaf4a6f092fb5a7a7043e3a4db3b09899  development/voice-audition/vowel-motion-check.json
-eb68bdb7ce0422081fbdd86afbc29b11088a7a451ea3946a668630501058129b  docs/windows-production-start.md
+1ce28e416a619de97648b0489b506a12d58f7c0b00773d3d727587f9d2a6f9cb  docs/windows-production-start.md
 462ef47835091cd06520dac05df2ba45c3ea2c27114468f5e5db937565b84fcf  development/voice-audition/narration-v2.txt
 eafb19860268ac8573e2f8c715022228112386b78d71bbfbd37d28ef6786659c  development/front-separation/nagi-narration-v2/nagi-gaze-lipsync-v2.cmo3
 c40610b46f9b0829c9fbe66bd1e9320def56c8a2e72f7574fd5ff453c8680a38  development/front-separation/nagi-narration-v2/nagi-gaze-plates.psd
@@ -342,3 +342,12 @@ bc1b0d62e170ce2988e2b9d07e63cf6ccb125f8ff3d5d7837cf21c31f4031655  development/na
 a764925d02e90f3d046c83af0c6f48c575fb6b9daf455c90f80c4bb7be3295cc  development/nagi-new-front-eye-brow-v1/runtime/nagi-new-front-eye-brow-v1.moc3
 111ae2a29c5036cbe27ad888dbb23bf6bfcf35445500755c6c0e0e249e794845  development/nagi-new-front-eye-brow-v1/runtime/nagi-new-front-eye-brow-v1.model3.json
 b9a489dadb2b5f6044c8976808e842cbc191ddc374d0e1ddbb0a05329b9a3257  development/nagi-new-front-eye-brow-v1/runtime/nagi-new-front-eye-brow-v1.motion3.json
+b80a6c20c84e6316a983b9c2b5a3fb5801de2bc936e583db42c8456f35a08d2d  development/nagi-new-front-eye-brow-v2/nagi-eye-brow-layers-v2.psd
+18f1ec4bc4d67379fc4312bf23c187d1b325a01c5573251e303d60579beab6b4  development/nagi-new-front-eye-brow-v2/nagi-new-front-eye-brow-v2.cmo3
+f814d2ce552476c17d962c5971093ca29b23f91dacfaf32d60b4afbb6488d7e5  development/nagi-new-front-eye-brow-v2/README.md
+bc1b0d62e170ce2988e2b9d07e63cf6ccb125f8ff3d5d7837cf21c31f4031655  development/nagi-new-front-eye-brow-v2/runtime/nagi-new-front-eye-brow-v2-independence.motion3.json
+5d5eb2a3c68fb80c49969986658b6220617e2426cdbe969e7d590a1332b08b09  development/nagi-new-front-eye-brow-v2/runtime/nagi-new-front-eye-brow-v2.2048/texture_00.png
+3ac4d844307ef74aca6797f490be619c2a718d2c36fecedd8615f25a5bc47f4f  development/nagi-new-front-eye-brow-v2/runtime/nagi-new-front-eye-brow-v2.cdi3.json
+a764925d02e90f3d046c83af0c6f48c575fb6b9daf455c90f80c4bb7be3295cc  development/nagi-new-front-eye-brow-v2/runtime/nagi-new-front-eye-brow-v2.moc3
+bad36020340bf33b020b6e2d1ac69d488dc94932066acf6c9ba3e98ac18e9900  development/nagi-new-front-eye-brow-v2/runtime/nagi-new-front-eye-brow-v2.model3.json
+b9a489dadb2b5f6044c8976808e842cbc191ddc374d0e1ddbb0a05329b9a3257  development/nagi-new-front-eye-brow-v2/runtime/nagi-new-front-eye-brow-v2.motion3.json
