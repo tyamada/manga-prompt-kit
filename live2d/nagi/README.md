@@ -2,6 +2,10 @@
 
 『ためし部』瀬尾凪の冬の室内制服モデルです。正面全身の原画、分割PSD、編集用CMO3、Cubism Viewerで再生できる口リグ試作を収録しています。
 
+## 顔角度 XYZ v3 の音声付き通し再生
+
+[波音リツの音声付き動画](development/nagi-head-angle-v3-audio-preview/nagi-head-angle-v3-ritsu-preview.mp4)に、左右端で傾けたときの襟元の拡大を並べています。[確認箇所と時刻](development/nagi-head-angle-v3-audio-preview/)
+
 ## 新規正面モデルの顔角度 XYZ v3
 
 左右端に傾きを重ねたときに見えていた襟の付け根の色差を整え、Viewerで表情と口パクを合わせて確認しました。[編集用CMO3・Viewer用モデル・再生手順](development/nagi-new-front-head-angle-v3/)

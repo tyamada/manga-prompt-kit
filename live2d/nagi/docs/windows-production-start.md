@@ -373,3 +373,7 @@ Cubism Viewerで0–0.92秒、2.52–5.43秒、7.27–8.63秒、8.92–10.40秒�
 ## 新規正面モデルの顔角度 XYZ v3
 
 左右端に傾きを重ねたときの襟の付け根の淡い色差を調整した。露出する布地を襟の陰影になじませ、首について動いていた襟色と縁線を取り除いた。Cubism Viewerで HeadAngleCheck と Narration を再生し、左右端・傾きとまばたき・視線・眉・口パクの組み合わせを目視確認した。MOC3とモーションは v2 と同じ内容を使用した。[編集用・Viewer用モデル](../development/nagi-new-front-head-angle-v3/)
+
+## 顔角度 XYZ v3 の音声付き通し再生
+
+HeadAngleCheck を60fpsで動画にし、波音リツのアクセント試聴版3を合わせた。左右端で傾けた姿勢の襟元を、まばたき・視線・眉・口パクと同じ時間軸で見られるよう、拡大を右側に並べた。[動画と確認時刻](../development/nagi-head-angle-v3-audio-preview/)
