@@ -1,0 +1,43 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "kurumi-v04-front.moc3",
+    "Textures": [
+      "kurumi-v04-front.2048/texture_00.png"
+    ],
+    "DisplayInfo": "kurumi-v04-front.cdi3.json",
+    "Motions": {
+      "FrontControls": [
+        {
+          "File": "motions/front-controls.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "FrontSpeech": [
+        {
+          "File": "motions/front-speech.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}
