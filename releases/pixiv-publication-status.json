@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "evidence": "user_report",
   "direct_pixiv_page_verified": false,
   "note": "投稿完了報告と提供URLによる確認。サイト制限を迂回しない。予約日時を公開完了の根拠にしない。",
@@ -726,6 +726,36 @@
       "x_status_recorded_on": "2026-11-28",
       "x_note": "投稿担当チャットでは先行Safari操作制限の解除を確認できず未実施。",
       "github_image_release": "not_created"
+    },
+    {
+      "work_id": "tameshibu-ep02-09",
+      "series": "ためし部",
+      "episode": 2,
+      "strip": 9,
+      "title": "第2話「机、ひろがる。」第9回「近づけば」",
+      "filename": "ep02_09_strip.jpg",
+      "source_filename": "第09回_近づけば.jpg",
+      "version": "最新共通ルール・背景整理版2026-11-21",
+      "adopted_on": "2026-11-21",
+      "production_document": "examples/published/ep02-09/README.md",
+      "pixiv_url": "https://www.pixiv.net/artworks/152633369",
+      "sha256": "ef8f191efc4a16dc6c0fcb235492be158eaa7a15424b677df1c3369a99636ddd",
+      "bytes": 672582,
+      "width": 800,
+      "height": 2400,
+      "evidence": "user_report",
+      "direct_page_verified": false,
+      "reported_on": "2026-11-29",
+      "recorded_on": "2026-11-29",
+      "source_chat": "pixivマンガ投稿",
+      "scheduled_for": "2026-11-29T18:00:00+09:00",
+      "actual_publication_time": null,
+      "x_announcement": "completed",
+      "x_url": "https://x.com/komairo_hiyori/status/2126978589069586583",
+      "x_evidence": "source_chat_report_with_url_and_image",
+      "x_verified_at": "2026-11-29T18:56:56.166000+09:00",
+      "x_announced_at": null,
+      "github_image_release": "not_created"
     }
   ],
   "reconciliation": {
@@ -749,10 +779,10 @@
     }
   ],
   "latest_reconciliation": {
-    "date": "2026-11-28",
-    "current_adopted_works": 34,
-    "confirmed_x_announcements": 25,
-    "excluded": "第2話第9〜13回・第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
+    "date": "2026-11-29",
+    "current_adopted_works": 35,
+    "confirmed_x_announcements": 26,
+    "excluded": "第2話第10〜13回・第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
     "source_chat": "pixivマンガ投稿",
     "direct_pixiv_page_verified": false,
     "pending_x_announcements": 1,
