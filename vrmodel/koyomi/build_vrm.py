@@ -745,7 +745,12 @@ def render_view(model, size, yaw, angles, expression=None, *, palette=rgb, viewp
             x * sine + z * cosine)
 
     for _, material, points, faces, weights, morphs in model.parts:
-        if expression in morphs:
+        if isinstance(expression, dict):
+            for name, amount in expression.items():
+                if name in morphs and amount:
+                    points = [add(point, mul(delta, amount))
+                              for point, delta in zip(points, morphs[name])]
+        elif expression in morphs:
             points = [add(point, delta) for point, delta in zip(points, morphs[expression])]
         points = pose_vertices(model, points, weights, angles)
         normals = vertex_normals(points, faces)

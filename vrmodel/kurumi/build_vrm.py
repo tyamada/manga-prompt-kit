@@ -12,7 +12,7 @@ base = module_from_spec(SPEC)
 sys.dont_write_bytecode = True
 SPEC.loader.exec_module(base)
 
-VERSION = "v01-alpha01"
+VERSION = "v01-alpha02"
 SCALE = 1.57 / 1.490
 SOURCE = "https://github.com/tyamada/manga-prompt-kit/tree/main/"
 PALETTE = {
@@ -21,10 +21,11 @@ PALETTE = {
     "shirt": "#faf7ff", "shirt shade": "#c6c5df", "shirt fold": "#dedbeb",
     "ribbon": "#f4c32f", "ribbon shade": "#d29c1e", "ribbon highlight": "#f9dd70",
     "skirt": "#34394f", "fold": "#24293d", "sock": "#333950", "shoe": "#603d30",
-    "watch face": "#fff4d3", "watch hands": "#614936",
+    "watch face": "#fff4d3", "watch hands": "#614936", "teeth": "#fff3e8",
 }
 CUSTOM = {"idea", "determined", "noticed"}
 PONY = ("ponyRoot", "ponyUpper", "ponyMiddle", "ponyLower", "ponyEnd", "ponyTip")
+VOWELS = ("aa", "ih", "ou", "ee", "oh")
 
 
 def color(name):
@@ -78,15 +79,16 @@ def add_blouse(model):
 def add_sleeve(model, side, sign):
     upper, forearm, hand = (side + joint for joint in ("UpperArm", "LowerArm", "Hand"))
     sleeve = [
-        (.085, .027, .033), (.129, .037, .040), (.169, .042, .043),
+        (.073, .022, .028), (.105, .029, .035), (.139, .035, .039), (.169, .041, .042),
         (.222, .041, .038), (.281, .035, .034), (.326, .034, .032),
         (.355, .032, .031), (.373, .032, .030),
     ]
-    weights = [[("chest", 1)], [("chest", .5), (upper, .5)]] + [[(upper, 1)]] * 3
+    weights = [[("chest", 1)], [("chest", .8), (upper, .2)],
+               [("chest", .42), (upper, .58)]] + [[(upper, 1)]] * 3
     weights += [[(upper, .5), (forearm, .5)], [(forearm, 1)], [(forearm, 1)]]
     model.tube(side + " blouse sleeve", "shirt",
                [((sign * x, y, -.005), r, d)
-                for (x, r, d), y in zip(sleeve, (1.113, 1.129, *([1.137] * 6)))],
+                for (x, r, d), y in zip(sleeve, (1.108, 1.114, 1.123, *([1.137] * 6)))],
                weights, 24)
     model.tube(side + " rolled cuff", "shirt fold", [
         ((sign * x, 1.137, -.004), r, d) for x, r, d in
@@ -262,11 +264,14 @@ def interpolate_skin(weights):
 
 def add_expressions(model):
     base.make_face(model)
-    model.parts = [part for part in model.parts if part[0] not in ("Nose", "Nose bridge")]
+    replaced = {"Nose", "Nose bridge", "Mouth opening"}
+    model.parts = [part for part in model.parts if part[0] not in replaced]
     model.ellipsoid("Nose tip", "skin", (0, 1.292, .078), (.0074, .0085, .0067), "head")
     for name, _, points, _, _, morphs in model.parts:
         side = 1 if name.endswith(" L") else -1
         if "blink" in morphs:
+            for key, rise in (("blink", -.0050), ("happy", .0060)):
+                morphs[key] = eyelid_delta(points, side, rise, name.startswith("Lashes "))
             morphs["blinkLeft" if side > 0 else "blinkRight"] = morphs["blink"]
         if name.startswith("Brow "):
             for key, lift, slope in (
@@ -278,20 +283,73 @@ def add_expressions(model):
                 morphs[key] = [(0, offset, base.face_z(x, y + offset) - base.face_z(x, y))
                                for x, y, _ in points
                                for offset in (lift + slope * (abs(x) - .040),)]
-        if name == "Mouth opening":
-            for expression, width, opening, tilt in (
-                ("idea", 1.06, .0021, .14), ("noticed", .74, .007, -.035),
-                ("determined", 1.22, .0037, .055),
-            ):
-                morphs[expression] = []
-                for i, (x, y, _) in enumerate(points):
-                    nx = width * x
-                    ny = y + tilt * x + (1 if i % 2 == 0 else -1) * opening * (1 - (x / .019) ** 2)
-                    morphs[expression].append((nx - x, ny - y,
-                                               base.face_z(nx, ny) - base.face_z(x, y)))
         if "lookUp" in morphs:
             morphs["idea"] = morphs["lookUp"]
             morphs["noticed"] = morphs["lookLeft"]
+    add_mouth(model)
+
+
+def eyelid_delta(points, side, rise, lashes):
+    """Close all layers of one eye onto the same curve and bury the iris at full closure."""
+    deltas = []
+    for x, y, z in points:
+        t = max(-1, min(1, (x - .040 * side) / .025))
+        curve = 1.328 + rise * (1 - t * t) - .004 * t * t - .002 * t * side
+        depth = z - base.face_z(x, y)
+        if lashes:
+            neutral = 1.328 + .0178 * math.sqrt(1 - t * t) - .004 * t * t - .002 * t * side
+            changed = curve + (y - neutral)
+            target_depth = depth
+        else:
+            changed = curve + (y - 1.328) * .025
+            target_depth = -.00045
+        deltas.append((0, changed - y, base.face_z(x, changed) + target_depth - z))
+    return deltas
+
+
+# Width, height above and below the mouth line, and corner lift and asymmetry.
+MOUTH = {
+    "rest": (.0180, .0007, .0007, .0023, 0),
+    "happy": (.0215, .0029, .0034, .0073, 0),
+    "surprised": (.0118, .0072, .0094, -.0014, 0),
+    "idea": (.0187, .0014, .0020, .0044, .0022),
+    "determined": (.0205, .0018, .0028, .0042, .0008),
+    "noticed": (.0146, .0037, .0043, .0001, -.0007),
+    "aa": (.0173, .0065, .0108, .0010, 0),
+    "ih": (.0214, .0020, .0037, .0029, 0),
+    "ou": (.0098, .0034, .0064, -.0002, 0),
+    "ee": (.0202, .0033, .0058, .0027, 0),
+    "oh": (.0126, .0055, .0085, -.0005, 0),
+}
+
+
+def mouth_points(shape, *, teeth):
+    width, upper, lower, lift, tilt = shape
+    points = []
+    for i in range(-12, 13):
+        t = (i / 12) * (.68 if teeth else 1)
+        x = width * t
+        center = 1.264 + lift * t * t + tilt * t
+        arch = max(.008, (1 - t * t) ** .72)
+        top = center + upper * arch
+        bottom = center - lower * arch
+        depth = .003
+        if teeth:
+            top -= .12 * (top - bottom)
+            bottom = top - (.18 + .06 * (1 - (i / 12) ** 2)) * (upper + lower) * arch
+            depth = .002 if shape == MOUTH["rest"] else .004
+        points.extend((x, y, base.face_z(x, y) + depth) for y in (top, bottom))
+    return points
+
+
+def add_mouth(model):
+    for name, material, teeth in (("Mouth opening", "mouth", False),
+                                   ("Upper teeth", "teeth", True)):
+        neutral = mouth_points(MOUTH["rest"], teeth=teeth)
+        morphs = {key: [base.sub(pose, rest) for pose, rest in
+                        zip(mouth_points(shape, teeth=teeth), neutral)]
+                  for key, shape in MOUTH.items() if key != "rest"}
+        base.strip(model, name, material, neutral[::2], neutral[1::2], "head", morphs)
 
 
 def make_model():
@@ -335,6 +393,9 @@ def configure_vrm(document, indices):
             annotation["type"] = "thirdPersonOnly"
     expressions = vrm["expressions"]
     expressions["custom"] = {name: expressions["preset"].pop(name) for name in sorted(CUSTOM)}
+    # Keep visemes active with expressions, with reduced amplitude on the round mouths.
+    expressions["preset"]["surprised"]["overrideMouth"] = "blend"
+    expressions["custom"]["noticed"]["overrideMouth"] = "blend"
     for name in ("idea", "noticed"):
         expressions["custom"][name]["overrideLookAt"] = "block"
     vrm["lookAt"]["offsetFromHeadBone"] = base.mul(vrm["lookAt"]["offsetFromHeadBone"], SCALE)
@@ -401,6 +462,20 @@ def expression_preview(path, model):
     base.write_png(path, columns, 2 * height + gap, pixels)
 
 
+def articulation_preview(path, model):
+    width, height = 210, 166
+    rows = [({"happy": .72, key: 1} for key in VOWELS),
+            ({"blinkLeft": weight, "lookUp": .35} for weight in (0, .25, .5, .75, 1))]
+    stride = width * 3
+    combined = bytearray()
+    for row in rows:
+        panels = [base.render_view(model, (width, height), 0, {}, keys, palette=color,
+                                   viewport=(660, 1028)) for keys in row]
+        for y in range(height):
+            combined.extend(b"".join(panel[y * stride:(y + 1) * stride] for panel in panels))
+    base.write_png(path, width * len(VOWELS), height * len(rows), combined)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=ROOT)
@@ -414,6 +489,7 @@ def main():
     if args.preview:
         preview(args.output_dir / f"{name}-preview.png", model)
         expression_preview(args.output_dir / f"{name}-expressions.png", model)
+        articulation_preview(args.output_dir / f"{name}-articulation.png", model)
     print(f"{len(model.bones)} bones, {len(model.parts)} meshes, "
           f"{sum(len(part[3]) for part in model.parts)} triangles")
 
