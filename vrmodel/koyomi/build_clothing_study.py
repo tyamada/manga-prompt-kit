@@ -154,7 +154,7 @@ def make_atlas(groups):
     return (images, layout), base_pixels
 
 
-def preview(path, model, pixels):
+def preview_textures(model, pixels):
     # Sample the same atlas texels used by the exported meshes.
     textures = {}
     for name, _, _, _, _, _ in model.parts:
@@ -170,7 +170,11 @@ def preview(path, model, pixels):
             return pixels[offset:offset + 3]
 
         textures[name] = sample
+    return textures
 
+
+def preview(path, model, pixels):
+    textures = preview_textures(model, pixels)
     size = (320, 335)
     pose = {"rightUpperArm": 61, "leftUpperArm": -61}
     def palette(material):
@@ -194,16 +198,14 @@ def preview(path, model, pixels):
     base.write_png(path, sum(strides) // 3, size[1], data)
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--output-dir", type=Path, default=head.ROOT)
-    parser.add_argument("--preview", action="store_true")
-    args = parser.parse_args()
-    args.output_dir.mkdir(parents=True, exist_ok=True)
-
+def make_clothing():
     model, chains = pc.make_study()
     pc.refine_parts(model)
     fit_pockets(model)
+    return model, chains
+
+
+def save_model(path, model, chains, *, version, generator):
     groups = pc.group_parts(model)
     layout, base_pixels = make_atlas(groups)
     packed = base.Model()
@@ -211,11 +213,23 @@ def main():
     for name, parts in groups.items():
         pc.merge_group(packed, name, parts)
     writer = base.VrmWriter()
-    stem = f"koyomi-vr-{VERSION}"
-    writer.save(args.output_dir / f"{stem}.vrm", packed, color=lambda _: (255, 255, 255),
+    writer.save(path, packed, color=lambda _: (255, 255, 255),
                 configure=lambda doc, ids: pc.configure(
-                    doc, ids, chains, writer, layout, version=VERSION,
-                    generator="build_clothing_study.py", filter_mode=9729))
+                    doc, ids, chains, writer, layout, version=version,
+                    generator=generator, filter_mode=9729))
+    return base_pixels
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--output-dir", type=Path, default=head.ROOT)
+    parser.add_argument("--preview", action="store_true")
+    args = parser.parse_args()
+    args.output_dir.mkdir(parents=True, exist_ok=True)
+    model, chains = make_clothing()
+    stem = f"koyomi-vr-{VERSION}"
+    base_pixels = save_model(args.output_dir / f"{stem}.vrm", model, chains,
+                             version=VERSION, generator="build_clothing_study.py")
     if args.preview:
         preview(args.output_dir / f"{stem}-clothing-preview.png", model, base_pixels)
 
