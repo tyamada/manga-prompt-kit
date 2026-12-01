@@ -583,7 +583,7 @@ class VrmWriter:
         self.accessors.append(result)
         return len(self.accessors) - 1
 
-    def save(self, path, model):
+    def save(self, path, model, *, configure=None):
         nodes = []
         indices = {name: i for i, name in enumerate(model.bones)}
         inverse = []
@@ -675,6 +675,8 @@ class VrmWriter:
             "buffers": [{"byteLength": len(self.binary)}],
             "extensionsUsed": ["VRMC_vrm"], "extensions": {"VRMC_vrm": vrm},
         }
+        if configure:
+            configure(gltf, indices)
         document = json.dumps(gltf, ensure_ascii=False, separators=(",", ":")).encode("utf-8")
         document += b" " * (-len(document) % 4)
         blob = (
@@ -721,7 +723,7 @@ def pose_vertices(model, points, weights, angles):
     return result
 
 
-def render_view(model, size, yaw, angles, expression=None):
+def render_view(model, size, yaw, angles, expression=None, *, viewport=None):
     width, height = size
     pixels = bytearray()
     for y in range(height):
@@ -733,13 +735,13 @@ def render_view(model, size, yaw, angles, expression=None):
             row.extend(int(v - 12 * shade + 5 * center - 19 * floor) for v in (249, 240, 237))
         pixels.extend(row)
     depth = [-math.inf] * (width * height)
-    scale = height * .573
+    scale, baseline = viewport or (height * .573, height * .926)
     sine, cosine = math.sin(yaw), math.cos(yaw)
     light = unit((-.39, .62, .73))
 
     def project(point):
         x, y, z = point
-        return width * .50 + scale * (x * cosine - z * sine), height * .926 - scale * y, (
+        return width * .50 + scale * (x * cosine - z * sine), baseline - scale * y, (
             x * sine + z * cosine)
 
     for _, material, points, faces, weights, morphs in model.parts:
