@@ -98,9 +98,9 @@ def export_color(name):
     return preview_color(name) if name == "nose glint" else base.rgb(name)
 
 
-def configure(document, indices, chains, head_meshes):
+def configure(document, indices, chains, head_meshes, *, version=VERSION):
     previous.configure_vrm(document, indices, chains)
-    document["extensions"]["VRMC_vrm"]["meta"]["version"] = VERSION
+    document["extensions"]["VRMC_vrm"]["meta"]["version"] = version
     document["extensionsUsed"].append("VRMC_materials_mtoon")
     material_map = {}
     for mesh in document["meshes"]:
@@ -155,6 +155,13 @@ def make_model():
     return model, previous.add_secondary_rig(model)
 
 
+def head_mesh_names(model):
+    return {name for name, _, _, _, weights, _ in model.parts if all(
+        all(joint == "head" or joint.startswith(("SideBob", "BackBob")) for joint, _ in group)
+        for group in weights
+    )}
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output-dir", type=Path, default=ROOT)
@@ -163,10 +170,7 @@ def main():
     args.output_dir.mkdir(parents=True, exist_ok=True)
     model, chains = make_model()
     sculpt_head(model)
-    head_meshes = {name for name, _, _, _, weights, _ in model.parts if all(
-        all(joint == "head" or joint.startswith(("SideBob", "BackBob")) for joint, _ in group)
-        for group in weights
-    )}
+    head_meshes = head_mesh_names(model)
     stem = f"koyomi-vr-{VERSION}"
     base.VrmWriter().save(args.output_dir / (stem + ".vrm"), model, color=export_color,
                           configure=lambda doc, ids: configure(doc, ids, chains, head_meshes))
