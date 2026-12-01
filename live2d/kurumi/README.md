@@ -2,6 +2,7 @@
 
 『ためし部』三輪くるみのLive2Dモデルを制作中です。
 
+- [v05の正面全身開発版とViewer用モデル](development/v05/README.md)
 - [v04の正面リグ開発版とViewer用モデル](development/v04/README.md)
 - [v03のまぶたと発話口の正面確認版](development/v03/README.md)
 - [v02の正面まばたき・口の開閉と30秒の試験動画](development/v02/README.md)
