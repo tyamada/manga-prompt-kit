@@ -1,0 +1,311 @@
+{
+  "base_commit": "e8e4dca",
+  "cubism_core_model_consistency": "pass",
+  "separate_checks_per_parameter": 9,
+  "parameters": {
+    "ParamAngleX": {
+      "default": 0.0,
+      "checked_range": [
+        -4,
+        13
+      ],
+      "motion_range": [
+        -3.49602,
+        12.0
+      ],
+      "affected": [
+        "Bang_C",
+        "Bang_L",
+        "Bang_R",
+        "Ear_L",
+        "Ear_R",
+        "EyeOpen_L",
+        "EyeOpen_R",
+        "Face",
+        "FrontHair",
+        "MouthOpen",
+        "Ponytail",
+        "Scrunchie",
+        "SideHair_L",
+        "SideHair_R"
+      ]
+    },
+    "ParamAngleY": {
+      "default": 0.0,
+      "checked_range": [
+        -10,
+        7
+      ],
+      "motion_range": [
+        -8.5,
+        6.99982
+      ],
+      "affected": [
+        "Bang_C",
+        "Bang_L",
+        "Bang_R",
+        "Ear_L",
+        "Ear_R",
+        "EyeOpen_L",
+        "EyeOpen_R",
+        "Face",
+        "FrontHair",
+        "MouthOpen",
+        "Ponytail",
+        "Scrunchie",
+        "SideHair_L",
+        "SideHair_R"
+      ]
+    },
+    "ParamAngleZ": {
+      "default": 0.0,
+      "checked_range": [
+        -5,
+        8
+      ],
+      "motion_range": [
+        -4.6,
+        7.0
+      ],
+      "affected": [
+        "Bang_C",
+        "Bang_L",
+        "Bang_R",
+        "Ear_L",
+        "Ear_R",
+        "EyeOpen_L",
+        "EyeOpen_R",
+        "Face",
+        "FrontHair",
+        "MouthOpen",
+        "Ponytail",
+        "Scrunchie",
+        "SideHair_L",
+        "SideHair_R"
+      ]
+    },
+    "ParamEyeBallX": {
+      "default": 0.0,
+      "checked_range": [
+        -0.21,
+        0.61
+      ],
+      "motion_range": [
+        -0.17986,
+        0.56
+      ],
+      "affected": [
+        "EyeOpen_L",
+        "EyeOpen_R"
+      ]
+    },
+    "ParamEyeBallY": {
+      "default": 0.0,
+      "checked_range": [
+        -0.2,
+        0.22
+      ],
+      "motion_range": [
+        -0.2,
+        0.2
+      ],
+      "affected": [
+        "EyeOpen_L",
+        "EyeOpen_R"
+      ]
+    },
+    "ParamBrowLY": {
+      "default": 0.0,
+      "checked_range": [
+        -1,
+        1
+      ],
+      "motion_range": [
+        -0.32,
+        0.81985
+      ],
+      "affected": [
+        "Face"
+      ]
+    },
+    "ParamBrowRY": {
+      "default": 0.0,
+      "checked_range": [
+        -1,
+        1
+      ],
+      "motion_range": [
+        -0.25,
+        0.73993
+      ],
+      "affected": [
+        "Face"
+      ]
+    },
+    "ParamEyeLOpen": {
+      "default": 1.0,
+      "checked_range": [
+        0,
+        1
+      ],
+      "motion_range": [
+        0.00097,
+        1.0
+      ],
+      "affected": [
+        "EyeOpen_L"
+      ]
+    },
+    "ParamEyeROpen": {
+      "default": 1.0,
+      "checked_range": [
+        0,
+        1
+      ],
+      "motion_range": [
+        0.00097,
+        1.0
+      ],
+      "affected": [
+        "EyeOpen_R"
+      ]
+    },
+    "ParamEyeLSmile": {
+      "default": 0.0,
+      "checked_range": [
+        0,
+        1
+      ],
+      "motion_range": [
+        0.0,
+        0.84
+      ],
+      "affected": [
+        "EyeOpen_L"
+      ]
+    },
+    "ParamEyeRSmile": {
+      "default": 0.0,
+      "checked_range": [
+        0,
+        1
+      ],
+      "motion_range": [
+        0.0,
+        0.88
+      ],
+      "affected": [
+        "EyeOpen_R"
+      ]
+    },
+    "ParamMouthOpenY": {
+      "default": 0.0,
+      "checked_range": [
+        0,
+        1
+      ],
+      "motion_range": [
+        0.0,
+        1.0
+      ],
+      "affected": [
+        "MouthOpen"
+      ]
+    },
+    "ParamMouthForm": {
+      "default": 0.0,
+      "checked_range": [
+        -1,
+        1
+      ],
+      "motion_range": [
+        -0.31999,
+        0.83
+      ],
+      "affected": [
+        "MouthOpen"
+      ]
+    },
+    "ParamHairSideL": {
+      "default": 0.0,
+      "checked_range": [
+        -1,
+        1
+      ],
+      "motion_range": [
+        -0.43,
+        0.43
+      ],
+      "affected": [
+        "SideHair_L"
+      ]
+    },
+    "ParamHairSideR": {
+      "default": 0.0,
+      "checked_range": [
+        -1,
+        1
+      ],
+      "motion_range": [
+        -0.43,
+        0.43
+      ],
+      "affected": [
+        "SideHair_R"
+      ]
+    },
+    "ParamHairFront": {
+      "default": 0.0,
+      "checked_range": [
+        -1,
+        1
+      ],
+      "motion_range": [
+        -0.32,
+        0.32
+      ],
+      "affected": [
+        "Bang_C",
+        "Bang_L",
+        "Bang_R"
+      ]
+    },
+    "ParamHairBack": {
+      "default": 0.0,
+      "checked_range": [
+        -1,
+        1
+      ],
+      "motion_range": [
+        -0.57,
+        0.57
+      ],
+      "affected": [
+        "Ponytail"
+      ]
+    }
+  },
+  "turn_blink_grid_x": 13,
+  "shoulder_and_body_geometry_fixed": true,
+  "synthesized_audio": "VOICEVOX:四国めたん ノーマル",
+  "video": {
+    "method": "offline Cubism Core render; audio and motion on the same timeline",
+    "duration_seconds": 20,
+    "fps": 30,
+    "audio_offset_samples_at_24khz": 0,
+    "silent_frames_with_closed_mouth": 175,
+    "sha256": "e68d00b83a143816af90a8435dbbbadc960872c6e2047d0e8f6bc1e7198488c6"
+  },
+  "viewer": {
+    "version": "5.3.05",
+    "model_load": "pass",
+    "introduction_playback": "observed",
+    "audio_reference": "present in local test copy",
+    "audio_capture_latency": "not measured"
+  },
+  "hair_back_lag_seconds": 0.23,
+  "known_visual_details": [
+    "faint eyelid line at fully closed",
+    "slight inherited line at collar or shoulder visible when enlarged"
+  ]
+}

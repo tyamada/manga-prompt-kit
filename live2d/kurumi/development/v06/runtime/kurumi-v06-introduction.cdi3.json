@@ -1,0 +1,302 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamHairSideL",
+			"GroupId": "",
+			"Name": "左横髪"
+		},
+		{
+			"Id": "ParamHairSideR",
+			"GroupId": "",
+			"Name": "右横髪"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の回転 Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "髪揺れ　横"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "髪揺れ　後"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [],
+	"ArtMeshes": [
+		{
+			"Id": "Bang_L",
+			"Name": "Bang_L"
+		},
+		{
+			"Id": "Bang_C",
+			"Name": "Bang_C"
+		},
+		{
+			"Id": "Bang_R",
+			"Name": "Bang_R"
+		},
+		{
+			"Id": "SideHair_L",
+			"Name": "SideHair_L"
+		},
+		{
+			"Id": "SideHair_R",
+			"Name": "SideHair_R"
+		},
+		{
+			"Id": "FrontHair",
+			"Name": "FrontHair"
+		},
+		{
+			"Id": "Scrunchie",
+			"Name": "Scrunchie"
+		},
+		{
+			"Id": "MouthOpen",
+			"Name": "MouthOpen"
+		},
+		{
+			"Id": "MouthClosed",
+			"Name": "MouthClosed"
+		},
+		{
+			"Id": "EyeClosed_L",
+			"Name": "EyeClosed_L"
+		},
+		{
+			"Id": "EyeOpen_L",
+			"Name": "EyeOpen_L"
+		},
+		{
+			"Id": "EyeClosed_R",
+			"Name": "EyeClosed_R"
+		},
+		{
+			"Id": "EyeOpen_R",
+			"Name": "EyeOpen_R"
+		},
+		{
+			"Id": "Face",
+			"Name": "Face"
+		},
+		{
+			"Id": "Ear_L",
+			"Name": "Ear_L"
+		},
+		{
+			"Id": "Ear_R",
+			"Name": "Ear_R"
+		},
+		{
+			"Id": "Ribbon",
+			"Name": "Ribbon"
+		},
+		{
+			"Id": "Collar",
+			"Name": "Collar"
+		},
+		{
+			"Id": "Blouse",
+			"Name": "Blouse"
+		},
+		{
+			"Id": "Neck",
+			"Name": "Neck"
+		},
+		{
+			"Id": "Ponytail",
+			"Name": "Ponytail"
+		},
+		{
+			"Id": "BodyUnderlay",
+			"Name": "BodyUnderlay"
+		},
+		{
+			"Id": "Leg_L",
+			"Name": "Leg_L"
+		},
+		{
+			"Id": "Leg_R",
+			"Name": "Leg_R"
+		},
+		{
+			"Id": "BlouseBody",
+			"Name": "BlouseBody"
+		},
+		{
+			"Id": "Sleeve_L",
+			"Name": "Sleeve_L"
+		},
+		{
+			"Id": "Sleeve_R",
+			"Name": "Sleeve_R"
+		},
+		{
+			"Id": "Arm_L",
+			"Name": "Arm_L"
+		},
+		{
+			"Id": "Arm_R",
+			"Name": "Arm_R"
+		},
+		{
+			"Id": "Hand_L",
+			"Name": "Hand_L"
+		},
+		{
+			"Id": "Hand_R",
+			"Name": "Hand_R"
+		},
+		{
+			"Id": "Watch_L",
+			"Name": "Watch_L"
+		},
+		{
+			"Id": "Skirt",
+			"Name": "Skirt"
+		},
+		{
+			"Id": "Sock_L",
+			"Name": "Sock_L"
+		},
+		{
+			"Id": "Sock_R",
+			"Name": "Sock_R"
+		},
+		{
+			"Id": "Shoe_L",
+			"Name": "Shoe_L"
+		},
+		{
+			"Id": "Shoe_R",
+			"Name": "Shoe_R"
+		}
+	]
+}
