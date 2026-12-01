@@ -98,6 +98,10 @@
 
 胸上の正面・左右斜めを並べた[瀬尾凪の設定画](development/nagi-setting-art-v1/)を掲載しました。
 
+## 顔角度XYZ v13
+
+v12のまばたきで毛先が肌色に覆われる問題を修正し、白目と虹彩を左右それぞれの開口に合わせました。[ショート用モデル・正面と両斜めの比較画像](development/nagi-angle-xyz-v13/)
+
 ## 顔角度XYZ v12
 
 右端のこめかみのつなぎ目を調整しました。[波音リツの音声付き通し再生動画](development/nagi-angle-xyz-v12/nagi-v12-preview.mp4)も収録しました。[編集用モデル・Viewer用モデル・再生手順](development/nagi-angle-xyz-v12/)
