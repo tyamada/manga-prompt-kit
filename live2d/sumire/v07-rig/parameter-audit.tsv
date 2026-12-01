@@ -1,0 +1,17 @@
+id	default	model_min	model_max	tested_values	changed_drawables
+ParamAngleX	0.0	-30.0	30.0	[-4.0, 13.0]	ArtMesh,ArtMesh0,ArtMesh1,ArtMesh10,ArtMesh2,ArtMesh3,ArtMesh4,ArtMesh5,ArtMesh6,ArtMesh7,Eye_L_ApertureMask,Eye_L_Iris,Eye_L_ScleraAndLashes,Eye_R_ApertureMask,Eye_R_Iris,Eye_R_ScleraAndLashes
+ParamAngleY	0.0	-30.0	30.0	[-10.0, 7.0]	ArtMesh,ArtMesh0,ArtMesh1,ArtMesh10,ArtMesh2,ArtMesh3,ArtMesh4,ArtMesh5,ArtMesh6,ArtMesh7,Eye_L_ApertureMask,Eye_L_Iris,Eye_L_ScleraAndLashes,Eye_R_ApertureMask,Eye_R_Iris,Eye_R_ScleraAndLashes
+ParamAngleZ	0.0	-30.0	30.0	[-5.0, 8.0]	ArtMesh,ArtMesh0,ArtMesh1,ArtMesh10,ArtMesh2,ArtMesh3,ArtMesh4,ArtMesh5,ArtMesh6,ArtMesh7,Eye_L_ApertureMask,Eye_L_Iris,Eye_L_ScleraAndLashes,Eye_R_ApertureMask,Eye_R_Iris,Eye_R_ScleraAndLashes
+ParamEyeBallX	0.0	-1.0	1.0	[-0.21, 0.61]	Eye_L_Iris,Eye_R_Iris
+ParamEyeBallY	0.0	-1.0	1.0	[-0.2, 0.22]	Eye_L_Iris,Eye_R_Iris
+ParamEyeLOpen	1.0	0.0	1.0	[0.0, 0.5, 1.0]	ArtMesh6,Eye_L_ApertureMask,Eye_L_ScleraAndLashes
+ParamEyeROpen	1.0	0.0	1.0	[0.0, 0.5, 1.0]	ArtMesh7,Eye_R_ApertureMask,Eye_R_ScleraAndLashes
+ParamEyeLSmile	0.0	0.0	1.0	[0.0, 0.5, 1.0]	Eye_L_ApertureMask,Eye_L_ScleraAndLashes
+ParamEyeRSmile	0.0	0.0	1.0	[0.0, 0.5, 1.0]	Eye_R_ApertureMask,Eye_R_ScleraAndLashes
+ParamMouthOpenY	0.0	0.0	1.0	[0.0, 0.5, 1.0]	ArtMesh4
+ParamBreath	0.0	0.0	1.0	[0.0, 0.5, 1.0]	Torso_collar_neck_visible
+ParamBrowLY	0.0	-1.0	1.0	[-1.0, 1.0]	ArtMesh10
+ParamBrowRY	0.0	-1.0	1.0	[-1.0, 1.0]	ArtMesh10
+ParamHairSideL	0.0	-1.0	1.0	[-1.0, 1.0]	ArtMesh10
+ParamHairSideR	0.0	-1.0	1.0	[-1.0, 1.0]	ArtMesh10
+ParamMouthForm	0.0	-1.0	1.0	[-1.0, 1.0]	ArtMesh4
