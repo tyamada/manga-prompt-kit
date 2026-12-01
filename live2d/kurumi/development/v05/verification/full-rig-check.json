@@ -31,5 +31,11 @@
     "runtime/kurumi-v05-full.model3.json": "ea0768a8b85d30326a234424fe2bd3dc7c162e9c70ecf56c690036a3fc650522",
     "runtime/motions/front-controls.motion3.json": "f123a4b36301c06944393898ec90117ef408314bda6a3bf54f2c23d43635a0d0",
     "runtime/motions/front-speech.motion3.json": "dbcc08e60c56ab080fcc8ed4b3818f9bc74b4879d1934201f9a7eae65a30002f"
+  },
+  "viewer": {
+    "version": "5.3.05",
+    "model_load": true,
+    "full_body_display": true,
+    "front_controls_playback": true
   }
 }
