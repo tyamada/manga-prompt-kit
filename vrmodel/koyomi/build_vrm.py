@@ -723,7 +723,8 @@ def pose_vertices(model, points, weights, angles):
     return result
 
 
-def render_view(model, size, yaw, angles, expression=None, *, palette=rgb, viewport=None):
+def render_view(model, size, yaw, angles, expression=None, *, palette=rgb, viewport=None,
+                surface_texture=None):
     width, height = size
     pixels = bytearray()
     for y in range(height):
@@ -744,7 +745,7 @@ def render_view(model, size, yaw, angles, expression=None, *, palette=rgb, viewp
         return width * .50 + scale * (x * cosine - z * sine), baseline - scale * y, (
             x * sine + z * cosine)
 
-    for _, material, points, faces, weights, morphs in model.parts:
+    for name, material, points, faces, weights, morphs in model.parts:
         if isinstance(expression, dict):
             for name, amount in expression.items():
                 if name in morphs and amount:
@@ -758,6 +759,7 @@ def render_view(model, size, yaw, angles, expression=None, *, palette=rgb, viewp
             (x * cosine - z * sine, y, x * sine + z * cosine), light)) for x, y, z in normals]
         screen = [project(point) for point in points]
         color = palette(material)
+        texture = surface_texture.get(name) if surface_texture else None
         for a, b, c in faces:
             ax, ay, az = screen[a]
             bx, by, bz = screen[b]
@@ -780,7 +782,8 @@ def render_view(model, size, yaw, angles, expression=None, *, palette=rgb, viewp
                         continue
                     depth[index] = z
                     shade = wa * shades[a] + wb * shades[b] + wc * shades[c]
-                    pixels[3 * index:3 * index + 3] = bytes(int(channel * shade) for channel in color)
+                    sampled = texture(a, b, c, wa, wb, wc) if texture else color
+                    pixels[3 * index:3 * index + 3] = bytes(int(channel * shade) for channel in sampled)
     return pixels
 
 

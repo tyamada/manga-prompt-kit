@@ -112,30 +112,40 @@ def add_image(document, writer, name, png):
     document["textures"].append({"sampler": 0, "source": index})
 
 
-def configure(document, indices, chains, writer, colors_by_group):
-    previous.configure_vrm(document, indices, chains)
-    document["asset"]["generator"] = "build_pc_study.py"
-    document["extensions"]["VRMC_vrm"]["meta"]["version"] = VERSION
-    for annotation in document["extensions"]["VRMC_vrm"]["firstPerson"]["meshAnnotations"]:
-        if document["nodes"][annotation["node"]]["name"] == "Head":
-            annotation["type"] = "thirdPersonOnly"
-
+def palette_layout(colors_by_group):
     swatches = list(dict.fromkeys(atlas_colors(group, color)
                                  for group, colors in colors_by_group.items() for color in colors))
     if len(swatches) > ATLAS_GRID ** 2:
         raise ValueError("The palette does not fit the texture atlas")
     uv = {swatch: ((i % ATLAS_GRID + .5) / ATLAS_GRID, (i // ATLAS_GRID + .5) / ATLAS_GRID)
           for i, swatch in enumerate(swatches)}
+    images = [(name, atlas_image([swatch[i] for swatch in swatches]))
+              for i, name in enumerate(("Base palette", "Shade palette"))]
+    coords = {group: [uv[atlas_colors(group, color)] for color in colors]
+              for group, colors in colors_by_group.items()}
+    return images, coords
+
+
+def configure(document, indices, chains, writer, layout, *, version=VERSION,
+              generator="build_pc_study.py", filter_mode=9728):
+    previous.configure_vrm(document, indices, chains)
+    document["asset"]["generator"] = generator
+    document["extensions"]["VRMC_vrm"]["meta"]["version"] = version
+    for annotation in document["extensions"]["VRMC_vrm"]["firstPerson"]["meshAnnotations"]:
+        if document["nodes"][annotation["node"]]["name"] == "Head":
+            annotation["type"] = "thirdPersonOnly"
+
+    images, coords = layout
     document["images"], document["textures"] = [], []
-    document["samplers"] = [{"magFilter": 9728, "minFilter": 9728, "wrapS": 33071, "wrapT": 33071}]
-    for i, name in enumerate(("Base palette", "Shade palette")):
-        add_image(document, writer, name, atlas_image([swatch[i] for swatch in swatches]))
+    document["samplers"] = [{"magFilter": filter_mode, "minFilter": filter_mode,
+                             "wrapS": 33071, "wrapT": 33071}]
+    for name, image in images:
+        add_image(document, writer, name, image)
 
     for mesh in document["meshes"]:
         group = mesh["name"]
         primitive = mesh["primitives"][0]
-        coords = [uv[atlas_colors(group, color)] for color in colors_by_group[group]]
-        primitive["attributes"]["TEXCOORD_0"] = writer.accessor(coords, "f", "VEC2", target=34962)
+        primitive["attributes"]["TEXCOORD_0"] = writer.accessor(coords[group], "f", "VEC2", target=34962)
         mat = document["materials"][primitive["material"]]
         mat["pbrMetallicRoughness"]["baseColorTexture"] = {"index": 0}
         if group == "Head":
@@ -152,6 +162,14 @@ def make_study():
     head.sculpt_head(model)
     skirt.adjust_skirt(model)
     return model, chains
+
+
+def group_parts(model):
+    groups = defaultdict(list)
+    head_parts = head.head_mesh_names(model)
+    for part in model.parts:
+        groups["Head" if part[0] in head_parts else "Body"].append(part)
+    return groups
 
 
 def preview(path, before, after):
@@ -182,16 +200,14 @@ def main():
     stem = f"koyomi-vr-{VERSION}"
     if args.preview:
         preview(args.output_dir / f"{stem}-face-comparison.png", before, model)
-    groups = defaultdict(list)
-    head_parts = head.head_mesh_names(model)
-    for part in model.parts:
-        groups["Head" if part[0] in head_parts else "Body"].append(part)
     packed = base.Model()
     packed.bones = model.bones
-    colors_by_group = {name: merge_group(packed, name, parts) for name, parts in groups.items()}
+    colors_by_group = {name: merge_group(packed, name, parts)
+                       for name, parts in group_parts(model).items()}
     writer = base.VrmWriter()
     writer.save(args.output_dir / f"{stem}.vrm", packed, color=lambda _: (255, 255, 255),
-                configure=lambda doc, ids: configure(doc, ids, chains, writer, colors_by_group))
+                configure=lambda doc, ids: configure(doc, ids, chains, writer,
+                                                     palette_layout(colors_by_group)))
 
 
 if __name__ == "__main__":
