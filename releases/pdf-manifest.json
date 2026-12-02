@@ -7,7 +7,7 @@
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
   "pdf_count": 85,
-  "unique_bytes": 1907408281,
+  "unique_bytes": 1874872793,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -1822,17 +1822,17 @@
       "language_key": "ne",
       "locale": "ne-NP",
       "title": "प्रयोग क्लब / भाग 5 / झरीबीच एकछिन",
-      "filename": "tameshibu_episode5_ne.pdf",
+      "filename": "tameshibu_episode5_2_ne.pdf",
       "pages": 8,
-      "bytes": 33438072,
-      "sha256": "0e846f571c4e2ea7bb52495ce90cfc29d0c53af9dd29bbdb5b9cf467673203ab",
+      "bytes": 17170328,
+      "sha256": "57dc6f53d67729bb6381c97bed75b15afead924789efa2b1df2e340f593d23ea",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
       "legacy": [],
-      "edition": "2026-12-02 初版",
-      "published_on": "2026-12-02",
-      "release_tag": "download",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261202-ep5-translations-v1/tameshibu_episode5_ne.pdf"
+      "edition": "2026-12-03 第2版（画像圧縮改訂）",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep5-vi-ne-v2",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep5-vi-ne-v2/tameshibu_episode5_2_ne.pdf"
     },
     {
       "sample_id": "ep5_pt",
@@ -1894,17 +1894,17 @@
       "language_key": "vi",
       "locale": "vi-VN",
       "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 5 / Một thoáng nghỉ giữa mưa",
-      "filename": "tameshibu_episode5_vi.pdf",
+      "filename": "tameshibu_episode5_2_vi.pdf",
       "pages": 8,
-      "bytes": 32769621,
-      "sha256": "6c64b02fe71e9c83960136d6286b81219a5bf933479decd3ad0129ea766b593b",
+      "bytes": 16501877,
+      "sha256": "57d0a3c3b7084f4c9f9fcf649195fba56f4e1a9cfd81eca5c536238bbca2032a",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
       "legacy": [],
-      "edition": "2026-12-02 初版",
-      "published_on": "2026-12-02",
-      "release_tag": "download",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261202-ep5-translations-v1/tameshibu_episode5_vi.pdf"
+      "edition": "2026-12-03 第2版（画像圧縮改訂）",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep5-vi-ne-v2",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep5-vi-ne-v2/tameshibu_episode5_2_vi.pdf"
     },
     {
       "sample_id": "ep5_zh_cn",
@@ -1963,9 +1963,9 @@
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。",
   "updated_on": "2026-12-03",
-  "latest_release_tag": "manga-pdf-20261203-cover-alignment-v1",
+  "latest_release_tag": "manga-pdf-20261203-ep5-vi-ne-v2",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -1982,7 +1982,7 @@
       "pdf_count": 2
     },
     {
-      "tag": "download",
+      "tag": "manga-pdf-20261203-ep5-vi-ne-v2",
       "pdf_count": 2
     }
   ],
