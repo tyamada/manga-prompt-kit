@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "evidence": "user_report",
   "direct_pixiv_page_verified": false,
   "note": "投稿完了報告と提供URLによる確認。サイト制限を迂回しない。予約日時を公開完了の根拠にしない。",
@@ -816,6 +816,36 @@
       "x_verified_at": "2026-12-01T19:04:32.156910+09:00",
       "x_announced_at": null,
       "github_image_release": "not_created"
+    },
+    {
+      "work_id": "tameshibu-ep02-12",
+      "series": "ためし部",
+      "episode": 2,
+      "strip": 12,
+      "title": "第2話「机、ひろがる。」第12回「ここに集まる」",
+      "filename": "ep02_12_strip.jpg",
+      "source_filename": "第12回_ここに集まる.jpg",
+      "version": "最新共通ルール・背景整理版2026-11-21",
+      "adopted_on": "2026-11-21",
+      "production_document": "examples/published/ep02-12/README.md",
+      "pixiv_url": "https://www.pixiv.net/artworks/152751066",
+      "sha256": "4dede37547fe286f2a6edb0c3163de22442fe891ea576a18ee8d7314628c5eec",
+      "bytes": 730940,
+      "width": 800,
+      "height": 2400,
+      "evidence": "user_report",
+      "direct_page_verified": false,
+      "reported_on": "2026-12-02",
+      "recorded_on": "2026-12-02",
+      "source_chat": "pixivマンガ投稿",
+      "scheduled_for": "2026-12-02T18:00:00+09:00",
+      "actual_publication_time": null,
+      "x_announcement": "completed",
+      "x_url": "https://x.com/komairo_hiyori/status/2128080438296207371",
+      "x_evidence": "source_chat_report_with_url_and_image",
+      "x_verified_at": "2026-12-02T19:55:10.878675+09:00",
+      "x_announced_at": null,
+      "github_image_release": "not_created"
     }
   ],
   "reconciliation": {
@@ -839,10 +869,10 @@
     }
   ],
   "latest_reconciliation": {
-    "date": "2026-12-01",
-    "current_adopted_works": 37,
-    "confirmed_x_announcements": 28,
-    "excluded": "第2話第12〜13回・第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
+    "date": "2026-12-02",
+    "current_adopted_works": 38,
+    "confirmed_x_announcements": 29,
+    "excluded": "第2話第13回・第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
     "source_chat": "pixivマンガ投稿",
     "direct_pixiv_page_verified": false,
     "pending_x_announcements": 1,
