@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 102,
-  "unique_bytes": 2139895615,
+  "pdf_count": 119,
+  "unique_bytes": 2338271121,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -924,19 +924,33 @@
       ]
     },
     {
-      "sample_id": "ep3_en",
       "episode": 3,
       "language_key": "en",
       "locale": "en-US",
       "title": "The Try-It Club - Episode 3: Out and About",
-      "filename": "tameshibu_episode3_2_en.pdf",
+      "filename": "tameshibu_episode3_3_en.pdf",
       "pages": 8,
-      "bytes": 23350041,
-      "sha256": "b158c185ee06258401a811d7203d4a17f504c695eec6c029fe488b4297feb8a5",
+      "bytes": 23371002,
+      "sha256": "3f93debee2cf74ecacdf2bf8ea61379f252d0c90f20fb782b24f39740690d7c9",
+      "sample_id": "ep3_en",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_en.pdf",
       "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode3_3_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_3_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode3_3_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_3_en.pdf"
+        },
+        {
+          "repository": "tyamada/manga-prompt-kit",
+          "filename": "tameshibu_episode3_2_en.pdf",
+          "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_en.pdf"
+        },
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
           "filename": "tameshibu_episode3_2_en.pdf",
@@ -947,7 +961,11 @@
           "filename": "tameshibu_episode3_2_en.pdf",
           "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_en.pdf"
         }
-      ]
+      ],
+      "edition": "2026-12-03 第3版（紙面文字修正）",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_3_en.pdf"
     },
     {
       "sample_id": "ep3_es",
@@ -1320,19 +1338,33 @@
       "published_on": "2026-12-03"
     },
     {
-      "sample_id": "ep3_ja",
       "episode": 3,
       "language_key": "ja",
       "locale": "ja-JP",
       "title": "ためし部 第3話 出張、ためし部！",
-      "filename": "tameshibu_episode3_3_ja.pdf",
+      "filename": "tameshibu_episode3_4_ja.pdf",
       "pages": 8,
-      "bytes": 19631272,
-      "sha256": "027e6a4b321f5e757704cc1b37e3216cb44b0b7ccbfcc8ba554d4d5576505659",
+      "bytes": 19692776,
+      "sha256": "aa4b51d7847293d4bcd616804b65d415c3e7e8949e2b7cb3196b8155671ef779",
+      "sample_id": "ep3_ja",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode3_3_ja.pdf",
       "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode3_4_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_4_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode3_4_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_4_ja.pdf"
+        },
+        {
+          "repository": "tyamada/manga-prompt-kit",
+          "filename": "tameshibu_episode3_3_ja.pdf",
+          "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode3_3_ja.pdf"
+        },
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
           "filename": "tameshibu_episode3_ja.pdf",
@@ -1344,9 +1376,10 @@
           "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_ja.pdf"
         }
       ],
-      "edition": "2026-12-03 第3版（表紙の白縁修正）",
-      "release_tag": "manga-pdf-20261203-cover-outline-v1",
-      "published_on": "2026-12-03"
+      "edition": "2026-12-03 第4版（紙面文字修正）",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_4_ja.pdf"
     },
     {
       "sample_id": "ep4_ja",
@@ -1655,22 +1688,38 @@
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode4_3_zh_hk.pdf"
     },
     {
-      "sample_id": "ep5_ja",
       "episode": 5,
       "language_key": "ja",
       "locale": "ja-JP",
       "title": "ためし部 第5話 一滴ぶんの休憩",
-      "filename": "tameshibu_episode5_3_ja.pdf",
+      "filename": "tameshibu_episode5_4_ja.pdf",
       "pages": 8,
-      "bytes": 16897194,
-      "sha256": "79ea792cffefe5ee0353d143443cf93bb478ecab99e432ea9fe0e62d8eec8056",
+      "bytes": 17001222,
+      "sha256": "22ebfaced049b74769cf0b5f673680fdc9c7ed3590e32117da7ca14a128efaa6",
+      "sample_id": "ep5_ja",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "legacy": [],
-      "edition": "2026-12-03 第3版（表紙の白縁修正）",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode5_4_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode5_4_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode5_4_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode5_4_ja.pdf"
+        },
+        {
+          "repository": "tyamada/manga-prompt-kit",
+          "filename": "tameshibu_episode5_3_ja.pdf",
+          "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode5_3_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-03 第4版（紙面文字修正）",
       "published_on": "2026-12-03",
-      "release_tag": "manga-pdf-20261203-cover-outline-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode5_3_ja.pdf"
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode5_4_ja.pdf"
     },
     {
       "sample_id": "ep5_de",
@@ -1691,22 +1740,38 @@
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode5_2_de.pdf"
     },
     {
-      "sample_id": "ep5_en",
       "episode": 5,
       "language_key": "en",
       "locale": "en-US",
       "title": "THE TRY-IT CLUB / Episode 5 / A Raindrop’s Pause",
-      "filename": "tameshibu_episode5_2_en.pdf",
+      "filename": "tameshibu_episode5_3_en.pdf",
       "pages": 8,
-      "bytes": 16602497,
-      "sha256": "653e73d601acc67599c7dd8700a005aeac1eb413a4e67cc5a39e71d1340c54f9",
+      "bytes": 16714257,
+      "sha256": "0873407f6327956f8589706ac271f0b1b38878257e2bc12226fd8537a455e4c9",
+      "sample_id": "ep5_en",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "legacy": [],
-      "edition": "2026-12-03 第2版（表紙書体統一）",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode5_3_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode5_3_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode5_3_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode5_3_en.pdf"
+        },
+        {
+          "repository": "tyamada/manga-prompt-kit",
+          "filename": "tameshibu_episode5_2_en.pdf",
+          "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode5_2_en.pdf"
+        }
+      ],
+      "edition": "2026-12-03 第3版（紙面文字修正）",
       "published_on": "2026-12-03",
-      "release_tag": "manga-pdf-20261203-cover-alignment-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode5_2_en.pdf"
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode5_3_en.pdf"
     },
     {
       "sample_id": "ep5_es",
@@ -1990,18 +2055,33 @@
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_de.pdf"
     },
     {
-      "sample_id": "ep6_en",
       "episode": 6,
       "language_key": "en",
       "locale": "en-US",
       "title": "THE TRY-IT CLUB / Episode 6 / Arrows After the Rain",
-      "filename": "tameshibu_episode6_en.pdf",
+      "filename": "tameshibu_episode6_2_en.pdf",
       "pages": 8,
-      "bytes": 15517134,
-      "sha256": "f47ebab113ab27b5c8950134e07695e278c11f311a9bc21b850a005b7d7260b4",
+      "bytes": 15583247,
+      "sha256": "db608badd8d4112cac35cd279c34d9a67ef3be7ad8de504588601be7e81d90bc",
+      "sample_id": "ep6_en",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
       "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode6_2_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode6_2_en.pdf"
+        },
+        {
+          "repository": "tyamada/manga-prompt-kit",
+          "filename": "tameshibu_episode6_en.pdf",
+          "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_en.pdf"
+        },
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
           "filename": "tameshibu_episode6_en.pdf",
@@ -2013,10 +2093,10 @@
           "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_en.pdf"
         }
       ],
-      "edition": "2026-12-03 初版",
+      "edition": "2026-12-03 第2版（紙面文字修正）",
       "published_on": "2026-12-03",
-      "release_tag": "manga-pdf-20261203-ep6-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_en.pdf"
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode6_2_en.pdf"
     },
     {
       "sample_id": "ep6_es",
@@ -2164,18 +2244,33 @@
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_it.pdf"
     },
     {
-      "sample_id": "ep6_ja",
       "episode": 6,
       "language_key": "ja",
       "locale": "ja-JP",
-      "title": "ためし部 第6話 雨あがりの矢印",
-      "filename": "tameshibu_episode6_ja.pdf",
+      "title": "ためし部 第６話　雨あがりの矢印",
+      "filename": "tameshibu_episode6_2_ja.pdf",
       "pages": 8,
-      "bytes": 15543754,
-      "sha256": "c4862e1678b81e9530d1577484b6bcbaa6cd5e10ef20640ffbc1ffa80ec35d4e",
+      "bytes": 15604865,
+      "sha256": "6d7f68349c72468489755911a9b8a2e329a9055ca3e2156e0a497529d7c8d9a2",
+      "sample_id": "ep6_ja",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
       "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_2_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode6_2_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_2_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode6_2_ja.pdf"
+        },
+        {
+          "repository": "tyamada/manga-prompt-kit",
+          "filename": "tameshibu_episode6_ja.pdf",
+          "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_ja.pdf"
+        },
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
           "filename": "tameshibu_episode6_ja.pdf",
@@ -2187,10 +2282,10 @@
           "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_ja.pdf"
         }
       ],
-      "edition": "2026-12-03 初版",
+      "edition": "2026-12-03 第2版（紙面文字修正）",
       "published_on": "2026-12-03",
-      "release_tag": "manga-pdf-20261203-ep6-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_ja.pdf"
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode6_2_ja.pdf"
     },
     {
       "sample_id": "ep6_ko",
@@ -2482,27 +2577,524 @@
       "published_on": "2026-12-03",
       "release_tag": "manga-pdf-20261203-ep6-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_zh_tw.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "de",
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 7 / Zwei Seiten eines Wunsches",
+      "filename": "tameshibu_episode7_de.pdf",
+      "pages": 8,
+      "bytes": 11190961,
+      "sha256": "b3044ccda432cc20bd1d2e6567cfc5a8f041bdfe83c84df5f1280e4c6c193b4c",
+      "sample_id": "ep7_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_de.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_de.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "en",
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 7 / Both Sides of a Wish",
+      "filename": "tameshibu_episode7_en.pdf",
+      "pages": 8,
+      "bytes": 11219783,
+      "sha256": "89daadc57f9dc089cc5f4aa63fbf97a9b8b3472b9d9d0ce2eee5085d6675c461",
+      "sample_id": "ep7_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_en.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_en.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "es",
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 7 / Las dos caras de un deseo",
+      "filename": "tameshibu_episode7_es.pdf",
+      "pages": 8,
+      "bytes": 11196333,
+      "sha256": "ec7da1f25a27050bd9e44096aca74ca6e062e40d9f34173a3fef54baea170189",
+      "sample_id": "ep7_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_es.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_es.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "es_419",
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 7 / Las dos caras de un deseo",
+      "filename": "tameshibu_episode7_es_419.pdf",
+      "pages": 8,
+      "bytes": 11196054,
+      "sha256": "9b4fdf998d0bb2e763a631d59d2b3bf1eff758bb7731f185a2ba06063e6ab26a",
+      "sample_id": "ep7_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_es_419.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "fr",
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 7 / Les deux faces d’un vœu",
+      "filename": "tameshibu_episode7_fr.pdf",
+      "pages": 8,
+      "bytes": 11192728,
+      "sha256": "f9d22b385c5e23617cbff68a01190e6160f8d70da571a1aae98849dd1be1bf74",
+      "sample_id": "ep7_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_fr.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "id",
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 7 / Dua Sisi Sebuah Harapan",
+      "filename": "tameshibu_episode7_id.pdf",
+      "pages": 8,
+      "bytes": 11245150,
+      "sha256": "53a45050ea451a20b695d29e85fbf3ee03609066609b8b5de407a9e6a93c914f",
+      "sample_id": "ep7_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_id.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_id.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "it",
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 7 / Le due facce di un desiderio",
+      "filename": "tameshibu_episode7_it.pdf",
+      "pages": 8,
+      "bytes": 11195579,
+      "sha256": "ec94fa0a4602482c565a1ea94c313ffd61a26b8e9aec9054f0dc2002e92f2e59",
+      "sample_id": "ep7_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_it.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_it.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "ja",
+      "locale": "ja-JP",
+      "title": "ためし部 第７話　願いごとの表と裏",
+      "filename": "tameshibu_episode7_ja.pdf",
+      "pages": 8,
+      "bytes": 11242525,
+      "sha256": "924cdfde060ebe75d8e476db71352f06c55f1a63391919e57af61d2915dbc880",
+      "sample_id": "ep7_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_ja.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "ko",
+      "locale": "ko-KR",
+      "title": "해봄부 / 제7화 / 소원의 앞과 뒤",
+      "filename": "tameshibu_episode7_ko.pdf",
+      "pages": 8,
+      "bytes": 11153773,
+      "sha256": "bb2eb6f6c6ea92a5acb2a249d4b3acf3d18a1a2cb2e75bf6013d0a8eed162c01",
+      "sample_id": "ep7_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_ko.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "ne",
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग ७ / एउटा इच्छाका दुई पाटा",
+      "filename": "tameshibu_episode7_ne.pdf",
+      "pages": 8,
+      "bytes": 15241711,
+      "sha256": "5724a98f8e2cfa302ea5e9e14ace8bdb2ecdf0604439d5809b5422fda1dbb069",
+      "sample_id": "ep7_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_ne.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "pt",
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 7 / Os dois lados de um desejo",
+      "filename": "tameshibu_episode7_pt.pdf",
+      "pages": 8,
+      "bytes": 11193906,
+      "sha256": "749a7dc457c21a4583957d8ef083032af77b407b7214a8366b19aa91158208b9",
+      "sample_id": "ep7_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_pt.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "pt_pt",
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 7 / Os dois lados de um desejo",
+      "filename": "tameshibu_episode7_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 11194174,
+      "sha256": "12ae7b96c8bfd716ef31221576dbc5c6ade5bd96d9ac932c60396dd96e8b687e",
+      "sample_id": "ep7_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_pt_pt.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "fil",
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 7 / Ang Dalawang Panig ng Hiling",
+      "filename": "tameshibu_episode7_tl.pdf",
+      "pages": 8,
+      "bytes": 11222603,
+      "sha256": "4bbf7909ba59f78b5e83509327807390eaa1aab4e8aee0b0ec0b923596f4c0ec",
+      "sample_id": "ep7_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_tl.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "vi",
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 7 / Hai mặt của điều ước",
+      "filename": "tameshibu_episode7_vi.pdf",
+      "pages": 8,
+      "bytes": 14548653,
+      "sha256": "7b51f916b44e4dadacc92bd4256dab9fdf84c8403e664dc43b29f01214d5a640",
+      "sample_id": "ep7_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_vi.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "zh_cn",
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第7话 / 心愿的正面和背面",
+      "filename": "tameshibu_episode7_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 11168466,
+      "sha256": "279d54151362680bad55576a23b9f702b6e3654fa918390b33b56b696e5a5d3e",
+      "sample_id": "ep7_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_cn.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "zh_hk",
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第7話 / 心願的正面與背面",
+      "filename": "tameshibu_episode7_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 11274179,
+      "sha256": "7b83313442d1fd15acb7a2ff5cbf08fb15864d5e03bed74b66734cd42643d3d9",
+      "sample_id": "ep7_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_hk.pdf"
+    },
+    {
+      "episode": 7,
+      "language_key": "zh_tw",
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第7話 / 心願的正面與背面",
+      "filename": "tameshibu_episode7_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 11273451,
+      "sha256": "8f553dd3c84f362407bd945f53dd27fc18d263bf7a67e662dcb71c4e8239e7c8",
+      "sample_id": "ep7_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode7_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode7_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep7-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
   "updated_on": "2026-12-03",
-  "latest_release_tag": "manga-pdf-20261203-ep6-zh-cn-v3",
+  "latest_release_tag": "manga-pdf-20261203-ep7-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
     {
       "tag": "manga-pdf-20261103-v1",
-      "pdf_count": 47
+      "pdf_count": 46
     },
     {
       "tag": "manga-pdf-20261203-cover-outline-v1",
-      "pdf_count": 4
+      "pdf_count": 2
+    },
+    {
+      "tag": "manga-pdf-20261203-ep7-v1",
+      "pdf_count": 23
     },
     {
       "tag": "manga-pdf-20261203-cover-alignment-v1",
-      "pdf_count": 30
+      "pdf_count": 29
     },
     {
       "tag": "manga-pdf-20261202-ep4-v2",
@@ -2514,7 +3106,7 @@
     },
     {
       "tag": "manga-pdf-20261203-ep6-v1",
-      "pdf_count": 16
+      "pdf_count": 14
     },
     {
       "tag": "manga-pdf-20261203-ep6-zh-cn-v3",
