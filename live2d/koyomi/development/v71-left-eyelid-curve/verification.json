@@ -1,0 +1,20 @@
+{
+  "combinations": 1080,
+  "left_closed_line_mesh_vertices": [
+    30,
+    135
+  ],
+  "opacities_unchanged": true,
+  "all_other_mesh_vertices_unchanged": true,
+  "secondary_left_closed_line_opacity": 0,
+  "identical_motion3_samples": true,
+  "runtime_sha256": {
+    "breathing.motion3.json": "0e582b182d58993a5a3670982340985827a0465b774dc953b212a25a873e09a1",
+    "koyomi-v71.2048/texture_00.png": "2b3e6c9b89ca49937519b37e64e84c47bb7fc6662dae251abd88fc5c1367a1d3",
+    "koyomi-v71.cdi3.json": "d2baf3c2ddcf2f230d070598b0724bfc5361ea752f2e5db034745ffe5e96a317",
+    "koyomi-v71.moc3": "32573ae9f071eda6a0d670ba317e0e3f687c89f6259c374b93e305d5e9d5ea8a",
+    "koyomi-v71.model3.json": "7c964517b98958534488f79585a915a3a08c13003e1e61905e49b97e758df64f",
+    "koyomi-v71.physics3.json": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0",
+    "smile-blink-check.motion3.json": "575be03e163cb2c1f5417cfba5bffa8cf5f0a9f9819f8bd99a3d66aa63bbb2ff"
+  }
+}
