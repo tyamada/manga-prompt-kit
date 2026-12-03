@@ -8,4 +8,8 @@ Cubism Coreで角度XとZの左右端、まばたき、視線、口パク、呼�
 
 比較は左がv26、右がv27です。既存の紹介ショート用モーション `ShortExpressions` を、v26の試写と同じ画角・音声で約13秒再生しました。拡大画像は上から0、0.60、2.10、9.45、9.65、10.35秒です。
 
+## 紹介ショート用モーションの通し試写
+
+[波音リツの音声付き通し試写](nagi-v27-short-expressions-preview.mp4)は、v27の `ShortExpressions` をCubism Coreで60fpsの固定画角に描画した約13秒の動画です。比較動画のv27側と同じ固定画角・音声です。約0.6秒と2.1秒の左右端と、約9.65〜10.35秒の強い傾きで、顎と首、髪と肩のつながりを確認できます。
+
 音声クレジットは **VOICEVOX:波音リツ** です。[音声合成クエリ](narration-v2-accent-preview-3-query.json) · [VOICEVOX](https://voicevox.hiroshiba.jp/product/namine_ritsu/) · [波音リツの利用規約](https://www.canon-voice.com/terms/) · [モデル素材と動画の利用条件](../../LICENSE.md)
