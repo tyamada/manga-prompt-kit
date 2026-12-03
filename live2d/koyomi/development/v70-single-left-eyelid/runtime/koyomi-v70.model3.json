@@ -1,0 +1,44 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "koyomi-v70.moc3",
+    "Textures": [
+      "koyomi-v70.2048/texture_00.png"
+    ],
+    "Physics": "koyomi-v70.physics3.json",
+    "DisplayInfo": "koyomi-v70.cdi3.json",
+    "Motions": {
+      "Breathing": [
+        {
+          "File": "breathing.motion3.json",
+          "FadeInTime": 0.4,
+          "FadeOutTime": 0.4
+        }
+      ],
+      "SmileBlinkCheck": [
+        {
+          "File": "smile-blink-check.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}
