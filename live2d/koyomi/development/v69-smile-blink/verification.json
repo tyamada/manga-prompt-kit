@@ -1,0 +1,20 @@
+{
+  "combinations": 540,
+  "maximum_vertex_delta_px_with_left_smile_zero": 0.000244140625,
+  "right_eye_mouth_head_body_vertices_and_opacities_unchanged": true,
+  "fully_closed_left_sclera_iris_pupil_hidden": true,
+  "left_smile_line_hidden_at_opening_0_22_and_above": true,
+  "profile_geometry_samples_unchanged": [
+    0,
+    0.4,
+    1
+  ],
+  "runtime_sha256": {
+    "breathing.motion3.json": "0e582b182d58993a5a3670982340985827a0465b774dc953b212a25a873e09a1",
+    "koyomi-v69.2048/texture_00.png": "2b3e6c9b89ca49937519b37e64e84c47bb7fc6662dae251abd88fc5c1367a1d3",
+    "koyomi-v69.cdi3.json": "d2baf3c2ddcf2f230d070598b0724bfc5361ea752f2e5db034745ffe5e96a317",
+    "koyomi-v69.moc3": "660bea855ba94f97d92c559b9bc87ebe73a929d7f843c05d176365dfdd8e8cdc",
+    "koyomi-v69.model3.json": "dd8f7257db0d0469a4049c7409a5e4e545c8afd0873242280e1e3554749fb1d0",
+    "koyomi-v69.physics3.json": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
+  }
+}
