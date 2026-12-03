@@ -1,0 +1,48 @@
+{
+  "base_version": "v06",
+  "motion_sha256": "c15b5c25280d4d94142f584201131dbff7f8402df4f3044529b296b95c1a3235",
+  "parameter_ids_and_defaults_match": true,
+  "unchanged_drawables": 35,
+  "tested_motion_frames": 601,
+  "fixed_collar_mesh": "BlouseBody",
+  "fixed_neck_region_y_min": 780,
+  "per_time": {
+    "3.5": {
+      "upper_neck_max_shift_pixels": 25.115
+    },
+    "5.6": {
+      "upper_neck_max_shift_pixels": 4.635
+    },
+    "6.8": {
+      "upper_neck_max_shift_pixels": 12.855
+    },
+    "13.4": {
+      "upper_neck_max_shift_pixels": 3.357
+    }
+  },
+  "upper_neck_max_shift_pixels": 25.313,
+  "minimum_triangle_area_ratio": 0.2209,
+  "existing_controls_preserved": [
+    "blink",
+    "gaze",
+    "mouth_open",
+    "smile",
+    "brows",
+    "hair_delay"
+  ],
+  "fixed_camera_comparison_seconds": [
+    3.5,
+    6.8,
+    13.4,
+    5.6
+  ],
+  "runtime_sha256": {
+    "kurumi-v07-introduction.4096/texture_00.png": "b8a654a8737de612228c71fb30d92c3828e28b85fa3e287cc6407795e6643883",
+    "kurumi-v07-introduction.cdi3.json": "5257028eacbacb0622603883ae81604b777606ef9f8a508965340647f8efdc91",
+    "kurumi-v07-introduction.moc3": "a9d14bb1881cacc501f7134662a7486b8e17f4ddd93626d856b2d9643c064813",
+    "kurumi-v07-introduction.model3.json": "ba36221879838fe3d3cf3087586aa93e3aa570186890b1d6d3bc4754044b6c70",
+    "motions/front-controls.motion3.json": "f123a4b36301c06944393898ec90117ef408314bda6a3bf54f2c23d43635a0d0",
+    "motions/front-speech.motion3.json": "dbcc08e60c56ab080fcc8ed4b3818f9bc74b4879d1934201f9a7eae65a30002f",
+    "motions/introduction.motion3.json": "c15b5c25280d4d94142f584201131dbff7f8402df4f3044529b296b95c1a3235"
+  }
+}

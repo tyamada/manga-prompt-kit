@@ -1,0 +1,278 @@
+{
+  "Front": {
+    "R42_NearEyeTexture": {
+      "render_order": 47,
+      "opacity": 0.0,
+      "masks": [
+        "R42_NearAperture"
+      ],
+      "inverted_mask": false
+    },
+    "R42_MouthInterior": {
+      "render_order": 56,
+      "opacity": 0.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V56_Neck": {
+      "render_order": 66,
+      "opacity": 1.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V62_FrontHairClip": {
+      "render_order": 8,
+      "opacity": 0.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_FaceEarNeck": {
+      "render_order": 7,
+      "opacity": 0.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_BackHair": {
+      "render_order": 6,
+      "opacity": 0.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    }
+  },
+  "Right 45": {
+    "R42_NearEyeTexture": {
+      "render_order": 47,
+      "opacity": 0.0,
+      "masks": [
+        "R42_NearAperture"
+      ],
+      "inverted_mask": false
+    },
+    "R42_MouthInterior": {
+      "render_order": 56,
+      "opacity": 0.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V56_Neck": {
+      "render_order": 66,
+      "opacity": 1.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V62_FrontHairClip": {
+      "render_order": 8,
+      "opacity": 0.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_FaceEarNeck": {
+      "render_order": 7,
+      "opacity": 0.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_BackHair": {
+      "render_order": 6,
+      "opacity": 0.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    }
+  },
+  "Intermediate": {
+    "R42_NearEyeTexture": {
+      "render_order": 47,
+      "opacity": 1.0,
+      "masks": [
+        "R42_NearAperture"
+      ],
+      "inverted_mask": false
+    },
+    "R42_MouthInterior": {
+      "render_order": 56,
+      "opacity": 1.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V56_Neck": {
+      "render_order": 66,
+      "opacity": 1.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V62_FrontHairClip": {
+      "render_order": 8,
+      "opacity": 1.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_FaceEarNeck": {
+      "render_order": 7,
+      "opacity": 1.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_BackHair": {
+      "render_order": 6,
+      "opacity": 1.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    }
+  },
+  "Right 80": {
+    "R42_NearEyeTexture": {
+      "render_order": 47,
+      "opacity": 0.0,
+      "masks": [
+        "R42_NearAperture"
+      ],
+      "inverted_mask": false
+    },
+    "R42_MouthInterior": {
+      "render_order": 56,
+      "opacity": 0.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V56_Neck": {
+      "render_order": 66,
+      "opacity": 1.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V62_FrontHairClip": {
+      "render_order": 8,
+      "opacity": 0.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_FaceEarNeck": {
+      "render_order": 7,
+      "opacity": 0.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_BackHair": {
+      "render_order": 6,
+      "opacity": 0.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    }
+  },
+  "Intermediate blink": {
+    "R42_NearEyeTexture": {
+      "render_order": 47,
+      "opacity": 0.0,
+      "masks": [
+        "R42_NearAperture"
+      ],
+      "inverted_mask": false
+    },
+    "R42_MouthInterior": {
+      "render_order": 56,
+      "opacity": 1.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V56_Neck": {
+      "render_order": 66,
+      "opacity": 1.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V62_FrontHairClip": {
+      "render_order": 8,
+      "opacity": 1.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_FaceEarNeck": {
+      "render_order": 7,
+      "opacity": 1.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_BackHair": {
+      "render_order": 6,
+      "opacity": 1.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    }
+  },
+  "Intermediate mouth": {
+    "R42_NearEyeTexture": {
+      "render_order": 47,
+      "opacity": 1.0,
+      "masks": [
+        "R42_NearAperture"
+      ],
+      "inverted_mask": false
+    },
+    "R42_MouthInterior": {
+      "render_order": 56,
+      "opacity": 1.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V56_Neck": {
+      "render_order": 66,
+      "opacity": 1.0,
+      "masks": [],
+      "inverted_mask": false
+    },
+    "V62_FrontHairClip": {
+      "render_order": 8,
+      "opacity": 1.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_FaceEarNeck": {
+      "render_order": 7,
+      "opacity": 1.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    },
+    "V62_BackHair": {
+      "render_order": 6,
+      "opacity": 1.0,
+      "masks": [
+        "R50_CollarClip"
+      ],
+      "inverted_mask": true
+    }
+  }
+}

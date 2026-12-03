@@ -1,0 +1,55 @@
+[
+  {
+    "pose": {},
+    "changed_meshes": [
+      "V56_Torso"
+    ],
+    "max_vertical_delta_px": 8.234,
+    "max_horizontal_delta_px": 0.0
+  },
+  {
+    "pose": {
+      "ParamProfileR45": 1
+    },
+    "changed_meshes": [
+      "V56_Torso"
+    ],
+    "max_vertical_delta_px": 8.234,
+    "max_horizontal_delta_px": 0.0
+  },
+  {
+    "pose": {
+      "ParamProfileR45": 1,
+      "ParamProfileR80": 0.4
+    },
+    "changed_meshes": [
+      "V56_Torso"
+    ],
+    "max_vertical_delta_px": 8.234,
+    "max_horizontal_delta_px": 0.0
+  },
+  {
+    "pose": {
+      "ParamProfileR45": 1,
+      "ParamProfileR80": 1
+    },
+    "changed_meshes": [
+      "V56_Torso"
+    ],
+    "max_vertical_delta_px": 8.234,
+    "max_horizontal_delta_px": 0.0
+  },
+  {
+    "pose": {
+      "ParamEyeLOpen": 0,
+      "ParamEyeROpen": 0,
+      "ParamMouthOpenY": 0.8,
+      "ParamAngleZ": 6
+    },
+    "changed_meshes": [
+      "V56_Torso"
+    ],
+    "max_vertical_delta_px": 8.234,
+    "max_horizontal_delta_px": 0.0
+  }
+]

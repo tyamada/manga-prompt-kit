@@ -2,16 +2,17 @@
 
 公開先：<https://tyamada.github.io/manga-prompt-kit/samples/>。
 
-14言語の静的ページを、公開済み[PDF一覧](../releases/pdf-manifest.json)と`scripts/sample-page-locales.json`から生成します。PDF実体は固定版のGitHub Releasesに置き、`docs/`へコピーしません。JavaScriptを使わず全68冊へ到達できます。
+14言語の静的ページを、公開済み[PDF一覧](../releases/pdf-manifest.json)と`scripts/sample-page-locales.json`から生成します。PDF実体は固定版のGitHub Releasesに置き、`docs/`へコピーしません。JavaScriptを使わず、公開中の全PDFへ到達できます。
 
 ## 更新手順
 
-1. 新しいPDF Releaseを公開し、取得・容量・SHA-256を検証する。
+1. [新話公開時の確認](pdf-workflow.md#新話公開時の確認)に従って以前の話と容量を比較する。新しいPDF Releaseを公開し、取得・容量・SHA-256を検証する。
 2. `releases/pdf-manifest.json`の公開済み一覧を更新する。アプリ用のraw URL・schemaを維持する。
 3. `python3 scripts/generate_sample_pages.py`を実行する。
 4. `python3 scripts/generate_sample_pages.py --check`と`python3 scripts/validate_sample_pages.py`を実行する。
 5. HTMLと一覧の差分を確認し、ルートのSHA256SUMSを更新して公開する。
 6. 公開先の全言語ページとPDFリンクを確認する。
+7. 両Androidアプリで公開カタログの反映、一覧表示、PDFの取得と表示を確認する。
 
 GitHub Pagesはmainブランチの`/docs`をソースとし、`.nojekyll`で静的ファイルを配信します。翻訳の修正は辞書に反映し、生成済みHTMLだけを手作業で変更しません。
 

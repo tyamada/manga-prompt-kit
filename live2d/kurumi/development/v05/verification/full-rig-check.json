@@ -1,0 +1,41 @@
+{
+  "version": "v05",
+  "moc3_consistency_and_initialization": "pass",
+  "canvas": [
+    1664,
+    3520
+  ],
+  "drawables": 37,
+  "neutral_alpha_bounds": [
+    61,
+    36,
+    1497,
+    3451
+  ],
+  "psd_layers": 33,
+  "body_layers": 16,
+  "v04_eye_and_mouth_geometry_after_canvas_translation": "match within 0.001px",
+  "body_geometry_unchanged_by_face_controls": true,
+  "values_per_control": [
+    0,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "sha256": {
+    "runtime/kurumi-v05-full.4096/texture_00.png": "b8a654a8737de612228c71fb30d92c3828e28b85fa3e287cc6407795e6643883",
+    "runtime/kurumi-v05-full.cdi3.json": "b26c69b8023225f03281477f744e037730aff88fa50cd5be44961892e0f8ba22",
+    "runtime/kurumi-v05-full.moc3": "9be8043122b6ce59899d601d4ff9e950b08f259c334de3c13f40dbe9c2477aa4",
+    "runtime/kurumi-v05-full.model3.json": "ea0768a8b85d30326a234424fe2bd3dc7c162e9c70ecf56c690036a3fc650522",
+    "runtime/motions/front-controls.motion3.json": "f123a4b36301c06944393898ec90117ef408314bda6a3bf54f2c23d43635a0d0",
+    "runtime/motions/front-speech.motion3.json": "dbcc08e60c56ab080fcc8ed4b3818f9bc74b4879d1934201f9a7eae65a30002f"
+  },
+  "viewer": {
+    "version": "5.3.05",
+    "model_load": true,
+    "full_body_display": true,
+    "front_controls_playback": true
+  }
+}

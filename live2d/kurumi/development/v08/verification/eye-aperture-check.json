@@ -1,0 +1,74 @@
+{
+  "base_commit": "a39b918",
+  "motion_frames_compared": 601,
+  "unchanged_non_eye_drawable_geometry_and_opacity": 33,
+  "parameter_ids_defaults_min_max_equal": true,
+  "static_pose_tests": 540,
+  "maximum_iris_vertex_displacement_from_blink_or_smile_px": 0.0,
+  "clip_masks": {
+    "EyeIris_L": [
+      "EyeWhite_L"
+    ],
+    "EyeIris_R": [
+      "EyeWhite_R"
+    ]
+  },
+  "closed_sclera_opacity": 0,
+  "closed_aperture_area_px2": 0,
+  "full_open_to_closed_aperture_px2": {
+    "L": {
+      "0": 0.0,
+      "0.25": 1962.31,
+      "0.5": 3964.67,
+      "0.75": 6007.09,
+      "1": 8089.57
+    },
+    "R": {
+      "0": 0.0,
+      "0.25": 1626.98,
+      "0.5": 3294.9,
+      "0.75": 5003.77,
+      "1": 6753.59
+    }
+  },
+  "mixed_winding_triangles_in_pose_checks": {
+    "EyeWhite": 0,
+    "EyeLash": 0,
+    "EyeRim": 0
+  },
+  "motions_byte_identical": true,
+  "runtime_sha256": {
+    "kurumi-v08-introduction.moc3": "11cbef2b7f9b5f1d4e5067e942383d6e2bb35f6fcf1f8700a0cbd3d4c692a41e",
+    "kurumi-v08-introduction.cdi3.json": "13c2e493d3245fb4d0581ae3e76c38c81fa7891d22aa88eab8a0e8df2ff5fb9a",
+    "kurumi-v08-introduction.model3.json": "4f98838d4cdc4e5f467f7f5dc97e5f9a5b2a0a40f4efd3006b86d8862f7e756d",
+    "kurumi-v08-introduction.4096/texture_00.png": "693715c482afe9e7f66a5027807df559763cd3b2e941c469d534abf0c9c4955c",
+    "motions/front-speech.motion3.json": "dbcc08e60c56ab080fcc8ed4b3818f9bc74b4879d1934201f9a7eae65a30002f",
+    "motions/introduction.motion3.json": "c15b5c25280d4d94142f584201131dbff7f8402df4f3044529b296b95c1a3235",
+    "motions/front-controls.motion3.json": "f123a4b36301c06944393898ec90117ef408314bda6a3bf54f2c23d43635a0d0"
+  },
+  "viewer": {
+    "version": "5.3.05",
+    "motion": "motions/introduction.motion3.json",
+    "duration_seconds": 20,
+    "full_playback_observed": true,
+    "fade_overrides_enabled": false,
+    "fringe_drawn_in_front_of_lashes": true
+  },
+  "short_pose_comparison_seconds": [
+    [
+      6.9,
+      6.93,
+      6.97,
+      7.0,
+      7.07
+    ],
+    [
+      18.3,
+      18.33,
+      18.37,
+      18.43,
+      18.5
+    ]
+  ],
+  "source_sha256": "5c7e4a87e9ec49e7badec5907039b4b6f901be08e19e8211323833cbec71e6eb"
+}

@@ -1,0 +1,89 @@
+{
+  "base_commit": "70f05f1",
+  "model": "v09",
+  "frames": 601,
+  "duration_seconds": 20,
+  "period_seconds": 3.85,
+  "only_breathing_drawables": [
+    "BlouseBody",
+    "BodyUnderlay",
+    "Sleeve_L",
+    "Sleeve_R"
+  ],
+  "mesh_counts": {
+    "BlouseBody": [
+      4,
+      70
+    ],
+    "BodyUnderlay": [
+      247,
+      950
+    ],
+    "Sleeve_L": [
+      4,
+      64
+    ],
+    "Sleeve_R": [
+      4,
+      64
+    ]
+  },
+  "baseline_subdivision_max_error_px": {
+    "BodyUnderlay": 0.0002924127269352539,
+    "Sleeve_R": 2.2737367544323206e-13,
+    "BlouseBody": 2.2737367544323206e-13,
+    "Sleeve_L": 2.2737367544323206e-13
+  },
+  "fixed_collar_and_lower_vertices_max_error_px": 0.000396728515625,
+  "maximum_lift_canvas_px": {
+    "BodyUnderlay": 7.150089263916016,
+    "Sleeve_R": 7.15003967285179,
+    "BlouseBody": 7.15003967285179,
+    "Sleeve_L": 7.1500396728515625
+  },
+  "maximum_horizontal_canvas_px": {
+    "BodyUnderlay": 2.3001327514648438,
+    "Sleeve_R": 2.300008773803768,
+    "BlouseBody": 1.7166690826416016,
+    "Sleeve_L": 2.3000831604003906
+  },
+  "triangle_area_minimum_ratio": {
+    "BodyUnderlay": 0.9576663871722082,
+    "Sleeve_R": 0.9576714229776063,
+    "BlouseBody": 0.9599333286934671,
+    "Sleeve_L": 0.9587398905851507
+  },
+  "screen_px_per_canvas_px": 0.6709459459459459,
+  "maximum_motion_curve_difference_from_v10": 3.210667842701298e-11,
+  "other_drawables_vertices_equal": 41,
+  "original_motions_and_texture_byte_equal": true,
+  "sha256": {
+    "runtime/kurumi-v09-introduction.model3.json": "303c768df926fd0dd9954d51c64a1108e94046fd9d472e688e0d4beda6850f6c",
+    "runtime/kurumi-v09-introduction.cdi3.json": "13c2e493d3245fb4d0581ae3e76c38c81fa7891d22aa88eab8a0e8df2ff5fb9a",
+    "runtime/kurumi-v09-introduction.moc3": "1d084b231a88e5ae9bfac30d4eae445de6758b4b542c8256fd0657a06695fc7b",
+    "runtime/kurumi-v09-introduction.4096/texture_00.png": "693715c482afe9e7f66a5027807df559763cd3b2e941c469d534abf0c9c4955c",
+    "runtime/motions/front-speech.motion3.json": "dbcc08e60c56ab080fcc8ed4b3818f9bc74b4879d1934201f9a7eae65a30002f",
+    "runtime/motions/introduction.motion3.json": "c15b5c25280d4d94142f584201131dbff7f8402df4f3044529b296b95c1a3235",
+    "runtime/motions/breathing.motion3.json": "7966f219c2667d3323bd10b9e5e836469d985fe21e99a3902aa85ec3a146e653",
+    "runtime/motions/introduction-breathing.motion3.json": "a4656e6de4a5d8080f7db7b864961b17afa34025e72ab20d99ccd9922864694a",
+    "runtime/motions/front-controls.motion3.json": "f123a4b36301c06944393898ec90117ef408314bda6a3bf54f2c23d43635a0d0",
+    "source/kurumi-v09-introduction.cmo3": "258084e5b24cf319ebb309ed1376a8e3fecd364a911b97e21cac336df893cf6c"
+  },
+  "viewer": {
+    "version": "5.3.05",
+    "breathing_preview_seconds_observed": 15,
+    "breathing_preview_cycles_at_least": 3,
+    "introduction_breathing_played_through": true,
+    "fade_overrides_enabled": false,
+    "seam_and_foot_slip_observed": false
+  },
+  "short_trial": {
+    "video_frames": 600,
+    "duration_seconds": 20,
+    "reference": "Kurumi-Introduction-Motion-v10",
+    "rendered_mesh_parameter": "ParamBreath",
+    "post_render_torso_warp": false,
+    "audio_and_subtitle_packets_match_reference": true,
+    "sha256": "6e17607933ad9c5e82b6d020a5230454dba75adce62e21c87106b5f1971def0c"
+  }
+}

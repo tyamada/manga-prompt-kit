@@ -1,0 +1,108 @@
+{
+  "version": "v04",
+  "base": "v02 frontal runtime and editable model",
+  "moc3_consistency": "pass",
+  "core_initialization": "pass",
+  "samples_per_parameter": [
+    0,
+    0.01,
+    0.025,
+    0.05,
+    0.075,
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "uv_and_triangle_indices_equal_to_v02": true,
+  "parameters": {
+    "ParamEyeLOpen": {
+      "active_drawable": "EyeOpen_L",
+      "active_opacity": 1,
+      "retired_drawable": "EyeClosed_L",
+      "retired_opacity": 0,
+      "vertical_edge_pixels": [
+        6.84,
+        8.292,
+        10.469,
+        14.098,
+        17.727,
+        21.356,
+        43.13,
+        79.42,
+        115.71,
+        152.0
+      ],
+      "other_drawables_unchanged": true,
+      "full_open_vertices_match_v02": true,
+      "default_vertices_match_v02": true
+    },
+    "ParamEyeROpen": {
+      "active_drawable": "EyeOpen_R",
+      "active_opacity": 1,
+      "retired_drawable": "EyeClosed_R",
+      "retired_opacity": 0,
+      "vertical_edge_pixels": [
+        6.636,
+        8.15,
+        10.42,
+        14.204,
+        17.988,
+        21.772,
+        44.477,
+        82.318,
+        120.159,
+        158.0
+      ],
+      "other_drawables_unchanged": true,
+      "full_open_vertices_match_v02": true,
+      "default_vertices_match_v02": true
+    },
+    "ParamMouthOpenY": {
+      "active_drawable": "MouthOpen",
+      "active_opacity": 1,
+      "retired_drawable": "MouthClosed",
+      "retired_opacity": 0,
+      "vertical_edge_pixels": [
+        8.97,
+        9.57,
+        10.471,
+        11.971,
+        13.472,
+        14.973,
+        23.977,
+        38.985,
+        53.992,
+        69.0
+      ],
+      "other_drawables_unchanged": true,
+      "full_open_vertices_match_v02": true,
+      "default_vertices_match_v02": false
+    }
+  },
+  "runtime_sha256": {
+    "kurumi-v04-front.2048/texture_00.png": "7d98da6e8be7504590ff58609290a53f0d0869943361ee4833fbe320f583c1b3",
+    "kurumi-v04-front.cdi3.json": "46f693beb7ea44d19af1f8152b36b2d21957c3127c11274ccc1dbdd53334a646",
+    "kurumi-v04-front.moc3": "93d465b0171d6454a673573948ac3839a7a8c207188ce3c707eb0ebc295bfe64",
+    "kurumi-v04-front.model3.json": "5b5dc8ce01885ff37f2a027cb85ae7764e00c184d3b233eca9355c82a852c4b2",
+    "motions/front-controls.motion3.json": "f123a4b36301c06944393898ec90117ef408314bda6a3bf54f2c23d43635a0d0",
+    "motions/front-speech.motion3.json": "dbcc08e60c56ab080fcc8ed4b3818f9bc74b4879d1934201f9a7eae65a30002f"
+  },
+  "video": {
+    "frames": 900,
+    "fps": 30,
+    "duration_seconds": 30,
+    "audio_lag_samples_24000_hz": 0,
+    "decoded_audio_correlation": 0.999942,
+    "post_capture_audio_shift": false,
+    "offline_core_render": true,
+    "sha256": "43778acf1e3a14ec59b7aaa4ae7c64ed6283707671c004d424a521e509dc8d61"
+  },
+  "viewer": {
+    "version": "5.3.05",
+    "model_load": "pass",
+    "front_controls_loop_playback": "pass",
+    "audio_playback_and_capture_latency": "not_measured"
+  }
+}
