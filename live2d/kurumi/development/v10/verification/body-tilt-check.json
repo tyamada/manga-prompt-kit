@@ -1,0 +1,74 @@
+{
+  "base_commit": "380fbf0",
+  "model": "v10",
+  "parameter": {
+    "id": "ParamBodyAngleZ",
+    "default": 0,
+    "range": [
+      -10,
+      10
+    ],
+    "recommended": [
+      -3,
+      3
+    ],
+    "combined_QA_tilt_range": [
+      -4,
+      4
+    ]
+  },
+  "neutral_comparison_frames": 601,
+  "combined_static_poses": 5670,
+  "face_x": [
+    -8,
+    0,
+    8
+  ],
+  "breath": [
+    0,
+    1
+  ],
+  "neutral_max_vertex_error_px": 0.00079345703125,
+  "face_rigid_fit_max_error_px": 0.07341873795758852,
+  "face_vertex_centroid_max_horizontal_displacement_px": 7.9709089953297125,
+  "iris_edge_length_max_deviation_px": 0.02597707125995896,
+  "sole_max_vertex_error_px": 0.0001983642578125,
+  "minimum_body_triangle_area_ratio": 0.9630136703264822,
+  "unchanged_motion_files": [
+    "breathing.motion3.json",
+    "front-controls.motion3.json",
+    "front-speech.motion3.json",
+    "introduction-breathing.motion3.json",
+    "introduction.motion3.json"
+  ],
+  "texture_byte_identical": true,
+  "sha256": {
+    "runtime/kurumi-v10-introduction.model3.json": "c39922893e7de080d5c509c512d90f176a22ef1c60aed0725183c747e7b87028",
+    "runtime/kurumi-v10-introduction.cdi3.json": "13c2e493d3245fb4d0581ae3e76c38c81fa7891d22aa88eab8a0e8df2ff5fb9a",
+    "runtime/kurumi-v10-introduction.moc3": "e70d6c43c36fbd56454b6d226e79e4a42a364698a62b2e95a09e22072102b0a6",
+    "runtime/kurumi-v10-introduction.4096/texture_00.png": "693715c482afe9e7f66a5027807df559763cd3b2e941c469d534abf0c9c4955c",
+    "runtime/motions/front-speech.motion3.json": "dbcc08e60c56ab080fcc8ed4b3818f9bc74b4879d1934201f9a7eae65a30002f",
+    "runtime/motions/introduction.motion3.json": "c15b5c25280d4d94142f584201131dbff7f8402df4f3044529b296b95c1a3235",
+    "runtime/motions/breathing.motion3.json": "7966f219c2667d3323bd10b9e5e836469d985fe21e99a3902aa85ec3a146e653",
+    "runtime/motions/introduction-breathing.motion3.json": "a4656e6de4a5d8080f7db7b864961b17afa34025e72ab20d99ccd9922864694a",
+    "runtime/motions/introduction-body-tilt.motion3.json": "ded0acdb60e14e355fb1976d57417f9ad87d706aee7b5751c4b266651a62d38c",
+    "runtime/motions/front-controls.motion3.json": "f123a4b36301c06944393898ec90117ef408314bda6a3bf54f2c23d43635a0d0",
+    "source/kurumi-v10-introduction.cmo3": "c9f8ac01f3f47baadb30ecf5dff377c7a2c32f5634a4167195d486f47f81bc0c"
+  },
+  "iris_vertex_movement_from_lid_or_smile_at_fixed_pose_px": 0,
+  "fixed_view_visual_review_seconds": [
+    0,
+    3.5,
+    6.83333,
+    13.4,
+    18.3
+  ],
+  "comparison_video": {
+    "frames": 600,
+    "duration_seconds": 20,
+    "reference_audio_and_subtitle_packets_match": true,
+    "left": "v09",
+    "right": "v10",
+    "sha256": "bf747017cd6efaeb6b711563f5d946dd636c7a600744f2ef76406d115ff8a68d"
+  }
+}
