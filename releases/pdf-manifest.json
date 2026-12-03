@@ -7,7 +7,7 @@
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
   "pdf_count": 85,
-  "unique_bytes": 1874872793,
+  "unique_bytes": 1875047874,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -458,13 +458,13 @@
       "language_key": "ja",
       "locale": "ja-JP",
       "title": "ためし部 第2話 机、ひろがる。",
-      "filename": "tameshibu_episode2_3_ja.pdf",
+      "filename": "tameshibu_episode2_4_ja.pdf",
       "pages": 8,
-      "bytes": 21262766,
-      "sha256": "c79a45fe88684d557ad17c5214fb1d63957dc63122b13292ab0225cb94058fa4",
+      "bytes": 21323572,
+      "sha256": "a95d90c296a3ea7f1fd48ce60c1c4b46dfb3bea3a5dbc4bf208719a2a1928c3b",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode2_3_ja.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode2_4_ja.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
@@ -477,8 +477,8 @@
           "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_2_ja.pdf"
         }
       ],
-      "edition": "2026-12-03 第3版（表紙書体統一）",
-      "release_tag": "manga-pdf-20261203-cover-alignment-v1",
+      "edition": "2026-12-03 第4版（表紙の白縁修正）",
+      "release_tag": "manga-pdf-20261203-cover-outline-v1",
       "published_on": "2026-12-03"
     },
     {
@@ -1325,13 +1325,13 @@
       "language_key": "ja",
       "locale": "ja-JP",
       "title": "ためし部 第3話 出張、ためし部！",
-      "filename": "tameshibu_episode3_2_ja.pdf",
+      "filename": "tameshibu_episode3_3_ja.pdf",
       "pages": 8,
-      "bytes": 19570956,
-      "sha256": "6ab145578ec2e05fe00a7defd2285d77272a2fe4ae0bef46574511601cacda02",
+      "bytes": 19631272,
+      "sha256": "027e6a4b321f5e757704cc1b37e3216cb44b0b7ccbfcc8ba554d4d5576505659",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode3_2_ja.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode3_3_ja.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
@@ -1344,8 +1344,8 @@
           "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_ja.pdf"
         }
       ],
-      "edition": "2026-12-03 第2版（表紙書体統一）",
-      "release_tag": "manga-pdf-20261203-cover-alignment-v1",
+      "edition": "2026-12-03 第3版（表紙の白縁修正）",
+      "release_tag": "manga-pdf-20261203-cover-outline-v1",
       "published_on": "2026-12-03"
     },
     {
@@ -1354,17 +1354,17 @@
       "language_key": "ja",
       "locale": "ja-JP",
       "title": "ためし部 第4話 風と、なかよく。",
-      "filename": "tameshibu_episode4_3_ja.pdf",
+      "filename": "tameshibu_episode4_4_ja.pdf",
       "pages": 8,
-      "bytes": 25519473,
-      "sha256": "fc17411baa7bc0bdb3190c664fdc4d64896bc824e3fe7ca21f3e1008e79d2df7",
+      "bytes": 25580403,
+      "sha256": "c249ed083416a22cde099a2545aa6403802cfd00909e44287e65d26b2507892a",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode4_3_ja.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode4_4_ja.pdf",
       "legacy": [],
-      "edition": "2026-12-03 第3版（表紙書体統一）",
+      "edition": "2026-12-03 第4版（表紙の白縁修正）",
       "published_on": "2026-12-03",
-      "release_tag": "manga-pdf-20261203-cover-alignment-v1"
+      "release_tag": "manga-pdf-20261203-cover-outline-v1"
     },
     {
       "sample_id": "ep4_en",
@@ -1660,17 +1660,17 @@
       "language_key": "ja",
       "locale": "ja-JP",
       "title": "ためし部 第5話 一滴ぶんの休憩",
-      "filename": "tameshibu_episode5_2_ja.pdf",
+      "filename": "tameshibu_episode5_3_ja.pdf",
       "pages": 8,
-      "bytes": 16904165,
-      "sha256": "915bed40e9c5c907d0c4f9ae2a889a4bf2a823d7b5cc4742b1d418f54d4847f3",
+      "bytes": 16897194,
+      "sha256": "79ea792cffefe5ee0353d143443cf93bb478ecab99e432ea9fe0e62d8eec8056",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
       "legacy": [],
-      "edition": "2026-12-03 第2版（表紙書体統一）",
+      "edition": "2026-12-03 第3版（表紙の白縁修正）",
       "published_on": "2026-12-03",
-      "release_tag": "manga-pdf-20261203-cover-alignment-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode5_2_ja.pdf"
+      "release_tag": "manga-pdf-20261203-cover-outline-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode5_3_ja.pdf"
     },
     {
       "sample_id": "ep5_de",
@@ -1963,9 +1963,9 @@
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。",
   "updated_on": "2026-12-03",
-  "latest_release_tag": "manga-pdf-20261203-ep5-vi-ne-v2",
+  "latest_release_tag": "manga-pdf-20261203-cover-outline-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -1974,8 +1974,12 @@
       "pdf_count": 47
     },
     {
+      "tag": "manga-pdf-20261203-cover-outline-v1",
+      "pdf_count": 4
+    },
+    {
       "tag": "manga-pdf-20261203-cover-alignment-v1",
-      "pdf_count": 34
+      "pdf_count": 30
     },
     {
       "tag": "manga-pdf-20261202-ep4-v2",
