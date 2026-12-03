@@ -97,7 +97,7 @@ f97ae6bfee4a7815710140d89c7739b35f60eda4278ca225f2e9208aec0e9a56  development/fr
 819fe8b80cfc92447419bfe444a848f2bb595cd2ea2f04ef11656ae3c44bf5e2  development/voice-audition/nagi-no7-query.json
 92515bd1fde7752834526105f36c3d5f888b7559d1673b344b10395a4a97e9b4  development/voice-audition/script.txt
 f712cda14db6390fcf2e359879c9381aaf4a6f092fb5a7a7043e3a4db3b09899  development/voice-audition/vowel-motion-check.json
-7f45f1f48dff6cfd56e7444da739b38f0fdecd40284f97e7a4c7eb0d11e6314d  docs/windows-production-start.md
+1e353e3e1b4f0e5129ccc2139e0d40a89f02cb7c5b7b3a112e876686eb88ddb3  docs/windows-production-start.md
 462ef47835091cd06520dac05df2ba45c3ea2c27114468f5e5db937565b84fcf  development/voice-audition/narration-v2.txt
 eafb19860268ac8573e2f8c715022228112386b78d71bbfbd37d28ef6786659c  development/front-separation/nagi-narration-v2/nagi-gaze-lipsync-v2.cmo3
 c40610b46f9b0829c9fbe66bd1e9320def56c8a2e72f7574fd5ff453c8680a38  development/front-separation/nagi-narration-v2/nagi-gaze-plates.psd
@@ -538,3 +538,18 @@ ad400cc4cf34f185217fd43e8d57053b13d8587ad4a255969033f1456662cea8  development/na
 99c1715e6f65186a515ba1f3402c1c61e5a1bedd21fdae7660abd10cff542941  development/nagi-angle-xyz-v24/runtime/nagi-angle-xyz-v24.motion3.json
 8a8214c88f166220f800fe07304f67a84a92cf1c06c85d0e8095e832b9fa1657  development/nagi-angle-xyz-v24/runtime/short-expressions.motion3.json
 cdc4022b6118b8d1775f0e91baadd8345e315a6be8ebdd28cbd4c305a5780aad  development/nagi-angle-xyz-v24/runtime/temple-overlap-check.motion3.json
+f7b6af393bc2a40f201c2db66b34f8a74b9fa3fe8ad236d7a8346531c2c8e843  development/nagi-angle-xyz-v25/nagi-angle-xyz-v25.cmo3
+d9a1e9b32441488e53904c7fc1a81792d81d6725d66f6d15ba19c99662229cd7  development/nagi-angle-xyz-v25/nagi-v24-v25-neck-comparison.mp4
+97b56ca390e5fb5f09b1dd9b5e101f9443ed060823dc4afc7ce8eaee609d70cb  development/nagi-angle-xyz-v25/nagi-v24-v25-neck-comparison.png
+ea840a2dd045d568444d07332f4342feee9c746dbafb41bf64aa7e26ac7a7daa  development/nagi-angle-xyz-v25/nagi-v24-v25-neck-detail.png
+0bcba1f38fba077bb24cebaaf07a78220b3d77e56ff0087f7e72ae7ea81bc04f  development/nagi-angle-xyz-v25/narration-v2-accent-preview-3-query.json
+979e5e19ccacc0c0d83f8d4b118c9edffe337bcb30215f90241bd0e7ca1dd8bb  development/nagi-angle-xyz-v25/README.md
+53097a91a9a94059f89f4560b7e2c5ba0d76b2b4b6d5a7a8301d835b19a76557  development/nagi-angle-xyz-v25/runtime/breath-loop.motion3.json
+055e2ca7a316988a55f80730029aa3df26c9c22749ed62501deda061715fd4ca  development/nagi-angle-xyz-v25/runtime/endpoint-check.motion3.json
+e80e80f2cf915ec72df6be5724f13d47d6756de7b069dcd96f8ac98d75626192  development/nagi-angle-xyz-v25/runtime/nagi-angle-xyz-v25.2048/texture_00.png
+0ad8982c9d9ea97f13278bff7c79b84aefa347fea3992dc611ec6742bb0789a1  development/nagi-angle-xyz-v25/runtime/nagi-angle-xyz-v25.cdi3.json
+9a9fca21ee77a07a8b88122c688a34bbfe292d4829de77e0e1d691f1d0ed5901  development/nagi-angle-xyz-v25/runtime/nagi-angle-xyz-v25.moc3
+d1a56a2bb07758efedf7fd5957186d2fbfd0e61010bb28f9d09af2ea00159d79  development/nagi-angle-xyz-v25/runtime/nagi-angle-xyz-v25.model3.json
+99c1715e6f65186a515ba1f3402c1c61e5a1bedd21fdae7660abd10cff542941  development/nagi-angle-xyz-v25/runtime/nagi-angle-xyz-v25.motion3.json
+8a8214c88f166220f800fe07304f67a84a92cf1c06c85d0e8095e832b9fa1657  development/nagi-angle-xyz-v25/runtime/short-expressions.motion3.json
+cdc4022b6118b8d1775f0e91baadd8345e315a6be8ebdd28cbd4c305a5780aad  development/nagi-angle-xyz-v25/runtime/temple-overlap-check.motion3.json
