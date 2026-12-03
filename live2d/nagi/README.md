@@ -98,6 +98,10 @@
 
 胸上の正面・左右斜めを並べた[瀬尾凪の設定画](development/nagi-setting-art-v1/)を掲載しました。
 
+## 顔角度XYZ v22
+
+横を向く途中の耳と横髪の重なりを調整しました。[モデル・拡大比較・音声付き動画](development/nagi-angle-xyz-v22/)
+
 ## 顔角度XYZ v21
 
 横向きの顔と髪の幅を整え、顎から上の独立した回転を引き継ぎました。[モデルと音声付き比較](development/nagi-angle-xyz-v21/)
