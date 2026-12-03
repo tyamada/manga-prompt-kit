@@ -393,3 +393,7 @@ v12のまばたきで閉じ目の肌色が毛先を覆う問題を修正した�
 ## 顔角度XYZ v16
 
 [公開した紹介ショート](https://www.youtube.com/shorts/lUDs-iUebk4)の画角で動きが見えるよう、ParamBreath の胴体・袖とリボンの変形範囲を調整した。Viewerで待機用呼吸と AngleNarration の通し再生を確認し、Cubism Coreで24通りの姿勢を検証した。[モデルと確認範囲](../development/nagi-angle-xyz-v16/)
+
+## 顔角度XYZ v17
+
+v16のコミット 1ee8551 を基に、左右の眉と笑い目、閉口の微笑み、首・肩・胸元の傾き、前髪と横髪の遅れを追加した。Cubism Coreで角度X 0°・±8°の216通りを照合し、固定画角と同じ波音リツの音声で v16 と v17 の試写を作成した。[モデル・比較試写・確認範囲](../development/nagi-angle-xyz-v17/)
