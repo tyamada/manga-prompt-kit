@@ -86,3 +86,5 @@ v53の独自素材と動画の映像部分には[個別の利用条件](developm
 v69の [比較試写](development/v69-smile-blink/preview/koyomi-v68-v69-comparison.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。
 
 v70の [比較試写](development/v70-single-left-eyelid/preview/koyomi-v69-v70-comparison.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。
+
+v70の [同期修正後のViewer実録画](development/v70-single-left-eyelid/preview/viewer-v70-synchronized.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。

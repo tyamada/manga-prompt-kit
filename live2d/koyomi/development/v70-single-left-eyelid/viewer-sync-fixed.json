@@ -1,0 +1,240 @@
+{
+  "standard_viewer_baseline": {
+    "opening_mouth_lead_seconds": 0.93,
+    "later_mouth_lead_seconds": 1.26
+  },
+  "viewer": "Live2D Cubism Viewer (for OW) 5.3.05",
+  "fix": "Start audio output, set PLAYING, then start the BasicPlayer worker in the isolated Viewer process.",
+  "remaining_delay_sign": "Positive means mouth follows voice.",
+  "verified_takes": [
+    {
+      "viewer": "Live2D Cubism Viewer (for OW) 5.3.05",
+      "audio_source": "VOICEVOX:春日部つむぎ（ノーマル）",
+      "source_voice_sha256": "bd598eb31cf131d5d42150e43254e97efcfc3206bb7a994ed422e18be1814a7d",
+      "audio_match": [
+        {
+          "source_seconds": 0,
+          "audio_start_seconds": 3.731875,
+          "waveform_correlation": 0.9966053684689133
+        },
+        {
+          "source_seconds": 1,
+          "audio_start_seconds": 3.7318749999999996,
+          "waveform_correlation": 0.9971236039694163
+        },
+        {
+          "source_seconds": 2,
+          "audio_start_seconds": 3.7318749999999996,
+          "waveform_correlation": 0.9956187215856367
+        },
+        {
+          "source_seconds": 3,
+          "audio_start_seconds": 3.7318749999999996,
+          "waveform_correlation": 0.9919388917643118
+        },
+        {
+          "source_seconds": 4,
+          "audio_start_seconds": 3.7318541666666665,
+          "waveform_correlation": 0.9945361355564324
+        },
+        {
+          "source_seconds": 5,
+          "audio_start_seconds": 3.7318541666666665,
+          "waveform_correlation": 0.9960773090732667
+        },
+        {
+          "source_seconds": 6,
+          "audio_start_seconds": 3.7318541666666665,
+          "waveform_correlation": 0.995917478776327
+        },
+        {
+          "source_seconds": 7,
+          "audio_start_seconds": 3.7318541666666665,
+          "waveform_correlation": 0.9960555272976074
+        },
+        {
+          "source_seconds": 8,
+          "audio_start_seconds": 3.7318541666666665,
+          "waveform_correlation": 0.9936017287138854
+        },
+        {
+          "source_seconds": 9,
+          "audio_start_seconds": 3.7318333333333324,
+          "waveform_correlation": 0.9947047162110333
+        },
+        {
+          "source_seconds": 10,
+          "audio_start_seconds": 3.7318333333333324,
+          "waveform_correlation": 0.9923101406670396
+        },
+        {
+          "source_seconds": 11,
+          "audio_start_seconds": 3.7318333333333324,
+          "waveform_correlation": 0.9954844051732137
+        }
+      ],
+      "audio_start_in_recording_seconds": 3.7318541666666665,
+      "mouth_fit": [
+        {
+          "interval_seconds": [
+            0,
+            11
+          ],
+          "mouth_motion_start_seconds": 3.7878541666665115,
+          "mouth_minus_audio_seconds": 0.05599999999984506,
+          "correlation": 0.9858200369910693
+        },
+        {
+          "interval_seconds": [
+            0,
+            3.5
+          ],
+          "mouth_motion_start_seconds": 3.7858541666665118,
+          "mouth_minus_audio_seconds": 0.05399999999984528,
+          "correlation": 0.9865773514397282
+        },
+        {
+          "interval_seconds": [
+            3.5,
+            7.5
+          ],
+          "mouth_motion_start_seconds": 3.7878541666665115,
+          "mouth_minus_audio_seconds": 0.05599999999984506,
+          "correlation": 0.9801129932115924
+        },
+        {
+          "interval_seconds": [
+            7.5,
+            11
+          ],
+          "mouth_motion_start_seconds": 3.7858541666665118,
+          "mouth_minus_audio_seconds": 0.05399999999984528,
+          "correlation": 0.9913544523113763
+        }
+      ],
+      "mouth_fit_method": "Dark mouth interior area observed at a 60 Hz analysis sampling rate versus the unmodified ParamMouthOpenY curve. Negative means the mouth led the audio.",
+      "range_of_audio_offsets_seconds": 4.166666666760577e-05
+    },
+    {
+      "viewer": "Live2D Cubism Viewer (for OW) 5.3.05",
+      "audio_source": "VOICEVOX:春日部つむぎ（ノーマル）",
+      "source_voice_sha256": "bd598eb31cf131d5d42150e43254e97efcfc3206bb7a994ed422e18be1814a7d",
+      "audio_match": [
+        {
+          "source_seconds": 0,
+          "audio_start_seconds": 3.819916666666667,
+          "waveform_correlation": 0.9965537894597978
+        },
+        {
+          "source_seconds": 1,
+          "audio_start_seconds": 3.819916666666667,
+          "waveform_correlation": 0.9962917526783966
+        },
+        {
+          "source_seconds": 2,
+          "audio_start_seconds": 3.8198958333333337,
+          "waveform_correlation": 0.9932547907488595
+        },
+        {
+          "source_seconds": 3,
+          "audio_start_seconds": 3.8198958333333337,
+          "waveform_correlation": 0.9959052752551738
+        },
+        {
+          "source_seconds": 4,
+          "audio_start_seconds": 3.8198958333333337,
+          "waveform_correlation": 0.9951207208733155
+        },
+        {
+          "source_seconds": 5,
+          "audio_start_seconds": 3.8198749999999997,
+          "waveform_correlation": 0.9939874119413323
+        },
+        {
+          "source_seconds": 6,
+          "audio_start_seconds": 3.8198749999999997,
+          "waveform_correlation": 0.9955662453096907
+        },
+        {
+          "source_seconds": 7,
+          "audio_start_seconds": 3.8198749999999997,
+          "waveform_correlation": 0.9955343512776864
+        },
+        {
+          "source_seconds": 8,
+          "audio_start_seconds": 3.8198541666666674,
+          "waveform_correlation": 0.994222814771244
+        },
+        {
+          "source_seconds": 9,
+          "audio_start_seconds": 3.8198541666666674,
+          "waveform_correlation": 0.9966112626098758
+        },
+        {
+          "source_seconds": 10,
+          "audio_start_seconds": 3.8198333333333334,
+          "waveform_correlation": 0.9836764455822048
+        },
+        {
+          "source_seconds": 11,
+          "audio_start_seconds": 3.8198333333333334,
+          "waveform_correlation": 0.994304022559686
+        }
+      ],
+      "audio_start_in_recording_seconds": 3.8198749999999997,
+      "mouth_fit": [
+        {
+          "interval_seconds": [
+            0,
+            11
+          ],
+          "mouth_motion_start_seconds": 3.855874999999847,
+          "mouth_minus_audio_seconds": 0.035999999999847265,
+          "correlation": 0.983823802105186
+        },
+        {
+          "interval_seconds": [
+            0,
+            3.5
+          ],
+          "mouth_motion_start_seconds": 3.853874999999847,
+          "mouth_minus_audio_seconds": 0.033999999999847486,
+          "correlation": 0.9768504540209707
+        },
+        {
+          "interval_seconds": [
+            3.5,
+            7.5
+          ],
+          "mouth_motion_start_seconds": 3.855874999999847,
+          "mouth_minus_audio_seconds": 0.035999999999847265,
+          "correlation": 0.9841914574026147
+        },
+        {
+          "interval_seconds": [
+            7.5,
+            11
+          ],
+          "mouth_motion_start_seconds": 3.855874999999847,
+          "mouth_minus_audio_seconds": 0.035999999999847265,
+          "correlation": 0.9884302209326384
+        }
+      ],
+      "mouth_fit_method": "Dark mouth interior area observed at a 60 Hz analysis sampling rate versus the unmodified ParamMouthOpenY curve. Negative means the mouth led the audio.",
+      "range_of_audio_offsets_seconds": 8.333333333343518e-05
+    }
+  ],
+  "exported_take": 2,
+  "preview": {
+    "same_trim_for_audio_and_video_seconds": 3.1,
+    "stream_offset_applied_seconds": 0,
+    "voice_replaced_after_capture": false,
+    "video_crop_xywh": [
+      680,
+      62,
+      640,
+      752
+    ],
+    "sha256": "8a4831021072e7095194225450f3df6552e0266558a1282eb28c12961bf022dd"
+  }
+}
