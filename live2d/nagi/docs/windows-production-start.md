@@ -389,3 +389,7 @@ v12のまばたきで閉じ目の肌色が毛先を覆う問題を修正した�
 ## 顔角度XYZ v15
 
 胸元とリボンを ParamBreath に割り当てた。既存の2本に呼吸カーブを加え、待機用 BreathLoop を追加した。Viewerで呼吸単体とナレーションを再生し、Cubism Coreで24通りの角度・まばたき・呼吸の組み合わせを確認した。[編集用・Viewer用モデル](../development/nagi-angle-xyz-v15/)
+
+## 顔角度XYZ v16
+
+[公開した紹介ショート](https://www.youtube.com/shorts/lUDs-iUebk4)の画角で動きが見えるよう、ParamBreath の胴体・袖とリボンの変形範囲を調整した。Viewerで待機用呼吸と AngleNarration の通し再生を確認し、Cubism Coreで24通りの姿勢を検証した。[モデルと確認範囲](../development/nagi-angle-xyz-v16/)

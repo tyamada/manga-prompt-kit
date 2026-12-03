@@ -98,6 +98,10 @@
 
 胸上の正面・左右斜めを並べた[瀬尾凪の設定画](development/nagi-setting-art-v1/)を掲載しました。
 
+## 顔角度XYZ v16
+
+肩と胸の広がり、リボンの上下が見えるように呼吸リグを調整しました。[モデルと再生手順](development/nagi-angle-xyz-v16/)
+
 ## 顔角度XYZ v15
 
 胸元とリボンの変形を呼吸パラメータに割り当て、既存モーションに呼吸を追加しました。[モデルと呼吸モーション](development/nagi-angle-xyz-v15/)
