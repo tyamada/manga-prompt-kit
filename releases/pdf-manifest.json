@@ -7,7 +7,7 @@
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
   "pdf_count": 102,
-  "unique_bytes": 2139864528,
+  "unique_bytes": 2139895615,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -2372,13 +2372,18 @@
       "language_key": "zh_cn",
       "locale": "zh-Hans-CN",
       "title": "试试社 / 第6话 / 雨后的箭头",
-      "filename": "tameshibu_episode6_2_zh_cn.pdf",
+      "filename": "tameshibu_episode6_3_zh_cn.pdf",
       "pages": 8,
-      "bytes": 15493298,
-      "sha256": "babb0da1820c3c8fff5b943f8528757d9f909068693ea513fde45a8f39b49300",
+      "bytes": 15524385,
+      "sha256": "169550fee32d2673326724401308deb9e773e743efdaf6d8a1127fc2dba800c2",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
       "legacy": [
+        {
+          "repository": "tyamada/manga-prompt-kit",
+          "filename": "tameshibu_episode6_2_zh_cn.pdf",
+          "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-zh-cn-v2/tameshibu_episode6_2_zh_cn.pdf"
+        },
         {
           "repository": "tyamada/manga-prompt-kit",
           "filename": "tameshibu_episode6_zh_cn.pdf",
@@ -2403,12 +2408,22 @@
           "repository": "tyamada/MihirakiPDFUtility_Android",
           "filename": "tameshibu_episode6_2_zh_cn.pdf",
           "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-ep6-zh-cn-v2/tameshibu_episode6_2_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_3_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep6-zh-cn-v3/tameshibu_episode6_3_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_3_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep6-zh-cn-v3/tameshibu_episode6_3_zh_cn.pdf"
         }
       ],
-      "edition": "2026-12-03 第2版（軽量化）",
+      "edition": "2026-12-03 第3版（吹き出しと検索位置を調整）",
       "published_on": "2026-12-03",
-      "release_tag": "manga-pdf-20261203-ep6-zh-cn-v2",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-zh-cn-v2/tameshibu_episode6_2_zh_cn.pdf"
+      "release_tag": "manga-pdf-20261203-ep6-zh-cn-v3",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-zh-cn-v3/tameshibu_episode6_3_zh_cn.pdf"
     },
     {
       "sample_id": "ep6_zh_hk",
@@ -2471,9 +2486,9 @@
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。",
   "updated_on": "2026-12-03",
-  "latest_release_tag": "manga-pdf-20261203-ep6-zh-cn-v2",
+  "latest_release_tag": "manga-pdf-20261203-ep6-zh-cn-v3",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -2502,7 +2517,7 @@
       "pdf_count": 16
     },
     {
-      "tag": "manga-pdf-20261203-ep6-zh-cn-v2",
+      "tag": "manga-pdf-20261203-ep6-zh-cn-v3",
       "pdf_count": 1
     }
   ],
