@@ -1,0 +1,47 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "nagi-angle-xyz-v23.moc3",
+    "Textures": [
+      "nagi-angle-xyz-v23.2048/texture_00.png"
+    ],
+    "DisplayInfo": "nagi-angle-xyz-v23.cdi3.json",
+    "Motions": {
+      "TempleOverlapCheck": [
+        {
+          "File": "temple-overlap-check.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "AngleNarration": [
+        {
+          "File": "nagi-angle-xyz-v23.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "BreathLoop": [
+        {
+          "File": "breath-loop.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "ShortExpressions": [
+        {
+          "File": "short-expressions.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "EndpointCheck": [
+        {
+          "File": "endpoint-check.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  }
+}
