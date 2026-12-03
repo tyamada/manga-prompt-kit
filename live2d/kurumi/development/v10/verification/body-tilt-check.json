@@ -70,5 +70,25 @@
     "left": "v09",
     "right": "v10",
     "sha256": "bf747017cd6efaeb6b711563f5d946dd636c7a600744f2ef76406d115ff8a68d"
+  },
+  "viewer": {
+    "application": "Live2D Cubism Viewer for OW 5.3.05",
+    "platform": "macOS",
+    "tested_on_jst": "2026-12-03",
+    "runtime_public_commit": "5c9b946a913c4977da90638bec68cd7f20d6a4a7",
+    "motion_group": "IntroductionBodyTilt",
+    "duration_seconds": 20,
+    "full_playback_observed": true,
+    "view": "fixed full body",
+    "fade_overrides_enabled": false,
+    "loop_enabled": false,
+    "motion_audio_assigned": false,
+    "observations": [
+      "upper_body_tilt_and_breathing",
+      "half_closed_eyes_and_mouth_motion",
+      "no_new_seam_at_neck_collar_shoulders_in_reviewed_frames",
+      "feet_remain_in_place",
+      "returns_to_neutral"
+    ]
   }
 }
