@@ -381,3 +381,15 @@ HeadAngleCheck を60fpsで動画にし、波音リツのアクセント試聴版
 ## 顔角度XYZ v13
 
 v12のまばたきで閉じ目の肌色が毛先を覆う問題を修正した。閉じ目パーツの肌色を絞り、目の下地と描画順を調整した。白目の左右独立の開口を虹彩のマスクに使った。正面と左右斜めで左右の開眼・半目・閉眼の全27通りを比較し、ViewerでAngleNarrationを再生した。[ショート用モデルと比較画像](../development/nagi-angle-xyz-v13/)
+
+## 顔角度XYZ v14
+
+画面右の補足毛束を元の横髪の後ろに置き、角度X 0〜＋11を中心に端の形と不透明度を調整した。耳の下地のうち髪の切り替わりから出る部分を絞った。Viewerで角度X 0、＋5、＋11、±30、正面への戻りと、角度X ＋10.7に傾きを加えた開眼・半目・閉眼を通し再生で確認した。[モデルと修正前後の比較](../development/nagi-angle-xyz-v14/)
+
+## 顔角度XYZ v15
+
+胸元とリボンを ParamBreath に割り当てた。既存の2本に呼吸カーブを加え、待機用 BreathLoop を追加した。Viewerで呼吸単体とナレーションを再生し、Cubism Coreで24通りの角度・まばたき・呼吸の組み合わせを確認した。[編集用・Viewer用モデル](../development/nagi-angle-xyz-v15/)
+
+## 顔角度XYZ v16
+
+[公開した紹介ショート](https://www.youtube.com/shorts/lUDs-iUebk4)の画角で動きが見えるよう、ParamBreath の胴体・袖とリボンの変形範囲を調整した。Viewerで待機用呼吸と AngleNarration の通し再生を確認し、Cubism Coreで24通りの姿勢を検証した。[モデルと確認範囲](../development/nagi-angle-xyz-v16/)
