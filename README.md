@@ -1,6 +1,6 @@
 # 4コママンガのプロンプトと制作手順
 
-**最新状況（2026年12月2日）**：[公開記録](releases/pixiv-publication-status.md)は38作品・X告知29件（第2話第8回は告知未実施）。第1話の表紙と全13回（14/14枚）のpixiv投稿完了報告がそろいました。[第1話の本文画像Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)を公開し、全18添付の匿名取得・整合性検証を完了しました。以下の日付付き更新欄は各日時点の履歴です。
+**最新状況（2026年12月3日）**：[公開記録](releases/pixiv-publication-status.md)は39作品・X告知30件（第2話第8回は告知未実施）。第1話の表紙と全13回（14/14枚）のpixiv投稿完了報告がそろいました。[第1話の本文画像Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)を公開し、全18添付の匿名取得・整合性検証を完了しました。以下の日付付き更新欄は各日時点の履歴です。
 
 『ためし部』と『瀬尾家』の制作を実例に、人物設定、4コマ脚本、作画、縦書き、部分修正、投稿用画像の準備をまとめた資料集です。検索できる冊子PDFと多言語版の作り方も扱います。
 
@@ -209,3 +209,5 @@
 第2話第10回・第11回の制作資料とpixiv・XのURLを[公開記録](releases/pixiv-publication-status.md)へ追加しました。
 
 第2話第12回の制作資料とpixiv・XのURLを[公開記録](releases/pixiv-publication-status.md)へ追加しました。
+
+第2話第13回の制作資料とpixiv・XのURLを[公開記録](releases/pixiv-publication-status.md)へ追加しました。
