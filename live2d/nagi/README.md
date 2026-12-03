@@ -98,6 +98,10 @@
 
 胸上の正面・左右斜めを並べた[瀬尾凪の設定画](development/nagi-setting-art-v1/)を掲載しました。
 
+## 顔角度XYZ v24
+
+耳を固定したまま、耳を覆う毛束と横髪の継ぎ目を整えました。[モデル・拡大比較・音声付き動画](development/nagi-angle-xyz-v24/)
+
 ## 顔角度XYZ v23
 
 耳を頭に対して固定し、横髪が奥側の耳を少しずつ覆うよう調整しました。[モデル・拡大比較・音声付き動画](development/nagi-angle-xyz-v23/)
