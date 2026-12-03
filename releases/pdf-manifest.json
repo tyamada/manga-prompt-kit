@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 85,
-  "unique_bytes": 1875047874,
+  "pdf_count": 102,
+  "unique_bytes": 2143163716,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -1959,13 +1959,506 @@
       "published_on": "2026-12-03",
       "release_tag": "manga-pdf-20261203-cover-alignment-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode5_2_zh_tw.pdf"
+    },
+    {
+      "sample_id": "ep6_de",
+      "episode": 6,
+      "language_key": "de",
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 6 / Ein Pfeil nach dem Regen",
+      "filename": "tameshibu_episode6_de.pdf",
+      "pages": 8,
+      "bytes": 15518521,
+      "sha256": "4bdb1096a1404c42d28b5287c9214f5236f68f478f670abf195af0e4bc0e4e67",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_de.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_de.pdf"
+    },
+    {
+      "sample_id": "ep6_en",
+      "episode": 6,
+      "language_key": "en",
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 6 / Arrows After the Rain",
+      "filename": "tameshibu_episode6_en.pdf",
+      "pages": 8,
+      "bytes": 15517134,
+      "sha256": "f47ebab113ab27b5c8950134e07695e278c11f311a9bc21b850a005b7d7260b4",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_en.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_en.pdf"
+    },
+    {
+      "sample_id": "ep6_es",
+      "episode": 6,
+      "language_key": "es",
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 6 / Una flecha después de la lluvia",
+      "filename": "tameshibu_episode6_es.pdf",
+      "pages": 8,
+      "bytes": 15519805,
+      "sha256": "5f3638ca1006b23e8d2f45103b111f35d50c85a35d1ec9c2277daddc7f834262",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_es.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_es.pdf"
+    },
+    {
+      "sample_id": "ep6_es_419",
+      "episode": 6,
+      "language_key": "es_419",
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 6 / Una flecha después de la lluvia",
+      "filename": "tameshibu_episode6_es_419.pdf",
+      "pages": 8,
+      "bytes": 15520518,
+      "sha256": "a5f6f6a17950da94094b659f89a39963c8c2758e780f6dab8276a36a6689909e",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_es_419.pdf"
+    },
+    {
+      "sample_id": "ep6_fr",
+      "episode": 6,
+      "language_key": "fr",
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 6 / Une flèche après la pluie",
+      "filename": "tameshibu_episode6_fr.pdf",
+      "pages": 8,
+      "bytes": 15520310,
+      "sha256": "4fd9cc4ce8afe53c31be462b51eab679bad1aa91405c0efb434b898d007ac4eb",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_fr.pdf"
+    },
+    {
+      "sample_id": "ep6_id",
+      "episode": 6,
+      "language_key": "id",
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 6 / Panah Setelah Hujan",
+      "filename": "tameshibu_episode6_id.pdf",
+      "pages": 8,
+      "bytes": 15518701,
+      "sha256": "4abb32ff735408f1e1f275c0e7e73b8398b5fe7e559ee0d8ea222ba50a0eb733",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_id.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_id.pdf"
+    },
+    {
+      "sample_id": "ep6_it",
+      "episode": 6,
+      "language_key": "it",
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 6 / Una freccia dopo la pioggia",
+      "filename": "tameshibu_episode6_it.pdf",
+      "pages": 8,
+      "bytes": 15517736,
+      "sha256": "dcfdf9497b6abfb4b52747ffde5c60b4b81e49fc6654ba91fbf05dbe4044c246",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_it.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_it.pdf"
+    },
+    {
+      "sample_id": "ep6_ja",
+      "episode": 6,
+      "language_key": "ja",
+      "locale": "ja-JP",
+      "title": "ためし部 第6話 雨あがりの矢印",
+      "filename": "tameshibu_episode6_ja.pdf",
+      "pages": 8,
+      "bytes": 15543754,
+      "sha256": "c4862e1678b81e9530d1577484b6bcbaa6cd5e10ef20640ffbc1ffa80ec35d4e",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_ja.pdf"
+    },
+    {
+      "sample_id": "ep6_ko",
+      "episode": 6,
+      "language_key": "ko",
+      "locale": "ko-KR",
+      "title": "해봄부 / 제6화 / 비 갠 뒤의 화살표",
+      "filename": "tameshibu_episode6_ko.pdf",
+      "pages": 8,
+      "bytes": 15487964,
+      "sha256": "bbf101640e231fcf49b030c50804a7e80b1802b9d5ac54dd100a1ce8cc3e9d27",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_ko.pdf"
+    },
+    {
+      "sample_id": "ep6_ne",
+      "episode": 6,
+      "language_key": "ne",
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग ६ / पानी रोकिएपछिका तीरहरू",
+      "filename": "tameshibu_episode6_ne.pdf",
+      "pages": 8,
+      "bytes": 16417808,
+      "sha256": "93a89da42c8daf40ac7d086632b39552220dce3cd47640f0e2e4a7fcad88aefc",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_ne.pdf"
+    },
+    {
+      "sample_id": "ep6_pt",
+      "episode": 6,
+      "language_key": "pt",
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 6 / Setas depois da chuva",
+      "filename": "tameshibu_episode6_pt.pdf",
+      "pages": 8,
+      "bytes": 15520479,
+      "sha256": "e3a59fb51faee2c34049081982d8dcbdb74544baf25b216c9514a5fa0da31bf4",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_pt.pdf"
+    },
+    {
+      "sample_id": "ep6_pt_pt",
+      "episode": 6,
+      "language_key": "pt_pt",
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 6 / Setas depois da chuva",
+      "filename": "tameshibu_episode6_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 15519909,
+      "sha256": "95c3aedd731feed2c239df6746b8b99375eb63f8662aef74f7b66be9edca8eae",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_pt_pt.pdf"
+    },
+    {
+      "sample_id": "ep6_fil",
+      "episode": 6,
+      "language_key": "fil",
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 6 / Mga Palaso Pagkatapos ng Ulan",
+      "filename": "tameshibu_episode6_tl.pdf",
+      "pages": 8,
+      "bytes": 15522973,
+      "sha256": "fd6ee50fc6eea5b37899839eb70ce046c35f2a4e325c33d3ef4b2f13864e19b7",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_tl.pdf"
+    },
+    {
+      "sample_id": "ep6_vi",
+      "episode": 6,
+      "language_key": "vi",
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 6 / Mũi tên sau cơn mưa",
+      "filename": "tameshibu_episode6_vi.pdf",
+      "pages": 8,
+      "bytes": 15530947,
+      "sha256": "95b08ffb8f3ac7130e5dff06c364de0a8df13ac6a72f1489d3c9327af1ebb77a",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_vi.pdf"
+    },
+    {
+      "sample_id": "ep6_zh_cn",
+      "episode": 6,
+      "language_key": "zh_cn",
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第6话 / 雨后的箭头",
+      "filename": "tameshibu_episode6_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 18792486,
+      "sha256": "25f653c5c05afe2d23424ca701cd14ac105dc5c0809706bc196cce7c6170eaf7",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_zh_cn.pdf"
+    },
+    {
+      "sample_id": "ep6_zh_hk",
+      "episode": 6,
+      "language_key": "zh_hk",
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第6話 / 雨後的箭頭",
+      "filename": "tameshibu_episode6_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 15573831,
+      "sha256": "27d7ca82664f6be0bd71cafcb2ca38189c0404134037bddb1c3ae48e89d2aa65",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_zh_hk.pdf"
+    },
+    {
+      "sample_id": "ep6_zh_tw",
+      "episode": 6,
+      "language_key": "zh_tw",
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第6話 / 雨後的箭頭",
+      "filename": "tameshibu_episode6_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 15572966,
+      "sha256": "5b92d39e4e06bee7f0e4478e61e956f138eccae5364c56ac50dd4fafab5b3c0d",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode6_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v4/tameshibu_episode6_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode6_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v4/tameshibu_episode6_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-03 初版",
+      "published_on": "2026-12-03",
+      "release_tag": "manga-pdf-20261203-ep6-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep6-v1/tameshibu_episode6_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
   "updated_on": "2026-12-03",
-  "latest_release_tag": "manga-pdf-20261203-cover-outline-v1",
+  "latest_release_tag": "manga-pdf-20261203-ep6-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -1988,6 +2481,10 @@
     {
       "tag": "manga-pdf-20261203-ep5-vi-ne-v2",
       "pdf_count": 2
+    },
+    {
+      "tag": "manga-pdf-20261203-ep6-v1",
+      "pdf_count": 17
     }
   ],
   "legacy_release_fields_scope": "tag_candidate・fixed_tag・release_urlは既存51冊の固定Releaseを示す互換項目。集約一覧の取得にはentries[].new_download_urlを使用し、最新追加版はlatest_release_tag、配布内訳はrelease_groupsを参照。"
