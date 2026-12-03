@@ -8,4 +8,8 @@ Cubism Coreで正面から左右±30°まで確認しました。胴体を同じ
 
 比較は左がv24、右がv25です。動画は同じ画角・モーション・音声を使っています。約2.7〜4.8秒と8.0〜10.8秒で、顔を振ったときの顎の下から襟にかけてのつながりを確認できます。動画はCubism Coreで書き出しました。
 
+## 紹介ショート用モーションの通し試写
+
+[波音リツの音声付き通し試写](nagi-v25-short-expressions-preview.mp4)は、v25の `ShortExpressions` をCubism Coreで60fpsの固定画角に描画した約13秒の動画です。約0.6秒と2.1秒の左右端、約9.65〜10.35秒の強い傾きで、顎と首から襟までのつながりを確認しました。
+
 音声クレジットは **VOICEVOX:波音リツ** です。[音声合成クエリ](narration-v2-accent-preview-3-query.json) · [VOICEVOX](https://voicevox.hiroshiba.jp/product/namine_ritsu/) · [波音リツの利用規約](https://www.canon-voice.com/terms/) · [モデル素材と動画の利用条件](../../LICENSE.md)
