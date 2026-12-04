@@ -1,0 +1,22 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "sumire-v07-full-body.moc3",
+    "Textures": [
+      "sumire-v07-full-body.2048/texture_00.png"
+    ],
+    "DisplayInfo": "sumire-v07-full-body.cdi3.json",
+    "Motions": {
+      "Introduction": [
+        {
+          "File": "motions/sumire-introduction.motion3.json"
+        }
+      ],
+      "Acceptance": [
+        {
+          "File": "motions/sumire-rig-acceptance.motion3.json"
+        }
+      ]
+    }
+  }
+}
