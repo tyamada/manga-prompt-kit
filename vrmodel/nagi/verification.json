@@ -1,0 +1,156 @@
+{
+  "blender": "5.3.0",
+  "spec": "1.0",
+  "meta": {
+    "name": "瀬尾凪 / Nagi Seo",
+    "version": "v01-alpha01",
+    "authors": [
+      "こまいろ日和 / Komairo Hiyori"
+    ],
+    "thumbnailImage": 21,
+    "licenseUrl": "https://vrm.dev/licenses/1.0/",
+    "avatarPermission": "onlyAuthor",
+    "allowExcessivelyViolentUsage": false,
+    "allowExcessivelySexualUsage": false,
+    "commercialUsage": "personalNonProfit",
+    "allowPoliticalOrReligiousUsage": false,
+    "allowAntisocialOrHateUsage": false,
+    "creditNotation": "required",
+    "allowRedistribution": false,
+    "modification": "prohibited"
+  },
+  "humanoid_bones": 54,
+  "armature_bones": 165,
+  "mtoon_materials": 14,
+  "height_m": 1.691647429277623,
+  "morph_tests": {
+    "neutral": {},
+    "smile": {
+      "happy": 0.65
+    },
+    "surprise": {
+      "surprised": 0.65
+    },
+    "troubled": {
+      "sad": 0.7
+    },
+    "half-blink": {
+      "blink": 0.5
+    },
+    "closed": {
+      "blink": 1
+    },
+    "aa": {
+      "aa": 1
+    },
+    "ih": {
+      "ih": 1
+    },
+    "ou": {
+      "ou": 1
+    },
+    "ee": {
+      "ee": 1
+    },
+    "oh": {
+      "oh": 1
+    },
+    "happy-aa": {
+      "happy": 0.65,
+      "aa": 0.75
+    },
+    "happy-blink": {
+      "happy": 0.65,
+      "blink": 1
+    },
+    "happy-blink-aa": {
+      "happy": 0.65,
+      "blink": 1,
+      "aa": 0.75
+    },
+    "surprised-aa": {
+      "surprised": 0.65,
+      "aa": 0.75
+    },
+    "surprised-blink": {
+      "surprised": 0.65,
+      "blink": 1
+    },
+    "surprised-blink-aa": {
+      "surprised": 0.65,
+      "blink": 1,
+      "aa": 0.75
+    },
+    "sad-aa": {
+      "sad": 0.65,
+      "aa": 0.75
+    },
+    "sad-blink": {
+      "sad": 0.65,
+      "blink": 1
+    },
+    "sad-blink-aa": {
+      "sad": 0.65,
+      "blink": 1,
+      "aa": 0.75
+    },
+    "blink-aa": {
+      "blink": 1,
+      "aa": 1
+    },
+    "blink-ih": {
+      "blink": 1,
+      "ih": 1
+    },
+    "blink-ou": {
+      "blink": 1,
+      "ou": 1
+    },
+    "blink-ee": {
+      "blink": 1,
+      "ee": 1
+    },
+    "blink-oh": {
+      "blink": 1,
+      "oh": 1
+    }
+  },
+  "override_modes": {
+    "happy": {
+      "override_blink": "none",
+      "override_mouth": "none"
+    },
+    "surprised": {
+      "override_blink": "none",
+      "override_mouth": "none"
+    },
+    "sad": {
+      "override_blink": "none",
+      "override_mouth": "none"
+    },
+    "blink": {
+      "override_blink": "none",
+      "override_mouth": "none"
+    },
+    "aa": {
+      "override_blink": "none",
+      "override_mouth": "none"
+    },
+    "ih": {
+      "override_blink": "none",
+      "override_mouth": "none"
+    },
+    "ou": {
+      "override_blink": "none",
+      "override_mouth": "none"
+    },
+    "ee": {
+      "override_blink": "none",
+      "override_mouth": "none"
+    },
+    "oh": {
+      "override_blink": "none",
+      "override_mouth": "none"
+    }
+  }
+}
