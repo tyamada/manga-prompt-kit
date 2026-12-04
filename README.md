@@ -257,7 +257,7 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 ## 折原すみれLive2D
 
-[v11 VTube Studio開発版](live2d/sumire/v11-vtube-studio/README.md)を用意しました。SDK 5.0で書き出し、WindowsのSteam版で読み込み・紹介モーション再生・公式APIによる合成入力を確認しました。カメラ・マイクによる追従は未検証です。[モデルZIP](live2d/sumire/v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v11-vtube-studio/VTube-Studio.md) · [音声付き比較試写](live2d/sumire/v11-vtube-studio/sumire-v10-v11-comparison.mp4)
+[v11 VTube Studio開発版](live2d/sumire/v11-vtube-studio/README.md)を用意しました。SDK 5.0で書き出し、WindowsのSteam版で読み込み・紹介モーション再生・公式APIによる合成入力を確認しました。調整済み設定を収録し、両目・片目の短いまばたきの測定結果を公開しています。カメラ・マイクによる追従は未検証です。[モデルZIP](live2d/sumire/v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v11-vtube-studio/VTube-Studio.md) · [音声付き比較試写](live2d/sumire/v11-vtube-studio/sumire-v10-v11-comparison.mp4)
 
 ## 制作資料
 

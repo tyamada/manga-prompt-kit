@@ -124,7 +124,7 @@
       "UseBlinking": false,
       "UseBreathing": false,
       "OutputLive2D": "ParamEyeLOpen",
-      "Smoothing": 10,
+      "Smoothing": 2,
       "Minimized": false
     },
     {
@@ -156,7 +156,7 @@
       "UseBlinking": false,
       "UseBreathing": false,
       "OutputLive2D": "ParamEyeROpen",
-      "Smoothing": 10,
+      "Smoothing": 2,
       "Minimized": false
     },
     {

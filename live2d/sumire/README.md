@@ -2,6 +2,8 @@
 
 [v11 VTube Studio開発版](v11-vtube-studio/README.md) · [モデルZIP](v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](v11-vtube-studio/VTube-Studio.md)
 
+WindowsのSteam版で読み込み・紹介再生・合成入力を確認し、短いまばたきに合わせて開閉設定を調整しました。[測定CSV](v11-vtube-studio/vts-api-short-blinks-smoothing2.csv)
+
 ## v01 開発版
 
 『ためし部』折原すみれの冬の室内制服を使った正面モデルです。眼鏡のブリッジを左右のリムの間に配置し、口は1枚のメッシュで開閉します。
