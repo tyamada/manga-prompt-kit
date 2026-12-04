@@ -1,0 +1,396 @@
+{
+  "blender": "5.3.0",
+  "spec": "1.0",
+  "meta": {
+    "name": "\u702c\u5c3e\u51ea / Nagi Seo",
+    "version": "v01-alpha09",
+    "authors": [
+      "\u3053\u307e\u3044\u308d\u65e5\u548c / Komairo Hiyori"
+    ],
+    "thumbnailImage": 21,
+    "licenseUrl": "https://vrm.dev/licenses/1.0/",
+    "avatarPermission": "onlyAuthor",
+    "allowExcessivelyViolentUsage": false,
+    "allowExcessivelySexualUsage": false,
+    "commercialUsage": "personalNonProfit",
+    "allowPoliticalOrReligiousUsage": false,
+    "allowAntisocialOrHateUsage": false,
+    "creditNotation": "required",
+    "allowRedistribution": false,
+    "modification": "prohibited"
+  },
+  "morph_tests": {
+    "neutral": {},
+    "smile": {
+      "happy": 0.65
+    },
+    "surprise": {
+      "surprised": 0.65
+    },
+    "troubled": {
+      "sad": 0.7
+    },
+    "half-blink": {
+      "blink": 0.5
+    },
+    "closed": {
+      "blink": 1
+    },
+    "aa": {
+      "aa": 1
+    },
+    "ih": {
+      "ih": 1
+    },
+    "ou": {
+      "ou": 1
+    },
+    "ee": {
+      "ee": 1
+    },
+    "oh": {
+      "oh": 1
+    },
+    "nagiInterest": {
+      "nagiInterest": 1
+    },
+    "nagiSerious": {
+      "nagiSerious": 1
+    },
+    "nagiQuestioning": {
+      "nagiQuestioning": 1
+    },
+    "happy-aa": {
+      "happy": 0.65,
+      "aa": 0.85
+    },
+    "happy-blink-aa": {
+      "happy": 0.65,
+      "blink": 1,
+      "aa": 0.85
+    },
+    "happy-ih": {
+      "happy": 0.65,
+      "ih": 0.85
+    },
+    "happy-blink-ih": {
+      "happy": 0.65,
+      "blink": 1,
+      "ih": 0.85
+    },
+    "happy-ou": {
+      "happy": 0.65,
+      "ou": 0.85
+    },
+    "happy-blink-ou": {
+      "happy": 0.65,
+      "blink": 1,
+      "ou": 0.85
+    },
+    "happy-ee": {
+      "happy": 0.65,
+      "ee": 0.85
+    },
+    "happy-blink-ee": {
+      "happy": 0.65,
+      "blink": 1,
+      "ee": 0.85
+    },
+    "happy-oh": {
+      "happy": 0.65,
+      "oh": 0.85
+    },
+    "happy-blink-oh": {
+      "happy": 0.65,
+      "blink": 1,
+      "oh": 0.85
+    },
+    "surprised-aa": {
+      "surprised": 0.65,
+      "aa": 0.85
+    },
+    "surprised-blink-aa": {
+      "surprised": 0.65,
+      "blink": 1,
+      "aa": 0.85
+    },
+    "surprised-ih": {
+      "surprised": 0.65,
+      "ih": 0.85
+    },
+    "surprised-blink-ih": {
+      "surprised": 0.65,
+      "blink": 1,
+      "ih": 0.85
+    },
+    "surprised-ou": {
+      "surprised": 0.65,
+      "ou": 0.85
+    },
+    "surprised-blink-ou": {
+      "surprised": 0.65,
+      "blink": 1,
+      "ou": 0.85
+    },
+    "surprised-ee": {
+      "surprised": 0.65,
+      "ee": 0.85
+    },
+    "surprised-blink-ee": {
+      "surprised": 0.65,
+      "blink": 1,
+      "ee": 0.85
+    },
+    "surprised-oh": {
+      "surprised": 0.65,
+      "oh": 0.85
+    },
+    "surprised-blink-oh": {
+      "surprised": 0.65,
+      "blink": 1,
+      "oh": 0.85
+    },
+    "sad-aa": {
+      "sad": 0.65,
+      "aa": 0.85
+    },
+    "sad-blink-aa": {
+      "sad": 0.65,
+      "blink": 1,
+      "aa": 0.85
+    },
+    "sad-ih": {
+      "sad": 0.65,
+      "ih": 0.85
+    },
+    "sad-blink-ih": {
+      "sad": 0.65,
+      "blink": 1,
+      "ih": 0.85
+    },
+    "sad-ou": {
+      "sad": 0.65,
+      "ou": 0.85
+    },
+    "sad-blink-ou": {
+      "sad": 0.65,
+      "blink": 1,
+      "ou": 0.85
+    },
+    "sad-ee": {
+      "sad": 0.65,
+      "ee": 0.85
+    },
+    "sad-blink-ee": {
+      "sad": 0.65,
+      "blink": 1,
+      "ee": 0.85
+    },
+    "sad-oh": {
+      "sad": 0.65,
+      "oh": 0.85
+    },
+    "sad-blink-oh": {
+      "sad": 0.65,
+      "blink": 1,
+      "oh": 0.85
+    },
+    "nagiInterest-aa": {
+      "nagiInterest": 1,
+      "aa": 0.85
+    },
+    "nagiInterest-blink-aa": {
+      "nagiInterest": 1,
+      "blink": 1,
+      "aa": 0.85
+    },
+    "nagiInterest-ih": {
+      "nagiInterest": 1,
+      "ih": 0.85
+    },
+    "nagiInterest-blink-ih": {
+      "nagiInterest": 1,
+      "blink": 1,
+      "ih": 0.85
+    },
+    "nagiInterest-ou": {
+      "nagiInterest": 1,
+      "ou": 0.85
+    },
+    "nagiInterest-blink-ou": {
+      "nagiInterest": 1,
+      "blink": 1,
+      "ou": 0.85
+    },
+    "nagiInterest-ee": {
+      "nagiInterest": 1,
+      "ee": 0.85
+    },
+    "nagiInterest-blink-ee": {
+      "nagiInterest": 1,
+      "blink": 1,
+      "ee": 0.85
+    },
+    "nagiInterest-oh": {
+      "nagiInterest": 1,
+      "oh": 0.85
+    },
+    "nagiInterest-blink-oh": {
+      "nagiInterest": 1,
+      "blink": 1,
+      "oh": 0.85
+    },
+    "nagiSerious-aa": {
+      "nagiSerious": 1,
+      "aa": 0.85
+    },
+    "nagiSerious-blink-aa": {
+      "nagiSerious": 1,
+      "blink": 1,
+      "aa": 0.85
+    },
+    "nagiSerious-ih": {
+      "nagiSerious": 1,
+      "ih": 0.85
+    },
+    "nagiSerious-blink-ih": {
+      "nagiSerious": 1,
+      "blink": 1,
+      "ih": 0.85
+    },
+    "nagiSerious-ou": {
+      "nagiSerious": 1,
+      "ou": 0.85
+    },
+    "nagiSerious-blink-ou": {
+      "nagiSerious": 1,
+      "blink": 1,
+      "ou": 0.85
+    },
+    "nagiSerious-ee": {
+      "nagiSerious": 1,
+      "ee": 0.85
+    },
+    "nagiSerious-blink-ee": {
+      "nagiSerious": 1,
+      "blink": 1,
+      "ee": 0.85
+    },
+    "nagiSerious-oh": {
+      "nagiSerious": 1,
+      "oh": 0.85
+    },
+    "nagiSerious-blink-oh": {
+      "nagiSerious": 1,
+      "blink": 1,
+      "oh": 0.85
+    },
+    "nagiQuestioning-aa": {
+      "nagiQuestioning": 1,
+      "aa": 0.85
+    },
+    "nagiQuestioning-blink-aa": {
+      "nagiQuestioning": 1,
+      "blink": 1,
+      "aa": 0.85
+    },
+    "nagiQuestioning-ih": {
+      "nagiQuestioning": 1,
+      "ih": 0.85
+    },
+    "nagiQuestioning-blink-ih": {
+      "nagiQuestioning": 1,
+      "blink": 1,
+      "ih": 0.85
+    },
+    "nagiQuestioning-ou": {
+      "nagiQuestioning": 1,
+      "ou": 0.85
+    },
+    "nagiQuestioning-blink-ou": {
+      "nagiQuestioning": 1,
+      "blink": 1,
+      "ou": 0.85
+    },
+    "nagiQuestioning-ee": {
+      "nagiQuestioning": 1,
+      "ee": 0.85
+    },
+    "nagiQuestioning-blink-ee": {
+      "nagiQuestioning": 1,
+      "blink": 1,
+      "ee": 0.85
+    },
+    "nagiQuestioning-oh": {
+      "nagiQuestioning": 1,
+      "oh": 0.85
+    },
+    "nagiQuestioning-blink-oh": {
+      "nagiQuestioning": 1,
+      "blink": 1,
+      "oh": 0.85
+    }
+  },
+  "override_modes": {
+    "happy": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "surprised": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "sad": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "blink": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "aa": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "ih": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "ou": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "ee": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "oh": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "nagiInterest": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "nagiSerious": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    },
+    "nagiQuestioning": {
+      "override_blink": "none",
+      "override_mouth": "none",
+      "override_look_at": "none"
+    }
+  }
+}
