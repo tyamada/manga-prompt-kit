@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 136,
-  "unique_bytes": 2551566065,
+  "pdf_count": 153,
+  "unique_bytes": 2739010886,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -3563,13 +3563,506 @@
       "published_on": "2026-12-04",
       "release_tag": "manga-pdf-20261204-ep8-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_tw.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 9 / Drei Sekunden Zikadenpause",
+      "filename": "tameshibu_episode9_de.pdf",
+      "pages": 8,
+      "bytes": 11022707,
+      "sha256": "7f2f687bd18976d88b9b6bb1e69dc2f9d1d0e5d94f70ea991ecb7905bc158858",
+      "language_key": "de",
+      "sample_id": "ep9_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_de.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_de.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 9 / Three Seconds for a Cicada",
+      "filename": "tameshibu_episode9_en.pdf",
+      "pages": 8,
+      "bytes": 10988035,
+      "sha256": "b7fd31fe4c2c72ec73eeacc2e752d547b5bc3e9931e053966642945a8a69f51c",
+      "language_key": "en",
+      "sample_id": "ep9_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_en.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_en.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 9 / Tres segundos para una cigarra",
+      "filename": "tameshibu_episode9_es.pdf",
+      "pages": 8,
+      "bytes": 11036821,
+      "sha256": "a65d14a752f56c7d4dd84ccc8a2bad7132681fdeeb88421322ee7cb646f69ac2",
+      "language_key": "es",
+      "sample_id": "ep9_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_es.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_es.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 9 / Tres segundos para una cigarra",
+      "filename": "tameshibu_episode9_es_419.pdf",
+      "pages": 8,
+      "bytes": 11044882,
+      "sha256": "3afcf962a1d3f299ee7e2ad71cb2f9de1bd0a76cb78f8726fc29fe8ff2c36acf",
+      "language_key": "es_419",
+      "sample_id": "ep9_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_es_419.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 9 / Trois secondes à guetter les cigales",
+      "filename": "tameshibu_episode9_fr.pdf",
+      "pages": 8,
+      "bytes": 11098021,
+      "sha256": "8b0491e1de414a60afa361f332593b242e4be51256d88d623e6ec6c52ad350fe",
+      "language_key": "fr",
+      "sample_id": "ep9_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_fr.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 9 / Tiga Detik Menanti Tonggeret",
+      "filename": "tameshibu_episode9_id.pdf",
+      "pages": 8,
+      "bytes": 11064078,
+      "sha256": "9545dcbd6fc0d4e523414553336bd51ccbca86cabd81abf7a8c5ee03899a39a7",
+      "language_key": "id",
+      "sample_id": "ep9_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_id.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_id.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 9 / Tre secondi in attesa delle cicale",
+      "filename": "tameshibu_episode9_it.pdf",
+      "pages": 8,
+      "bytes": 11042664,
+      "sha256": "620669ce61707716223d0dc97567a9cba33e89cbcfadf995ac40d052f9cf3309",
+      "language_key": "it",
+      "sample_id": "ep9_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_it.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_it.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "ja-JP",
+      "title": "ためし部 第9話 セミ待ち、三秒",
+      "filename": "tameshibu_episode9_ja.pdf",
+      "pages": 8,
+      "bytes": 11064896,
+      "sha256": "30b8dfa1d2a5529a06fc5409cd0f48612566781be084b8d8303a30e1da5a8ddf",
+      "language_key": "ja",
+      "sample_id": "ep9_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_ja.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제9화 / 매미를 기다리는 3초",
+      "filename": "tameshibu_episode9_ko.pdf",
+      "pages": 8,
+      "bytes": 10682459,
+      "sha256": "1535cde00e29a6f7f880dc168504314123603c22158d8d4619b0efa24c8908c7",
+      "language_key": "ko",
+      "sample_id": "ep9_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_ko.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग ९ / झ्याउँकिरीको पर्खाइमा तीन सेकेन्ड",
+      "filename": "tameshibu_episode9_ne.pdf",
+      "pages": 8,
+      "bytes": 11397764,
+      "sha256": "c506756ea7f7d70548a946d356128dc6ff85252430ebae99cc39b91aaa105928",
+      "language_key": "ne",
+      "sample_id": "ep9_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_ne.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 9 / Três segundos para uma cigarra",
+      "filename": "tameshibu_episode9_pt.pdf",
+      "pages": 8,
+      "bytes": 11028275,
+      "sha256": "831091c7d6fcf7c4d983b60f56eb7ba294b72ceedcbc0de9bb81e54efdd653a3",
+      "language_key": "pt",
+      "sample_id": "ep9_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_pt.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 9 / Três segundos para uma cigarra",
+      "filename": "tameshibu_episode9_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 11056710,
+      "sha256": "1715ea36e77de4cfe364c6be125949bcdc0a2752223db22e121ff8de4ba2d19f",
+      "language_key": "pt_pt",
+      "sample_id": "ep9_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_pt_pt.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 9 / Hintay sa Huni, Tatlong Segundo",
+      "filename": "tameshibu_episode9_tl.pdf",
+      "pages": 8,
+      "bytes": 11137091,
+      "sha256": "2cf402852fe0c8d934654febdcdc32768842d7cfa41374b24becd92fb1189f48",
+      "language_key": "fil",
+      "sample_id": "ep9_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_tl.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 9 / Ba giây chờ ve",
+      "filename": "tameshibu_episode9_vi.pdf",
+      "pages": 8,
+      "bytes": 10912143,
+      "sha256": "52ee0a63cb641f25add4bf8bb0063d9f628b186a05cc827cafe32d3a664e7cba",
+      "language_key": "vi",
+      "sample_id": "ep9_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_vi.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第9话 / 等蝉鸣的三秒",
+      "filename": "tameshibu_episode9_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 10857021,
+      "sha256": "9833e46c8c4579c326b52c87487dd7b0df1669d614e1302b8137f178f7bab6a7",
+      "language_key": "zh_cn",
+      "sample_id": "ep9_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_cn.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第9話 / 等蟬鳴的三秒",
+      "filename": "tameshibu_episode9_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 11005244,
+      "sha256": "384b5bb77f7eebc34b06194fe47e00d20a0f4eb2acf1281daea23c8eb97c6339",
+      "language_key": "zh_hk",
+      "sample_id": "ep9_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_hk.pdf"
+    },
+    {
+      "episode": 9,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第9話 / 等蟬鳴的三秒",
+      "filename": "tameshibu_episode9_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 11006010,
+      "sha256": "632c8ad5c408688154da314188c7744fa3636b9fdc856b4782c077e2c6ad524c",
+      "language_key": "zh_tw",
+      "sample_id": "ep9_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode9_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode9_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-05 初版",
+      "published_on": "2026-12-05",
+      "release_tag": "manga-pdf-20261205-ep9-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。",
-  "updated_on": "2026-12-04",
-  "latest_release_tag": "manga-pdf-20261204-ep8-en-v2",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "updated_on": "2026-12-05",
+  "latest_release_tag": "manga-pdf-20261205-ep9-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -3612,6 +4105,10 @@
     {
       "tag": "manga-pdf-20261204-ep8-en-v2",
       "pdf_count": 1
+    },
+    {
+      "tag": "manga-pdf-20261205-ep9-v1",
+      "pdf_count": 17
     }
   ],
   "legacy_release_fields_scope": "tag_candidate・fixed_tag・release_urlは既存51冊の固定Releaseを示す互換項目。集約一覧の取得にはentries[].new_download_urlを使用し、最新追加版はlatest_release_tag、配布内訳はrelease_groupsを参照。"
