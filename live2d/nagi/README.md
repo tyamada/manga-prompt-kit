@@ -98,6 +98,10 @@
 
 胸上の正面・左右斜めを並べた[瀬尾凪の設定画](development/nagi-setting-art-v1/)を掲載しました。
 
+## 顔角度XYZ v30
+
+自己紹介にかけて口角が上がり、目元が遅れてやわらぐモーションを追加しました。[波音リツの音声付き比較・VTube Studioでの確認結果](development/nagi-angle-xyz-v30/)
+
 ## 顔角度XYZ v29
 
 半開口と全開口で口角が微笑みに追随するよう調整しました。[モデル・拡大比較・音声付き動画](development/nagi-angle-xyz-v29/)
