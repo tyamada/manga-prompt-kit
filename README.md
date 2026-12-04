@@ -1,101 +1,18 @@
 # 4コママンガのプロンプトと制作手順
 
-**最新状況（2026年12月4日）**：[公開記録](releases/pixiv-publication-status.md)は41作品・X告知32件（第2話第8回は告知未実施）。第1話の表紙と全13回（14/14枚）のpixiv投稿完了報告がそろいました。[第1話の本文画像Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)を公開し、全18添付の匿名取得・整合性検証を完了しました。以下の日付付き更新欄は各日時点の履歴です。
-
 『ためし部』と『瀬尾家』の制作を実例に、人物設定、4コマ脚本、作画、縦書き、部分修正、投稿用画像の準備をまとめた資料集です。検索できる冊子PDFと多言語版の作り方も扱います。
 
-プロンプトを一度送って完成を待つだけでなく、試作を読んで修正し、採用稿を選ぶ工程を重視しています。画像生成AIを使い、作品を自分で確認しながら作りたい方を対象にしています。
+[公開トップ](https://tyamada.github.io/manga-prompt-kit/) · [マンガPDF](#マンガpdf) · [こよみのLive2D](#こよみlive2dモデル) · [凪のLive2D](#瀬尾凪live2d口リグ試作) · [制作資料](#制作資料) · [ライセンス](#ライセンス)
 
-**初版 2026年11月12日**。[GitHubリポジトリ](https://github.com/tyamada/manga-prompt-kit)で制作資料を公開しています。アプリ用PDF68冊（第1〜3話51冊＋第4話17冊）をReleasesで公開しています。人物紹介4枚はReleasesで公開済み、[第1話本文画像14枚](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)もReleasesで公開済みです。
+## マンガPDF
 
-![こよみの人物紹介](examples/01-character/assets/adopted.jpg)
-
-## こよみLive2Dモデル
-
-『ためし部』小坂こよみの[Live2Dモデル v38・編集素材・再生手順](live2d/koyomi/README.md)を公開しています。穏やかな顔向き・傾き、まばたき、口の開閉と、前髪・横髪の6毛束の控えめな揺れ、専用の笑顔目・上下左右の視線・6表情に対応しています。
-
-- [モデル・PSD・CMO3・確認動画をZIPでダウンロード](https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-live2d-v38-20261125)
-- [鼻筋・遠い目・耳の重なりを調整したv34（開発版）](live2d/koyomi/development/v34-depth-study/README.md)
-- [左斜め向きの土台を追加したv35（開発版）](live2d/koyomi/development/v35-left-turn-study/README.md)
-- [左向きの目・鼻・耳を調整したv36（開発版）](live2d/koyomi/development/v36-left-depth-study/README.md)
-- [右80度の専用原画と開閉終点を確認するv37（独立試作）](live2d/koyomi/development/v37-right80-study/README.md)
-- 採用音声Iを反映。口との測定差は約12ms。モデル本体は確認済みv36の顔立ち・6表情・髪揺れを保持。
-- [音声付き確認動画](live2d/koyomi/preview/showcase-30s.mp4)／[無音版動画](live2d/koyomi/preview/showcase-30s-silent.mp4)
-- **CC BY 4.0**：独自のモデル、編集素材、画像、モーション、文章、動画の映像部分。[適用範囲](live2d/koyomi/LICENSE.md)を参照してください。
-- **音声の例外**：音声付き動画の「VOICEVOX:春日部つむぎ」の音声部分はCC BY 4.0の対象外です。公式規約に従います。音声単体WAVは同梱せず、配布モデルは無音で再生します。[音声の追加手順](live2d/koyomi/audio/README.md)を用意しています。
-
-こよみの[右80度開閉の開発版v39](live2d/koyomi/development/v39-right80-continuous/README.md)も保存しています。45度からの接続は未完成で、通常配布はv38を維持します。
-
-[こよみv40の右80度への切り替え確認モデル](live2d/koyomi/development/v40-right80-switching/README.md)を追加しました。まばたき中の排他的な表示切り替えで二重輪郭を解消し、v38の顔立ち・採用音声I・6表情とv39の開閉を保持しています。連続モーフとは区別しています。
-
-連続モーフ用の[中間原画候補・仮分割PSD v41](live2d/koyomi/development/v41-intermediate-art/README.md)も追加しました。原画準備の段階で、Cubismへの組み込みと動作確認は未完了です。
-
-その原画を17パーツへ分割した[v42の固定中間向きモデル・編集データ・採用音声I付き確認動画](live2d/koyomi/development/v42-mid60-rig/README.md)を追加しました。まばたきと口開閉を実行環境で確認済みです。45〜80度の連続モーフと6表情の統合は未完了です。
-
-[こよみv43の連続変形の検証試作](live2d/koyomi/development/v43-face-turn-study/README.md)を保存しました。v38の顔と音声I・開閉・6表情を使う試作で、右80度の輪郭とv42リグの統合は未完了です。
-
-[こよみv44の目と肌の修正試作](live2d/koyomi/development/v44-eye-skin-study/README.md)を保存しました。採用音声I付き確認動画と編集モデルを収録。右80度とv42リグ統合は引き続き制作中です。
-
-## 瀬尾凪Live2D口リグ試作
-
-『ためし部』瀬尾凪の正面モデルで、口パクに左右独立のまばたきを重ねた試作をCubism Viewerで確認しました。白目の縁を調整した視線v2と、まばたきv4のViewer用モデル、編集用CMO3、閉じ目のPSD、口リグv3を収録しています。波音リツのナレーションv2に合わせた口パクの別版と、原稿・合成クエリも収録しています。発音境界の開閉と口幅を調整した版も収録しています。アクセント試聴版3に合わせた口パクも収録しています。全フレーズを区間再生して発音境界を調整した版も掲載しています。波音リツの音声付き通し再生動画も掲載しています。顔角度用の左右斜め参考画と肌パーツ素材も掲載しています。補足作画を分けた正面PSDと重なり確認用CMO3を追加しました。補足作画を組み込んだ顔角度XYZ試作も追加しました。左右斜めの輪郭と奥側の目を調整した顔角度XYZ v2も追加しました。髪の継ぎ目と顎から首の二重線を調整した顔角度XYZ v3も追加しました。髪の外縁と奥側の耳の下地を調整した顔角度XYZ v4も追加しました。横髪と耳の重なりを調整し、奥側の耳に重なる補足作画を追加した顔角度XYZ v5も追加しました。左右端の髪と耳の継ぎ目を調整した顔角度XYZ v6も追加しました。左右端で後ろ髪の外縁を調整した顔角度XYZ v7も追加しました。右端のこめかみ付近のハイライトを調整した顔角度XYZ v8も追加しました。[v8の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v8/nagi-v8-preview.mp4)も掲載しています。[顔角度XYZ v9の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v9/nagi-v9-preview.mp4)も追加しました。[顔角度XYZ v10の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v10/nagi-v10-preview.mp4)も追加しました。[顔角度XYZ v11の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v11/nagi-v11-preview.mp4)も追加しました。[顔角度XYZ v12の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v12/nagi-v12-preview.mp4)も追加しました。[瀬尾凪の新規Live2D用設定画](live2d/nagi/development/nagi-setting-art-v1/)も掲載しています。[新しい正面原画とパーツ分けPSD](live2d/nagi/development/nagi-new-front-v1/)も掲載しています。[瀬尾凪の描き直した設定画 v2](live2d/nagi/development/nagi-setting-art-v2/)も掲載しています。[設定画 v2 に基づく正面原画とパーツ分けPSD](live2d/nagi/development/nagi-new-front-v2/)も掲載しています。[正面原画 v2 の下地追加PSDと確認用CMO3](live2d/nagi/development/nagi-new-front-underpaint-v2/)も掲載しています。[前髪を隠したときの肌を整えた下地修正版 v3](live2d/nagi/development/nagi-new-front-underpaint-v3/)も掲載しています。[左右の目の周りをなじませた下地修正版 v4](live2d/nagi/development/nagi-new-front-underpaint-v4/)も掲載しています。[口の下地をなじませた下地修正版 v5](live2d/nagi/development/nagi-new-front-underpaint-v5/)も掲載しています。[閉口線・開口輪郭・口内・舌を分けた口パク用PSD](live2d/nagi/development/nagi-new-front-mouth-parts-v1/)も掲載しています。[新規正面モデルの口リグ v1](live2d/nagi/development/nagi-new-front-mouth-rig-v1/)も掲載しています。[新規正面モデルの口リグ v2](live2d/nagi/development/nagi-new-front-mouth-rig-v2/)も掲載しています。[新規正面モデルの波音リツ口パク v1](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v1/)も掲載しています。[新規正面モデルの波音リツ口パク v2](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v2/)も掲載しています。[新規正面モデルの波音リツ口パク v3](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v3/)も掲載しています。[新規正面モデルの波音リツ口パク v4](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v4/)も掲載しています。[口パク v4 の波音リツ音声付き通し再生動画](live2d/nagi/development/nagi-new-front-ritsu-preview-v1/nagi-ritsu-v4-preview.mp4)も掲載しています。[開閉と口幅を調整した口パク v5 と音声付き動画](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v5/)も掲載しています。[口パク v4・v5 の音声付き比較動画4本](live2d/nagi/development/nagi-new-front-ritsu-comparison-v1/)も掲載しています。[まばたき・視線・眉を追加した新規正面モデル](live2d/nagi/development/nagi-new-front-eye-brow-v1/)も掲載しています。[眉と前髪の境目を整えた目・眉リグ v2](live2d/nagi/development/nagi-new-front-eye-brow-v2/)も掲載しています。[新規正面モデルの顔角度 XYZ v1](live2d/nagi/development/nagi-new-front-head-angle-v1/)も掲載しています。[髪と襟の境目を整えた顔角度 XYZ v2](live2d/nagi/development/nagi-new-front-head-angle-v2/)も掲載しています。[襟の付け根の色をなじませた顔角度 XYZ v3](live2d/nagi/development/nagi-new-front-head-angle-v3/)も掲載しています。[顔角度 XYZ v3 の波音リツ音声付き通し再生動画](live2d/nagi/development/nagi-head-angle-v3-audio-preview/nagi-head-angle-v3-ritsu-preview.mp4)も掲載しています。[まばたきと前髪の重なりを整えた顔角度XYZ v13](live2d/nagi/development/nagi-angle-xyz-v13/)も掲載しています。[横髪の境目を整えた顔角度XYZ v14](live2d/nagi/development/nagi-angle-xyz-v14/)も掲載しています。[呼吸に対応した顔角度XYZ v15](live2d/nagi/development/nagi-angle-xyz-v15/)も掲載しています。[肩と胸の呼吸を調整した顔角度XYZ v16](live2d/nagi/development/nagi-angle-xyz-v16/)も掲載しています。[紹介ショート用の表情と傾きを追加した顔角度XYZ v17](live2d/nagi/development/nagi-angle-xyz-v17/)も掲載しています。[左右端の横髪と顎から首を整えた顔角度XYZ v18](live2d/nagi/development/nagi-angle-xyz-v18/)も掲載しています。[＋30°で顎脇の肌色の縁を整えた顔角度XYZ v19](live2d/nagi/development/nagi-angle-xyz-v19/)も掲載しています。[頭の独立回転を試した顔角度XYZ v20](live2d/nagi/development/nagi-angle-xyz-v20/)も掲載しています。[横向きで顔と髪の幅を保つ顔角度XYZ v21](live2d/nagi/development/nagi-angle-xyz-v21/)も掲載しています。[耳と横髪の重なりを整えた顔角度XYZ v22](live2d/nagi/development/nagi-angle-xyz-v22/)も掲載しています。[耳を固定して横髪の重なりを調整した顔角度XYZ v23](live2d/nagi/development/nagi-angle-xyz-v23/)も掲載しています。[耳を覆う毛束と横髪の継ぎ目をなじませた顔角度XYZ v24](live2d/nagi/development/nagi-angle-xyz-v24/)も掲載しています。[顎の動きに伴う首の横ずれを修正した顔角度XYZ v25](live2d/nagi/development/nagi-angle-xyz-v25/)も掲載しています。[頭を傾けたときの横髪と肩の重なりを整えた顔角度XYZ v26](live2d/nagi/development/nagi-angle-xyz-v26/)も掲載しています。[髪と肩の境目の細い線を整えた顔角度XYZ v27](live2d/nagi/development/nagi-angle-xyz-v27/)も掲載しています。[画面左の髪の外縁の段差を整えた顔角度XYZ v28](live2d/nagi/development/nagi-angle-xyz-v28/)も掲載しています。[発話でも微笑みを保つよう調整した顔角度XYZ v29](live2d/nagi/development/nagi-angle-xyz-v29/)も掲載しています。[凪v29のVTube Studio API追従試験](live2d/nagi/development/nagi-angle-xyz-v29/#vtube-studio-apiでの追従試験)も掲載しています。[自己紹介の微笑みを追加した顔角度XYZ v30](live2d/nagi/development/nagi-angle-xyz-v30/)も掲載しています。[VTube Studio用 v30モデルZIP](live2d/nagi/development/nagi-angle-xyz-v30/nagi-v30-vtube-studio-sdk50.zip)と[導入・検証資料](live2d/nagi/development/nagi-angle-xyz-v30/)も用意しています。[瀬尾凪の素材と再生手順](live2d/nagi/README.md)
-
-## 最初の4コマを作る
-
-1. [準備と最短の手順](docs/quickstart.md)を読む。
-2. [汎用プロンプト集](prompts/README.md)から「人物設定」「脚本」「作画」を順に使う。
-3. [カラー4コマの制作手順](docs/color-workflow.md)に沿い、1本を試作する。
-4. 文字・話者・小物を確認し、[修正プロンプト](prompts/05-local-edit.md)で必要な箇所を直す。
-5. 採用した画像だけを投稿用へ書き出す。画像の完成と外部サイトへの投稿は別の工程です。
-
-必要なものは、文章を扱えるAI、参照画像を渡せる画像生成・編集手段、文字と画像を配置できる編集環境です。特定サービスの契約やAPIを必須にはしていません。既存の作例は内蔵画像生成ツールを使った記録に基づき、個別のモデル名は断定していません。同じ文面でも生成結果は変わります。
-
-## 実際の制作例
-
-| 実例 | 学べること | 完成までの工程 |
-|---|---|---|
-| [1 こよみの人物紹介](examples/01-character/README.md) | 性格に合う表情、人物の同一性、設定画と組版 | 表情を個別生成し、立ち絵・紹介文と合成 |
-| [2 役割分担](examples/02-roles/README.md) | 小物、話者、背景の描き込みと省略 | 全体試作から3コマ目の背景を局所修正 |
-| [3 名前の長さ](examples/03-name/README.md) | 長文、縦書き、紙上の文字の向き | 作画後、長い紙の印字を別画像として変形・合成 |
-| [4 満場一致](examples/04-unanimous/README.md) | 席順、俯瞰、地図の向き、塗りの回復 | 複数の修正指示と正常な色参照を使い分ける |
-
-追加資料として、[瀬尾家の設定と制作例](series/seo/README.md)に三姉妹の設定画、リビング、ギャグ表現、4コマ「宿題の先生」の最新版を収録しています。
-
-[Folimeld macOS Homebrew版ショートの制作記録](examples/shorts/folimeld-macos-homebrew-20261129/README.md)では、小坂こよみ Live2D v38の口パク、画面構成、カット割り、確認記録を紹介しています。
-
-[Folimeld Windows Store・Ubuntu・FreeBSD版ショートの制作記録](examples/shorts/folimeld-windows-ubuntu-freebsd-20261129/README.md)では、各版の画面構成とカット割り、FreeBSD版の口パク調整を紹介しています。
-
-[Mihiraki iOS・Android紹介ショートの制作記録](examples/shorts/mihiraki-mobile-20261129/README.md)では、見開きPDFビューア2本とiOS版PDF Utilityの撮影・編集・確認記録を紹介しています。
-
-## 資料の案内
-
-- [プロンプト一覧](prompts/README.md)：他作品にも使える編集済みテンプレート9本。
-- [ためし部の設定](series/tameshibu.md)：主役4人、追加4人、季節と小物。
-- [採用部室寸法と4方向背景v2の設定](series/tameshibu/clubroom-20261121/README.md)：寸法・壁面・カメラ・制作プロンプト。背景画像本体は未公開・未収録。
-- [採用衣装6案と4人の最新設定](series/tameshibu/wardrobe-20261118/README.md)：夏冬制服・防寒コート・体育着、JPEG/PNG設定画。
-- [瀬尾家の設定](series/seo/README.md)：三姉妹、家庭内の服装と呼び方。
-- [共通の作画方針](docs/art-direction.md)：通常版とギャグ表現、人物と背景の塗り分け。
-- [文字と吹き出し](docs/lettering.md)：縦書き、発言順、紙上の印字。
-- [検索できるPDF](docs/pdf-workflow.md)：冊子構成と検索可能な文字層。
-- [翻訳と地域別編集](docs/localization.md)：会話とオチを保つ翻訳。
-- [採用版と修正記録](docs/versioning.md)：参照画像、版、採用状態の管理。
-- [出典と資料の読み方](docs/sources.md)：実使用文と編集済みテンプレートの区別。
-- [ライセンス](LICENSE.md)：文章・プロンプト・脚本・収録画像はCC BY 4.0。第三者素材の条件は別途維持。
-- [Releasesの公開と移行計画](releases/README.md)：アプリ用PDFとpixiv用画像の配布先・対象・公開状態。
-
-## 作品と版を分ける
-
-『ためし部』の冊子版はA5縦・右綴じ・8ページ、13本の4コマを収録する設計です。表紙と8ページはカラー、2〜7ページはモノクロが基本です。pixivリメイク版は1本1枚のカラー画像で、改稿した脚本と別の採用記録があります。両者を同じ完成版として扱いません。
-
-『瀬尾家』は三姉妹の家庭での日常を描く別作品です。瀬尾凪は共通の人物ですが、妹や普段着を学校の漫画へ自動的に持ち込みません。『ためし部』のすみれと『瀬尾家』の澄は別人です。
-
-## サンプルPDFをダウンロード
+### サンプルPDFをダウンロード
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDF実体は既存Releasesで配布し、アプリ向け最新版一覧JSONのURLも維持します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
 
-## 完成作品と制作記事
+### 完成作品と制作記事
 
 - [第1話の表紙と全13回のカラー画像・ZIPをダウンロード](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)
 
@@ -105,6 +22,12 @@
 - [ためし部の第1回をpixivで読む](https://www.pixiv.net/artworks/151828086)
 - [マンガ制作記事の連載一覧](https://qiita.com/tyamada22/stocks/ea14e9a9d04ec8292263)
 - [PDF改訂と配布を扱った記事](https://qiita.com/tyamada22/items/eee3433d069cbdd2db04)
+
+<details>
+<summary>pixivの公開状況・旧配布先と移行計画</summary>
+
+**最新状況（2026年12月4日）**：[公開記録](releases/pixiv-publication-status.md)は41作品・X告知32件（第2話第8回は告知未実施）。第1話の表紙と全13回（14/14枚）のpixiv投稿完了報告がそろいました。[第1話の本文画像Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)を公開し、全18添付の匿名取得・整合性検証を完了しました。以下の日付付き更新欄は各日時点の履歴です。
+
 - [旧PDF配布先 Viewer（将来廃止予定）](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/sample-manga-v2)
 - [旧PDF配布先 Utility（将来廃止予定）](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/sample-manga-v2)
 
@@ -112,83 +35,82 @@
 
 既存の第1〜3話51冊は[従来のPDF Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1)で公開済みです。全件の匿名ダウンロードと整合性を確認しました。pixiv用人物紹介4枚をReleaseで公開済みです。第1話本文画像14枚も公開済みで、瀬尾家6枚は投稿完了未確認のため待機中です。アプリ側の参照先更新と旧2配布先の廃止は未実施です。[配布対象と移行手順](releases/README.md)を参照してください。
 
-## ライセンス
+</details>
 
-本資料集は[CC BY 4.0](LICENSE.md)です。作者名と出典、ライセンスへのリンクを示し、変更があれば表示してください。アプリ本体や第三者フォントのライセンスは変更しません。
+<details>
+<summary>日付別の公開記録</summary>
 
-作者名：こまいろ日和 / Komairo Hiyori。作画・修正には生成AIを使用しています。最終的な採用判断は制作者が行います。
-
-## 2026年11月13日の公開確認
+### 2026年11月13日の公開確認
 
 [公開済み11作品と採用版制作プロンプト](releases/pixiv-publication-status.md)を更新しました。本文は7/14枚、人物紹介は4/4枚の投稿完了をユーザー報告で確認しています。11月12日の確認記録は当時の状態として保持します。最新の画像配布状態はreleases/README.mdを参照してください。
 
 人物紹介4枚の完成JPEGは[GitHub Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-characters-20261109-v1)で配布しています。本文14枚と瀬尾家6枚のReleaseは待機中です。
 
-## 2026年11月14日の公開確認
+### 2026年11月14日の公開確認
 
 第7回「数字にできない」と11月季節イラスト「秋をひとつ、持ち帰ろう。」の公開URL・採用版プロンプト・制作工程を[公開記録](releases/pixiv-publication-status.md)へ追加しました。本文は8/14枚の投稿完了をユーザー報告で確認。第8〜13回の投稿完了まで本文Releaseは待機中です。季節イラストの画像Releaseは今回作成していません。
 
-## 2026年11月16日の公開確認
+### 2026年11月16日の公開確認
 
 第9回「地図の盲点」の[公開記録と採用版制作資料](releases/pixiv-publication-status.md)を追加しました。本文は表紙・第1〜9回の10/14枚をユーザー報告で確認しています。第10〜13回の完了確認がそろうまで本文画像Releaseは待機中です。実際の公開時刻とX告知完了は未確認です。
 
 第8回「窓のむこう」はチャット「pixivマンガ投稿」の11月15日の公開URL報告を読み返し、[制作資料と公開記録](releases/pixiv-publication-status.md)へ追加しました。本文Releaseは引き続き待機中です。
 
-## 2026年11月16日の全体照合結果
+### 2026年11月16日の全体照合結果
 
 [公開記録とX告知一覧](releases/pixiv-publication-status.md)を全体照合しました。現行採用版の公開済み15作品の制作資料・画像ハッシュ・原文プロンプトの対応を確認し、第7回・第9回・11月季節イラストのX告知URL漏れを修正しました。X告知7件は完了記録あり、残る8作品は完了記録・URL未確認です。上の日付付き更新欄の未実施・未確認表記は当時の状態で、現在の状態はこの一覧を参照してください。本文Releaseは第10〜13回の投稿完了まで待機中です。
 
-## 2026年11月17日の公開確認
+### 2026年11月17日の公開確認
 
 第10回「案内上手」の[公開記録と採用版制作資料](releases/pixiv-publication-status.md)を追加しました。現行採用版の公開済み作品は16作品、本文は表紙＋第1〜10回の11/14枚です。X告知は報告時点で未実施。本文Releaseは第11〜13回の投稿完了まで待機中です。
 
-## 2026年11月18日の公開確認
+### 2026年11月18日の公開確認
 
 第11回「満場一致」の公開URLを[既存制作資料と公開記録](releases/pixiv-publication-status.md)へ反映しました。現行採用版の公開済み作品は17作品、本文は表紙＋第1〜11回の12/14枚です。X告知は報告時点で未投稿。本文Releaseは第12〜13回の投稿完了まで待機中です。
 
-## 2026年11月19日の公開確認
+### 2026年11月19日の公開確認
 
 第12回「地図の置き場所」の[制作資料・公開記録・X告知URL](releases/pixiv-publication-status.md)を追加しました。公開済み採用版は18作品、本文は表紙＋第1〜12回の13/14枚です。本文Releaseは第13回の投稿完了まで待機します。
 
-## 2026年11月21日の公開記録更新
+### 2026年11月21日の公開記録更新
 
 第13回「次の依頼」の制作資料・公開URL・画像付きX告知を追加しました。第10回「案内上手」のX告知URLも補完しました。第2話・制服設定の予約報告は公開済み一覧に追加していません。
 
-## 2026年11月21日 第1話画像Release公開
+### 2026年11月21日 第1話画像Release公開
 
 [表紙と全13回の完成JPEG14枚・ZIP](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)を公開しました。付属資料を含む18添付すべてを匿名取得し、HTTP 200・容量・SHA-256一致とZIP内18ファイルの一致を確認しました。[検証記録](releases/ep01-public-verification.json)。CC BY 4.0。アプリ用PDFの最新版Releaseは維持し、第2話・制服設定・瀬尾家の未公開作品は追加していません。
 
-## 2026年11月21日 第2話の初回公開
+### 2026年11月21日 第2話の初回公開
 
 第2話「机、ひろがる。」の表紙と第1回「ひらく机」の[制作資料・実使用プロンプト・公開記録](releases/pixiv-publication-status.md)を追加しました。ユーザー提供URLと対応の明示確認が根拠です。公開済み採用版は21作品です。この2件の画像付きX告知は同日19:57 JSTに完了し、X告知完了は13件になりました。第2話第2〜13回の資料・画像は追加せず、第2話の画像Releaseも未作成です。
 
-## 2026年11月22日 第2回と夏服の公開確認
+### 2026年11月22日 第2回と夏服の公開確認
 
 第2話第2回「もうひとつの新居」の制作資料・実使用プロンプトと、既存の夏服設定資料へpixiv公開URL・画像付きX告知URLを反映しました。[公開記録](releases/pixiv-publication-status.md)は23作品、X告知完了15件です。第2話第3〜13回・他の衣装・部室背景v2は公開済み扱いにせず、画像Releaseも追加していません。
 
 こよみLive2Dの[全体計画・残作業](live2d/koyomi/docs/roadmap.md)と[6表情・全身・手の開発資料](live2d/koyomi/development/README.md)を追加しました。安定配布はv31（斜め向き・閉眼中の口線表示を修正、左右独立の眉上下・角度・6毛束の物理演算・顔の6表情・専用笑顔目・視線）、全身や手などの開発資料は試作です。
 
-## 2026年11月23日 第3回と冬服の公開確認
+### 2026年11月23日 第3回と冬服の公開確認
 
 第2話第3回「最初の一個」の制作資料・実使用プロンプトと、冬服室内設定のpixiv公開URLを[公開記録](releases/pixiv-publication-status.md)へ反映しました。公開25作品、X告知完了17件。新規2件も同日18:17 JSTに画像付きX告知を完了し、個別URLを制作資料と公開記録へ追記しました。他の回・衣装・部室背景v2は公開済み扱いせず、画像・Releaseの追加も行っていません。
 
-## 2026年11月24日 第4回とブレザーの公開確認
+### 2026年11月24日 第4回とブレザーの公開確認
 
 第2話第4回「全部できる」の制作資料・実使用プロンプトと、冬服ブレザーの公開URL・画像付きX告知URLを[公開記録](releases/pixiv-publication-status.md)へ反映しました。公開27作品、X告知完了19件です。他の未公開回・衣装・部室背景v2は公開済み扱いせず、画像本体・新しいReleaseは追加していません。
 
-## 2026年11月25日 第5回と冬の外出着の公開確認
+### 2026年11月25日 第5回と冬の外出着の公開確認
 
 第2話第5回「遠くなったもの」の制作資料・実使用プロンプトと、冬の外出着設定の公開URL・画像付きX告知URLを[公開記録](releases/pixiv-publication-status.md)へ反映しました。公開29作品、X告知完了21件。未公開回・衣装・部室背景や非公開の正月所沢版は公開対象へ追加せず、画像本体・新しいReleaseも追加していません。
 
-## 2026年11月26日 第6回と夏の体育着の公開確認
+### 2026年11月26日 第6回と夏の体育着の公開確認
 
 第2話第6回「第一便」の制作資料・実使用プロンプトと、夏の体育着設定の公開URL・画像付きX告知URLを[公開記録](releases/pixiv-publication-status.md)へ反映しました。公開31作品、X告知完了23件です。未公開回・衣装・部室背景、非公開の正月所沢版は公開対象へ追加せず、画像本体・新しいReleaseも追加していません。
 
-## 2026年11月27日 第7回と体育用ジャージの公開確認
+### 2026年11月27日 第7回と体育用ジャージの公開確認
 
 第2話第7回「注文の多い船」の制作資料・実使用プロンプトと体育用ジャージ設定の公開URLを[公開記録](releases/pixiv-publication-status.md)へ反映しました。公開33作品、X告知完了25件。新規2件はユーザーの手動投稿完了報告と作品対応確認に基づき告知URLを追記しました。本文・添付画像は直接未確認です。衣装6案すべてのpixiv公開報告を確認しましたが、新しい画像Releaseは作成していません。未公開回・背景・非公開の正月所沢版は追加していません。
 
-## 2026年11月27日 第4話日本語版の正式公開
+### 2026年11月27日 第4話日本語版の正式公開
 
 [第4話「風と、なかよく。」日本語版](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261127-ep4-ja-v1)を、読み順修正後の最終確認と全4添付の匿名取得検証を経て公開しました。[制作資料](examples/published/ep04-ja/README.md)。最新版JSONへep4_jaを追加し、14言語のダウンロードページから日本語版を選べます。当日の配布対象は日本語版でした。既存51冊・旧URLは保持しています。
 
@@ -213,3 +135,186 @@
 第2話第13回の制作資料とpixiv・XのURLを[公開記録](releases/pixiv-publication-status.md)へ追加しました。
 
 第3話「出張、ためし部！」の表紙と第1回「初めての出張」のpixiv公開報告と画像付きX告知を反映しました。
+
+</details>
+
+## こよみLive2Dモデル
+
+### VTube Studio用 v2
+
+MacのSteam版向けの開発版です。130 msの短いまばたきで白目と虹彩が残る問題を修正し、公式APIで正面と左右8度の両目・片目の閉眼、採用音声Iの口パク同期を確認しました。
+
+- [v2のRelease](https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-vts-v2-short-blink) · [SDK 5.0対応モデルZIP](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/koyomi-vts-v2-short-blink.zip)
+- [導入手順](live2d/koyomi/development/vts-sdk50-v2-short-blink/README.md) · [測定結果（JSON）](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/verification.json) · [修正前後のAPI出力（CSV）](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/blink-api-comparison.csv)
+
+### v38の配布と再生手順
+
+『ためし部』小坂こよみの[Live2Dモデル v38・編集素材・再生手順](live2d/koyomi/README.md)を公開しています。穏やかな顔向き・傾き、まばたき、口の開閉と、前髪・横髪の6毛束の控えめな揺れ、専用の笑顔目・上下左右の視線・6表情に対応しています。
+
+- [モデル・PSD・CMO3・確認動画をZIPでダウンロード](https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-live2d-v38-20261125)
+- 採用音声Iを反映。口との測定差は約12ms。モデル本体は確認済みv36の顔立ち・6表情・髪揺れを保持。
+- [音声付き確認動画](live2d/koyomi/preview/showcase-30s.mp4)／[無音版動画](live2d/koyomi/preview/showcase-30s-silent.mp4)
+- **CC BY 4.0**：独自のモデル、編集素材、画像、モーション、文章、動画の映像部分。[適用範囲](live2d/koyomi/LICENSE.md)を参照してください。
+- **音声の例外**：音声付き動画の「VOICEVOX:春日部つむぎ」の音声部分はCC BY 4.0の対象外です。公式規約に従います。音声単体WAVは同梱せず、配布モデルは無音で再生します。[音声の追加手順](live2d/koyomi/audio/README.md)を用意しています。
+
+<details>
+<summary>人物紹介と顔向きの開発履歴</summary>
+
+![こよみの人物紹介](examples/01-character/assets/adopted.jpg)
+
+- [鼻筋・遠い目・耳の重なりを調整したv34（開発版）](live2d/koyomi/development/v34-depth-study/README.md)
+- [左斜め向きの土台を追加したv35（開発版）](live2d/koyomi/development/v35-left-turn-study/README.md)
+- [左向きの目・鼻・耳を調整したv36（開発版）](live2d/koyomi/development/v36-left-depth-study/README.md)
+- [右80度の専用原画と開閉終点を確認するv37（独立試作）](live2d/koyomi/development/v37-right80-study/README.md)
+
+こよみの[右80度開閉の開発版v39](live2d/koyomi/development/v39-right80-continuous/README.md)も保存しています。45度からの接続は未完成で、通常配布はv38を維持します。
+
+[こよみv40の右80度への切り替え確認モデル](live2d/koyomi/development/v40-right80-switching/README.md)を追加しました。まばたき中の排他的な表示切り替えで二重輪郭を解消し、v38の顔立ち・採用音声I・6表情とv39の開閉を保持しています。連続モーフとは区別しています。
+
+連続モーフ用の[中間原画候補・仮分割PSD v41](live2d/koyomi/development/v41-intermediate-art/README.md)も追加しました。原画準備の段階で、Cubismへの組み込みと動作確認は未完了です。
+
+その原画を17パーツへ分割した[v42の固定中間向きモデル・編集データ・採用音声I付き確認動画](live2d/koyomi/development/v42-mid60-rig/README.md)を追加しました。まばたきと口開閉を実行環境で確認済みです。45〜80度の連続モーフと6表情の統合は未完了です。
+
+[こよみv43の連続変形の検証試作](live2d/koyomi/development/v43-face-turn-study/README.md)を保存しました。v38の顔と音声I・開閉・6表情を使う試作で、右80度の輪郭とv42リグの統合は未完了です。
+
+[こよみv44の目と肌の修正試作](live2d/koyomi/development/v44-eye-skin-study/README.md)を保存しました。採用音声I付き確認動画と編集モデルを収録。右80度とv42リグ統合は引き続き制作中です。
+
+</details>
+
+## 瀬尾凪Live2D口リグ試作
+
+『ためし部』瀬尾凪の正面モデルです。Cubism Viewerで口パクと左右独立のまばたきを確認しました。
+
+- [自己紹介の微笑みを追加した顔角度XYZ v30](live2d/nagi/development/nagi-angle-xyz-v30/)
+- [VTube Studio用 v30モデルZIP](live2d/nagi/development/nagi-angle-xyz-v30/nagi-v30-vtube-studio-sdk50.zip)
+- [導入・検証資料](live2d/nagi/development/nagi-angle-xyz-v30/)
+- [発話でも微笑みを保つよう調整した顔角度XYZ v29](live2d/nagi/development/nagi-angle-xyz-v29/)
+- [凪v29のVTube Studio API追従試験](live2d/nagi/development/nagi-angle-xyz-v29/#vtube-studio-apiでの追従試験)
+- [瀬尾凪の素材と再生手順](live2d/nagi/README.md)
+
+<details>
+<summary>顔向き・呼吸の開発履歴</summary>
+
+- [画面左の髪の外縁の段差を整えた顔角度XYZ v28](live2d/nagi/development/nagi-angle-xyz-v28/)
+- [髪と肩の境目の細い線を整えた顔角度XYZ v27](live2d/nagi/development/nagi-angle-xyz-v27/)
+- [頭を傾けたときの横髪と肩の重なりを整えた顔角度XYZ v26](live2d/nagi/development/nagi-angle-xyz-v26/)
+- [顎の動きに伴う首の横ずれを修正した顔角度XYZ v25](live2d/nagi/development/nagi-angle-xyz-v25/)
+- [耳を覆う毛束と横髪の継ぎ目をなじませた顔角度XYZ v24](live2d/nagi/development/nagi-angle-xyz-v24/)
+- [耳を固定して横髪の重なりを調整した顔角度XYZ v23](live2d/nagi/development/nagi-angle-xyz-v23/)
+- [耳と横髪の重なりを整えた顔角度XYZ v22](live2d/nagi/development/nagi-angle-xyz-v22/)
+- [横向きで顔と髪の幅を保つ顔角度XYZ v21](live2d/nagi/development/nagi-angle-xyz-v21/)
+- [頭の独立回転を試した顔角度XYZ v20](live2d/nagi/development/nagi-angle-xyz-v20/)
+- [＋30°で顎脇の肌色の縁を整えた顔角度XYZ v19](live2d/nagi/development/nagi-angle-xyz-v19/)
+- [左右端の横髪と顎から首を整えた顔角度XYZ v18](live2d/nagi/development/nagi-angle-xyz-v18/)
+- [紹介ショート用の表情と傾きを追加した顔角度XYZ v17](live2d/nagi/development/nagi-angle-xyz-v17/)
+- [肩と胸の呼吸を調整した顔角度XYZ v16](live2d/nagi/development/nagi-angle-xyz-v16/)
+- [呼吸に対応した顔角度XYZ v15](live2d/nagi/development/nagi-angle-xyz-v15/)
+- [横髪の境目を整えた顔角度XYZ v14](live2d/nagi/development/nagi-angle-xyz-v14/)
+- [まばたきと前髪の重なりを整えた顔角度XYZ v13](live2d/nagi/development/nagi-angle-xyz-v13/)
+- [襟の付け根の色をなじませた顔角度 XYZ v3](live2d/nagi/development/nagi-new-front-head-angle-v3/)
+- [髪と襟の境目を整えた顔角度 XYZ v2](live2d/nagi/development/nagi-new-front-head-angle-v2/)
+- [新規正面モデルの顔角度 XYZ v1](live2d/nagi/development/nagi-new-front-head-angle-v1/)
+
+</details>
+
+<details>
+<summary>口パク・音声・再生動画</summary>
+
+- [v8の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v8/nagi-v8-preview.mp4)
+- [顔角度XYZ v9の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v9/nagi-v9-preview.mp4)
+- [顔角度XYZ v10の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v10/nagi-v10-preview.mp4)
+- [顔角度XYZ v11の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v11/nagi-v11-preview.mp4)
+- [顔角度XYZ v12の音声付き通し再生動画](live2d/nagi/development/nagi-angle-xyz-v12/nagi-v12-preview.mp4)
+- [新規正面モデルの口リグ v1](live2d/nagi/development/nagi-new-front-mouth-rig-v1/)
+- [新規正面モデルの口リグ v2](live2d/nagi/development/nagi-new-front-mouth-rig-v2/)
+- [新規正面モデルの波音リツ口パク v1](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v1/)
+- [新規正面モデルの波音リツ口パク v2](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v2/)
+- [新規正面モデルの波音リツ口パク v3](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v3/)
+- [新規正面モデルの波音リツ口パク v4](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v4/)
+- [口パク v4 の波音リツ音声付き通し再生動画](live2d/nagi/development/nagi-new-front-ritsu-preview-v1/nagi-ritsu-v4-preview.mp4)
+- [開閉と口幅を調整した口パク v5 と音声付き動画](live2d/nagi/development/nagi-new-front-ritsu-lipsync-v5/)
+- [口パク v4・v5 の音声付き比較動画4本](live2d/nagi/development/nagi-new-front-ritsu-comparison-v1/)
+- [顔角度 XYZ v3 の波音リツ音声付き通し再生動画](live2d/nagi/development/nagi-head-angle-v3-audio-preview/nagi-head-angle-v3-ritsu-preview.mp4)
+
+</details>
+
+<details>
+<summary>原画・パーツ分け・編集データ</summary>
+
+- [瀬尾凪の新規Live2D用設定画](live2d/nagi/development/nagi-setting-art-v1/)
+- [新しい正面原画とパーツ分けPSD](live2d/nagi/development/nagi-new-front-v1/)
+- [瀬尾凪の描き直した設定画 v2](live2d/nagi/development/nagi-setting-art-v2/)
+- [設定画 v2 に基づく正面原画とパーツ分けPSD](live2d/nagi/development/nagi-new-front-v2/)
+- [正面原画 v2 の下地追加PSDと確認用CMO3](live2d/nagi/development/nagi-new-front-underpaint-v2/)
+- [前髪を隠したときの肌を整えた下地修正版 v3](live2d/nagi/development/nagi-new-front-underpaint-v3/)
+- [左右の目の周りをなじませた下地修正版 v4](live2d/nagi/development/nagi-new-front-underpaint-v4/)
+- [口の下地をなじませた下地修正版 v5](live2d/nagi/development/nagi-new-front-underpaint-v5/)
+- [閉口線・開口輪郭・口内・舌を分けた口パク用PSD](live2d/nagi/development/nagi-new-front-mouth-parts-v1/)
+- [まばたき・視線・眉を追加した新規正面モデル](live2d/nagi/development/nagi-new-front-eye-brow-v1/)
+- [眉と前髪の境目を整えた目・眉リグ v2](live2d/nagi/development/nagi-new-front-eye-brow-v2/)
+
+</details>
+
+## 制作資料
+
+プロンプトを一度送って完成を待つだけでなく、試作を読んで修正し、採用稿を選ぶ工程を重視しています。画像生成AIを使い、作品を自分で確認しながら作りたい方を対象にしています。
+
+### 最初の4コマを作る
+
+1. [準備と最短の手順](docs/quickstart.md)を読む。
+2. [汎用プロンプト集](prompts/README.md)から「人物設定」「脚本」「作画」を順に使う。
+3. [カラー4コマの制作手順](docs/color-workflow.md)に沿い、1本を試作する。
+4. 文字・話者・小物を確認し、[修正プロンプト](prompts/05-local-edit.md)で必要な箇所を直す。
+5. 採用した画像だけを投稿用へ書き出す。画像の完成と外部サイトへの投稿は別の工程です。
+
+必要なものは、文章を扱えるAI、参照画像を渡せる画像生成・編集手段、文字と画像を配置できる編集環境です。特定サービスの契約やAPIを必須にはしていません。既存の作例は内蔵画像生成ツールを使った記録に基づき、個別のモデル名は断定していません。同じ文面でも生成結果は変わります。
+
+### 実際の制作例
+
+| 実例 | 学べること | 完成までの工程 |
+|---|---|---|
+| [1 こよみの人物紹介](examples/01-character/README.md) | 性格に合う表情、人物の同一性、設定画と組版 | 表情を個別生成し、立ち絵・紹介文と合成 |
+| [2 役割分担](examples/02-roles/README.md) | 小物、話者、背景の描き込みと省略 | 全体試作から3コマ目の背景を局所修正 |
+| [3 名前の長さ](examples/03-name/README.md) | 長文、縦書き、紙上の文字の向き | 作画後、長い紙の印字を別画像として変形・合成 |
+| [4 満場一致](examples/04-unanimous/README.md) | 席順、俯瞰、地図の向き、塗りの回復 | 複数の修正指示と正常な色参照を使い分ける |
+
+追加資料として、[瀬尾家の設定と制作例](series/seo/README.md)に三姉妹の設定画、リビング、ギャグ表現、4コマ「宿題の先生」の最新版を収録しています。
+
+[Folimeld macOS Homebrew版ショートの制作記録](examples/shorts/folimeld-macos-homebrew-20261129/README.md)では、小坂こよみ Live2D v38の口パク、画面構成、カット割り、確認記録を紹介しています。
+
+[Folimeld Windows Store・Ubuntu・FreeBSD版ショートの制作記録](examples/shorts/folimeld-windows-ubuntu-freebsd-20261129/README.md)では、各版の画面構成とカット割り、FreeBSD版の口パク調整を紹介しています。
+
+[Mihiraki iOS・Android紹介ショートの制作記録](examples/shorts/mihiraki-mobile-20261129/README.md)では、見開きPDFビューア2本とiOS版PDF Utilityの撮影・編集・確認記録を紹介しています。
+
+### 資料の案内
+
+- [プロンプト一覧](prompts/README.md)：他作品にも使える編集済みテンプレート9本。
+- [ためし部の設定](series/tameshibu.md)：主役4人、追加4人、季節と小物。
+- [採用部室寸法と4方向背景v2の設定](series/tameshibu/clubroom-20261121/README.md)：寸法・壁面・カメラ・制作プロンプト。背景画像本体は未公開・未収録。
+- [採用衣装6案と4人の最新設定](series/tameshibu/wardrobe-20261118/README.md)：夏冬制服・防寒コート・体育着、JPEG/PNG設定画。
+- [瀬尾家の設定](series/seo/README.md)：三姉妹、家庭内の服装と呼び方。
+- [共通の作画方針](docs/art-direction.md)：通常版とギャグ表現、人物と背景の塗り分け。
+- [文字と吹き出し](docs/lettering.md)：縦書き、発言順、紙上の印字。
+- [検索できるPDF](docs/pdf-workflow.md)：冊子構成と検索可能な文字層。
+- [翻訳と地域別編集](docs/localization.md)：会話とオチを保つ翻訳。
+- [採用版と修正記録](docs/versioning.md)：参照画像、版、採用状態の管理。
+- [出典と資料の読み方](docs/sources.md)：実使用文と編集済みテンプレートの区別。
+- [ライセンス](LICENSE.md)：文章・プロンプト・脚本・収録画像はCC BY 4.0。第三者素材の条件は別途維持。
+- [Releasesの公開と移行計画](releases/README.md)：アプリ用PDFとpixiv用画像の配布先・対象・公開状態。
+
+<details>
+<summary>作品と版の違い</summary>
+
+『ためし部』の冊子版はA5縦・右綴じ・8ページ、13本の4コマを収録する設計です。表紙と8ページはカラー、2〜7ページはモノクロが基本です。pixivリメイク版は1本1枚のカラー画像で、改稿した脚本と別の採用記録があります。両者を同じ完成版として扱いません。
+
+『瀬尾家』は三姉妹の家庭での日常を描く別作品です。瀬尾凪は共通の人物ですが、妹や普段着を学校の漫画へ自動的に持ち込みません。『ためし部』のすみれと『瀬尾家』の澄は別人です。
+
+</details>
+
+**初版 2026年11月12日**。[GitHubリポジトリ](https://github.com/tyamada/manga-prompt-kit)で制作資料を公開しています。アプリ用PDF68冊（第1〜3話51冊＋第4話17冊）をReleasesで公開しています。人物紹介4枚はReleasesで公開済み、[第1話本文画像14枚](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)もReleasesで公開済みです。
+
+## ライセンス
+
+本資料集は[CC BY 4.0](LICENSE.md)です。作者名と出典、ライセンスへのリンクを示し、変更があれば表示してください。アプリ本体や第三者フォントのライセンスは変更しません。
+
+作者名：こまいろ日和 / Komairo Hiyori。作画・修正には生成AIを使用しています。最終的な採用判断は制作者が行います。
