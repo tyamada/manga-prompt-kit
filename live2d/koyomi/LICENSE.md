@@ -90,3 +90,5 @@ v70の [比較試写](development/v70-single-left-eyelid/preview/koyomi-v69-v70-
 v70の [同期修正後のViewer実録画](development/v70-single-left-eyelid/preview/viewer-v70-synchronized.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。
 
 v71の [Viewer比較動画](development/v71-left-eyelid-curve/preview/koyomi-v70-v71-viewer-comparison.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。
+
+v72の [半目とまばたきの比較動画](development/v72-half-open-smile/preview/koyomi-v71-v72-smile-comparison.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。

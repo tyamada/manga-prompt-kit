@@ -1,0 +1,51 @@
+{
+  "combinations": 864,
+  "v71_v72_sample_measurements": [
+    {
+      "face_x": -8,
+      "eye_open": 0.45,
+      "v71_left_smile_delta_px": {
+        "ArtMesh10": 0.0,
+        "ArtMesh5": 0.0,
+        "ArtMesh6": 0.0
+      },
+      "v72_left_smile_delta_px": {
+        "ArtMesh10": 7.2093,
+        "ArtMesh5": 7.2093,
+        "ArtMesh6": 5.3337
+      }
+    },
+    {
+      "face_x": 0,
+      "eye_open": 0.45,
+      "v71_left_smile_delta_px": {
+        "ArtMesh10": 0.0,
+        "ArtMesh5": 0.0,
+        "ArtMesh6": 0.0
+      },
+      "v72_left_smile_delta_px": {
+        "ArtMesh10": 7.2078,
+        "ArtMesh5": 7.2078,
+        "ArtMesh6": 5.3337
+      }
+    },
+    {
+      "face_x": 8,
+      "eye_open": 0.45,
+      "v71_left_smile_delta_px": {
+        "ArtMesh10": 0.0,
+        "ArtMesh5": 0.0,
+        "ArtMesh6": 0.0
+      },
+      "v72_left_smile_delta_px": {
+        "ArtMesh10": 7.2093,
+        "ArtMesh5": 7.2093,
+        "ArtMesh6": 5.3337
+      }
+    }
+  ],
+  "unchanged_meshes_except_left_lids_and_sclera": true,
+  "opacities_unchanged": true,
+  "no_triangle_flip_detected": true,
+  "single_closed_line_unchanged": true
+}
