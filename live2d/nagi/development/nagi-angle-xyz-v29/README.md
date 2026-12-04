@@ -15,6 +15,6 @@ v28では閉口から開口へ移ると口角の上がり方が弱まり、口�
 
 Auto-Setup後、顔角度 `FaceAngleX/Y/Z` が `ParamAngleX/Y/Z`、左右の目の開閉 `EyeOpenLeft/Right` が `ParamEyeLOpen/ParamEyeROpen`、視線が `ParamEyeBallX/Y` に割り当てられていることを確認します。口の開閉は `MouthOpen → ParamMouthOpenY`、微笑みは `MouthSmile → ParamMouthSmile`（出力0〜1）を使用します。凪の `ParamMouthForm` は口幅の調整用です。[VTube Studio公式のパラメータ設定](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings)
 
-Cubism Coreで、顔の角度Xが0・±8・±30度の向き、左右独立のまばたき、視線移動、閉口・半開口・全開口での微笑みを含む111通りを比較し、既存ランタイムと描画が一致しました。VTube Studio本体での読み込み、カメラへの追従、微笑みながら話す実機確認は未実施です。
+Cubism Coreで、顔の角度Xが0・±8・±30度の向き、左右独立のまばたき、視線移動、閉口・半開口・全開口での微笑みを含む111通りを比較し、既存ランタイムと描画が一致しました。Steam版 VTube Studio 1.35.10 でモデルを読み込み、既存の紹介ショート用モーションを再生して、顔の向き・視線・口の開閉と微笑みの描画を確認しました。自動セットアップの微笑み出力は `ParamMouthForm` に割り当てられたため、試験機のモデル設定で `ParamMouthSmile` に切り替えました。試験機ではカメラ選択一覧に機器が表示されず、顔の向き・まばたき・視線・微笑みながら話す際のリアルタイム追従は未確認です。
 
 音声クレジットは **VOICEVOX:波音リツ** です。[音声合成クエリ](narration-v2-accent-preview-3-query.json) · [VOICEVOX](https://voicevox.hiroshiba.jp/product/namine_ritsu/) · [波音リツの利用規約](https://www.canon-voice.com/terms/) · [モデル素材と動画の利用条件](../../LICENSE.md)
