@@ -1,0 +1,56 @@
+{
+  "angular_values": [
+    -1,
+    -0.5,
+    0.5,
+    1
+  ],
+  "independent_brow_displacement_original_pixels": {
+    "ParamBrowLAngle": [
+      10.328280280904886,
+      5.164196120179785,
+      5.16411247403778,
+      10.328237059580637
+    ],
+    "ParamBrowRAngle": [
+      11.094505687683034,
+      5.547326794295706,
+      5.547326794295706,
+      11.094505687683034
+    ],
+    "ParamBrowLForm": [
+      12.000045776367188,
+      6.000022888183594,
+      6.000022888183594,
+      12.000045776367188
+    ],
+    "ParamBrowRForm": [
+      12.000045776367188,
+      6.0001220703125,
+      6.000022888183594,
+      12.000144958496094
+    ]
+  },
+  "Core_pose_combinations": 3240,
+  "shared_drawables": 45,
+  "max_shared_vertex_change_original_pixels": 0.0,
+  "same_iris_geometry_open_closed": true,
+  "same_masks": true,
+  "closed_sclera_opacity": 0,
+  "baseline_motions_preserved": 6,
+  "runtime_sha256": {
+    "runtime/expressions/smug.exp3.json": "bce01148650550f503d24af5449a5375d832d5c6990f85676278d2eb67b12ce1",
+    "runtime/expressions/surprise.exp3.json": "df0b1dfce4a0fe3e3147a70154d01fc57acc8f743715ce80b1a1e9104285a440",
+    "runtime/kurumi-v11-introduction.4096/texture_00.png": "29a8cf043eae1d9fc4c152fa2e3a11d2ff808db6ccc164e82e6c8d5a0a4569f2",
+    "runtime/kurumi-v11-introduction.cdi3.json": "cd3c478ea1131cd2b494f4a645c6f84e0672bef64647fab5580e3079fc176dc9",
+    "runtime/kurumi-v11-introduction.moc3": "fde7dacac7411819dff3631a4ce606387490a6de4e474f85acfc8b26f9841f54",
+    "runtime/kurumi-v11-introduction.model3.json": "7707975e24b2d85de1e0883439e11f78f3e34b8f8f7193bd69401db52c8c43d0",
+    "runtime/motions/breathing.motion3.json": "7966f219c2667d3323bd10b9e5e836469d985fe21e99a3902aa85ec3a146e653",
+    "runtime/motions/brow-expression-check.motion3.json": "b14c61fc6a1766ae5837909636262e5c2a1b2c2fe763849e2d3d6ca6e88fe38b",
+    "runtime/motions/front-controls.motion3.json": "f123a4b36301c06944393898ec90117ef408314bda6a3bf54f2c23d43635a0d0",
+    "runtime/motions/front-speech.motion3.json": "dbcc08e60c56ab080fcc8ed4b3818f9bc74b4879d1934201f9a7eae65a30002f",
+    "runtime/motions/introduction-body-tilt.motion3.json": "ded0acdb60e14e355fb1976d57417f9ad87d706aee7b5751c4b266651a62d38c",
+    "runtime/motions/introduction-breathing.motion3.json": "a4656e6de4a5d8080f7db7b864961b17afa34025e72ab20d99ccd9922864694a",
+    "runtime/motions/introduction.motion3.json": "c15b5c25280d4d94142f584201131dbff7f8402df4f3044529b296b95c1a3235"
+  }
+}
