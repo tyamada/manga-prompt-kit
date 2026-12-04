@@ -263,6 +263,8 @@ VTube Studio用開発版 v3は、SDK 5.0対応で、MacのSteam版での読み�
 
 </details>
 
+[顔角度XYZ v31のVTube Studio用開発版](live2d/nagi/development/nagi-angle-xyz-v31/)では、左右の眉を個別に動かせるようにし、胸元の小さな胴体X・Yの動きを追加しました。
+
 ## 折原すみれLive2D
 
 [v11 VTube Studio開発版](live2d/sumire/v11-vtube-studio/README.md)を用意しました。SDK 5.0で書き出し、WindowsのSteam版で読み込み・紹介モーション再生・公式APIによる合成入力を確認しました。調整済み設定を収録し、両目・片目の短いまばたきの測定結果を公開しています。カメラ・マイクによる追従は未検証です。[モデルZIP](live2d/sumire/v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v11-vtube-studio/VTube-Studio.md) · [音声付き比較試写](live2d/sumire/v11-vtube-studio/sumire-v10-v11-comparison.mp4)
