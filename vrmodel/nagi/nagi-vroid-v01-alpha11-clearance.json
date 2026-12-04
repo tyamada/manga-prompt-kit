@@ -1,0 +1,203 @@
+{
+  "blend": "nagi-vroid-v01-alpha11-motion.blend",
+  "blender": "5.3.0",
+  "fps": 60,
+  "frame_start": 1,
+  "frame_end": 145,
+  "frame_count": 145,
+  "contacts": {
+    "rear/blouse": {
+      "contact_frames": 43,
+      "peak_triangle_pairs": 34,
+      "hits": [
+        {
+          "frame": 77,
+          "triangle_pairs": 8
+        },
+        {
+          "frame": 78,
+          "triangle_pairs": 10
+        },
+        {
+          "frame": 79,
+          "triangle_pairs": 24
+        },
+        {
+          "frame": 80,
+          "triangle_pairs": 24
+        },
+        {
+          "frame": 81,
+          "triangle_pairs": 24
+        },
+        {
+          "frame": 82,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 83,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 84,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 85,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 86,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 87,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 88,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 89,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 90,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 91,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 92,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 93,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 94,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 95,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 96,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 97,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 98,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 99,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 100,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 101,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 102,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 103,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 104,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 105,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 106,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 107,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 108,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 109,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 110,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 111,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 112,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 113,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 114,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 115,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 116,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 117,
+          "triangle_pairs": 20
+        },
+        {
+          "frame": 118,
+          "triangle_pairs": 23
+        },
+        {
+          "frame": 119,
+          "triangle_pairs": 8
+        }
+      ]
+    },
+    "rear/skirt": {
+      "contact_frames": 0,
+      "peak_triangle_pairs": 0,
+      "hits": []
+    },
+    "front/blouse": {
+      "contact_frames": 0,
+      "peak_triangle_pairs": 0,
+      "hits": []
+    },
+    "front/skirt": {
+      "contact_frames": 0,
+      "peak_triangle_pairs": 0,
+      "hits": []
+    }
+  }
+}

@@ -1,0 +1,468 @@
+{
+  "blend": "nagi-vroid-v01-alpha10-motion.blend",
+  "blender": "5.3.0",
+  "fps": 60,
+  "frame_start": 1,
+  "frame_end": 145,
+  "frame_count": 145,
+  "contacts": {
+    "rear/blouse": {
+      "contact_frames": 64,
+      "peak_triangle_pairs": 38,
+      "hits": [
+        {
+          "frame": 72,
+          "triangle_pairs": 8
+        },
+        {
+          "frame": 73,
+          "triangle_pairs": 16
+        },
+        {
+          "frame": 74,
+          "triangle_pairs": 26
+        },
+        {
+          "frame": 75,
+          "triangle_pairs": 28
+        },
+        {
+          "frame": 76,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 77,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 78,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 79,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 80,
+          "triangle_pairs": 38
+        },
+        {
+          "frame": 81,
+          "triangle_pairs": 38
+        },
+        {
+          "frame": 82,
+          "triangle_pairs": 38
+        },
+        {
+          "frame": 83,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 84,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 85,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 86,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 87,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 88,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 89,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 90,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 91,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 92,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 93,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 94,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 95,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 96,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 97,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 98,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 99,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 100,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 101,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 102,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 103,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 104,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 105,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 106,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 107,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 108,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 109,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 110,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 111,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 112,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 113,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 114,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 115,
+          "triangle_pairs": 38
+        },
+        {
+          "frame": 116,
+          "triangle_pairs": 38
+        },
+        {
+          "frame": 117,
+          "triangle_pairs": 38
+        },
+        {
+          "frame": 118,
+          "triangle_pairs": 38
+        },
+        {
+          "frame": 119,
+          "triangle_pairs": 38
+        },
+        {
+          "frame": 120,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 121,
+          "triangle_pairs": 36
+        },
+        {
+          "frame": 122,
+          "triangle_pairs": 33
+        },
+        {
+          "frame": 123,
+          "triangle_pairs": 31
+        },
+        {
+          "frame": 124,
+          "triangle_pairs": 28
+        },
+        {
+          "frame": 125,
+          "triangle_pairs": 26
+        },
+        {
+          "frame": 126,
+          "triangle_pairs": 24
+        },
+        {
+          "frame": 127,
+          "triangle_pairs": 22
+        },
+        {
+          "frame": 128,
+          "triangle_pairs": 16
+        },
+        {
+          "frame": 129,
+          "triangle_pairs": 16
+        },
+        {
+          "frame": 130,
+          "triangle_pairs": 16
+        },
+        {
+          "frame": 131,
+          "triangle_pairs": 8
+        },
+        {
+          "frame": 132,
+          "triangle_pairs": 8
+        },
+        {
+          "frame": 133,
+          "triangle_pairs": 8
+        },
+        {
+          "frame": 134,
+          "triangle_pairs": 8
+        },
+        {
+          "frame": 135,
+          "triangle_pairs": 10
+        }
+      ]
+    },
+    "rear/skirt": {
+      "contact_frames": 0,
+      "peak_triangle_pairs": 0,
+      "hits": []
+    },
+    "front/blouse": {
+      "contact_frames": 45,
+      "peak_triangle_pairs": 74,
+      "hits": [
+        {
+          "frame": 101,
+          "triangle_pairs": 6
+        },
+        {
+          "frame": 102,
+          "triangle_pairs": 10
+        },
+        {
+          "frame": 103,
+          "triangle_pairs": 14
+        },
+        {
+          "frame": 104,
+          "triangle_pairs": 16
+        },
+        {
+          "frame": 105,
+          "triangle_pairs": 18
+        },
+        {
+          "frame": 106,
+          "triangle_pairs": 26
+        },
+        {
+          "frame": 107,
+          "triangle_pairs": 28
+        },
+        {
+          "frame": 108,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 109,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 110,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 111,
+          "triangle_pairs": 34
+        },
+        {
+          "frame": 112,
+          "triangle_pairs": 40
+        },
+        {
+          "frame": 113,
+          "triangle_pairs": 40
+        },
+        {
+          "frame": 114,
+          "triangle_pairs": 44
+        },
+        {
+          "frame": 115,
+          "triangle_pairs": 48
+        },
+        {
+          "frame": 116,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 117,
+          "triangle_pairs": 52
+        },
+        {
+          "frame": 118,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 119,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 120,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 121,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 122,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 123,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 124,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 125,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 126,
+          "triangle_pairs": 65
+        },
+        {
+          "frame": 127,
+          "triangle_pairs": 74
+        },
+        {
+          "frame": 128,
+          "triangle_pairs": 64
+        },
+        {
+          "frame": 129,
+          "triangle_pairs": 64
+        },
+        {
+          "frame": 130,
+          "triangle_pairs": 56
+        },
+        {
+          "frame": 131,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 132,
+          "triangle_pairs": 42
+        },
+        {
+          "frame": 133,
+          "triangle_pairs": 32
+        },
+        {
+          "frame": 134,
+          "triangle_pairs": 24
+        },
+        {
+          "frame": 135,
+          "triangle_pairs": 24
+        },
+        {
+          "frame": 136,
+          "triangle_pairs": 24
+        },
+        {
+          "frame": 137,
+          "triangle_pairs": 24
+        },
+        {
+          "frame": 138,
+          "triangle_pairs": 24
+        },
+        {
+          "frame": 139,
+          "triangle_pairs": 28
+        },
+        {
+          "frame": 140,
+          "triangle_pairs": 40
+        },
+        {
+          "frame": 141,
+          "triangle_pairs": 48
+        },
+        {
+          "frame": 142,
+          "triangle_pairs": 50
+        },
+        {
+          "frame": 143,
+          "triangle_pairs": 62
+        },
+        {
+          "frame": 144,
+          "triangle_pairs": 62
+        },
+        {
+          "frame": 145,
+          "triangle_pairs": 62
+        }
+      ]
+    },
+    "front/skirt": {
+      "contact_frames": 0,
+      "peak_triangle_pairs": 0,
+      "hits": []
+    }
+  }
+}
