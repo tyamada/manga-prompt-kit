@@ -7,7 +7,7 @@
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
   "pdf_count": 136,
-  "unique_bytes": 2551562699,
+  "unique_bytes": 2551566065,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -3104,10 +3104,10 @@
       "episode": 8,
       "locale": "en-US",
       "title": "THE TRY-IT CLUB / Episode 8 / The Summer Take-Home Express",
-      "filename": "tameshibu_episode8_en.pdf",
+      "filename": "tameshibu_episode8_2_en.pdf",
       "pages": 8,
-      "bytes": 12524712,
-      "sha256": "fcbc7d6d4f4ec7578d6bbdf4099c62101aa351533bd262256f71774392847c43",
+      "bytes": 12528078,
+      "sha256": "51d64f57471468753a85437611022f8e8a9672c69a7a34dd7e345050c995eb46",
       "language_key": "en",
       "sample_id": "ep8_en",
       "license": "CC-BY-4.0",
@@ -3115,19 +3115,19 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode8_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_en.pdf"
+          "filename": "tameshibu_episode8_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-en-v2/tameshibu_episode8_2_en.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode8_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_en.pdf"
+          "filename": "tameshibu_episode8_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-en-v2/tameshibu_episode8_2_en.pdf"
         }
       ],
-      "edition": "2026-12-04 初版",
+      "edition": "2026-12-04 第2版",
       "published_on": "2026-12-04",
-      "release_tag": "manga-pdf-20261204-ep8-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_en.pdf"
+      "release_tag": "manga-pdf-20261204-ep8-en-v2",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-en-v2/tameshibu_episode8_2_en.pdf"
     },
     {
       "episode": 8,
@@ -3567,9 +3567,9 @@
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。",
   "updated_on": "2026-12-04",
-  "latest_release_tag": "manga-pdf-20261204-ep8-v1",
+  "latest_release_tag": "manga-pdf-20261204-ep8-en-v2",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -3607,7 +3607,11 @@
     },
     {
       "tag": "manga-pdf-20261204-ep8-v1",
-      "pdf_count": 17
+      "pdf_count": 16
+    },
+    {
+      "tag": "manga-pdf-20261204-ep8-en-v2",
+      "pdf_count": 1
     }
   ],
   "legacy_release_fields_scope": "tag_candidate・fixed_tag・release_urlは既存51冊の固定Releaseを示す互換項目。集約一覧の取得にはentries[].new_download_urlを使用し、最新追加版はlatest_release_tag、配布内訳はrelease_groupsを参照。"
