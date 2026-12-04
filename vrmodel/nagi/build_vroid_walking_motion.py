@@ -25,6 +25,9 @@ STOP_FRAMES = 36
 STOP_SETTLE = 42
 CATCH_UP_DELAY = 7
 CATCH_UP_FRAMES = 27
+TURN_START_M = .32
+TURN_LENGTH_M = .92
+TURN_SAMPLES = 230
 
 
 def smooth(x):
@@ -32,13 +35,48 @@ def smooth(x):
     return x*x*(3-2*x)
 
 
+class WalkingPath:
+    """Map straight gait coordinates onto a turn with smooth entry and exit."""
+
+    def __init__(self, degrees):
+        self.angle = math.radians(degrees)
+        self.interval = TURN_LENGTH_M / TURN_SAMPLES
+        self.centers = [Vector((0, -TURN_START_M, 0))]
+        for segment in range(TURN_SAMPLES):
+            heading = self.heading(TURN_START_M + self.interval*(segment+.5))
+            tangent = Vector((math.sin(heading), -math.cos(heading), 0))
+            self.centers.append(self.centers[-1] + self.interval*tangent)
+
+    def heading(self, distance):
+        return self.angle * smooth((distance-TURN_START_M)/TURN_LENGTH_M)
+
+    def map(self, point, origin):
+        local = point-origin
+        distance = -local.y
+        if not self.angle or distance <= TURN_START_M:
+            return point, 0.0
+        heading = self.heading(distance)
+        segment = (distance-TURN_START_M)/self.interval
+        if segment < TURN_SAMPLES:
+            index = int(segment)
+            center = self.centers[index].lerp(self.centers[index+1], segment-index)
+        else:
+            tangent = Vector((math.sin(heading), -math.cos(heading), 0))
+            center = self.centers[-1] + (distance-TURN_START_M-TURN_LENGTH_M)*tangent
+        lateral = Vector((local.x*math.cos(heading), local.x*math.sin(heading), local.z))
+        return origin+center+lateral, heading
+
+
 def aim(obj, point):
     obj.rotation_euler = (point-obj.location).to_track_quat("-Z","Y").to_euler()
 
 
-def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False):
+def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False, turn_degrees=0):
     if hashlib.sha256(source.read_bytes()).hexdigest() != source_sha:
         raise ValueError("Source VRM SHA-256 does not match")
+    if not -45 <= turn_degrees <= 45 or (turn_degrees and not (from_stand and to_stand)):
+        raise ValueError("Use a turn of up to 45 degrees with both transitions")
+    path = WalkingPath(turn_degrees)
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete()
     assert bpy.ops.import_scene.vrm(filepath=str(source)) == {"FINISHED"}
@@ -52,6 +90,8 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
     basis = rig.matrix_world.to_3x3().copy()
     inverse = basis.inverted()
     origin = rig.location.copy()
+    rig.rotation_mode = "QUATERNION"
+    initial_orientation = rig.rotation_quaternion.copy()
 
     def bone(name):
         item = rig.pose.bones[getattr(refs,name).node.bone_name]
@@ -157,6 +197,8 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
             target.y += travel + half - 2*half*smooth(u) + stride*(1-STANCE)*bow
             target.z += .105*math.sin(math.pi*u)**2
             pitch = 15*math.sin(2*math.pi*u)
+        target, foot_heading = path.map(target, origin)
+        foot_yaw = Matrix.Rotation(foot_heading, 3, "Z").to_quaternion()
         for item in (thigh, shin, foot):
             item.location = (0, 0, 0)
             item.rotation_quaternion = (1, 0, 0, 0)
@@ -170,19 +212,19 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
         if distance >= a+b:
             raise ValueError(f"Unreachable ankle target: {distance:.4f} >= {a+b:.4f}")
         direction = axis.normalized()
-        plane = Vector((0,-1,0))
+        plane = root_yaw @ Vector((0,-1,0))
         outward = (plane-direction*plane.dot(direction)).normalized()
         length = (a*a-b*b+distance*distance)/(2*distance)
         knee = hip + direction*length + outward*math.sqrt(max(0,a*a-length*length))
         steer(thigh,shin,knee)
         steer(shin,foot,target)
         rest = (basis @ foot.bone.matrix_local.to_3x3()).to_quaternion()
-        desired = Matrix.Rotation(math.radians(pitch),3,"X").to_quaternion() @ rest
+        desired = foot_yaw @ Matrix.Rotation(math.radians(pitch),3,"X").to_quaternion() @ rest
         world_ankle = rig.matrix_world @ foot.head
-        foot.matrix = Matrix.Translation(foot.head) @ (inverse @ desired.to_matrix()).to_4x4()
+        foot.matrix = Matrix.Translation(foot.head) @ (inverse @ root_yaw.inverted().to_matrix() @ desired.to_matrix()).to_4x4()
         bpy.context.view_layer.update()
         assert (world_ankle-target).length < .012, (world_ankle, target)
-        return planted, target, world_ankle
+        return planted, target, world_ankle, foot_heading
 
     markers = [(1,"Walk start"),(34,"Head tilt starts"),(67,"Peak tilt"),(133,"Release tilt"),(166,"Head level"),(199,"Walk end")]
     if from_stand:
@@ -201,6 +243,13 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
             (walk_offset+STOP_START+CATCH_UP_DELAY+CATCH_UP_FRAMES+1, "Feet together"),
             (walk_offset+STOP_START+STOP_FRAMES+1, "Standing / springs settle"),
         ])
+    turn_frames = None
+    if turn_degrees:
+        turn_frames = [walk_offset+1+math.ceil((distance+entry_travel)*FPS/SPEED)
+                       for distance in (TURN_START_M, TURN_START_M+TURN_LENGTH_M)]
+        direction = "left" if turn_degrees > 0 else "right"
+        markers.extend([(turn_frames[0], f"Turn {direction} begins"),
+                        (turn_frames[1], "New heading")])
     for frame,label in markers:
         scene.timeline_markers.new(label,frame=frame)
 
@@ -208,7 +257,7 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
     foot_checks = []
     spring.enable_animation = True
     try:
-        # Warm up the springs on one gait cycle before exposing frame 1.
+        # When requested, simulate the hidden walking start before recording.
         for step in range(scene.frame_end+hidden_prefix):
             frame = step+1
             walking = step >= prefix
@@ -243,7 +292,9 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
             if not to_stand:
                 envelope *= 1-smooth((frame-prefix-133)/33)
             drop = -.006 + blend*(-.062-.013*math.cos(2*angle))
-            rig.location = origin + Vector((sway,travel,drop))
+            rig.location, heading = path.map(origin + Vector((sway,travel,drop)), origin)
+            root_yaw = Matrix.Rotation(heading, 3, "Z").to_quaternion()
+            rig.rotation_quaternion = root_yaw @ initial_orientation
             turn(hips,("Z",mirror*5*blend*math.cos(angle)),("Y",mirror*2*blend*math.sin(angle)))
             turn(spine,("Z",-mirror*4*blend*math.cos(angle)))
             turn(chest,("Z",-mirror*7*blend*math.cos(angle)),("X",2*blend))
@@ -262,21 +313,25 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
             solver.update_pose_bone_rotations(bpy.context,1/FPS)
             if step < hidden_prefix:
                 continue
-            samples.append((rig.location.copy(),{name:item.rotation_quaternion.copy() for name,item in animated.items()}))
+            samples.append((rig.location.copy(),rig.rotation_quaternion.copy(),
+                            {name:item.rotation_quaternion.copy() for name,item in animated.items()}))
             foot_checks.append(contacts)
     finally:
         spring.enable_animation = False
 
-    for frame,(location,rotations) in enumerate(samples,1):
+    for frame,(location,orientation,rotations) in enumerate(samples,1):
         rig.location=location
         rig.keyframe_insert(data_path="location",frame=frame)
+        if turn_degrees:
+            rig.rotation_quaternion = orientation
+            rig.keyframe_insert(data_path="rotation_quaternion",frame=frame)
         for name,rotation in rotations.items():
             item=animated[name]
             item.rotation_quaternion=rotation
             item.keyframe_insert(data_path="rotation_quaternion",frame=frame)
-    for frame,(location,_) in enumerate(samples,1):
-        target=Vector((0,location.y,.85))
-        camera.location=target+Vector((2.5,-3.8,.36))
+    for frame,(location,orientation,_) in enumerate(samples,1):
+        target=Vector((location.x if turn_degrees else 0,location.y,.85))
+        camera.location=target+(orientation @ initial_orientation.inverted()) @ Vector((2.5,-3.8,.36))
         aim(camera,target)
         camera.keyframe_insert(data_path="location",frame=frame)
         camera.keyframe_insert(data_path="rotation_euler",frame=frame)
@@ -288,13 +343,18 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
     scene.render.filepath="//walk.png"
     bpy.ops.file.pack_all()
     bpy.ops.wm.save_as_mainfile(filepath=str(output.resolve()))
-    max_error=max((target-ankle).length for sample in foot_checks for _,target,ankle in sample)
+    max_error=max((target-ankle).length for sample in foot_checks for _,target,ankle,_ in sample)
     stance_slip=max((previous[2]-current[2]).length
                     for a,b in zip(foot_checks,foot_checks[1:])
                     for previous,current in zip(a,b) if previous[0] and current[0])
+    stance_yaw_slip=max(abs(previous[3]-current[3])
+                       for a,b in zip(foot_checks,foot_checks[1:])
+                       for previous,current in zip(a,b) if previous[0] and current[0])
     output.with_suffix(".gait.json").write_text(json.dumps({
         "source_sha256":source_sha,"tilt_degrees":tilt,"fps":FPS,"frames":scene.frame_end,
         "spring_preroll_frames":hidden_prefix,
+        "turn_degrees":turn_degrees,"turn_frames":turn_frames,
+        "max_stance_yaw_slip_per_frame_degrees":math.degrees(stance_yaw_slip),
         "to_stand":to_stand,"braking_foot":lead_foot if to_stand else None,
         "brake_landing_frame":walk_offset+STOP_START+1 if to_stand else None,
         "catch_up_landing_frame":walk_offset+STOP_START+CATCH_UP_DELAY+CATCH_UP_FRAMES+1 if to_stand else None,
@@ -313,6 +373,7 @@ if __name__=="__main__":
     parser.add_argument("--source-sha", default=SOURCE_SHA)
     parser.add_argument("--from-stand", action="store_true", help="Include the transition from standing to walking")
     parser.add_argument("--to-stand", action="store_true", help="Include the transition from walking to standing")
+    parser.add_argument("--turn-degrees", type=float, default=0, help="Heading change in degrees (positive left)")
     parser.add_argument("--lead-foot", choices=("left", "right"), default="left")
     args=parser.parse_args(sys.argv[sys.argv.index("--")+1:])
     bake(**vars(args))
