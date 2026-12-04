@@ -601,7 +601,7 @@ cdc4022b6118b8d1775f0e91baadd8345e315a6be8ebdd28cbd4c305a5780aad  development/na
 9d4edc77dc81f6698d5449377705a19671b8c936a20e760df61bc0b9c76f5731  development/nagi-angle-xyz-v29/nagi-v28-v29-spoken-smile-comparison.mp4
 d0814a18086e316856360c279afc64eb287e9cf8533a77b5efdae8fe0af1f93d  development/nagi-angle-xyz-v29/nagi-v28-v29-spoken-smile-detail.png
 0bcba1f38fba077bb24cebaaf07a78220b3d77e56ff0087f7e72ae7ea81bc04f  development/nagi-angle-xyz-v29/narration-v2-accent-preview-3-query.json
-00d4e4fe5dbcc3edb956b1094ac83e74fef4a8c1e3541eeca4f74b7f90e9d9d8  development/nagi-angle-xyz-v29/README.md
+9663de866e73bbdead70a5c9e452c90bd17875e785b9f4943b78052bf2ee4512  development/nagi-angle-xyz-v29/README.md
 53097a91a9a94059f89f4560b7e2c5ba0d76b2b4b6d5a7a8301d835b19a76557  development/nagi-angle-xyz-v29/runtime/breath-loop.motion3.json
 055e2ca7a316988a55f80730029aa3df26c9c22749ed62501deda061715fd4ca  development/nagi-angle-xyz-v29/runtime/endpoint-check.motion3.json
 b69a24761635e66db9a7f7a7ff60346592367b1c3a4bd0a13b6cab9ad1e7510a  development/nagi-angle-xyz-v29/runtime/nagi-angle-xyz-v29.2048/texture_00.png
@@ -615,3 +615,7 @@ b69a24761635e66db9a7f7a7ff60346592367b1c3a4bd0a13b6cab9ad1e7510a  development/na
 0ad8982c9d9ea97f13278bff7c79b84aefa347fea3992dc611ec6742bb0789a1  development/nagi-angle-xyz-v29/runtime-vts-sdk50/nagi-v29-sdk50.cdi3.json
 b948211c4ac61d26c5408013abceb7099e2b2419398c8c1729e9b147ea4c9ee9  development/nagi-angle-xyz-v29/runtime-vts-sdk50/nagi-v29-sdk50.moc3
 7f6379ea5e906c53fd09d3c9a0b6ca8ab35f28d29c17636c0884ad347b8a383a  development/nagi-angle-xyz-v29/runtime-vts-sdk50/nagi-v29-sdk50.model3.json
+7566775ab1624a20e57d20d2847ac4ab9f38e09982aac776a6db3f163dbcf61c  development/nagi-angle-xyz-v29/nagi-v29-vts-api-comparison.mp4
+b4c7ee9660f87cc412de0d5893a3e1a72d4f2f6ebe6dec62186b69e780269ec5  development/nagi-angle-xyz-v29/nagi-v29-vts-api-results.zip
+45e343e78123c035c142498ab9bfe5ae4acb10a9cac9a0d4b5ffe6615c7ef9c0  development/nagi-angle-xyz-v29/test-vts-tracking.mjs
+3be437c9ee8c8a6d86efef07146ade0fe7af4d4d7764ca9c8f1085573064ce1a  development/nagi-angle-xyz-v29/summarize-vts-tracking.py

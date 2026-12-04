@@ -102,6 +102,8 @@
 
 半開口と全開口で口角が微笑みに追随するよう調整しました。[モデル・拡大比較・音声付き動画](development/nagi-angle-xyz-v29/)
 
+[VTube Studio SDK 5.0版のAPI追従試験・比較動画・測定CSV](development/nagi-angle-xyz-v29/#vtube-studio-apiでの追従試験)を追加しました。
+
 ## 顔角度XYZ v28
 
 冒頭で顔を向けたときに画面左の髪の外縁に出る段差を調整しました。[モデル・拡大比較・音声付き動画](development/nagi-angle-xyz-v28/)
