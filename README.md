@@ -269,6 +269,8 @@ VTube Studio用開発版 v3は、SDK 5.0対応で、MacのSteam版での読み�
 
 [v11 VTube Studio開発版](live2d/sumire/v11-vtube-studio/README.md)を用意しました。SDK 5.0で書き出し、WindowsのSteam版で読み込み・紹介モーション再生・公式APIによる合成入力を確認しました。調整済み設定を収録し、両目・片目の短いまばたきの測定結果を公開しています。カメラ・マイクによる追従は未検証です。[モデルZIP](live2d/sumire/v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v11-vtube-studio/VTube-Studio.md) · [音声付き比較試写](live2d/sumire/v11-vtube-studio/sumire-v10-v11-comparison.mp4)
 
+[v12 VTube Studio開発版](live2d/sumire/v12-vts-tracking/README.md)では左右の眉入力を分け、胸元に小さな胴体X・Yの動きを追加しました。WindowsのSteam版で公式APIによる追従と紹介モーションの再生を確認しました。実カメラ・実マイクは未検証です。[モデルZIP](live2d/sumire/v12-vts-tracking/sumire-v12-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v12-vts-tracking/VTube-Studio.md) · [比較と音声付き紹介](https://tyamada.github.io/manga-prompt-kit/#sumire-v12-tracking)
+
 ## 制作資料
 
 プロンプトを一度送って完成を待つだけでなく、試作を読んで修正し、採用稿を選ぶ工程を重視しています。画像生成AIを使い、作品を自分で確認しながら作りたい方を対象にしています。

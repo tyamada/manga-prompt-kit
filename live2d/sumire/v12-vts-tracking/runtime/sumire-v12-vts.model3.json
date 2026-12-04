@@ -1,0 +1,44 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "sumire-v12-vts.moc3",
+    "Textures": [
+      "sumire-v12-vts.2048/texture_00.png"
+    ],
+    "DisplayInfo": "sumire-v12-vts.cdi3.json",
+    "Motions": {
+      "Introduction": [
+        {
+          "File": "motions/sumire-introduction.motion3.json"
+        }
+      ],
+      "Acceptance": [
+        {
+          "File": "motions/sumire-rig-acceptance.motion3.json"
+        }
+      ],
+      "IntroductionTilt": [
+        {
+          "File": "motions/sumire-introduction-tilt.motion3.json"
+        }
+      ],
+      "IntroductionTracking": [
+        {
+          "File": "motions/sumire-introduction-tracking.motion3.json"
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": []
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": []
+    }
+  ]
+}
