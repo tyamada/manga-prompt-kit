@@ -13,6 +13,7 @@ parser.add_argument("out", type=Path)
 parser.add_argument("--roll-scale", type=float, default=1.0)
 parser.add_argument("--output-stem", default="nagi-vroid-v01-alpha10")
 parser.add_argument("--no-render", action="store_true")
+parser.add_argument("--body-motion", choices=("arm", "twist", "bend", "combined"))
 args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
 source, out = args.source, args.out
 out.mkdir(exist_ok=True)
@@ -38,13 +39,14 @@ bottom, top = min(p.z for p in points), max(p.z for p in points)
 height = top-bottom
 bones = extension.humanoid.human_bones
 head = arm.matrix_world @ arm.data.bones[bones.head.node.bone_name].head_local
+relaxed_arms = {}
 for side in (bones.left_upper_arm, bones.right_upper_arm):
     bone = arm.pose.bones[side.node.bone_name]
     sign = 1 if (arm.matrix_world @ bone.head).x > 0 else -1
     axis = arm.matrix_world.to_3x3() @ bone.matrix.to_3x3()
     bone.rotation_mode = "QUATERNION"
     bone.rotation_quaternion = (axis.inverted() @ Matrix.Rotation(math.radians(sign * 63), 3, "Y") @ axis).to_quaternion()
-
+    relaxed_arms[sign] = (bone, axis)
 camera_data = bpy.data.cameras.new("Review Camera")
 camera = bpy.data.objects.new("Review Camera", camera_data)
 scene.collection.objects.link(camera)
@@ -118,7 +120,21 @@ def turn(pair, degrees, axis_name):
 head_rig = rig_bone(bones.head)
 neck_rig = rig_bone(bones.neck)
 eyes = [rig_bone(ref) for ref in (bones.left_eye, bones.right_eye)]
+body_tracks = []
+if args.body_motion:
+    side = -1 if args.roll_scale > 0 else 1
+    if args.body_motion in ("arm", "combined"):
+        body_tracks.append((relaxed_arms[side], "Y", side * 63, side * 18))
+    for ref, twist, bend in ((bones.spine, 8, 6), (bones.chest, 12, 9)):
+        if args.body_motion == "twist":
+            body_tracks.append((rig_bone(ref), "Z", 0, twist * side))
+        elif args.body_motion == "bend":
+            body_tracks.append((rig_bone(ref), "X", 0, bend))
+        elif args.body_motion == "combined":
+            body_tracks.append((rig_bone(ref), "XZ", 0, (bend, twist * side)))
+
 animated = {bone.name: bone for bone, _ in [head_rig, neck_rig, *eyes]}
+animated.update({bone.name: bone for (bone, _), _, _, _ in body_tracks})
 for chain in spring.springs:
     for joint in list(chain.joints)[:-1]:
         name = joint.node.bone_name
@@ -155,6 +171,17 @@ for start, end in zip(beats, beats[1:]):
         turn(neck_rig, neck_tilt * args.roll_scale, "Y")
         for eye in eyes:
             turn(eye, gaze, "Z")
+        if args.body_motion:
+            amount = tilt / -8
+            for track, axis_name, start_angle, end_angle in body_tracks:
+                if axis_name == "XZ":
+                    bone, basis = track
+                    bend, twist = end_angle
+                    rotation = (Matrix.Rotation(math.radians(twist * amount), 3, "Z") @
+                                Matrix.Rotation(math.radians(bend * amount), 3, "X"))
+                    bone.rotation_quaternion = (basis.inverted() @ rotation @ basis).to_quaternion()
+                else:
+                    turn(track, start_angle + (end_angle - start_angle) * amount, axis_name)
         bpy.context.view_layer.update()
         solver.update_pose_bone_rotations(bpy.context, 1/60)
         for name, bone in animated.items():
@@ -173,10 +200,10 @@ shots = [(1, "neutral"), (29, "interest"), (39, "interest-blink"),
          (101, "questioning-blink-vowel"), (145, "neutral-return")]
 if args.no_render:
     shots = []
-    target = Vector((0, 0, 1.43))
+    target = Vector((0, 0, 1.14 if args.body_motion else 1.43))
     camera.location = target + Vector((0, -3, 0))
     aim(camera, target)
-    camera_data.ortho_scale = .55
+    camera_data.ortho_scale = 1.15 if args.body_motion else .55
     scene.render.resolution_x = scene.render.resolution_y = 640
     scene.frame_set(84)
 else:
@@ -201,4 +228,7 @@ bpy.ops.wm.save_as_mainfile(filepath=str(out / f"{args.output_stem}-motion.blend
     "beats": [(frame, label, values, gaze, tilt * args.roll_scale, neck_tilt * args.roll_scale)
               for frame, label, values, gaze, tilt, neck_tilt in beats],
     "front_shots": shots,
+    **({"body_motion": args.body_motion,
+        "body_tracks": [{"bone": bone.name, "rotation_axes": axis, "start_degrees": start, "peak_degrees": end}
+                        for (bone, _), axis, start, end in body_tracks]} if args.body_motion else {}),
 }, indent=2), encoding="utf-8")

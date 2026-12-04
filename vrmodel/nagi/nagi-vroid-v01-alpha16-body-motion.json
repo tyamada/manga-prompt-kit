@@ -1,0 +1,880 @@
+{
+  "vrm_version": "v01-alpha15",
+  "sha256": "29dd4e480c22995ca9af0577d9884bad3bda446cc211cec77835d01f7f23a101",
+  "runs": {
+    "arm-same": {
+      "head_roll_degrees": -12.0,
+      "neck_roll_degrees": -4.5,
+      "body_tracks": [
+        {
+          "bone": "J_Bip_R_UpperArm",
+          "rotation_axes": "Y",
+          "start_degrees": -63,
+          "peak_degrees": -18
+        }
+      ],
+      "tilt_only_contact_frames": {
+        "rear/blouse": 0,
+        "rear/skirt": 0,
+        "front/blouse": 0,
+        "front/skirt": 0
+      },
+      "blend": "nagi-vroid-v01-alpha16-arm-same-motion.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 145,
+      "frame_count": 145,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "illustration_frame": 84,
+      "rear_blouse_bones_at_illustration_frame": {}
+    },
+    "arm-opposite": {
+      "head_roll_degrees": 12.0,
+      "neck_roll_degrees": 4.5,
+      "body_tracks": [
+        {
+          "bone": "J_Bip_L_UpperArm",
+          "rotation_axes": "Y",
+          "start_degrees": 63,
+          "peak_degrees": 18
+        }
+      ],
+      "tilt_only_contact_frames": {
+        "rear/blouse": 0,
+        "rear/skirt": 0,
+        "front/blouse": 0,
+        "front/skirt": 0
+      },
+      "blend": "nagi-vroid-v01-alpha16-arm-opposite-motion.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 145,
+      "frame_count": 145,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "illustration_frame": 84,
+      "rear_blouse_bones_at_illustration_frame": {}
+    },
+    "twist-same": {
+      "head_roll_degrees": -12.0,
+      "neck_roll_degrees": -4.5,
+      "body_tracks": [
+        {
+          "bone": "J_Bip_C_Spine",
+          "rotation_axes": "Z",
+          "start_degrees": 0,
+          "peak_degrees": -8
+        },
+        {
+          "bone": "J_Bip_C_Chest",
+          "rotation_axes": "Z",
+          "start_degrees": 0,
+          "peak_degrees": -12
+        }
+      ],
+      "tilt_only_contact_frames": {
+        "rear/blouse": 0,
+        "rear/skirt": 0,
+        "front/blouse": 0,
+        "front/skirt": 0
+      },
+      "blend": "nagi-vroid-v01-alpha16-twist-same-motion.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 145,
+      "frame_count": 145,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 22,
+          "peak_triangle_pairs": 144,
+          "hits": [
+            {
+              "frame": 79,
+              "triangle_pairs": 24
+            },
+            {
+              "frame": 80,
+              "triangle_pairs": 67
+            },
+            {
+              "frame": 81,
+              "triangle_pairs": 110
+            },
+            {
+              "frame": 82,
+              "triangle_pairs": 128
+            },
+            {
+              "frame": 83,
+              "triangle_pairs": 132
+            },
+            {
+              "frame": 84,
+              "triangle_pairs": 144
+            },
+            {
+              "frame": 85,
+              "triangle_pairs": 138
+            },
+            {
+              "frame": 86,
+              "triangle_pairs": 89
+            },
+            {
+              "frame": 87,
+              "triangle_pairs": 37
+            },
+            {
+              "frame": 88,
+              "triangle_pairs": 31
+            },
+            {
+              "frame": 89,
+              "triangle_pairs": 25
+            },
+            {
+              "frame": 90,
+              "triangle_pairs": 18
+            },
+            {
+              "frame": 136,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 137,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 138,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 139,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 140,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 141,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 142,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 143,
+              "triangle_pairs": 12
+            },
+            {
+              "frame": 144,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 145,
+              "triangle_pairs": 10
+            }
+          ]
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "illustration_frame": 84,
+      "rear_blouse_bones_at_illustration_frame": {
+        "J_Sec_Hair4_14": 78,
+        "J_Sec_Hair3_14": 44
+      }
+    },
+    "twist-opposite": {
+      "head_roll_degrees": 12.0,
+      "neck_roll_degrees": 4.5,
+      "body_tracks": [
+        {
+          "bone": "J_Bip_C_Spine",
+          "rotation_axes": "Z",
+          "start_degrees": 0,
+          "peak_degrees": 8
+        },
+        {
+          "bone": "J_Bip_C_Chest",
+          "rotation_axes": "Z",
+          "start_degrees": 0,
+          "peak_degrees": 12
+        }
+      ],
+      "tilt_only_contact_frames": {
+        "rear/blouse": 0,
+        "rear/skirt": 0,
+        "front/blouse": 0,
+        "front/skirt": 0
+      },
+      "blend": "nagi-vroid-v01-alpha16-twist-opposite-motion.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 145,
+      "frame_count": 145,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 23,
+          "peak_triangle_pairs": 122,
+          "hits": [
+            {
+              "frame": 78,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 79,
+              "triangle_pairs": 24
+            },
+            {
+              "frame": 80,
+              "triangle_pairs": 57
+            },
+            {
+              "frame": 81,
+              "triangle_pairs": 95
+            },
+            {
+              "frame": 82,
+              "triangle_pairs": 106
+            },
+            {
+              "frame": 83,
+              "triangle_pairs": 106
+            },
+            {
+              "frame": 84,
+              "triangle_pairs": 118
+            },
+            {
+              "frame": 85,
+              "triangle_pairs": 122
+            },
+            {
+              "frame": 86,
+              "triangle_pairs": 71
+            },
+            {
+              "frame": 87,
+              "triangle_pairs": 37
+            },
+            {
+              "frame": 88,
+              "triangle_pairs": 35
+            },
+            {
+              "frame": 89,
+              "triangle_pairs": 25
+            },
+            {
+              "frame": 90,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 136,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 137,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 138,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 139,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 140,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 141,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 142,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 143,
+              "triangle_pairs": 12
+            },
+            {
+              "frame": 144,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 145,
+              "triangle_pairs": 10
+            }
+          ]
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "illustration_frame": 85,
+      "rear_blouse_bones_at_illustration_frame": {
+        "J_Sec_Hair3_11": 30,
+        "J_Sec_Hair4_11": 62
+      }
+    },
+    "bend-same": {
+      "head_roll_degrees": -12.0,
+      "neck_roll_degrees": -4.5,
+      "body_tracks": [
+        {
+          "bone": "J_Bip_C_Spine",
+          "rotation_axes": "X",
+          "start_degrees": 0,
+          "peak_degrees": 6
+        },
+        {
+          "bone": "J_Bip_C_Chest",
+          "rotation_axes": "X",
+          "start_degrees": 0,
+          "peak_degrees": 9
+        }
+      ],
+      "tilt_only_contact_frames": {
+        "rear/blouse": 0,
+        "rear/skirt": 0,
+        "front/blouse": 0,
+        "front/skirt": 0
+      },
+      "blend": "nagi-vroid-v01-alpha16-bend-same-motion.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 145,
+      "frame_count": 145,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "illustration_frame": 84,
+      "rear_blouse_bones_at_illustration_frame": {}
+    },
+    "bend-opposite": {
+      "head_roll_degrees": 12.0,
+      "neck_roll_degrees": 4.5,
+      "body_tracks": [
+        {
+          "bone": "J_Bip_C_Spine",
+          "rotation_axes": "X",
+          "start_degrees": 0,
+          "peak_degrees": 6
+        },
+        {
+          "bone": "J_Bip_C_Chest",
+          "rotation_axes": "X",
+          "start_degrees": 0,
+          "peak_degrees": 9
+        }
+      ],
+      "tilt_only_contact_frames": {
+        "rear/blouse": 0,
+        "rear/skirt": 0,
+        "front/blouse": 0,
+        "front/skirt": 0
+      },
+      "blend": "nagi-vroid-v01-alpha16-bend-opposite-motion.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 145,
+      "frame_count": 145,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "illustration_frame": 84,
+      "rear_blouse_bones_at_illustration_frame": {}
+    },
+    "combined-same": {
+      "head_roll_degrees": -16.0,
+      "neck_roll_degrees": -6.0,
+      "body_tracks": [
+        {
+          "bone": "J_Bip_R_UpperArm",
+          "rotation_axes": "Y",
+          "start_degrees": -63,
+          "peak_degrees": -18
+        },
+        {
+          "bone": "J_Bip_C_Spine",
+          "rotation_axes": "XZ",
+          "start_degrees": 0,
+          "peak_degrees": [
+            6,
+            -8
+          ]
+        },
+        {
+          "bone": "J_Bip_C_Chest",
+          "rotation_axes": "XZ",
+          "start_degrees": 0,
+          "peak_degrees": [
+            9,
+            -12
+          ]
+        }
+      ],
+      "tilt_only_contact_frames": {
+        "rear/blouse": 0,
+        "rear/skirt": 0,
+        "front/blouse": 0,
+        "front/skirt": 0
+      },
+      "blend": "nagi-vroid-v01-alpha16-combined-same-motion.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 145,
+      "frame_count": 145,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 33,
+          "peak_triangle_pairs": 10,
+          "hits": [
+            {
+              "frame": 83,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 84,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 85,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 86,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 87,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 88,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 89,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 90,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 91,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 92,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 93,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 94,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 95,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 96,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 97,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 98,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 99,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 100,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 101,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 102,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 103,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 104,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 105,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 106,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 107,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 108,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 109,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 110,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 111,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 112,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 113,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 114,
+              "triangle_pairs": 8
+            },
+            {
+              "frame": 115,
+              "triangle_pairs": 8
+            }
+          ]
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "illustration_frame": 83,
+      "rear_blouse_bones_at_illustration_frame": {
+        "J_Sec_Hair2_10": 12
+      }
+    },
+    "combined-opposite": {
+      "head_roll_degrees": 16.0,
+      "neck_roll_degrees": 6.0,
+      "body_tracks": [
+        {
+          "bone": "J_Bip_L_UpperArm",
+          "rotation_axes": "Y",
+          "start_degrees": 63,
+          "peak_degrees": 18
+        },
+        {
+          "bone": "J_Bip_C_Spine",
+          "rotation_axes": "XZ",
+          "start_degrees": 0,
+          "peak_degrees": [
+            6,
+            8
+          ]
+        },
+        {
+          "bone": "J_Bip_C_Chest",
+          "rotation_axes": "XZ",
+          "start_degrees": 0,
+          "peak_degrees": [
+            9,
+            12
+          ]
+        }
+      ],
+      "tilt_only_contact_frames": {
+        "rear/blouse": 0,
+        "rear/skirt": 0,
+        "front/blouse": 0,
+        "front/skirt": 0
+      },
+      "blend": "nagi-vroid-v01-alpha16-combined-opposite-motion.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 145,
+      "frame_count": 145,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 26,
+          "peak_triangle_pairs": 14,
+          "hits": [
+            {
+              "frame": 89,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 90,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 91,
+              "triangle_pairs": 12
+            },
+            {
+              "frame": 92,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 93,
+              "triangle_pairs": 10
+            },
+            {
+              "frame": 94,
+              "triangle_pairs": 12
+            },
+            {
+              "frame": 95,
+              "triangle_pairs": 12
+            },
+            {
+              "frame": 96,
+              "triangle_pairs": 12
+            },
+            {
+              "frame": 97,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 98,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 99,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 100,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 101,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 102,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 103,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 104,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 105,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 106,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 107,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 108,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 109,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 110,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 111,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 112,
+              "triangle_pairs": 14
+            },
+            {
+              "frame": 113,
+              "triangle_pairs": 12
+            },
+            {
+              "frame": 114,
+              "triangle_pairs": 8
+            }
+          ]
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "illustration_frame": 90,
+      "rear_blouse_bones_at_illustration_frame": {
+        "J_Sec_Hair2_02": 14
+      }
+    }
+  }
+}
