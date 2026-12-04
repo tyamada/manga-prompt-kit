@@ -27,9 +27,9 @@ def aim(obj, point):
     obj.rotation_euler = (point-obj.location).to_track_quat("-Z","Y").to_euler()
 
 
-def bake(source, output, tilt):
-    if hashlib.sha256(source.read_bytes()).hexdigest() != SOURCE_SHA:
-        raise ValueError("Expected the exact alpha17 VRM")
+def bake(source, output, tilt, source_sha):
+    if hashlib.sha256(source.read_bytes()).hexdigest() != source_sha:
+        raise ValueError("Source VRM SHA-256 does not match")
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete()
     assert bpy.ops.import_scene.vrm(filepath=str(source)) == {"FINISHED"}
@@ -199,7 +199,7 @@ def bake(source, output, tilt):
                     for a,b in zip(foot_checks,foot_checks[1:])
                     for previous,current in zip(a,b) if previous[0] and current[0])
     output.with_suffix(".gait.json").write_text(json.dumps({
-        "source_sha256":SOURCE_SHA,"tilt_degrees":tilt,"fps":FPS,"frames":scene.frame_end,
+        "source_sha256":source_sha,"tilt_degrees":tilt,"fps":FPS,"frames":scene.frame_end,
         "cycles":CYCLES,"seconds_per_cycle":CYCLE/FPS,"speed_m_s":SPEED,"stance_fraction":STANCE,
         "max_ankle_target_error_m":max_error,"max_stance_slip_per_frame_m":stance_slip
     },indent=2)+"\n",encoding="utf-8")
@@ -210,5 +210,6 @@ if __name__=="__main__":
     parser.add_argument("source",type=Path)
     parser.add_argument("output",type=Path)
     parser.add_argument("--tilt",type=float,required=True)
+    parser.add_argument("--source-sha", default=SOURCE_SHA)
     args=parser.parse_args(sys.argv[sys.argv.index("--")+1:])
     bake(**vars(args))
