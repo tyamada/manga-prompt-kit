@@ -98,6 +98,10 @@
 
 胸上の正面・左右斜めを並べた[瀬尾凪の設定画](development/nagi-setting-art-v1/)を掲載しました。
 
+## 顔角度XYZ v29
+
+半開口と全開口で口角が微笑みに追随するよう調整しました。[モデル・拡大比較・音声付き動画](development/nagi-angle-xyz-v29/)
+
 ## 顔角度XYZ v28
 
 冒頭で顔を向けたときに画面左の髪の外縁に出る段差を調整しました。[モデル・拡大比較・音声付き動画](development/nagi-angle-xyz-v28/)
