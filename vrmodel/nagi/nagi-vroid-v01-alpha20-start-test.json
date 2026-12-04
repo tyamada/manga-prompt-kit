@@ -1,0 +1,315 @@
+{
+  "vrm_version": "v01-alpha19",
+  "runs": {
+    "neutral": {
+      "gait": {
+        "source_sha256": "284bc53aa636346e87616223ec9de46a3a999dfb5898ee31a8f745aa6d1a6aa6",
+        "tilt_degrees": 0.0,
+        "fps": 60,
+        "frames": 261,
+        "from_stand": true,
+        "first_swing_frame": 39,
+        "first_landing_frame": 63,
+        "cycles": 3,
+        "seconds_per_cycle": 1.1,
+        "speed_m_s": 0.7,
+        "stance_fraction": 0.6,
+        "max_ankle_target_error_m": 1.7131799636637896e-05,
+        "max_stance_slip_per_frame_m": 7.882488919950785e-07
+      },
+      "blend": "nagi-vroid-v01-alpha20-start-neutral.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 261,
+      "frame_count": 261,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        }
+      },
+      "reopened_motion": {
+        "idle_max_displacement_m": 0.0,
+        "support_ankle_displacement_m": 4.081471641690924e-06,
+        "left_ankle_lift_m": 0.07499703764915466,
+        "first_step_forward_m": 0.3849932327866554,
+        "left_ankle_travel_into_landing_m": 0.002330790296686474,
+        "speed_before_landing_m_s": 0.6825023889541626,
+        "speed_after_landing_m_s": 0.7000002264976501
+      }
+    },
+    "same16p5": {
+      "gait": {
+        "source_sha256": "284bc53aa636346e87616223ec9de46a3a999dfb5898ee31a8f745aa6d1a6aa6",
+        "tilt_degrees": -16.5,
+        "fps": 60,
+        "frames": 261,
+        "from_stand": true,
+        "first_swing_frame": 39,
+        "first_landing_frame": 63,
+        "cycles": 3,
+        "seconds_per_cycle": 1.1,
+        "speed_m_s": 0.7,
+        "stance_fraction": 0.6,
+        "max_ankle_target_error_m": 1.7131799636637896e-05,
+        "max_stance_slip_per_frame_m": 7.882488919950785e-07
+      },
+      "blend": "nagi-vroid-v01-alpha20-start-same16p5.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 261,
+      "frame_count": 261,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        }
+      },
+      "reopened_motion": {
+        "idle_max_displacement_m": 0.0,
+        "support_ankle_displacement_m": 4.081471641690924e-06,
+        "left_ankle_lift_m": 0.07499703764915466,
+        "first_step_forward_m": 0.3849932327866554,
+        "left_ankle_travel_into_landing_m": 0.002330790296686474,
+        "speed_before_landing_m_s": 0.6825023889541626,
+        "speed_after_landing_m_s": 0.7000002264976501
+      }
+    },
+    "opposite16p5": {
+      "gait": {
+        "source_sha256": "284bc53aa636346e87616223ec9de46a3a999dfb5898ee31a8f745aa6d1a6aa6",
+        "tilt_degrees": 16.5,
+        "fps": 60,
+        "frames": 261,
+        "from_stand": true,
+        "first_swing_frame": 39,
+        "first_landing_frame": 63,
+        "cycles": 3,
+        "seconds_per_cycle": 1.1,
+        "speed_m_s": 0.7,
+        "stance_fraction": 0.6,
+        "max_ankle_target_error_m": 1.7131799636637896e-05,
+        "max_stance_slip_per_frame_m": 7.882488919950785e-07
+      },
+      "blend": "nagi-vroid-v01-alpha20-start-opposite16p5.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 261,
+      "frame_count": 261,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        }
+      },
+      "reopened_motion": {
+        "idle_max_displacement_m": 0.0,
+        "support_ankle_displacement_m": 4.081471641690924e-06,
+        "left_ankle_lift_m": 0.07499703764915466,
+        "first_step_forward_m": 0.3849932327866554,
+        "left_ankle_travel_into_landing_m": 0.002330790296686474,
+        "speed_before_landing_m_s": 0.6825023889541626,
+        "speed_after_landing_m_s": 0.7000002264976501
+      }
+    },
+    "same22": {
+      "gait": {
+        "source_sha256": "284bc53aa636346e87616223ec9de46a3a999dfb5898ee31a8f745aa6d1a6aa6",
+        "tilt_degrees": -22.0,
+        "fps": 60,
+        "frames": 261,
+        "from_stand": true,
+        "first_swing_frame": 39,
+        "first_landing_frame": 63,
+        "cycles": 3,
+        "seconds_per_cycle": 1.1,
+        "speed_m_s": 0.7,
+        "stance_fraction": 0.6,
+        "max_ankle_target_error_m": 1.7131799636637896e-05,
+        "max_stance_slip_per_frame_m": 7.882488919950785e-07
+      },
+      "blend": "nagi-vroid-v01-alpha20-start-same22.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 261,
+      "frame_count": 261,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        }
+      },
+      "reopened_motion": {
+        "idle_max_displacement_m": 0.0,
+        "support_ankle_displacement_m": 4.081471641690924e-06,
+        "left_ankle_lift_m": 0.07499703764915466,
+        "first_step_forward_m": 0.3849932327866554,
+        "left_ankle_travel_into_landing_m": 0.002330790296686474,
+        "speed_before_landing_m_s": 0.6825023889541626,
+        "speed_after_landing_m_s": 0.7000002264976501
+      }
+    },
+    "opposite22": {
+      "gait": {
+        "source_sha256": "284bc53aa636346e87616223ec9de46a3a999dfb5898ee31a8f745aa6d1a6aa6",
+        "tilt_degrees": 22.0,
+        "fps": 60,
+        "frames": 261,
+        "from_stand": true,
+        "first_swing_frame": 39,
+        "first_landing_frame": 63,
+        "cycles": 3,
+        "seconds_per_cycle": 1.1,
+        "speed_m_s": 0.7,
+        "stance_fraction": 0.6,
+        "max_ankle_target_error_m": 1.7131799636637896e-05,
+        "max_stance_slip_per_frame_m": 7.882488919950785e-07
+      },
+      "blend": "nagi-vroid-v01-alpha20-start-opposite22.blend",
+      "blender": "5.3.0",
+      "fps": 60,
+      "frame_start": 1,
+      "frame_end": 261,
+      "frame_count": 261,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": [],
+          "before_first_landing_frames": 0,
+          "walking_frames": 0
+        }
+      },
+      "reopened_motion": {
+        "idle_max_displacement_m": 0.0,
+        "support_ankle_displacement_m": 4.081471641690924e-06,
+        "left_ankle_lift_m": 0.07499703764915466,
+        "first_step_forward_m": 0.3849932327866554,
+        "left_ankle_travel_into_landing_m": 0.002330790296686474,
+        "speed_before_landing_m_s": 0.6825023889541626,
+        "speed_after_landing_m_s": 0.7000002264976501
+      }
+    }
+  }
+}
