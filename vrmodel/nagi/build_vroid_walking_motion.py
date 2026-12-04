@@ -39,8 +39,6 @@ def aim(obj, point):
 def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False):
     if hashlib.sha256(source.read_bytes()).hexdigest() != source_sha:
         raise ValueError("Source VRM SHA-256 does not match")
-    if from_stand and to_stand:
-        raise ValueError("Choose either a start or a stop transition")
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete()
     assert bpy.ops.import_scene.vrm(filepath=str(source)) == {"FINISHED"}
@@ -103,7 +101,8 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
     scene.render.resolution_y = 640
     scene.render.film_transparent = True
     prefix = START_PREFIX if from_stand or to_stand else 0
-    hidden_prefix = prefix if to_stand else 0
+    hidden_prefix = prefix if to_stand and not from_stand else 0
+    walk_offset = prefix-hidden_prefix
     entry_travel = (SPEED*CYCLE/FPS) * (STANCE/2 - .5) if prefix else 0
     phase_offsets = (0, .5) if lead_foot == "left" else (.5, 0)
     mirror = 1 if lead_foot == "left" else -1
@@ -189,14 +188,19 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
     if from_stand:
         markers = [(1, "Standing"), (IDLE_FRAMES+1, "Weight shift / tilt starts"),
                    (IDLE_FRAMES+SHIFT_FRAMES+1, "First swing"), (53, "Peak tilt"),
-                   (prefix+1, "First landing / gait cycle"), (prefix+133, "Release tilt"),
-                   (prefix+166, "Head level"), (scene.frame_end, "Walk end")]
+                   (prefix+1, "First landing / gait cycle")]
+        if not to_stand:
+            markers.extend([(prefix+133, "Release tilt"), (prefix+166, "Head level"),
+                            (scene.frame_end, "Walk end")])
     if to_stand:
-        markers = [(1, "Walking"),
-                   (STOP_START+1, f"{lead_foot.title()} braking foot lands"),
-                   (STOP_START+CATCH_UP_DELAY+1, "Catch-up swing"),
-                   (STOP_START+CATCH_UP_DELAY+CATCH_UP_FRAMES+1, "Feet together"),
-                   (STOP_START+STOP_FRAMES+1, "Standing / springs settle")]
+        if not from_stand:
+            markers = [(1, "Walking")]
+        markers.extend([
+            (walk_offset+STOP_START+1, f"{lead_foot.title()} braking foot lands"),
+            (walk_offset+STOP_START+CATCH_UP_DELAY+1, "Catch-up swing"),
+            (walk_offset+STOP_START+CATCH_UP_DELAY+CATCH_UP_FRAMES+1, "Feet together"),
+            (walk_offset+STOP_START+STOP_FRAMES+1, "Standing / springs settle"),
+        ])
     for frame,label in markers:
         scene.timeline_markers.new(label,frame=frame)
 
@@ -280,7 +284,7 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
         for area in screen.areas:
             if area.type=="VIEW_3D":
                 area.spaces.active.region_3d.view_perspective="CAMERA"
-    scene.frame_set(STOP_START+22 if to_stand else prefix+22 if from_stand else 84)
+    scene.frame_set(walk_offset+STOP_START+22 if to_stand else prefix+22 if from_stand else 84)
     scene.render.filepath="//walk.png"
     bpy.ops.file.pack_all()
     bpy.ops.wm.save_as_mainfile(filepath=str(output.resolve()))
@@ -292,9 +296,9 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False
         "source_sha256":source_sha,"tilt_degrees":tilt,"fps":FPS,"frames":scene.frame_end,
         "spring_preroll_frames":hidden_prefix,
         "to_stand":to_stand,"braking_foot":lead_foot if to_stand else None,
-        "brake_landing_frame":STOP_START+1 if to_stand else None,
-        "catch_up_landing_frame":STOP_START+CATCH_UP_DELAY+CATCH_UP_FRAMES+1 if to_stand else None,
-        "standing_frame":STOP_START+STOP_FRAMES+1 if to_stand else None,
+        "brake_landing_frame":walk_offset+STOP_START+1 if to_stand else None,
+        "catch_up_landing_frame":walk_offset+STOP_START+CATCH_UP_DELAY+CATCH_UP_FRAMES+1 if to_stand else None,
+        "standing_frame":walk_offset+STOP_START+STOP_FRAMES+1 if to_stand else None,
         "from_stand":from_stand,"lead_foot":lead_foot,"first_swing_frame":IDLE_FRAMES+SHIFT_FRAMES+1 if from_stand else None,
         "first_landing_frame":prefix+1 if from_stand else None,"cycles":STOP_START//CYCLE if to_stand else CYCLES,"seconds_per_cycle":CYCLE/FPS,"speed_m_s":SPEED,"stance_fraction":STANCE,
         "max_ankle_target_error_m":max_error,"max_stance_slip_per_frame_m":stance_slip
@@ -307,8 +311,8 @@ if __name__=="__main__":
     parser.add_argument("output",type=Path)
     parser.add_argument("--tilt",type=float,required=True)
     parser.add_argument("--source-sha", default=SOURCE_SHA)
-    parser.add_argument("--from-stand", action="store_true")
-    parser.add_argument("--to-stand", action="store_true")
+    parser.add_argument("--from-stand", action="store_true", help="Include the transition from standing to walking")
+    parser.add_argument("--to-stand", action="store_true", help="Include the transition from walking to standing")
     parser.add_argument("--lead-foot", choices=("left", "right"), default="left")
     args=parser.parse_args(sys.argv[sys.argv.index("--")+1:])
     bake(**vars(args))
