@@ -2,7 +2,7 @@
 
 『ためし部』と『瀬尾家』の制作を実例に、人物設定、4コマ脚本、作画、縦書き、部分修正、投稿用画像の準備をまとめた資料集です。検索できる冊子PDFと多言語版の作り方も扱います。
 
-[公開トップ](https://tyamada.github.io/manga-prompt-kit/) · [マンガPDF](#マンガpdf) · [こよみのLive2D](#こよみlive2dモデル) · [凪のLive2D](#瀬尾凪live2d口リグ試作) · [制作資料](#制作資料) · [ライセンス](#ライセンス)
+[公開トップ](https://tyamada.github.io/manga-prompt-kit/) · [マンガPDF](#マンガpdf) · [こよみのLive2D](#こよみlive2dモデル) · [くるみのLive2D](#三輪くるみのlive2d) · [凪のLive2D](#瀬尾凪live2d口リグ試作) · [制作資料](#制作資料) · [ライセンス](#ライセンス)
 
 ## マンガPDF
 
@@ -180,6 +180,14 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 [こよみv44の目と肌の修正試作](live2d/koyomi/development/v44-eye-skin-study/README.md)を保存しました。採用音声I付き確認動画と編集モデルを収録。右80度とv42リグ統合は引き続き制作中です。
 
 </details>
+
+## 三輪くるみのLive2D
+
+VTube Studio用開発版 v3は、SDK 5.0対応で、MacのSteam版での読み込みと公式APIによる追従を確認済みです。
+
+- [設定付きモデルZIP](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v3-seams/kurumi-vts-sdk50-v3-seams.zip)
+- [導入手順・編集用CMO3・比較画像・検証資料](live2d/kurumi/development/vts-sdk50-v3-seams/README.md)
+- [利用条件](live2d/kurumi/development/vts-sdk50-v3-seams/LICENSE.md)
 
 ## 瀬尾凪Live2D口リグ試作
 
