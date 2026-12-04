@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 119,
-  "unique_bytes": 2338271121,
+  "pdf_count": 136,
+  "unique_bytes": 2551562699,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -3070,13 +3070,506 @@
       "published_on": "2026-12-03",
       "release_tag": "manga-pdf-20261203-ep7-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode7_zh_tw.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 8 / Der Ferien-Heimbringexpress",
+      "filename": "tameshibu_episode8_de.pdf",
+      "pages": 8,
+      "bytes": 12559777,
+      "sha256": "0c6fe55e98ca0f457130798dedcafd9d109ca65fd03455cbeb59747f66d1e513",
+      "language_key": "de",
+      "sample_id": "ep8_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_de.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_de.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 8 / The Summer Take-Home Express",
+      "filename": "tameshibu_episode8_en.pdf",
+      "pages": 8,
+      "bytes": 12524712,
+      "sha256": "fcbc7d6d4f4ec7578d6bbdf4099c62101aa351533bd262256f71774392847c43",
+      "language_key": "en",
+      "sample_id": "ep8_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_en.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_en.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 8 / El Expreso de las vacaciones",
+      "filename": "tameshibu_episode8_es.pdf",
+      "pages": 8,
+      "bytes": 12617872,
+      "sha256": "c1089ad28c79503cca8047a3b09aca40d79fcd0409ecff7deab16ed34fccca2f",
+      "language_key": "es",
+      "sample_id": "ep8_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_es.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_es.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 8 / El Expreso de las vacaciones",
+      "filename": "tameshibu_episode8_es_419.pdf",
+      "pages": 8,
+      "bytes": 12619516,
+      "sha256": "2ecfe6ca0d758aef46e6cb3227c0ccfa1aeb705781c855fd613cd9d62a3427ad",
+      "language_key": "es_419",
+      "sample_id": "ep8_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_es_419.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 8 / L’Express des vacances",
+      "filename": "tameshibu_episode8_fr.pdf",
+      "pages": 8,
+      "bytes": 12603771,
+      "sha256": "bbe83e2ae66dfef74401988dfa282254db544de7c549d1e0133e9a658afc43ae",
+      "language_key": "fr",
+      "sample_id": "ep8_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_fr.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 8 / Layanan Antar Liburan",
+      "filename": "tameshibu_episode8_id.pdf",
+      "pages": 8,
+      "bytes": 12659586,
+      "sha256": "12dff97a019f12e339f26a0b59deb3a718c00fc2cef13cc708d28ff9ddfd67db",
+      "language_key": "id",
+      "sample_id": "ep8_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_id.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_id.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 8 / L’Espresso delle vacanze",
+      "filename": "tameshibu_episode8_it.pdf",
+      "pages": 8,
+      "bytes": 12587416,
+      "sha256": "ae22cc82c08594c3677344b78e7292591330b548451b20ddb0a6b23078574d74",
+      "language_key": "it",
+      "sample_id": "ep8_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_it.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_it.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "ja-JP",
+      "title": "ためし部 第８話　夏休みの持ち帰り便",
+      "filename": "tameshibu_episode8_ja.pdf",
+      "pages": 8,
+      "bytes": 12768294,
+      "sha256": "3d7b172b0d590b7f1a4544081e2e5a47bf657c0fe616b862b35a903809965c55",
+      "language_key": "ja",
+      "sample_id": "ep8_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_ja.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제8화 / 여름방학 작품 배송편",
+      "filename": "tameshibu_episode8_ko.pdf",
+      "pages": 8,
+      "bytes": 12002840,
+      "sha256": "857582bea277ef8300e0b45f4e90aa7447269557c8d19f830ed0ed975738a569",
+      "language_key": "ko",
+      "sample_id": "ep8_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_ko.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग ८ / गर्मी बिदाअघि सामान घरतिर",
+      "filename": "tameshibu_episode8_ne.pdf",
+      "pages": 8,
+      "bytes": 12802720,
+      "sha256": "c92fc4e405bd95742d47df048d6c3e0666f2c23e6f0402c9d5843c4b85ae7f68",
+      "language_key": "ne",
+      "sample_id": "ep8_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_ne.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 8 / Entrega de férias",
+      "filename": "tameshibu_episode8_pt.pdf",
+      "pages": 8,
+      "bytes": 12554428,
+      "sha256": "3f24b7de445dbad277872a409d38a3f8373168b38b6020f66cc8510074d1b84d",
+      "language_key": "pt",
+      "sample_id": "ep8_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_pt.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 8 / Entregas de férias",
+      "filename": "tameshibu_episode8_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 12628438,
+      "sha256": "4165f8d0320eb556acdfe3b8dc387d8c1b443da4785d4881af881c41f5cf350f",
+      "language_key": "pt_pt",
+      "sample_id": "ep8_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_pt_pt.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 8 / Hatid-Pauwi sa Bakasyon",
+      "filename": "tameshibu_episode8_tl.pdf",
+      "pages": 8,
+      "bytes": 12638271,
+      "sha256": "7fa1ea9b4c9c20d1d1da911d2a0e9cd3364c7413030b7bced78fa640a83ef1ba",
+      "language_key": "fil",
+      "sample_id": "ep8_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_tl.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 8 / Chuyến giao đồ nghỉ hè",
+      "filename": "tameshibu_episode8_vi.pdf",
+      "pages": 8,
+      "bytes": 12420429,
+      "sha256": "20ea0276ccf8f5aeaefd7455b08c2bab5f6f65c5c40ab9f714697efa69a0e0bd",
+      "language_key": "vi",
+      "sample_id": "ep8_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_vi.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第8话 / 暑假作品送达专线",
+      "filename": "tameshibu_episode8_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 12337513,
+      "sha256": "aefae1e3311b0db5061023fea40eb8eef42170c28474c2233acda4c40cf7596a",
+      "language_key": "zh_cn",
+      "sample_id": "ep8_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_cn.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第8話 / 暑假作品送遞專線",
+      "filename": "tameshibu_episode8_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 12472513,
+      "sha256": "92030a2f93a23741d98aadab6136241de55b8f817b69835d15e1147112e88005",
+      "language_key": "zh_hk",
+      "sample_id": "ep8_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_hk.pdf"
+    },
+    {
+      "episode": 8,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第8話 / 暑假作品送達專線",
+      "filename": "tameshibu_episode8_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 12493482,
+      "sha256": "cdc49d4d2304876e90f29e875ecdbb5f486b560639a53b3630e6a7aee0e4f0c6",
+      "language_key": "zh_tw",
+      "sample_id": "ep8_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode8_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode8_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-04 初版",
+      "published_on": "2026-12-04",
+      "release_tag": "manga-pdf-20261204-ep8-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261204-ep8-v1/tameshibu_episode8_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
-  "updated_on": "2026-12-03",
-  "latest_release_tag": "manga-pdf-20261203-ep7-v1",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "updated_on": "2026-12-04",
+  "latest_release_tag": "manga-pdf-20261204-ep8-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -3111,6 +3604,10 @@
     {
       "tag": "manga-pdf-20261203-ep6-zh-cn-v3",
       "pdf_count": 1
+    },
+    {
+      "tag": "manga-pdf-20261204-ep8-v1",
+      "pdf_count": 17
     }
   ],
   "legacy_release_fields_scope": "tag_candidate・fixed_tag・release_urlは既存51冊の固定Releaseを示す互換項目。集約一覧の取得にはentries[].new_download_urlを使用し、最新追加版はlatest_release_tag、配布内訳はrelease_groupsを参照。"
