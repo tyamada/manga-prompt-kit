@@ -31,7 +31,7 @@ def aim(obj, point):
     obj.rotation_euler = (point-obj.location).to_track_quat("-Z","Y").to_euler()
 
 
-def bake(source, output, tilt, source_sha, from_stand):
+def bake(source, output, tilt, source_sha, from_stand, lead_foot):
     if hashlib.sha256(source.read_bytes()).hexdigest() != source_sha:
         raise ValueError("Source VRM SHA-256 does not match")
     bpy.ops.object.select_all(action="SELECT")
@@ -96,6 +96,9 @@ def bake(source, output, tilt, source_sha, from_stand):
     scene.render.resolution_y = 640
     scene.render.film_transparent = True
     prefix = START_PREFIX if from_stand else 0
+    phase_offsets = (0, .5) if lead_foot == "left" else (.5, 0)
+    mirror = 1 if lead_foot == "left" else -1
+    support_sign = arms[phase_offsets.index(.5)][0]
     scene.frame_start, scene.frame_end, scene.render.fps = 1, prefix+CYCLE*CYCLES+1, FPS
 
     def steer(item, child, point):
@@ -177,7 +180,7 @@ def bake(source, output, tilt, source_sha, from_stand):
             travel = entry_travel - SPEED*walk_step/FPS
             angle = math.tau*walk_step/CYCLE
             blend = 1.0
-            sway = .012*math.sin(angle)
+            sway = mirror*.012*math.sin(angle)
             first_progress = 0.0
             if not walking:
                 transfer = max(0, (step-IDLE_FRAMES)/(SHIFT_FRAMES+FIRST_SWING_FRAMES))
@@ -185,26 +188,25 @@ def bake(source, output, tilt, source_sha, from_stand):
                 # Cubic Hermite joins forward travel to the cycle at matching speed.
                 end_velocity = -SPEED*(SHIFT_FRAMES+FIRST_SWING_FRAMES)/FPS
                 travel = entry_travel*blend + end_velocity*(transfer**3-transfer**2)
-                support_sign = arms[1][0]
                 sway = support_sign*.043*math.sin(math.pi*transfer)**2
                 first_progress = max(0, (step-IDLE_FRAMES-SHIFT_FRAMES)/FIRST_SWING_FRAMES)
             envelope = (smooth((frame-25)/28) if from_stand else smooth((frame-34)/33))
             envelope *= 1-smooth((frame-prefix-133)/33)
             drop = -.006 + blend*(-.062-.013*math.cos(2*angle))
             rig.location = origin + Vector((sway,travel,drop))
-            turn(hips,("Z",5*blend*math.cos(angle)),("Y",2*blend*math.sin(angle)))
-            turn(spine,("Z",-4*blend*math.cos(angle)))
-            turn(chest,("Z",-7*blend*math.cos(angle)),("X",2*blend))
+            turn(hips,("Z",mirror*5*blend*math.cos(angle)),("Y",mirror*2*blend*math.sin(angle)))
+            turn(spine,("Z",-mirror*4*blend*math.cos(angle)))
+            turn(chest,("Z",-mirror*7*blend*math.cos(angle)),("X",2*blend))
             turn(neck,("Y",tilt*3/11*envelope))
             turn(head,("Y",tilt*8/11*envelope))
             for sign, upper, lower in arms:
-                turn(upper,("Y",sign*76),("X",sign*21*blend*math.cos(angle)))
+                turn(upper,("Y",sign*76),("X",mirror*sign*21*blend*math.cos(angle)))
                 turn(lower,("Z",sign*-13))
             bpy.context.view_layer.update()
             contacts = [
                 leg_pose(leg,(walk_step/CYCLE+offset)%1,travel,
                          None if walking else (offset==0,first_progress))
-                for leg,offset in zip(legs,(0,.5))
+                for leg,offset in zip(legs,phase_offsets)
             ]
             solver.update_pose_bone_rotations(bpy.context,1/FPS)
             samples.append((rig.location.copy(),{name:item.rotation_quaternion.copy() for name,item in animated.items()}))
@@ -239,7 +241,7 @@ def bake(source, output, tilt, source_sha, from_stand):
                     for previous,current in zip(a,b) if previous[0] and current[0])
     output.with_suffix(".gait.json").write_text(json.dumps({
         "source_sha256":source_sha,"tilt_degrees":tilt,"fps":FPS,"frames":scene.frame_end,
-        "from_stand":from_stand,"first_swing_frame":IDLE_FRAMES+SHIFT_FRAMES+1 if from_stand else None,
+        "from_stand":from_stand,"lead_foot":lead_foot,"first_swing_frame":IDLE_FRAMES+SHIFT_FRAMES+1 if from_stand else None,
         "first_landing_frame":prefix+1 if from_stand else None,"cycles":CYCLES,"seconds_per_cycle":CYCLE/FPS,"speed_m_s":SPEED,"stance_fraction":STANCE,
         "max_ankle_target_error_m":max_error,"max_stance_slip_per_frame_m":stance_slip
     },indent=2)+"\n",encoding="utf-8")
@@ -252,5 +254,6 @@ if __name__=="__main__":
     parser.add_argument("--tilt",type=float,required=True)
     parser.add_argument("--source-sha", default=SOURCE_SHA)
     parser.add_argument("--from-stand", action="store_true")
+    parser.add_argument("--lead-foot", choices=("left", "right"), default="left")
     args=parser.parse_args(sys.argv[sys.argv.index("--")+1:])
     bake(**vars(args))
