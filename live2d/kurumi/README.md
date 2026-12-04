@@ -2,6 +2,7 @@
 
 『ためし部』三輪くるみのLive2Dモデルを制作中です。
 
+- [VTube Studio用開発版 v1（SDK 5.0・Mac Steam版の確認記録）](development/vts-sdk50-v1/README.md)
 - [v11の眉表情拡張とv10比較試写](development/v11/README.md)
 - [v10の上半身の傾きとv09比較試写](development/v10/README.md)
 - [v09の呼吸対応モデルと差し替え試写](development/v09/README.md)

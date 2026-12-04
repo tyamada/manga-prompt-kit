@@ -1,0 +1,37 @@
+{
+  "expressions": [
+    {
+      "name": "Smug",
+      "activated": true,
+      "deactivated": true,
+      "mouthOpen": [
+        0,
+        0.5,
+        0.8,
+        0
+      ]
+    },
+    {
+      "name": "Surprise",
+      "activated": true,
+      "deactivated": true,
+      "mouthOpen": [
+        0,
+        0.5,
+        0.8,
+        0
+      ]
+    }
+  ],
+  "version": "1.35.10",
+  "loaded": true,
+  "meshes": 47,
+  "physics": false,
+  "intro": {
+    "samples": 206,
+    "elapsed_ms": 20529,
+    "maxMouthOpen": 0.8070055842399597,
+    "tracking_resumed": true
+  },
+  "completed": true
+}

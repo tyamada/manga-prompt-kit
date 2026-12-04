@@ -1,0 +1,38 @@
+{
+  "Version": 3,
+  "Meta": {
+    "Duration": 3.85,
+    "Fps": 30,
+    "Loop": true,
+    "AreBeziersRestricted": true,
+    "CurveCount": 1,
+    "TotalSegmentCount": 2,
+    "TotalPointCount": 7,
+    "UserDataCount": 0,
+    "TotalUserDataSize": 0
+  },
+  "Curves": [
+    {
+      "Target": "Parameter",
+      "Id": "ParamBreath",
+      "Segments": [
+        0.0,
+        0.0,
+        1,
+        0.5518333333,
+        0.0,
+        1.1036666667,
+        1.0,
+        1.6555,
+        1.0,
+        1,
+        2.387,
+        1.0,
+        3.1185,
+        0.0,
+        3.85,
+        0.0
+      ]
+    }
+  ]
+}
