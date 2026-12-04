@@ -20,6 +20,11 @@ IDLE_FRAMES = 24
 SHIFT_FRAMES = 14
 FIRST_SWING_FRAMES = 24
 START_PREFIX = IDLE_FRAMES + SHIFT_FRAMES + FIRST_SWING_FRAMES
+STOP_START = 2 * CYCLE
+STOP_FRAMES = 36
+STOP_SETTLE = 42
+CATCH_UP_DELAY = 7
+CATCH_UP_FRAMES = 27
 
 
 def smooth(x):
@@ -31,9 +36,11 @@ def aim(obj, point):
     obj.rotation_euler = (point-obj.location).to_track_quat("-Z","Y").to_euler()
 
 
-def bake(source, output, tilt, source_sha, from_stand, lead_foot):
+def bake(source, output, tilt, source_sha, from_stand, lead_foot, to_stand=False):
     if hashlib.sha256(source.read_bytes()).hexdigest() != source_sha:
         raise ValueError("Source VRM SHA-256 does not match")
+    if from_stand and to_stand:
+        raise ValueError("Choose either a start or a stop transition")
     bpy.ops.object.select_all(action="SELECT")
     bpy.ops.object.delete()
     assert bpy.ops.import_scene.vrm(filepath=str(source)) == {"FINISHED"}
@@ -95,11 +102,14 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot):
     scene.render.resolution_x = 540
     scene.render.resolution_y = 640
     scene.render.film_transparent = True
-    prefix = START_PREFIX if from_stand else 0
+    prefix = START_PREFIX if from_stand or to_stand else 0
+    hidden_prefix = prefix if to_stand else 0
+    entry_travel = (SPEED*CYCLE/FPS) * (STANCE/2 - .5) if prefix else 0
     phase_offsets = (0, .5) if lead_foot == "left" else (.5, 0)
     mirror = 1 if lead_foot == "left" else -1
     support_sign = arms[phase_offsets.index(.5)][0]
-    scene.frame_start, scene.frame_end, scene.render.fps = 1, prefix+CYCLE*CYCLES+1, FPS
+    walk_end = STOP_START + STOP_FRAMES + STOP_SETTLE if to_stand else CYCLE*CYCLES
+    scene.frame_start, scene.frame_end, scene.render.fps = 1, prefix+walk_end+1-hidden_prefix, FPS
 
     def steer(item, child, point):
         current = item.matrix.copy()
@@ -108,13 +118,29 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot):
         item.matrix = Matrix.Translation(item.head) @ alignment.to_matrix().to_4x4() @ Matrix.Translation(-item.head) @ current
         bpy.context.view_layer.update()
 
-    def leg_pose(leg, phase, travel, first_step=None):
+    def leg_pose(leg, phase, travel, first_step=None, stop_step=None):
         thigh, shin, foot, ankle = leg
         stride = SPEED*CYCLE/FPS
         half = stride*STANCE/2
         target = ankle.copy()
         planted = phase < STANCE
-        if first_step is not None:
+        if stop_step is not None:
+            braking, elapsed = stop_step
+            # Keep the braking foot planted after it lands. The other foot
+            # lifts and steps up beside it while the pelvis decelerates.
+            brake_y = entry_travel - SPEED*STOP_START/FPS - half
+            if braking:
+                target.y += brake_y
+                pitch = 0
+                planted = True
+            else:
+                progress = max(0, min(1, (elapsed-CATCH_UP_DELAY)/CATCH_UP_FRAMES))
+                trailing_y = brake_y + stride/2
+                target.y += trailing_y + (brake_y-trailing_y)*smooth(progress)
+                target.z += .074*math.sin(math.pi*progress)**2
+                pitch = 10*math.sin(2*math.pi*progress)
+                planted = progress in (0, 1)
+        elif first_step is not None:
             leading, progress = first_step
             pitch = 0
             planted = not leading or progress <= 0
@@ -165,6 +191,12 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot):
                    (IDLE_FRAMES+SHIFT_FRAMES+1, "First swing"), (53, "Peak tilt"),
                    (prefix+1, "First landing / gait cycle"), (prefix+133, "Release tilt"),
                    (prefix+166, "Head level"), (scene.frame_end, "Walk end")]
+    if to_stand:
+        markers = [(1, "Walking"),
+                   (STOP_START+1, f"{lead_foot.title()} braking foot lands"),
+                   (STOP_START+CATCH_UP_DELAY+1, "Catch-up swing"),
+                   (STOP_START+CATCH_UP_DELAY+CATCH_UP_FRAMES+1, "Feet together"),
+                   (STOP_START+STOP_FRAMES+1, "Standing / springs settle")]
     for frame,label in markers:
         scene.timeline_markers.new(label,frame=frame)
 
@@ -172,11 +204,11 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot):
     foot_checks = []
     spring.enable_animation = True
     try:
-        for step in range(scene.frame_end):
+        # Warm up the springs on one gait cycle before exposing frame 1.
+        for step in range(scene.frame_end+hidden_prefix):
             frame = step+1
-            walking = not from_stand or step >= prefix
+            walking = step >= prefix
             walk_step = max(0, step-prefix)
-            entry_travel = (SPEED*CYCLE/FPS) * (STANCE/2 - .5) if from_stand else 0
             travel = entry_travel - SPEED*walk_step/FPS
             angle = math.tau*walk_step/CYCLE
             blend = 1.0
@@ -190,8 +222,22 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot):
                 travel = entry_travel*blend + end_velocity*(transfer**3-transfer**2)
                 sway = support_sign*.043*math.sin(math.pi*transfer)**2
                 first_progress = max(0, (step-IDLE_FRAMES-SHIFT_FRAMES)/FIRST_SWING_FRAMES)
-            envelope = (smooth((frame-25)/28) if from_stand else smooth((frame-34)/33))
-            envelope *= 1-smooth((frame-prefix-133)/33)
+            envelope = (smooth((frame-25)/28) if prefix else smooth((frame-34)/33))
+            stopping = to_stand and walk_step >= STOP_START
+            if stopping:
+                elapsed = walk_step-STOP_START
+                progress = min(1, elapsed/STOP_FRAMES)
+                travel = entry_travel - SPEED*(STOP_START+STOP_FRAMES*(progress-progress**2/2))/FPS
+                angle = math.tau*STOP_START/CYCLE
+                blend = 1-smooth((elapsed-4)/(STOP_FRAMES-4))
+                lateral = arms[phase_offsets.index(0)][0]
+                # Match the incoming gait sway velocity before shifting over
+                # the braking foot and returning between the feet.
+                sway = (mirror*.012*math.tau*STOP_FRAMES/CYCLE
+                        * progress*(1-progress)**2
+                        + lateral*.028*math.sin(math.pi*progress)**2)
+            if not to_stand:
+                envelope *= 1-smooth((frame-prefix-133)/33)
             drop = -.006 + blend*(-.062-.013*math.cos(2*angle))
             rig.location = origin + Vector((sway,travel,drop))
             turn(hips,("Z",mirror*5*blend*math.cos(angle)),("Y",mirror*2*blend*math.sin(angle)))
@@ -205,10 +251,13 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot):
             bpy.context.view_layer.update()
             contacts = [
                 leg_pose(leg,(walk_step/CYCLE+offset)%1,travel,
-                         None if walking else (offset==0,first_progress))
+                         None if walking else (offset==0,first_progress),
+                         (offset==0,elapsed) if stopping else None)
                 for leg,offset in zip(legs,phase_offsets)
             ]
             solver.update_pose_bone_rotations(bpy.context,1/FPS)
+            if step < hidden_prefix:
+                continue
             samples.append((rig.location.copy(),{name:item.rotation_quaternion.copy() for name,item in animated.items()}))
             foot_checks.append(contacts)
     finally:
@@ -231,7 +280,7 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot):
         for area in screen.areas:
             if area.type=="VIEW_3D":
                 area.spaces.active.region_3d.view_perspective="CAMERA"
-    scene.frame_set(prefix+22 if from_stand else 84)
+    scene.frame_set(STOP_START+22 if to_stand else prefix+22 if from_stand else 84)
     scene.render.filepath="//walk.png"
     bpy.ops.file.pack_all()
     bpy.ops.wm.save_as_mainfile(filepath=str(output.resolve()))
@@ -241,8 +290,13 @@ def bake(source, output, tilt, source_sha, from_stand, lead_foot):
                     for previous,current in zip(a,b) if previous[0] and current[0])
     output.with_suffix(".gait.json").write_text(json.dumps({
         "source_sha256":source_sha,"tilt_degrees":tilt,"fps":FPS,"frames":scene.frame_end,
+        "spring_preroll_frames":hidden_prefix,
+        "to_stand":to_stand,"braking_foot":lead_foot if to_stand else None,
+        "brake_landing_frame":STOP_START+1 if to_stand else None,
+        "catch_up_landing_frame":STOP_START+CATCH_UP_DELAY+CATCH_UP_FRAMES+1 if to_stand else None,
+        "standing_frame":STOP_START+STOP_FRAMES+1 if to_stand else None,
         "from_stand":from_stand,"lead_foot":lead_foot,"first_swing_frame":IDLE_FRAMES+SHIFT_FRAMES+1 if from_stand else None,
-        "first_landing_frame":prefix+1 if from_stand else None,"cycles":CYCLES,"seconds_per_cycle":CYCLE/FPS,"speed_m_s":SPEED,"stance_fraction":STANCE,
+        "first_landing_frame":prefix+1 if from_stand else None,"cycles":STOP_START//CYCLE if to_stand else CYCLES,"seconds_per_cycle":CYCLE/FPS,"speed_m_s":SPEED,"stance_fraction":STANCE,
         "max_ankle_target_error_m":max_error,"max_stance_slip_per_frame_m":stance_slip
     },indent=2)+"\n",encoding="utf-8")
 
@@ -254,6 +308,7 @@ if __name__=="__main__":
     parser.add_argument("--tilt",type=float,required=True)
     parser.add_argument("--source-sha", default=SOURCE_SHA)
     parser.add_argument("--from-stand", action="store_true")
+    parser.add_argument("--to-stand", action="store_true")
     parser.add_argument("--lead-foot", choices=("left", "right"), default="left")
     args=parser.parse_args(sys.argv[sys.argv.index("--")+1:])
     bake(**vars(args))
