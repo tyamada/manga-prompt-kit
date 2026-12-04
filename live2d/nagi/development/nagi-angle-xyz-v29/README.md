@@ -8,4 +8,13 @@ v28では閉口から開口へ移ると口角の上がり方が弱まり、口�
 
 比較は左がv28、右がv29です。同じ画角・波音リツの音声と既存の紹介ショート用モーションで約13秒の動画を作りました。約10.9〜11.0秒と12.0〜12.3秒で発話中の口角を比較できます。拡大画像の時刻は左上から10.70、10.98、11.15、12.02、12.30、12.55秒です。
 
+
+## VTube Studio向け SDK 5.0 書き出し
+
+[SDK 5.0版 model3.json](runtime-vts-sdk50/nagi-v29-sdk50.model3.json)を含むフォルダー一式を、VTube Studioの `Live2DModels` に配置します。Cubism Editorの「SDK 5.0 / Cubism5.0 対応」で書き出しました。既存の編集用CMO3とショート向け `runtime/` は引き続き利用できます。[VTube Studio公式の読み込み手順](https://github.com/DenchiSoft/VTubeStudio/wiki/Loading-your-own-Models)
+
+Auto-Setup後、顔角度 `FaceAngleX/Y/Z` が `ParamAngleX/Y/Z`、左右の目の開閉 `EyeOpenLeft/Right` が `ParamEyeLOpen/ParamEyeROpen`、視線が `ParamEyeBallX/Y` に割り当てられていることを確認します。口の開閉は `MouthOpen → ParamMouthOpenY`、微笑みは `MouthSmile → ParamMouthSmile`（出力0〜1）を使用します。凪の `ParamMouthForm` は口幅の調整用です。[VTube Studio公式のパラメータ設定](https://github.com/DenchiSoft/VTubeStudio/wiki/VTS-Model-Settings)
+
+Cubism Coreで、顔の角度Xが0・±8・±30度の向き、左右独立のまばたき、視線移動、閉口・半開口・全開口での微笑みを含む111通りを比較し、既存ランタイムと描画が一致しました。VTube Studio本体での読み込み、カメラへの追従、微笑みながら話す実機確認は未実施です。
+
 音声クレジットは **VOICEVOX:波音リツ** です。[音声合成クエリ](narration-v2-accent-preview-3-query.json) · [VOICEVOX](https://voicevox.hiroshiba.jp/product/namine_ritsu/) · [波音リツの利用規約](https://www.canon-voice.com/terms/) · [モデル素材と動画の利用条件](../../LICENSE.md)
