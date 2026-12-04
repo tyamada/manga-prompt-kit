@@ -1,0 +1,92 @@
+{
+  "model": "nagi-v31-sdk50",
+  "vtube_studio": "1.35.10",
+  "camera_face_found_before_injection": false,
+  "cases": [
+    {
+      "case": "neutral",
+      "input": {
+        "BrowLeftY": 0.5,
+        "BrowRightY": 0.5,
+        "Brows": 0.5,
+        "FaceAngleX": 0,
+        "FaceAngleY": 0,
+        "FaceAngleZ": 0,
+        "EyeOpenLeft": 1,
+        "EyeOpenRight": 1,
+        "EyeRightY": 0,
+        "MouthSmile": 0,
+        "MouthOpen": 0
+      },
+      "output": {
+        "ParamBrowLY": 0.0,
+        "ParamBrowRY": 0.0
+      }
+    },
+    {
+      "case": "left_only",
+      "input": {
+        "BrowLeftY": 0.85,
+        "BrowRightY": 0.5,
+        "Brows": 0.5,
+        "FaceAngleX": 0,
+        "FaceAngleY": 0,
+        "FaceAngleZ": 0,
+        "EyeOpenLeft": 1,
+        "EyeOpenRight": 1,
+        "EyeRightY": 0,
+        "MouthSmile": 0,
+        "MouthOpen": 0
+      },
+      "output": {
+        "ParamBrowLY": 0.6999,
+        "ParamBrowRY": 0.0
+      }
+    },
+    {
+      "case": "right_only",
+      "input": {
+        "BrowLeftY": 0.5,
+        "BrowRightY": 0.15,
+        "Brows": 0.5,
+        "FaceAngleX": 0,
+        "FaceAngleY": 0,
+        "FaceAngleZ": 0,
+        "EyeOpenLeft": 1,
+        "EyeOpenRight": 1,
+        "EyeRightY": 0,
+        "MouthSmile": 0,
+        "MouthOpen": 0
+      },
+      "output": {
+        "ParamBrowLY": 0.0001,
+        "ParamBrowRY": -0.6999
+      }
+    },
+    {
+      "case": "body_and_speech",
+      "input": {
+        "BrowLeftY": 0.5,
+        "BrowRightY": 0.5,
+        "Brows": 0.5,
+        "FaceAngleX": 12,
+        "FaceAngleY": -12,
+        "FaceAngleZ": 9,
+        "EyeOpenLeft": 0.45,
+        "EyeOpenRight": 1,
+        "EyeRightY": 0.6,
+        "MouthSmile": 0.65,
+        "MouthOpen": 0.55
+      },
+      "output": {
+        "ParamBodyAngleX": 3.9988,
+        "ParamBodyAngleY": -3.9988,
+        "ParamBodyAngleZ": 2.9989,
+        "ParamEyeBallY": 0.5999,
+        "ParamMouthSmile": 0.65,
+        "ParamMouthOpenY": 1.155,
+        "ParamEyeLOpen": 0.855
+      }
+    }
+  ]
+}
