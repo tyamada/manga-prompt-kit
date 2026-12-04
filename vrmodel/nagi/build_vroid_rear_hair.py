@@ -28,15 +28,17 @@ def shape(point):
     return np.stack((x * (1 - .10 * ends), y - .64 * length, z - .050 * ends), axis=-1)
 
 
-def build(source, target):
+def read_vrm(source, expected_sha):
     raw = source.read_bytes()
-    if hashlib.sha256(raw).hexdigest() != SOURCE_SHA:
-        raise ValueError("Expected the exact Nagi v01-alpha02 VRM")
+    if hashlib.sha256(raw).hexdigest() != expected_sha:
+        raise ValueError(f"Unexpected source VRM SHA-256. Expected {expected_sha}")
     size, = struct.unpack_from("<I", raw, 12)
     model = json.loads(raw[20:20+size])
     binary = bytearray(raw[28+size:])
-    model["extensions"]["VRMC_vrm"]["meta"]["version"] = "v01-alpha03"
+    return model, binary
 
+
+def deform_hair(model, binary, shape):
     def floats(index, columns):
         info = model["accessors"][index]
         view = model["bufferViews"][info["bufferView"]]
@@ -91,17 +93,27 @@ def build(source, target):
                 inverse[:3, 3] -= inverse[:3, :3] @ np.asarray(delta[joint])
                 binds[slot] = inverse.T.ravel()
 
+
+def write_vrm(target, model, binary):
+    encoded = json.dumps(model, ensure_ascii=False, separators=(",", ":")).encode()
+    encoded += b" " * (-len(encoded) % 4)
+    target.write_bytes(struct.pack("<4sII", b"glTF", 2, 28 + len(encoded) + len(binary))
+                       + struct.pack("<I4s", len(encoded), b"JSON") + encoded
+                       + struct.pack("<I4s", len(binary), b"BIN\0") + binary)
+
+
+def build(source, target):
+    model, binary = read_vrm(source, SOURCE_SHA)
+    model["extensions"]["VRMC_vrm"]["meta"]["version"] = "v01-alpha03"
+    deform_hair(model, binary, shape)
+
     material = model["materials"][13]
     material["emissiveFactor"] = [.235, .271, .505]
     toon = material["extensions"]["VRMC_materials_mtoon"]
     toon["matcapFactor"] = [.35, .39, .60]
     toon["parametricRimColorFactor"] = [.035, .046, .095]
 
-    encoded = json.dumps(model, ensure_ascii=False, separators=(",", ":")).encode()
-    encoded += b" " * (-len(encoded) % 4)
-    target.write_bytes(struct.pack("<4sII", b"glTF", 2, 28 + len(encoded) + len(binary))
-                       + struct.pack("<I4s", len(encoded), b"JSON") + encoded
-                       + struct.pack("<I4s", len(binary), b"BIN\0") + binary)
+    write_vrm(target, model, binary)
 
 
 if __name__ == "__main__":
