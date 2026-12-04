@@ -1,5 +1,7 @@
 # こよみ Live2Dモデル v38
 
+[VTube Studio用 v2（短いまばたき修正版）](development/vts-sdk50-v2-short-blink/README.md)に、SDK 5.0対応の公開用ZIPと測定結果を掲載しています。
+
 『ためし部』小坂こよみの**採用音声Iを反映したv38**です。確認済みv36の顔立ち・左右上下の顔向き・傾き・まばたき・口・6表情・髪揺れを保持しています。右80度の独立試作v37は統合していません。
 
 ![6表情](preview/six-expressions.jpg)

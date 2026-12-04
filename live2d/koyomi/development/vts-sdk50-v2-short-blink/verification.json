@@ -1,0 +1,376 @@
+{
+  "basis": "4ee4b66",
+  "model": "koyomi-vts-v2-short-blink",
+  "app": "Steam VTube Studio 1.35.10",
+  "capture": [
+    1470,
+    922
+  ],
+  "model_file_changes_in_zip": [
+    "koyomi-vts-v1.vtube.json"
+  ],
+  "eye_smoothing": {
+    "before": 10,
+    "after": 0
+  },
+  "blink_130_ms": [
+    {
+      "case": "both_0_130",
+      "before": {
+        "time": 2.181667,
+        "min_l": 0.06540806591510773,
+        "min_r": 0.06540806591510773,
+        "pixels": [
+          13,
+          17
+        ]
+      },
+      "after": {
+        "time": 2.086667,
+        "min_l": 0.0,
+        "min_r": 0.0,
+        "pixels": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "case": "left_0_130",
+      "before": {
+        "time": 3.32,
+        "min_l": 0.06534841656684875,
+        "min_r": 0.9907463192939758,
+        "pixels": [
+          467,
+          17
+        ]
+      },
+      "after": {
+        "time": 3.225,
+        "min_l": 0.0,
+        "min_r": 1.0,
+        "pixels": [
+          471,
+          0
+        ]
+      }
+    },
+    {
+      "case": "right_0_130",
+      "before": {
+        "time": 4.448333,
+        "min_l": 0.9907463192939758,
+        "min_r": 0.06540791690349579,
+        "pixels": [
+          12,
+          518
+        ]
+      },
+      "after": {
+        "time": 4.35,
+        "min_l": 1.0,
+        "min_r": 0.0,
+        "pixels": [
+          0,
+          523
+        ]
+      }
+    },
+    {
+      "case": "both_-8_130",
+      "before": {
+        "time": 6.345,
+        "min_l": 0.06540806591510773,
+        "min_r": 0.06540708243846893,
+        "pixels": [
+          12,
+          18
+        ]
+      },
+      "after": {
+        "time": 6.25,
+        "min_l": 0.0,
+        "min_r": 0.0,
+        "pixels": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "case": "left_-8_130",
+      "before": {
+        "time": 7.481667,
+        "min_l": 0.06534841656684875,
+        "min_r": 0.9907463192939758,
+        "pixels": [
+          454,
+          18
+        ]
+      },
+      "after": {
+        "time": 7.388333,
+        "min_l": 0.0,
+        "min_r": 1.0,
+        "pixels": [
+          456,
+          0
+        ]
+      }
+    },
+    {
+      "case": "right_-8_130",
+      "before": {
+        "time": 8.623333,
+        "min_l": 0.9907463192939758,
+        "min_r": 0.06540791690349579,
+        "pixels": [
+          12,
+          528
+        ]
+      },
+      "after": {
+        "time": 8.511667,
+        "min_l": 1.0,
+        "min_r": 0.0,
+        "pixels": [
+          0,
+          534
+        ]
+      }
+    },
+    {
+      "case": "both_8_130",
+      "before": {
+        "time": 10.535,
+        "min_l": 0.06540806591510773,
+        "min_r": 0.06540708243846893,
+        "pixels": [
+          14,
+          15
+        ]
+      },
+      "after": {
+        "time": 10.421667,
+        "min_l": 0.0,
+        "min_r": 0.0,
+        "pixels": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "case": "left_8_130",
+      "before": {
+        "time": 11.66,
+        "min_l": 0.06534841656684875,
+        "min_r": 0.9907463192939758,
+        "pixels": [
+          488,
+          17
+        ]
+      },
+      "after": {
+        "time": 11.543333,
+        "min_l": 0.0,
+        "min_r": 1.0,
+        "pixels": [
+          489,
+          0
+        ]
+      }
+    },
+    {
+      "case": "right_8_130",
+      "before": {
+        "time": 12.831667,
+        "min_l": 0.9907463192939758,
+        "min_r": 0.06540791690349579,
+        "pixels": [
+          15,
+          500
+        ]
+      },
+      "after": {
+        "time": 12.681667,
+        "min_l": 1.0,
+        "min_r": 0.0,
+        "pixels": [
+          0,
+          503
+        ]
+      }
+    }
+  ],
+  "voice_sync": {
+    "window_order": [
+      "start",
+      "middle",
+      "end"
+    ],
+    "units": "ms, positive means mouth is later",
+    "runs": {
+      "v1_previous": [
+        9,
+        5,
+        5
+      ],
+      "v2_initial": [
+        {
+          "reference_window_s": [
+            0.42,
+            1.62
+          ],
+          "recorded_reference_start_s": 1.22708,
+          "waveform_correlation": 0.9508,
+          "video_window_s": [
+            1.22,
+            3.12
+          ],
+          "video_mouth_motion_start_s": 1.26,
+          "video_mouth_correlation": 0.862,
+          "video_mouth_minus_audio_ms": 33
+        },
+        {
+          "reference_window_s": [
+            3.4,
+            4.55
+          ],
+          "recorded_reference_start_s": 1.22708,
+          "waveform_correlation": 0.9817,
+          "video_window_s": [
+            4.2,
+            6.35
+          ],
+          "video_mouth_motion_start_s": 1.26,
+          "video_mouth_correlation": 0.9787,
+          "video_mouth_minus_audio_ms": 33
+        },
+        {
+          "reference_window_s": [
+            7.3,
+            8.55
+          ],
+          "recorded_reference_start_s": 1.22708,
+          "waveform_correlation": 0.9911,
+          "video_window_s": [
+            8.2,
+            10.12
+          ],
+          "video_mouth_motion_start_s": 1.252,
+          "video_mouth_correlation": 0.9399,
+          "video_mouth_minus_audio_ms": 25
+        }
+      ],
+      "v1_paired": [
+        {
+          "reference_window_s": [
+            0.42,
+            1.62
+          ],
+          "recorded_reference_start_s": 1.33173,
+          "waveform_correlation": 0.9692,
+          "video_window_s": [
+            1.22,
+            3.12
+          ],
+          "video_mouth_motion_start_s": 1.368,
+          "video_mouth_correlation": 0.8666,
+          "video_mouth_minus_audio_ms": 36
+        },
+        {
+          "reference_window_s": [
+            3.4,
+            4.55
+          ],
+          "recorded_reference_start_s": 1.33173,
+          "waveform_correlation": 0.9614,
+          "video_window_s": [
+            4.2,
+            6.35
+          ],
+          "video_mouth_motion_start_s": 1.364,
+          "video_mouth_correlation": 0.9737,
+          "video_mouth_minus_audio_ms": 32
+        },
+        {
+          "reference_window_s": [
+            7.3,
+            8.55
+          ],
+          "recorded_reference_start_s": 1.33173,
+          "waveform_correlation": 0.8935,
+          "video_window_s": [
+            8.2,
+            10.12
+          ],
+          "video_mouth_motion_start_s": 1.364,
+          "video_mouth_correlation": 0.9478,
+          "video_mouth_minus_audio_ms": 32
+        }
+      ],
+      "v2_paired": [
+        {
+          "reference_window_s": [
+            0.42,
+            1.62
+          ],
+          "recorded_reference_start_s": 1.26046,
+          "waveform_correlation": 0.9983,
+          "video_window_s": [
+            1.22,
+            3.12
+          ],
+          "video_mouth_motion_start_s": 1.296,
+          "video_mouth_correlation": 0.8707,
+          "video_mouth_minus_audio_ms": 36
+        },
+        {
+          "reference_window_s": [
+            3.4,
+            4.55
+          ],
+          "recorded_reference_start_s": 1.26046,
+          "waveform_correlation": 0.9922,
+          "video_window_s": [
+            4.2,
+            6.35
+          ],
+          "video_mouth_motion_start_s": 1.292,
+          "video_mouth_correlation": 0.9827,
+          "video_mouth_minus_audio_ms": 32
+        },
+        {
+          "reference_window_s": [
+            7.3,
+            8.55
+          ],
+          "recorded_reference_start_s": 1.26046,
+          "waveform_correlation": 0.9645,
+          "video_window_s": [
+            8.2,
+            10.12
+          ],
+          "video_mouth_motion_start_s": 1.288,
+          "video_mouth_correlation": 0.9295,
+          "video_mouth_minus_audio_ms": 28
+        }
+      ]
+    },
+    "paired_delta_v2_minus_v1_ms": [
+      0,
+      0,
+      -4
+    ],
+    "time_shift_applied_to_recordings": false
+  },
+  "sha256": {
+    "model_zip": "ffb68fffafb1ca50416dae231384ced8f1162096a294713f2b7da888940997a4",
+    "comparison_video": "bd8b296af1362a0fd2cc667da056650e79572bb217b30b6755b71dd69c82b325",
+    "v2_blinks_recording": "527f07e3f15ad376223b7793e7718977c415f706ca8b409a7baccfcf1da77257",
+    "v2_voice_recording": "07f8c300f1f09c28d42bd845723de506dddb898e2f5d607a4c605bc6b53d6202",
+    "v1_voice_recording": "07dd1b148a702359a92136bb1401c06204323853240f2daef5fca67f45418b65"
+  }
+}
