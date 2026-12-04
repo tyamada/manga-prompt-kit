@@ -1,3 +1,4 @@
+import argparse
 import json
 import math
 import struct
@@ -6,7 +7,14 @@ from pathlib import Path
 import bpy
 from mathutils import Vector, Matrix
 
-source, out = map(Path, sys.argv[sys.argv.index("--")+1:])
+parser = argparse.ArgumentParser(description="Bake Nagi's profile expression motion in Blender.")
+parser.add_argument("source", type=Path)
+parser.add_argument("out", type=Path)
+parser.add_argument("--roll-scale", type=float, default=1.0)
+parser.add_argument("--output-stem", default="nagi-vroid-v01-alpha10")
+parser.add_argument("--no-render", action="store_true")
+args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
+source, out = args.source, args.out
 out.mkdir(exist_ok=True)
 raw = source.read_bytes()
 size = struct.unpack_from("<I", raw, 12)[0]
@@ -143,8 +151,8 @@ for start, end in zip(beats, beats[1:]):
     for frame in range(start[0], end[0]):
         progress = smooth((frame - start[0]) / (end[0] - start[0]))
         gaze, tilt, neck_tilt = [a + (b-a)*progress for a,b in zip(start[3:], end[3:])]
-        turn(head_rig, tilt, "Y")
-        turn(neck_rig, neck_tilt, "Y")
+        turn(head_rig, tilt * args.roll_scale, "Y")
+        turn(neck_rig, neck_tilt * args.roll_scale, "Y")
         for eye in eyes:
             turn(eye, gaze, "Z")
         bpy.context.view_layer.update()
@@ -163,23 +171,34 @@ scene.frame_start, scene.frame_end, scene.render.fps = 1, 145, 60
 shots = [(1, "neutral"), (29, "interest"), (39, "interest-blink"),
          (63, "serious"), (84, "questioning"), (94, "questioning-vowel"),
          (101, "questioning-blink-vowel"), (145, "neutral-return")]
-for frame, name in shots:
-    scene.frame_set(frame)
-    render(name, 0, True)
-for frame, name in ((29, "interest"), (84, "questioning"), (101, "questioning-blink-vowel")):
-    scene.frame_set(frame)
-    render(name + "-oblique", 30, True)
-scene.frame_set(29)
+if args.no_render:
+    shots = []
+    target = Vector((0, 0, 1.43))
+    camera.location = target + Vector((0, -3, 0))
+    aim(camera, target)
+    camera_data.ortho_scale = .55
+    scene.render.resolution_x = scene.render.resolution_y = 640
+    scene.frame_set(84)
+else:
+    for frame, name in shots:
+        scene.frame_set(frame)
+        render(name, 0, True)
+    for frame, name in ((29, "interest"), (84, "questioning"), (101, "questioning-blink-vowel")):
+        scene.frame_set(frame)
+        render(name + "-oblique", 30, True)
+    scene.frame_set(29)
 scene.render.filepath = "//review.png"
 for screen in bpy.data.screens:
     for area in screen.areas:
         if area.type == "VIEW_3D":
             area.spaces.active.region_3d.view_perspective = "CAMERA"
 bpy.ops.file.pack_all()
-bpy.ops.wm.save_as_mainfile(filepath=str(out / "nagi-vroid-v01-alpha10-motion.blend"))
-(out / "nagi-vroid-v01-alpha10-verification.json").write_text(json.dumps({
+bpy.ops.wm.save_as_mainfile(filepath=str(out / f"{args.output_stem}-motion.blend"))
+(out / f"{args.output_stem}-verification.json").write_text(json.dumps({
     "blender": bpy.app.version_string, "vrm_version": vrm["meta"]["version"],
     "frames": scene.frame_end, "fps": scene.render.fps, "animated_bones": len(animated),
     "beat_fields": ["frame", "label", "expressions", "eye_yaw", "head_roll", "neck_roll"],
-    "beats": beats, "front_shots": shots,
+    "beats": [(frame, label, values, gaze, tilt * args.roll_scale, neck_tilt * args.roll_scale)
+              for frame, label, values, gaze, tilt, neck_tilt in beats],
+    "front_shots": shots,
 }, indent=2), encoding="utf-8")
