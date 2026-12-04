@@ -1,98 +1,170 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Komairo Hiyori · Manga PDF</title><link rel="stylesheet" href="samples/samples.css"></head><body><main><p class="eyebrow">Komairo Hiyori · CC BY 4.0</p><h1>Manga PDF downloads</h1><p>サンプルPDFマンガのダウンロード・制作資料</p><nav><a href="samples/ja/" lang="ja">日本語</a><a href="samples/en/" lang="en">English</a><a href="samples/">All languages / 全言語</a></nav><p><a href="https://github.com/tyamada/manga-prompt-kit">Production guides &amp; prompts / 制作手順とプロンプト</a></p>
-<section lang="ja" aria-labelledby="koyomi-vtube-studio">
-  <h2 id="koyomi-vtube-studio">小坂こよみのLive2Dモデル・VTube Studio用v2</h2>
-  <p>MacのSteam版VTube Studio向けの開発版です。130 msの短いまばたきで白目や虹彩が残る問題を修正しました。公式APIを使い、正面と左右8度で両目・片目の閉眼と採用音声Iの口パク同期を確認しています。</p>
-  <ul>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-vts-v2-short-blink">GitHub Releasesの配布ページ</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/koyomi-vts-v2-short-blink.zip">VTube Studio用モデルZIP（SDK 5.0・設定付き）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/06e4fdb976c8ca0d6bb948e4a055758dc6216c28/live2d/koyomi/development/vts-sdk50-v2-short-blink/README.md">導入手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/verification.json">測定結果（JSON）</a> · <a href="https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/blink-api-comparison.csv">まばたきの修正前後のAPI出力（CSV）</a></li>
-  </ul>
-  <p>独自のモデル素材・文書・検証資料には、権利を保有する範囲で <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> を適用します。採用音声I（VOICEVOX:春日部つむぎ）は適用対象外です。詳しくは <a href="https://github.com/tyamada/manga-prompt-kit/blob/06e4fdb976c8ca0d6bb948e4a055758dc6216c28/live2d/koyomi/development/vts-sdk50-v2-short-blink/LICENSE.md">利用条件と音声の例外</a> をご確認ください。</p>
-</section>
-<section lang="ja" aria-labelledby="nagi-live2d">
-  <h2 id="nagi-live2d">瀬尾凪のLive2D口パク・まばたき試作</h2>
-  <p>『ためし部』瀬尾凪の正面モデルです。口パクと左右独立のまばたきをCubism Viewerで再生できます。視線v2では視線を大きく動かしたときの白目の縁を調整しています。口リグv3、分割PSD、編集用CMO3も収録しています。</p>
-  <ul>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261129-ep4-translations-v1">ためし部 第4話 翻訳版PDF追加12点（14言語の配布が完了）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261128-ep4-translations-v1">ためし部 第4話 翻訳版PDF（英語・韓国語・簡体字・繁体字〔台湾〕）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261127-ep4-ja-v1">ためし部 第4話「風と、なかよく。」日本語版PDF（正式公開）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi">素材と再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/voice-audition/narration-v2.txt">波音リツ用ナレーションv2の原稿</a> · <a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2/runtime">ナレーションv2のViewer用モデル</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/front-separation/nagi-narration-v2-accent-v3-full-sync/nagi-full-phrases-preview.mp4">全フレーズの音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v8/nagi-v8-preview.mp4">凪 v8の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v9/nagi-v9-preview.mp4">凪 v9の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v10/nagi-v10-preview.mp4">凪 v10の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v11/nagi-v11-preview.mp4">凪 v11の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v12/nagi-v12-preview.mp4">凪 v12の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-head-angle-v3-audio-preview/nagi-head-angle-v3-ritsu-preview.mp4">瀬尾凪の顔角度 XYZ v3 音声付き通し再生動画（襟元の拡大付き）</a>（VOICEVOX:波音リツ）</li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-head-angle-v3">瀬尾凪の新規正面モデル 顔角度 XYZ v3（襟の付け根の色差を調整）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-head-angle-v2">瀬尾凪の新規正面モデル 顔角度 XYZ v2（髪と襟の境目を修正）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-head-angle-v1">瀬尾凪の新規正面モデル 顔角度 XYZ v1（左右斜め・上下・傾き）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-eye-brow-v2">瀬尾凪の新規正面モデル 目・眉リグ v2（眉と前髪の境目を修正）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-eye-brow-v1">瀬尾凪の新規正面モデル 目・眉リグ v1（まばたき・視線・眉と口パク）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-comparison-v1">口パク v4・v5 の音声付き比較</a>（VOICEVOX:波音リツ）<br>
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>マンガPDF・Live2D制作資料 | こまいろ日和</title>
+  <link rel="stylesheet" href="samples/samples.css">
+  <style>
+    .home-header h1 { margin: 6px 0 12px; max-width: none; }
+    .home-header .eyebrow { margin: 12px 0 4px; }
+    .home-header nav { margin-bottom: 8px; }
+    .home-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }
+    .home-section { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: clamp(18px, 3vw, 28px); overflow-wrap: anywhere; }
+    .home-section h2 { margin: 0 0 12px; line-height: 1.35; }
+    .home-section ul { padding-inline-start: 1.35em; }
+    .home-section > :last-child { margin-bottom: 0; }
+    .home-section details { border-top: 1px solid var(--line); margin-top: 8px; }
+    .home-section details ul { margin-top: 2px; }
+    .home-section:has(:target) { border-color: var(--blue); }
+    @media (max-width: 740px) { .home-grid { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="home-header">
+    <p class="eyebrow">こまいろ日和 / <span lang="en">Komairo Hiyori</span></p>
+    <h1>マンガPDF・Live2D制作資料</h1>
+    <nav aria-label="このページの目次">
+      <a href="#manga-pdf">マンガPDF</a>
+      <a href="#koyomi-vtube-studio">こよみのLive2D</a>
+      <a href="#nagi-live2d">凪のLive2D</a>
+      <a href="#production-guides">制作資料</a>
+    </nav>
+  </header>
+  <main class="home-grid">
+    <section class="home-section" aria-labelledby="manga-pdf">
+      <h2 id="manga-pdf">マンガPDF</h2>
+      <nav aria-label="PDFの配布言語">
+        <a href="samples/ja/" lang="ja">日本語</a>
+        <a href="samples/en/" lang="en">English</a>
+        <a href="samples/">全言語</a>
+      </nav>
+      <ul>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261129-ep4-translations-v1">ためし部 第4話 翻訳版PDF追加12点（14言語の配布が完了）</a></li>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261128-ep4-translations-v1">ためし部 第4話 翻訳版PDF（英語・韓国語・簡体字・繁体字〔台湾〕）</a></li>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261127-ep4-ja-v1">ためし部 第4話「風と、なかよく。」日本語版PDF（正式公開）</a></li>
+      </ul>
+    </section>
+    <section class="home-section" aria-labelledby="koyomi-vtube-studio">
+      <h2 id="koyomi-vtube-studio">小坂こよみのLive2Dモデル</h2>
+      <p><strong>VTube Studio用v2</strong>はMacのSteam版向けの開発版です。130 msの短いまばたきで白目や虹彩が残る問題を修正しました。公式APIを使い、正面と左右8度で両目・片目の閉眼と採用音声Iの口パク同期を確認しています。</p>
+      <ul>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-vts-v2-short-blink">GitHub Releasesの配布ページ</a></li>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/koyomi-vts-v2-short-blink.zip">VTube Studio用モデルZIP（SDK 5.0・設定付き）</a></li>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/06e4fdb976c8ca0d6bb948e4a055758dc6216c28/live2d/koyomi/development/vts-sdk50-v2-short-blink/README.md">導入手順</a></li>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/verification.json">測定結果（JSON）</a> · <a href="https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/blink-api-comparison.csv">まばたきの修正前後のAPI出力（CSV）</a></li>
+      </ul>
+      <p>独自のモデル素材・文書・検証資料には、権利を保有する範囲で <a href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY 4.0</a> を適用します。採用音声I（VOICEVOX:春日部つむぎ）は適用対象外です。詳しくは <a href="https://github.com/tyamada/manga-prompt-kit/blob/06e4fdb976c8ca0d6bb948e4a055758dc6216c28/live2d/koyomi/development/vts-sdk50-v2-short-blink/LICENSE.md">利用条件と音声の例外</a> をご確認ください。</p>
+    </section>
+    <section class="home-section" aria-labelledby="nagi-live2d">
+      <h2 id="nagi-live2d">瀬尾凪のLive2Dモデル</h2>
+      <p>口パクと左右独立のまばたきをCubism Viewerで再生できます。</p>
+      <ul>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi">素材と再生手順</a></li>
+        <li id="nagi-face-angle-v30"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v30">瀬尾凪の顔角度XYZ v30（自己紹介の微笑み・音声付き比較）</a> · <a href="https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/nagi/development/nagi-angle-xyz-v30/nagi-v30-vtube-studio-sdk50.zip">VTube Studio用 SDK 5.0モデルZIP</a> · <a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v30/VTube-Studio.md">導入手順</a></li>
+        <li id="nagi-face-angle-v29"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v29">瀬尾凪の顔角度XYZ v29（発話中の微笑み）</a> · <a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v29#vtube-studio-apiでの追従試験">VTube Studio APIの測定結果・比較動画</a></li>
+      </ul>
+      <details>
+        <summary>顔向き・呼吸の開発履歴</summary>
+        <ul>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v8/nagi-v8-preview.mp4">凪 v8の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v9/nagi-v9-preview.mp4">凪 v9の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v10/nagi-v10-preview.mp4">凪 v10の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v11/nagi-v11-preview.mp4">凪 v11の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-angle-xyz-v12/nagi-v12-preview.mp4">凪 v12の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-head-angle-v3">瀬尾凪の新規正面モデル 顔角度 XYZ v3（襟の付け根の色差を調整）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-head-angle-v2">瀬尾凪の新規正面モデル 顔角度 XYZ v2（髪と襟の境目を修正）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-head-angle-v1">瀬尾凪の新規正面モデル 顔角度 XYZ v1（左右斜め・上下・傾き）</a></li>
+          <li id="nagi-face-angle-v28"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v28">瀬尾凪の顔角度XYZ v28（画面左の髪の外縁）</a></li>
+          <li id="nagi-face-angle-v27"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v27">瀬尾凪の顔角度XYZ v27（髪と肩の境目）</a></li>
+          <li id="nagi-face-angle-v26"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v26">瀬尾凪の顔角度XYZ v26（横髪と肩の重なり）</a></li>
+          <li id="nagi-face-angle-v25"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v25">瀬尾凪の顔角度XYZ v25（首の横ずれ修正）</a></li>
+          <li id="nagi-face-angle-v24"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v24">瀬尾凪の顔角度XYZ v24（横髪の継ぎ目調整）</a></li>
+          <li id="nagi-face-angle-v23"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v23">瀬尾凪の顔角度XYZ v23（耳の位置を固定）</a></li>
+          <li id="nagi-face-angle-v22"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v22">瀬尾凪の顔角度XYZ v22（耳と横髪の重なり）</a></li>
+          <li id="nagi-face-angle-v21"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v21">瀬尾凪の顔角度XYZ v21（横向きの幅調整）</a></li>
+          <li id="nagi-face-angle-v20"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v20">瀬尾凪の顔角度XYZ v20（頭の独立回転の試作）</a></li>
+          <li id="nagi-face-angle-v19"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v19">瀬尾凪の顔角度XYZ v19（＋30°の顎脇を修正）</a></li>
+          <li id="nagi-face-angle-v18"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v18">瀬尾凪の顔角度XYZ v18（左右端の横髪・顎と首の比較）</a></li>
+          <li id="nagi-face-angle-v17"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v17">瀬尾凪の顔角度XYZ v17（表情・体の傾き・比較試写）</a></li>
+          <li id="nagi-face-angle-v16"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v16">瀬尾凪の顔角度XYZ v16（肩と胸の呼吸）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v15">瀬尾凪の顔角度XYZ v15（呼吸モーション）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v14">瀬尾凪の顔角度XYZ v14（横髪の修正・比較画像）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v13">瀬尾凪の顔角度XYZ v13（まばたきの修正・比較画像）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v12">凪の顔角度XYZ v12（右端のこめかみ調整）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v11">凪の顔角度XYZ v11（右端のこめかみ調整）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v10">凪の顔角度XYZ v10（右端のこめかみ調整）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v9">凪の顔角度XYZ v9（右端のこめかみ調整）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v8">凪の顔角度XYZ v8（右端の髪のハイライト調整）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v7">凪の顔角度XYZ v7（左右端の後ろ髪の外縁調整）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v6">凪の顔角度XYZ v6（左右端の髪と耳の継ぎ目調整）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v5">凪の顔角度XYZ v5（奥側の耳に重なる補足作画）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v4">凪の顔角度XYZ v4（髪の外縁・耳の調整）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v3">凪の顔角度XYZ v3（髪・顎の境界調整）と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v2">凪の顔角度XYZ v2と音声付き再生手順</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v1">凪の顔角度XYZ試作と音声付き再生手順</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>口パク・音声・再生動画</summary>
+        <ul>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/voice-audition/narration-v2.txt">波音リツ用ナレーションv2の原稿</a> · <a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2/runtime">ナレーションv2のViewer用モデル</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/front-separation/nagi-narration-v2-accent-v3-full-sync/nagi-full-phrases-preview.mp4">全フレーズの音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-head-angle-v3-audio-preview/nagi-head-angle-v3-ritsu-preview.mp4">瀬尾凪の顔角度 XYZ v3 音声付き通し再生動画（襟元の拡大付き）</a>（VOICEVOX:波音リツ）</li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-comparison-v1">口パク v4・v5 の音声付き比較</a>（VOICEVOX:波音リツ）<br>
       <a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-new-front-ritsu-comparison-v1/01-itta.mp4">いった</a> · <a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-new-front-ritsu-comparison-v1/02-hikka.mp4">ひっか</a> · <a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-new-front-ritsu-comparison-v1/03-katta.mp4">かった</a> · <a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-new-front-ritsu-comparison-v1/04-tsuzuki-o.mp4">つづきを</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v5">瀬尾凪の新規正面モデルの波音リツ口パク v5</a> · <a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v5/nagi-ritsu-v5-preview.mp4">音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-new-front-ritsu-preview-v1/nagi-ritsu-v4-preview.mp4">瀬尾凪の新規正面モデル 口パク v4 の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v4">瀬尾凪の新規正面モデルの波音リツ口パク v4</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v3">瀬尾凪の新規正面モデルの波音リツ口パク v3</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v2">瀬尾凪の新規正面モデルの波音リツ口パク v2</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v1">瀬尾凪の新規正面モデルの波音リツ口パク v1</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-mouth-rig-v2">瀬尾凪の新規正面モデルの口リグ v2（半開きの不透明度調整）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-mouth-rig-v1">瀬尾凪の新規正面モデルの口リグ v1（開閉・口幅）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-mouth-parts-v1">瀬尾凪の口パク用パーツ分け v1（閉口線・開口輪郭・口内・舌）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-underpaint-v5">瀬尾凪の下地修正版 v5（口の下地）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-underpaint-v4">瀬尾凪の下地修正版 v4（左右の目の周り）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-underpaint-v3">瀬尾凪の下地修正版 v3（額・こめかみ）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-underpaint-v2">瀬尾凪の額・こめかみ・目・口の下地追加PSDとCMO3</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-v2">瀬尾凪の正面原画 v2 とパーツ分けPSD</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-setting-art-v2">瀬尾凪の新規Live2D用設定画 v2（正面・左右斜め）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-v1">瀬尾凪の新規Live2D用 正面原画とパーツ分けPSD</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-setting-art-v1">瀬尾凪の新規Live2D用設定画（正面・左右斜め）</a></li>
-    <li id="nagi-face-angle-v30"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v30">瀬尾凪の顔角度XYZ v30（自己紹介の微笑み・音声付き比較）</a> · <a href="https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/nagi/development/nagi-angle-xyz-v30/nagi-v30-vtube-studio-sdk50.zip">VTube Studio用 SDK 5.0モデルZIP</a> · <a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v30/VTube-Studio.md">導入手順</a></li>
-    <li id="nagi-face-angle-v29"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v29">瀬尾凪の顔角度XYZ v29（発話中の微笑み）</a> · <a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v29#vtube-studio-apiでの追従試験">VTube Studio APIの測定結果・比較動画</a></li>
-    <li id="nagi-face-angle-v28"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v28">瀬尾凪の顔角度XYZ v28（画面左の髪の外縁）</a></li>
-    <li id="nagi-face-angle-v27"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v27">瀬尾凪の顔角度XYZ v27（髪と肩の境目）</a></li>
-    <li id="nagi-face-angle-v26"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v26">瀬尾凪の顔角度XYZ v26（横髪と肩の重なり）</a></li>
-    <li id="nagi-face-angle-v25"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v25">瀬尾凪の顔角度XYZ v25（首の横ずれ修正）</a></li>
-    <li id="nagi-face-angle-v24"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v24">瀬尾凪の顔角度XYZ v24（横髪の継ぎ目調整）</a></li>
-    <li id="nagi-face-angle-v23"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v23">瀬尾凪の顔角度XYZ v23（耳の位置を固定）</a></li>
-    <li id="nagi-face-angle-v22"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v22">瀬尾凪の顔角度XYZ v22（耳と横髪の重なり）</a></li>
-    <li id="nagi-face-angle-v21"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v21">瀬尾凪の顔角度XYZ v21（横向きの幅調整）</a></li>
-    <li id="nagi-face-angle-v20"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v20">瀬尾凪の顔角度XYZ v20（頭の独立回転の試作）</a></li>
-    <li id="nagi-face-angle-v19"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v19">瀬尾凪の顔角度XYZ v19（＋30°の顎脇を修正）</a></li>
-    <li id="nagi-face-angle-v18"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v18">瀬尾凪の顔角度XYZ v18（左右端の横髪・顎と首の比較）</a></li>
-    <li id="nagi-face-angle-v17"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v17">瀬尾凪の顔角度XYZ v17（表情・体の傾き・比較試写）</a></li>
-    <li id="nagi-face-angle-v16"><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v16">瀬尾凪の顔角度XYZ v16（肩と胸の呼吸）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v15">瀬尾凪の顔角度XYZ v15（呼吸モーション）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v14">瀬尾凪の顔角度XYZ v14（横髪の修正・比較画像）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v13">瀬尾凪の顔角度XYZ v13（まばたきの修正・比較画像）</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v12">凪の顔角度XYZ v12（右端のこめかみ調整）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v11">凪の顔角度XYZ v11（右端のこめかみ調整）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v10">凪の顔角度XYZ v10（右端のこめかみ調整）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v9">凪の顔角度XYZ v9（右端のこめかみ調整）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v8">凪の顔角度XYZ v8（右端の髪のハイライト調整）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v7">凪の顔角度XYZ v7（左右端の後ろ髪の外縁調整）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v6">凪の顔角度XYZ v6（左右端の髪と耳の継ぎ目調整）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v5">凪の顔角度XYZ v5（奥側の耳に重なる補足作画）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v4">凪の顔角度XYZ v4（髪の外縁・耳の調整）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v3">凪の顔角度XYZ v3（髪・顎の境界調整）と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v2">凪の顔角度XYZ v2と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-angle-xyz-v1">凪の顔角度XYZ試作と音声付き再生手順</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/head-underpaint-v1">額・左右の耳・首を分けた正面PSDと確認用CMO3</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/head-turn-art-v1">左右斜め参考画と顔角度用の補足作画 v1</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2-accent-v3-full-sync/runtime">アクセント試聴版3の全フレーズ確認版</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2-accent-v3-detail/runtime">アクセント試聴版3の口パク微調整</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2-accent-v3/runtime">ナレーションv2のアクセント試聴版3に合わせた口パク</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2-sync-v2/runtime">ナレーションv2の口パク調整版</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-gaze-lipsync-v2/runtime">Cubism Viewer用 視線＋まばたき＋口パク v2</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-gaze-lipsync-v1/runtime">Cubism Viewer用 視線＋まばたき＋口パク v1</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-blink-lipsync-v4/runtime">Cubism Viewer用 まばたき＋口パク v4</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-blink-lipsync-v3/runtime">Cubism Viewer用 まばたき＋口パク v3</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-blink-lipsync-v2/runtime">Cubism Viewer用 まばたき＋口パク v2</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-blink-lipsync-v1/runtime">Cubism Viewer用 まばたき＋口パクモデル</a></li>
-    <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/mouth-rig-v5-ritsu-timing-v3">Cubism Viewer用 v3モデル一式</a></li>
-  </ul>
-</section>
-<p>こまいろ日和 / Komairo Hiyori · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p></main></body></html>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v5">瀬尾凪の新規正面モデルの波音リツ口パク v5</a> · <a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v5/nagi-ritsu-v5-preview.mp4">音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/nagi/development/nagi-new-front-ritsu-preview-v1/nagi-ritsu-v4-preview.mp4">瀬尾凪の新規正面モデル 口パク v4 の音声付き通し再生動画</a>（VOICEVOX:波音リツ）</li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v4">瀬尾凪の新規正面モデルの波音リツ口パク v4</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v3">瀬尾凪の新規正面モデルの波音リツ口パク v3</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v2">瀬尾凪の新規正面モデルの波音リツ口パク v2</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-ritsu-lipsync-v1">瀬尾凪の新規正面モデルの波音リツ口パク v1</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-mouth-rig-v2">瀬尾凪の新規正面モデルの口リグ v2（半開きの不透明度調整）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-mouth-rig-v1">瀬尾凪の新規正面モデルの口リグ v1（開閉・口幅）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2-accent-v3-full-sync/runtime">アクセント試聴版3の全フレーズ確認版</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2-accent-v3-detail/runtime">アクセント試聴版3の口パク微調整</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2-accent-v3/runtime">ナレーションv2のアクセント試聴版3に合わせた口パク</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-narration-v2-sync-v2/runtime">ナレーションv2の口パク調整版</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-gaze-lipsync-v2/runtime">Cubism Viewer用 視線＋まばたき＋口パク v2</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-gaze-lipsync-v1/runtime">Cubism Viewer用 視線＋まばたき＋口パク v1</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-blink-lipsync-v4/runtime">Cubism Viewer用 まばたき＋口パク v4</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-blink-lipsync-v3/runtime">Cubism Viewer用 まばたき＋口パク v3</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-blink-lipsync-v2/runtime">Cubism Viewer用 まばたき＋口パク v2</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/nagi-blink-lipsync-v1/runtime">Cubism Viewer用 まばたき＋口パクモデル</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/front-separation/mouth-rig-v5-ritsu-timing-v3">Cubism Viewer用 v3モデル一式</a></li>
+        </ul>
+      </details>
+      <details>
+        <summary>原画・パーツ分け・編集データ</summary>
+        <ul>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-eye-brow-v2">瀬尾凪の新規正面モデル 目・眉リグ v2（眉と前髪の境目を修正）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-eye-brow-v1">瀬尾凪の新規正面モデル 目・眉リグ v1（まばたき・視線・眉と口パク）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-mouth-parts-v1">瀬尾凪の口パク用パーツ分け v1（閉口線・開口輪郭・口内・舌）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-underpaint-v5">瀬尾凪の下地修正版 v5（口の下地）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-underpaint-v4">瀬尾凪の下地修正版 v4（左右の目の周り）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-underpaint-v3">瀬尾凪の下地修正版 v3（額・こめかみ）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-underpaint-v2">瀬尾凪の額・こめかみ・目・口の下地追加PSDとCMO3</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-v2">瀬尾凪の正面原画 v2 とパーツ分けPSD</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-setting-art-v2">瀬尾凪の新規Live2D用設定画 v2（正面・左右斜め）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-new-front-v1">瀬尾凪の新規Live2D用 正面原画とパーツ分けPSD</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/nagi-setting-art-v1">瀬尾凪の新規Live2D用設定画（正面・左右斜め）</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/head-underpaint-v1">額・左右の耳・首を分けた正面PSDと確認用CMO3</a></li>
+          <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi/development/head-turn-art-v1">左右斜め参考画と顔角度用の補足作画 v1</a></li>
+        </ul>
+      </details>
+    </section>
+    <section class="home-section" aria-labelledby="production-guides">
+      <h2 id="production-guides">制作資料</h2>
+      <ul>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit">制作手順とプロンプト</a></li>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/docs/quickstart.md">制作を始める</a></li>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/docs/pdf-workflow.md">マンガPDFの制作・書き出し</a></li>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/docs/art-direction.md">絵柄と作画の方針</a></li>
+      </ul>
+    </section>
+  </main>
+  <footer>
+    <p>こまいろ日和 / <span lang="en">Komairo Hiyori</span> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></p>
+  </footer>
+</body>
+</html>
