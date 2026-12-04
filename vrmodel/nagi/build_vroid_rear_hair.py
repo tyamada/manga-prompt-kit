@@ -38,7 +38,7 @@ def read_vrm(source, expected_sha):
     return model, binary
 
 
-def deform_hair(model, binary, shape, *, chain_root=None):
+def deform_hair(model, binary, shape, *, chain_root=None, material_index=13, spring_names=("Hair",)):
     def vectors(index, columns, dtype="<f4"):
         info = model["accessors"][index]
         view = model["bufferViews"][info["bufferView"]]
@@ -47,46 +47,49 @@ def deform_hair(model, binary, shape, *, chain_root=None):
         return np.ndarray((info["count"], columns), dtype, binary, offset,
                           (view.get("byteStride", columns * width), width))
 
-    mesh_index, hair = next((index, primitive)
-                            for index, mesh in enumerate(model["meshes"])
-                            for primitive in mesh["primitives"] if primitive["material"] == 13)
+    primitives = [(index, primitive)
+                  for index, mesh in enumerate(model["meshes"])
+                  for primitive in mesh["primitives"] if primitive["material"] == material_index]
+    if not primitives:
+        raise ValueError(f"No mesh primitives use material {material_index}")
     nodes = model["nodes"]
     hair_chains = [spring["joints"] for spring in model["extensions"]["VRMC_springBone"]["springs"]
-                   if spring.get("name") == "Hair"]
+                   if spring.get("name") in spring_names]
     if chain_root is not None:
         hair_chains = [chain for chain in hair_chains if nodes[chain[0]["node"]]["name"] == chain_root]
         if len(hair_chains) != 1:
             raise ValueError(f"Expected a single hair chain rooted at {chain_root}")
     joint_ids = {joint["node"] for chain in hair_chains for joint in chain}
-    positions_index = hair["attributes"]["POSITION"]
-    positions = vectors(positions_index, 3)
-    original = positions.astype(np.float64)
-    mask = slice(None)
-    apply_shape = shape
-    if chain_root is not None:
-        mesh_node, = [node for node in nodes if node.get("mesh") == mesh_index]
-        slots = [index for index, joint in enumerate(model["skins"][mesh_node["skin"]]["joints"])
-                 if joint in joint_ids]
-        joints = vectors(hair["attributes"]["JOINTS_0"], 4, "<u2")
-        weights = vectors(hair["attributes"]["WEIGHTS_0"], 4)
-        influence = (np.isin(joints, slots) * weights).sum(axis=1)
-        mask = influence > 0
-        weight = influence[mask, None]
+    for mesh_index, hair in primitives:
+        positions_index = hair["attributes"]["POSITION"]
+        positions = vectors(positions_index, 3)
+        original = positions.astype(np.float64)
+        mask = slice(None)
+        apply_shape = shape
+        if chain_root is not None:
+            mesh_node, = [node for node in nodes if node.get("mesh") == mesh_index]
+            slots = [index for index, joint in enumerate(model["skins"][mesh_node["skin"]]["joints"])
+                     if joint in joint_ids]
+            joints = vectors(hair["attributes"]["JOINTS_0"], 4, "<u2")
+            weights = vectors(hair["attributes"]["WEIGHTS_0"], 4)
+            influence = (np.isin(joints, slots) * weights).sum(axis=1)
+            mask = influence > 0
+            weight = influence[mask, None]
 
-        def apply_shape(points):
-            return points + weight * (shape(points) - points)
+            def apply_shape(points):
+                return points + weight * (shape(points) - points)
 
-    original = original[mask]
-    positions[mask] = apply_shape(original)
-    normals = vectors(hair["attributes"]["NORMAL"], 3)
-    # Map each normal by the inverse transpose of the local deformation.
-    axes = np.eye(3) * 1e-5
-    jacobian = np.stack([(apply_shape(original + axis) - apply_shape(original - axis)) / 2e-5
-                         for axis in axes], axis=2)
-    transformed = np.linalg.solve(jacobian.transpose(0, 2, 1), normals[mask].copy()[..., None])[..., 0]
-    normals[mask] = transformed / np.linalg.norm(transformed, axis=1)[:, None]
-    model["accessors"][positions_index].update(min=positions.min(axis=0).tolist(),
-                                                max=positions.max(axis=0).tolist())
+        original = original[mask]
+        positions[mask] = apply_shape(original)
+        normals = vectors(hair["attributes"]["NORMAL"], 3)
+        # Map each normal by the inverse transpose of the local deformation.
+        axes = np.eye(3) * 1e-5
+        jacobian = np.stack([(apply_shape(original + axis) - apply_shape(original - axis)) / 2e-5
+                             for axis in axes], axis=2)
+        transformed = np.linalg.solve(jacobian.transpose(0, 2, 1), normals[mask].copy()[..., None])[..., 0]
+        normals[mask] = transformed / np.linalg.norm(transformed, axis=1)[:, None]
+        model["accessors"][positions_index].update(min=positions.min(axis=0).tolist(),
+                                                    max=positions.max(axis=0).tolist())
 
     parent = {child: index for index, node in enumerate(nodes) for child in node.get("children", [])}
 
