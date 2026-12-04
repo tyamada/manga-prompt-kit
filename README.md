@@ -255,6 +255,10 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 </details>
 
+## 折原すみれLive2D
+
+[v11 VTube Studio開発版](live2d/sumire/v11-vtube-studio/README.md)を用意しました。SDK 5.0で書き出し、WindowsのSteam版で読み込み・紹介モーション再生・公式APIによる合成入力を確認しました。カメラ・マイクによる追従は未検証です。[モデルZIP](live2d/sumire/v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v11-vtube-studio/VTube-Studio.md) · [音声付き比較試写](live2d/sumire/v11-vtube-studio/sumire-v10-v11-comparison.mp4)
+
 ## 制作資料
 
 プロンプトを一度送って完成を待つだけでなく、試作を読んで修正し、採用稿を選ぶ工程を重視しています。画像生成AIを使い、作品を自分で確認しながら作りたい方を対象にしています。

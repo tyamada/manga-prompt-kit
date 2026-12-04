@@ -1,4 +1,8 @@
-# 折原すみれ Live2D v01 開発版
+# 折原すみれ Live2D
+
+[v11 VTube Studio開発版](v11-vtube-studio/README.md) · [モデルZIP](v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](v11-vtube-studio/VTube-Studio.md)
+
+## v01 開発版
 
 『ためし部』折原すみれの冬の室内制服を使った正面モデルです。眼鏡のブリッジを左右のリムの間に配置し、口は1枚のメッシュで開閉します。
 

@@ -1,0 +1,18 @@
+vts_input,input_min,input_max,live2d_output,output_at_input_min,output_at_input_max,live2d_default,live2d_min,live2d_max
+FaceAngleX,-30.0,30.0,ParamAngleX,-30.0,30.0,0,-30,30
+FaceAngleY,-20.0,20.0,ParamAngleY,-30.0,30.0,0,-30,30
+FaceAngleZ,-30.0,30.0,ParamAngleZ,-30.0,30.0,0,-30,30
+EyeOpenLeft,0.0,1.0,ParamEyeLOpen,0,1,1,0,1
+MouthSmile,0.0,1.0,ParamEyeLSmile,0.0,1.0,0,0,1
+EyeOpenRight,0.0,1.0,ParamEyeROpen,0,1,1,0,1
+MouthSmile,0.0,1.0,ParamEyeRSmile,0.0,1.0,0,0,1
+EyeRightX,-1.0,1.0,ParamEyeBallX,1.0,-1.0,0,-1,1
+EyeRightY,-1.0,1.0,ParamEyeBallY,-1.0,1.0,0,-1,1
+Brows,0,1,ParamBrowLY,-1.0,1.0,0,-1,1
+Brows,0,1,ParamBrowRY,-1.0,1.0,0,-1,1
+MouthSmile,0.0,1.0,ParamMouthForm,0,0.65,0,-1,1
+MouthOpen,0.0,1.0,ParamMouthOpenY,0,1,0,0,1
+FaceAngleZ,-30.0,30.0,ParamBodyAngleZ,-4,4,0,-10,10
+VTS built-in breathing,0.0,1.0,ParamBreath,0.0,1.0,0,0,1
+FaceAngleZ,-30,30,ParamHairSideL,-0.25,0.25,0,-1,1
+FaceAngleZ,-30,30,ParamHairSideR,0.25,-0.25,0,-1,1
