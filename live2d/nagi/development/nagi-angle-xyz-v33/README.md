@@ -10,6 +10,6 @@
 
 - [固定画角の全身比較](nagi-v32-v33-arm-full-comparison.mp4) · [肘・手首の拡大比較](nagi-v32-v33-arm-detail-comparison.mp4)（左v32、右v33。約13秒、VOICEVOX:波音リツ）
 - Cubism Editor 5.3でモデルを開き、SDK 5.0互換で書き出しました。Cubism Coreで、上げ始めから戻しまでの右腕、袖口、手のひらの表示を、まばたき・視線・発話・待機の動きと重ねて確認しました。腕を上げたまま手首を振った際、袖の描画は同じ状態を保ちました。
-- WindowsのVTube Studioでは、別端末の実行を切断する確認が出たため、v33のホットキー実機確認は保留しました。実カメラ・実マイクによる追従も未検証です。
+- Windows版VTube Studio 1.35.10で、画面ボタン1からあいさつを再生しました。腕を下ろす途中と手を上げ切った姿勢の[実機と原画の比較・差分](vts-wave-pose-check.md)を掲載しています。実カメラ・実マイクによる追従は未検証です。
 
 [モデルと作画の利用条件](../../LICENSE.md) · [VOICEVOX:波音リツ](https://voicevox.hiroshiba.jp/product/namine_ritsu/) · [波音リツの利用規約](https://www.canon-voice.com/terms/)

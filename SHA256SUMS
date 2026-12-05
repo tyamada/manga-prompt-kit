@@ -1734,7 +1734,7 @@ cbb0aacde560cb734a9a282abdf56d65d3ea36a50c346d7cb01dc670446ddbc7  live2d/nagi/do
 425321d96a4ddc34d28aff130bf47a0f3b828117084bc4f49c6336bbcc910a5d  live2d/nagi/source/nagi-front-winter-indoor-v1.png
 534a9d8841231034e8f4d7e0005bb8fbbe0469f9365e30ff5010ec3ba104429d  live2d/nagi/verification/SHA256SUMS
 b060bf3f1cbec68a1a7272e03c9b6597765f906d70e3ca4f41332ed0e48d9bf3  live2d/nagi/verification/image.json
-8b229f1ccfc11a59b8a0b346a489a8a9a87b22ec270ce9280f7c2d3d524c4b70  live2d/nagi/verification/windows-draft-SHA256SUMS
+887efdcc4158b8fd42e18f3b7f72645246fee8091c8de9eb9c74fa6172710fe5  live2d/nagi/verification/windows-draft-SHA256SUMS
 86f698ea1466643f056c786b949f336f680fdfc8ba45cffb0f78d1578e81c7a3  live2d/sumire/README.md
 639a841044de8fa66c40f805827d39cbd02a8bc14d1f442808ea694a98732aa6  live2d/sumire/SHA256SUMS
 19754dd36eb29b5f0908af77b6b6dd9196d233a8708cd18f06ff1af2d7c1353a  live2d/sumire/sumire-v01-face-parts-mouth-fix.psd
@@ -1890,7 +1890,7 @@ e4adf965e0b9914947cc16dad254016fe4ab17c5dd16e0ca57d343086f9df635  vrmodel/kurumi
 dd6d1563e0c4576027b1e1a3b98ac77e16c6c6ba2303ed87825df9a0e9b4694a  docs/media/nagi-v31-v32-gesture-comparison.mp4
 4f4c73acac518063770d31e83ec4649604be4301260109452edaf5e194110cb7  docs/media/nagi-v32-ritsu-gesture-preview.mp4
 011cb01870ceb1ca54d6be190ba6f51a54329de32a1fd300d534b1f1f45347ad  docs/media/nagi-v32-v33-arm-full-comparison.mp4
-0f5d89351e2d369ce027ed4b15f6f93e47d04bbb443ed6ee790eb8a4ed18d352  live2d/nagi/development/nagi-angle-xyz-v33/README.md
+d459fd8386e99cdb986539a131579bc13cd59b2ca270118ec0ce1be45ed525cb  live2d/nagi/development/nagi-angle-xyz-v33/README.md
 1f9deaa39d08ca691c3e6393655e5e9e548977caf728e97a0e8eaaadad714567  live2d/nagi/development/nagi-angle-xyz-v33/nagi-angle-xyz-v33.cmo3
 d896ca76fb26be09ffbe8bac3dc0ef6eb6e08393bc686b06fb77ae070808d97e  live2d/nagi/development/nagi-angle-xyz-v33/nagi-v32-v33-arm-detail-comparison.mp4
 011cb01870ceb1ca54d6be190ba6f51a54329de32a1fd300d534b1f1f45347ad  live2d/nagi/development/nagi-angle-xyz-v33/nagi-v32-v33-arm-full-comparison.mp4
@@ -1908,3 +1908,6 @@ a01047d0d82f4fe8bbfca4a568ef715dbe2414a2e99b8e16ee51f5dd2cc94e65  live2d/nagi/de
 3b9e648f3abdfd08e0f6a773a2f0845e14852012564c7c1e4e7b9d605234f7b5  live2d/nagi/development/nagi-angle-xyz-v33/nagi-v33-wave-mid-pose-art.png
 cf0e36c58a2dd3bfd1001c65117dc5ddbeb1b1ac5c9b24f8b87eab74864da295  live2d/nagi/development/nagi-angle-xyz-v33/nagi-v33-wave-pose-art.png
 429fb55895fbb0914b9eedac55accf64280725406d6150e5fcd1e879dc52e413  live2d/nagi/development/nagi-angle-xyz-v33/wave-pose-art.md
+68d7a9c7cfd2da426aecc165f998b0b64a0a05a4124b7a96a07fc2f6e362394d  live2d/nagi/development/nagi-angle-xyz-v33/v33-vts-mid-pose-comparison.png
+fb6c0fa1205dee81102eda06fe5239a922667dc285ec51f8877a21ba5eefe4b6  live2d/nagi/development/nagi-angle-xyz-v33/v33-vts-raised-pose-comparison.png
+31a802060b3d1eec3ec7e2a5c35c0f03edad68448da796f12c2c3acc44f75753  live2d/nagi/development/nagi-angle-xyz-v33/vts-wave-pose-check.md
