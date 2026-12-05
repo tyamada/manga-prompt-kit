@@ -153,6 +153,10 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [VTube Studio APIでの追従確認](development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)では、単独再生と再生中の切り替えで顔・視線・口の入力への反応を検証しました。
 
+## 「あいさつ」モーション v8
+
+肩・ひじ・手首の順に腕を上げ、右手を軽く2回振って待機姿勢へ戻ります。[編集用ファイルと通し再生](development/nagi-fullbody-greeting-v8/)
+
 ## 「説明」の右ひじ下の毛先 v7
 
 腕を差し出したときに右ひじの下に見えていた後ろ髪の毛先を、袖の裏へ収めました。[編集用ファイルと比較動画](development/nagi-fullbody-present-hair-v7/)
