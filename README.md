@@ -302,6 +302,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
+[凪v54（3動作の関節と全身作画資料・開発版）](live2d/nagi/development/nagi-angle-xyz-v54/)に、0.1秒ごとの関節測定と全身ポーズ60枚、波音リツの音声付き比較を収録しています。
+
 [凪「あいさつ」の全身立ち絵（0.80秒・0.90秒）](live2d/nagi/development/nagi-wave-joint-art-v1/)に、肩・肘・手首のつながりを考慮した右腕の上げ途中を収録しています。
 
 [凪v53（あいさつの上腕側の袖・開発版）](live2d/nagi/development/nagi-angle-xyz-v53/)では、肘のすぐ上の袖で一箇所に寄っていた曲がりを周囲へ分散しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v53/nagi-v52-v53-wave-upper-elbow-ritsu-comparison.mp4)
