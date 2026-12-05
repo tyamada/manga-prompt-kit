@@ -24,7 +24,8 @@
 
 - [第1話の表紙と全13回のカラー画像・ZIPをダウンロード](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)
 
-- [ためし部の第1回をpixivで読む](https://www.pixiv.net/artworks/151828086)
+- 『ためし部』第3話「出張、ためし部！」をpixivで読む · [表紙](https://www.pixiv.net/artworks/152827105) · [第1回「初めての出張」](https://www.pixiv.net/artworks/152827109)
+- [第1話の第1回をpixivで読む](https://www.pixiv.net/artworks/151828086)
 - [マンガ制作記事の連載一覧](https://qiita.com/tyamada22/stocks/ea14e9a9d04ec8292263)
 - [PDF改訂と配布を扱った記事](https://qiita.com/tyamada22/items/eee3433d069cbdd2db04)
 
