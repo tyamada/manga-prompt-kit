@@ -302,6 +302,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
+[凪v49（あいさつの前腕と袖口・開発版）](live2d/nagi/development/nagi-angle-xyz-v49/)では、前腕の縮みを抑え、袖本体から袖口と手へのつながりを調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v49/nagi-v48-v49-wave-forearm-ritsu-comparison.mp4)
+
 [凪v48（あいさつの手と袖・開発版）](live2d/nagi/development/nagi-angle-xyz-v48/)では、手と袖を揃え、腕の上げ下ろしで前腕が縮んで見える箇所を調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v48/nagi-v47-v48-wave-elbow-ritsu-comparison.mp4)
 
 [凪v47（あいさつの肘と毛先・開発版）](live2d/nagi/development/nagi-angle-xyz-v47/)では、腕を上げ下ろしする途中で右肘の下にのぞく毛先を袖の裏に収めました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v47/nagi-v46-v47-wave-hair-ritsu-comparison.mp4)
