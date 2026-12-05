@@ -272,6 +272,7 @@ VTube Studio用開発版 v4は、SDK 5.0対応です。左右の眉と胴体X・
 [顔角度XYZ v31のVTube Studio用開発版](live2d/nagi/development/nagi-angle-xyz-v31/)では、左右の眉を個別に動かせるようにし、胸元の小さな胴体X・Yの動きを追加しました。
 
 [凪v36のあいさつの途中姿勢修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v36/)に、VTube Studioの実機画像、通常速度と低速の比較動画、SDK 5.0試作ZIPを収録しています。「説明」と「お礼」の実機確認と、波音リツの音声・表情・手の演技を重ねた通し動画も掲載しています。
+VTube StudioのAPIから顔・視線・口などの入力を送りながら、3種類の演技の開始・終了と「あいさつ」から「説明」への切り替えを確認しました。[検証結果](live2d/nagi/development/nagi-angle-xyz-v36/README.md#vtube-studioのapi入力での確認)
 
 [凪v35の毛先と手首の修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v35/)に、VTube Studioの実機画像、0.4倍速の比較動画、SDK 5.0試作ZIPを収録しています。
 
