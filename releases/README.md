@@ -1,18 +1,28 @@
 # GitHub Releasesの公開と移行計画
 
-**最新状況（2026年12月4日）**：[公開記録](pixiv-publication-status.md)は41作品・X告知32件（第2話第8回は告知未実施）。第1話の表紙と全13回（14/14枚）のpixiv投稿完了報告がそろいました。[第1話の本文画像Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)を公開し、全18添付の匿名取得・整合性検証を完了しました。以下の日付付き更新欄は各日時点の履歴です。
+## 2026年12月5日 第9話「セミ待ち、三秒」
 
-**最新版のPDFとpixiv用画像の公開先は、この制作資料リポジトリのGitHub Releasesに統一します。** 制作資料と[PDF用Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1)を公開済みです。人物紹介4枚のReleaseは公開済み、[第1話本文画像14枚](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)も公開済みです。旧アプリ用2配布先は現在公開中ですが、移行後に廃止する予定です。廃止日は未定です。
+[作品の公開元](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261205-ep9-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261205-ep9-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261205-ep9-v1) · [X公開案内](https://x.com/tyamada22/status/2128995271329853835)
+
+各リポジトリで初版17言語・地域版を公開し、計51件を匿名で取得して容量とSHA-256を照合しました。共通カタログとGitHub Pagesには第1〜9話の計153冊を掲載しています。Androidの両アプリで第9話17版の一覧への反映、日本語・英語版の取得と表紙・本文の表示を確認しました。
+
+第9話の[ファイル一覧とSHA-256](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/manifest.json)・[SHA256SUMS](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/SHA256SUMS)。
+
+## 画像配布とpixivの記録
+
+**pixiv記録（2026年12月4日時点）**：[公開記録](pixiv-publication-status.md)は41作品・X告知32件（第2話第8回は告知未実施）。第1話の表紙と全13回（14/14枚）のpixiv投稿完了報告がそろいました。[第1話の本文画像Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)を公開し、全18添付の匿名取得・整合性検証を完了しました。以下の日付付き更新欄は各日時点の履歴です。
+
+公開PDFと配布用画像の公開元は、この制作資料リポジトリのGitHub Releasesです。サンプルPDFの共通カタログでは、各版が公開された固定タグを案内しています。
 
 ## PDFダウンロードページ
 
-[日本語](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)で、話数と言語地域を選んでダウンロードできます。PDF実体は下記Releaseへ維持し、アプリ向けJSONのURLは変更していません。
+[日本語](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)で、話数と言語地域を選んでダウンロードできます。[共通カタログ](pdf-manifest.json)に各PDFの固定配布URLを掲載しています。
 
 ## 配布対象と状態
 
 | 対象 | 新しい配布先の状態 | 内容 | タグ候補 |
 |---|---|---|---|
-| アプリ用公開版PDF | 公開済み・匿名取得検証済み | 第1〜3話51冊＋第4話17冊、計68冊 | manga-pdf-20261103-v1 / manga-pdf-20261127-ep4-ja-v1 / manga-pdf-20261128-ep4-translations-v1 / manga-pdf-20261129-ep4-translations-v1 |
+| アプリ用公開版PDF | 公開済み | 第1〜9話、各17言語・地域版、計153冊 | [第9話の固定タグ](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261205-ep9-v1)・[全件の固定URL](pdf-manifest.json) |
 | ためし部 pixiv本文 | 公開済み・全18添付検証済み | 11月11日採用版の表紙1枚と全13回、計14枚 | pixiv-tameshibu-ep01-20261111-v1 |
 | ためし部 人物紹介 | 公開済み | こよみv10、凪・くるみ・すみれv1、計4枚 | pixiv-tameshibu-characters-20261109-v1 |
 | 瀬尾家 pixiv本文 | 公開予定 | 三姉妹の中心v2、最後のアイスv2、お風呂の順番v6、宿題の先生v12、休日の予定v2、しっかり者のお願いv2、計6枚 | pixiv-seo-strips01-06-20261108-v1 |
@@ -32,7 +42,7 @@ Utility側はアプリ最新版との混同を避けるためプレリリース�
 
 [PDF一覧](pdf-manifest.json)には話数・言語・地域・ファイル名・ページ数・サイズ・SHA-256を、[移行対応表](pdf-migration.csv)には旧2配布先の102件から新しい51冊への対応を収録しています。リポジトリ名はtyamada/manga-prompt-kitで確定し、PDF Releaseの固定URLはJSONとCSVへ反映済みです。第1話本文画像と人物紹介のダウンロードURLは確定し、画像一覧に収録しています。瀬尾家の画像Releaseは未作成です。
 
-読みやすい[全68冊の一覧表](pdf-catalog.md)も収録しています。
+現在の全153冊は[ダウンロード一覧](https://tyamada.github.io/manga-prompt-kit/samples/)で確認できます。[68冊の一覧表](pdf-catalog.md)は第4話公開時点の記録です。
 
 全51冊のローカル原本を、両旧ReleaseのAPIメタデータにあるバイト数とSHA-256へ照合しました。PDF本体約1.25GBは確認用ZIPへ重複同梱していません。新しいReleaseには各PDFを個別添付済みです。公開後に全51冊と付属4件を匿名ダウンロードし、最終HTTP 200、HTTPS、サイズ、SHA-256、PDF実体と8ページ構成を確認しました。[全件検証記録](pdf-public-verification.json)を参照してください。
 

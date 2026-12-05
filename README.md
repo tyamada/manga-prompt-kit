@@ -8,32 +8,32 @@
 
 ### サンプルPDFをダウンロード
 
-[日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDF実体は既存Releasesで配布し、アプリ向け最新版一覧JSONのURLも維持します。
+『ためし部』第1〜9話を、各話17言語・地域版、計153冊のPDFで配布しています。
+
+[日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
+
+### 2026年12月5日 第9話「セミ待ち、三秒」公開
+
+夏休みの学校で、4人が校内の音を三秒だけ録ります。初版は全17言語・地域版です。
+
+[第9話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261205-ep9-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261205-ep9-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261205-ep9-v1) · [Xでの公開案内](https://x.com/tyamada22/status/2128995271329853835)
 
 ### 完成作品と制作記事
 
 - [第1話の表紙と全13回のカラー画像・ZIPをダウンロード](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)
-
-- [最新版アプリ用PDF68冊をダウンロード](https://tyamada.github.io/manga-prompt-kit/samples/)
-- [第4話「風と、なかよく。」日本語版](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261127-ep4-ja-v1)
 
 - [ためし部の第1回をpixivで読む](https://www.pixiv.net/artworks/151828086)
 - [マンガ制作記事の連載一覧](https://qiita.com/tyamada22/stocks/ea14e9a9d04ec8292263)
 - [PDF改訂と配布を扱った記事](https://qiita.com/tyamada22/items/eee3433d069cbdd2db04)
 
 <details>
-<summary>pixivの公開状況・旧配布先と移行計画</summary>
+<summary>pixivの公開記録と旧PDF配布先</summary>
 
-**最新状況（2026年12月4日）**：[公開記録](releases/pixiv-publication-status.md)は41作品・X告知32件（第2話第8回は告知未実施）。第1話の表紙と全13回（14/14枚）のpixiv投稿完了報告がそろいました。[第1話の本文画像Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)を公開し、全18添付の匿名取得・整合性検証を完了しました。以下の日付付き更新欄は各日時点の履歴です。
+pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)を参照してください。[第1話の本文画像Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)では表紙と全13回の画像を配布しています。
 
-- [旧PDF配布先 Viewer（将来廃止予定）](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/sample-manga-v2)
-- [旧PDF配布先 Utility（将来廃止予定）](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/sample-manga-v2)
-
-この資料集はPDFビューアアプリ本体を含みません。最新版のPDFと投稿用画像は、**この制作資料リポジトリのGitHub Releasesへ集約する計画**です。アプリ側の既存2つのReleaseは移行中の旧配布先で、将来廃止予定です。新しいReleaseの公開・検証と利用アプリの移行が終わるまでは旧URLを維持します。
-
-既存の第1〜3話51冊は[従来のPDF Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1)で公開済みです。全件の匿名ダウンロードと整合性を確認しました。pixiv用人物紹介4枚をReleaseで公開済みです。第1話本文画像14枚も公開済みで、瀬尾家6枚は投稿完了未確認のため待機中です。アプリ側の参照先更新と旧2配布先の廃止は未実施です。[配布対象と移行手順](releases/README.md)を参照してください。
+アプリ用PDFの公開元はこのリポジトリのGitHub Releasesです。旧アプリ向けの固定URLは引き続き利用できます。[配布記録と移行対応表](releases/README.md)を参照してください。
 
 </details>
 
