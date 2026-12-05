@@ -151,6 +151,8 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [波音リツの音声付き通し再生](development/nagi-angle-xyz-v46/nagi-v46-ritsu-gestures-combined.mp4)では、3つの身振りに口パク・視線・まばたき・呼吸を重ねたときの全身と右腕を確認できます。
 
+[VTube Studio APIでの追従確認](development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)では、単独再生と再生中の切り替えで顔・視線・口の入力への反応を検証しました。
+
 ## 顔角度XYZ v35（あいさつの毛先と手首・開発版）
 
 肘の外へ出ていた毛先を袖の裏へ収め、あいさつの手首の返しと戻りを調整しました。[v35のモデル・実機画像・低速比較動画](development/nagi-angle-xyz-v35/)を掲載しています。
