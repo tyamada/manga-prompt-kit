@@ -302,6 +302,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
+[凪の「お礼」の後ろ髪 v10](live2d/nagi/development/nagi-fullbody-thanks-v10/)で首の高さの細い横線を修正しました。[同じ画角の通し再生でv9とv10を比較](live2d/nagi/development/nagi-fullbody-thanks-v10/nagi-v9-v10-thanks-hair-comparison.mp4)できます。
+
 [凪の「お礼」モーション v9](live2d/nagi/development/nagi-fullbody-thanks-v9/)に、頭と上半身を軽く下げて戻るシーンと、[全身と髪・肩・袖の拡大を並べた通し再生動画](live2d/nagi/development/nagi-fullbody-thanks-v9/nagi-thanks-v9-playback.mp4)を収録しています。
 
 [凪の「あいさつ」モーション v8](live2d/nagi/development/nagi-fullbody-greeting-v8/)に、肩・ひじ・手首の順に腕を上げて手を振るシーンと、[全身と右腕を並べた通し再生動画](live2d/nagi/development/nagi-fullbody-greeting-v8/nagi-greeting-v8-playback.mp4)を収録しています。
