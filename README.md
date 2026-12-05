@@ -302,6 +302,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
+[凪v56（全身立ち絵60枚を基にした3動作・開発版）](live2d/nagi/development/nagi-angle-xyz-v56/)に、0.1秒ごとに描いた全身イラスト、関節の測定表、波音リツ音声付き比較を収録しています。
+
 [凪v55（全身立ち絵を基にした3動作・開発版）](live2d/nagi/development/nagi-angle-xyz-v55/)に、Live2Dへの反映前に作成した立ち絵60枚、関節座標、波音リツ音声付き比較を収録しています。
 
 [凪v54（3動作の関節と全身作画資料・開発版）](live2d/nagi/development/nagi-angle-xyz-v54/)に、0.1秒ごとの関節測定と全身ポーズ60枚、波音リツの音声付き比較を収録しています。
