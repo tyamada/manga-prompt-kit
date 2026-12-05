@@ -276,6 +276,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 [「説明」の全身立ち絵](live2d/nagi/development/nagi-angle-xyz-v36/nagi-v36-present-pose-art.png)も収録しています。
 [袖口に見える肌色の帯の調査](live2d/nagi/development/nagi-angle-xyz-v36/README.md#袖口に見える肌色の帯)では、手首のパーツと袖口の重なりを確認できます。
 
+[凪v37の左右の袖口修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v37/)では、待機姿勢と「説明」をVTube Studioで確認しました。v36との比較動画、手の位置と立ち絵の比較、SDK 5.0試作ZIPを収録しています。
+
 [凪v35の毛先と手首の修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v35/)に、VTube Studioの実機画像、0.4倍速の比較動画、SDK 5.0試作ZIPを収録しています。
 
 [凪v34の右手のあいさつ修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v34/)に、原画との比較画像、波音リツの音声付き比較動画、SDK 5.0試作ZIPを収録しています。
