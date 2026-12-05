@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 153,
-  "unique_bytes": 2739010886,
+  "pdf_count": 170,
+  "unique_bytes": 2917440036,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -4056,13 +4056,506 @@
       "published_on": "2026-12-05",
       "release_tag": "manga-pdf-20261205-ep9-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/tameshibu_episode9_zh_tw.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 10 / Das Wartezimmer der Handtücher",
+      "filename": "tameshibu_episode10_de.pdf",
+      "pages": 8,
+      "bytes": 10274870,
+      "sha256": "ffca47ee8d4890a8dfcc0c646174671d4136c5be4cf55e053e5c45824bcae145",
+      "language_key": "de",
+      "sample_id": "ep10_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_de.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_de.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 10 / The Towel Waiting Room",
+      "filename": "tameshibu_episode10_en.pdf",
+      "pages": 8,
+      "bytes": 10241855,
+      "sha256": "332d13702b5a0326b109f145f45e89e36e209b4ff269c6fddc05b79d060a90dc",
+      "language_key": "en",
+      "sample_id": "ep10_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_en.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_en.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 10 / La sala de espera de las toallas",
+      "filename": "tameshibu_episode10_es.pdf",
+      "pages": 8,
+      "bytes": 10336300,
+      "sha256": "c5ba1b39dab2f0b8738614513063f650539a87abf5a4eed8997cafe7211db01c",
+      "language_key": "es",
+      "sample_id": "ep10_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_es.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_es.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 10 / La sala de espera de las toallas",
+      "filename": "tameshibu_episode10_es_419.pdf",
+      "pages": 8,
+      "bytes": 10343659,
+      "sha256": "deb39c2d1ed07a85d9a3ca3a915a70c243d3956c394041f823da400cbf46700b",
+      "language_key": "es_419",
+      "sample_id": "ep10_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_es_419.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 10 / La salle d’attente des serviettes",
+      "filename": "tameshibu_episode10_fr.pdf",
+      "pages": 8,
+      "bytes": 10364614,
+      "sha256": "ce8a6625c19765e3f0aa7a9ee48c04885f502025dd3d45d31197b6b981bb5e52",
+      "language_key": "fr",
+      "sample_id": "ep10_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_fr.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 10 / Ruang Tunggu Handuk",
+      "filename": "tameshibu_episode10_id.pdf",
+      "pages": 8,
+      "bytes": 10442162,
+      "sha256": "a25395a7e5b7908bf40debed524c45ce6c16bc3230b423d3852890f2a7ba739c",
+      "language_key": "id",
+      "sample_id": "ep10_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_id.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_id.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 10 / La sala d’attesa degli asciugamani",
+      "filename": "tameshibu_episode10_it.pdf",
+      "pages": 8,
+      "bytes": 10285060,
+      "sha256": "9411b5096c14cbb1dfbe143f6689e5a9cde92e8d80b5d2cf8dca8ee1211ac57c",
+      "language_key": "it",
+      "sample_id": "ep10_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_it.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_it.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "ja-JP",
+      "title": "ためし部 第10話 タオルの待合室",
+      "filename": "tameshibu_episode10_ja.pdf",
+      "pages": 8,
+      "bytes": 13826288,
+      "sha256": "08e1d734c996a75b23365e9537cf2a4a546e529a6ef281e4b872fbae8fda7d36",
+      "language_key": "ja",
+      "sample_id": "ep10_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_ja.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제10화 / 수건 대기실",
+      "filename": "tameshibu_episode10_ko.pdf",
+      "pages": 8,
+      "bytes": 9823330,
+      "sha256": "787619f15363244e45bccbb859313a8a14639c1637c7cc6a7b98915ab458cc7f",
+      "language_key": "ko",
+      "sample_id": "ep10_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_ko.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग १० / तौलियाको प्रतीक्षालय",
+      "filename": "tameshibu_episode10_ne.pdf",
+      "pages": 8,
+      "bytes": 10637170,
+      "sha256": "de4f01b76107191abb8df15493a26129c36ecb089d2e34be457899954db06d9b",
+      "language_key": "ne",
+      "sample_id": "ep10_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_ne.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 10 / Sala de espera das toalhas",
+      "filename": "tameshibu_episode10_pt.pdf",
+      "pages": 8,
+      "bytes": 10340613,
+      "sha256": "04da0ae6e958015f61a40a14521ab19de7d84279b0d3784c33028e35d9012164",
+      "language_key": "pt",
+      "sample_id": "ep10_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_pt.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 10 / Sala de espera das toalhas",
+      "filename": "tameshibu_episode10_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 10365765,
+      "sha256": "1b6580e9d2b498e2012e4d28f046c3ffc9f39c93db7cad8768f49b3c3c37dc57",
+      "language_key": "pt_pt",
+      "sample_id": "ep10_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_pt_pt.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 10 / Hintayan ng mga Tuwalya",
+      "filename": "tameshibu_episode10_tl.pdf",
+      "pages": 8,
+      "bytes": 10409019,
+      "sha256": "1d461973406c5c7630382aaae37c8742ea5f0ffde5c7f3224141ffe8a2ce646a",
+      "language_key": "fil",
+      "sample_id": "ep10_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_tl.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 10 / Phòng chờ của những chiếc khăn",
+      "filename": "tameshibu_episode10_vi.pdf",
+      "pages": 8,
+      "bytes": 10184064,
+      "sha256": "43adcc571467ec2ee5db72bbde9c0a7765643383641651529fb920e681626d23",
+      "language_key": "vi",
+      "sample_id": "ep10_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_vi.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第10话 / 毛巾等候室",
+      "filename": "tameshibu_episode10_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 10097675,
+      "sha256": "ca0d80b2fe9a74d80e97ba3d398c66f6af1416776e522c8cc901b8b07c6bafcb",
+      "language_key": "zh_cn",
+      "sample_id": "ep10_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_cn.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第10話 / 毛巾等候室",
+      "filename": "tameshibu_episode10_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 10229200,
+      "sha256": "ab6aab3b1e8d568290810e698e3da962cd7047f23d8f5eae6aba924a6e7fa211",
+      "language_key": "zh_hk",
+      "sample_id": "ep10_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_hk.pdf"
+    },
+    {
+      "episode": 10,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第10話 / 毛巾等候室",
+      "filename": "tameshibu_episode10_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 10227506,
+      "sha256": "a9159af7389995703fbb33256af5499dde0a1662979049ebe7ce80fc631fb454",
+      "language_key": "zh_tw",
+      "sample_id": "ep10_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode10_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode10_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-06 初版",
+      "published_on": "2026-12-06",
+      "release_tag": "manga-pdf-20261206-ep10-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
-  "updated_on": "2026-12-05",
-  "latest_release_tag": "manga-pdf-20261205-ep9-v1",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "updated_on": "2026-12-06",
+  "latest_release_tag": "manga-pdf-20261206-ep10-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -4108,6 +4601,10 @@
     },
     {
       "tag": "manga-pdf-20261205-ep9-v1",
+      "pdf_count": 17
+    },
+    {
+      "tag": "manga-pdf-20261206-ep10-v1",
       "pdf_count": 17
     }
   ],
