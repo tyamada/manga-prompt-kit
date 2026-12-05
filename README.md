@@ -282,6 +282,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v39の「説明」の手首調整版（開発版）](live2d/nagi/development/nagi-angle-xyz-v39/)では、手を差し出したときの指先の向きと手首の戻りを調整しました。VTube Studioでの確認画像、v38との比較動画、[波音リツの音声付き通し再生](live2d/nagi/development/nagi-angle-xyz-v39/nagi-v39-ritsu-gestures-combined.mp4)を収録しています。
 
+[凪v40の「お礼」の髪と袖の修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v40/)では、傾いたときに画面左の毛先が袖の裏へ沿うよう調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v40/nagi-v39-v40-bow-ritsu-comparison.mp4)でv39と同じ画角・時刻を見比べられます。
+
 [凪v35の毛先と手首の修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v35/)に、VTube Studioの実機画像、0.4倍速の比較動画、SDK 5.0試作ZIPを収録しています。
 
 [凪v34の右手のあいさつ修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v34/)に、原画との比較画像、波音リツの音声付き比較動画、SDK 5.0試作ZIPを収録しています。
