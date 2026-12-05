@@ -1,0 +1,70 @@
+{
+  "Version": 3,
+  "Meta": {
+    "Duration": 1.8,
+    "Fps": 30,
+    "Loop": false,
+    "AreBeziersRestricted": true,
+    "CurveCount": 3,
+    "TotalSegmentCount": 10,
+    "TotalPointCount": 13,
+    "UserDataCount": 0,
+    "TotalUserDataSize": 0
+  },
+  "Curves": [
+    {
+      "Target": "Parameter",
+      "Id": "ParamArmPoseR",
+      "Segments": [
+        0,
+        3,
+        2,
+        1.75,
+        0,
+        2,
+        1.8,
+        0
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Id": "ParamArmRaisedR",
+      "Segments": [
+        0,
+        1,
+        2,
+        1.75,
+        0,
+        2,
+        1.8,
+        0
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Id": "ParamArmWaveR",
+      "Segments": [
+        0,
+        0,
+        0,
+        0.3,
+        1,
+        0,
+        0.6,
+        -1,
+        0,
+        0.9,
+        1,
+        0,
+        1.2,
+        -1,
+        0,
+        1.5,
+        0,
+        0,
+        1.8,
+        0
+      ]
+    }
+  ]
+}

@@ -1,0 +1,579 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目 笑顔"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の傾き Z"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairOuterL",
+			"GroupId": "",
+			"Name": "Strand_Outer_L_v26"
+		},
+		{
+			"Id": "ParamHairSideL",
+			"GroupId": "",
+			"Name": "Strand_Side_L_v26"
+		},
+		{
+			"Id": "ParamHairBangC",
+			"GroupId": "",
+			"Name": "Strand_Bang_C_v26"
+		},
+		{
+			"Id": "ParamHairBangR",
+			"GroupId": "",
+			"Name": "Strand_Bang_R_v26"
+		},
+		{
+			"Id": "ParamHairSideR",
+			"GroupId": "",
+			"Name": "Strand_Side_R_v26"
+		},
+		{
+			"Id": "ParamHairOuterR",
+			"GroupId": "",
+			"Name": "Strand_Outer_R_v26"
+		},
+		{
+			"Id": "ParamBrowLAdjustY",
+			"GroupId": "",
+			"Name": "Brow_L_Adjust_v28"
+		},
+		{
+			"Id": "ParamBrowRAdjustY",
+			"GroupId": "",
+			"Name": "Brow_R_Adjust_v28"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "Brow_L_Angle_v30"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "Brow_R_Angle_v30"
+		},
+		{
+			"Id": "ParamProfileR45",
+			"GroupId": "",
+			"Name": "Profile_R45_Smooth_v33"
+		},
+		{
+			"Id": "ParamProfileR80",
+			"GroupId": "",
+			"Name": "Profile_R80"
+		},
+		{
+			"Id": "ParamProfileR80Visible",
+			"GroupId": "",
+			"Name": "Right80_Visible_0or1"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamArmPoseR",
+			"GroupId": "",
+			"Name": "右腕ポーズ"
+		},
+		{
+			"Id": "ParamArmRaisedR",
+			"GroupId": "",
+			"Name": "右腕を上げる"
+		},
+		{
+			"Id": "ParamArmWaveR",
+			"GroupId": "",
+			"Name": "右手の手振り"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part8",
+			"Name": "koyomi-v62-intermediate-head.psd"
+		},
+		{
+			"Id": "Part7",
+			"Name": "koyomi-v56-body-mapped.psd"
+		},
+		{
+			"Id": "Part6",
+			"Name": "collar-clip.psd"
+		},
+		{
+			"Id": "Part5",
+			"Name": "left-overlap-add.psd"
+		},
+		{
+			"Id": "Part4",
+			"Name": "depth-overlap-add.psd"
+		},
+		{
+			"Id": "Part3",
+			"Name": "hair-strands-add.psd"
+		},
+		{
+			"Id": "Part2",
+			"Name": "happy-eyes.psd"
+		},
+		{
+			"Id": "Part",
+			"Name": "こよみ_元絵境界分割_v17.psd（対応無し）"
+		}
+	],
+	"ArtMeshes": [
+		{
+			"Id": "ArtMesh",
+			"Name": "51_Eye_L_Closed"
+		},
+		{
+			"Id": "ArtMesh0",
+			"Name": "50_Eye_R_Closed"
+		},
+		{
+			"Id": "ArtMesh1",
+			"Name": "43_Mouth_Tongue"
+		},
+		{
+			"Id": "ArtMesh2",
+			"Name": "42_Mouth_Teeth"
+		},
+		{
+			"Id": "ArtMesh3",
+			"Name": "41_Mouth_Inside"
+		},
+		{
+			"Id": "ArtMesh4",
+			"Name": "40_Mouth_Closed"
+		},
+		{
+			"Id": "ArtMesh5",
+			"Name": "35_Eye_L_LowerLid"
+		},
+		{
+			"Id": "ArtMesh6",
+			"Name": "34_Eye_L_UpperLid"
+		},
+		{
+			"Id": "ArtMesh7",
+			"Name": "33_Eye_L_Highlight"
+		},
+		{
+			"Id": "ArtMesh8",
+			"Name": "32_Eye_L_Pupil"
+		},
+		{
+			"Id": "ArtMesh9",
+			"Name": "31_Eye_L_Iris"
+		},
+		{
+			"Id": "ArtMesh10",
+			"Name": "30_Eye_L_Sclera"
+		},
+		{
+			"Id": "ArtMesh11",
+			"Name": "25_Eye_R_LowerLid"
+		},
+		{
+			"Id": "ArtMesh12",
+			"Name": "24_Eye_R_UpperLid"
+		},
+		{
+			"Id": "ArtMesh13",
+			"Name": "23_Eye_R_Highlight"
+		},
+		{
+			"Id": "ArtMesh14",
+			"Name": "22_Eye_R_Pupil"
+		},
+		{
+			"Id": "ArtMesh15",
+			"Name": "21_Eye_R_Iris"
+		},
+		{
+			"Id": "ArtMesh16",
+			"Name": "20_Eye_R_Sclera"
+		},
+		{
+			"Id": "ArtMesh17",
+			"Name": "11_Brow_L"
+		},
+		{
+			"Id": "ArtMesh18",
+			"Name": "10_Brow_R"
+		},
+		{
+			"Id": "ArtMesh20",
+			"Name": "60_Hair_Front"
+		},
+		{
+			"Id": "ArtMesh21",
+			"Name": "04_Nose"
+		},
+		{
+			"Id": "ArtMesh23",
+			"Name": "02_Body_Neck"
+		},
+		{
+			"Id": "ArtMesh24",
+			"Name": "01_Hair_Back"
+		},
+		{
+			"Id": "ArtMesh19",
+			"Name": "53_Eye_L_Happy"
+		},
+		{
+			"Id": "ArtMesh25",
+			"Name": "52_Eye_R_Happy"
+		},
+		{
+			"Id": "ArtMesh26",
+			"Name": "66_Hair_Outer_L"
+		},
+		{
+			"Id": "ArtMesh27",
+			"Name": "65_Hair_Side_L"
+		},
+		{
+			"Id": "ArtMesh28",
+			"Name": "64_Hair_Bang_C"
+		},
+		{
+			"Id": "ArtMesh29",
+			"Name": "63_Hair_Bang_R"
+		},
+		{
+			"Id": "ArtMesh30",
+			"Name": "62_Hair_Side_R"
+		},
+		{
+			"Id": "ArtMesh31",
+			"Name": "61_Hair_Outer_R"
+		},
+		{
+			"Id": "ArtMesh32",
+			"Name": "60_Hair_Crown_Fixed"
+		},
+		{
+			"Id": "H34_FarEarCover",
+			"Name": "H34_FarEarCover"
+		},
+		{
+			"Id": "N34_BridgeMask",
+			"Name": "N34_BridgeMask"
+		},
+		{
+			"Id": "H36_LeftEarCover",
+			"Name": "H36_LeftEarCover"
+		},
+		{
+			"Id": "N36_LeftBridge",
+			"Name": "N36_LeftBridge"
+		},
+		{
+			"Id": "R39_BackHair",
+			"Name": "R39_BackHair"
+		},
+		{
+			"Id": "R39_FaceEarNeck",
+			"Name": "R39_FaceEarNeck"
+		},
+		{
+			"Id": "R39_FrontHairClip",
+			"Name": "R39_FrontHairClip"
+		},
+		{
+			"Id": "R39_Brow_Normal",
+			"Name": "R39_Brow_Normal"
+		},
+		{
+			"Id": "R39_EyeAperture",
+			"Name": "R39_EyeAperture"
+		},
+		{
+			"Id": "R39_EyeTexture",
+			"Name": "R39_EyeTexture"
+		},
+		{
+			"Id": "R39_UpperLid",
+			"Name": "R39_UpperLid"
+		},
+		{
+			"Id": "R39_LowerLid",
+			"Name": "R39_LowerLid"
+		},
+		{
+			"Id": "R39_ClosedLine",
+			"Name": "R39_ClosedLine"
+		},
+		{
+			"Id": "R39_MouthInterior",
+			"Name": "R39_MouthInterior"
+		},
+		{
+			"Id": "R39_Tongue",
+			"Name": "R39_Tongue"
+		},
+		{
+			"Id": "R39_UpperLip",
+			"Name": "R39_UpperLip"
+		},
+		{
+			"Id": "R39_LowerLip",
+			"Name": "R39_LowerLip"
+		},
+		{
+			"Id": "ArtMesh22",
+			"Name": "03_Skin_Head"
+		},
+		{
+			"Id": "R44_SkinClean",
+			"Name": "R44_SkinClean"
+		},
+		{
+			"Id": "R42_HeadUnderpaint",
+			"Name": "R42_HeadUnderpaint"
+		},
+		{
+			"Id": "R42_BrowNear",
+			"Name": "R42_BrowNear"
+		},
+		{
+			"Id": "R42_BrowFar",
+			"Name": "R42_BrowFar"
+		},
+		{
+			"Id": "R42_NearAperture",
+			"Name": "R42_NearAperture"
+		},
+		{
+			"Id": "R42_NearEyeTexture",
+			"Name": "R42_NearEyeTexture"
+		},
+		{
+			"Id": "R42_NearUpperLid",
+			"Name": "R42_NearUpperLid"
+		},
+		{
+			"Id": "R42_NearLowerLid",
+			"Name": "R42_NearLowerLid"
+		},
+		{
+			"Id": "R42_NearClosedLine",
+			"Name": "R42_NearClosedLine"
+		},
+		{
+			"Id": "R42_FarAperture",
+			"Name": "R42_FarAperture"
+		},
+		{
+			"Id": "R42_FarEyeTexture",
+			"Name": "R42_FarEyeTexture"
+		},
+		{
+			"Id": "R42_FarUpperLid",
+			"Name": "R42_FarUpperLid"
+		},
+		{
+			"Id": "R42_FarLowerLid",
+			"Name": "R42_FarLowerLid"
+		},
+		{
+			"Id": "R42_FarClosedLine",
+			"Name": "R42_FarClosedLine"
+		},
+		{
+			"Id": "R42_MouthInterior",
+			"Name": "R42_MouthInterior"
+		},
+		{
+			"Id": "R42_Tongue",
+			"Name": "R42_Tongue"
+		},
+		{
+			"Id": "R42_UpperLip",
+			"Name": "R42_UpperLip"
+		},
+		{
+			"Id": "R42_LowerLip",
+			"Name": "R42_LowerLip"
+		},
+		{
+			"Id": "R50_CollarClip",
+			"Name": "R50_CollarClip"
+		},
+		{
+			"Id": "V56_Ribbon_Tail_L",
+			"Name": "V56_Ribbon_Tail_L"
+		},
+		{
+			"Id": "V56_Ribbon_Tails",
+			"Name": "V56_Ribbon_Tails"
+		},
+		{
+			"Id": "V56_Ribbon_L",
+			"Name": "V56_Ribbon_L"
+		},
+		{
+			"Id": "V56_Ribbon_R",
+			"Name": "V56_Ribbon_R"
+		},
+		{
+			"Id": "V56_Ribbon_Knot",
+			"Name": "V56_Ribbon_Knot"
+		},
+		{
+			"Id": "V56_Arm_L",
+			"Name": "V56_Arm_L"
+		},
+		{
+			"Id": "V56_Arm_R",
+			"Name": "V56_Arm_R"
+		},
+		{
+			"Id": "V56_Skirt",
+			"Name": "V56_Skirt"
+		},
+		{
+			"Id": "V56_Torso",
+			"Name": "V56_Torso"
+		},
+		{
+			"Id": "V56_Neck",
+			"Name": "V56_Neck"
+		},
+		{
+			"Id": "V56_Hand_L",
+			"Name": "V56_Hand_L"
+		},
+		{
+			"Id": "V56_Hand_R",
+			"Name": "V56_Hand_R"
+		},
+		{
+			"Id": "V56_Shoe_L",
+			"Name": "V56_Shoe_L"
+		},
+		{
+			"Id": "V56_Shoe_R",
+			"Name": "V56_Shoe_R"
+		},
+		{
+			"Id": "V56_Leg_L",
+			"Name": "V56_Leg_L"
+		},
+		{
+			"Id": "V56_Leg_R",
+			"Name": "V56_Leg_R"
+		},
+		{
+			"Id": "V62_FrontHairClip",
+			"Name": "V62_FrontHairClip"
+		},
+		{
+			"Id": "V62_FaceEarNeck",
+			"Name": "V62_FaceEarNeck"
+		},
+		{
+			"Id": "V62_BackHair",
+			"Name": "V62_BackHair"
+		},
+		{
+			"Id": "RightArm_Fist",
+			"Name": "RightArm_Fist"
+		},
+		{
+			"Id": "RightArm_Point",
+			"Name": "RightArm_Point"
+		},
+		{
+			"Id": "RightArm_Wave",
+			"Name": "RightArm_Wave"
+		},
+		{
+			"Id": "Torso_RaisedArm",
+			"Name": "Torso_RaisedArm"
+		}
+	]
+}

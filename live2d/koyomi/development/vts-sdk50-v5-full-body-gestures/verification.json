@@ -1,0 +1,7885 @@
+{
+  "v4": "4e13dba4aa6b54331985a2040957350423e10e52",
+  "rendering": "Cubism Core",
+  "anglesX": [
+    -8,
+    0,
+    8
+  ],
+  "cases": [
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": -8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 0,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": -2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 0,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 0,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        1
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        1,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 0,
+      "visibleRightArmMeshes": [
+        "V56_Arm_R",
+        "V56_Hand_R",
+        "V56_Torso"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 1,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Fist"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 2,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Point"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "faceAngleX": 8,
+      "bodyAngleX": 2.67,
+      "breath": 1,
+      "eyeOpen": [
+        0,
+        0
+      ],
+      "pose": 3,
+      "visibleRightArmMeshes": [
+        "Torso_RaisedArm",
+        "RightArm_Wave"
+      ],
+      "v4NeutralMaximumVertexDifferencePx": 0.0,
+      "gestureFaceMaximumVertexDifferencePx": 0.0,
+      "gestureShoeMaximumVertexDifferencePx": 0.0,
+      "eyeOpacities": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "poseTimelines": {
+    "Fist": "1.2s",
+    "Point": "1.4s",
+    "Wave": "1.8s"
+  },
+  "introAudio": {
+    "sourceSHA256": "588970d8b6e6ee412efc47dfa1be587ad77b9708a2ac4bcb7235497e2fb03178",
+    "rateHz": 16000,
+    "wholeTrackLagSamples": 0,
+    "offsetApplied": false
+  },
+  "nativeVisual": {
+    "app": "Steam VTube Studio Mac 1.35.10",
+    "readableFullBody": true,
+    "keyboardKeysObserved": [
+      7,
+      8,
+      9
+    ],
+    "modelPosition": {
+      "positionX": 0,
+      "positionY": 0,
+      "size": -94
+    },
+    "loadingFix": "ScreenButton=1 and key identifiers N7/N8/N9"
+  }
+}
