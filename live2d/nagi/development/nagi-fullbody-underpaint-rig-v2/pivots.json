@@ -1,0 +1,73 @@
+{
+  "canvas_px": [
+    1024,
+    1536
+  ],
+  "origin": "top left",
+  "body": [
+    512,
+    555
+  ],
+  "order": "shoulder, elbow, wrist",
+  "arms": {
+    "R": [
+      [
+        408,
+        328
+      ],
+      [
+        354,
+        543
+      ],
+      [
+        286,
+        705
+      ]
+    ],
+    "L": [
+      [
+        622,
+        330
+      ],
+      [
+        664,
+        533
+      ],
+      [
+        710,
+        706
+      ]
+    ]
+  },
+  "layers": [
+    "Hand_R",
+    "Cuff_R",
+    "Wrist_Under_R",
+    "Forearm_Sleeve_R",
+    "Upper_Sleeve_R",
+    "Elbow_Under_R",
+    "Hand_L",
+    "Cuff_L",
+    "Wrist_Under_L",
+    "Forearm_Sleeve_L",
+    "Upper_Sleeve_L",
+    "Elbow_Under_L",
+    "Ribbon",
+    "Hair_Front_R",
+    "Hair_Front_L",
+    "Head_and_Fringe",
+    "Neck",
+    "Shirt",
+    "Shirt_Under_Hair",
+    "Shoulder_Under_R",
+    "Shoulder_Under_L",
+    "Skirt",
+    "Shoe_R",
+    "Shin_and_Sock_R",
+    "Thigh_R",
+    "Shoe_L",
+    "Shin_and_Sock_L",
+    "Thigh_L",
+    "Rear_Hair_and_Remaining_Art"
+  ]
+}
