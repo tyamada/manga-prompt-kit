@@ -188,11 +188,12 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 ## 三輪くるみのLive2D
 
-VTube Studio用開発版 v3は、SDK 5.0対応で、MacのSteam版での読み込みと公式APIによる追従を確認済みです。
+VTube Studio用開発版 v4は、SDK 5.0対応です。左右の眉と胴体X・Yの追従を調整し、MacのSteam版で公式API入力を確認しました。
 
-- [設定付きモデルZIP](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v3-seams/kurumi-vts-sdk50-v3-seams.zip)
-- [導入手順・編集用CMO3・比較画像・検証資料](live2d/kurumi/development/vts-sdk50-v3-seams/README.md)
-- [利用条件](live2d/kurumi/development/vts-sdk50-v3-seams/LICENSE.md)
+- [設定付きモデルZIP](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-vts-sdk50-v4-tracking.zip)
+- [導入手順・編集用CMO3・API検証記録](live2d/kurumi/development/vts-sdk50-v4-tracking/README.md)
+- [追従比較動画と四国めたんの音声付き紹介](https://tyamada.github.io/manga-prompt-kit/#kurumi-v4-tracking)
+- [利用条件](live2d/kurumi/development/vts-sdk50-v4-tracking/LICENSE.md)
 
 ## 瀬尾凪Live2D口リグ試作
 
