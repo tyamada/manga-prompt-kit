@@ -302,6 +302,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
+[凪の「説明」の右ひじ下の毛先 v7](live2d/nagi/development/nagi-fullbody-present-hair-v7/)に、毛先を袖の裏へ収める調整と、[同じ画角での修正前後の比較動画](live2d/nagi/development/nagi-fullbody-present-hair-v7/nagi-v6-v7-present-hair-comparison.mp4)を収録しています。
+
 [凪の「説明」モーション v6](live2d/nagi/development/nagi-fullbody-present-v6/)に、手のひら返しを組み込んだ編集用CAN3・CMO3と[通し再生動画](live2d/nagi/development/nagi-fullbody-present-v6/nagi-present-v6-playback.mp4)を収録しています。
 
 [凪の「説明」の右手のひら返し v5](live2d/nagi/development/nagi-fullbody-palm-turn-v5/)に、返す途中の作画、袖口と連動する変形キー入りのCMO3、確認画像を収録しています。
