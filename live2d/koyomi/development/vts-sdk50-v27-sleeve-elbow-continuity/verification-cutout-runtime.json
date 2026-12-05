@@ -1,0 +1,15 @@
+{
+  "cutoutCards": 27,
+  "sampledPoses": 405,
+  "faceAngleX": [
+    -8,
+    0,
+    8
+  ],
+  "maxCutoutVertexMovementWithinOneCardPx": 3.90625e-05,
+  "maxOtherDrawableVertexDifferencePx": 0.0,
+  "minimumCombinedOpacityAtHandoff": 1.0,
+  "originalTexturesMotionsAndExpressionsByteIdentical": true,
+  "allModelReferencesPresent": true,
+  "geometryInterpolatedWithinNewCards": false
+}

@@ -1,0 +1,209 @@
+{
+  "source": "Mac VTube Studio window recordings; paired by fist skin centroid",
+  "matchedFrames": [
+    {
+      "pair": 1,
+      "fistCentroidDistancePx": 0.287,
+      "v26": {
+        "pts": 8.641667,
+        "frame": 498,
+        "fistXY": [
+          258.42290748898677,
+          147.4625550660793
+        ],
+        "elbowBottomXY": [
+          273.0,
+          181
+        ]
+      },
+      "v27": {
+        "pts": 8.688333,
+        "frame": 501,
+        "fistXY": [
+          258.7095435684647,
+          147.47717842323652
+        ],
+        "elbowBottomXY": [
+          273.5,
+          181
+        ]
+      }
+    },
+    {
+      "pair": 2,
+      "fistCentroidDistancePx": 0.178,
+      "v26": {
+        "pts": 8.656667,
+        "frame": 499,
+        "fistXY": [
+          257.1392405063291,
+          150.39240506329114
+        ],
+        "elbowBottomXY": [
+          272.5,
+          182
+        ]
+      },
+      "v27": {
+        "pts": 8.703333,
+        "frame": 502,
+        "fistXY": [
+          257.0131578947368,
+          150.51754385964912
+        ],
+        "elbowBottomXY": [
+          273.5,
+          181
+        ]
+      }
+    },
+    {
+      "pair": 3,
+      "fistCentroidDistancePx": 0.137,
+      "v26": {
+        "pts": 8.675,
+        "frame": 500,
+        "fistXY": [
+          255.96666666666667,
+          154.00833333333333
+        ],
+        "elbowBottomXY": [
+          274.5,
+          185
+        ]
+      },
+      "v27": {
+        "pts": 8.721667,
+        "frame": 503,
+        "fistXY": [
+          256.0485829959514,
+          153.8987854251012
+        ],
+        "elbowBottomXY": [
+          273.5,
+          183
+        ]
+      }
+    },
+    {
+      "pair": 4,
+      "fistCentroidDistancePx": 0.342,
+      "v26": {
+        "pts": 8.691667,
+        "frame": 501,
+        "fistXY": [
+          254.8326359832636,
+          158.15481171548117
+        ],
+        "elbowBottomXY": [
+          275.5,
+          187
+        ]
+      },
+      "v27": {
+        "pts": 8.74,
+        "frame": 504,
+        "fistXY": [
+          254.88842975206612,
+          158.4917355371901
+        ],
+        "elbowBottomXY": [
+          272.5,
+          185
+        ]
+      }
+    },
+    {
+      "pair": 5,
+      "fistCentroidDistancePx": 0.373,
+      "v26": {
+        "pts": 8.708333,
+        "frame": 502,
+        "fistXY": [
+          254.56485355648536,
+          162.53138075313808
+        ],
+        "elbowBottomXY": [
+          276.5,
+          187
+        ]
+      },
+      "v27": {
+        "pts": 8.756667,
+        "frame": 505,
+        "fistXY": [
+          254.21428571428572,
+          162.4047619047619
+        ],
+        "elbowBottomXY": [
+          273.5,
+          185
+        ]
+      }
+    },
+    {
+      "pair": 6,
+      "fistCentroidDistancePx": 0.497,
+      "v26": {
+        "pts": 8.726667,
+        "frame": 503,
+        "fistXY": [
+          252.91928251121075,
+          167.82062780269058
+        ],
+        "elbowBottomXY": [
+          273.5,
+          187
+        ]
+      },
+      "v27": {
+        "pts": 8.773333,
+        "frame": 506,
+        "fistXY": [
+          252.83962264150944,
+          167.33018867924528
+        ],
+        "elbowBottomXY": [
+          273.5,
+          187
+        ]
+      }
+    }
+  ],
+  "targetTransitions": {
+    "v26": {
+      "videoTimesSeconds": [
+        8.656667,
+        8.675,
+        8.691667
+      ],
+      "elbowLowestRowDeltaPx": [
+        3,
+        2
+      ],
+      "frameIndices": [
+        499,
+        500,
+        501
+      ]
+    },
+    "v27": {
+      "videoTimesSeconds": [
+        8.703333,
+        8.721667,
+        8.74
+      ],
+      "elbowLowestRowDeltaPx": [
+        2,
+        2
+      ],
+      "frameIndices": [
+        502,
+        503,
+        504
+      ]
+    }
+  },
+  "matchResolution": "640×428 capture pixels; edges quantized to pixels",
+  "videosRetimed": false
+}

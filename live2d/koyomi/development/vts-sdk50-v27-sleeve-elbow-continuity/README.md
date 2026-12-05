@@ -1,0 +1,21 @@
+# こよみ VTube Studio全身版 v27
+
+v26（ローカルの基準コミット `3040aaa`）のMac版VTube Studio録画で8.657〜8.692秒に見えた右肘の段差を調整しました。曲げ方が近い[中間姿勢の全身立ち絵](reference/koyomi-fist-contour-between.png)から袖を切り出し、肩と袖口の絵を残して、各姿勢での肘の位置を個別にそろえました。27枚を独立したArtMeshとして配置し、各素材の表示中は形を固定しています。
+
+同じ入力で比較すると、対象付近で隣り合う素材の肘の底の高さは、最大7原画pxから3原画pxの差に縮まりました。袖口と手首が重なる領域の画素をすべての姿勢で照合し、元の絵と一致することを確認しました。モーション、表情、物理設定はv26と同一です。
+
+[同じ入力での比較](preview/v26-v27-same-input.jpg) · [袖の輪郭の測定](verification-elbow-cutout-edges.json) · [固定素材の切り替え検証](verification-cutout-runtime.json)
+
+## Mac版VTube Studioの実機比較
+
+MacのSteam版VTube Studioで採用音声I付きの紹介モーションを再生し、ウィンドウとアプリの音声を同時に録画しました。動画側で音声やフレームの時刻を補正せずに保存しています。実機の比較ではこぶしの画面上の位置をそろえ、対象の3コマでの肘の底の移動を確認しました。v26の8.657→8.675→8.692秒では3→2px、同じ姿勢のv27の8.703→8.722→8.740秒では2→2pxです。比較したコマでは袖口と手首の隙間は見当たりませんでした。
+
+発話の3区間で測定した描画上の口の遅れは14〜20 msでした。実カメラや実マイクへの追従は今回の確認範囲外です。
+
+[採用音声I付き実機動画](preview/koyomi-v27-vtube-studio-voice-i.mp4) · [v26とのコマ送り比較](preview/v26-v27-native-matched-frames.jpg) · [実機のコマと測定値](verification-native-elbow-comparison.json) · [音声同期の測定](verification-vts-voice-i.json)
+
+## モデルと利用条件
+
+[Cubism編集データ](koyomi-vts-v27.cmo3) · [VTube Studio用SDK 5.0モデル](koyomi-vts-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity.model3.json)
+
+独自の立ち絵、モデル、モーション、映像部分は権利の存在と保有の範囲で[CC BY 4.0](../../LICENSE.md)です。確認動画の合成音声は **VOICEVOX:春日部つむぎ（採用音声I）** です。音声には[モデル同梱の利用条件](koyomi-vts-v27-sleeve-elbow-continuity/LICENSE.md)に記載したVOICEVOXと春日部つむぎの規約が適用されます。

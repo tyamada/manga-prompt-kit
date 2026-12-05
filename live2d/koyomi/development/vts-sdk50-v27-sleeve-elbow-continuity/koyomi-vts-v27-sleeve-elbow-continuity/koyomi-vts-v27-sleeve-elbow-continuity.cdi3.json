@@ -1,0 +1,1287 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目 笑顔"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の傾き Z"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairOuterL",
+			"GroupId": "",
+			"Name": "Strand_Outer_L_v26"
+		},
+		{
+			"Id": "ParamHairSideL",
+			"GroupId": "",
+			"Name": "Strand_Side_L_v26"
+		},
+		{
+			"Id": "ParamHairBangC",
+			"GroupId": "",
+			"Name": "Strand_Bang_C_v26"
+		},
+		{
+			"Id": "ParamHairBangR",
+			"GroupId": "",
+			"Name": "Strand_Bang_R_v26"
+		},
+		{
+			"Id": "ParamHairSideR",
+			"GroupId": "",
+			"Name": "Strand_Side_R_v26"
+		},
+		{
+			"Id": "ParamHairOuterR",
+			"GroupId": "",
+			"Name": "Strand_Outer_R_v26"
+		},
+		{
+			"Id": "ParamBrowLAdjustY",
+			"GroupId": "",
+			"Name": "Brow_L_Adjust_v28"
+		},
+		{
+			"Id": "ParamBrowRAdjustY",
+			"GroupId": "",
+			"Name": "Brow_R_Adjust_v28"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "Brow_L_Angle_v30"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "Brow_R_Angle_v30"
+		},
+		{
+			"Id": "ParamProfileR45",
+			"GroupId": "",
+			"Name": "Profile_R45_Smooth_v33"
+		},
+		{
+			"Id": "ParamProfileR80",
+			"GroupId": "",
+			"Name": "Profile_R80"
+		},
+		{
+			"Id": "ParamProfileR80Visible",
+			"GroupId": "",
+			"Name": "Right80_Visible_0or1"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamArmPoseR",
+			"GroupId": "",
+			"Name": "右腕ポーズ"
+		},
+		{
+			"Id": "ParamArmRaisedR",
+			"GroupId": "",
+			"Name": "右腕を上げる"
+		},
+		{
+			"Id": "ParamArmWaveR",
+			"GroupId": "",
+			"Name": "右手の手振り"
+		},
+		{
+			"Id": "ParamArmLiftR",
+			"GroupId": "",
+			"Name": "右腕の上げ下げ"
+		},
+		{
+			"Id": "ParamWavePathR",
+			"GroupId": "",
+			"Name": "手振りの原画位置"
+		},
+		{
+			"Id": "ParamWaveSleeveR",
+			"GroupId": "",
+			"Name": "手振りの袖原画（互換用）"
+		},
+		{
+			"Id": "ParamWaveHandR",
+			"GroupId": "",
+			"Name": "手振りの手の形"
+		},
+		{
+			"Id": "ParamWaveVisibleR",
+			"GroupId": "",
+			"Name": "手振り原画の表示"
+		},
+		{
+			"Id": "ParamGesturePathR",
+			"GroupId": "",
+			"Name": "指立て・ガッツポーズの位置"
+		},
+		{
+			"Id": "ParamGestureArtR",
+			"GroupId": "",
+			"Name": "指立て・ガッツポーズの原画"
+		},
+		{
+			"Id": "ParamGestureKindR",
+			"GroupId": "",
+			"Name": "右手の演技選択"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part8",
+			"Name": "koyomi-v62-intermediate-head.psd"
+		},
+		{
+			"Id": "Part7",
+			"Name": "koyomi-v56-body-mapped.psd"
+		},
+		{
+			"Id": "Part6",
+			"Name": "collar-clip.psd"
+		},
+		{
+			"Id": "Part5",
+			"Name": "left-overlap-add.psd"
+		},
+		{
+			"Id": "Part4",
+			"Name": "depth-overlap-add.psd"
+		},
+		{
+			"Id": "Part3",
+			"Name": "hair-strands-add.psd"
+		},
+		{
+			"Id": "Part2",
+			"Name": "happy-eyes.psd"
+		},
+		{
+			"Id": "Part",
+			"Name": "こよみ_元絵境界分割_v17.psd（対応無し）"
+		}
+	],
+	"ArtMeshes": [
+		{
+			"Id": "ArtMesh",
+			"Name": "51_Eye_L_Closed"
+		},
+		{
+			"Id": "ArtMesh0",
+			"Name": "50_Eye_R_Closed"
+		},
+		{
+			"Id": "ArtMesh1",
+			"Name": "43_Mouth_Tongue"
+		},
+		{
+			"Id": "ArtMesh2",
+			"Name": "42_Mouth_Teeth"
+		},
+		{
+			"Id": "ArtMesh3",
+			"Name": "41_Mouth_Inside"
+		},
+		{
+			"Id": "ArtMesh4",
+			"Name": "40_Mouth_Closed"
+		},
+		{
+			"Id": "ArtMesh5",
+			"Name": "35_Eye_L_LowerLid"
+		},
+		{
+			"Id": "ArtMesh6",
+			"Name": "34_Eye_L_UpperLid"
+		},
+		{
+			"Id": "ArtMesh7",
+			"Name": "33_Eye_L_Highlight"
+		},
+		{
+			"Id": "ArtMesh8",
+			"Name": "32_Eye_L_Pupil"
+		},
+		{
+			"Id": "ArtMesh9",
+			"Name": "31_Eye_L_Iris"
+		},
+		{
+			"Id": "ArtMesh10",
+			"Name": "30_Eye_L_Sclera"
+		},
+		{
+			"Id": "ArtMesh11",
+			"Name": "25_Eye_R_LowerLid"
+		},
+		{
+			"Id": "ArtMesh12",
+			"Name": "24_Eye_R_UpperLid"
+		},
+		{
+			"Id": "ArtMesh13",
+			"Name": "23_Eye_R_Highlight"
+		},
+		{
+			"Id": "ArtMesh14",
+			"Name": "22_Eye_R_Pupil"
+		},
+		{
+			"Id": "ArtMesh15",
+			"Name": "21_Eye_R_Iris"
+		},
+		{
+			"Id": "ArtMesh16",
+			"Name": "20_Eye_R_Sclera"
+		},
+		{
+			"Id": "ArtMesh17",
+			"Name": "11_Brow_L"
+		},
+		{
+			"Id": "ArtMesh18",
+			"Name": "10_Brow_R"
+		},
+		{
+			"Id": "ArtMesh20",
+			"Name": "60_Hair_Front"
+		},
+		{
+			"Id": "ArtMesh21",
+			"Name": "04_Nose"
+		},
+		{
+			"Id": "ArtMesh23",
+			"Name": "02_Body_Neck"
+		},
+		{
+			"Id": "ArtMesh24",
+			"Name": "01_Hair_Back"
+		},
+		{
+			"Id": "ArtMesh19",
+			"Name": "53_Eye_L_Happy"
+		},
+		{
+			"Id": "ArtMesh25",
+			"Name": "52_Eye_R_Happy"
+		},
+		{
+			"Id": "ArtMesh26",
+			"Name": "66_Hair_Outer_L"
+		},
+		{
+			"Id": "ArtMesh27",
+			"Name": "65_Hair_Side_L"
+		},
+		{
+			"Id": "ArtMesh28",
+			"Name": "64_Hair_Bang_C"
+		},
+		{
+			"Id": "ArtMesh29",
+			"Name": "63_Hair_Bang_R"
+		},
+		{
+			"Id": "ArtMesh30",
+			"Name": "62_Hair_Side_R"
+		},
+		{
+			"Id": "ArtMesh31",
+			"Name": "61_Hair_Outer_R"
+		},
+		{
+			"Id": "ArtMesh32",
+			"Name": "60_Hair_Crown_Fixed"
+		},
+		{
+			"Id": "H34_FarEarCover",
+			"Name": "H34_FarEarCover"
+		},
+		{
+			"Id": "N34_BridgeMask",
+			"Name": "N34_BridgeMask"
+		},
+		{
+			"Id": "H36_LeftEarCover",
+			"Name": "H36_LeftEarCover"
+		},
+		{
+			"Id": "N36_LeftBridge",
+			"Name": "N36_LeftBridge"
+		},
+		{
+			"Id": "R39_BackHair",
+			"Name": "R39_BackHair"
+		},
+		{
+			"Id": "R39_FaceEarNeck",
+			"Name": "R39_FaceEarNeck"
+		},
+		{
+			"Id": "R39_FrontHairClip",
+			"Name": "R39_FrontHairClip"
+		},
+		{
+			"Id": "R39_Brow_Normal",
+			"Name": "R39_Brow_Normal"
+		},
+		{
+			"Id": "R39_EyeAperture",
+			"Name": "R39_EyeAperture"
+		},
+		{
+			"Id": "R39_EyeTexture",
+			"Name": "R39_EyeTexture"
+		},
+		{
+			"Id": "R39_UpperLid",
+			"Name": "R39_UpperLid"
+		},
+		{
+			"Id": "R39_LowerLid",
+			"Name": "R39_LowerLid"
+		},
+		{
+			"Id": "R39_ClosedLine",
+			"Name": "R39_ClosedLine"
+		},
+		{
+			"Id": "R39_MouthInterior",
+			"Name": "R39_MouthInterior"
+		},
+		{
+			"Id": "R39_Tongue",
+			"Name": "R39_Tongue"
+		},
+		{
+			"Id": "R39_UpperLip",
+			"Name": "R39_UpperLip"
+		},
+		{
+			"Id": "R39_LowerLip",
+			"Name": "R39_LowerLip"
+		},
+		{
+			"Id": "ArtMesh22",
+			"Name": "03_Skin_Head"
+		},
+		{
+			"Id": "R44_SkinClean",
+			"Name": "R44_SkinClean"
+		},
+		{
+			"Id": "R42_HeadUnderpaint",
+			"Name": "R42_HeadUnderpaint"
+		},
+		{
+			"Id": "R42_BrowNear",
+			"Name": "R42_BrowNear"
+		},
+		{
+			"Id": "R42_BrowFar",
+			"Name": "R42_BrowFar"
+		},
+		{
+			"Id": "R42_NearAperture",
+			"Name": "R42_NearAperture"
+		},
+		{
+			"Id": "R42_NearEyeTexture",
+			"Name": "R42_NearEyeTexture"
+		},
+		{
+			"Id": "R42_NearUpperLid",
+			"Name": "R42_NearUpperLid"
+		},
+		{
+			"Id": "R42_NearLowerLid",
+			"Name": "R42_NearLowerLid"
+		},
+		{
+			"Id": "R42_NearClosedLine",
+			"Name": "R42_NearClosedLine"
+		},
+		{
+			"Id": "R42_FarAperture",
+			"Name": "R42_FarAperture"
+		},
+		{
+			"Id": "R42_FarEyeTexture",
+			"Name": "R42_FarEyeTexture"
+		},
+		{
+			"Id": "R42_FarUpperLid",
+			"Name": "R42_FarUpperLid"
+		},
+		{
+			"Id": "R42_FarLowerLid",
+			"Name": "R42_FarLowerLid"
+		},
+		{
+			"Id": "R42_FarClosedLine",
+			"Name": "R42_FarClosedLine"
+		},
+		{
+			"Id": "R42_MouthInterior",
+			"Name": "R42_MouthInterior"
+		},
+		{
+			"Id": "R42_Tongue",
+			"Name": "R42_Tongue"
+		},
+		{
+			"Id": "R42_UpperLip",
+			"Name": "R42_UpperLip"
+		},
+		{
+			"Id": "R42_LowerLip",
+			"Name": "R42_LowerLip"
+		},
+		{
+			"Id": "R50_CollarClip",
+			"Name": "R50_CollarClip"
+		},
+		{
+			"Id": "V56_Ribbon_Tail_L",
+			"Name": "V56_Ribbon_Tail_L"
+		},
+		{
+			"Id": "V56_Ribbon_Tails",
+			"Name": "V56_Ribbon_Tails"
+		},
+		{
+			"Id": "V56_Ribbon_L",
+			"Name": "V56_Ribbon_L"
+		},
+		{
+			"Id": "V56_Ribbon_R",
+			"Name": "V56_Ribbon_R"
+		},
+		{
+			"Id": "V56_Ribbon_Knot",
+			"Name": "V56_Ribbon_Knot"
+		},
+		{
+			"Id": "V56_Arm_L",
+			"Name": "V56_Arm_L"
+		},
+		{
+			"Id": "V56_Arm_R",
+			"Name": "V56_Arm_R"
+		},
+		{
+			"Id": "V56_Skirt",
+			"Name": "V56_Skirt"
+		},
+		{
+			"Id": "V56_Torso",
+			"Name": "V56_Torso"
+		},
+		{
+			"Id": "V56_Neck",
+			"Name": "V56_Neck"
+		},
+		{
+			"Id": "V56_Hand_L",
+			"Name": "V56_Hand_L"
+		},
+		{
+			"Id": "V56_Hand_R",
+			"Name": "V56_Hand_R"
+		},
+		{
+			"Id": "V56_Shoe_L",
+			"Name": "V56_Shoe_L"
+		},
+		{
+			"Id": "V56_Shoe_R",
+			"Name": "V56_Shoe_R"
+		},
+		{
+			"Id": "V56_Leg_L",
+			"Name": "V56_Leg_L"
+		},
+		{
+			"Id": "V56_Leg_R",
+			"Name": "V56_Leg_R"
+		},
+		{
+			"Id": "V62_FrontHairClip",
+			"Name": "V62_FrontHairClip"
+		},
+		{
+			"Id": "V62_FaceEarNeck",
+			"Name": "V62_FaceEarNeck"
+		},
+		{
+			"Id": "V62_BackHair",
+			"Name": "V62_BackHair"
+		},
+		{
+			"Id": "RightArm_Fist",
+			"Name": "RightArm_Fist"
+		},
+		{
+			"Id": "RightArm_Point",
+			"Name": "RightArm_Point"
+		},
+		{
+			"Id": "RightArm_Wave",
+			"Name": "RightArm_Wave"
+		},
+		{
+			"Id": "Torso_RaisedArm",
+			"Name": "Torso_RaisedArm"
+		},
+		{
+			"Id": "ContinuousSleeveR",
+			"Name": "ContinuousSleeveR"
+		},
+		{
+			"Id": "ContinuousHandR",
+			"Name": "ContinuousHandR"
+		},
+		{
+			"Id": "ContinuousCuffR",
+			"Name": "ContinuousCuffR"
+		},
+		{
+			"Id": "ContinuousPalmFistR",
+			"Name": "ContinuousPalmFistR"
+		},
+		{
+			"Id": "ContinuousPalmPointR",
+			"Name": "ContinuousPalmPointR"
+		},
+		{
+			"Id": "WaveReferenceSleeve0",
+			"Name": "WaveReferenceSleeve0"
+		},
+		{
+			"Id": "WaveReferenceHand0",
+			"Name": "WaveReferenceHand0"
+		},
+		{
+			"Id": "WaveReferenceHand1",
+			"Name": "WaveReferenceHand1"
+		},
+		{
+			"Id": "WaveReferenceHand2",
+			"Name": "WaveReferenceHand2"
+		},
+		{
+			"Id": "WaveReferenceHand3",
+			"Name": "WaveReferenceHand3"
+		},
+		{
+			"Id": "PointGestureSleeve0",
+			"Name": "PointGestureSleeve0"
+		},
+		{
+			"Id": "PointGestureHand0",
+			"Name": "PointGestureHand0"
+		},
+		{
+			"Id": "PointGestureHand1",
+			"Name": "PointGestureHand1"
+		},
+		{
+			"Id": "PointGestureHand2",
+			"Name": "PointGestureHand2"
+		},
+		{
+			"Id": "PointGestureHand3",
+			"Name": "PointGestureHand3"
+		},
+		{
+			"Id": "FistGestureSleeve0",
+			"Name": "FistGestureSleeve0"
+		},
+		{
+			"Id": "FistGestureHand0",
+			"Name": "FistGestureHand0"
+		},
+		{
+			"Id": "FistGestureHand1",
+			"Name": "FistGestureHand1"
+		},
+		{
+			"Id": "FistGestureHand2",
+			"Name": "FistGestureHand2"
+		},
+		{
+			"Id": "FistGestureHand3",
+			"Name": "FistGestureHand3"
+		},
+		{
+			"Id": "PointReleaseHand18",
+			"Name": "PointReleaseHand18"
+		},
+		{
+			"Id": "PointReleaseHand19",
+			"Name": "PointReleaseHand19"
+		},
+		{
+			"Id": "PointReleaseHand20",
+			"Name": "PointReleaseHand20"
+		},
+		{
+			"Id": "PointReleaseHand21",
+			"Name": "PointReleaseHand21"
+		},
+		{
+			"Id": "PointReleaseHand22",
+			"Name": "PointReleaseHand22"
+		},
+		{
+			"Id": "PointReleaseHand23",
+			"Name": "PointReleaseHand23"
+		},
+		{
+			"Id": "PointReleaseHand28",
+			"Name": "PointReleaseHand28"
+		},
+		{
+			"Id": "PointReleaseHand29",
+			"Name": "PointReleaseHand29"
+		},
+		{
+			"Id": "PointReleaseHand30",
+			"Name": "PointReleaseHand30"
+		},
+		{
+			"Id": "PointReleaseHand31",
+			"Name": "PointReleaseHand31"
+		},
+		{
+			"Id": "PointShadeRest",
+			"Name": "PointShadeRest"
+		},
+		{
+			"Id": "PointShadeMid",
+			"Name": "PointShadeMid"
+		},
+		{
+			"Id": "GestureShoulderCapR",
+			"Name": "GestureShoulderCapR"
+		},
+		{
+			"Id": "PointShoulderCapR",
+			"Name": "PointShoulderCapR"
+		},
+		{
+			"Id": "PointCuffReturnR",
+			"Name": "PointCuffReturnR"
+		},
+		{
+			"Id": "HandTransitionWaveOpen00",
+			"Name": "HandTransitionWaveOpen00"
+		},
+		{
+			"Id": "HandTransitionWaveOpen01",
+			"Name": "HandTransitionWaveOpen01"
+		},
+		{
+			"Id": "HandTransitionWaveOpen02",
+			"Name": "HandTransitionWaveOpen02"
+		},
+		{
+			"Id": "HandTransitionWaveOpen03",
+			"Name": "HandTransitionWaveOpen03"
+		},
+		{
+			"Id": "HandTransitionWaveOpen04",
+			"Name": "HandTransitionWaveOpen04"
+		},
+		{
+			"Id": "HandTransitionWaveOpen05",
+			"Name": "HandTransitionWaveOpen05"
+		},
+		{
+			"Id": "HandTransitionWaveOpen06",
+			"Name": "HandTransitionWaveOpen06"
+		},
+		{
+			"Id": "HandTransitionWaveOpen07",
+			"Name": "HandTransitionWaveOpen07"
+		},
+		{
+			"Id": "HandTransitionWaveOpen08",
+			"Name": "HandTransitionWaveOpen08"
+		},
+		{
+			"Id": "HandTransitionWaveOpen09",
+			"Name": "HandTransitionWaveOpen09"
+		},
+		{
+			"Id": "HandTransitionWaveOpen10",
+			"Name": "HandTransitionWaveOpen10"
+		},
+		{
+			"Id": "HandTransitionWaveOpen11",
+			"Name": "HandTransitionWaveOpen11"
+		},
+		{
+			"Id": "HandTransitionWaveOpen12",
+			"Name": "HandTransitionWaveOpen12"
+		},
+		{
+			"Id": "HandTransitionWaveUp00",
+			"Name": "HandTransitionWaveUp00"
+		},
+		{
+			"Id": "HandTransitionWaveUp01",
+			"Name": "HandTransitionWaveUp01"
+		},
+		{
+			"Id": "HandTransitionWaveUp02",
+			"Name": "HandTransitionWaveUp02"
+		},
+		{
+			"Id": "HandTransitionWaveUp03",
+			"Name": "HandTransitionWaveUp03"
+		},
+		{
+			"Id": "HandTransitionWaveUp04",
+			"Name": "HandTransitionWaveUp04"
+		},
+		{
+			"Id": "HandTransitionWaveUp05",
+			"Name": "HandTransitionWaveUp05"
+		},
+		{
+			"Id": "HandTransitionWaveUp06",
+			"Name": "HandTransitionWaveUp06"
+		},
+		{
+			"Id": "HandTransitionWaveUp07",
+			"Name": "HandTransitionWaveUp07"
+		},
+		{
+			"Id": "HandTransitionWaveUp08",
+			"Name": "HandTransitionWaveUp08"
+		},
+		{
+			"Id": "HandTransitionWaveUp09",
+			"Name": "HandTransitionWaveUp09"
+		},
+		{
+			"Id": "HandTransitionWaveUp10",
+			"Name": "HandTransitionWaveUp10"
+		},
+		{
+			"Id": "HandTransitionWaveUp11",
+			"Name": "HandTransitionWaveUp11"
+		},
+		{
+			"Id": "HandTransitionWaveUp12",
+			"Name": "HandTransitionWaveUp12"
+		},
+		{
+			"Id": "HandTransitionWaveTurn00",
+			"Name": "HandTransitionWaveTurn00"
+		},
+		{
+			"Id": "HandTransitionWaveTurn01",
+			"Name": "HandTransitionWaveTurn01"
+		},
+		{
+			"Id": "HandTransitionWaveTurn02",
+			"Name": "HandTransitionWaveTurn02"
+		},
+		{
+			"Id": "HandTransitionWaveTurn03",
+			"Name": "HandTransitionWaveTurn03"
+		},
+		{
+			"Id": "HandTransitionWaveTurn04",
+			"Name": "HandTransitionWaveTurn04"
+		},
+		{
+			"Id": "HandTransitionWaveTurn05",
+			"Name": "HandTransitionWaveTurn05"
+		},
+		{
+			"Id": "HandTransitionWaveTurn06",
+			"Name": "HandTransitionWaveTurn06"
+		},
+		{
+			"Id": "HandTransitionWaveTurn07",
+			"Name": "HandTransitionWaveTurn07"
+		},
+		{
+			"Id": "HandTransitionWaveTurn08",
+			"Name": "HandTransitionWaveTurn08"
+		},
+		{
+			"Id": "HandTransitionWaveTurn09",
+			"Name": "HandTransitionWaveTurn09"
+		},
+		{
+			"Id": "HandTransitionWaveTurn10",
+			"Name": "HandTransitionWaveTurn10"
+		},
+		{
+			"Id": "HandTransitionWaveTurn11",
+			"Name": "HandTransitionWaveTurn11"
+		},
+		{
+			"Id": "HandTransitionWaveTurn12",
+			"Name": "HandTransitionWaveTurn12"
+		},
+		{
+			"Id": "HandTransitionWaveRest00",
+			"Name": "HandTransitionWaveRest00"
+		},
+		{
+			"Id": "HandTransitionWaveRest01",
+			"Name": "HandTransitionWaveRest01"
+		},
+		{
+			"Id": "HandTransitionWaveRest02",
+			"Name": "HandTransitionWaveRest02"
+		},
+		{
+			"Id": "HandTransitionWaveRest03",
+			"Name": "HandTransitionWaveRest03"
+		},
+		{
+			"Id": "HandTransitionWaveRest04",
+			"Name": "HandTransitionWaveRest04"
+		},
+		{
+			"Id": "HandTransitionWaveRest05",
+			"Name": "HandTransitionWaveRest05"
+		},
+		{
+			"Id": "HandTransitionWaveRest06",
+			"Name": "HandTransitionWaveRest06"
+		},
+		{
+			"Id": "HandTransitionWaveRest07",
+			"Name": "HandTransitionWaveRest07"
+		},
+		{
+			"Id": "HandTransitionWaveRest08",
+			"Name": "HandTransitionWaveRest08"
+		},
+		{
+			"Id": "HandTransitionWaveRest09",
+			"Name": "HandTransitionWaveRest09"
+		},
+		{
+			"Id": "HandTransitionWaveRest10",
+			"Name": "HandTransitionWaveRest10"
+		},
+		{
+			"Id": "HandTransitionWaveRest11",
+			"Name": "HandTransitionWaveRest11"
+		},
+		{
+			"Id": "HandTransitionWaveRest12",
+			"Name": "HandTransitionWaveRest12"
+		},
+		{
+			"Id": "HandTransitionFistClose00",
+			"Name": "HandTransitionFistClose00"
+		},
+		{
+			"Id": "HandTransitionFistClose01",
+			"Name": "HandTransitionFistClose01"
+		},
+		{
+			"Id": "HandTransitionFistClose02",
+			"Name": "HandTransitionFistClose02"
+		},
+		{
+			"Id": "HandTransitionFistClose03",
+			"Name": "HandTransitionFistClose03"
+		},
+		{
+			"Id": "HandTransitionFistClose04",
+			"Name": "HandTransitionFistClose04"
+		},
+		{
+			"Id": "HandTransitionFistClose05",
+			"Name": "HandTransitionFistClose05"
+		},
+		{
+			"Id": "HandTransitionFistClose06",
+			"Name": "HandTransitionFistClose06"
+		},
+		{
+			"Id": "HandTransitionFistClose07",
+			"Name": "HandTransitionFistClose07"
+		},
+		{
+			"Id": "HandTransitionFistClose08",
+			"Name": "HandTransitionFistClose08"
+		},
+		{
+			"Id": "HandTransitionFistClose09",
+			"Name": "HandTransitionFistClose09"
+		},
+		{
+			"Id": "HandTransitionFistClose10",
+			"Name": "HandTransitionFistClose10"
+		},
+		{
+			"Id": "HandTransitionFistClose11",
+			"Name": "HandTransitionFistClose11"
+		},
+		{
+			"Id": "HandTransitionFistClose12",
+			"Name": "HandTransitionFistClose12"
+		},
+		{
+			"Id": "HandTransitionFistUp00",
+			"Name": "HandTransitionFistUp00"
+		},
+		{
+			"Id": "HandTransitionFistUp01",
+			"Name": "HandTransitionFistUp01"
+		},
+		{
+			"Id": "HandTransitionFistUp02",
+			"Name": "HandTransitionFistUp02"
+		},
+		{
+			"Id": "HandTransitionFistUp03",
+			"Name": "HandTransitionFistUp03"
+		},
+		{
+			"Id": "HandTransitionFistUp04",
+			"Name": "HandTransitionFistUp04"
+		},
+		{
+			"Id": "HandTransitionFistUp05",
+			"Name": "HandTransitionFistUp05"
+		},
+		{
+			"Id": "HandTransitionFistUp06",
+			"Name": "HandTransitionFistUp06"
+		},
+		{
+			"Id": "HandTransitionFistUp07",
+			"Name": "HandTransitionFistUp07"
+		},
+		{
+			"Id": "HandTransitionFistUp08",
+			"Name": "HandTransitionFistUp08"
+		},
+		{
+			"Id": "HandTransitionFistUp09",
+			"Name": "HandTransitionFistUp09"
+		},
+		{
+			"Id": "HandTransitionFistUp10",
+			"Name": "HandTransitionFistUp10"
+		},
+		{
+			"Id": "HandTransitionFistUp11",
+			"Name": "HandTransitionFistUp11"
+		},
+		{
+			"Id": "HandTransitionFistUp12",
+			"Name": "HandTransitionFistUp12"
+		},
+		{
+			"Id": "HandTransitionFistLoosen00",
+			"Name": "HandTransitionFistLoosen00"
+		},
+		{
+			"Id": "HandTransitionFistLoosen01",
+			"Name": "HandTransitionFistLoosen01"
+		},
+		{
+			"Id": "HandTransitionFistLoosen02",
+			"Name": "HandTransitionFistLoosen02"
+		},
+		{
+			"Id": "HandTransitionFistLoosen03",
+			"Name": "HandTransitionFistLoosen03"
+		},
+		{
+			"Id": "HandTransitionFistLoosen04",
+			"Name": "HandTransitionFistLoosen04"
+		},
+		{
+			"Id": "HandTransitionFistLoosen05",
+			"Name": "HandTransitionFistLoosen05"
+		},
+		{
+			"Id": "HandTransitionFistLoosen06",
+			"Name": "HandTransitionFistLoosen06"
+		},
+		{
+			"Id": "HandTransitionFistLoosen07",
+			"Name": "HandTransitionFistLoosen07"
+		},
+		{
+			"Id": "HandTransitionFistLoosen08",
+			"Name": "HandTransitionFistLoosen08"
+		},
+		{
+			"Id": "HandTransitionFistLoosen09",
+			"Name": "HandTransitionFistLoosen09"
+		},
+		{
+			"Id": "HandTransitionFistLoosen10",
+			"Name": "HandTransitionFistLoosen10"
+		},
+		{
+			"Id": "HandTransitionFistLoosen11",
+			"Name": "HandTransitionFistLoosen11"
+		},
+		{
+			"Id": "HandTransitionFistLoosen12",
+			"Name": "HandTransitionFistLoosen12"
+		},
+		{
+			"Id": "HandTransitionFistOpen00",
+			"Name": "HandTransitionFistOpen00"
+		},
+		{
+			"Id": "HandTransitionFistOpen01",
+			"Name": "HandTransitionFistOpen01"
+		},
+		{
+			"Id": "HandTransitionFistOpen02",
+			"Name": "HandTransitionFistOpen02"
+		},
+		{
+			"Id": "HandTransitionFistOpen03",
+			"Name": "HandTransitionFistOpen03"
+		},
+		{
+			"Id": "HandTransitionFistOpen04",
+			"Name": "HandTransitionFistOpen04"
+		},
+		{
+			"Id": "HandTransitionFistOpen05",
+			"Name": "HandTransitionFistOpen05"
+		},
+		{
+			"Id": "HandTransitionFistOpen06",
+			"Name": "HandTransitionFistOpen06"
+		},
+		{
+			"Id": "HandTransitionFistOpen07",
+			"Name": "HandTransitionFistOpen07"
+		},
+		{
+			"Id": "HandTransitionFistOpen08",
+			"Name": "HandTransitionFistOpen08"
+		},
+		{
+			"Id": "HandTransitionFistOpen09",
+			"Name": "HandTransitionFistOpen09"
+		},
+		{
+			"Id": "HandTransitionFistOpen10",
+			"Name": "HandTransitionFistOpen10"
+		},
+		{
+			"Id": "HandTransitionFistOpen11",
+			"Name": "HandTransitionFistOpen11"
+		},
+		{
+			"Id": "HandTransitionFistOpen12",
+			"Name": "HandTransitionFistOpen12"
+		},
+		{
+			"Id": "FistWristBridge",
+			"Name": "FistWristBridge"
+		},
+		{
+			"Id": "FistSleeveCutout00",
+			"Name": "FistSleeveCutout00"
+		},
+		{
+			"Id": "FistSleeveCutout01",
+			"Name": "FistSleeveCutout01"
+		},
+		{
+			"Id": "FistSleeveCutout02",
+			"Name": "FistSleeveCutout02"
+		},
+		{
+			"Id": "FistSleeveCutout03",
+			"Name": "FistSleeveCutout03"
+		},
+		{
+			"Id": "FistSleeveCutout04",
+			"Name": "FistSleeveCutout04"
+		},
+		{
+			"Id": "FistSleeveCutout05",
+			"Name": "FistSleeveCutout05"
+		},
+		{
+			"Id": "FistSleeveCutout06",
+			"Name": "FistSleeveCutout06"
+		},
+		{
+			"Id": "FistSleeveCutout07",
+			"Name": "FistSleeveCutout07"
+		},
+		{
+			"Id": "FistSleeveCutout08",
+			"Name": "FistSleeveCutout08"
+		},
+		{
+			"Id": "FistSleeveCutout09",
+			"Name": "FistSleeveCutout09"
+		},
+		{
+			"Id": "FistSleeveCutout10",
+			"Name": "FistSleeveCutout10"
+		},
+		{
+			"Id": "FistSleeveCutout11",
+			"Name": "FistSleeveCutout11"
+		},
+		{
+			"Id": "FistSleeveCutout12",
+			"Name": "FistSleeveCutout12"
+		},
+		{
+			"Id": "FistSleeveCutout13",
+			"Name": "FistSleeveCutout13"
+		},
+		{
+			"Id": "FistSleeveCutout14",
+			"Name": "FistSleeveCutout14"
+		},
+		{
+			"Id": "FistSleeveCutout15",
+			"Name": "FistSleeveCutout15"
+		},
+		{
+			"Id": "FistSleeveCutout16",
+			"Name": "FistSleeveCutout16"
+		},
+		{
+			"Id": "FistSleeveCutout17",
+			"Name": "FistSleeveCutout17"
+		},
+		{
+			"Id": "FistSleeveCutout18",
+			"Name": "FistSleeveCutout18"
+		},
+		{
+			"Id": "FistSleeveCutout19",
+			"Name": "FistSleeveCutout19"
+		},
+		{
+			"Id": "FistSleeveCutout20",
+			"Name": "FistSleeveCutout20"
+		},
+		{
+			"Id": "FistSleeveCutout21",
+			"Name": "FistSleeveCutout21"
+		},
+		{
+			"Id": "FistSleeveCutout22",
+			"Name": "FistSleeveCutout22"
+		},
+		{
+			"Id": "FistSleeveCutout23",
+			"Name": "FistSleeveCutout23"
+		},
+		{
+			"Id": "FistSleeveCutout24",
+			"Name": "FistSleeveCutout24"
+		},
+		{
+			"Id": "FistSleeveCutout25",
+			"Name": "FistSleeveCutout25"
+		},
+		{
+			"Id": "FistSleeveCutout26",
+			"Name": "FistSleeveCutout26"
+		}
+	]
+}

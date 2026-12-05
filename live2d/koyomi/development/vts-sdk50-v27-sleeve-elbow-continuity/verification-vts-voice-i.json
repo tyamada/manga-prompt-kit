@@ -1,0 +1,109 @@
+{
+  "model": "koyomi-vts-v27-sleeve-elbow-continuity",
+  "settingsDelayMs": 15,
+  "appVersion": "1.35.10",
+  "recording": "ScreenCaptureKit window capture with native VTube Studio audio",
+  "audioPostSync": false,
+  "faceTrackingFoundBeforePlayback": false,
+  "waveGateIntermediateSamples": 0,
+  "armReviewTimes": [
+    {
+      "phase": "lifting",
+      "videoTimeSeconds": 1.57,
+      "motionTimeSeconds": 0.5
+    },
+    {
+      "phase": "waving",
+      "videoTimeSeconds": 2.31,
+      "motionTimeSeconds": 1.24
+    },
+    {
+      "phase": "lowering",
+      "videoTimeSeconds": 3.47,
+      "motionTimeSeconds": 2.4
+    },
+    {
+      "phase": "returnToRest",
+      "videoTimeSeconds": 3.87,
+      "motionTimeSeconds": 2.8
+    },
+    {
+      "phase": "pointRaising",
+      "videoTimeSeconds": 4.82,
+      "motionTimeSeconds": 3.75
+    },
+    {
+      "phase": "pointHold",
+      "videoTimeSeconds": 5.17,
+      "motionTimeSeconds": 4.1
+    },
+    {
+      "phase": "pointLowering",
+      "videoTimeSeconds": 5.62,
+      "motionTimeSeconds": 4.55
+    },
+    {
+      "phase": "fistRaising",
+      "videoTimeSeconds": 7.95,
+      "motionTimeSeconds": 6.88
+    },
+    {
+      "phase": "fistHold",
+      "videoTimeSeconds": 8.33,
+      "motionTimeSeconds": 7.26
+    },
+    {
+      "phase": "fistCutoutCenter",
+      "videoTimeSeconds": 8.74,
+      "motionTimeSeconds": 7.6726822
+    },
+    {
+      "phase": "fistLowering",
+      "videoTimeSeconds": 8.85,
+      "motionTimeSeconds": 7.78
+    }
+  ],
+  "audioAnchorsAndLipSync": [
+    {
+      "sourceAudioWindowSeconds": [
+        0.4,
+        1.88
+      ],
+      "capturedAudioZeroSeconds": 1.07071,
+      "audioCorrelation": 0.9961,
+      "renderedMouthMinusAudioMs": 20,
+      "renderedMouthFit": 0.7449,
+      "apiMouthMinusAudioMs": -88,
+      "apiMouthFit": 1.0
+    },
+    {
+      "sourceAudioWindowSeconds": [
+        3.15,
+        5.28
+      ],
+      "capturedAudioZeroSeconds": 1.07071,
+      "audioCorrelation": 0.9972,
+      "renderedMouthMinusAudioMs": 14,
+      "renderedMouthFit": 0.7287,
+      "apiMouthMinusAudioMs": -88,
+      "apiMouthFit": 0.9922
+    },
+    {
+      "sourceAudioWindowSeconds": [
+        6.9,
+        8.86
+      ],
+      "capturedAudioZeroSeconds": 1.07071,
+      "audioCorrelation": 0.9679,
+      "renderedMouthMinusAudioMs": 16,
+      "renderedMouthFit": 0.9269,
+      "apiMouthMinusAudioMs": -88,
+      "apiMouthFit": 0.9999
+    }
+  ],
+  "displayVideoFrames": 705,
+  "nativeGestureSamples": {
+    "1": 50,
+    "2": 47
+  }
+}
