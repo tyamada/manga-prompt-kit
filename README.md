@@ -140,6 +140,10 @@
 
 ## こよみLive2Dモデル
 
+### VTube Studio用 v3
+
+[左右の眉と胴体・呼吸を調整した開発版v3](live2d/koyomi/development/vts-sdk50-v3-tracking/README.md) · [SDK 5.0モデルZIP](live2d/koyomi/development/vts-sdk50-v3-tracking/koyomi-vts-v3-sdk50.zip) · [公開動画と測定結果](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)
+
 ### VTube Studio用 v2
 
 MacのSteam版向けの開発版です。130 msの短いまばたきで白目と虹彩が残る問題を修正し、公式APIで正面と左右8度の両目・片目の閉眼、採用音声Iの口パク同期を確認しました。
