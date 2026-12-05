@@ -2,6 +2,7 @@
 
 『ためし部』三輪くるみのLive2Dモデルを制作中です。
 
+- [VTube Studio用開発版 v5（額の前髪跡を補正）](development/vts-sdk50-v5-forehead/README.md)
 - [VTube Studio用開発版 v4（眉・胴体の追従と動画）](development/vts-sdk50-v4-tracking/README.md)
 - [VTube Studio用開発版 v3（顔の継ぎ目の追加補正・編集用CMO3）](development/vts-sdk50-v3-seams/README.md)
 - [VTube Studio用開発版 v2（継ぎ目の補正）](development/vts-sdk50-v2-seams/README.md)
