@@ -98,6 +98,10 @@
 
 胸上の正面・左右斜めを並べた[瀬尾凪の設定画](development/nagi-setting-art-v1/)を掲載しました。
 
+## 顔角度XYZ v32（立ち姿と手の演技）
+
+足元を保つ小さな重心移動と、VTube Studioのホットキーで呼び出せる右手の演技を追加しました。[SDK 5.0モデルZIP](development/nagi-angle-xyz-v32/nagi-v32-vtube-studio-sdk50.zip) · [映像と検証記録](development/nagi-angle-xyz-v32/)
+
 ## 顔角度XYZ v31（VTube Studio追従調整）
 
 眉の左右独立と、胸元の小さな胴体X・Yの動きをVTube StudioのAPIとCubism Coreで確認しました。[VTube Studio用モデルZIP](development/nagi-angle-xyz-v31/nagi-v31-vtube-studio-sdk50.zip) · [導入手順と検証記録](development/nagi-angle-xyz-v31/)
