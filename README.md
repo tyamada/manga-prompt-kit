@@ -292,6 +292,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v43（お礼のあごと髪・開発版）](live2d/nagi/development/nagi-angle-xyz-v43/)では、上体の前傾にあごと毛先が少し遅れてついてくる動きを追加しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v43/nagi-v42-v43-bow-follow-ritsu-comparison.mp4)で傾き始めから戻りまで見比べられます。
 
+[凪v44（あいさつの前腕の軌道・開発版）](live2d/nagi/development/nagi-angle-xyz-v44/)では、右腕を上げ下ろしする途中で手が胴体に近い位置を通るよう調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v44/nagi-v43-v44-wave-path-ritsu-comparison.mp4)
+
 [凪v35の毛先と手首の修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v35/)に、VTube Studioの実機画像、0.4倍速の比較動画、SDK 5.0試作ZIPを収録しています。
 
 [凪v34の右手のあいさつ修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v34/)に、原画との比較画像、波音リツの音声付き比較動画、SDK 5.0試作ZIPを収録しています。
