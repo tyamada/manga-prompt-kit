@@ -98,6 +98,10 @@
 
 胸上の正面・左右斜めを並べた[瀬尾凪の設定画](development/nagi-setting-art-v1/)を掲載しました。
 
+## 顔角度XYZ v33（右手のあいさつ・開発版）
+
+手を上げる途中と、上げ切った姿勢の立ち絵を基に、肘・前腕・袖口の変形と、手のひらを返す動きを追加しました。[立ち絵と試作モデル・比較動画](development/nagi-angle-xyz-v33/)
+
 ## 顔角度XYZ v32（立ち姿と手の演技）
 
 足元を保つ小さな重心移動と、VTube Studioのホットキーで呼び出せる右手の演技を追加しました。[SDK 5.0モデルZIP](development/nagi-angle-xyz-v32/nagi-v32-vtube-studio-sdk50.zip) · [映像と検証記録](development/nagi-angle-xyz-v32/)
