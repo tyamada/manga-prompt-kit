@@ -288,6 +288,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪の全身ポーズ資料 v1](live2d/nagi/development/nagi-joint-pose-art-v1/)は「あいさつ」「説明」「お礼」の立ち絵です。斜めの画角から、肩・肘・手首のつながりや、股関節から上体を傾ける動きを確認できます。
 
+[凪v42（身振りの調整・開発版）](live2d/nagi/development/nagi-angle-xyz-v42/)では、全身立ち絵を基に右肩・肘・手首の連動とお礼の前傾を追加しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v42/nagi-v41-v42-joints-ritsu-comparison.mp4)でv41と同じ画角の動きを見比べられます。
+
 [凪v35の毛先と手首の修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v35/)に、VTube Studioの実機画像、0.4倍速の比較動画、SDK 5.0試作ZIPを収録しています。
 
 [凪v34の右手のあいさつ修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v34/)に、原画との比較画像、波音リツの音声付き比較動画、SDK 5.0試作ZIPを収録しています。
