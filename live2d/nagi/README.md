@@ -153,6 +153,10 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [VTube Studio APIでの追従確認](development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)では、単独再生と再生中の切り替えで顔・視線・口の入力への反応を検証しました。
 
+## 全身立ち絵のパーツ切り出し v1
+
+待機姿勢の全身と、「あいさつ」「説明」の右腕をレイヤーに分けました。[編集用PSD・透明PNG・関節軸の候補座標](development/nagi-fullbody-cutouts-v1/)
+
 ## 顔角度XYZ v56（全身立ち絵60枚を基にした3動作・開発版）
 
 「あいさつ」「説明」「お礼」の60時刻について、関節の値を指定した全身イラストを先に作り、右腕と袖の変形を調整しました。[全身立ち絵と測定表](development/nagi-angle-xyz-v56/) · [VTube Studioでの60姿勢の比較](development/nagi-angle-xyz-v56/vtube-studio-check/)

@@ -1,0 +1,179 @@
+{
+  "canvas_px": [
+    1024,
+    1536
+  ],
+  "coordinate_origin": "top left",
+  "poses": {
+    "neutral": {
+      "source": "../nagi-angle-xyz-v56/nagi-illustrations-wave.zip#wave/0_00s.png",
+      "source_sha256": "b32653da4c35fd5732a9d656db922c9429d6d413122094769194c980b3f54a13",
+      "file": "nagi-neutral-cutouts-v1.psd",
+      "layers": [
+        "Hand_R",
+        "Cuff_R",
+        "Forearm_Sleeve_R",
+        "Upper_Sleeve_R",
+        "Hand_L",
+        "Cuff_L",
+        "Forearm_Sleeve_L",
+        "Upper_Sleeve_L",
+        "Ribbon",
+        "Hair_Front_R",
+        "Hair_Front_L",
+        "Head_and_Fringe",
+        "Neck",
+        "Shirt",
+        "Skirt",
+        "Shoe_R",
+        "Shin_and_Sock_R",
+        "Thigh_R",
+        "Shoe_L",
+        "Shin_and_Sock_L",
+        "Thigh_L",
+        "Rear_Hair_and_Remaining_Art"
+      ],
+      "rotation_anchor_estimates_px_shoulder_elbow_wrist": {
+        "R": [
+          [
+            408,
+            336
+          ],
+          [
+            356,
+            544
+          ],
+          [
+            286,
+            706
+          ]
+        ],
+        "L": [
+          [
+            620,
+            334
+          ],
+          [
+            674,
+            534
+          ],
+          [
+            712,
+            708
+          ]
+        ]
+      },
+      "rotation_anchor_estimates_px_hip_knee_ankle": {
+        "R": [
+          [
+            447,
+            826
+          ],
+          [
+            453,
+            1005
+          ],
+          [
+            459,
+            1422
+          ]
+        ],
+        "L": [
+          [
+            561,
+            828
+          ],
+          [
+            563,
+            1006
+          ],
+          [
+            581,
+            1423
+          ]
+        ]
+      }
+    },
+    "wave-mid": {
+      "source": "../nagi-angle-xyz-v56/nagi-illustrations-wave.zip#wave/0_50s.png",
+      "source_sha256": "b32653da4c35fd5732a9d656db922c9429d6d413122094769194c980b3f54a13",
+      "file": "nagi-wave-mid-cutouts-v1.psd",
+      "layers": [
+        "Hand_R",
+        "Cuff_R",
+        "Forearm_Sleeve_R",
+        "Upper_Sleeve_R"
+      ],
+      "rotation_anchor_estimates_px_shoulder_elbow_wrist": {
+        "R": [
+          [
+            404,
+            326
+          ],
+          [
+            364,
+            488
+          ],
+          [
+            226,
+            456
+          ]
+        ]
+      }
+    },
+    "wave-high": {
+      "source": "../nagi-angle-xyz-v56/nagi-illustrations-wave.zip#wave/0_80s.png",
+      "source_sha256": "b32653da4c35fd5732a9d656db922c9429d6d413122094769194c980b3f54a13",
+      "file": "nagi-wave-high-cutouts-v1.psd",
+      "layers": [
+        "Hand_R",
+        "Cuff_R",
+        "Forearm_Sleeve_R",
+        "Upper_Sleeve_R"
+      ],
+      "rotation_anchor_estimates_px_shoulder_elbow_wrist": {
+        "R": [
+          [
+            404,
+            328
+          ],
+          [
+            340,
+            478
+          ],
+          [
+            308,
+            336
+          ]
+        ]
+      }
+    },
+    "present-palm-up": {
+      "source": "../nagi-angle-xyz-v56/nagi-illustrations-present.zip#present/0_90s.png",
+      "source_sha256": "551aa93b73dbbd7d06d735a9a81f142ee0ad51caf2cfc593cb92514bbed73618",
+      "file": "nagi-present-palm-up-cutouts-v1.psd",
+      "layers": [
+        "Hand_R",
+        "Cuff_R",
+        "Forearm_Sleeve_R",
+        "Upper_Sleeve_R"
+      ],
+      "rotation_anchor_estimates_px_shoulder_elbow_wrist": {
+        "R": [
+          [
+            402,
+            326
+          ],
+          [
+            364,
+            502
+          ],
+          [
+            234,
+            486
+          ]
+        ]
+      }
+    }
+  }
+}
