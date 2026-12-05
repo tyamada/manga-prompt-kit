@@ -302,6 +302,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
+[凪のひじの袖変形 v3](live2d/nagi/development/nagi-fullbody-sleeve-warp-v3/)に、深く曲げたときの袖の角を丸めたCMO3と、v2との比較を収録しています。
+
 [凪の全身の下地と腕の回転 v2](live2d/nagi/development/nagi-fullbody-underpaint-rig-v2/)に、下地を描き足したPSDと、肩・ひじ・手首を動かせるCMO3を収録しています。
 
 [凪の全身立ち絵のパーツ切り出し v1](live2d/nagi/development/nagi-fullbody-cutouts-v1/)に、待機姿勢の全身と「あいさつ」「説明」の右腕を分けたPSD・透明PNGを収録しています。
