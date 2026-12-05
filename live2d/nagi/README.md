@@ -103,6 +103,7 @@
 右腕を上げ下げする途中の袖の厚みと袖口を立ち絵に合わせ、下ろすときの手首の返しを調整しました。[v36のモデルと修正前後の比較](development/nagi-angle-xyz-v36/)に、「説明」と「お礼」の実機確認と、波音リツの音声付きの組み合わせ確認を追記しました。
 APIで顔・視線・口などの入力を送りながら、3種類の手の演技と「あいさつ」から「説明」への切り替えも確認しました。[検証結果](development/nagi-angle-xyz-v36/README.md#vtube-studioのapi入力での確認)
 [「説明」の全身立ち絵](development/nagi-angle-xyz-v36/nagi-v36-present-pose-art.png)は、右手を差し出す姿勢の作画資料です。
+[袖口に見える肌色の帯の調査](development/nagi-angle-xyz-v36/README.md#袖口に見える肌色の帯)を追記しました。
 
 ## 顔角度XYZ v35（あいさつの毛先と手首・開発版）
 
