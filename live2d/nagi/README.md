@@ -153,6 +153,10 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [VTube Studio APIでの追従確認](development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)では、単独再生と再生中の切り替えで顔・視線・口の入力への反応を検証しました。
 
+## 「説明」の右手のひら返し v5
+
+手のひらを返す途中の右手の作画と変形キーを追加し、袖口とのつながりをCubism Editorで確認しました。[編集用CMO3・途中の作画・確認画像](development/nagi-fullbody-palm-turn-v5/)
+
 ## 左袖と毛先の重なり v4
 
 左ひじを深く曲げるとき、後ろ髪の毛先が袖の裏に収まるように調整しました。[編集用CMO3・v3とv4の比較](development/nagi-fullbody-sleeve-hair-v4/)
