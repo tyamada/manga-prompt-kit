@@ -271,6 +271,65 @@ VTube Studio用開発版 v4は、SDK 5.0対応です。左右の眉と胴体X・
 
 [顔角度XYZ v31のVTube Studio用開発版](live2d/nagi/development/nagi-angle-xyz-v31/)では、左右の眉を個別に動かせるようにし、胸元の小さな胴体X・Yの動きを追加しました。
 
+[凪v36のあいさつの途中姿勢修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v36/)に、VTube Studioの実機画像、通常速度と低速の比較動画、SDK 5.0試作ZIPを収録しています。「説明」と「お礼」の実機確認と、波音リツの音声・表情・手の演技を重ねた通し動画も掲載しています。
+VTube StudioのAPIから顔・視線・口などの入力を送りながら、3種類の演技の開始・終了と「あいさつ」から「説明」への切り替えを確認しました。[検証結果](live2d/nagi/development/nagi-angle-xyz-v36/README.md#vtube-studioのapi入力での確認)
+[「説明」の全身立ち絵](live2d/nagi/development/nagi-angle-xyz-v36/nagi-v36-present-pose-art.png)も収録しています。
+[袖口に見える肌色の帯の調査](live2d/nagi/development/nagi-angle-xyz-v36/README.md#袖口に見える肌色の帯)では、手首のパーツと袖口の重なりを確認できます。
+
+[凪v37の左右の袖口修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v37/)では、待機姿勢と「説明」をVTube Studioで確認しました。v36との比較動画、手の位置と立ち絵の比較、SDK 5.0試作ZIPを収録しています。
+
+[凪v38の「説明」の右手調整版（開発版）](live2d/nagi/development/nagi-angle-xyz-v38/)では、前腕を外側へ伸ばし、右手の位置を全身立ち絵に近づけました。VTube Studioでの確認画像、v37との比較動画、SDK 5.0試作ZIPを収録しています。
+
+[凪v39の「説明」の手首調整版（開発版）](live2d/nagi/development/nagi-angle-xyz-v39/)では、手を差し出したときの指先の向きと手首の戻りを調整しました。VTube Studioでの確認画像、v38との比較動画、[波音リツの音声付き通し再生](live2d/nagi/development/nagi-angle-xyz-v39/nagi-v39-ritsu-gestures-combined.mp4)を収録しています。
+
+[凪v40の「お礼」の髪と袖の修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v40/)では、傾いたときに画面左の毛先が袖の裏へ沿うよう調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v40/nagi-v39-v40-bow-ritsu-comparison.mp4)でv39と同じ画角・時刻を見比べられます。
+
+[凪v41の袖の輪郭修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v41/)では、画面左の袖に残る点状のギザつきを整えました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v41/nagi-v40-v41-sleeve-ritsu-comparison.mp4)で「お礼」の傾き始めから戻りまで見比べられます。
+
+[凪の全身ポーズ資料 v1](live2d/nagi/development/nagi-joint-pose-art-v1/)は「あいさつ」「説明」「お礼」の立ち絵です。斜めの画角から、肩・肘・手首のつながりや、股関節から上体を傾ける動きを確認できます。
+
+[凪v42（身振りの調整・開発版）](live2d/nagi/development/nagi-angle-xyz-v42/)では、全身立ち絵を基に右肩・肘・手首の連動とお礼の前傾を追加しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v42/nagi-v41-v42-joints-ritsu-comparison.mp4)でv41と同じ画角の動きを見比べられます。
+
+[凪v43（お礼のあごと髪・開発版）](live2d/nagi/development/nagi-angle-xyz-v43/)では、上体の前傾にあごと毛先が少し遅れてついてくる動きを追加しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v43/nagi-v42-v43-bow-follow-ritsu-comparison.mp4)で傾き始めから戻りまで見比べられます。
+
+[凪v44（あいさつの前腕の軌道・開発版）](live2d/nagi/development/nagi-angle-xyz-v44/)では、右腕を上げ下ろしする途中で手が胴体に近い位置を通るよう調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v44/nagi-v43-v44-wave-path-ritsu-comparison.mp4)
+
+[凪v45（説明の手のひら・開発版）](live2d/nagi/development/nagi-angle-xyz-v45/)では、手を差し出してから戻すまで、手のひらの見え方と指先の向きを調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v45/nagi-v44-v45-present-palm-ritsu-comparison.mp4)
+
+[凪v46（説明の前腕と毛先・開発版）](live2d/nagi/development/nagi-angle-xyz-v46/)では、前腕の袖の下にのぞいていた毛先が、手を差し出したときに袖の裏へ収まるよう調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v46/nagi-v45-v46-forearm-ritsu-comparison.mp4)
+
+[凪v46の波音リツ音声付き通し再生](live2d/nagi/development/nagi-angle-xyz-v46/nagi-v46-ritsu-gestures-combined.mp4)で、あいさつ・説明・お礼を表情、口パク、呼吸と合わせて確認できます。
+
+[凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
+
+[凪v56（全身立ち絵60枚を基にした3動作・開発版）](live2d/nagi/development/nagi-angle-xyz-v56/)に、0.1秒ごとに描いた全身イラスト、関節の測定表、波音リツ音声付き比較を収録しています。 [VTube Studioでの60姿勢の比較](live2d/nagi/development/nagi-angle-xyz-v56/vtube-studio-check/)も追加しました。
+
+[凪v55（全身立ち絵を基にした3動作・開発版）](live2d/nagi/development/nagi-angle-xyz-v55/)に、Live2Dへの反映前に作成した立ち絵60枚、関節座標、波音リツ音声付き比較を収録しています。
+
+[凪v54（3動作の関節と全身作画資料・開発版）](live2d/nagi/development/nagi-angle-xyz-v54/)に、0.1秒ごとの関節測定と全身ポーズ60枚、波音リツの音声付き比較を収録しています。
+
+[凪「あいさつ」の全身立ち絵（0.80秒・0.90秒）](live2d/nagi/development/nagi-wave-joint-art-v1/)に、肩・肘・手首のつながりを考慮した右腕の上げ途中を収録しています。
+
+[凪v53（あいさつの上腕側の袖・開発版）](live2d/nagi/development/nagi-angle-xyz-v53/)では、肘のすぐ上の袖で一箇所に寄っていた曲がりを周囲へ分散しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v53/nagi-v52-v53-wave-upper-elbow-ritsu-comparison.mp4)
+
+[凪v52（あいさつの前腕側の袖・開発版）](live2d/nagi/development/nagi-angle-xyz-v52/)では、袖の前腕側で一箇所に寄っていた曲がりを周囲へ分散しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v52/nagi-v51-v52-wave-elbow-ritsu-comparison.mp4)
+
+[凪v51（あいさつの肘と袖・開発版）](live2d/nagi/development/nagi-angle-xyz-v51/)では、肘の位置を保って袖の折れを整え、上げ切る直前の袖の二重描画を解消しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v51/nagi-v50-v51-wave-sleeve-ritsu-comparison.mp4)
+
+[凪v50（あいさつの肘の曲げ方・開発版）](live2d/nagi/development/nagi-angle-xyz-v50/)では、肘が急に曲がる区間をゆるめ、袖の折れをなだらかにしました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v50/nagi-v49-v50-wave-elbow-ritsu-comparison.mp4)
+
+[凪v49（あいさつの前腕と袖口・開発版）](live2d/nagi/development/nagi-angle-xyz-v49/)では、前腕の縮みを抑え、袖本体から袖口と手へのつながりを調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v49/nagi-v48-v49-wave-forearm-ritsu-comparison.mp4)
+
+[凪v48（あいさつの手と袖・開発版）](live2d/nagi/development/nagi-angle-xyz-v48/)では、手と袖を揃え、腕の上げ下ろしで前腕が縮んで見える箇所を調整しました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v48/nagi-v47-v48-wave-elbow-ritsu-comparison.mp4)
+
+[凪v47（あいさつの肘と毛先・開発版）](live2d/nagi/development/nagi-angle-xyz-v47/)では、腕を上げ下ろしする途中で右肘の下にのぞく毛先を袖の裏に収めました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v47/nagi-v46-v47-wave-hair-ritsu-comparison.mp4)
+
+[凪v35の毛先と手首の修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v35/)に、VTube Studioの実機画像、0.4倍速の比較動画、SDK 5.0試作ZIPを収録しています。
+
+[凪v34の右手のあいさつ修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v34/)に、原画との比較画像、波音リツの音声付き比較動画、SDK 5.0試作ZIPを収録しています。
+
+[凪v33の右手のあいさつ（開発版）](live2d/nagi/development/nagi-angle-xyz-v33/)に、途中と上げ切った姿勢の全身立ち絵、SDK 5.0試作モデル、音声付き比較動画を収録しています。
+
 [凪v32の全身と手の演技](live2d/nagi/development/nagi-angle-xyz-v32/)に、VTube Studio用モデル、比較動画と音声付き通し再生を収録しています。
 
 ## 折原すみれLive2D

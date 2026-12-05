@@ -1,0 +1,35 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "nagi-v42-gestures.moc3",
+    "Textures": [
+      "nagi-v42-gestures.2048/texture_00.png"
+    ],
+    "DisplayInfo": "nagi-v42-gestures.cdi3.json",
+    "Motions": {
+      "GreetingSmile": [
+        {
+          "File": "greeting-smile.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "IdleWeight": [
+        {
+          "File": "idle-weight.motion3.json"
+        }
+      ],
+      "Gestures": [
+        {
+          "File": "gesture-wave.motion3.json"
+        },
+        {
+          "File": "gesture-present.motion3.json"
+        },
+        {
+          "File": "gesture-thanks.motion3.json"
+        }
+      ]
+    }
+  }
+}
