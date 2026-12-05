@@ -153,6 +153,10 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [VTube Studio APIでの追従確認](development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)では、単独再生と再生中の切り替えで顔・視線・口の入力への反応を検証しました。
 
+## 顔角度XYZ v53（「あいさつ」の上腕側の袖・開発版）
+
+「あいさつ」の肘のすぐ上で、上腕側の袖の曲がりを周囲の三角形に分散しました。[VTube Studio用モデルとv52との音声付き比較](development/nagi-angle-xyz-v53/)
+
 ## 顔角度XYZ v52（「あいさつ」の前腕側の袖・開発版）
 
 「あいさつ」で肘のすぐ袖口側に集中していた袖の曲がりを周囲の三角形に分散しました。[VTube Studio用モデルとv51との音声付き比較](development/nagi-angle-xyz-v52/)
