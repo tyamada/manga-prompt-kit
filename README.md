@@ -286,6 +286,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v41の袖の輪郭修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v41/)では、画面左の袖に残る点状のギザつきを整えました。[波音リツの音声付き比較](live2d/nagi/development/nagi-angle-xyz-v41/nagi-v40-v41-sleeve-ritsu-comparison.mp4)で「お礼」の傾き始めから戻りまで見比べられます。
 
+[凪の全身ポーズ資料 v1](live2d/nagi/development/nagi-joint-pose-art-v1/)は「あいさつ」「説明」「お礼」の立ち絵です。斜めの画角から、肩・肘・手首のつながりや、股関節から上体を傾ける動きを確認できます。
+
 [凪v35の毛先と手首の修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v35/)に、VTube Studioの実機画像、0.4倍速の比較動画、SDK 5.0試作ZIPを収録しています。
 
 [凪v34の右手のあいさつ修正版（開発版）](live2d/nagi/development/nagi-angle-xyz-v34/)に、原画との比較画像、波音リツの音声付き比較動画、SDK 5.0試作ZIPを収録しています。
