@@ -642,7 +642,7 @@ b948211c4ac61d26c5408013abceb7099e2b2419398c8c1729e9b147ea4c9ee9  development/na
 ca06e74c361a62e1371fd8cbba15f6aee6810040e696f83c712c5511ce271443  development/nagi-angle-xyz-v30/vts-greeting-smile-check.csv
 4477892fca5e7eb9ba0f6cb987a3ff5db2863f99276043ea761bc7ef9e68a61b  development/nagi-angle-xyz-v30/nagi-v30-vtube-studio-sdk50.zip
 fbe6ec080676a6b2afbb2a38a5831bdc279f4ebd2a3ceb93694a61f2a2182395  development/nagi-angle-xyz-v30/VTube-Studio.md
-6cdb5ea4894f4f4a933ba12023ac7a0e21d1f1f47aaa6e7318bf2c4cc7d7f819  README.md
+6ddd6fa8d32a7d3c0dd96e985de3ff34b441890ef96569e578bec4a3f5fb5e0c  README.md
 baf90d74289a21c3baf92f99fb47dfc8a38a0ccf01e805556dc1c10bf3248549  development/nagi-angle-xyz-v31/README.md
 208213bbdc14a8e77aed1a337c2025da98e5845504b085e64cbf88d25215f15f  development/nagi-angle-xyz-v31/cubism-core-check.csv
 cdc48bab9ff4407c9dc1a02d124799ff5b4d75da6b2debfaf323cd7fed3624f1  development/nagi-angle-xyz-v31/nagi-angle-xyz-v31.cmo3
@@ -1157,3 +1157,18 @@ b6e5dd798662a2536717f6b7747bd34486f87bb5a72677b88dc6bf387b4f3ff6  development/na
 6a1a18d20439bcdc5b701c47bf6d3984c2c6eaf56b0c54a65f370919ec6dd693  development/nagi-fullbody-gestures-v13/nagi-fullbody-gestures-v13.cmo3
 a7c7346c5796ae33cbfda96e69307e0e234ecb273089a8f094c9417c2a7db7ff  development/nagi-fullbody-gestures-v13/nagi-v13-three-gestures.mp4
 612afcbe16606a663be1d0c56793e92edcb2ec308a62993f4e761563a49e866c  development/nagi-fullbody-gestures-v13/README.md
+f8e36f39fbed76fbe5bb21d8f035f9d5c2cfd7ffae59dc86d250f73f1a5782a6  development/nagi-fullbody-tracking-v14/README.md
+f9d823f9f82f0a7e4bf32ffb4015b4df83c3ce24ab301116d6da9792d0ebdbcc  development/nagi-fullbody-tracking-v14/nagi-fullbody-tracking-v14.can3
+150db51d45ba50af9f036c51c53b0cd4372c885112abbcb9337cfa9cda12a857  development/nagi-fullbody-tracking-v14/nagi-fullbody-tracking-v14.cmo3
+d73965dac77d8262112867b16381b2ce112b327a2441ee8370a6dde2afe448e0  development/nagi-fullbody-tracking-v14/nagi-v14-fullbody-vtube-studio-sdk50.zip
+6fb42ea4184ecafeabbe808f5ff449901c62bab35b08b2e460c128bc0cbf3c1c  development/nagi-fullbody-tracking-v14/nagi-v14-ritsu-integrated.mp4
+687451dc95fa8b7ae38cdcbeb4ea40834aa40032500bf01e1dbd68afa42ac686  development/nagi-fullbody-tracking-v14/runtime/nagi-v14-fullbody/gesture-present.motion3.json
+99325d2de1789dbf95b56c48ab9aea1e472eb2e76e19346b09f0ff408ac7026b  development/nagi-fullbody-tracking-v14/runtime/nagi-v14-fullbody/gesture-thanks.motion3.json
+62e9dfa259921f72b6cc4e6a75402d33916b9f51b18c000662a00a1d1da0455e  development/nagi-fullbody-tracking-v14/runtime/nagi-v14-fullbody/gesture-wave.motion3.json
+051d5b05c6ee592e11848027b658f585873da584016b6697165ddb9305c04ac1  development/nagi-fullbody-tracking-v14/runtime/nagi-v14-fullbody/nagi-v14-fullbody.2048/texture_00.png
+ccee6829e0edf0db7c3ca0b386d9347c56101b483332bee4882fcebe76dd4010  development/nagi-fullbody-tracking-v14/runtime/nagi-v14-fullbody/nagi-v14-fullbody.2048/texture_01.png
+93239da03cf0817f0634a9b07aadf953fff423185b633f2f9366c198daa743f0  development/nagi-fullbody-tracking-v14/runtime/nagi-v14-fullbody/nagi-v14-fullbody.moc3
+a37600dc00a38617344bdadb1ca02bde09cca2337672084cf5fe2cd9b6ff87fc  development/nagi-fullbody-tracking-v14/runtime/nagi-v14-fullbody/nagi-v14-fullbody.model3.json
+3329a06d48c4fba7141a8369953b25a21b50585089269896c3407304b8e04f89  development/nagi-fullbody-tracking-v14/runtime/nagi-v14-fullbody/nagi-v14-fullbody.vtube.json
+52a74c0a4c6d18cb483f56397f04865ad7c21844e3faf68a18afb6b44afd245d  development/nagi-fullbody-tracking-v14/runtime/nagi-v14-fullbody/narration-gestures.motion3.json
+e7676e094ed56a47ddb6a7b9d15d4d4cdd35e6ce31203351a14aa217d60fbde0  development/nagi-fullbody-tracking-v14/v14-vts-api-results.json

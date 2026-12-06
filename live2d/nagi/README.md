@@ -153,6 +153,10 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [VTube Studio APIでの追従確認](development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)では、単独再生と再生中の切り替えで顔・視線・口の入力への反応を検証しました。
 
+## 全身トラッキング v14
+
+全身3動作に顔角度XYZ、左右のまばたきと眉、視線、口パク、胸元の呼吸を追加しました。[編集ファイルと確認結果](development/nagi-fullbody-tracking-v14/) · [波音リツの音声付き通し再生](development/nagi-fullbody-tracking-v14/nagi-v14-ritsu-integrated.mp4) · [VTube Studio用 SDK 5.0 ZIP](development/nagi-fullbody-tracking-v14/nagi-v14-fullbody-vtube-studio-sdk50.zip)
+
 ## 全身3動作の通し確認 v13
 
 後ろ髪のパラメータをアートメッシュと親デフォーマに分け、Cubism Editor FREE版での読み込み通知を解消しました。[編集ファイル・3動作の通し動画](development/nagi-fullbody-gestures-v13/)を収録しています。
