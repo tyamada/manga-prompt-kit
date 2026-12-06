@@ -1,0 +1,2965 @@
+{
+  "sdkRuntimeRefs": 13,
+  "poses": 123,
+  "axisCenterPixels": 369,
+  "backgroundAxisCenterSamples": 0,
+  "centerlineWristCrossingsWithBackground": 0,
+  "anatomy": "Right is character right",
+  "coordinateScale": "Original art px; origin top left",
+  "conditions": [
+    {
+      "gesture": "wave",
+      "seconds": 0.0,
+      "shoulderElbowWristXY": [
+        [
+          403.028,
+          353.69700000000006
+        ],
+        [
+          359.641,
+          528.254
+        ],
+        [
+          295.06500000000005,
+          748.216
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.0615,
+      "shoulderElbowWristXY": [
+        [
+          408.5789563024101,
+          352.15630608529773
+        ],
+        [
+          358.4633520699176,
+          524.8794435430348
+        ],
+        [
+          275.1393162877996,
+          738.4160977287041
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.123,
+      "shoulderElbowWristXY": [
+        [
+          413.7122045388737,
+          350.9066747631438
+        ],
+        [
+          352.3560652526744,
+          519.8965691722012
+        ],
+        [
+          218.36552021591734,
+          705.7741218737764
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.1845,
+      "shoulderElbowWristXY": [
+        [
+          417.9918687464271,
+          350.028789039904
+        ],
+        [
+          342.0667466029978,
+          512.882244191827
+        ],
+        [
+          147.0169234478567,
+          632.8845395057084
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.246,
+      "shoulderElbowWristXY": [
+        [
+          421.05387990183164,
+          349.56545022819313
+        ],
+        [
+          331.36768741444257,
+          505.11153298455395
+        ],
+        [
+          106.61975407146792,
+          548.191781189568
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.3075,
+      "shoulderElbowWristXY": [
+        [
+          422.63924085612155,
+          349.52917955134336
+        ],
+        [
+          319.6072137423871,
+          496.38430798828665
+        ],
+        [
+          91.80831989788311,
+          476.7893168780962
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.369,
+      "shoulderElbowWristXY": [
+        [
+          422.617264050593,
+          349.91135529867057
+        ],
+        [
+          307.67423998088327,
+          487.4208602917512
+        ],
+        [
+          93.62932263107263,
+          407.6615023150583
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.4305,
+      "shoulderElbowWristXY": [
+        [
+          420.99655394902015,
+          350.6886368243124
+        ],
+        [
+          296.47433764209904,
+          479.3444523434149
+        ],
+        [
+          107.79264742045041,
+          350.99253539822104
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.492,
+      "shoulderElbowWristXY": [
+        [
+          417.9229409022738,
+          351.8241563759772
+        ],
+        [
+          289.3120257785539,
+          476.1505292837685
+        ],
+        [
+          116.14042927979096,
+          327.86477961317667
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.5535,
+      "shoulderElbowWristXY": [
+        [
+          413.66488100348073,
+          353.2635590211924
+        ],
+        [
+          281.48772058935583,
+          473.5661747052375
+        ],
+        [
+          125.37190052372057,
+          307.6845235012757
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.615,
+      "shoulderElbowWristXY": [
+        [
+          408.5880154091517,
+          354.9284768987997
+        ],
+        [
+          273.21054462508937,
+          471.4248783955668
+        ],
+        [
+          135.5002710430091,
+          290.1748488678034
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.6765,
+      "shoulderElbowWristXY": [
+        [
+          403.121656187454,
+          356.71153061725033
+        ],
+        [
+          264.7490418151111,
+          469.48730348591585
+        ],
+        [
+          146.71229050944976,
+          274.9899387859594
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.738,
+      "shoulderElbowWristXY": [
+        [
+          397.72082288958865,
+          358.476917746772
+        ],
+        [
+          256.4063895548846,
+          467.45571773239175
+        ],
+        [
+          159.31695564557515,
+          261.7755268936854
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.7995,
+      "shoulderElbowWristXY": [
+        [
+          392.82784167273917,
+          360.06908201667835
+        ],
+        [
+          249.75671847265778,
+          466.71169182247826
+        ],
+        [
+          168.2631343806055,
+          254.38471559882186
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.861,
+      "shoulderElbowWristXY": [
+        [
+          388.83720845057553,
+          361.32939686317786
+        ],
+        [
+          246.46938655609483,
+          468.96089666673913
+        ],
+        [
+          167.02867886732446,
+          255.81487818198957
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.9225,
+      "shoulderElbowWristXY": [
+        [
+          386.0664203227035,
+          362.1181099521714
+        ],
+        [
+          244.00583879728248,
+          470.2740511605076
+        ],
+        [
+          167.34007909215853,
+          256.01652066171437
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 0.984,
+      "shoulderElbowWristXY": [
+        [
+          384.73413390165496,
+          362.33685501409076
+        ],
+        [
+          242.51566295823602,
+          470.4650345689985
+        ],
+        [
+          169.4958727561364,
+          254.79121794229053
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.0455,
+      "shoulderElbowWristXY": [
+        [
+          384.9458497329949,
+          361.94643203918935
+        ],
+        [
+          242.1186411504956,
+          469.500353456221
+        ],
+        [
+          173.0895787735302,
+          252.33050689240338
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.107,
+      "shoulderElbowWristXY": [
+        [
+          386.6867935543275,
+          360.97543931328204
+        ],
+        [
+          243.18252728678647,
+          467.89342428280764
+        ],
+        [
+          172.87114198249702,
+          250.92010638672758
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.1685,
+      "shoulderElbowWristXY": [
+        [
+          389.8218588231447,
+          359.51744388286846
+        ],
+        [
+          245.22737916040074,
+          465.24920761426034
+        ],
+        [
+          174.46014009151327,
+          248.19262253737628
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.23,
+      "shoulderElbowWristXY": [
+        [
+          394.1030570158653,
+          357.7171320551883
+        ],
+        [
+          248.10448177305426,
+          461.80207549810314
+        ],
+        [
+          177.5514635011835,
+          244.442136039403
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.2915,
+      "shoulderElbowWristXY": [
+        [
+          399.18530946715873,
+          355.7485625498336
+        ],
+        [
+          251.59478554476078,
+          457.85473734855134
+        ],
+        [
+          185.31380540217629,
+          238.9338599874306
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.353,
+      "shoulderElbowWristXY": [
+        [
+          404.65110296764203,
+          353.7905177015783
+        ],
+        [
+          255.4191342354997,
+          453.74612399044884
+        ],
+        [
+          194.3590609975176,
+          233.11805861095598
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.4145,
+      "shoulderElbowWristXY": [
+        [
+          410.0433908116794,
+          352.0044446087912
+        ],
+        [
+          259.2567238445831,
+          449.81783442096025
+        ],
+        [
+          203.3967269334583,
+          227.659739637215
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.476,
+      "shoulderElbowWristXY": [
+        [
+          414.9044823460016,
+          350.5193918825136
+        ],
+        [
+          262.7718106542658,
+          446.38393091879453
+        ],
+        [
+          211.8134035465099,
+          222.94045229838457
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.5375,
+      "shoulderElbowWristXY": [
+        [
+          418.8171441933224,
+          349.4259726672505
+        ],
+        [
+          266.6001998340742,
+          445.2398976567628
+        ],
+        [
+          211.3918458410609,
+          222.75014773408742
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.599,
+      "shoulderElbowWristXY": [
+        [
+          421.4433072078434,
+          348.7784862735864
+        ],
+        [
+          269.58295182688505,
+          445.1599154938744
+        ],
+        [
+          208.78672109984808,
+          224.1293500968651
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.6605,
+      "shoulderElbowWristXY": [
+        [
+          422.5558814748071,
+          348.6019029921598
+        ],
+        [
+          271.4885841015469,
+          446.1463310663664
+        ],
+        [
+          204.26034248267825,
+          227.04094201062458
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.722,
+      "shoulderElbowWristXY": [
+        [
+          422.06008695499077,
+          348.8993073291762
+        ],
+        [
+          276.0837088435829,
+          453.7705986258838
+        ],
+        [
+          171.04586706082483,
+          250.1864546356574
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.7835,
+      "shoulderElbowWristXY": [
+        [
+          420.00205161737404,
+          349.6559715109874
+        ],
+        [
+          281.95065209555287,
+          464.5780000174431
+        ],
+        [
+          129.8850592181044,
+          293.44191291408856
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.845,
+      "shoulderElbowWristXY": [
+        [
+          416.56388762092774,
+          350.8382396978326
+        ],
+        [
+          287.61515725483787,
+          475.6802262660623
+        ],
+        [
+          97.59280621408556,
+          348.32796083031474
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.9065,
+      "shoulderElbowWristXY": [
+        [
+          412.04588134128625,
+          352.38807097191886
+        ],
+        [
+          292.60711684007185,
+          486.1368163125011
+        ],
+        [
+          77.53631923961132,
+          408.83296628212
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 1.968,
+      "shoulderElbowWristXY": [
+        [
+          406.83780203808436,
+          354.2164132426424
+        ],
+        [
+          297.55918206539155,
+          496.1676530273927
+        ],
+        [
+          70.41255361733687,
+          473.0500777074251
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 2.0295,
+      "shoulderElbowWristXY": [
+        [
+          401.3825815336054,
+          356.1996913877423
+        ],
+        [
+          302.9366851107705,
+          505.6598536165052
+        ],
+        [
+          77.16451286091547,
+          538.1585824427067
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 2.091,
+      "shoulderElbowWristXY": [
+        [
+          396.13652262796313,
+          358.1831671700943
+        ],
+        [
+          309.05330457620676,
+          514.3512745543387
+        ],
+        [
+          97.60540594370582,
+          599.3504580270915
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 2.1525,
+      "shoulderElbowWristXY": [
+        [
+          391.53044435008576,
+          359.9929387921956
+        ],
+        [
+          316.4563075711085,
+          522.1206983658941
+        ],
+        [
+          128.32053990809948,
+          650.4097964507716
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 2.214,
+      "shoulderElbowWristXY": [
+        [
+          387.9355754870582,
+          361.4555915909919
+        ],
+        [
+          324.8001160404443,
+          528.4752887664931
+        ],
+        [
+          168.21305652763715,
+          693.6082243303116
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 2.2755,
+      "shoulderElbowWristXY": [
+        [
+          385.63669373732796,
+          362.42193415706134
+        ],
+        [
+          333.69513520104795,
+          533.175573708131
+        ],
+        [
+          213.33486385541045,
+          726.1990084272297
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 2.337,
+      "shoulderElbowWristXY": [
+        [
+          384.81344655962283,
+          362.7896932940271
+        ],
+        [
+          339.1020521101908,
+          535.2797100708427
+        ],
+        [
+          240.61337402419093,
+          740.2784654439517
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 2.3985,
+      "shoulderElbowWristXY": [
+        [
+          385.5295834162204,
+          362.5199490520808
+        ],
+        [
+          345.3408388820292,
+          536.3879669265649
+        ],
+        [
+          268.9492857401285,
+          750.6157125174243
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "wave",
+      "seconds": 2.46,
+      "shoulderElbowWristXY": [
+        [
+          387.7293917332603,
+          361.64344443232727
+        ],
+        [
+          352.3651272291708,
+          536.6079667817428
+        ],
+        [
+          297.98347683041084,
+          757.5175847647345
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.0,
+      "shoulderElbowWristXY": [
+        [
+          403.028,
+          353.69700000000006
+        ],
+        [
+          359.641,
+          528.254
+        ],
+        [
+          295.06500000000005,
+          748.216
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.0615,
+      "shoulderElbowWristXY": [
+        [
+          408.5789563024101,
+          352.15630608529773
+        ],
+        [
+          358.4633520699176,
+          524.8794435430348
+        ],
+        [
+          275.1393162877996,
+          738.4160977287041
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.123,
+      "shoulderElbowWristXY": [
+        [
+          413.7122045388737,
+          350.9066747631438
+        ],
+        [
+          353.05180531448894,
+          520.1475569589954
+        ],
+        [
+          220.59517548049035,
+          707.1212769588744
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.1845,
+      "shoulderElbowWristXY": [
+        [
+          417.9918687464271,
+          350.028789039904
+        ],
+        [
+          343.99054310452004,
+          513.7653940818263
+        ],
+        [
+          151.82208574335965,
+          638.3297083491304
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.246,
+      "shoulderElbowWristXY": [
+        [
+          421.05387990183164,
+          349.56545022819313
+        ],
+        [
+          334.09600051195457,
+          506.6530824458481
+        ],
+        [
+          111.2915375329369,
+          558.8614400524166
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.3075,
+      "shoulderElbowWristXY": [
+        [
+          422.63924085612155,
+          349.52917955134336
+        ],
+        [
+          322.18588140804434,
+          498.1600980541631
+        ],
+        [
+          93.60325662324078,
+          493.0333681141593
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.369,
+      "shoulderElbowWristXY": [
+        [
+          422.617264050593,
+          349.91135529867057
+        ],
+        [
+          310.09161813031704,
+          489.4059493012935
+        ],
+        [
+          89.98809381244155,
+          428.32223288691733
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.4305,
+      "shoulderElbowWristXY": [
+        [
+          420.99655394902015,
+          350.6886368243124
+        ],
+        [
+          299.0052662806912,
+          481.74674208261376
+        ],
+        [
+          97.72142125958618,
+          374.2301919988065
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.492,
+      "shoulderElbowWristXY": [
+        [
+          417.9229409022738,
+          351.8241563759772
+        ],
+        [
+          293.2806732479396,
+          480.12894819355967
+        ],
+        [
+          103.76962973662285,
+          353.3905176503674
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.5535,
+      "shoulderElbowWristXY": [
+        [
+          413.66488100348073,
+          353.2635590211924
+        ],
+        [
+          286.8244173005515,
+          479.18026896546564
+        ],
+        [
+          110.43420960727627,
+          335.04364589262605
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.615,
+      "shoulderElbowWristXY": [
+        [
+          408.5880154091517,
+          354.9284768987997
+        ],
+        [
+          279.85259061087874,
+          478.7253329153958
+        ],
+        [
+          117.7917060416184,
+          318.87552107160485
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.6765,
+      "shoulderElbowWristXY": [
+        [
+          403.121656187454,
+          356.71153061725033
+        ],
+        [
+          272.6336002700333,
+          478.523773915098
+        ],
+        [
+          126.07907192099799,
+          304.501735786549
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.738,
+      "shoulderElbowWristXY": [
+        [
+          397.72082288958865,
+          358.476917746772
+        ],
+        [
+          265.4620715223642,
+          478.2841404079997
+        ],
+        [
+          135.64846346603792,
+          291.5245991693381
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.7995,
+      "shoulderElbowWristXY": [
+        [
+          392.82784167273917,
+          360.06908201667835
+        ],
+        [
+          259.59566315696037,
+          478.7753545041279
+        ],
+        [
+          142.9807360430188,
+          283.51934856664167
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.861,
+      "shoulderElbowWristXY": [
+        [
+          388.83720845057553,
+          361.32939686317786
+        ],
+        [
+          256.39184240884765,
+          480.9594995757281
+        ],
+        [
+          143.2850522044127,
+          283.6047295709376
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.9225,
+      "shoulderElbowWristXY": [
+        [
+          386.0664203227035,
+          362.1181099521714
+        ],
+        [
+          253.97283358783352,
+          482.2438806490508
+        ],
+        [
+          145.06886153951507,
+          282.43433893819014
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 0.984,
+      "shoulderElbowWristXY": [
+        [
+          384.73413390165496,
+          362.33685501409076
+        ],
+        [
+          252.48083897816622,
+          482.4487306685121
+        ],
+        [
+          148.62926023822905,
+          279.8112846406071
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.0455,
+      "shoulderElbowWristXY": [
+        [
+          384.9458497329949,
+          361.94643203918935
+        ],
+        [
+          252.0360837063899,
+          481.5392897623949
+        ],
+        [
+          153.65186907057296,
+          275.9953771313258
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.107,
+      "shoulderElbowWristXY": [
+        [
+          386.6867935543275,
+          360.97543931328204
+        ],
+        [
+          253.04712073815898,
+          479.9937899845816
+        ],
+        [
+          155.62802379481468,
+          273.7642306750953
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.1685,
+      "shoulderElbowWristXY": [
+        [
+          389.8218588231447,
+          359.51744388286846
+        ],
+        [
+          254.99273520981387,
+          477.44910560418776
+        ],
+        [
+          159.3303662579936,
+          270.15637920695616
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.23,
+      "shoulderElbowWristXY": [
+        [
+          394.1030570158653,
+          357.7171320551883
+        ],
+        [
+          257.7316509846434,
+          474.1306151295863
+        ],
+        [
+          164.4805557315205,
+          265.49863075793326
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.2915,
+      "shoulderElbowWristXY": [
+        [
+          399.18530946715873,
+          355.7485625498336
+        ],
+        [
+          261.05555155078747,
+          470.3295542617179
+        ],
+        [
+          170.67778802065004,
+          260.20725955571794
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.353,
+      "shoulderElbowWristXY": [
+        [
+          404.65110296764203,
+          353.7905177015783
+        ],
+        [
+          264.69871203878773,
+          466.37218580764227
+        ],
+        [
+          177.42139211743654,
+          254.7410321362803
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.4145,
+      "shoulderElbowWristXY": [
+        [
+          410.0433908116794,
+          352.0044446087912
+        ],
+        [
+          268.35551127587814,
+          462.5875488980163
+        ],
+        [
+          184.14634199560834,
+          249.5538094528727
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.476,
+      "shoulderElbowWristXY": [
+        [
+          414.9044823460016,
+          350.5193918825136
+        ],
+        [
+          271.70586650303113,
+          459.27837340294474
+        ],
+        [
+          190.2706781678889,
+          245.05405757075613
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.5375,
+      "shoulderElbowWristXY": [
+        [
+          418.8171441933224,
+          349.4259726672505
+        ],
+        [
+          274.98645420845736,
+          457.42152345727146
+        ],
+        [
+          190.4188637912256,
+          244.3535206452682
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.599,
+      "shoulderElbowWristXY": [
+        [
+          421.4433072078434,
+          348.7784862735864
+        ],
+        [
+          277.43421483101156,
+          456.53900199143874
+        ],
+        [
+          188.6581382603332,
+          245.1873974575393
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.6605,
+      "shoulderElbowWristXY": [
+        [
+          422.5558814748071,
+          348.6019029921598
+        ],
+        [
+          278.84465899516397,
+          456.69134890336613
+        ],
+        [
+          185.05930254563037,
+          247.5714911660702
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.722,
+      "shoulderElbowWristXY": [
+        [
+          422.06008695499077,
+          348.8993073291762
+        ],
+        [
+          282.3625782879998,
+          461.9996909580552
+        ],
+        [
+          157.1773584972089,
+          270.1452861700902
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.7835,
+      "shoulderElbowWristXY": [
+        [
+          420.00205161737404,
+          349.6559715109874
+        ],
+        [
+          286.62138548821736,
+          469.9674815543517
+        ],
+        [
+          122.63944705020492,
+          310.21320551665434
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.845,
+      "shoulderElbowWristXY": [
+        [
+          416.56388762092774,
+          350.8382396978326
+        ],
+        [
+          290.36925714521726,
+          478.4635189822576
+        ],
+        [
+          95.14593879118831,
+          359.2370564099183
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.9065,
+      "shoulderElbowWristXY": [
+        [
+          412.04588134128625,
+          352.38807097191886
+        ],
+        [
+          295.46135346399876,
+          488.63194498240944
+        ],
+        [
+          77.31501297008384,
+          420.48865962625104
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 1.968,
+      "shoulderElbowWristXY": [
+        [
+          406.83780203808436,
+          354.2164132426424
+        ],
+        [
+          301.289511676535,
+          498.96284553483383
+        ],
+        [
+          73.24786433687291,
+          487.69252244247616
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 2.0295,
+      "shoulderElbowWristXY": [
+        [
+          401.3825815336054,
+          356.1996913877423
+        ],
+        [
+          307.60130384202967,
+          508.6300248862925
+        ],
+        [
+          84.26730090920455,
+          555.0106703296021
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 2.091,
+      "shoulderElbowWristXY": [
+        [
+          396.13652262796313,
+          358.1831671700943
+        ],
+        [
+          314.3958078857283,
+          517.2127876301056
+        ],
+        [
+          109.19148261948726,
+          616.3402808858207
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 2.1525,
+      "shoulderElbowWristXY": [
+        [
+          391.53044435008576,
+          359.9929387921956
+        ],
+        [
+          321.0652332164189,
+          524.1763437312555
+        ],
+        [
+          140.47325774910786,
+          662.8835827579014
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 2.214,
+      "shoulderElbowWristXY": [
+        [
+          387.9355754870582,
+          361.4555915909919
+        ],
+        [
+          328.5901283893918,
+          529.8592239535667
+        ],
+        [
+          179.62357842788077,
+          701.8980585443542
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 2.2755,
+      "shoulderElbowWristXY": [
+        [
+          385.63669373732796,
+          362.42193415706134
+        ],
+        [
+          336.5964001399708,
+          534.03131772043
+        ],
+        [
+          222.84676087647756,
+          731.0228425040584
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 2.337,
+      "shoulderElbowWristXY": [
+        [
+          384.81344655962283,
+          362.7896932940271
+        ],
+        [
+          341.05384314066725,
+          535.7851688961174
+        ],
+        [
+          247.222359185549,
+          742.9569865606634
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 2.3985,
+      "shoulderElbowWristXY": [
+        [
+          385.5295834162204,
+          362.5199490520808
+        ],
+        [
+          346.3237171644854,
+          536.6122317020809
+        ],
+        [
+          272.3574858376911,
+          751.6894108626905
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "point",
+      "seconds": 2.46,
+      "shoulderElbowWristXY": [
+        [
+          387.7293917332603,
+          361.64344443232727
+        ],
+        [
+          352.3651272291708,
+          536.6079667817428
+        ],
+        [
+          297.98347683041084,
+          757.5175847647345
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.0,
+      "shoulderElbowWristXY": [
+        [
+          403.028,
+          353.69700000000006
+        ],
+        [
+          359.641,
+          528.254
+        ],
+        [
+          295.06500000000005,
+          748.216
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.0615,
+      "shoulderElbowWristXY": [
+        [
+          408.5789563024101,
+          352.15630608529773
+        ],
+        [
+          356.4069969830747,
+          524.2694742672056
+        ],
+        [
+          270.5422203977249,
+          736.7972083674351
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.123,
+      "shoulderElbowWristXY": [
+        [
+          413.7122045388737,
+          350.9066747631438
+        ],
+        [
+          349.41612976885244,
+          518.8000189125165
+        ],
+        [
+          210.69672002074367,
+          701.1756097044599
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.1845,
+      "shoulderElbowWristXY": [
+        [
+          417.9918687464271,
+          350.028789039904
+        ],
+        [
+          339.2361256778246,
+          511.5323647313613
+        ],
+        [
+          139.42979801223532,
+          623.4359652911422
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.246,
+      "shoulderElbowWristXY": [
+        [
+          421.05387990183164,
+          349.56545022819313
+        ],
+        [
+          327.9887578585638,
+          503.11374895795865
+        ],
+        [
+          101.20328195852449,
+          533.7060559670163
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.3075,
+      "shoulderElbowWristXY": [
+        [
+          422.63924085612155,
+          349.52917955134336
+        ],
+        [
+          313.9866941585707,
+          492.27598846675477
+        ],
+        [
+          87.9968169973231,
+          457.56467713986564
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.369,
+      "shoulderElbowWristXY": [
+        [
+          422.617264050593,
+          349.91135529867057
+        ],
+        [
+          300.18949871080736,
+          480.8014046516994
+        ],
+        [
+          93.00037322352978,
+          384.62735353624174
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.4305,
+      "shoulderElbowWristXY": [
+        [
+          420.99655394902015,
+          350.6886368243124
+        ],
+        [
+          287.924983502059,
+          470.48036591965706
+        ],
+        [
+          110.85441454831874,
+          326.53242943287455
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.492,
+      "shoulderElbowWristXY": [
+        [
+          417.9229409022738,
+          351.8241563759772
+        ],
+        [
+          281.7592924951062,
+          467.8296534087346
+        ],
+        [
+          119.91293322841108,
+          307.25935297488843
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.5535,
+      "shoulderElbowWristXY": [
+        [
+          413.66488100348073,
+          353.2635590211924
+        ],
+        [
+          274.8636365612169,
+          465.85901015863084
+        ],
+        [
+          129.21677804101483,
+          290.71374449576774
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.615,
+      "shoulderElbowWristXY": [
+        [
+          408.5880154091517,
+          354.9284768987997
+        ],
+        [
+          267.4581736238655,
+          464.38549547342427
+        ],
+        [
+          138.875585966149,
+          276.54990032407
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.6765,
+      "shoulderElbowWristXY": [
+        [
+          403.121656187454,
+          356.71153061725033
+        ],
+        [
+          259.82207256468814,
+          463.1567498048863
+        ],
+        [
+          149.16513394861107,
+          264.3680643367739
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.738,
+      "shoulderElbowWristXY": [
+        [
+          397.72082288958865,
+          358.476917746772
+        ],
+        [
+          252.2669187735749,
+          461.866035609455
+        ],
+        [
+          160.47375276479767,
+          253.7681890219377
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.7995,
+      "shoulderElbowWristXY": [
+        [
+          392.82784167273917,
+          360.06908201667835
+        ],
+        [
+          246.79010680420606,
+          462.6116220397976
+        ],
+        [
+          163.72381204416394,
+          250.8949723513818
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.861,
+      "shoulderElbowWristXY": [
+        [
+          388.83720845057553,
+          361.32939686317786
+        ],
+        [
+          245.64275129551527,
+          467.85865998374106
+        ],
+        [
+          148.21710286282695,
+          262.3098962767704
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.9225,
+      "shoulderElbowWristXY": [
+        [
+          386.0664203227035,
+          362.1181099521714
+        ],
+        [
+          245.41526772926204,
+          472.1006981929394
+        ],
+        [
+          134.73842761410106,
+          273.2676899957887
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 0.984,
+      "shoulderElbowWristXY": [
+        [
+          384.73413390165496,
+          362.33685501409076
+        ],
+        [
+          246.22429854866732,
+          475.17666271434666
+        ],
+        [
+          123.50613447709952,
+          283.3764094653135
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.0455,
+      "shoulderElbowWristXY": [
+        [
+          384.9458497329949,
+          361.94643203918935
+        ],
+        [
+          247.7780427666325,
+          476.63056457585947
+        ],
+        [
+          116.6233609675312,
+          290.28088480320326
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.107,
+      "shoulderElbowWristXY": [
+        [
+          386.6867935543275,
+          360.97543931328204
+        ],
+        [
+          246.9915688834564,
+          472.82432912039565
+        ],
+        [
+          133.20885238349422,
+          275.15135421454045
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.1685,
+      "shoulderElbowWristXY": [
+        [
+          389.8218588231447,
+          359.51744388286846
+        ],
+        [
+          247.2317514734255,
+          467.93714087878385
+        ],
+        [
+          152.58354415728473,
+          260.1793970940755
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.23,
+      "shoulderElbowWristXY": [
+        [
+          394.1030570158653,
+          357.7171320551883
+        ],
+        [
+          248.37747553544887,
+          462.18394174439084
+        ],
+        [
+          174.41901967439782,
+          245.959016087311
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.2915,
+      "shoulderElbowWristXY": [
+        [
+          399.18530946715873,
+          355.7485625498336
+        ],
+        [
+          253.92629338037995,
+          461.1452035267413
+        ],
+        [
+          172.24810649152732,
+          247.49082688124832
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.353,
+      "shoulderElbowWristXY": [
+        [
+          404.65110296764203,
+          353.7905177015783
+        ],
+        [
+          260.5268614215084,
+          460.97963430862245
+        ],
+        [
+          165.90172861592322,
+          252.53021593943907
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.4145,
+      "shoulderElbowWristXY": [
+        [
+          410.0433908116794,
+          352.0044446087912
+        ],
+        [
+          267.1339069075495,
+          461.00424998406965
+        ],
+        [
+          159.8426924159358,
+          258.61068875800447
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.476,
+      "shoulderElbowWristXY": [
+        [
+          414.9044823460016,
+          350.5193918825136
+        ],
+        [
+          273.43184439414915,
+          461.51422217495644
+        ],
+        [
+          153.58145399437575,
+          266.16931869915226
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.5375,
+      "shoulderElbowWristXY": [
+        [
+          418.8171441933224,
+          349.4259726672505
+        ],
+        [
+          279.13924248217484,
+          462.74141797605813
+        ],
+        [
+          142.22692851027585,
+          278.8809560650409
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.599,
+      "shoulderElbowWristXY": [
+        [
+          421.4433072078434,
+          348.7784862735864
+        ],
+        [
+          284.0380588276123,
+          464.84202556368103
+        ],
+        [
+          130.3073061799663,
+          294.79042104103905
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.6605,
+      "shoulderElbowWristXY": [
+        [
+          422.5558814748071,
+          348.6019029921598
+        ],
+        [
+          287.99704562988586,
+          467.8921518813486
+        ],
+        [
+          118.24061552228676,
+          313.91305452863384
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.722,
+      "shoulderElbowWristXY": [
+        [
+          422.06008695499077,
+          348.8993073291762
+        ],
+        [
+          292.7515174245288,
+          473.744749980277
+        ],
+        [
+          102.25779606322232,
+          346.4985554889136
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.7835,
+      "shoulderElbowWristXY": [
+        [
+          420.00205161737404,
+          349.6559715109874
+        ],
+        [
+          297.6147782104847,
+          481.13455096026274
+        ],
+        [
+          88.23158564369294,
+          388.55926529095075
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.845,
+      "shoulderElbowWristXY": [
+        [
+          416.56388762092774,
+          350.8382396978326
+        ],
+        [
+          301.9727418227893,
+          488.9764530133318
+        ],
+        [
+          79.77380607061912,
+          434.6190583252592
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.9065,
+      "shoulderElbowWristXY": [
+        [
+          412.04588134128625,
+          352.38807097191886
+        ],
+        [
+          306.17132547296643,
+          497.111682609559
+        ],
+        [
+          77.8403761433807,
+          487.2978766063798
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 1.968,
+      "shoulderElbowWristXY": [
+        [
+          406.83780203808436,
+          354.2164132426424
+        ],
+        [
+          310.3947875013474,
+          505.1823571062524
+        ],
+        [
+          85.05118531957072,
+          541.9284325393394
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 2.0295,
+      "shoulderElbowWristXY": [
+        [
+          401.3825815336054,
+          356.1996913877423
+        ],
+        [
+          314.854791919567,
+          512.8613530681048
+        ],
+        [
+          101.94515023576724,
+          594.7070958762264
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 2.091,
+      "shoulderElbowWristXY": [
+        [
+          396.13652262796313,
+          358.1831671700943
+        ],
+        [
+          319.6688580944485,
+          519.8144169673303
+        ],
+        [
+          127.33010287392295,
+          642.0473023433772
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 2.1525,
+      "shoulderElbowWristXY": [
+        [
+          391.53044435008576,
+          359.9929387921956
+        ],
+        [
+          324.6255973676393,
+          525.659102771902
+        ],
+        [
+          156.0344660206407,
+          678.7283361034897
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 2.214,
+      "shoulderElbowWristXY": [
+        [
+          387.9355754870582,
+          361.4555915909919
+        ],
+        [
+          330.3258183912945,
+          530.4608618386923
+        ],
+        [
+          189.8424749301846,
+          709.4938862358117
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 2.2755,
+      "shoulderElbowWristXY": [
+        [
+          385.63669373732796,
+          362.42193415706134
+        ],
+        [
+          336.5964001399708,
+          534.03131772043
+        ],
+        [
+          226.20156249765859,
+          732.9222956231023
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 2.337,
+      "shoulderElbowWristXY": [
+        [
+          384.81344655962283,
+          362.7896932940271
+        ],
+        [
+          341.05384314066725,
+          535.7851688961174
+        ],
+        [
+          249.56907299691937,
+          744.0039150440018
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 2.3985,
+      "shoulderElbowWristXY": [
+        [
+          385.5295834162204,
+          362.5199490520808
+        ],
+        [
+          346.3237171644854,
+          536.6122317020809
+        ],
+        [
+          273.57370707827056,
+          752.1038380463407
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    },
+    {
+      "gesture": "fist",
+      "seconds": 2.46,
+      "shoulderElbowWristXY": [
+        [
+          387.7293917332603,
+          361.64344443232727
+        ],
+        [
+          352.3651272291708,
+          536.6079667817428
+        ],
+        [
+          297.98347683041084,
+          757.5175847647345
+        ]
+      ],
+      "axisCenterAlpha": [
+        255,
+        255,
+        255
+      ],
+      "wristLongitudinalMinAlpha": 255
+    }
+  ],
+  "closedEyeOpenArtOpacity": 0,
+  "fullyOpenMouthClosedArtOpacity": 0
+}

@@ -1,0 +1,207 @@
+{
+  "recording": "Mac Steam VTube Studio window and application audio",
+  "vTubeStudioVersion": "1.35.10",
+  "audioVideoOffsetEdited": false,
+  "rawWindowRecording": true,
+  "sourceAudio": "VOICEVOX:春日部つむぎ（採用音声I）",
+  "adoptedAudioWaveformMatch": [
+    {
+      "referenceWindowSec": [
+        0.4,
+        1.8
+      ],
+      "audioStartSec": 1.157229,
+      "correlation": 0.9101181781062883
+    },
+    {
+      "referenceWindowSec": [
+        3.1,
+        5.2
+      ],
+      "audioStartSec": 1.157229,
+      "correlation": 0.9778757766150477
+    },
+    {
+      "referenceWindowSec": [
+        6.9,
+        8.86
+      ],
+      "audioStartSec": 1.157229,
+      "correlation": 0.9992724278066
+    }
+  ],
+  "frames": 1281,
+  "angleHolds": [
+    {
+      "side": "R",
+      "apiTargetShoulderDeg": 40,
+      "apiTargetElbowDeg": 95,
+      "apiExactSamples": 22,
+      "apiHoldSecRelativeToRecordStart": [
+        12.420276165008545,
+        13.12027621269226
+      ],
+      "visuallyStationaryWindowSec": [
+        12.541667,
+        13.301667
+      ],
+      "compareFrames": [
+        {
+          "frameIndex": 684,
+          "videoTimeSec": 11.896667,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 705,
+          "videoTimeSec": 12.263333,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 743,
+          "videoTimeSec": 12.925,
+          "nearStaticPeak": true
+        },
+        {
+          "frameIndex": 779,
+          "videoTimeSec": 13.545,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 795,
+          "videoTimeSec": 13.828333,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 816,
+          "videoTimeSec": 14.193333,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 765,
+          "videoTimeSec": 13.301667,
+          "nearStaticPeak": true
+        },
+        {
+          "frameIndex": 766,
+          "videoTimeSec": 13.321667,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 767,
+          "videoTimeSec": 13.34,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 768,
+          "videoTimeSec": 13.356667,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 769,
+          "videoTimeSec": 13.375,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 770,
+          "videoTimeSec": 13.391667,
+          "nearStaticPeak": false
+        }
+      ],
+      "finishedAtRest": true
+    },
+    {
+      "side": "L",
+      "apiTargetShoulderDeg": 40,
+      "apiTargetElbowDeg": 95,
+      "apiExactSamples": 25,
+      "apiHoldSecRelativeToRecordStart": [
+        16.085276126861572,
+        16.836276054382324
+      ],
+      "visuallyStationaryWindowSec": [
+        16.243333,
+        17.001667
+      ],
+      "compareFrames": [
+        {
+          "frameIndex": 897,
+          "videoTimeSec": 15.598333,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 918,
+          "videoTimeSec": 15.965,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 956,
+          "videoTimeSec": 16.623333,
+          "nearStaticPeak": true
+        },
+        {
+          "frameIndex": 992,
+          "videoTimeSec": 17.25,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 1008,
+          "videoTimeSec": 17.53,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 1029,
+          "videoTimeSec": 17.895,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 978,
+          "videoTimeSec": 17.001667,
+          "nearStaticPeak": true
+        },
+        {
+          "frameIndex": 979,
+          "videoTimeSec": 17.018333,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 980,
+          "videoTimeSec": 17.04,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 981,
+          "videoTimeSec": 17.056667,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 982,
+          "videoTimeSec": 17.075,
+          "nearStaticPeak": false
+        },
+        {
+          "frameIndex": 983,
+          "videoTimeSec": 17.091667,
+          "nearStaticPeak": false
+        }
+      ],
+      "finishedAtRest": true
+    }
+  ],
+  "introductionAngleMax": [
+    {
+      "side": "R",
+      "maxShoulderDegrees": 42.69184494018555,
+      "maxElbowDegrees": 106.99935913085938
+    },
+    {
+      "side": "L",
+      "maxShoulderDegrees": 0.0,
+      "maxElbowDegrees": 0.0
+    }
+  ],
+  "fileSha256": "8b61e0cf61a2252762cc23faf7338c98ece063406f1e026fdda366a45199d4ac",
+  "videoBytes": 7663078,
+  "comparedBaselineCommit": "e4a32be",
+  "sameDiagnosticMotionAsV2": true,
+  "sourceAudioCredit": "VOICEVOX:春日部つむぎ"
+}

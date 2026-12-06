@@ -1,0 +1,433 @@
+{
+  "canvas": [
+    1024,
+    1536
+  ],
+  "axes": {
+    "Body": [
+      512,
+      724
+    ],
+    "Head": [
+      514,
+      283
+    ],
+    "ShoulderR": [
+      404,
+      357
+    ],
+    "ElbowR": [
+      361,
+      530
+    ],
+    "WristR": [
+      297,
+      748
+    ],
+    "ShoulderL": [
+      620,
+      357
+    ],
+    "ElbowL": [
+      664,
+      530
+    ],
+    "WristL": [
+      729,
+      748
+    ]
+  },
+  "parts": [
+    {
+      "image": "Legs",
+      "xy": [
+        377,
+        865
+      ],
+      "width": 270,
+      "height": 638,
+      "axis": "Root",
+      "mode": "neutral"
+    },
+    {
+      "image": "Neck",
+      "xy": [
+        467,
+        255
+      ],
+      "width": 95,
+      "height": 104,
+      "axis": "Breath",
+      "mode": "neutral"
+    },
+    {
+      "image": "ShoulderUnderR",
+      "xy": [
+        385,
+        338
+      ],
+      "width": 51,
+      "height": 63,
+      "axis": "Breath",
+      "mode": "neutral"
+    },
+    {
+      "image": "ShoulderUnderL",
+      "xy": [
+        589,
+        338
+      ],
+      "width": 51,
+      "height": 63,
+      "axis": "Breath",
+      "mode": "neutral"
+    },
+    {
+      "image": "HandR",
+      "xy": [
+        235,
+        733
+      ],
+      "width": 86,
+      "height": 139,
+      "axis": "WristR",
+      "mode": "hand_0"
+    },
+    {
+      "image": "HandRFist",
+      "xy": [
+        237,
+        735
+      ],
+      "width": 78,
+      "height": 102,
+      "axis": "WristR",
+      "mode": "hand_1"
+    },
+    {
+      "image": "HandRPoint",
+      "xy": [
+        246,
+        735
+      ],
+      "width": 68,
+      "height": 149,
+      "axis": "WristR",
+      "mode": "hand_2"
+    },
+    {
+      "image": "HandRWave",
+      "xy": [
+        217,
+        735
+      ],
+      "width": 108,
+      "height": 149,
+      "axis": "WristR",
+      "mode": "hand_3"
+    },
+    {
+      "image": "HandL",
+      "xy": [
+        704,
+        733
+      ],
+      "width": 84,
+      "height": 139,
+      "axis": "WristL",
+      "mode": "neutral"
+    },
+    {
+      "image": "ElbowUnderR",
+      "xy": [
+        324,
+        502
+      ],
+      "width": 77,
+      "height": 59,
+      "axis": "ShoulderR",
+      "mode": "neutral"
+    },
+    {
+      "image": "ElbowUnderL",
+      "xy": [
+        625,
+        502
+      ],
+      "width": 77,
+      "height": 59,
+      "axis": "ShoulderL",
+      "mode": "neutral"
+    },
+    {
+      "image": "UpperSleeveR",
+      "xy": [
+        328,
+        322
+      ],
+      "width": 119,
+      "height": 235,
+      "axis": "ShoulderR",
+      "mode": "neutral"
+    },
+    {
+      "image": "UpperSleeveL",
+      "xy": [
+        576,
+        322
+      ],
+      "width": 121,
+      "height": 235,
+      "axis": "ShoulderL",
+      "mode": "neutral"
+    },
+    {
+      "image": "ForeSleeveR",
+      "xy": [
+        272,
+        505
+      ],
+      "width": 129,
+      "height": 226,
+      "axis": "ElbowR",
+      "mode": "neutral"
+    },
+    {
+      "image": "ForeSleeveL",
+      "xy": [
+        624,
+        505
+      ],
+      "width": 127,
+      "height": 226,
+      "axis": "ElbowL",
+      "mode": "neutral"
+    },
+    {
+      "image": "CuffR",
+      "xy": [
+        268,
+        691
+      ],
+      "width": 70,
+      "height": 70,
+      "axis": "ElbowR",
+      "mode": "neutral"
+    },
+    {
+      "image": "CuffL",
+      "xy": [
+        687,
+        691
+      ],
+      "width": 68,
+      "height": 70,
+      "axis": "ElbowL",
+      "mode": "neutral"
+    },
+    {
+      "image": "Torso",
+      "xy": [
+        366,
+        293
+      ],
+      "width": 291,
+      "height": 475,
+      "axis": "Breath",
+      "mode": "neutral"
+    },
+    {
+      "image": "Skirt",
+      "xy": [
+        335,
+        712
+      ],
+      "width": 355,
+      "height": 195,
+      "axis": "Root",
+      "mode": "neutral"
+    },
+    {
+      "image": "FaceAndHair",
+      "xy": [
+        351,
+        15
+      ],
+      "width": 310,
+      "height": 283,
+      "axis": "Head",
+      "mode": "neutral"
+    },
+    {
+      "image": "CheekOverlay",
+      "xy": [
+        445,
+        215
+      ],
+      "width": 140,
+      "height": 15,
+      "axis": "Head",
+      "mode": "cheek"
+    },
+    {
+      "image": "BrowR",
+      "xy": [
+        448,
+        141
+      ],
+      "width": 44,
+      "height": 18,
+      "axis": "Head",
+      "mode": "brow_R"
+    },
+    {
+      "image": "BrowL",
+      "xy": [
+        535,
+        141
+      ],
+      "width": 49,
+      "height": 15,
+      "axis": "Head",
+      "mode": "brow_L"
+    },
+    {
+      "image": "EyeR",
+      "xy": [
+        441,
+        171
+      ],
+      "width": 53,
+      "height": 40,
+      "axis": "Head",
+      "mode": "eye_open_R"
+    },
+    {
+      "image": "EyeL",
+      "xy": [
+        535,
+        170
+      ],
+      "width": 55,
+      "height": 43,
+      "axis": "Head",
+      "mode": "eye_open_L"
+    },
+    {
+      "image": "BlinkR",
+      "xy": [
+        445,
+        187
+      ],
+      "width": 45,
+      "height": 10,
+      "axis": "Head",
+      "mode": "eye_closed_R"
+    },
+    {
+      "image": "BlinkL",
+      "xy": [
+        538,
+        187
+      ],
+      "width": 49,
+      "height": 11,
+      "axis": "Head",
+      "mode": "eye_closed_L"
+    },
+    {
+      "image": "MouthClosed",
+      "xy": [
+        493,
+        240
+      ],
+      "width": 46,
+      "height": 18,
+      "axis": "Head",
+      "mode": "mouth_closed"
+    },
+    {
+      "image": "MouthOpen",
+      "xy": [
+        499,
+        243
+      ],
+      "width": 34,
+      "height": 16,
+      "axis": "Head",
+      "mode": "mouth_open"
+    }
+  ],
+  "upperSleeveRegistration": {
+    "R": {
+      "affineSourceToV2Canvas": [
+        [
+          0.8484548926353455,
+          0.26476943492889404,
+          -9.962973594665527
+        ],
+        [
+          -0.4786313772201538,
+          1.0311362743377686,
+          159.643394947052
+        ]
+      ],
+      "transverseScale": 0.87,
+      "sourceShoulderAndElbowXY": [
+        [
+          374,
+          365
+        ],
+        [
+          284,
+          491
+        ]
+      ],
+      "destinationShoulderAndElbowXY": [
+        [
+          404,
+          357
+        ],
+        [
+          361,
+          530
+        ]
+      ]
+    },
+    "L": {
+      "affineSourceToV2Canvas": [
+        [
+          0.855132520198822,
+          -0.2500133216381073,
+          156.52387011051178
+        ],
+        [
+          0.47611165046691895,
+          1.0488172769546509,
+          -335.8635845184326
+        ]
+      ],
+      "transverseScale": 0.87,
+      "sourceShoulderAndElbowXY": [
+        [
+          649,
+          366
+        ],
+        [
+          737,
+          491
+        ]
+      ],
+      "destinationShoulderAndElbowXY": [
+        [
+          620,
+          357
+        ],
+        [
+          664,
+          530
+        ]
+      ]
+    }
+  }
+}

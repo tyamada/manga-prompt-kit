@@ -1,0 +1,131 @@
+{
+  "nonSleeveMaxVertexDifferenceArtPx": 0.0,
+  "motionsAndExpressionsByteIdentical": true,
+  "newParts": [],
+  "jointSamples": [
+    {
+      "side": "R",
+      "shoulderDegrees": 0,
+      "elbowDegrees": 0,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "R",
+      "shoulderDegrees": 10,
+      "elbowDegrees": 22,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "R",
+      "shoulderDegrees": 20,
+      "elbowDegrees": 45,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "R",
+      "shoulderDegrees": 30,
+      "elbowDegrees": 70,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "R",
+      "shoulderDegrees": 40,
+      "elbowDegrees": 95,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "R",
+      "shoulderDegrees": 40,
+      "elbowDegrees": 108,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "L",
+      "shoulderDegrees": 0,
+      "elbowDegrees": 0,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "L",
+      "shoulderDegrees": 10,
+      "elbowDegrees": 22,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "L",
+      "shoulderDegrees": 20,
+      "elbowDegrees": 45,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "L",
+      "shoulderDegrees": 30,
+      "elbowDegrees": 70,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "L",
+      "shoulderDegrees": 40,
+      "elbowDegrees": 95,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    },
+    {
+      "side": "L",
+      "shoulderDegrees": 40,
+      "elbowDegrees": 108,
+      "alphaMinIn7x7": {
+        "shoulder": 255,
+        "elbow": 255,
+        "wrist": 255
+      }
+    }
+  ],
+  "newTransparentPixelsNearArmpitAtRest": {
+    "R": 0,
+    "L": 0
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "fractionFromShoulderToElbow": [
+    0.2,
+    0.4,
+    0.6,
+    0.8
+  ],
+  "units": "1024\u00d71536 artwork pixels",
+  "arms": {
+    "R": {
+      "v2WidthPx": [
+        56.38,
+        59.62,
+        67.75,
+        75.25
+      ],
+      "v3WidthPx": [
+        75.38,
+        70.62,
+        68.25,
+        71.38
+      ],
+      "v2Shoulder20ToElbow80Ratio": 0.749,
+      "v3Shoulder20ToElbow80Ratio": 1.056
+    },
+    "L": {
+      "v2WidthPx": [
+        54.0,
+        56.75,
+        64.5,
+        72.25
+      ],
+      "v3WidthPx": [
+        75.0,
+        70.5,
+        67.88,
+        70.62
+      ],
+      "v2Shoulder20ToElbow80Ratio": 0.747,
+      "v3Shoulder20ToElbow80Ratio": 1.062
+    }
+  }
+}

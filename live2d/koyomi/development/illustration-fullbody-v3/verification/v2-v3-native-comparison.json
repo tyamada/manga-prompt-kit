@@ -1,0 +1,119 @@
+{
+  "matchingMethod": "Equal API motion and angle, confirmed against visible palm locations. Timestamps are original recording times.",
+  "matchedFrames": {
+    "R": [
+      {
+        "pose": "上げる途中",
+        "v2VideoTimeSec": 12.338333,
+        "v3VideoTimeSec": 12.263333,
+        "handPositionDistanceCapturePx": 0.0
+      },
+      {
+        "pose": "保持に入る前",
+        "v2VideoTimeSec": 12.565,
+        "v3VideoTimeSec": 12.503333,
+        "handPositionDistanceCapturePx": 0.0
+      },
+      {
+        "pose": "40°・95°を保持",
+        "v2VideoTimeSec": 12.995,
+        "v3VideoTimeSec": 12.925,
+        "handPositionDistanceCapturePx": 1.0
+      },
+      {
+        "pose": "下ろし始め",
+        "v2VideoTimeSec": 13.43,
+        "v3VideoTimeSec": 13.356667,
+        "handPositionDistanceCapturePx": 1.0
+      },
+      {
+        "pose": "下ろす途中",
+        "v2VideoTimeSec": 13.618333,
+        "v3VideoTimeSec": 13.545,
+        "handPositionDistanceCapturePx": 1.414
+      },
+      {
+        "pose": "待機に近づく",
+        "v2VideoTimeSec": 14.001667,
+        "v3VideoTimeSec": 13.931667,
+        "handPositionDistanceCapturePx": 0.5
+      }
+    ],
+    "L": [
+      {
+        "pose": "上げる途中",
+        "v2VideoTimeSec": 16.071667,
+        "v3VideoTimeSec": 15.981667,
+        "handPositionDistanceCapturePx": 0.7
+      },
+      {
+        "pose": "保持に入る前",
+        "v2VideoTimeSec": 16.298333,
+        "v3VideoTimeSec": 16.191667,
+        "handPositionDistanceCapturePx": 1.414
+      },
+      {
+        "pose": "40°・95°を保持",
+        "v2VideoTimeSec": 16.715,
+        "v3VideoTimeSec": 16.585,
+        "handPositionDistanceCapturePx": 0.0
+      },
+      {
+        "pose": "下ろし始め",
+        "v2VideoTimeSec": 17.13,
+        "v3VideoTimeSec": 17.056667,
+        "handPositionDistanceCapturePx": 1.25
+      },
+      {
+        "pose": "下ろす途中",
+        "v2VideoTimeSec": 17.32,
+        "v3VideoTimeSec": 17.25,
+        "handPositionDistanceCapturePx": 0.0
+      },
+      {
+        "pose": "待機に近づく",
+        "v2VideoTimeSec": 17.7,
+        "v3VideoTimeSec": 17.633333,
+        "handPositionDistanceCapturePx": 0.5
+      }
+    ]
+  },
+  "consecutiveReleaseFrames": {
+    "R": {
+      "v2": [
+        13.343333,
+        13.36,
+        13.376667,
+        13.393333,
+        13.411667,
+        13.43
+      ],
+      "v3": [
+        13.268333,
+        13.285,
+        13.301667,
+        13.321667,
+        13.34,
+        13.356667
+      ]
+    },
+    "L": {
+      "v2": [
+        17.045,
+        17.061667,
+        17.078333,
+        17.096667,
+        17.113333,
+        17.13
+      ],
+      "v3": [
+        16.966667,
+        16.983333,
+        17.001667,
+        17.018333,
+        17.04,
+        17.056667
+      ]
+    }
+  }
+}
