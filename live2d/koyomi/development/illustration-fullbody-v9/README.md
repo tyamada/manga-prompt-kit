@@ -36,3 +36,11 @@
 手のひらの追加素材はv8の手の形を参考に作画し、袖口を基準に切り出しました。[元の追加作画](source/palm-cels-reference.png)と[切り出し手順](source/extract_palm_cels.py)を同梱しています。元のモデル素材は[v3](../illustration-fullbody-v3/source/layers/)と[v6](../illustration-fullbody-v6/source/layers/)の順に重ね、v9の[追加パーツ](source/layers/)を最後に重ねて使用します。追加パーツにはv8から引き継いだ手振りの中間形状3枚も含まれます。
 
 独自のモデル・モーション・映像は権利を有する範囲で[CC BY 4.0](../../LICENSE.md)を適用します。録画の音声は **VOICEVOX:春日部つむぎ（採用音声I）** で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [春日部つむぎの利用規約](https://tsumugi-official.studio.site/rule)
+
+## 音声付き紹介動画
+
+[v9の紹介動画（19.4秒）](introduction/koyomi-v9-introduction-tsumugi.mp4) · [字幕](introduction/koyomi-v9-introduction-tsumugi.vtt) · [音声と描画の確認結果](verification/verification-introduction.json)
+
+全身と上半身を並べ、手振り、手のひらを返して説明する動き、お礼のおじぎ、まばたきと重心移動を紹介します。公開済みのv9ランタイムをCubism Coreで描画し、v8の紹介動画と同じナレーション、字幕、発話のタイミングを使いました。
+
+動画の映像部分は権利を有する範囲でCC BY 4.0を適用します。音声は **VOICEVOX:春日部つむぎ** で、CC BY 4.0の適用範囲外です。[利用条件](../../LICENSE.md)

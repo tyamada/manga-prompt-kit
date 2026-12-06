@@ -97,3 +97,5 @@ v72の [半目とまばたきの比較動画](development/v72-half-open-smile/pr
 全身原画版v6の [VTube Studio実機動画](development/illustration-fullbody-v6/preview/koyomi-illustration-v6-native-voice-i.mp4) に含まれる **VOICEVOX:春日部つむぎ（採用音声I）** の合成音声もCC BY 4.0の対象外です。
 
 全身原画版v9の [VTube Studio実機動画](development/illustration-fullbody-v9/preview/koyomi-v9-vts-native-voice-i.mp4) に含まれる **VOICEVOX:春日部つむぎ（採用音声I）** の合成音声もCC BY 4.0の対象外です。
+
+全身原画版v9の [音声付き紹介動画](development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。

@@ -1,0 +1,79 @@
+{
+  "baselineModelCommit": "4ec39427ba30641725af966620c8d069350e1983",
+  "durationSec": 19.4,
+  "frames": 582,
+  "fps": 30,
+  "size": [
+    1280,
+    720
+  ],
+  "voicevoxEngine": "0.26.1",
+  "voiceCredit": "VOICEVOX:春日部つむぎ",
+  "sameDecodedAudioAsV8Introduction": true,
+  "retainedAdoptedIIntroSec": 2.3340816326530613,
+  "audioCorrelationVsMaster": 0.999993,
+  "muxAudioSampleDeltaAt8kHz": 0,
+  "sceneMouthChecks": [
+    {
+      "scene": "自己紹介",
+      "speechEndSec": 2.3340816326530613,
+      "mouthInTail": 0,
+      "samplesWithOpenMouth": 34
+    },
+    {
+      "scene": "あいさつ",
+      "speechEndSec": 4.844671201814059,
+      "mouthInTail": 0,
+      "samplesWithOpenMouth": 45
+    },
+    {
+      "scene": "説明",
+      "speechEndSec": 8.92532879818594,
+      "mouthInTail": 0,
+      "samplesWithOpenMouth": 51
+    },
+    {
+      "scene": "お礼",
+      "speechEndSec": 12.56,
+      "mouthInTail": 0,
+      "samplesWithOpenMouth": 38
+    },
+    {
+      "scene": "表情・重心移動",
+      "speechEndSec": 17.937324263038548,
+      "mouthInTail": 0,
+      "samplesWithOpenMouth": 77
+    }
+  ],
+  "gestureWindows": [
+    {
+      "label": "手振り",
+      "rangeSec": [
+        3.31,
+        5.77
+      ]
+    },
+    {
+      "label": "説明",
+      "rangeSec": [
+        7.0,
+        9.7
+      ]
+    },
+    {
+      "label": "お礼",
+      "rangeSec": [
+        10.94,
+        13.04
+      ]
+    },
+    {
+      "label": "重心移動",
+      "rangeSec": [
+        14.15,
+        19.4
+      ]
+    }
+  ],
+  "videoSha256": "417c5be15908fbb5bb55b8bf65bbfe2cfafeb632ccc8e87c3a2e023921677838"
+}

@@ -1,6 +1,6 @@
 # こよみ Live2Dモデル v38
 
-**VTube Studio用 全身原画版 v9** · [モデル詳細](development/illustration-fullbody-v9/README.md) · [配布ZIP（SDK 5.0）](development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50.zip) · [採用音声I付き実機動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9)
+**VTube Studio用 全身原画版 v9** · [モデル詳細](development/illustration-fullbody-v9/README.md) · [配布ZIP（SDK 5.0）](development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50.zip) · [音声付き紹介動画（19.4秒）](https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction) · [MP4](development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [実機確認動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video)
 
 [VTube Studio用 v3（左右の眉・胴体・呼吸）](development/vts-sdk50-v3-tracking/README.md) · [比較動画と採用音声Iの通し再生](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)
 

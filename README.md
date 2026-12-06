@@ -149,7 +149,7 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 
 ## 小坂こよみLive2Dモデル
 
-**VTube Studio用 全身原画版 v9** · [モデル詳細](live2d/koyomi/development/illustration-fullbody-v9/README.md) · [配布ZIP（SDK 5.0）](live2d/koyomi/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50.zip) · [採用音声I付き実機動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9)
+**VTube Studio用 全身原画版 v9** · [モデル詳細](live2d/koyomi/development/illustration-fullbody-v9/README.md) · [配布ZIP（SDK 5.0）](live2d/koyomi/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50.zip) · [音声付き紹介動画（19.4秒）](https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction) · [MP4](live2d/koyomi/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [実機確認動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video)
 
 手のひら返しの指先の二重線を修正し、Mac版VTube Studioで採用音声Iと一緒に確認しました。指差しの手は65×146原画pxで、v8と一致します。
 
