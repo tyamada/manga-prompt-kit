@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 170,
-  "unique_bytes": 2917440036,
+  "pdf_count": 187,
+  "unique_bytes": 3097853743,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -4549,13 +4549,506 @@
       "published_on": "2026-12-06",
       "release_tag": "manga-pdf-20261206-ep10-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261206-ep10-v1/tameshibu_episode10_zh_tw.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 11 / Eine halbe Tafel bleibt",
+      "filename": "tameshibu_episode11_de.pdf",
+      "pages": 8,
+      "bytes": 10650567,
+      "sha256": "74de5386a9f6ac9ff85f7042965b8ceb61a9d53f54f6e790b997fae02394c6bb",
+      "language_key": "de",
+      "sample_id": "ep11_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_de.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_de.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 11 / The Blackboard, Half Left",
+      "filename": "tameshibu_episode11_en.pdf",
+      "pages": 8,
+      "bytes": 10541654,
+      "sha256": "14b1e4f159136ef201d9d174f308c4576f43cdd0bd391412ba818c7fcf457a36",
+      "language_key": "en",
+      "sample_id": "ep11_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_en.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_en.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 11 / Media pizarra por borrar",
+      "filename": "tameshibu_episode11_es.pdf",
+      "pages": 8,
+      "bytes": 10644479,
+      "sha256": "21d1b9f07f79cc655f6c7875032e6e2829ed8a418491cb23875e97ebb2fd62c4",
+      "language_key": "es",
+      "sample_id": "ep11_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_es.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_es.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 11 / Medio pizarrón por borrar",
+      "filename": "tameshibu_episode11_es_419.pdf",
+      "pages": 8,
+      "bytes": 10629701,
+      "sha256": "664ec41fd9e7705350d632d2ec62dc3d100f0cf6a0d22f0948c134fa8fc58bd9",
+      "language_key": "es_419",
+      "sample_id": "ep11_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_es_419.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 11 / La moitié du tableau",
+      "filename": "tameshibu_episode11_fr.pdf",
+      "pages": 8,
+      "bytes": 10649566,
+      "sha256": "5bff9d000d427a212562edd8932053cfe0cd024aa830ad17e934d84c41ac40dd",
+      "language_key": "fr",
+      "sample_id": "ep11_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_fr.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 11 / Papan Tulis, Sisakan Separuh",
+      "filename": "tameshibu_episode11_id.pdf",
+      "pages": 8,
+      "bytes": 10681186,
+      "sha256": "cd4702342e9c992dd0444229b90f219a19eee39294541d4ffd2c52376e08998f",
+      "language_key": "id",
+      "sample_id": "ep11_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_id.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_id.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 11 / Mezza lavagna da salvare",
+      "filename": "tameshibu_episode11_it.pdf",
+      "pages": 8,
+      "bytes": 10669525,
+      "sha256": "65e5b29c5df712748bde11fbd3e01b87bf799d17b6e8e4ef893cb52cdfaad8e5",
+      "language_key": "it",
+      "sample_id": "ep11_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_it.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_it.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "ja-JP",
+      "title": "ためし部 第11話 黒板、あと半分",
+      "filename": "tameshibu_episode11_ja.pdf",
+      "pages": 8,
+      "bytes": 10749061,
+      "sha256": "4676bcf5dd329c6a37b1a0307fa104d3d3e2ab0f8804dc98e7d74797423d851b",
+      "language_key": "ja",
+      "sample_id": "ep11_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_ja.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제11화 / 칠판, 반쯤 남기기",
+      "filename": "tameshibu_episode11_ko.pdf",
+      "pages": 8,
+      "bytes": 10109890,
+      "sha256": "c8bb4e5dc63a34d752ddbeb08569b904e8c85b58dc0e9e401685ff02ca01bbd3",
+      "language_key": "ko",
+      "sample_id": "ep11_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_ko.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग ११ / कालोपाटी, आधा मात्रै",
+      "filename": "tameshibu_episode11_ne.pdf",
+      "pages": 8,
+      "bytes": 10971697,
+      "sha256": "bbccb7585ae12049d90e56e9732007172a1d4fadf101f0e618662c8a70ceb327",
+      "language_key": "ne",
+      "sample_id": "ep11_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_ne.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 11 / Quadro-negro, só até a metade",
+      "filename": "tameshibu_episode11_pt.pdf",
+      "pages": 8,
+      "bytes": 10689228,
+      "sha256": "2e7788d94c7277a59f896983bbfd73c43adaa5becda3a80629191671b6e64524",
+      "language_key": "pt",
+      "sample_id": "ep11_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_pt.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 11 / Quadro, só até meio",
+      "filename": "tameshibu_episode11_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 10675440,
+      "sha256": "5eda57a1d03b384f33e7e53d61cfbca329239f2ba59e1a2f6801e3f71772f331",
+      "language_key": "pt_pt",
+      "sample_id": "ep11_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_pt_pt.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 11 / Blackboard, Hanggang Kalahati Lang",
+      "filename": "tameshibu_episode11_tl.pdf",
+      "pages": 8,
+      "bytes": 10747317,
+      "sha256": "b5ce193362f67ba64fc9919a6448078a12b5c5fa094e596e47e353c5f85ba48a",
+      "language_key": "fil",
+      "sample_id": "ep11_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_tl.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 11 / Bảng đen, còn lại một nửa",
+      "filename": "tameshibu_episode11_vi.pdf",
+      "pages": 8,
+      "bytes": 10478488,
+      "sha256": "46633430e17bb6aee4cd8a8c9c57e1e277e29f3a6f5e1fad18e610c6d1f13684",
+      "language_key": "vi",
+      "sample_id": "ep11_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_vi.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第11话 / 黑板，还剩一半",
+      "filename": "tameshibu_episode11_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 10420885,
+      "sha256": "e5ba013b596b20e3bf78ddec3bf0ca481235573737d85e84e661b30aa6f88a72",
+      "language_key": "zh_cn",
+      "sample_id": "ep11_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_cn.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第11話 / 黑板，還剩一半",
+      "filename": "tameshibu_episode11_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 10550183,
+      "sha256": "f5ffd8621c472569ed43f9262ef7e3e6998ed3ae55a3fa5b2be63be2874d109c",
+      "language_key": "zh_hk",
+      "sample_id": "ep11_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_hk.pdf"
+    },
+    {
+      "episode": 11,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第11話 / 黑板，還剩一半",
+      "filename": "tameshibu_episode11_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 10554840,
+      "sha256": "edc6621aeb95fc5f437ef9e21992b43387ba3a70d32d94ed6792287c72511ac5",
+      "language_key": "zh_tw",
+      "sample_id": "ep11_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode11_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode11_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-07 初版",
+      "published_on": "2026-12-07",
+      "release_tag": "manga-pdf-20261207-ep11-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
-  "updated_on": "2026-12-06",
-  "latest_release_tag": "manga-pdf-20261206-ep10-v1",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "updated_on": "2026-12-07",
+  "latest_release_tag": "manga-pdf-20261207-ep11-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -4605,6 +5098,10 @@
     },
     {
       "tag": "manga-pdf-20261206-ep10-v1",
+      "pdf_count": 17
+    },
+    {
+      "tag": "manga-pdf-20261207-ep11-v1",
       "pdf_count": 17
     }
   ],
