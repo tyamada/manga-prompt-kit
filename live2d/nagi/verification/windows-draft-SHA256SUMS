@@ -642,7 +642,7 @@ b948211c4ac61d26c5408013abceb7099e2b2419398c8c1729e9b147ea4c9ee9  development/na
 ca06e74c361a62e1371fd8cbba15f6aee6810040e696f83c712c5511ce271443  development/nagi-angle-xyz-v30/vts-greeting-smile-check.csv
 4477892fca5e7eb9ba0f6cb987a3ff5db2863f99276043ea761bc7ef9e68a61b  development/nagi-angle-xyz-v30/nagi-v30-vtube-studio-sdk50.zip
 fbe6ec080676a6b2afbb2a38a5831bdc279f4ebd2a3ceb93694a61f2a2182395  development/nagi-angle-xyz-v30/VTube-Studio.md
-f5799cf91727da4f27736fb5a99086c887311115c6b20480e5710b6be5d77030  README.md
+acdbacb01be24ae1d329d0366cec77e6239e0ce62b2da0945a6407eb19e9bf37  README.md
 baf90d74289a21c3baf92f99fb47dfc8a38a0ccf01e805556dc1c10bf3248549  development/nagi-angle-xyz-v31/README.md
 208213bbdc14a8e77aed1a337c2025da98e5845504b085e64cbf88d25215f15f  development/nagi-angle-xyz-v31/cubism-core-check.csv
 cdc48bab9ff4407c9dc1a02d124799ff5b4d75da6b2debfaf323cd7fed3624f1  development/nagi-angle-xyz-v31/nagi-angle-xyz-v31.cmo3
@@ -1185,3 +1185,16 @@ ccee6829e0edf0db7c3ca0b386d9347c56101b483332bee4882fcebe76dd4010  development/na
 755c5e355f9552cc550003d3f614ea33dbdf980d465da871685e80fd9c1f3a1b  development/nagi-fullbody-transitions-v15/runtime/nagi-v15-fullbody/nagi-v15-fullbody.vtube.json
 52a74c0a4c6d18cb483f56397f04865ad7c21844e3faf68a18afb6b44afd245d  development/nagi-fullbody-transitions-v15/runtime/nagi-v15-fullbody/narration-gestures.motion3.json
 07dff58180e53ad11398bb35013f33fa97a3a302f952d18dcae83a583eb5c35a  development/nagi-fullbody-transitions-v15/v15-vts-api-results.json
+52d868cfe33bcf72eec1d258f8d514d14a8906ce2173a295057dd7d453be3e35  development/nagi-fullbody-transitions-v16/nagi-v15-v16-present-to-wave.mp4
+cbe52267838062495046835ea0e96f9c106cc8dacf6a22d5aada7b0bde56ccc1  development/nagi-fullbody-transitions-v16/nagi-v16-fullbody-vtube-studio-sdk50.zip
+7b99a762ee1ff5be5b03ef8d880969686468ba512caf804563b2a276c27be718  development/nagi-fullbody-transitions-v16/README.md
+015eaca45de2229f547ee81aeb71d60f392c43555643940d860a4417834b211f  development/nagi-fullbody-transitions-v16/runtime/nagi-v16-fullbody/gesture-present.motion3.json
+ab468233ede3f63300fc7536d0dedfe2325e54708f6d8a8d0acad9c0aa59a3dc  development/nagi-fullbody-transitions-v16/runtime/nagi-v16-fullbody/gesture-thanks.motion3.json
+99e60663279056148ac70e8f5d09879527695cbdfff8e868faabc4bacdb6df66  development/nagi-fullbody-transitions-v16/runtime/nagi-v16-fullbody/gesture-wave.motion3.json
+051d5b05c6ee592e11848027b658f585873da584016b6697165ddb9305c04ac1  development/nagi-fullbody-transitions-v16/runtime/nagi-v16-fullbody/nagi-v16-fullbody.2048/texture_00.png
+ccee6829e0edf0db7c3ca0b386d9347c56101b483332bee4882fcebe76dd4010  development/nagi-fullbody-transitions-v16/runtime/nagi-v16-fullbody/nagi-v16-fullbody.2048/texture_01.png
+93239da03cf0817f0634a9b07aadf953fff423185b633f2f9366c198daa743f0  development/nagi-fullbody-transitions-v16/runtime/nagi-v16-fullbody/nagi-v16-fullbody.moc3
+60fef28ccdbb558139e1ebba15bff1982bb5758e75230c251f93b35feac861ae  development/nagi-fullbody-transitions-v16/runtime/nagi-v16-fullbody/nagi-v16-fullbody.model3.json
+9671afdd2eee09c726253842b07e9231907dd9166df2de5594c71b10c1c55ecd  development/nagi-fullbody-transitions-v16/runtime/nagi-v16-fullbody/nagi-v16-fullbody.vtube.json
+52a74c0a4c6d18cb483f56397f04865ad7c21844e3faf68a18afb6b44afd245d  development/nagi-fullbody-transitions-v16/runtime/nagi-v16-fullbody/narration-gestures.motion3.json
+f4dacc7f73aebff7962427747e6083fd23000735d6242125876c3a8efbbc1324  development/nagi-fullbody-transitions-v16/v16-vts-api-results.json
