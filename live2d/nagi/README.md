@@ -159,6 +159,8 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [凪v17の動作紹介動画・波音リツの音声付き](development/nagi-fullbody-temple-v17/nagi-v17-introduction-ritsu.mp4)では、全身と上半身の拡大を並べて、あいさつ・説明・お礼と顔の動きを紹介します。
 
+[v17のマイク確認用モデル](development/nagi-v17-mic-check/)では、マイク音量を口の開閉に割り当てています。VTube Studioで読み込めることを確認済みで、実際の発声への反応は未検証です。
+
 ## 全身トラッキング v16
 
 「説明」から「あいさつ」に切り替えるときの腕の落ち込みを調整しました。[比較動画と確認結果](development/nagi-fullbody-transitions-v16/) · [VTube Studio用 SDK 5.0 ZIP](development/nagi-fullbody-transitions-v16/nagi-v16-fullbody-vtube-studio-sdk50.zip)

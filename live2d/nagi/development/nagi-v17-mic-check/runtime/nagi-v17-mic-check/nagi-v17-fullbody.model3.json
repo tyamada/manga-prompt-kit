@@ -1,0 +1,36 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "nagi-v17-fullbody.moc3",
+    "Textures": [
+      "nagi-v17-fullbody.2048/texture_00.png",
+      "nagi-v17-fullbody.2048/texture_01.png"
+    ],
+    "Motions": {
+      "Gestures": [
+        {
+          "File": "gesture-wave.motion3.json",
+          "FadeInTime": 0.5,
+          "FadeOutTime": 0.5
+        },
+        {
+          "File": "gesture-present.motion3.json",
+          "FadeInTime": 0.5,
+          "FadeOutTime": 0.5
+        },
+        {
+          "File": "gesture-thanks.motion3.json",
+          "FadeInTime": 0.5,
+          "FadeOutTime": 0.5
+        }
+      ],
+      "Narration": [
+        {
+          "File": "narration-gestures.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  }
+}

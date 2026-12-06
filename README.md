@@ -312,6 +312,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v17の動作紹介動画・波音リツの音声付き](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-introduction-ritsu.mp4)で、あいさつ・説明・お礼と顔の動きを確認できます。
 
+[凪v17のマイク確認用モデル](live2d/nagi/development/nagi-v17-mic-check/)は、マイク音量を口の開閉に割り当てた別モデルです。[VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-v17-mic-check/nagi-v17-mic-check-vtube-studio-sdk50.zip)を収録しました。実際の発声への反応は未検証です。
+
 [凪の全身トラッキング v16](live2d/nagi/development/nagi-fullbody-transitions-v16/)で「説明」から「あいさつ」に切り替えるときの腕の落ち込みを抑えました。[修正前後の比較動画](live2d/nagi/development/nagi-fullbody-transitions-v16/nagi-v15-v16-present-to-wave.mp4)と[VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-fullbody-transitions-v16/nagi-v16-fullbody-vtube-studio-sdk50.zip)を収録しています。
 
 [凪の全身トラッキング v15](live2d/nagi/development/nagi-fullbody-transitions-v15/)で「あいさつ」から「説明」に切り替えるときの腕の落ち込みを抑えました。[修正前後の比較動画](live2d/nagi/development/nagi-fullbody-transitions-v15/nagi-v14-v15-wave-to-present.mp4)と[VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-fullbody-transitions-v15/nagi-v15-fullbody-vtube-studio-sdk50.zip)を収録しています。
