@@ -2,7 +2,7 @@
 
 『ためし部』と『瀬尾家』の制作を実例に、人物設定、4コマ脚本、作画、縦書き、部分修正、投稿用画像の準備をまとめた資料集です。検索できる冊子PDFと多言語版の作り方も扱います。
 
-[公開トップ](https://tyamada.github.io/manga-prompt-kit/) · [マンガPDF](#マンガpdf) · [こよみのLive2D](#こよみlive2dモデル) · [くるみのLive2D](#三輪くるみのlive2d) · [凪のLive2D](#瀬尾凪live2d口リグ試作) · [制作資料](#制作資料) · [ライセンス](#ライセンス)
+[公開トップ](https://tyamada.github.io/manga-prompt-kit/) · [マンガPDF](#マンガpdf) · [小坂こよみLive2Dモデル](#小坂こよみlive2dモデル) · [瀬尾凪Live2Dモデル](#瀬尾凪live2dモデル) · [三輪くるみLive2Dモデル](#三輪くるみlive2dモデル) · [折原すみれLive2Dモデル](#折原すみれlive2dモデル) · [制作資料](#制作資料) · [ライセンス](#ライセンス)
 
 ## マンガPDF
 
@@ -145,7 +145,9 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 
 </details>
 
-## こよみLive2Dモデル
+<a name="こよみlive2dモデル"></a>
+
+## 小坂こよみLive2Dモデル
 
 ### VTube Studio用 v3
 
@@ -192,16 +194,9 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 </details>
 
-## 三輪くるみのLive2D
+<a name="瀬尾凪live2d口リグ試作"></a>
 
-VTube Studio用開発版 v4は、SDK 5.0対応です。左右の眉と胴体X・Yの追従を調整し、MacのSteam版で公式API入力を確認しました。
-
-- [設定付きモデルZIP](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-vts-sdk50-v4-tracking.zip)
-- [導入手順・編集用CMO3・API検証記録](live2d/kurumi/development/vts-sdk50-v4-tracking/README.md)
-- [追従比較動画と四国めたんの音声付き紹介](https://tyamada.github.io/manga-prompt-kit/#kurumi-v4-tracking)
-- [利用条件](live2d/kurumi/development/vts-sdk50-v4-tracking/LICENSE.md)
-
-## 瀬尾凪Live2D口リグ試作
+## 瀬尾凪Live2Dモデル
 
 『ためし部』瀬尾凪の正面モデルです。Cubism Viewerで口パクと左右独立のまばたきを確認しました。
 
@@ -378,7 +373,20 @@ Steam版VTube Studioで両モデルの読み込みを確認済みです。全身
 
 [凪v32の全身と手の演技](live2d/nagi/development/nagi-angle-xyz-v32/)に、VTube Studio用モデル、比較動画と音声付き通し再生を収録しています。
 
-## 折原すみれLive2D
+<a name="三輪くるみのlive2d"></a>
+
+## 三輪くるみLive2Dモデル
+
+VTube Studio用開発版 v4は、SDK 5.0対応です。左右の眉と胴体X・Yの追従を調整し、MacのSteam版で公式API入力を確認しました。
+
+- [設定付きモデルZIP](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-vts-sdk50-v4-tracking.zip)
+- [導入手順・編集用CMO3・API検証記録](live2d/kurumi/development/vts-sdk50-v4-tracking/README.md)
+- [追従比較動画と四国めたんの音声付き紹介](https://tyamada.github.io/manga-prompt-kit/#kurumi-v4-tracking)
+- [利用条件](live2d/kurumi/development/vts-sdk50-v4-tracking/LICENSE.md)
+
+<a name="折原すみれlive2d"></a>
+
+## 折原すみれLive2Dモデル
 
 [v11 VTube Studio開発版](live2d/sumire/v11-vtube-studio/README.md)を用意しました。SDK 5.0で書き出し、WindowsのSteam版で読み込み・紹介モーション再生・公式APIによる合成入力を確認しました。調整済み設定を収録し、両目・片目の短いまばたきの測定結果を公開しています。カメラ・マイクによる追従は未検証です。[モデルZIP](live2d/sumire/v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v11-vtube-studio/VTube-Studio.md) · [音声付き比較試写](live2d/sumire/v11-vtube-studio/sumire-v10-v11-comparison.mp4)
 

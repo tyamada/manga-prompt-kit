@@ -27,10 +27,10 @@
     <h1>マンガPDF・Live2D制作資料</h1>
     <nav aria-label="このページの目次">
       <a href="#manga-pdf">マンガPDF</a>
-      <a href="#koyomi-vtube-studio">こよみのLive2D</a>
-      <a href="#kurumi-vtube-studio">くるみのLive2D</a>
-      <a href="#nagi-live2d">凪のLive2D</a>
-      <a href="#sumire-vtube-studio">すみれのLive2D</a>
+      <a href="#koyomi-vtube-studio">小坂こよみLive2Dモデル</a>
+      <a href="#nagi-live2d">瀬尾凪Live2Dモデル</a>
+      <a href="#kurumi-vtube-studio">三輪くるみLive2Dモデル</a>
+      <a href="#sumire-vtube-studio">折原すみれLive2Dモデル</a>
       <a href="#production-guides">制作資料</a>
     </nav>
   </header>
@@ -60,7 +60,7 @@
       </ul>
     </section>
     <section class="home-section" aria-labelledby="koyomi-vtube-studio">
-      <h2 id="koyomi-vtube-studio">小坂こよみのLive2Dモデル</h2>
+      <h2 id="koyomi-vtube-studio">小坂こよみLive2Dモデル</h2>
       <p><strong>VTube Studio用v2</strong>はMacのSteam版向けの開発版です。130 msの短いまばたきで白目や虹彩が残る問題を修正しました。公式APIを使い、正面と左右8度で両目・片目の閉眼と採用音声Iの口パク同期を確認しています。</p>
       <ul>
         <li><a href="https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-vts-v2-short-blink">GitHub Releasesの配布ページ</a></li>
@@ -89,25 +89,8 @@
         <p>左がv2、右がv3です。<a href="media/koyomi-v2-v3-brow-body-comparison.mp4">比較MP4を開く</a></p>
       </details>
     </section>
-    <section class="home-section" aria-labelledby="kurumi-vtube-studio">
-      <h2 id="kurumi-vtube-studio">三輪くるみのLive2Dモデル</h2>
-      <h3 id="kurumi-v5-forehead">VTube Studio用開発版 v5（額の補正）</h3>
-      <p>前髪の下に残っていた切り抜き跡を補正しました。<a href="https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v5-forehead/vts-sdk50-v5-forehead.zip">設定付きSDK 5.0モデルZIP</a> · <a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/kurumi/development/vts-sdk50-v5-forehead/README.md">比較画像と検証記録</a></p>
-      <h3 id="kurumi-v4-tracking">VTube Studio用開発版 v4（SDK 5.0）</h3>
-      <p>左右の眉を分け、胸元に胴体X・Yの追従を加えました。MacのSteam版で公式API入力を確認しました。</p>
-      <ul>
-        <li><a href="https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-vts-sdk50-v4-tracking.zip">設定付きモデルZIP</a></li>
-        <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/kurumi/development/vts-sdk50-v4-tracking/README.md">導入手順、編集用CMO3、検証記録と利用条件</a></li>
-      </ul>
-      <h4 id="kurumi-v4-comparison">v3・v4の追従比較（16秒）</h4>
-      <video controls preload="none" playsinline width="100%" aria-labelledby="kurumi-v4-comparison" src="https://raw.githubusercontent.com/tyamada/manga-prompt-kit/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-v3-v4-comparison.mp4"></video>
-      <h4 id="kurumi-v4-introduction">音声付き紹介（20秒）</h4>
-      <video controls preload="none" playsinline width="100%" aria-labelledby="kurumi-v4-introduction" src="https://raw.githubusercontent.com/tyamada/manga-prompt-kit/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-v4-introduction.mp4"></video>
-      <p>音声はVOICEVOX:四国めたん（ノーマル）です。合成音声はCC BY 4.0の対象外です。<a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/kurumi/development/vts-sdk50-v4-tracking/LICENSE.md">利用条件とクレジット</a></p>
-      <p><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/kurumi/development/vts-sdk50-v3-seams">前髪と顎下を補正したv3</a></p>
-    </section>
     <section class="home-section" aria-labelledby="nagi-live2d">
-      <h2 id="nagi-live2d">瀬尾凪のLive2Dモデル</h2>
+      <h2 id="nagi-live2d">瀬尾凪Live2Dモデル</h2>
       <p>口パクと左右独立のまばたきをCubism Viewerで再生できます。</p>
       <ul>
         <li><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/nagi">素材と再生手順</a></li>
@@ -540,8 +523,25 @@
         </ul>
       </details>
     </section>
+    <section class="home-section" aria-labelledby="kurumi-vtube-studio">
+      <h2 id="kurumi-vtube-studio">三輪くるみLive2Dモデル</h2>
+      <h3 id="kurumi-v5-forehead">VTube Studio用開発版 v5（額の補正）</h3>
+      <p>前髪の下に残っていた切り抜き跡を補正しました。<a href="https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v5-forehead/vts-sdk50-v5-forehead.zip">設定付きSDK 5.0モデルZIP</a> · <a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/kurumi/development/vts-sdk50-v5-forehead/README.md">比較画像と検証記録</a></p>
+      <h3 id="kurumi-v4-tracking">VTube Studio用開発版 v4（SDK 5.0）</h3>
+      <p>左右の眉を分け、胸元に胴体X・Yの追従を加えました。MacのSteam版で公式API入力を確認しました。</p>
+      <ul>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-vts-sdk50-v4-tracking.zip">設定付きモデルZIP</a></li>
+        <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/kurumi/development/vts-sdk50-v4-tracking/README.md">導入手順、編集用CMO3、検証記録と利用条件</a></li>
+      </ul>
+      <h4 id="kurumi-v4-comparison">v3・v4の追従比較（16秒）</h4>
+      <video controls preload="none" playsinline width="100%" aria-labelledby="kurumi-v4-comparison" src="https://raw.githubusercontent.com/tyamada/manga-prompt-kit/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-v3-v4-comparison.mp4"></video>
+      <h4 id="kurumi-v4-introduction">音声付き紹介（20秒）</h4>
+      <video controls preload="none" playsinline width="100%" aria-labelledby="kurumi-v4-introduction" src="https://raw.githubusercontent.com/tyamada/manga-prompt-kit/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-v4-introduction.mp4"></video>
+      <p>音声はVOICEVOX:四国めたん（ノーマル）です。合成音声はCC BY 4.0の対象外です。<a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/kurumi/development/vts-sdk50-v4-tracking/LICENSE.md">利用条件とクレジット</a></p>
+      <p><a href="https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/kurumi/development/vts-sdk50-v3-seams">前髪と顎下を補正したv3</a></p>
+    </section>
     <section class="home-section" aria-labelledby="sumire-vtube-studio">
-      <h2 id="sumire-vtube-studio">折原すみれのLive2Dモデル</h2>
+      <h2 id="sumire-vtube-studio">折原すみれLive2Dモデル</h2>
       <p>v11はVTube Studio向けのSDK 5.0開発版です。WindowsのSteam版で読み込み・紹介モーション再生・公式APIによる合成入力を確認しました。調整済み設定を収録し、両目・片目の短いまばたきの測定結果を公開しています。カメラ・マイクによる追従は未検証です。</p>
       <ul>
         <li><a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/sumire/v11-vtube-studio/README.md">開発版と検証範囲</a> · <a href="https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/sumire/v11-vtube-studio/VTube-Studio.md">導入手順</a></li>
