@@ -1,0 +1,1134 @@
+{
+  "koyomi-illustration-v5": {
+    "wave": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 4e-05,
+      "downEyeOpacity": 0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.4321621621621622,
+          "rightElbowX": 286.03904412686825,
+          "rightWristX": 92.76031850278378,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 7.022015102720047e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.1801351351351352,
+          "rightElbowX": 256.2851839661598,
+          "rightWristX": 193.50680035352707,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 1.0424748531079331e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.0777027027027026,
+          "rightElbowX": 311.9644667804241,
+          "rightWristX": 96.06627270579338,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 1.2617776334877817e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.46,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "point": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 3e-05,
+      "downEyeOpacity": 0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.48202702702702704,
+          "rightElbowX": 285.45702815800905,
+          "rightWristX": 89.82325316220522,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 5.4503999313837426e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.2133783783783785,
+          "rightElbowX": 265.5446562767029,
+          "rightWristX": 178.09028244018555,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 3.045853635974538e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.0278378378378377,
+          "rightElbowX": 309.42747271060944,
+          "rightWristX": 86.41737508773804,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 8.82295460025162e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.46,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "fist": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 3e-05,
+      "downEyeOpacity": 0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.48202702702702704,
+          "rightElbowX": 273.57123224437237,
+          "rightWristX": 103.57623295485973,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 1.2401415871998722e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.23,
+          "rightElbowX": 256.5469306707382,
+          "rightWristX": 188.4574682712555,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 5.270662450929109e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.0278378378378377,
+          "rightElbowX": 316.68130922317505,
+          "rightWristX": 103.71945321559906,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 1.5082087201356842e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.46,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "gesture-present": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 3e-05,
+      "downEyeOpacity": 0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.5833333333333334,
+          "rightElbowX": 314.2777280956507,
+          "rightWristX": 88.58629502356052,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 7.688668524075126e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.0333333333333332,
+          "rightElbowX": 301.91361993178725,
+          "rightWristX": 79.13628559932113,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 5.7319974988701006e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.05,
+          "rightElbowX": 322.7747722864151,
+          "rightWristX": 104.76676535606384,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 1.2521639147777819e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.7,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "gesture-thanks": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 3e-05,
+      "downEyeOpacity": 0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.6166666666666667,
+          "rightElbowX": 371.1113862544298,
+          "rightWristX": 313.82690351083875,
+          "leftWristX": 711.4330371245742,
+          "maxArmStretchPct": 9.211082219184874e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.05,
+          "rightElbowX": 376.1939370930195,
+          "rightWristX": 323.2607070207596,
+          "leftWristX": 701.6721489578485,
+          "maxArmStretchPct": 2.2099198626612804e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.6333333333333333,
+          "rightElbowX": 365.77411879599094,
+          "rightWristX": 305.9226924665272,
+          "leftWristX": 719.8635941408575,
+          "maxArmStretchPct": 9.852947679966917e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.1,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "idle-weight": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 4e-05,
+      "downEyeOpacity": 0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.6,
+          "rightElbowX": 347.11070658266544,
+          "rightWristX": 286.8867478258908,
+          "leftWristX": 718.8221552595496,
+          "maxArmStretchPct": 7.829405834769432e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 3.4,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 5.1,
+          "rightElbowX": 374.9343739002943,
+          "rightWristX": 307.17741091921926,
+          "leftWristX": 739.1130735687912,
+          "maxArmStretchPct": 1.2628377177303918e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 6.8,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "introduction": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 0.45002,
+      "downEyeOpacity": 0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 360.3204892873764,
+          "rightWristX": 296.0324796438217,
+          "leftWristX": 729.9764955043793,
+          "maxArmStretchPct": 0.4500040930401461,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.5,
+          "rightElbowX": 253.60793203115463,
+          "rightWristX": 192.91361290216446,
+          "leftWristX": 729.4998792726547,
+          "maxArmStretchPct": 0.13765811035137965,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 4.2,
+          "rightElbowX": 260.3215731680393,
+          "rightWristX": 168.91158774495125,
+          "leftWristX": 730.0702137239277,
+          "maxArmStretchPct": 0.3137115718315542,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 7.6499999999999995,
+          "rightElbowX": 258.19916051626205,
+          "rightWristX": 136.1345767378807,
+          "leftWristX": 729.8535116333514,
+          "maxArmStretchPct": 0.29107701478334747,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 9.55,
+          "rightElbowX": 360.6225001811981,
+          "rightWristX": 296.46249651908875,
+          "leftWristX": 729.5425035953522,
+          "maxArmStretchPct": 0.25001669706004037,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "gestures-showcase": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 0.45001,
+      "downEyeOpacity": 0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 360.3204892873764,
+          "rightWristX": 296.0324796438217,
+          "leftWristX": 729.9764955043793,
+          "maxArmStretchPct": 0.4500040930401461,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.1,
+          "rightElbowX": 309.41860020533204,
+          "rightWristX": 87.06119537726045,
+          "leftWristX": 731.8408982641995,
+          "maxArmStretchPct": 0.10030973837682478,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 5.033333333333333,
+          "rightElbowX": 375.3260785937309,
+          "rightWristX": 323.885414108634,
+          "leftWristX": 701.3723900318146,
+          "maxArmStretchPct": 0.07433657519624326,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 6.7,
+          "rightElbowX": 371.3005960267037,
+          "rightWristX": 307.79238117625937,
+          "leftWristX": 741.4170982288197,
+          "maxArmStretchPct": 0.3766715866242665,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 9.55,
+          "rightElbowX": 360.6225001811981,
+          "rightWristX": 296.46249651908875,
+          "leftWristX": 729.5425035953522,
+          "maxArmStretchPct": 0.25001669706004037,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    }
+  },
+  "koyomi-illustration-v6": {
+    "wave": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 3e-05,
+      "downEyeOpacity": 0.0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.4321621621621622,
+          "rightElbowX": 335.06444607675076,
+          "rightWristX": 150.36332999169827,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 1.042079045276978e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.1801351351351352,
+          "rightElbowX": 321.9677401781082,
+          "rightWristX": 267.092581987381,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 2.684451263501586e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.0777027027027026,
+          "rightElbowX": 344.6750290095806,
+          "rightWristX": 129.42704901099205,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 8.15581285840139e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.46,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "point": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 3e-05,
+      "downEyeOpacity": 0.0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.48202702702702704,
+          "rightElbowX": 337.22708036005497,
+          "rightWristX": 151.92416395246983,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 8.52825072783503e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.2133783783783785,
+          "rightElbowX": 329.54250380396843,
+          "rightWristX": 268.33346793055534,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 9.766516795295388e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.0278378378378377,
+          "rightElbowX": 345.36862283945084,
+          "rightWristX": 121.35532742738724,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 1.0209392886650903e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.46,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "fist": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 3e-05,
+      "downEyeOpacity": 0.0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.48202702702702704,
+          "rightElbowX": 331.8388998359442,
+          "rightWristX": 163.6229526847601,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 4.786344498519668e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.23,
+          "rightElbowX": 324.4220524132252,
+          "rightWristX": 259.99862518906593,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 1.878441999725311e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.0278378378378377,
+          "rightElbowX": 347.23074573278427,
+          "rightWristX": 133.96058970689774,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 4.9633684495731245e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.46,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "gesture-present": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 2e-05,
+      "downEyeOpacity": 0.0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.5833333333333334,
+          "rightElbowX": 350.34028935432434,
+          "rightWristX": 151.3922779560089,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 4.143830323322106e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.0333333333333332,
+          "rightElbowX": 346.1047296822071,
+          "rightWristX": 118.91937425732613,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 8.657724626104368e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.05,
+          "rightElbowX": 354.6285993754864,
+          "rightWristX": 172.3463737666607,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 5.758422971791077e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.7,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "gesture-thanks": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 3e-05,
+      "downEyeOpacity": 1.0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 0.6166666666666667,
+          "rightElbowX": 407.0526406764984,
+          "rightWristX": 395.32115238904953,
+          "leftWristX": 629.614959269762,
+          "maxArmStretchPct": 2.2509203523313204e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.865685760974884,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.05,
+          "rightElbowX": 438.43615132570267,
+          "rightWristX": 464.7030697464943,
+          "leftWristX": 559.9324762523174,
+          "maxArmStretchPct": 9.90749111640099e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 1.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.6333333333333333,
+          "rightElbowX": 383.71728071570396,
+          "rightWristX": 346.54634380340576,
+          "leftWristX": 679.1594108641148,
+          "maxArmStretchPct": 6.610135616647028e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.2568376958370209,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.1,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "idle-weight": {
+      "maxFootDisplacementPx": 6e-05,
+      "kneeTravelPx": 13.28958,
+      "kneeDropPx": 4.62,
+      "maxArmStretchPct": 4e-05,
+      "downEyeOpacity": 0.0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.6,
+          "rightElbowX": 347.11070658266544,
+          "rightWristX": 286.8867478258908,
+          "leftWristX": 718.8221552595496,
+          "maxArmStretchPct": 7.829405834769432e-06,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 13.289584159851074,
+          "kneeDropPx": 4.6199951171875,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 3.4,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 5.1,
+          "rightElbowX": 374.9343739002943,
+          "rightWristX": 307.17741091921926,
+          "leftWristX": 739.1130735687912,
+          "maxArmStretchPct": 1.2628377177303918e-05,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 13.289584159851074,
+          "kneeDropPx": 4.6199951171875,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 6.8,
+          "rightElbowX": 361.0,
+          "rightWristX": 297.0,
+          "leftWristX": 729.0,
+          "maxArmStretchPct": 0.0,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "introduction": {
+      "maxFootDisplacementPx": 0.0,
+      "kneeTravelPx": 0.0,
+      "kneeDropPx": 0.0,
+      "maxArmStretchPct": 0.45002,
+      "downEyeOpacity": 0.0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 360.3204892873764,
+          "rightWristX": 296.0324796438217,
+          "leftWristX": 729.9764955043793,
+          "maxArmStretchPct": 0.4500040930401461,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 1.5,
+          "rightElbowX": 322.2319518625736,
+          "rightWristX": 271.5471481978893,
+          "leftWristX": 729.4998792726547,
+          "maxArmStretchPct": 0.1376612873689398,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 4.2,
+          "rightElbowX": 324.3296697437763,
+          "rightWristX": 252.59532645344734,
+          "leftWristX": 730.0702137239277,
+          "maxArmStretchPct": 0.3137115718315542,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 7.6499999999999995,
+          "rightElbowX": 324.15959018468857,
+          "rightWristX": 203.40746504068375,
+          "leftWristX": 729.8535116333514,
+          "maxArmStretchPct": 0.2910798555553651,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 9.55,
+          "rightElbowX": 360.6225001811981,
+          "rightWristX": 296.46249651908875,
+          "leftWristX": 729.5425035953522,
+          "maxArmStretchPct": 0.25001669706004037,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    },
+    "gestures-showcase": {
+      "maxFootDisplacementPx": 6e-05,
+      "kneeTravelPx": 14.49773,
+      "kneeDropPx": 5.04001,
+      "maxArmStretchPct": 0.45001,
+      "downEyeOpacity": 1.0,
+      "leastOpaqueRightHandLayer": 1.0,
+      "stages": [
+        {
+          "time": 0.0,
+          "rightElbowX": 360.3204892873764,
+          "rightWristX": 296.0324796438217,
+          "leftWristX": 729.9764955043793,
+          "maxArmStretchPct": 0.4500040930401461,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 2.1,
+          "rightElbowX": 352.95884788036346,
+          "rightWristX": 125.53304767608643,
+          "leftWristX": 731.8408982641995,
+          "maxArmStretchPct": 0.10030717318254556,
+          "maxFootDisplacementPx": 3.814697265625e-06,
+          "kneeTravelPx": 3.918487310409546,
+          "kneeDropPx": 1.362213134765625,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 5.033333333333333,
+          "rightElbowX": 437.34713435173035,
+          "rightWristX": 464.84558314085007,
+          "leftWristX": 560.1577154994011,
+          "maxArmStretchPct": 0.07434078938719502,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 1.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 6.7,
+          "rightElbowX": 371.3005960267037,
+          "rightWristX": 307.79238117625937,
+          "leftWristX": 741.4170982288197,
+          "maxArmStretchPct": 0.3766715866242665,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 14.497733116149902,
+          "kneeDropPx": 5.040008544921875,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        },
+        {
+          "time": 9.55,
+          "rightElbowX": 360.6225001811981,
+          "rightWristX": 296.46249651908875,
+          "leftWristX": 729.5425035953522,
+          "maxArmStretchPct": 0.25001669706004037,
+          "maxFootDisplacementPx": 0.0,
+          "kneeTravelPx": 0.0,
+          "kneeDropPx": 0.0,
+          "downEyeOpacity": 0.0,
+          "opaqueRightHandLayer": 1.0
+        }
+      ]
+    }
+  },
+  "v6InnerElbowShiftAtHighlightedPoseSourcePx": {
+    "wave": 65.68,
+    "point": 64.0,
+    "fist": 67.88
+  },
+  "verificationUnits": "Original illustration pixels; shoulder/elbow/wrist are rig pivots. Shoe tests cover the vertices at y >= 1389.",
+  "v5ModelCommit": "be36b42274cb41e977ebd4cae37a9e487e788296",
+  "artReferenceCommit": "5e4e290377297db63220a0a1584456de6b9cda18"
+}

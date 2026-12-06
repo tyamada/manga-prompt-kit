@@ -1,0 +1,353 @@
+{
+  "version": "全身原画版 v6",
+  "baselineModelCommit": "be36b42274cb41e977ebd4cae37a9e487e788296",
+  "artReferenceCommit": "5e4e290377297db63220a0a1584456de6b9cda18",
+  "vTubeStudioVersion": "1.35.10",
+  "capturedWindowAndAppAudio": true,
+  "cameraWasUsed": false,
+  "audioVideoOffsetEdited": false,
+  "recordingSha256": "dd2349826caf699cfd3ba7679f8924781351cb2b5cf44f5e287949f6258d2225",
+  "videoDurationSec": 40.84,
+  "expressionChecks": [
+    {
+      "name": "ノーマル",
+      "activated": true,
+      "returnedToNeutral": true
+    },
+    {
+      "name": "嬉しい",
+      "activated": true,
+      "returnedToNeutral": true
+    },
+    {
+      "name": "びっくり",
+      "activated": true,
+      "returnedToNeutral": true
+    },
+    {
+      "name": "ひらめき",
+      "activated": true,
+      "returnedToNeutral": true
+    },
+    {
+      "name": "やってみよう！",
+      "activated": true,
+      "returnedToNeutral": true
+    },
+    {
+      "name": "気づいた",
+      "activated": true,
+      "returnedToNeutral": true
+    }
+  ],
+  "phases": [
+    {
+      "kind": "idle",
+      "name": "待機中の重心移動",
+      "apiStartRelativeToRecorderCallbackSec": 0.943768,
+      "videoChapterStartSec": 0,
+      "videoChapterEndSec": 7.33,
+      "ranges": {
+        "ParamRigWeightShift": [
+          -0.66,
+          0.65987
+        ],
+        "ParamRigPalmTurnR": [
+          0,
+          0
+        ],
+        "ParamRigBowTorso": [
+          0,
+          0
+        ],
+        "ParamRigBowHead": [
+          0,
+          0
+        ],
+        "ParamRigBowGaze": [
+          0,
+          0
+        ],
+        "ParamEyeLOpen": [
+          1,
+          1
+        ],
+        "ParamEyeROpen": [
+          1,
+          1
+        ],
+        "ParamMouthOpenY": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "present",
+      "name": "手のひらを返して説明",
+      "apiStartRelativeToRecorderCallbackSec": 7.257768,
+      "videoChapterStartSec": 7.33,
+      "videoChapterEndSec": 10.589,
+      "ranges": {
+        "ParamRigWeightShift": [
+          -0.54544,
+          0.65987
+        ],
+        "ParamRigPalmTurnR": [
+          0,
+          1
+        ],
+        "ParamRigBowTorso": [
+          0,
+          0
+        ],
+        "ParamRigBowHead": [
+          0,
+          0
+        ],
+        "ParamRigBowGaze": [
+          0,
+          0
+        ],
+        "ParamEyeLOpen": [
+          1,
+          1
+        ],
+        "ParamEyeROpen": [
+          1,
+          1
+        ],
+        "ParamMouthOpenY": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "bow",
+      "name": "お礼のおじぎ",
+      "apiStartRelativeToRecorderCallbackSec": 10.471768,
+      "videoChapterStartSec": 10.589,
+      "videoChapterEndSec": 13.105,
+      "ranges": {
+        "ParamRigWeightShift": [
+          -0.4415,
+          0.62137
+        ],
+        "ParamRigPalmTurnR": [
+          0,
+          0
+        ],
+        "ParamRigBowTorso": [
+          0,
+          1
+        ],
+        "ParamRigBowHead": [
+          0,
+          1
+        ],
+        "ParamRigBowGaze": [
+          0,
+          1
+        ],
+        "ParamEyeLOpen": [
+          1,
+          1
+        ],
+        "ParamEyeROpen": [
+          1,
+          1
+        ],
+        "ParamMouthOpenY": [
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "kind": "original-intro",
+      "name": "既存の自己紹介と3動作",
+      "apiStartRelativeToRecorderCallbackSec": 12.969768,
+      "videoChapterStartSec": 13.105,
+      "videoChapterEndSec": 23.17,
+      "ranges": {
+        "ParamRigWeightShift": [
+          -0.65989,
+          0.65987
+        ],
+        "ParamRigPalmTurnR": [
+          0,
+          0
+        ],
+        "ParamRigBowTorso": [
+          0,
+          0
+        ],
+        "ParamRigBowHead": [
+          0,
+          0
+        ],
+        "ParamRigBowGaze": [
+          0,
+          0
+        ],
+        "ParamEyeLOpen": [
+          0,
+          1
+        ],
+        "ParamEyeROpen": [
+          0,
+          1
+        ],
+        "ParamMouthOpenY": [
+          0,
+          0.88
+        ]
+      },
+      "audioMatch": [
+        {
+          "referenceWindowSec": [
+            0.4,
+            1.8
+          ],
+          "audioStartSec": 13.091563,
+          "correlation": 0.934
+        },
+        {
+          "referenceWindowSec": [
+            3.1,
+            5.2
+          ],
+          "audioStartSec": 13.091563,
+          "correlation": 0.9774
+        },
+        {
+          "referenceWindowSec": [
+            6.9,
+            8.86
+          ],
+          "audioStartSec": 13.091563,
+          "correlation": 0.9958
+        }
+      ],
+      "estimatedMouthOnsetSec": 13.105,
+      "mouthFitCorrelation": 0.543,
+      "mouthFitMethod": "Approximate visual fit of mouth-region darkness to API parameter values.",
+      "blinkSamples": 9,
+      "mouthOpenSamples": 122
+    },
+    {
+      "kind": "new-intro",
+      "name": "採用音声Iと新しい3動作",
+      "apiStartRelativeToRecorderCallbackSec": 23.037768,
+      "videoChapterStartSec": 23.17,
+      "videoChapterEndSec": 33.423,
+      "ranges": {
+        "ParamRigWeightShift": [
+          -0.72,
+          0.71969
+        ],
+        "ParamRigPalmTurnR": [
+          0,
+          1
+        ],
+        "ParamRigBowTorso": [
+          0,
+          1
+        ],
+        "ParamRigBowHead": [
+          0,
+          1
+        ],
+        "ParamRigBowGaze": [
+          0,
+          1
+        ],
+        "ParamEyeLOpen": [
+          0,
+          1
+        ],
+        "ParamEyeROpen": [
+          0,
+          1
+        ],
+        "ParamMouthOpenY": [
+          0,
+          0.88
+        ]
+      },
+      "audioMatch": [
+        {
+          "referenceWindowSec": [
+            0.4,
+            1.8
+          ],
+          "audioStartSec": 23.182188,
+          "correlation": 0.9427
+        },
+        {
+          "referenceWindowSec": [
+            3.1,
+            5.2
+          ],
+          "audioStartSec": 23.182188,
+          "correlation": 0.9822
+        },
+        {
+          "referenceWindowSec": [
+            6.9,
+            8.86
+          ],
+          "audioStartSec": 23.182188,
+          "correlation": 0.9977
+        }
+      ],
+      "estimatedMouthOnsetSec": 23.17,
+      "mouthFitCorrelation": 0.573,
+      "mouthFitMethod": "Approximate visual fit of mouth-region darkness to API parameter values.",
+      "blinkSamples": 9,
+      "mouthOpenSamples": 122
+    },
+    {
+      "kind": "idle-after",
+      "name": "待機への復帰",
+      "apiStartRelativeToRecorderCallbackSec": 33.290768,
+      "videoChapterStartSec": 33.423,
+      "videoChapterEndSec": 40.76,
+      "ranges": {
+        "ParamRigWeightShift": [
+          -0.66,
+          0.6045
+        ],
+        "ParamRigPalmTurnR": [
+          0,
+          0
+        ],
+        "ParamRigBowTorso": [
+          0,
+          0
+        ],
+        "ParamRigBowHead": [
+          0,
+          0
+        ],
+        "ParamRigBowGaze": [
+          0,
+          0
+        ],
+        "ParamEyeLOpen": [
+          1,
+          1
+        ],
+        "ParamEyeROpen": [
+          1,
+          1
+        ],
+        "ParamMouthOpenY": [
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}

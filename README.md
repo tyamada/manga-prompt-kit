@@ -149,10 +149,18 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 
 ## 小坂こよみLive2Dモデル
 
-**最新のVTube Studio公開開発版 v27** · [モデル詳細](live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) · [配布ZIP](live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity-sdk50.zip) · [音声付き紹介動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-v27-introduction)
+**VTube Studio用 全身原画版 v9** · [モデル詳細](live2d/koyomi/development/illustration-fullbody-v9/README.md) · [配布ZIP（SDK 5.0）](live2d/koyomi/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50.zip) · [採用音声I付き実機動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9)
+
+手のひら返しの指先の二重線を修正し、Mac版VTube Studioで採用音声Iと一緒に確認しました。指差しの手は65×146原画pxで、v8と一致します。
+
+[返す途中のコマ送り](live2d/koyomi/development/illustration-fullbody-v9/preview/v8-v9-native-palm-turn.jpg) · [戻す途中のコマ送り](live2d/koyomi/development/illustration-fullbody-v9/preview/v8-v9-native-palm-return.jpg) · [指差しの測定結果](live2d/koyomi/development/illustration-fullbody-v9/verification/verification-v9-core.json)
+
+独自のモデル・編集素材・映像は権利を有する範囲でCC BY 4.0を適用します。動画の **VOICEVOX:春日部つむぎ（採用音声I）** は適用対象外です。[利用条件](live2d/koyomi/LICENSE.md)
 
 <details>
 <summary>過去版と開発履歴</summary>
+
+**VTube Studio全身版 v27** · [モデル詳細](live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) · [配布ZIP](live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity-sdk50.zip) · [音声付き紹介動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-v27-introduction)
 
 ### VTube Studio用 v3
 

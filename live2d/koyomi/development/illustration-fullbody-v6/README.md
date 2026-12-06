@@ -1,0 +1,39 @@
+# 小坂こよみ 全身原画版 v6
+
+[編集用CMO3](koyomi-illustration-v6.cmo3) · [VTube Studio用 SDK 5.0 ZIP](koyomi-illustration-v6-vts-sdk50.zip) · [ランタイム入口](runtime/koyomi-illustration-v6/koyomi-illustration-v6.model3.json) · [導入手順](runtime/koyomi-illustration-v6/INSTALL.md)
+
+[v5の始点・中間点・終点の立ち絵40ポーズ](../illustration-fullbody-v5/intent-pose-sheets/README.md)を基準に、v5を残したまま次の開発版に反映しました。
+
+| 動作 | v6で反映した姿勢 | 同じ画角の比較 |
+| --- | --- | --- |
+| 手振り | 右ひじを体側へ寄せ、手を顔の近くで振る | [5姿勢](preview/comparisons/wave-comparison.jpg) |
+| 指立て | 上腕を体側へ寄せ、ひじを深く曲げて指を掲げる | [5姿勢](preview/comparisons/point-comparison.jpg) |
+| ガッツポーズ | ひじを外へ張りすぎず、こぶしを肩の近くに上げる | [5姿勢](preview/comparisons/fist-comparison.jpg) |
+| 説明 | 立ち絵から切り出した上向きの手のひらを使う。返す途中も不透明な手を残す | [5姿勢](preview/comparisons/gesture-present-comparison.jpg) |
+| お礼 | 下向きの目を使い、左右の手と袖口を太ももの前へ寄せる | [5姿勢](preview/comparisons/gesture-thanks-comparison.jpg) |
+| 待機時の重心移動 | 腰に連動して左右のひざを動かし、足元を固定する | [5姿勢](preview/comparisons/idle-weight-comparison.jpg) |
+| 自己紹介 | 手振り・指立て・ガッツポーズに同じ腕の変更を反映 | [5姿勢](preview/comparisons/introduction-comparison.jpg) |
+| 説明・お礼・待機の通し | 手の向き、視線、両手とひざの動きを通しに反映 | [5姿勢](preview/comparisons/gestures-showcase-comparison.jpg) |
+
+[6動作のv5・v6比較動画（無音）](preview/koyomi-v5-v6-poses-comparison.mp4) · [比較一覧1](preview/comparisons/overview-1.jpg) · [比較一覧2](preview/comparisons/overview-2.jpg) · [Cubism Core測定](verification/verification-v6-geometry.json)
+
+Cubism Coreでv5とv6を同じ固定画角・倍率・モーション時刻で描画しました。3つの身振りの代表姿勢では、右ひじの関節中心が原画座標で約64〜68px体側に寄りました。単独モーションのおじぎ・説明・3つの身振りで、左右の上腕・前腕の長さを維持しています。待機中にひざは最大約13.3原画px動き、靴周辺の頂点は固定されています（浮動小数点の差は0.001原画px未満）。
+
+## Mac版VTube Studioでの確認
+
+[採用音声I付き実機動画](preview/koyomi-illustration-v6-native-voice-i.mp4) · [チャプター字幕](preview/koyomi-illustration-v6-native-voice-i.vtt) · [実機のコマ送り](preview/v6-native-frames.jpg) · [実機検証記録](verification/verification-v6-native.json)
+
+| 時刻の目安 | 内容 |
+| --- | --- |
+| 0:00 | 腰とひざの重心移動 |
+| 0:07 | 手のひらを返して説明 |
+| 0:11 | 視線と両手を下げるお礼 |
+| 0:13 | 採用音声I付きの自己紹介（手振り・指立て・ガッツポーズ） |
+| 0:23 | 採用音声I付きの説明・お礼・重心移動 |
+| 0:33 | 待機への復帰 |
+
+Steam版VTube Studio 1.35.10で公式APIにより、モーション、6表情の切り替えと解除、待機への復帰を確認しました。2本の通しモーションの口パク・左右のまばたき・呼吸のカーブはv5と同一です。実機動画はウィンドウとアプリ音声の同時録画原本で、動画側で同期補正を行っていません。採用音声Iの冒頭・中盤・終盤を収録音声と波形照合しました。実カメラ、マイク、物理キーの入力は未検証です。
+
+モデル・独自の素材・モーション・映像部分は権利を有する範囲で[CC BY 4.0](../../LICENSE.md)です。動画の音声は **VOICEVOX:春日部つむぎ（採用音声I）** で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [春日部つむぎの利用規約](https://tsumugi-official.studio.site/rule)
+
+[リグとモーションの作成元](source/)には、立ち絵から切り出した手のひらと下向きの目を同梱しています。
