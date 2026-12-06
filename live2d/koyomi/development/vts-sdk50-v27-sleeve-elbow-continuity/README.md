@@ -16,6 +16,8 @@ MacのSteam版VTube Studioで採用音声I付きの紹介モーションを再�
 
 ## モデルと利用条件
 
+[VTube Studio用 SDK 5.0 ZIP](koyomi-vts-v27-sleeve-elbow-continuity-sdk50.zip)を展開し、モデルフォルダーをVTube Studioの Live2DModels に入れてください。
+
 [Cubism編集データ](koyomi-vts-v27.cmo3) · [VTube Studio用SDK 5.0モデル](koyomi-vts-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity.model3.json)
 
 独自の立ち絵、モデル、モーション、映像部分は権利の存在と保有の範囲で[CC BY 4.0](../../LICENSE.md)です。確認動画の合成音声は **VOICEVOX:春日部つむぎ（採用音声I）** です。音声には[モデル同梱の利用条件](koyomi-vts-v27-sleeve-elbow-continuity/LICENSE.md)に記載したVOICEVOXと春日部つむぎの規約が適用されます。

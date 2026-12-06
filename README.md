@@ -149,6 +149,11 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 
 ## 小坂こよみLive2Dモデル
 
+**最新のVTube Studio公開開発版 v27** · [モデル詳細](live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) · [配布ZIP](live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity-sdk50.zip) · [音声付き紹介動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-v27-introduction)
+
+<details>
+<summary>過去版と開発履歴</summary>
+
 ### VTube Studio用 v3
 
 [左右の眉と胴体・呼吸を調整した開発版v3](live2d/koyomi/development/vts-sdk50-v3-tracking/README.md) · [SDK 5.0モデルZIP](live2d/koyomi/development/vts-sdk50-v3-tracking/koyomi-vts-v3-sdk50.zip) · [公開動画と測定結果](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)
@@ -194,9 +199,18 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 </details>
 
+</details>
+
 <a name="瀬尾凪live2d口リグ試作"></a>
 
 ## 瀬尾凪Live2Dモデル
+
+**最新の全身トラッキング版 v17** · [モデル詳細](live2d/nagi/development/nagi-fullbody-temple-v17/README.md) · [配布ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [音声付き紹介動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction)
+
+[マイク確認用ZIP](live2d/nagi/development/nagi-v17-mic-check/nagi-v17-mic-check-vtube-studio-sdk50.zip) · [導入手順](live2d/nagi/development/nagi-v17-mic-check/)。実カメラ・実マイク・物理キーボードは未確認です。
+
+<details>
+<summary>過去版と開発履歴</summary>
 
 『ためし部』瀬尾凪の正面モデルです。Cubism Viewerで口パクと左右独立のまばたきを確認しました。
 
@@ -303,14 +317,6 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
-**凪の全身モデル v17**
-
-- **全身トラッキング版**　カメラの顔と口の動きを使う設定です。[VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [編集データ・こめかみと耳の比較](live2d/nagi/development/nagi-fullbody-temple-v17/)
-- **動作紹介**　「あいさつ」「説明」「お礼」と顔の動きを、波音リツのナレーション付きで紹介します。[公開動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction)
-- **マイク確認用**　マイク音量を口の開閉に割り当てた別モデルです。[VTube Studio用ZIP](live2d/nagi/development/nagi-v17-mic-check/nagi-v17-mic-check-vtube-studio-sdk50.zip) · [設定・導入手順](live2d/nagi/development/nagi-v17-mic-check/)
-
-Steam版VTube Studioで両モデルの読み込みを確認済みです。全身トラッキング版ではAPIの模擬入力と3動作を確認しました。実カメラによる追従、実マイクでの発声への反応、物理キーボードでの操作は未確認です。
-
 [凪の全身トラッキング v16](live2d/nagi/development/nagi-fullbody-transitions-v16/)で「説明」から「あいさつ」に切り替えるときの腕の落ち込みを抑えました。[修正前後の比較動画](live2d/nagi/development/nagi-fullbody-transitions-v16/nagi-v15-v16-present-to-wave.mp4)と[VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-fullbody-transitions-v16/nagi-v16-fullbody-vtube-studio-sdk50.zip)を収録しています。
 
 [凪の全身トラッキング v15](live2d/nagi/development/nagi-fullbody-transitions-v15/)で「あいさつ」から「説明」に切り替えるときの腕の落ち込みを抑えました。[修正前後の比較動画](live2d/nagi/development/nagi-fullbody-transitions-v15/nagi-v14-v15-wave-to-present.mp4)と[VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-fullbody-transitions-v15/nagi-v15-fullbody-vtube-studio-sdk50.zip)を収録しています。
@@ -373,9 +379,16 @@ Steam版VTube Studioで両モデルの読み込みを確認済みです。全身
 
 [凪v32の全身と手の演技](live2d/nagi/development/nagi-angle-xyz-v32/)に、VTube Studio用モデル、比較動画と音声付き通し再生を収録しています。
 
+</details>
+
 <a name="三輪くるみのlive2d"></a>
 
 ## 三輪くるみLive2Dモデル
+
+**最新のVTube Studio公開開発版 v5** · [モデル詳細](live2d/kurumi/development/vts-sdk50-v5-forehead/README.md) · [配布ZIP](live2d/kurumi/development/vts-sdk50-v5-forehead/vts-sdk50-v5-forehead.zip) · [音声付き紹介動画（v4）](https://tyamada.github.io/manga-prompt-kit/#kurumi-v4-introduction)
+
+<details>
+<summary>過去版と開発履歴</summary>
 
 VTube Studio用開発版 v4は、SDK 5.0対応です。左右の眉と胴体X・Yの追従を調整し、MacのSteam版で公式API入力を確認しました。
 
@@ -384,13 +397,22 @@ VTube Studio用開発版 v4は、SDK 5.0対応です。左右の眉と胴体X・
 - [追従比較動画と四国めたんの音声付き紹介](https://tyamada.github.io/manga-prompt-kit/#kurumi-v4-tracking)
 - [利用条件](live2d/kurumi/development/vts-sdk50-v4-tracking/LICENSE.md)
 
+</details>
+
 <a name="折原すみれlive2d"></a>
 
 ## 折原すみれLive2Dモデル
 
+**最新のVTube Studio公開開発版 v12** · [モデル詳細](live2d/sumire/v12-vts-tracking/README.md) · [配布ZIP](live2d/sumire/v12-vts-tracking/sumire-v12-vtube-studio-sdk50.zip) · [音声付き紹介動画](https://tyamada.github.io/manga-prompt-kit/#sumire-v12-introduction)
+
+<details>
+<summary>過去版と開発履歴</summary>
+
 [v11 VTube Studio開発版](live2d/sumire/v11-vtube-studio/README.md)を用意しました。SDK 5.0で書き出し、WindowsのSteam版で読み込み・紹介モーション再生・公式APIによる合成入力を確認しました。調整済み設定を収録し、両目・片目の短いまばたきの測定結果を公開しています。カメラ・マイクによる追従は未検証です。[モデルZIP](live2d/sumire/v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v11-vtube-studio/VTube-Studio.md) · [音声付き比較試写](live2d/sumire/v11-vtube-studio/sumire-v10-v11-comparison.mp4)
 
 [v12 VTube Studio開発版](live2d/sumire/v12-vts-tracking/README.md)では左右の眉入力を分け、胸元に小さな胴体X・Yの動きを追加しました。WindowsのSteam版で公式APIによる追従と紹介モーションの再生を確認しました。実カメラ・実マイクは未検証です。[モデルZIP](live2d/sumire/v12-vts-tracking/sumire-v12-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v12-vts-tracking/VTube-Studio.md) · [比較と音声付き紹介](https://tyamada.github.io/manga-prompt-kit/#sumire-v12-tracking)
+
+</details>
 
 ## 制作資料
 
