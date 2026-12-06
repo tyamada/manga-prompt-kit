@@ -308,11 +308,13 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
-[凪の全身トラッキング v17](live2d/nagi/development/nagi-fullbody-temple-v17/)で斜め向きのこめかみと耳の境目を補修しました。[比較画像](live2d/nagi/development/nagi-fullbody-temple-v17/v17-temple-comparison.png) · [比較動画](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v16-v17-temple-comparison.mp4) · [VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip)
+**凪の全身モデル v17**
 
-[凪v17の動作紹介動画・波音リツの音声付き](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-introduction-ritsu.mp4)で、あいさつ・説明・お礼と顔の動きを確認できます。
+- **全身トラッキング版**　カメラの顔と口の動きを使う設定です。[VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [編集データ・こめかみと耳の比較](live2d/nagi/development/nagi-fullbody-temple-v17/)
+- **動作紹介**　「あいさつ」「説明」「お礼」と顔の動きを、波音リツのナレーション付きで紹介します。[公開動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction)
+- **マイク確認用**　マイク音量を口の開閉に割り当てた別モデルです。[VTube Studio用ZIP](live2d/nagi/development/nagi-v17-mic-check/nagi-v17-mic-check-vtube-studio-sdk50.zip) · [設定・導入手順](live2d/nagi/development/nagi-v17-mic-check/)
 
-[凪v17のマイク確認用モデル](live2d/nagi/development/nagi-v17-mic-check/)は、マイク音量を口の開閉に割り当てた別モデルです。[VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-v17-mic-check/nagi-v17-mic-check-vtube-studio-sdk50.zip)を収録しました。実際の発声への反応は未検証です。
+Steam版VTube Studioで両モデルの読み込みを確認済みです。全身トラッキング版ではAPIの模擬入力と3動作を確認しました。実カメラによる追従、実マイクでの発声への反応、物理キーボードでの操作は未確認です。
 
 [凪の全身トラッキング v16](live2d/nagi/development/nagi-fullbody-transitions-v16/)で「説明」から「あいさつ」に切り替えるときの腕の落ち込みを抑えました。[修正前後の比較動画](live2d/nagi/development/nagi-fullbody-transitions-v16/nagi-v15-v16-present-to-wave.mp4)と[VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-fullbody-transitions-v16/nagi-v16-fullbody-vtube-studio-sdk50.zip)を収録しています。
 

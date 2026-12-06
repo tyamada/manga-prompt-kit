@@ -8,6 +8,6 @@
 2. モデル一覧から `nagi-v17-mic-check` を選びます。
 3. VTube Studioのリップシンク設定で使用するマイクを選び、マイク入力を有効にします。無音時と発声時で口の開きが変わるか確認します。[VTube Studio公式のリップシンク設定](https://github.com/DenchiSoft/VTubeStudio/wiki/Lipsync)
 
-Steam版 VTube Studio 1.35.10で、公開版v17と確認用モデルをそれぞれ読み込めることを確認済みです。実際の発声に対する反応と音量のしきい値は未検証です。
+Steam版 VTube Studio 1.35.10で両モデルの読み込みを確認済みです。実際の発声に対する反応と音量のしきい値は未検証です。[公開ページのマイク確認用ZIP](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-mic-check)
 
 瀬尾凪／こまいろ日和。[利用条件](../../LICENSE.md)
