@@ -1,0 +1,322 @@
+{
+  "sourceVersion": "全身原画版 v9",
+  "vTubeStudioVersion": "1.35.10",
+  "capture": "Window and VTube Studio app audio via ScreenCaptureKit",
+  "cameraUsed": false,
+  "microphoneRecorded": false,
+  "audioVideoOffsetEdited": false,
+  "videoSize": [
+    1280,
+    856
+  ],
+  "videoFrameCount": 1651,
+  "durationSec": 28.753333,
+  "recordingSha256": "fd075821bd69083d0c24efc78ea7f224f56c52eadcdef929de6d1d285c144c73",
+  "voiceCredit": "VOICEVOX:春日部つむぎ（採用音声I）",
+  "phases": [
+    {
+      "kind": "intro",
+      "apiSamples": 605,
+      "triggerSec": 0.9648,
+      "audioMatch": [
+        {
+          "referenceWindowSec": [
+            0.4,
+            1.8
+          ],
+          "recordingSpeechStartSec": 1.092083,
+          "correlation": 0.91062
+        },
+        {
+          "referenceWindowSec": [
+            3.1,
+            5.2
+          ],
+          "recordingSpeechStartSec": 1.092083,
+          "correlation": 0.900761
+        },
+        {
+          "referenceWindowSec": [
+            6.9,
+            8.68
+          ],
+          "recordingSpeechStartSec": 1.091958,
+          "correlation": 0.894034
+        }
+      ],
+      "apiMouthFit": {
+        "correlation": 0.99857,
+        "motionTimelineMinusRecordedAudioSec": -0.108,
+        "method": "Correlation of API mouth values against the authored mouth curve and recorded sound alignment. Measures API timing, not pixel onset."
+      },
+      "wavePhaseTransitions": [
+        {
+          "sec": 1.01977,
+          "phase": 0
+        },
+        {
+          "sec": 1.11677,
+          "phase": 0.25
+        },
+        {
+          "sec": 1.21677,
+          "phase": 0.5
+        },
+        {
+          "sec": 1.33377,
+          "phase": 0.75
+        },
+        {
+          "sec": 1.45077,
+          "phase": 1
+        },
+        {
+          "sec": 3.01677,
+          "phase": 0.75
+        },
+        {
+          "sec": 3.13377,
+          "phase": 0.5
+        },
+        {
+          "sec": 3.25077,
+          "phase": 0.25
+        },
+        {
+          "sec": 3.36777,
+          "phase": 0
+        }
+      ]
+    },
+    {
+      "kind": "palm",
+      "apiSamples": 604,
+      "triggerSec": 11.3488,
+      "audioMatch": [
+        {
+          "referenceWindowSec": [
+            0.4,
+            1.8
+          ],
+          "recordingSpeechStartSec": 11.459958,
+          "correlation": 0.947163
+        },
+        {
+          "referenceWindowSec": [
+            3.1,
+            5.2
+          ],
+          "recordingSpeechStartSec": 11.459958,
+          "correlation": 0.981576
+        },
+        {
+          "referenceWindowSec": [
+            6.9,
+            8.68
+          ],
+          "recordingSpeechStartSec": 11.459958,
+          "correlation": 0.9944
+        }
+      ],
+      "apiMouthFit": {
+        "correlation": 0.99857,
+        "motionTimelineMinusRecordedAudioSec": -0.11,
+        "method": "Correlation of API mouth values against the authored mouth curve and recorded sound alignment. Measures API timing, not pixel onset."
+      },
+      "recordedPalmKeySequence": [
+        0.0,
+        0.08,
+        0.16,
+        0.23,
+        0.32,
+        0.47,
+        0.66,
+        1.0,
+        0.66,
+        0.47,
+        0.32,
+        0.23,
+        0.16,
+        0.08,
+        0.0
+      ],
+      "samplesWithBetweenCelValues": 0,
+      "palmTurnKeys": [
+        {
+          "phase": 0,
+          "firstSec": 11.36777,
+          "lastSec": 21.45077
+        },
+        {
+          "phase": 0.08,
+          "firstSec": 12.76677,
+          "lastSec": 14.54977
+        },
+        {
+          "phase": 0.16,
+          "firstSec": 12.81677,
+          "lastSec": 14.51677
+        },
+        {
+          "phase": 0.23,
+          "firstSec": 12.86677,
+          "lastSec": 14.46677
+        },
+        {
+          "phase": 0.32,
+          "firstSec": 12.91677,
+          "lastSec": 14.43377
+        },
+        {
+          "phase": 0.47,
+          "firstSec": 12.96677,
+          "lastSec": 14.38377
+        },
+        {
+          "phase": 0.66,
+          "firstSec": 13.04977,
+          "lastSec": 14.28477
+        },
+        {
+          "phase": 1,
+          "firstSec": 13.23377,
+          "lastSec": 14.11677
+        }
+      ],
+      "palmTurnSamples": [
+        {
+          "threshold": 0.05,
+          "firstSec": 12.76677,
+          "lastSec": 14.54977
+        },
+        {
+          "threshold": 0.16,
+          "firstSec": 12.86677,
+          "lastSec": 14.46677
+        },
+        {
+          "threshold": 0.34,
+          "firstSec": 12.96677,
+          "lastSec": 14.38377
+        },
+        {
+          "threshold": 0.66,
+          "firstSec": 13.04977,
+          "lastSec": 14.28477
+        },
+        {
+          "threshold": 0.96,
+          "firstSec": 13.23377,
+          "lastSec": 14.11677
+        }
+      ]
+    },
+    {
+      "kind": "point",
+      "triggerSec": 21.6978,
+      "apiSamples": 178,
+      "firstPointShapeSec": 22.21677,
+      "lastPointShapeSec": 23.75077,
+      "maxElbowDegrees": 137.27999877929688
+    }
+  ],
+  "matchedFrameReview": [
+    {
+      "segment": "turn",
+      "frames": [
+        {
+          "v8Sec": 12.996667,
+          "v9Sec": 13.13,
+          "sleeveMaskDistance": 21
+        },
+        {
+          "v8Sec": 13.013333,
+          "v9Sec": 13.146667,
+          "sleeveMaskDistance": 18
+        },
+        {
+          "v8Sec": 13.031667,
+          "v9Sec": 13.163333,
+          "sleeveMaskDistance": 4
+        },
+        {
+          "v8Sec": 13.048333,
+          "v9Sec": 13.18,
+          "sleeveMaskDistance": 4
+        },
+        {
+          "v8Sec": 13.066667,
+          "v9Sec": 13.196667,
+          "sleeveMaskDistance": 2
+        },
+        {
+          "v8Sec": 13.083333,
+          "v9Sec": 13.215,
+          "sleeveMaskDistance": 3
+        },
+        {
+          "v8Sec": 13.101667,
+          "v9Sec": 13.231667,
+          "sleeveMaskDistance": 7
+        },
+        {
+          "v8Sec": 13.118333,
+          "v9Sec": 13.25,
+          "sleeveMaskDistance": 4
+        }
+      ]
+    },
+    {
+      "segment": "return",
+      "frames": [
+        {
+          "v8Sec": 14.283333,
+          "v9Sec": 14.415,
+          "sleeveMaskDistance": 20
+        },
+        {
+          "v8Sec": 14.3,
+          "v9Sec": 14.433333,
+          "sleeveMaskDistance": 20
+        },
+        {
+          "v8Sec": 14.318333,
+          "v9Sec": 14.45,
+          "sleeveMaskDistance": 22
+        },
+        {
+          "v8Sec": 14.335,
+          "v9Sec": 14.468333,
+          "sleeveMaskDistance": 17
+        },
+        {
+          "v8Sec": 14.351667,
+          "v9Sec": 14.485,
+          "sleeveMaskDistance": 16
+        },
+        {
+          "v8Sec": 14.37,
+          "v9Sec": 14.505,
+          "sleeveMaskDistance": 16
+        },
+        {
+          "v8Sec": 14.403333,
+          "v9Sec": 14.523333,
+          "sleeveMaskDistance": 5
+        },
+        {
+          "v8Sec": 14.423333,
+          "v9Sec": 14.541667,
+          "sleeveMaskDistance": 51
+        }
+      ]
+    }
+  ],
+  "nativePointFrameSec": 23.296667,
+  "baselineCommit": "ce1a3c3be2dffbbeea9cdc668b0c0d91e93ae3d6",
+  "visualReview": {
+    "palmTurn": "Compared consecutive v9 frames against v8 frames matched by sleeve silhouette. Duplicate fingertip lines in the v8 target frames were absent in the corresponding v9 frames, and the cuff joined the wrist.",
+    "point": "The right hand with the extended index finger was visible in the app. Original point art was untouched.",
+    "timing": "Audio was compared with original adopted voice I. apiMouthFit measures API value timing and does not measure delay from the image pixels."
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "koyomi-illustration-v9.moc3",
+    "DisplayInfo": "koyomi-illustration-v9.cdi3.json",
+    "Textures": [
+      "textures/texture_0.png"
+    ],
+    "Motions": {
+      "Wave": [
+        {
+          "File": "motions/wave.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Point": [
+        {
+          "File": "motions/point.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Fist": [
+        {
+          "File": "motions/fist.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Intro": [
+        {
+          "File": "motions/introduction.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Present": [
+        {
+          "File": "motions/gesture-present.motion3.json"
+        }
+      ],
+      "Thanks": [
+        {
+          "File": "motions/gesture-thanks.motion3.json"
+        }
+      ],
+      "IdleWeight": [
+        {
+          "File": "motions/idle-weight.motion3.json"
+        }
+      ],
+      "GestureShowcase": [
+        {
+          "File": "motions/gestures-showcase.motion3.json"
+        }
+      ]
+    },
+    "Expressions": [
+      {
+        "Name": "ノーマル",
+        "File": "expressions/01_normal.exp3.json"
+      },
+      {
+        "Name": "嬉しい",
+        "File": "expressions/02_happy.exp3.json"
+      },
+      {
+        "Name": "びっくり",
+        "File": "expressions/03_surprised.exp3.json"
+      },
+      {
+        "Name": "ひらめき",
+        "File": "expressions/04_idea.exp3.json"
+      },
+      {
+        "Name": "やってみよう！",
+        "File": "expressions/05_try.exp3.json"
+      },
+      {
+        "Name": "気づいた",
+        "File": "expressions/06_noticed.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}
