@@ -1,0 +1,393 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の回転 Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "髪揺れ　横"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "髪揺れ　後"
+		},
+		{
+			"Id": "ParamRigWeightShift",
+			"GroupId": "",
+			"Name": "重心移動"
+		},
+		{
+			"Id": "ParamRigBowTorso",
+			"GroupId": "",
+			"Name": "上体のおじぎ"
+		},
+		{
+			"Id": "ParamRigBowHead",
+			"GroupId": "",
+			"Name": "おじぎの頭"
+		},
+		{
+			"Id": "ParamRigShoulderR",
+			"GroupId": "",
+			"Name": "Shoulder R"
+		},
+		{
+			"Id": "ParamRigElbowR",
+			"GroupId": "",
+			"Name": "Elbow R"
+		},
+		{
+			"Id": "ParamRigWristR",
+			"GroupId": "",
+			"Name": "Wrist R"
+		},
+		{
+			"Id": "ParamRigShoulderL",
+			"GroupId": "",
+			"Name": "Shoulder L"
+		},
+		{
+			"Id": "ParamRigElbowL",
+			"GroupId": "",
+			"Name": "Elbow L"
+		},
+		{
+			"Id": "ParamRigWristL",
+			"GroupId": "",
+			"Name": "Wrist L"
+		},
+		{
+			"Id": "ParamHandShapeR",
+			"GroupId": "",
+			"Name": "右手の形"
+		},
+		{
+			"Id": "ParamRigPalmTurnR",
+			"GroupId": "",
+			"Name": "右手のひら返し"
+		},
+		{
+			"Id": "ParamRigBowGaze",
+			"GroupId": "",
+			"Name": "おじぎの視線"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "PartRough",
+			"Name": "ラフ"
+		},
+		{
+			"Id": "PartFace",
+			"Name": "顔"
+		},
+		{
+			"Id": "PartEye",
+			"Name": "目"
+		},
+		{
+			"Id": "PartEyeBall",
+			"Name": "目玉"
+		},
+		{
+			"Id": "PartBrow",
+			"Name": "まゆ毛"
+		},
+		{
+			"Id": "PartMouth",
+			"Name": "口"
+		},
+		{
+			"Id": "PartNose",
+			"Name": "鼻"
+		},
+		{
+			"Id": "PartEar",
+			"Name": "耳"
+		},
+		{
+			"Id": "PartHairFront",
+			"Name": "前髪"
+		},
+		{
+			"Id": "PartHairSide",
+			"Name": "横髪"
+		},
+		{
+			"Id": "PartHairBack",
+			"Name": "後ろ髪"
+		},
+		{
+			"Id": "PartNeck",
+			"Name": "首"
+		},
+		{
+			"Id": "PartBody",
+			"Name": "体"
+		},
+		{
+			"Id": "PartBackground",
+			"Name": "背景"
+		},
+		{
+			"Id": "PartSketch",
+			"Name": "[ 下絵 ]"
+		}
+	],
+	"ArtMeshes": [
+		{
+			"Id": "Legs",
+			"Name": "Legs"
+		},
+		{
+			"Id": "Neck",
+			"Name": "Neck"
+		},
+		{
+			"Id": "ShoulderUnderR",
+			"Name": "ShoulderUnderR"
+		},
+		{
+			"Id": "ShoulderUnderL",
+			"Name": "ShoulderUnderL"
+		},
+		{
+			"Id": "HandR",
+			"Name": "HandR"
+		},
+		{
+			"Id": "HandRFist",
+			"Name": "HandRFist"
+		},
+		{
+			"Id": "HandRPoint",
+			"Name": "HandRPoint"
+		},
+		{
+			"Id": "HandRWave",
+			"Name": "HandRWave"
+		},
+		{
+			"Id": "HandRPalmUp",
+			"Name": "HandRPalmUp"
+		},
+		{
+			"Id": "HandL",
+			"Name": "HandL"
+		},
+		{
+			"Id": "ElbowUnderR",
+			"Name": "ElbowUnderR"
+		},
+		{
+			"Id": "ElbowUnderL",
+			"Name": "ElbowUnderL"
+		},
+		{
+			"Id": "UpperSleeveR",
+			"Name": "UpperSleeveR"
+		},
+		{
+			"Id": "UpperSleeveL",
+			"Name": "UpperSleeveL"
+		},
+		{
+			"Id": "ForeSleeveR",
+			"Name": "ForeSleeveR"
+		},
+		{
+			"Id": "ForeSleeveL",
+			"Name": "ForeSleeveL"
+		},
+		{
+			"Id": "CuffR",
+			"Name": "CuffR"
+		},
+		{
+			"Id": "CuffL",
+			"Name": "CuffL"
+		},
+		{
+			"Id": "Torso",
+			"Name": "Torso"
+		},
+		{
+			"Id": "Skirt",
+			"Name": "Skirt"
+		},
+		{
+			"Id": "FaceAndHair",
+			"Name": "FaceAndHair"
+		},
+		{
+			"Id": "CheekOverlay",
+			"Name": "CheekOverlay"
+		},
+		{
+			"Id": "BrowR",
+			"Name": "BrowR"
+		},
+		{
+			"Id": "BrowL",
+			"Name": "BrowL"
+		},
+		{
+			"Id": "EyeR",
+			"Name": "EyeR"
+		},
+		{
+			"Id": "EyeDownR",
+			"Name": "EyeDownR"
+		},
+		{
+			"Id": "EyeL",
+			"Name": "EyeL"
+		},
+		{
+			"Id": "EyeDownL",
+			"Name": "EyeDownL"
+		},
+		{
+			"Id": "BlinkR",
+			"Name": "BlinkR"
+		},
+		{
+			"Id": "BlinkL",
+			"Name": "BlinkL"
+		},
+		{
+			"Id": "MouthClosed",
+			"Name": "MouthClosed"
+		},
+		{
+			"Id": "MouthOpen",
+			"Name": "MouthOpen"
+		}
+	]
+}
