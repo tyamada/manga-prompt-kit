@@ -153,6 +153,10 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [VTube Studio APIでの追従確認](development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)では、単独再生と再生中の切り替えで顔・視線・口の入力への反応を検証しました。
 
+## 全身3動作の通し確認 v13
+
+後ろ髪のパラメータをアートメッシュと親デフォーマに分け、Cubism Editor FREE版での読み込み通知を解消しました。[編集ファイル・3動作の通し動画](development/nagi-fullbody-gestures-v13/)を収録しています。
+
 ## 「お礼」の毛束の縁 v12
 
 頬横の毛束の縁に残っていた小さな明るい点を補修しました。[編集用ファイル・通し比較・3姿勢の拡大](development/nagi-fullbody-thanks-v12/)を確認できます。

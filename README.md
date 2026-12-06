@@ -308,6 +308,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
+[凪の全身3動作の通し確認 v13](live2d/nagi/development/nagi-fullbody-gestures-v13/)では、Cubism Editorでの読み込み通知を解消し、[あいさつ・説明・お礼と各動作からの戻り](live2d/nagi/development/nagi-fullbody-gestures-v13/nagi-v13-three-gestures.mp4)を続けて確認できます。
+
 [凪の「お礼」の毛束の縁 v12](live2d/nagi/development/nagi-fullbody-thanks-v12/)で頬横に残っていた小さな点を補修しました。[同じ画角の通し再生でv11とv12を比較](live2d/nagi/development/nagi-fullbody-thanks-v12/nagi-v11-v12-thanks-dots-comparison.mp4)できます。
 
 [凪の「お礼」の頬横の髪 v11](live2d/nagi/development/nagi-fullbody-thanks-v11/)で斜めの細い跡を修正しました。[同じ画角の通し再生でv10とv11を比較](live2d/nagi/development/nagi-fullbody-thanks-v11/nagi-v10-v11-thanks-cheek-comparison.mp4)できます。
