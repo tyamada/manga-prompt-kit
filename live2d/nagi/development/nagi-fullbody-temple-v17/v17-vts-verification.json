@@ -1,0 +1,469 @@
+{
+  "app": "VTube Studio Steam",
+  "version": "1.35.10",
+  "inputs": "Public API synthetic face data",
+  "tests": [
+    {
+      "first": "present",
+      "second": "wave",
+      "targetSwitch": 0.9,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0,
+          1.0
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.342
+        ],
+        "ParamAngleX": [
+          -2.5219,
+          2.5397
+        ],
+        "ParamEyeLOpen": [
+          0.3384,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.4352,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3539,
+          0.3534
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 105.9992,
+      "destinationParameter": "ParamRigElbowR",
+      "actualSwitch": 0.9246,
+      "elbowMinimumAroundSwitch": 54.23
+    },
+    {
+      "first": "present",
+      "second": "wave",
+      "targetSwitch": 0.55,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0001,
+          0.9999
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3429
+        ],
+        "ParamAngleX": [
+          -2.5219,
+          2.6335
+        ],
+        "ParamEyeLOpen": [
+          0.4157,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.4184,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3536,
+          0.3538
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 105.9992,
+      "destinationParameter": "ParamRigElbowR",
+      "actualSwitch": 0.5673,
+      "elbowMinimumAroundSwitch": 54.02
+    },
+    {
+      "first": "present",
+      "second": "wave",
+      "targetSwitch": 1.7,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0,
+          1.0
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3405
+        ],
+        "ParamAngleX": [
+          -2.5225,
+          2.6365
+        ],
+        "ParamEyeLOpen": [
+          0.4153,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.4338,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3549,
+          0.3538
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 105.9992,
+      "destinationParameter": "ParamRigElbowR",
+      "actualSwitch": 1.7145,
+      "elbowMinimumAroundSwitch": 12.35
+    },
+    {
+      "first": "wave",
+      "second": "present",
+      "targetSwitch": 0.9,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0001,
+          1.0
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3376
+        ],
+        "ParamAngleX": [
+          -2.5221,
+          2.5223
+        ],
+        "ParamEyeLOpen": [
+          0.4297,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.3399,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3565,
+          0.3537
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 1.0,
+      "destinationParameter": "ParamRigPalmTurnR",
+      "actualSwitch": 0.914,
+      "elbowMinimumAroundSwitch": 55.53
+    },
+    {
+      "first": "wave",
+      "second": "present",
+      "targetSwitch": 0.55,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0001,
+          1.0
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3382
+        ],
+        "ParamAngleX": [
+          -2.5211,
+          2.617
+        ],
+        "ParamEyeLOpen": [
+          0.46,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.4418,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3556,
+          0.3536
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 1.0,
+      "destinationParameter": "ParamRigPalmTurnR",
+      "actualSwitch": 0.5611,
+      "elbowMinimumAroundSwitch": 55.53
+    },
+    {
+      "first": "wave",
+      "second": "present",
+      "targetSwitch": 1.7,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0,
+          0.9999
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3423
+        ],
+        "ParamAngleX": [
+          -2.522,
+          2.5224
+        ],
+        "ParamEyeLOpen": [
+          0.4446,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.4356,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3557,
+          0.3536
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 1.0,
+      "destinationParameter": "ParamRigPalmTurnR",
+      "actualSwitch": 1.7087,
+      "elbowMinimumAroundSwitch": 48.09
+    },
+    {
+      "first": "wave",
+      "second": "thanks",
+      "targetSwitch": 0.9,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0,
+          0.9695
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3425
+        ],
+        "ParamAngleX": [
+          -2.5208,
+          2.5256
+        ],
+        "ParamEyeLOpen": [
+          0.443,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.3466,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3535,
+          0.3538
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 1.0,
+      "destinationParameter": "ParamRigBowTorso",
+      "actualSwitch": 0.9076,
+      "elbowMinimumAroundSwitch": 0.0
+    },
+    {
+      "first": "present",
+      "second": "thanks",
+      "targetSwitch": 0.9,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0001,
+          0.9999
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3439
+        ],
+        "ParamAngleX": [
+          -2.5201,
+          2.5495
+        ],
+        "ParamEyeLOpen": [
+          0.4356,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.3674,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3559,
+          0.3538
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 1.0,
+      "destinationParameter": "ParamRigBowTorso",
+      "actualSwitch": 0.9052,
+      "elbowMinimumAroundSwitch": 0.0
+    },
+    {
+      "first": "thanks",
+      "second": "wave",
+      "targetSwitch": 0.9,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0,
+          1.0
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.344
+        ],
+        "ParamAngleX": [
+          -2.5223,
+          2.5504
+        ],
+        "ParamEyeLOpen": [
+          0.3538,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.4181,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3583,
+          0.3533
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 105.9991,
+      "destinationParameter": "ParamRigElbowR",
+      "actualSwitch": 0.9207,
+      "elbowMinimumAroundSwitch": 0.0
+    },
+    {
+      "first": "thanks",
+      "second": "present",
+      "targetSwitch": 0.9,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0001,
+          1.0
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3438
+        ],
+        "ParamAngleX": [
+          -2.5225,
+          2.6075
+        ],
+        "ParamEyeLOpen": [
+          0.3766,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.3999,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3538,
+          0.3536
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 1.0,
+      "destinationParameter": "ParamRigPalmTurnR",
+      "actualSwitch": 0.9176,
+      "elbowMinimumAroundSwitch": 0.0
+    },
+    {
+      "first": "wave",
+      "second": null,
+      "targetSwitch": null,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0786,
+          1.0
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3428
+        ],
+        "ParamAngleX": [
+          -2.5231,
+          2.5882
+        ],
+        "ParamEyeLOpen": [
+          0.4165,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.3972,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3569,
+          0.3535
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 105.9992,
+      "destinationParameter": "ParamRigElbowR"
+    },
+    {
+      "first": "present",
+      "second": null,
+      "targetSwitch": null,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0,
+          0.9999
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.3392
+        ],
+        "ParamAngleX": [
+          -2.522,
+          2.5224
+        ],
+        "ParamEyeLOpen": [
+          0.3927,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.3522,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3552,
+          0.3536
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 1.0,
+      "destinationParameter": "ParamRigPalmTurnR"
+    },
+    {
+      "first": "thanks",
+      "second": null,
+      "targetSwitch": null,
+      "signalRanges": {
+        "ParamBreath": [
+          0.0,
+          0.8069
+        ],
+        "ParamMouthOpenY": [
+          0.0,
+          1.338
+        ],
+        "ParamAngleX": [
+          -2.522,
+          2.5226
+        ],
+        "ParamEyeLOpen": [
+          0.3884,
+          1.9
+        ],
+        "ParamEyeROpen": [
+          0.3444,
+          1.9
+        ],
+        "ParamEyeBallX": [
+          -0.3537,
+          0.3536
+        ]
+      },
+      "returnedToNeutral": true,
+      "destinationPeak": 1.0,
+      "destinationParameter": "ParamRigBowTorso"
+    }
+  ]
+}

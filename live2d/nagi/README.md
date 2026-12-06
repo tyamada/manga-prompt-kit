@@ -153,6 +153,10 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [VTube Studio APIでの追従確認](development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)では、単独再生と再生中の切り替えで顔・視線・口の入力への反応を検証しました。
 
+## 全身トラッキング v17
+
+画面左の耳の上に見えていた細い肌色の線を補修しました。[比較画像・動画と確認結果](development/nagi-fullbody-temple-v17/) · [VTube Studio用 SDK 5.0 ZIP](development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip)
+
 ## 全身トラッキング v16
 
 「説明」から「あいさつ」に切り替えるときの腕の落ち込みを調整しました。[比較動画と確認結果](development/nagi-fullbody-transitions-v16/) · [VTube Studio用 SDK 5.0 ZIP](development/nagi-fullbody-transitions-v16/nagi-v16-fullbody-vtube-studio-sdk50.zip)
