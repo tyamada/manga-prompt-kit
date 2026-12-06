@@ -308,6 +308,8 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 [凪v46のVTube Studio APIでの追従確認](live2d/nagi/development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)に、身振りの再生中と途中切り替えでの検証データを掲載しています。
 
+[凪の全身トラッキング v15](live2d/nagi/development/nagi-fullbody-transitions-v15/)で「あいさつ」から「説明」に切り替えるときの腕の落ち込みを抑えました。[修正前後の比較動画](live2d/nagi/development/nagi-fullbody-transitions-v15/nagi-v14-v15-wave-to-present.mp4)と[VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-fullbody-transitions-v15/nagi-v15-fullbody-vtube-studio-sdk50.zip)を収録しています。
+
 [凪の全身トラッキング v14](live2d/nagi/development/nagi-fullbody-tracking-v14/)で、あいさつ・説明・お礼に顔の追従と呼吸を重ねました。[波音リツの音声付き通し再生](live2d/nagi/development/nagi-fullbody-tracking-v14/nagi-v14-ritsu-integrated.mp4)と[VTube Studio用 SDK 5.0 ZIP](live2d/nagi/development/nagi-fullbody-tracking-v14/nagi-v14-fullbody-vtube-studio-sdk50.zip)を収録しています。
 
 [凪の全身3動作の通し確認 v13](live2d/nagi/development/nagi-fullbody-gestures-v13/)では、Cubism Editorでの読み込み通知を解消し、[あいさつ・説明・お礼と各動作からの戻り](live2d/nagi/development/nagi-fullbody-gestures-v13/nagi-v13-three-gestures.mp4)を続けて確認できます。
