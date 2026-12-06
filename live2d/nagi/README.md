@@ -156,7 +156,7 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 ## 全身トラッキング v17
 
 - **全身トラッキング版**　カメラの顔と口の動きを使う設定です。[VTube Studio用ZIP](development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [編集データ・こめかみと耳の比較](development/nagi-fullbody-temple-v17/)
-- **動作紹介**　「あいさつ」「説明」「お礼」と顔の動きを、波音リツのナレーション付きで紹介します。[公開動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction)
+- **動作紹介**　「あいさつ」「説明」「お礼」と顔の動きを、波音リツのナレーション付きで紹介します。[公開動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction) · [YouTubeで視聴](https://www.youtube.com/watch?v=HYbDvDUssds)
 - **マイク確認用**　マイク音量を口の開閉に割り当てた別モデルです。[VTube Studio用ZIP](development/nagi-v17-mic-check/nagi-v17-mic-check-vtube-studio-sdk50.zip) · [設定・導入手順](development/nagi-v17-mic-check/)
 
 Steam版VTube Studioで両モデルの読み込みを確認済みです。全身トラッキング版ではAPIの模擬入力と3動作を確認しました。実カメラによる追従、実マイクでの発声への反応、物理キーボードでの操作は未確認です。

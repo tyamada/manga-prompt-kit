@@ -205,7 +205,7 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 ## 瀬尾凪Live2Dモデル
 
-**最新の全身トラッキング版 v17** · [モデル詳細](live2d/nagi/development/nagi-fullbody-temple-v17/README.md) · [配布ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [音声付き紹介動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction)
+**最新の全身トラッキング版 v17** · [モデル詳細](live2d/nagi/development/nagi-fullbody-temple-v17/README.md) · [配布ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [音声付き紹介動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction) · [YouTubeで視聴](https://www.youtube.com/watch?v=HYbDvDUssds)
 
 [マイク確認用ZIP](live2d/nagi/development/nagi-v17-mic-check/nagi-v17-mic-check-vtube-studio-sdk50.zip) · [導入手順](live2d/nagi/development/nagi-v17-mic-check/)。実カメラ・実マイク・物理キーボードは未確認です。
 
