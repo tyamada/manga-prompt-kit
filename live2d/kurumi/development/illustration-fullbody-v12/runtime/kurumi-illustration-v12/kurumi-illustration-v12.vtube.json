@@ -1,0 +1,1867 @@
+{
+  "Version": 1,
+  "Name": "kurumi-illustration-v12",
+  "ModelID": "59f5be3b21955e51b7748838f1638f73",
+  "FileReferences": {
+    "Icon": "kurumi-icon.png",
+    "Model": "kurumi-illustration-v12.model3.json",
+    "IdleAnimation": "breathing.motion3.json",
+    "IdleAnimationWhenTrackingLost": ""
+  },
+  "SavedModelPosition": {
+    "Position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Rotation": {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 0.0,
+      "w": 1.0
+    },
+    "Scale": {
+      "x": 0.31,
+      "y": 0.31,
+      "z": 0.31
+    }
+  },
+  "ModelPositionMovement": {
+    "Use": false,
+    "X": 6,
+    "Y": 8,
+    "Z": 11,
+    "SmoothingX": 10,
+    "SmoothingY": 10,
+    "SmoothingZ": 10
+  },
+  "ItemSettings": {
+    "OnlyMoveWhenPinned": false,
+    "AllowNormalHotkeyTriggers": true,
+    "Multiplier_HeadAngleX": 1.0,
+    "Multiplier_HeadAngleY": 1.0,
+    "Multiplier_HeadAngleZ": 1.0,
+    "Shift_HeadAngleX": 0.0,
+    "Shift_HeadAngleY": 0.0,
+    "Smoothing_HeadAngleX": 15.0,
+    "Smoothing_HeadAngleY": 15.0,
+    "Smoothing_HeadAngleZ": 15.0
+  },
+  "PhysicsSettings": {
+    "Use": true,
+    "UseLegacyPhysics": false,
+    "Live2DPhysicsFPS": 3,
+    "PhysicsStrength": 50,
+    "WindStrength": 0,
+    "DraggingPhysicsStrength": 10
+  },
+  "GeneralSettings": {
+    "ModelVolume": 90,
+    "TimeUntilTrackingLostIdleAnimation": 0.0,
+    "WorkshopSharingForbidden": true,
+    "EnableExpressionSaving": true
+  },
+  "ParameterSettings": [
+    {
+      "Folder": "",
+      "Name": "Face X",
+      "Input": "FaceAngleX",
+      "InputRangeLower": -15,
+      "InputRangeUpper": 15,
+      "OutputRangeLower": -15,
+      "OutputRangeUpper": 15,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamAngleX",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Face Y",
+      "Input": "FaceAngleY",
+      "InputRangeLower": -12,
+      "InputRangeUpper": 12,
+      "OutputRangeLower": -12,
+      "OutputRangeUpper": 12,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamAngleY",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Face Z",
+      "Input": "FaceAngleZ",
+      "InputRangeLower": -10,
+      "InputRangeUpper": 10,
+      "OutputRangeLower": -10,
+      "OutputRangeUpper": 10,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamAngleZ",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Left eye opening",
+      "Input": "EyeOpenLeft",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeLOpen",
+      "Smoothing": 0,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Left brow height",
+      "Input": "BrowLeftY",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -0.7,
+      "OutputRangeUpper": 0.7,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBrowLY",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Left smile eye",
+      "Input": "MouthSmile",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 0.52,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeLSmile",
+      "Smoothing": 10,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Right eye opening",
+      "Input": "EyeOpenRight",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeROpen",
+      "Smoothing": 0,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Right brow height",
+      "Input": "BrowRightY",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -0.7,
+      "OutputRangeUpper": 0.7,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBrowRY",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Right smile eye",
+      "Input": "MouthSmile",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 0.52,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeRSmile",
+      "Smoothing": 10,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Gaze X",
+      "Input": "EyeRightX",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 1,
+      "OutputRangeUpper": -1,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeBallX",
+      "Smoothing": 5,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Gaze Y",
+      "Input": "EyeRightY",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1,
+      "OutputRangeUpper": 1,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeBallY",
+      "Smoothing": 5,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Mouth shape",
+      "Input": "MouthSmile",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamMouthForm",
+      "Smoothing": 5,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Mouth opening",
+      "Input": "MouthOpen",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamMouthOpenY",
+      "Smoothing": 0,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Upper body roll",
+      "Input": "FaceAngleZ",
+      "InputRangeLower": -10,
+      "InputRangeUpper": 10,
+      "OutputRangeLower": -3,
+      "OutputRangeUpper": 3,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBodyAngleZ",
+      "Smoothing": 15,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Upper body X",
+      "Input": "FacePositionX",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -10,
+      "OutputRangeUpper": 10,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBodyAngleX",
+      "Smoothing": 15,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "Upper body Y",
+      "Input": "FacePositionY",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -10,
+      "OutputRangeUpper": 10,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBodyAngleY",
+      "Smoothing": 15,
+      "Minimized": false
+    }
+  ],
+  "Hotkeys": [
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.22,
+      "HotkeyID": "e9f4ebaec0735cf5952435e9571209c1",
+      "Name": "Smug",
+      "Action": "ToggleExpression",
+      "File": "smug.exp3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.22,
+      "HotkeyID": "8ca3b7bd7dc35ba79a904ffd36e96ae5",
+      "Name": "Surprise",
+      "Action": "ToggleExpression",
+      "File": "surprise.exp3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 2
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.22,
+      "HotkeyID": "d52359b20f055dfda7a65e56e23ac248",
+      "Name": "Clear expressions",
+      "Action": "RemoveAllExpressions",
+      "File": "",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 3
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.12,
+      "HotkeyID": "25fbc4158ab35f879cd03d86f1042f16",
+      "Name": "Introduction",
+      "Action": "TriggerAnimation",
+      "File": "introduction-brow-body.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 4
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.12,
+      "HotkeyID": "c5f013c75a87575ab78c636a45e589d5",
+      "Name": "Brow expression check",
+      "Action": "TriggerAnimation",
+      "File": "brow-expression-check.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 5
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.001,
+      "HotkeyID": "8b294246-e1df-4d35-bc78-6f70ee21123a",
+      "Name": "Wave",
+      "Action": "TriggerAnimation",
+      "File": "wave.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.001,
+      "HotkeyID": "721bb5bd-1978-4b2e-8a70-0fa9d939d95c",
+      "Name": "Point",
+      "Action": "TriggerAnimation",
+      "File": "point.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.001,
+      "HotkeyID": "697e6314-b1d5-4ece-9f8c-f884dcd21597",
+      "Name": "Palm",
+      "Action": "TriggerAnimation",
+      "File": "palm.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.001,
+      "HotkeyID": "f315e34a-d71f-4667-a21b-0908dcc759f2",
+      "Name": "Bow",
+      "Action": "TriggerAnimation",
+      "File": "bow.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.001,
+      "HotkeyID": "50bbca55-3fe7-5dc1-9525-fa4645987efc",
+      "Name": "Illustration Introduction",
+      "Action": "TriggerAnimation",
+      "File": "illustration-introduction.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.001,
+      "HotkeyID": "85595b60-8312-51c4-a03e-7d0424421f2e",
+      "Name": "Head Turn",
+      "Action": "TriggerAnimation",
+      "File": "head-turn.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.001,
+      "HotkeyID": "dc9948f8-670a-57d3-8f72-63fab85a24fc",
+      "Name": "Guts Pose",
+      "Action": "TriggerAnimation",
+      "File": "art-guts.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.001,
+      "HotkeyID": "22980167-661f-59d6-b3e5-d0deac0be234",
+      "Name": "Idle Weight Shift",
+      "Action": "TriggerAnimation",
+      "File": "art-idle-shift.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.001,
+      "HotkeyID": "47f1fd58-aecf-5765-ada9-97b475448eaf",
+      "Name": "Smiling Greeting",
+      "Action": "TriggerAnimation",
+      "File": "art-greeting.motion3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.22,
+      "HotkeyID": "faaf8a7a-ea62-52e1-ad1f-b0ba9f0baffe",
+      "Name": "Art Neutral",
+      "Action": "ToggleExpression",
+      "File": "art-neutral.exp3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.22,
+      "HotkeyID": "e9721345-866c-5b66-a5c2-bfe5c35c809e",
+      "Name": "Art Smile",
+      "Action": "ToggleExpression",
+      "File": "art-smile.exp3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.22,
+      "HotkeyID": "e68d54af-64a1-5294-be97-6a2a089b8384",
+      "Name": "Art Laugh",
+      "Action": "ToggleExpression",
+      "File": "art-laugh.exp3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.22,
+      "HotkeyID": "c1189b76-39d6-593f-be91-247d167a16c4",
+      "Name": "Art Smug",
+      "Action": "ToggleExpression",
+      "File": "art-smug.exp3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.22,
+      "HotkeyID": "7b6190a0-0504-5621-9b90-bb6e1579fbeb",
+      "Name": "Art Surprise",
+      "Action": "ToggleExpression",
+      "File": "art-surprise.exp3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 1
+      }
+    },
+    {
+      "Position": {
+        "X": 0.0,
+        "Y": 0.0,
+        "Z": 0.0,
+        "Rotation": 0.0
+      },
+      "ColorOverlay": {
+        "On": false,
+        "IsStaticColor": false,
+        "Display": -1,
+        "WindowName": "",
+        "IncludeLeft": false,
+        "IncludeMid": false,
+        "IncludeRight": false,
+        "BaseValue": 0,
+        "OverlayValue": 0,
+        "Smoothing": 0,
+        "IncludeItems": false,
+        "StaticColor": {
+          "r": 0.0,
+          "g": 0.0,
+          "b": 0.0,
+          "a": 1.0
+        }
+      },
+      "ColorScreenMultiplyPreset": {
+        "ArtMeshMultiplyAndScreenColors": []
+      },
+      "HandGestureSettings": {
+        "GestureLeft": "",
+        "GestureRight": "",
+        "GestureCombinator": "AND",
+        "AllowMirroredGesture": false,
+        "DeactivateExpWhenGestureNotDetected": false,
+        "SecondsUntilDetection": 0.5,
+        "SecondsDetected": 0.0,
+        "PercentDetected": 0.0
+      },
+      "LoadModelSettings": {
+        "LoadAtCurrentPosition": true
+      },
+      "SoundConfig": {
+        "SoundActive": false,
+        "StopWhenInactive": false,
+        "StopFadeOutSeconds": 2.0,
+        "SoundSlots": []
+      },
+      "OnScreenHotkeyColor": {
+        "r": 1.0,
+        "g": 1.0,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "FadeSecondsAmount": 0.22,
+      "HotkeyID": "aaeab3e5-f95a-5455-96d0-0ec01b5092f8",
+      "Name": "Art Worried",
+      "Action": "ToggleExpression",
+      "File": "art-worried.exp3.json",
+      "Folder": "",
+      "AutoCreated": false,
+      "IsGlobal": false,
+      "IsActive": true,
+      "Minimized": false,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "OnlyLoadOneRandomItem": false,
+      "DeactivateAfterSeconds": false,
+      "DeactivateAfterSecondsAmount": 10.0,
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 1
+      }
+    }
+  ],
+  "HotkeySettings": {
+    "UseOnScreenHotkeys": false,
+    "UseKeyboardHotkeys": true,
+    "SendOnScreenHotkeysToPC": true,
+    "OnScreenHotkeyAlpha": 75
+  },
+  "ArtMeshDetails": {
+    "ArtMeshesExcludedFromPinning": [],
+    "ArtMeshesThatDeleteItemsOnDrop": [],
+    "ArtMeshSceneLightingMultipliers": [],
+    "ArtMeshMultiplyAndScreenColors": [],
+    "ModelArtMeshGroups": []
+  },
+  "ParameterCustomization": {
+    "ParametersExcludedFromVNetSmoothing": [],
+    "SoundTriggers": []
+  },
+  "PhysicsCustomizationSettings": {
+    "PhysicsMultipliersPerPhysicsGroup": [],
+    "WindMultipliersPerPhysicsGroup": [],
+    "DraggingPhysicsMultipliersPerPhysicsGroup": []
+  },
+  "SavedActiveExpressions": []
+}

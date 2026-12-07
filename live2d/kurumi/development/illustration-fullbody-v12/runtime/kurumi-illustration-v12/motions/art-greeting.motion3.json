@@ -1,0 +1,39 @@
+{
+  "Version": 3,
+  "Meta": {
+    "Duration": 1.65,
+    "Fps": 30,
+    "Loop": false,
+    "AreBeziersRestricted": true,
+    "CurveCount": 1,
+    "TotalSegmentCount": 5,
+    "TotalPointCount": 6,
+    "UserDataCount": 0,
+    "UserDataSize": 0
+  },
+  "Curves": [
+    {
+      "Target": "Parameter",
+      "Id": "ParamKurumiPoseArt",
+      "Segments": [
+        0,
+        11,
+        2,
+        0.25,
+        12,
+        2,
+        0.51,
+        13,
+        2,
+        1.12,
+        14,
+        2,
+        1.45,
+        0,
+        2,
+        1.65,
+        0
+      ]
+    }
+  ]
+}

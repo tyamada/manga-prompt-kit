@@ -1,0 +1,79 @@
+{
+  "duration": 20.3,
+  "narration": [
+    [
+      0.24,
+      2.3200000000000003,
+      "こんにちは、三輪くるみです。"
+    ],
+    [
+      2.62,
+      6.46,
+      "ごあいさつは、顔の横で右手を開いて、にっこり。"
+    ],
+    [
+      6.83,
+      9.998000000000001,
+      "説明するときは、手のひらを上に向けます。"
+    ],
+    [
+      10.97,
+      13.679333333333334,
+      "お礼は、上半身を軽く下げます。"
+    ],
+    [
+      14.37,
+      16.076666666666664,
+      "まばたきや口の動きも。"
+    ],
+    [
+      16.33,
+      19.775333333333332,
+      "両足をつけたまま、ゆっくり重心を移します。"
+    ]
+  ],
+  "lip_sync_frames_outside_full_art_cels": 214,
+  "sequence": {
+    "greeting": [
+      11,
+      12,
+      13,
+      14
+    ],
+    "palm": [
+      0,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14
+    ],
+    "bow": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "idle": [
+      0,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ]
+  },
+  "model": "Kurumi illustration full-body v12",
+  "frame_width": 1280,
+  "frame_height": 720,
+  "frames_per_second": 30,
+  "narrator": "VOICEVOX:四国めたん（ノーマル）",
+  "bow_source": "illustration-fullbody-v1/source/poses/bow-01.png through bow-04.png",
+  "reference_versions": {
+    "Koyomi": "illustration-fullbody-v9",
+    "Nagi": "nagi-fullbody-temple-v17"
+  },
+  "decoded_audio_clips_verified": 6
+}

@@ -1,0 +1,880 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamHairSideL",
+			"GroupId": "",
+			"Name": "左横髪"
+		},
+		{
+			"Id": "ParamHairSideR",
+			"GroupId": "",
+			"Name": "右横髪"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の回転 Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "髪揺れ　横"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "髪揺れ　後"
+		},
+		{
+			"Id": "ParamKurumiArmCel",
+			"GroupId": "",
+			"Name": "右腕の原画"
+		},
+		{
+			"Id": "ParamKurumiBowCel",
+			"GroupId": "",
+			"Name": "おじぎの原画"
+		},
+		{
+			"Id": "ParamKurumiShoulderR",
+			"GroupId": "",
+			"Name": "Shoulder R"
+		},
+		{
+			"Id": "ParamKurumiElbowR",
+			"GroupId": "",
+			"Name": "Elbow R"
+		},
+		{
+			"Id": "ParamKurumiWristR",
+			"GroupId": "",
+			"Name": "Wrist R"
+		},
+		{
+			"Id": "ParamKurumiBowDepth",
+			"GroupId": "",
+			"Name": "会釈の深さ"
+		},
+		{
+			"Id": "ParamKurumiYawArt",
+			"GroupId": "",
+			"Name": "左右の頭部原画"
+		},
+		{
+			"Id": "ParamKurumiBowUpperArt",
+			"GroupId": "",
+			"Name": "おじぎの上半身原画"
+		},
+		{
+			"Id": "ParamKurumiPoseArt",
+			"GroupId": "",
+			"Name": "全身動作原画"
+		},
+		{
+			"Id": "ParamKurumiExpressionArt",
+			"GroupId": "",
+			"Name": "表情原画"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [],
+	"ArtMeshes": [
+		{
+			"Id": "Bang_L",
+			"Name": "Bang_L"
+		},
+		{
+			"Id": "Bang_C",
+			"Name": "Bang_C"
+		},
+		{
+			"Id": "Bang_R",
+			"Name": "Bang_R"
+		},
+		{
+			"Id": "SideHair_L",
+			"Name": "SideHair_L"
+		},
+		{
+			"Id": "SideHair_R",
+			"Name": "SideHair_R"
+		},
+		{
+			"Id": "FrontHair",
+			"Name": "FrontHair"
+		},
+		{
+			"Id": "Scrunchie",
+			"Name": "Scrunchie"
+		},
+		{
+			"Id": "MouthOpen",
+			"Name": "MouthOpen"
+		},
+		{
+			"Id": "MouthClosed",
+			"Name": "MouthClosed"
+		},
+		{
+			"Id": "EyeClosed_L",
+			"Name": "EyeClosed_L"
+		},
+		{
+			"Id": "EyeOpen_L",
+			"Name": "EyeOpen_L"
+		},
+		{
+			"Id": "EyeClosed_R",
+			"Name": "EyeClosed_R"
+		},
+		{
+			"Id": "EyeOpen_R",
+			"Name": "EyeOpen_R"
+		},
+		{
+			"Id": "Face",
+			"Name": "Face"
+		},
+		{
+			"Id": "Ear_L",
+			"Name": "Ear_L"
+		},
+		{
+			"Id": "Ear_R",
+			"Name": "Ear_R"
+		},
+		{
+			"Id": "Ribbon",
+			"Name": "Ribbon"
+		},
+		{
+			"Id": "Collar",
+			"Name": "Collar"
+		},
+		{
+			"Id": "Blouse",
+			"Name": "Blouse"
+		},
+		{
+			"Id": "Neck",
+			"Name": "Neck"
+		},
+		{
+			"Id": "Ponytail",
+			"Name": "Ponytail"
+		},
+		{
+			"Id": "BodyUnderlay",
+			"Name": "BodyUnderlay"
+		},
+		{
+			"Id": "Leg_L",
+			"Name": "Leg_L"
+		},
+		{
+			"Id": "Leg_R",
+			"Name": "Leg_R"
+		},
+		{
+			"Id": "BlouseBody",
+			"Name": "BlouseBody"
+		},
+		{
+			"Id": "Sleeve_L",
+			"Name": "Sleeve_L"
+		},
+		{
+			"Id": "Sleeve_R",
+			"Name": "Sleeve_R"
+		},
+		{
+			"Id": "Arm_L",
+			"Name": "Arm_L"
+		},
+		{
+			"Id": "Arm_R",
+			"Name": "Arm_R"
+		},
+		{
+			"Id": "Hand_L",
+			"Name": "Hand_L"
+		},
+		{
+			"Id": "Hand_R",
+			"Name": "Hand_R"
+		},
+		{
+			"Id": "Watch_L",
+			"Name": "Watch_L"
+		},
+		{
+			"Id": "Skirt",
+			"Name": "Skirt"
+		},
+		{
+			"Id": "Sock_L",
+			"Name": "Sock_L"
+		},
+		{
+			"Id": "Sock_R",
+			"Name": "Sock_R"
+		},
+		{
+			"Id": "Shoe_L",
+			"Name": "Shoe_L"
+		},
+		{
+			"Id": "Shoe_R",
+			"Name": "Shoe_R"
+		},
+		{
+			"Id": "EyeWhite_L",
+			"Name": "EyeWhite_L"
+		},
+		{
+			"Id": "EyeIris_L",
+			"Name": "EyeIris_L"
+		},
+		{
+			"Id": "EyeLash_L",
+			"Name": "EyeLash_L"
+		},
+		{
+			"Id": "EyeRim_L",
+			"Name": "EyeRim_L"
+		},
+		{
+			"Id": "EyeWhite_R",
+			"Name": "EyeWhite_R"
+		},
+		{
+			"Id": "EyeIris_R",
+			"Name": "EyeIris_R"
+		},
+		{
+			"Id": "EyeLash_R",
+			"Name": "EyeLash_R"
+		},
+		{
+			"Id": "EyeRim_R",
+			"Name": "EyeRim_R"
+		},
+		{
+			"Id": "EyeAreaRetouch",
+			"Name": "EyeAreaRetouch"
+		},
+		{
+			"Id": "BrowFringe_R",
+			"Name": "BrowFringe_R"
+		},
+		{
+			"Id": "BrowFringe_L",
+			"Name": "BrowFringe_L"
+		},
+		{
+			"Id": "BrowFaceRetouch",
+			"Name": "BrowFaceRetouch"
+		},
+		{
+			"Id": "Brow_L",
+			"Name": "Brow_L"
+		},
+		{
+			"Id": "Brow_R",
+			"Name": "Brow_R"
+		},
+		{
+			"Id": "Cel_wave_01_Shoulder",
+			"Name": "Cel_wave_01_Shoulder"
+		},
+		{
+			"Id": "Cel_wave_01_Elbow",
+			"Name": "Cel_wave_01_Elbow"
+		},
+		{
+			"Id": "Cel_wave_01_Wrist",
+			"Name": "Cel_wave_01_Wrist"
+		},
+		{
+			"Id": "Cel_wave_02_Shoulder",
+			"Name": "Cel_wave_02_Shoulder"
+		},
+		{
+			"Id": "Cel_wave_02_Elbow",
+			"Name": "Cel_wave_02_Elbow"
+		},
+		{
+			"Id": "Cel_wave_02_Wrist",
+			"Name": "Cel_wave_02_Wrist"
+		},
+		{
+			"Id": "Cel_wave_03_Shoulder",
+			"Name": "Cel_wave_03_Shoulder"
+		},
+		{
+			"Id": "Cel_wave_03_Elbow",
+			"Name": "Cel_wave_03_Elbow"
+		},
+		{
+			"Id": "Cel_wave_03_Wrist",
+			"Name": "Cel_wave_03_Wrist"
+		},
+		{
+			"Id": "Cel_wave_04_Shoulder",
+			"Name": "Cel_wave_04_Shoulder"
+		},
+		{
+			"Id": "Cel_wave_04_Elbow",
+			"Name": "Cel_wave_04_Elbow"
+		},
+		{
+			"Id": "Cel_wave_04_Wrist",
+			"Name": "Cel_wave_04_Wrist"
+		},
+		{
+			"Id": "Cel_point_01_Shoulder",
+			"Name": "Cel_point_01_Shoulder"
+		},
+		{
+			"Id": "Cel_point_01_Elbow",
+			"Name": "Cel_point_01_Elbow"
+		},
+		{
+			"Id": "Cel_point_01_Wrist",
+			"Name": "Cel_point_01_Wrist"
+		},
+		{
+			"Id": "Cel_point_02_Shoulder",
+			"Name": "Cel_point_02_Shoulder"
+		},
+		{
+			"Id": "Cel_point_02_Elbow",
+			"Name": "Cel_point_02_Elbow"
+		},
+		{
+			"Id": "Cel_point_02_Wrist",
+			"Name": "Cel_point_02_Wrist"
+		},
+		{
+			"Id": "Cel_point_03_Shoulder",
+			"Name": "Cel_point_03_Shoulder"
+		},
+		{
+			"Id": "Cel_point_03_Elbow",
+			"Name": "Cel_point_03_Elbow"
+		},
+		{
+			"Id": "Cel_point_03_Wrist",
+			"Name": "Cel_point_03_Wrist"
+		},
+		{
+			"Id": "Cel_point_04_Shoulder",
+			"Name": "Cel_point_04_Shoulder"
+		},
+		{
+			"Id": "Cel_point_04_Elbow",
+			"Name": "Cel_point_04_Elbow"
+		},
+		{
+			"Id": "Cel_point_04_Wrist",
+			"Name": "Cel_point_04_Wrist"
+		},
+		{
+			"Id": "Cel_palm_01_Shoulder",
+			"Name": "Cel_palm_01_Shoulder"
+		},
+		{
+			"Id": "Cel_palm_01_Elbow",
+			"Name": "Cel_palm_01_Elbow"
+		},
+		{
+			"Id": "Cel_palm_01_Wrist",
+			"Name": "Cel_palm_01_Wrist"
+		},
+		{
+			"Id": "Cel_palm_02_Shoulder",
+			"Name": "Cel_palm_02_Shoulder"
+		},
+		{
+			"Id": "Cel_palm_02_Elbow",
+			"Name": "Cel_palm_02_Elbow"
+		},
+		{
+			"Id": "Cel_palm_02_Wrist",
+			"Name": "Cel_palm_02_Wrist"
+		},
+		{
+			"Id": "Cel_palm_03_Shoulder",
+			"Name": "Cel_palm_03_Shoulder"
+		},
+		{
+			"Id": "Cel_palm_03_Elbow",
+			"Name": "Cel_palm_03_Elbow"
+		},
+		{
+			"Id": "Cel_palm_03_Wrist",
+			"Name": "Cel_palm_03_Wrist"
+		},
+		{
+			"Id": "Cel_palm_04_Shoulder",
+			"Name": "Cel_palm_04_Shoulder"
+		},
+		{
+			"Id": "Cel_palm_04_Elbow",
+			"Name": "Cel_palm_04_Elbow"
+		},
+		{
+			"Id": "Cel_palm_04_Wrist",
+			"Name": "Cel_palm_04_Wrist"
+		},
+		{
+			"Id": "Cel_palm_05_Shoulder",
+			"Name": "Cel_palm_05_Shoulder"
+		},
+		{
+			"Id": "Cel_palm_05_Elbow",
+			"Name": "Cel_palm_05_Elbow"
+		},
+		{
+			"Id": "Cel_palm_05_Wrist",
+			"Name": "Cel_palm_05_Wrist"
+		},
+		{
+			"Id": "Cel_palm_06_Shoulder",
+			"Name": "Cel_palm_06_Shoulder"
+		},
+		{
+			"Id": "Cel_palm_06_Elbow",
+			"Name": "Cel_palm_06_Elbow"
+		},
+		{
+			"Id": "Cel_palm_06_Wrist",
+			"Name": "Cel_palm_06_Wrist"
+		},
+		{
+			"Id": "Cel_bow_01_Bow",
+			"Name": "Cel_bow_01_Bow"
+		},
+		{
+			"Id": "Cel_bow_02_Bow",
+			"Name": "Cel_bow_02_Bow"
+		},
+		{
+			"Id": "Cel_bow_03_Bow",
+			"Name": "Cel_bow_03_Bow"
+		},
+		{
+			"Id": "Cel_bow_04_Bow",
+			"Name": "Cel_bow_04_Bow"
+		},
+		{
+			"Id": "TorsoShoulderBacking",
+			"Name": "TorsoShoulderBacking"
+		},
+		{
+			"Id": "TurnHeadm1_FaceNeckBlouse",
+			"Name": "TurnHeadm1_FaceNeckBlouse"
+		},
+		{
+			"Id": "TurnHeadm1_HairBack",
+			"Name": "TurnHeadm1_HairBack"
+		},
+		{
+			"Id": "TurnHeadm1_HairFront",
+			"Name": "TurnHeadm1_HairFront"
+		},
+		{
+			"Id": "TurnHeadm2_FaceNeckBlouse",
+			"Name": "TurnHeadm2_FaceNeckBlouse"
+		},
+		{
+			"Id": "TurnHeadm2_HairBack",
+			"Name": "TurnHeadm2_HairBack"
+		},
+		{
+			"Id": "TurnHeadm2_HairFront",
+			"Name": "TurnHeadm2_HairFront"
+		},
+		{
+			"Id": "TurnHead1_FaceNeckBlouse",
+			"Name": "TurnHead1_FaceNeckBlouse"
+		},
+		{
+			"Id": "TurnHead1_HairBack",
+			"Name": "TurnHead1_HairBack"
+		},
+		{
+			"Id": "TurnHead1_HairFront",
+			"Name": "TurnHead1_HairFront"
+		},
+		{
+			"Id": "TurnHead2_FaceNeckBlouse",
+			"Name": "TurnHead2_FaceNeckBlouse"
+		},
+		{
+			"Id": "TurnHead2_HairBack",
+			"Name": "TurnHead2_HairBack"
+		},
+		{
+			"Id": "TurnHead2_HairFront",
+			"Name": "TurnHead2_HairFront"
+		},
+		{
+			"Id": "BowUpper1_Torso",
+			"Name": "BowUpper1_Torso"
+		},
+		{
+			"Id": "BowUpper1_ArmR",
+			"Name": "BowUpper1_ArmR"
+		},
+		{
+			"Id": "BowUpper1_ArmL",
+			"Name": "BowUpper1_ArmL"
+		},
+		{
+			"Id": "BowUpper1_Face",
+			"Name": "BowUpper1_Face"
+		},
+		{
+			"Id": "BowUpper1_HairBack",
+			"Name": "BowUpper1_HairBack"
+		},
+		{
+			"Id": "BowUpper1_HairFront",
+			"Name": "BowUpper1_HairFront"
+		},
+		{
+			"Id": "BowUpper2_Torso",
+			"Name": "BowUpper2_Torso"
+		},
+		{
+			"Id": "BowUpper2_ArmR",
+			"Name": "BowUpper2_ArmR"
+		},
+		{
+			"Id": "BowUpper2_ArmL",
+			"Name": "BowUpper2_ArmL"
+		},
+		{
+			"Id": "BowUpper2_Face",
+			"Name": "BowUpper2_Face"
+		},
+		{
+			"Id": "BowUpper2_HairBack",
+			"Name": "BowUpper2_HairBack"
+		},
+		{
+			"Id": "BowUpper2_HairFront",
+			"Name": "BowUpper2_HairFront"
+		},
+		{
+			"Id": "BowUpper3_Torso",
+			"Name": "BowUpper3_Torso"
+		},
+		{
+			"Id": "BowUpper3_ArmR",
+			"Name": "BowUpper3_ArmR"
+		},
+		{
+			"Id": "BowUpper3_ArmL",
+			"Name": "BowUpper3_ArmL"
+		},
+		{
+			"Id": "BowUpper3_Face",
+			"Name": "BowUpper3_Face"
+		},
+		{
+			"Id": "BowUpper3_HairBack",
+			"Name": "BowUpper3_HairBack"
+		},
+		{
+			"Id": "BowUpper3_HairFront",
+			"Name": "BowUpper3_HairFront"
+		},
+		{
+			"Id": "BowUpper4_Torso",
+			"Name": "BowUpper4_Torso"
+		},
+		{
+			"Id": "BowUpper4_ArmR",
+			"Name": "BowUpper4_ArmR"
+		},
+		{
+			"Id": "BowUpper4_ArmL",
+			"Name": "BowUpper4_ArmL"
+		},
+		{
+			"Id": "BowUpper4_Face",
+			"Name": "BowUpper4_Face"
+		},
+		{
+			"Id": "BowUpper4_HairBack",
+			"Name": "BowUpper4_HairBack"
+		},
+		{
+			"Id": "BowUpper4_HairFront",
+			"Name": "BowUpper4_HairFront"
+		},
+		{
+			"Id": "BowUpper5_Torso",
+			"Name": "BowUpper5_Torso"
+		},
+		{
+			"Id": "BowUpper5_ArmR",
+			"Name": "BowUpper5_ArmR"
+		},
+		{
+			"Id": "BowUpper5_ArmL",
+			"Name": "BowUpper5_ArmL"
+		},
+		{
+			"Id": "BowUpper5_Face",
+			"Name": "BowUpper5_Face"
+		},
+		{
+			"Id": "BowUpper5_HairBack",
+			"Name": "BowUpper5_HairBack"
+		},
+		{
+			"Id": "BowUpper5_HairFront",
+			"Name": "BowUpper5_HairFront"
+		},
+		{
+			"Id": "BowUpper6_Torso",
+			"Name": "BowUpper6_Torso"
+		},
+		{
+			"Id": "BowUpper6_ArmR",
+			"Name": "BowUpper6_ArmR"
+		},
+		{
+			"Id": "BowUpper6_ArmL",
+			"Name": "BowUpper6_ArmL"
+		},
+		{
+			"Id": "BowUpper6_Face",
+			"Name": "BowUpper6_Face"
+		},
+		{
+			"Id": "BowUpper6_HairBack",
+			"Name": "BowUpper6_HairBack"
+		},
+		{
+			"Id": "BowUpper6_HairFront",
+			"Name": "BowUpper6_HairFront"
+		},
+		{
+			"Id": "StandSkirt",
+			"Name": "StandSkirt"
+		},
+		{
+			"Id": "MouthClosedReference",
+			"Name": "MouthClosedReference"
+		},
+		{
+			"Id": "KurumiPose1",
+			"Name": "KurumiPose1"
+		},
+		{
+			"Id": "KurumiPose2",
+			"Name": "KurumiPose2"
+		},
+		{
+			"Id": "KurumiPose3",
+			"Name": "KurumiPose3"
+		},
+		{
+			"Id": "KurumiPose4",
+			"Name": "KurumiPose4"
+		},
+		{
+			"Id": "KurumiIdleShoes",
+			"Name": "KurumiIdleShoes"
+		},
+		{
+			"Id": "KurumiPose5",
+			"Name": "KurumiPose5"
+		},
+		{
+			"Id": "KurumiPose6",
+			"Name": "KurumiPose6"
+		},
+		{
+			"Id": "KurumiPose7",
+			"Name": "KurumiPose7"
+		},
+		{
+			"Id": "KurumiPose8",
+			"Name": "KurumiPose8"
+		},
+		{
+			"Id": "KurumiPose9",
+			"Name": "KurumiPose9"
+		},
+		{
+			"Id": "KurumiPose10",
+			"Name": "KurumiPose10"
+		},
+		{
+			"Id": "KurumiPose11",
+			"Name": "KurumiPose11"
+		},
+		{
+			"Id": "KurumiPose12",
+			"Name": "KurumiPose12"
+		},
+		{
+			"Id": "KurumiPose13",
+			"Name": "KurumiPose13"
+		},
+		{
+			"Id": "KurumiPose14",
+			"Name": "KurumiPose14"
+		},
+		{
+			"Id": "KurumiExpression1",
+			"Name": "KurumiExpression1"
+		},
+		{
+			"Id": "KurumiExpression2",
+			"Name": "KurumiExpression2"
+		},
+		{
+			"Id": "KurumiExpression3",
+			"Name": "KurumiExpression3"
+		},
+		{
+			"Id": "KurumiExpression4",
+			"Name": "KurumiExpression4"
+		},
+		{
+			"Id": "KurumiExpression5",
+			"Name": "KurumiExpression5"
+		},
+		{
+			"Id": "KurumiExpression6",
+			"Name": "KurumiExpression6"
+		}
+	]
+}

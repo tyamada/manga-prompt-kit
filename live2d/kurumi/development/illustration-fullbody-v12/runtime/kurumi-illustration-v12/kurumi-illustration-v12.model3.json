@@ -1,0 +1,200 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "kurumi-illustration-v12.moc3",
+    "Textures": [
+      "textures/texture_0.png",
+      "textures/texture_1.png",
+      "textures/texture_2.png",
+      "textures/texture_3.png",
+      "textures/texture_4.png",
+      "textures/texture_5.png",
+      "textures/texture_6.png",
+      "textures/texture_7.png",
+      "textures/texture_8.png",
+      "textures/texture_9.png",
+      "textures/texture_10.png",
+      "textures/texture_11.png"
+    ],
+    "DisplayInfo": "kurumi-illustration-v12.cdi3.json",
+    "Motions": {
+      "FrontControls": [
+        {
+          "File": "motions/front-controls.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "FrontSpeech": [
+        {
+          "File": "motions/front-speech.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Introduction": [
+        {
+          "File": "motions/introduction.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Breathing": [
+        {
+          "File": "motions/breathing.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "IntroductionBreathing": [
+        {
+          "File": "motions/introduction-breathing.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "IntroductionBodyTilt": [
+        {
+          "File": "motions/introduction-body-tilt.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "BrowExpressionCheck": [
+        {
+          "File": "motions/brow-expression-check.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "IntroductionBrowBody": [
+        {
+          "File": "motions/introduction-brow-body.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Wave": [
+        {
+          "File": "motions/wave.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Point": [
+        {
+          "File": "motions/point.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Palm": [
+        {
+          "File": "motions/palm.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "Bow": [
+        {
+          "File": "motions/bow.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "IllustrationIntroduction": [
+        {
+          "File": "motions/illustration-introduction.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "BowArt": [
+        {
+          "File": "motions/bow-art.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "HeadTurn": [
+        {
+          "File": "motions/head-turn.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "art-guts": [
+        {
+          "File": "motions/art-guts.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "art-idle-shift": [
+        {
+          "File": "motions/art-idle-shift.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "art-greeting": [
+        {
+          "File": "motions/art-greeting.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    },
+    "Expressions": [
+      {
+        "Name": "Smug",
+        "File": "expressions/smug.exp3.json"
+      },
+      {
+        "Name": "Surprise",
+        "File": "expressions/surprise.exp3.json"
+      },
+      {
+        "Name": "Art Neutral",
+        "File": "expressions/art-neutral.exp3.json"
+      },
+      {
+        "Name": "Art Smile",
+        "File": "expressions/art-smile.exp3.json"
+      },
+      {
+        "Name": "Art Laugh",
+        "File": "expressions/art-laugh.exp3.json"
+      },
+      {
+        "Name": "Art Smug",
+        "File": "expressions/art-smug.exp3.json"
+      },
+      {
+        "Name": "Art Surprise",
+        "File": "expressions/art-surprise.exp3.json"
+      },
+      {
+        "Name": "Art Worried",
+        "File": "expressions/art-worried.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}
