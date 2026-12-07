@@ -8,11 +8,17 @@
 
 ### サンプルPDFをダウンロード
 
-『ためし部』第1〜11話を、各話17言語・地域版、計187冊のPDFで配布しています。
+『ためし部』第1〜12話を、各話17言語・地域版、計204冊のPDFで配布しています。
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
+
+### 2026年12月8日 第12話「絵の前で、半歩」公開
+
+額に映る窓で、白い鳥が見えたり隠れたり。ためし部の4人が、見る場所と額の角度を試します。初版は全17言語・地域版です。
+
+[第12話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261208-ep12-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261208-ep12-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261208-ep12-v1)
 
 ### 2026年12月7日 第11話「黒板、あと半分」公開
 

@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 187,
-  "unique_bytes": 3097853743,
+  "pdf_count": 204,
+  "unique_bytes": 3318907651,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -5042,13 +5042,506 @@
       "published_on": "2026-12-07",
       "release_tag": "manga-pdf-20261207-ep11-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261207-ep11-v1/tameshibu_episode11_zh_tw.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 12 / Ein halber Schritt vor dem Bild",
+      "filename": "tameshibu_episode12_de.pdf",
+      "pages": 8,
+      "bytes": 13076887,
+      "sha256": "e2b9877d5d7197457629329acf715f7d21fde40c7567b7094e33a40d15f2d66c",
+      "language_key": "de",
+      "sample_id": "ep12_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_de.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_de.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 12 / Half a Step from the Painting",
+      "filename": "tameshibu_episode12_en.pdf",
+      "pages": 8,
+      "bytes": 12959560,
+      "sha256": "33376f73cc9fe3140d222ec4342cdb7d178f942b5ef51f48f31fd182f0f6a734",
+      "language_key": "en",
+      "sample_id": "ep12_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_en.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_en.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 12 / Medio paso ante el cuadro",
+      "filename": "tameshibu_episode12_es.pdf",
+      "pages": 8,
+      "bytes": 13047900,
+      "sha256": "358d1eb1bf6e98a2b574280a4c74dd35d4aa970b2c04428c1374f5892a5b6754",
+      "language_key": "es",
+      "sample_id": "ep12_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_es.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_es.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 12 / Medio paso ante el cuadro",
+      "filename": "tameshibu_episode12_es_419.pdf",
+      "pages": 8,
+      "bytes": 13032506,
+      "sha256": "52e600fe9a599d2ad36e27e53659e1ac5fc2da98bd0cb17c1088f029a1e14c25",
+      "language_key": "es_419",
+      "sample_id": "ep12_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_es_419.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 12 / Un demi-pas devant le tableau",
+      "filename": "tameshibu_episode12_fr.pdf",
+      "pages": 8,
+      "bytes": 13032461,
+      "sha256": "63bfd57a630d6b727d4dcb9a861e1dce11131783158f3a8015c574fe635f4113",
+      "language_key": "fr",
+      "sample_id": "ep12_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_fr.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 12 / Setengah Langkah di Depan Lukisan",
+      "filename": "tameshibu_episode12_id.pdf",
+      "pages": 8,
+      "bytes": 13170247,
+      "sha256": "0c4ee5a58bce6b37fdb4ca12413f332b6c410f83c8ea3b979c7a742f0861a52f",
+      "language_key": "id",
+      "sample_id": "ep12_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_id.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_id.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 12 / Mezzo passo davanti al quadro",
+      "filename": "tameshibu_episode12_it.pdf",
+      "pages": 8,
+      "bytes": 13006096,
+      "sha256": "04fcb3aed1a39c4a3532b54d28ca1d17bb90f080097deb2b81841c13a138d975",
+      "language_key": "it",
+      "sample_id": "ep12_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_it.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_it.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "ja-JP",
+      "title": "ためし部 第12話 絵の前で、半歩",
+      "filename": "tameshibu_episode12_ja.pdf",
+      "pages": 8,
+      "bytes": 13147160,
+      "sha256": "259e2e91b771b9e5500711b41384566ea14c1356fb5a98fcf75562c8c5755046",
+      "language_key": "ja",
+      "sample_id": "ep12_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_ja.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제12화 / 그림 앞에서, 반걸음",
+      "filename": "tameshibu_episode12_ko.pdf",
+      "pages": 8,
+      "bytes": 12526295,
+      "sha256": "0b150138497f81f1881054761c58a6c777cccffc159415a3797995eadb0704ca",
+      "language_key": "ko",
+      "sample_id": "ep12_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_ko.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग १२ / चित्रअगाडि आधा पाइला",
+      "filename": "tameshibu_episode12_ne.pdf",
+      "pages": 8,
+      "bytes": 13298548,
+      "sha256": "9d120fbe7120b25c1e13487137a0dc1ba9a2ea1fcb113b838c6a28385066603b",
+      "language_key": "ne",
+      "sample_id": "ep12_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_ne.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 12 / Meio passo diante do quadro",
+      "filename": "tameshibu_episode12_pt.pdf",
+      "pages": 8,
+      "bytes": 13012153,
+      "sha256": "c25d661ea9f4ae729a4259bf22bbaabe3fc3f627f5dac68f041bba95ab79e894",
+      "language_key": "pt",
+      "sample_id": "ep12_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_pt.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 12 / Meio passo diante do quadro",
+      "filename": "tameshibu_episode12_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 13028649,
+      "sha256": "a7afbaf7e09b29fe35ae883dace22edaa5156af4e27cca581f5a7fd02f87d93d",
+      "language_key": "pt_pt",
+      "sample_id": "ep12_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_pt_pt.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 12 / Kalahating Hakbang sa Harap ng Larawan",
+      "filename": "tameshibu_episode12_tl.pdf",
+      "pages": 8,
+      "bytes": 13205289,
+      "sha256": "16d1e2dae08334163544a266b70cded36c3197a2a96d1d287eea9456a95c5d36",
+      "language_key": "fil",
+      "sample_id": "ep12_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_tl.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 12 / Nửa bước trước bức tranh",
+      "filename": "tameshibu_episode12_vi.pdf",
+      "pages": 8,
+      "bytes": 12874840,
+      "sha256": "b0f1ec78c646e6f79ac6bf7c2f97b1917b9f90bcf5efd04bcea3e59a31480837",
+      "language_key": "vi",
+      "sample_id": "ep12_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_vi.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第12话 / 画前半步",
+      "filename": "tameshibu_episode12_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 12792858,
+      "sha256": "7c9b96220b8e33f4ea4562d5c794f546267581d64235fa21fe86335fd91dc9ed",
+      "language_key": "zh_cn",
+      "sample_id": "ep12_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_zh_cn.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第12話 / 畫前半步",
+      "filename": "tameshibu_episode12_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 12909803,
+      "sha256": "d7d8067c9b93baca382420fb381399710ef9088072f5894d29dbf4c5f0f1a3ae",
+      "language_key": "zh_hk",
+      "sample_id": "ep12_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_zh_hk.pdf"
+    },
+    {
+      "episode": 12,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第12話 / 畫前半步",
+      "filename": "tameshibu_episode12_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 12932656,
+      "sha256": "61625e34728ba0d48e802c80c9bc6b6cc1d498f2c7183ee871564acd1372d95b",
+      "language_key": "zh_tw",
+      "sample_id": "ep12_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode12_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode12_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-08 初版",
+      "published_on": "2026-12-08",
+      "release_tag": "manga-pdf-20261208-ep12-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261208-ep12-v1/tameshibu_episode12_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
-  "updated_on": "2026-12-07",
-  "latest_release_tag": "manga-pdf-20261207-ep11-v1",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "updated_on": "2026-12-08",
+  "latest_release_tag": "manga-pdf-20261208-ep12-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -5102,6 +5595,10 @@
     },
     {
       "tag": "manga-pdf-20261207-ep11-v1",
+      "pdf_count": 17
+    },
+    {
+      "tag": "manga-pdf-20261208-ep12-v1",
       "pdf_count": 17
     }
   ],
