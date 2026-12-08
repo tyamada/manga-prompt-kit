@@ -13,6 +13,8 @@
 - [v7 （開発用）](illustration-fullbody-v7/README.md)
 - [v8 （開発用）](illustration-fullbody-v8/README.md)
 - [v9 （開発用）](illustration-fullbody-v9/README.md)
+- [v10 ガッツポーズ・重心移動・笑顔のあいさつ](illustration-fullbody-v10/README.md)
+- [v11 待機の全身原画差し替え](illustration-fullbody-v11/README.md)
 - [v13 （表情補間の開発版）](illustration-fullbody-v13/README.md)
 - [v14 （頭の左右・開発用）](illustration-fullbody-v14/README.md)
 - [v15 （頭と首の左右変形を修正）](illustration-fullbody-v15/README.md)
@@ -37,3 +39,5 @@
 - [v35](illustration-fullbody-v35/README.md)
 - [v36](illustration-fullbody-v36/README.md)
 - [v37](illustration-fullbody-v37/README.md)
+
+v18の作業フォルダーに残る参照画像は、v14で生成した[左右向き5姿勢の全身原画](illustration-fullbody-v14/source/yaw-reference.png)と同一です。この参照原画は v14 の制作記録に掲載しています。

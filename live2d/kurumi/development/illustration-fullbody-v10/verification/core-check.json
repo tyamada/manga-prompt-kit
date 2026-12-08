@@ -1,0 +1,74 @@
+{
+  "sdk_core": "6.0.513",
+  "moc_export": "5.0",
+  "art_states": {
+    "base_poses": 9,
+    "idle_inbetweens": 6,
+    "expressions": 6
+  },
+  "legacy_comparisons_416x880": {
+    "neutral": {
+      "max_rgb_delta": 2,
+      "changed_pixels": 7826
+    },
+    "face_angle": {
+      "max_rgb_delta": 2,
+      "changed_pixels": 7826
+    },
+    "turn": {
+      "max_rgb_delta": 2,
+      "changed_pixels": 7826
+    },
+    "bow": {
+      "max_rgb_delta": 2,
+      "changed_pixels": 19446
+    },
+    "mouth": {
+      "max_rgb_delta": 2,
+      "changed_pixels": 7826
+    }
+  },
+  "motion_playback": {
+    "Guts Pose": {
+      "frames_at_30_fps": 59,
+      "states": [
+        0,
+        1,
+        2,
+        3,
+        5
+      ],
+      "returns_to_baseline": true
+    },
+    "Idle Weight Shift": {
+      "frames_at_30_fps": 143,
+      "states": [
+        0,
+        4,
+        5,
+        6,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15
+      ],
+      "returns_to_baseline": true
+    },
+    "Smiling Greeting": {
+      "frames_at_30_fps": 56,
+      "states": [
+        0,
+        5,
+        7,
+        8,
+        9
+      ],
+      "returns_to_baseline": true
+    }
+  },
+  "motion_takes_priority_over_expression": true,
+  "reference_paths_verified": 39,
+  "vtube_studio_hotkey_files_verified": 20
+}
