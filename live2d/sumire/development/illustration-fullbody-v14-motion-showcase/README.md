@@ -1,6 +1,6 @@
 # 折原すみれ 全身モデルの動作紹介
 
-[音声付き横長動画（MP4）](sumire-v14-motion-showcase.mp4) · [日本語字幕](sumire-v14-motion-showcase.vtt) · [Cubismモーション](sumire-v14-motion-showcase.motion3.json) · [VOICEVOX合成クエリ](sumire-introduction-audio-queries.json)
+[音声付き横長動画（MP4）](sumire-v14-motion-showcase.mp4) · [YouTubeで視聴](https://www.youtube.com/watch?v=OaK0H5299e0) · [GitHub Pages](https://tyamada.github.io/manga-prompt-kit/#sumire-v14-motion-showcase) · [日本語字幕](sumire-v14-motion-showcase.vtt) · [Cubismモーション](sumire-v14-motion-showcase.motion3.json) · [VOICEVOX合成クエリ](sumire-introduction-audio-queries.json)
 
 ## 参照したYouTube通常動画
 
@@ -21,6 +21,6 @@ YouTubeで通常の視聴ページと公開説明を照合し、リポジトリ�
 
 [全身原画版v14](../illustration-fullbody-v14/README.md)（`a11d9d7422a7f6c094b3da1bf9db8181df1c42a6`）を使用した。VOICEVOX 0.26.2の雨晴はう（ノーマル、話速0.94、音高−0.04、抑揚1.07）で5台詞を合成した。発話中の口は合成クエリの音素と音量に合わせた。おじぎは閉口してから開始し、顔の拡大に移る前に正面へ戻す。右側の拡大は各時刻で左側と同じ描画を使う。
 
-1280×720、30 fps、653フレーム、21.77秒。Cubism Coreで描画し、両方の画角で3動作と最後の顔の拡大を確認した。MP4の映像と音声を全尺でデコードした。今回のモーションの確認環境はCubism Core。[先に制作した30秒の自己紹介試作](../illustration-fullbody-v14-introduction/README.md)
+1280×720、30 fps、653フレーム、21.77秒。Cubism Coreで描画し、両方の画角で3動作と最後の顔の拡大を確認した。MP4の映像と音声を全尺でデコードした。今回のモーションの確認環境はCubism Core。YouTubeの通常動画として2026年12月8日に公開し、再生と概要欄の台詞・音声クレジットを確認した。
 
 『ためし部』折原すみれ © こまいろ日和／校内くらし試作部。音声は **VOICEVOX:雨晴はう**。映像・台本・モーションは権利を保有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [雨晴はう利用規約](https://amehau.com/rules/amehare-hau-rule)
