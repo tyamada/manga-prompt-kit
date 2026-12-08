@@ -1,0 +1,77 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "sumire-illustration-v14.moc3",
+    "Textures": [
+      "sumire-illustration-v14.2048/texture_00.png",
+      "sumire-illustration-v14.2048/texture_01.png",
+      "sumire-illustration-v14.2048/texture_02.png",
+      "sumire-illustration-v14.2048/texture_03.png",
+      "sumire-illustration-v14.2048/texture_04.png",
+      "sumire-illustration-v14.2048/texture_05.png"
+    ],
+    "DisplayInfo": "sumire-illustration-v14.cdi3.json",
+    "Motions": {
+      "Introduction": [
+        {
+          "File": "motions/sumire-introduction.motion3.json"
+        }
+      ],
+      "Acceptance": [
+        {
+          "File": "motions/sumire-rig-acceptance.motion3.json"
+        }
+      ],
+      "IntroductionTilt": [
+        {
+          "File": "motions/sumire-introduction-tilt.motion3.json"
+        }
+      ],
+      "IntroductionTracking": [
+        {
+          "File": "motions/sumire-introduction-tracking.motion3.json"
+        }
+      ],
+      "GreetingWave": [
+        {
+          "File": "motions/greeting-wave.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "PresentPalm": [
+        {
+          "File": "motions/present-palm.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "PoliteBow": [
+        {
+          "File": "motions/polite-bow.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "FullBodyGestures": [
+        {
+          "File": "motions/fullbody-gestures.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": []
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": []
+    }
+  ]
+}
