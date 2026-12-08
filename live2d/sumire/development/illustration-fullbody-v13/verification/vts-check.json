@@ -1,0 +1,25 @@
+{
+  "vts": "1.35.10",
+  "platform": "Windows Steam",
+  "textures": 2,
+  "motion": "FullBodyGestures",
+  "samples": 178,
+  "phase_peak_arm_hand_bow": [
+    [
+      0.85973,
+      1.0,
+      0.0
+    ],
+    [
+      0.46,
+      2.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "neutral_after_14_s_samples": 22
+}

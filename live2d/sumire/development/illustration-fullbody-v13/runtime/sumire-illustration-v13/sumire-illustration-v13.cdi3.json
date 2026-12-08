@@ -1,0 +1,309 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamHairSideL",
+			"GroupId": "",
+			"Name": "Hair Side L"
+		},
+		{
+			"Id": "ParamHairSideR",
+			"GroupId": "",
+			"Name": "Hair Side R"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の回転 Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "髪揺れ　横"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "髪揺れ　後"
+		},
+		{
+			"Id": "ParamSumireArmR",
+			"GroupId": "",
+			"Name": "右腕の曲げ"
+		},
+		{
+			"Id": "ParamSumireHandR",
+			"GroupId": "",
+			"Name": "右手の原画切り替え"
+		},
+		{
+			"Id": "ParamSumireBow",
+			"GroupId": "",
+			"Name": "腰からのおじぎ"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [],
+	"ArtMeshes": [
+		{
+			"Id": "Torso_collar_neck_visible",
+			"Name": "Torso_collar_neck_visible"
+		},
+		{
+			"Id": "Skirt_visible",
+			"Name": "Skirt_visible"
+		},
+		{
+			"Id": "Sleeve_L_visible",
+			"Name": "Sleeve_L_visible"
+		},
+		{
+			"Id": "Sleeve_R_visible",
+			"Name": "Sleeve_R_visible"
+		},
+		{
+			"Id": "Head_reference",
+			"Name": "Head_reference"
+		},
+		{
+			"Id": "Leg_L_visible",
+			"Name": "Leg_L_visible"
+		},
+		{
+			"Id": "Leg_R_visible",
+			"Name": "Leg_R_visible"
+		},
+		{
+			"Id": "Shoe_L_visible",
+			"Name": "Shoe_L_visible"
+		},
+		{
+			"Id": "Shoe_R_visible",
+			"Name": "Shoe_R_visible"
+		},
+		{
+			"Id": "Hand_L_visible",
+			"Name": "Hand_L_visible"
+		},
+		{
+			"Id": "Hand_R_visible",
+			"Name": "Hand_R_visible"
+		},
+		{
+			"Id": "ArtMesh10",
+			"Name": "02_Head_And_Hair"
+		},
+		{
+			"Id": "ArtMesh9",
+			"Name": "03_Eye_R_Open"
+		},
+		{
+			"Id": "ArtMesh8",
+			"Name": "04_Eye_L_Open"
+		},
+		{
+			"Id": "ArtMesh7",
+			"Name": "05_Eye_R_Closed"
+		},
+		{
+			"Id": "ArtMesh6",
+			"Name": "06_Eye_L_Closed"
+		},
+		{
+			"Id": "ArtMesh5",
+			"Name": "07_Mouth_Closed"
+		},
+		{
+			"Id": "ArtMesh4",
+			"Name": "08_Mouth_Open"
+		},
+		{
+			"Id": "ArtMesh3",
+			"Name": "09_Glasses_Temple_R"
+		},
+		{
+			"Id": "ArtMesh2",
+			"Name": "10_Glasses_Temple_L"
+		},
+		{
+			"Id": "ArtMesh1",
+			"Name": "11_Glasses_Frame_R"
+		},
+		{
+			"Id": "ArtMesh0",
+			"Name": "12_Glasses_Frame_L"
+		},
+		{
+			"Id": "ArtMesh",
+			"Name": "13_Glasses_Bridge"
+		},
+		{
+			"Id": "Eye_R_Iris",
+			"Name": "Eye_R_Iris"
+		},
+		{
+			"Id": "Eye_R_ApertureMask",
+			"Name": "Eye_R_ApertureMask"
+		},
+		{
+			"Id": "Eye_R_ScleraAndLashes",
+			"Name": "Eye_R_ScleraAndLashes"
+		},
+		{
+			"Id": "Eye_L_Iris",
+			"Name": "Eye_L_Iris"
+		},
+		{
+			"Id": "Eye_L_ApertureMask",
+			"Name": "Eye_L_ApertureMask"
+		},
+		{
+			"Id": "Eye_L_ScleraAndLashes",
+			"Name": "Eye_L_ScleraAndLashes"
+		},
+		{
+			"Id": "GestureSleeveR",
+			"Name": "GestureSleeveR"
+		},
+		{
+			"Id": "GestureSleeveL",
+			"Name": "GestureSleeveL"
+		},
+		{
+			"Id": "GestureSkirt",
+			"Name": "GestureSkirt"
+		},
+		{
+			"Id": "GestureVestTrim",
+			"Name": "GestureVestTrim"
+		},
+		{
+			"Id": "WaveOpenHand",
+			"Name": "WaveOpenHand"
+		},
+		{
+			"Id": "PalmUpHand",
+			"Name": "PalmUpHand"
+		}
+	]
+}
