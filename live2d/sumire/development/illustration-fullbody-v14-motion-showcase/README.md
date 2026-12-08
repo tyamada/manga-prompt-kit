@@ -1,6 +1,6 @@
 # 折原すみれ 全身モデルの動作紹介
 
-[音声付き横長動画（MP4）](sumire-v14-motion-showcase.mp4) · [YouTubeで視聴](https://www.youtube.com/watch?v=OaK0H5299e0) · [GitHub Pages](https://tyamada.github.io/manga-prompt-kit/#sumire-v14-motion-showcase) · [日本語字幕](sumire-v14-motion-showcase.vtt) · [Cubismモーション](sumire-v14-motion-showcase.motion3.json) · [VOICEVOX合成クエリ](sumire-introduction-audio-queries.json)
+[VTube Studio用モデルZIP（SDK 5.0）](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/sumire/development/illustration-fullbody-v14/sumire-illustration-v14-sdk50.zip) · [音声付き横長動画（MP4）](sumire-v14-motion-showcase.mp4) · [YouTubeで視聴](https://www.youtube.com/watch?v=OaK0H5299e0) · [GitHub Pages](https://tyamada.github.io/manga-prompt-kit/#sumire-v14-motion-showcase) · [日本語字幕](sumire-v14-motion-showcase.vtt) · [Cubismモーション](sumire-v14-motion-showcase.motion3.json) · [VOICEVOX合成クエリ](sumire-introduction-audio-queries.json)
 
 ## 参照したYouTube通常動画
 

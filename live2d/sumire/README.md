@@ -1,6 +1,6 @@
 # 折原すみれ Live2D
 
-**全身原画版 v14**の音声付き動作紹介では、手振り、手のひらを返す説明、深いおじぎ、顔の向きと視線を全身と拡大で紹介します。[GitHub Pages](https://tyamada.github.io/manga-prompt-kit/#sumire-v14-motion-showcase) · [MP4](development/illustration-fullbody-v14-motion-showcase/sumire-v14-motion-showcase.mp4) · [YouTubeで視聴](https://www.youtube.com/watch?v=OaK0H5299e0) · [台本と制作記録](development/illustration-fullbody-v14-motion-showcase/README.md)
+**全身原画版 v14**の音声付き動作紹介では、手振り、手のひらを返す説明、深いおじぎ、顔の向きと視線を全身と拡大で紹介します。[VTube Studio用モデルZIP（SDK 5.0）](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/sumire/development/illustration-fullbody-v14/sumire-illustration-v14-sdk50.zip) · [GitHub Pages](https://tyamada.github.io/manga-prompt-kit/#sumire-v14-motion-showcase) · [MP4](development/illustration-fullbody-v14-motion-showcase/sumire-v14-motion-showcase.mp4) · [YouTubeで視聴](https://www.youtube.com/watch?v=OaK0H5299e0) · [台本と制作記録](development/illustration-fullbody-v14-motion-showcase/README.md)
 
 [全身原画版 v13](development/illustration-fullbody-v13/README.md)に、20姿勢の原画、あいさつ・紹介・おじぎのモーション、編集データ、VTube Studio用モデル、実機録画をまとめました。
 
