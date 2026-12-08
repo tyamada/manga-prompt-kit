@@ -1,5 +1,7 @@
 # 折原すみれ Live2D
 
+[全身原画版 v13](development/illustration-fullbody-v13/README.md)に、20姿勢の原画、あいさつ・紹介・おじぎのモーション、編集データ、VTube Studio用モデル、実機録画をまとめました。
+
 [v11 VTube Studio開発版](v11-vtube-studio/README.md) · [モデルZIP](v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](v11-vtube-studio/VTube-Studio.md)
 
 WindowsのSteam版で読み込み・紹介再生・合成入力を確認し、短いまばたきに合わせて開閉設定を調整しました。[測定CSV](v11-vtube-studio/vts-api-short-blinks-smoothing2.csv)

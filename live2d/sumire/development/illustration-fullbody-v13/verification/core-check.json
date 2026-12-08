@@ -1,0 +1,69 @@
+{
+  "fps": 24,
+  "frame_count": 318,
+  "canvas_px": [
+    640,
+    986
+  ],
+  "background_rgb": [
+    248,
+    246,
+    250
+  ],
+  "baseline_v12_neutral_changed_pixels": 22829,
+  "fixed_shoes_roi": [
+    202,
+    851,
+    435,
+    937
+  ],
+  "gestures": {
+    "wave": {
+      "key_frames": {
+        "start": 0,
+        "entry": 19,
+        "peak": 36,
+        "returning": 66,
+        "final": 87
+      },
+      "start_end_pixel_identical": true,
+      "start_end_changed_px": 0,
+      "max_step_changed_px": 11670,
+      "max_step_frame": 13,
+      "return_last_second_max_changed_px": 10842,
+      "return_last_second_peak_frame": 68
+    },
+    "palm": {
+      "key_frames": {
+        "start": 96,
+        "entry": 122,
+        "peak": 144,
+        "returning": 184,
+        "final": 207
+      },
+      "start_end_pixel_identical": true,
+      "start_end_changed_px": 0,
+      "max_step_changed_px": 9030,
+      "max_step_frame": 172,
+      "return_last_second_max_changed_px": 7067,
+      "return_last_second_peak_frame": 183
+    },
+    "bow": {
+      "key_frames": {
+        "start": 216,
+        "entry": 241,
+        "peak": 258,
+        "returning": 282,
+        "final": 308
+      },
+      "start_end_pixel_identical": true,
+      "start_end_changed_px": 0,
+      "max_step_changed_px": 21303,
+      "max_step_frame": 237,
+      "return_last_second_max_changed_px": 21078,
+      "return_last_second_peak_frame": 288
+    }
+  },
+  "fixed_shoes_all_frames": true,
+  "fixed_shoes_matching_frames": 318
+}

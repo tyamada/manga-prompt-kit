@@ -1,0 +1,60 @@
+{
+  "v13": {
+    "frame_count": 94,
+    "fps": 24,
+    "bounds_start_deep_end": [
+      [
+        139,
+        15,
+        500,
+        929
+      ],
+      [
+        188,
+        79,
+        451,
+        929
+      ],
+      [
+        139,
+        15,
+        500,
+        929
+      ]
+    ],
+    "neutral_same_pixels": true,
+    "changed_shoes_frames": 0,
+    "max_adjacent_changed_px": 21303,
+    "return_max_changed_px": 21078,
+    "return_max_changed_s": 3.0
+  },
+  "v14": {
+    "frame_count": 94,
+    "fps": 24,
+    "bounds_start_deep_end": [
+      [
+        139,
+        15,
+        500,
+        929
+      ],
+      [
+        214,
+        97,
+        432,
+        929
+      ],
+      [
+        139,
+        15,
+        500,
+        929
+      ]
+    ],
+    "neutral_same_pixels": true,
+    "changed_shoes_frames": 0,
+    "max_adjacent_changed_px": 49353,
+    "return_max_changed_px": 41376,
+    "return_max_changed_s": 2.8333
+  }
+}
