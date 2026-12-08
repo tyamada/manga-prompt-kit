@@ -70,3 +70,21 @@ v18の作業フォルダーに残る参照画像は、v14で生成した[左右�
 既存8種（Introduction、Brow expression check、Wave、Point、Palm、Bow、Illustration Introduction、Head Turn）も、両版で再生を確認しました。終了後は動作を制御するパラメーターが再生前の値に戻り、差が残ったのは通常待機ループで動く呼吸パラメーター `ParamBreath` の位相だけでした。
 
 [実機計測記録（試験したモーション、各版のZIPのSHA-256、取得値）](illustration-fullbody-v10-v11-vts-check.json)
+
+### 配布設定のカメラ・マイク割り当て
+
+v10・v11の配布ZIPに含まれる `.vtube.json` の `ParameterSettings` を照合しました。下表の入力と出力の組み合わせは両版で同じです。
+
+| カメラ追従の項目 | VTube Studioの入力 → Live2Dの出力 |
+| --- | --- |
+| 顔の向き・傾き | `FaceAngleX / Y / Z` → `ParamAngleX / Y / Z` |
+| 左右のまばたき | `EyeOpenLeft / Right` → `ParamEyeLOpen / ParamEyeROpen` |
+| 左右の眉 | `BrowLeftY / RightY` → `ParamBrowLY / ParamBrowRY` |
+| 視線 | `EyeRightX / Y` → `ParamEyeBallX / Y` |
+| 口の開閉と口形 | `MouthOpen` → `ParamMouthOpenY`、`MouthSmile` → `ParamMouthForm` |
+| 左右の笑い目 | `MouthSmile` → `ParamEyeLSmile / ParamEyeRSmile` |
+| 胴体の傾き | `FacePositionX / Y` → `ParamBodyAngleX / Y`、`FaceAngleZ` → `ParamBodyAngleZ` |
+
+マイク由来の `VoiceVolume`、`VoiceVolumePlusMouthOpen`、`VoiceFrequency` などを使う割り当ては両版の配布設定にありません。口の開閉にはカメラ追従の `MouthOpen` が割り当てられています。
+
+実機では、通常表示中の顔の向き・まばたき・口の開閉への反応、マイク入力の検出と発声時のモデルの反応、全身原画を切り替える3モーションの再生中と終了直後にそれらの反応がどう見えるかを未確認です。上の実機確認で記録したのは、モーション再生と通常表示への復帰です。
