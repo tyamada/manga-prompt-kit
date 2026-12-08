@@ -1,0 +1,125 @@
+{
+  "core": "6.0.513",
+  "comparison_fps": 24,
+  "full_body_panel_px": [
+    296,
+    622
+  ],
+  "neutral_and_full_body_pose_count_equal": 15,
+  "alpha_coverage_samples": 67,
+  "actual_vtube_studio_tested": false,
+  "comparison": {
+    "28": {
+      "first_frames": [
+        {
+          "mean_channel_change": 0.0022,
+          "pixels_over_8": 1
+        },
+        {
+          "mean_channel_change": 1.3204,
+          "pixels_over_8": 5939
+        },
+        {
+          "mean_channel_change": 0.0098,
+          "pixels_over_8": 83
+        },
+        {
+          "mean_channel_change": 0.3533,
+          "pixels_over_8": 2110
+        },
+        {
+          "mean_channel_change": 0.7744,
+          "pixels_over_8": 3198
+        },
+        {
+          "mean_channel_change": 0.964,
+          "pixels_over_8": 3663
+        },
+        {
+          "mean_channel_change": 1.0439,
+          "pixels_over_8": 3900
+        },
+        {
+          "mean_channel_change": 1.0535,
+          "pixels_over_8": 3952
+        },
+        {
+          "mean_channel_change": 1.0149,
+          "pixels_over_8": 3789
+        },
+        {
+          "mean_channel_change": 0.9181,
+          "pixels_over_8": 3454
+        },
+        {
+          "mean_channel_change": 0.6899,
+          "pixels_over_8": 2846
+        },
+        {
+          "mean_channel_change": 0.266,
+          "pixels_over_8": 1576
+        },
+        {
+          "mean_channel_change": 0.5713,
+          "pixels_over_8": 2144
+        }
+      ]
+    },
+    "29": {
+      "first_frames": [
+        {
+          "mean_channel_change": 0.1375,
+          "pixels_over_8": 1133
+        },
+        {
+          "mean_channel_change": 0.3034,
+          "pixels_over_8": 2920
+        },
+        {
+          "mean_channel_change": 0.3243,
+          "pixels_over_8": 3177
+        },
+        {
+          "mean_channel_change": 0.307,
+          "pixels_over_8": 3064
+        },
+        {
+          "mean_channel_change": 0.241,
+          "pixels_over_8": 2182
+        },
+        {
+          "mean_channel_change": 0.1016,
+          "pixels_over_8": 497
+        },
+        {
+          "mean_channel_change": 0.5713,
+          "pixels_over_8": 2438
+        },
+        {
+          "mean_channel_change": 0.7192,
+          "pixels_over_8": 2791
+        },
+        {
+          "mean_channel_change": 0.5471,
+          "pixels_over_8": 2369
+        },
+        {
+          "mean_channel_change": 0.365,
+          "pixels_over_8": 1833
+        },
+        {
+          "mean_channel_change": 0.7898,
+          "pixels_over_8": 5320
+        },
+        {
+          "mean_channel_change": 1.0228,
+          "pixels_over_8": 5383
+        },
+        {
+          "mean_channel_change": 0.6194,
+          "pixels_over_8": 2721
+        }
+      ]
+    }
+  }
+}

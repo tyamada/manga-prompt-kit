@@ -1,0 +1,122 @@
+{
+  "fps": 24,
+  "frames": 83,
+  "render_px": [
+    832,
+    1760
+  ],
+  "waist_test_columns": [
+    365,
+    380,
+    392,
+    405,
+    420
+  ],
+  "waist_test_rows": [
+    655,
+    754
+  ],
+  "max_background_pixels_per_column": {
+    "36": 0,
+    "37": 0
+  },
+  "frames_with_background_at_waist": {
+    "36": 0,
+    "37": 0
+  },
+  "standing_start_and_end_unchanged": true,
+  "shoe_vertices_match_v36": true,
+  "frames_with_arm_changes": 15,
+  "max_sleeve_gaps_px_by_frame": {
+    "8": {
+      "36": [
+        68,
+        66
+      ],
+      "37": [
+        4,
+        1
+      ]
+    },
+    "9": {
+      "36": [
+        48,
+        57
+      ],
+      "37": [
+        1,
+        1
+      ]
+    },
+    "10": {
+      "36": [
+        35,
+        30
+      ],
+      "37": [
+        1,
+        1
+      ]
+    },
+    "11": {
+      "36": [
+        25,
+        27
+      ],
+      "37": [
+        1,
+        1
+      ]
+    },
+    "70": {
+      "36": [
+        30,
+        29
+      ],
+      "37": [
+        2,
+        1
+      ]
+    },
+    "71": {
+      "36": [
+        43,
+        42
+      ],
+      "37": [
+        1,
+        1
+      ]
+    },
+    "72": {
+      "36": [
+        64,
+        62
+      ],
+      "37": [
+        2,
+        1
+      ]
+    }
+  },
+  "max_background_pixels_at_thighs": {
+    "36": 0,
+    "37": 0
+  },
+  "maximum_hand_and_forearm_center_step_entry_px": {
+    "36": 29.5,
+    "37": 47.0
+  },
+  "maximum_hand_and_forearm_center_step_return_px": {
+    "36": 32.6,
+    "37": 51.9
+  },
+  "maximum_hand_tip_center_step_entry_px": {
+    "36": 5.49,
+    "37": 5.46
+  },
+  "maximum_hand_tip_center_step_return_px": {
+    "36": 5.48,
+    "37": 5.74
+  }
+}

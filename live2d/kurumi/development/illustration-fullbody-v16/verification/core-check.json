@@ -1,0 +1,146 @@
+{
+  "cubism_core": "6.0.513",
+  "baseline_commit": "9178920b421783e2ec2c9c8a51a1e817836e0349",
+  "source_artwork_version": "v14",
+  "added_artmeshes": [
+    "YawLeftEyeL",
+    "YawLeftEyeR",
+    "YawLeftFace",
+    "YawLeftHair",
+    "YawLeftMouth",
+    "YawLeftNeck",
+    "YawRightEyeL",
+    "YawRightEyeR",
+    "YawRightFace",
+    "YawRightHair",
+    "YawRightMouth",
+    "YawRightNeck"
+  ],
+  "neutral_raster_matches_baseline": true,
+  "other_body_cels_checked": 14,
+  "independent_eyelid_input_at_both_artwork_angles": true,
+  "angle_visibility_samples": [
+    {
+      "angle": -15,
+      "base_face": 0.0,
+      "left_face": 1.0,
+      "right_face": 0.0,
+      "left_eye": 1.0,
+      "right_eye": 0.0
+    },
+    {
+      "angle": -8,
+      "base_face": 0.0,
+      "left_face": 1.0,
+      "right_face": 0.0,
+      "left_eye": 1.0,
+      "right_eye": 0.0
+    },
+    {
+      "angle": -6,
+      "base_face": 0.0,
+      "left_face": 1.0,
+      "right_face": 0.0,
+      "left_eye": 1.0,
+      "right_eye": 0.0
+    },
+    {
+      "angle": -5.51,
+      "base_face": 0.0,
+      "left_face": 1.0,
+      "right_face": 0.0,
+      "left_eye": 1.0,
+      "right_eye": 0.0
+    },
+    {
+      "angle": -5.5,
+      "base_face": 0.5,
+      "left_face": 0.5,
+      "right_face": 0.0,
+      "left_eye": 0.5,
+      "right_eye": 0.0
+    },
+    {
+      "angle": -5.49,
+      "base_face": 1.0,
+      "left_face": 0.0,
+      "right_face": 0.0,
+      "left_eye": 0.0,
+      "right_eye": 0.0
+    },
+    {
+      "angle": -4,
+      "base_face": 1.0,
+      "left_face": 0.0,
+      "right_face": 0.0,
+      "left_eye": 0.0,
+      "right_eye": 0.0
+    },
+    {
+      "angle": 0,
+      "base_face": 1.0,
+      "left_face": 0.0,
+      "right_face": 0.0,
+      "left_eye": 0.0,
+      "right_eye": 0.0
+    },
+    {
+      "angle": 4,
+      "base_face": 1.0,
+      "left_face": 0.0,
+      "right_face": 0.0,
+      "left_eye": 0.0,
+      "right_eye": 0.0
+    },
+    {
+      "angle": 5.49,
+      "base_face": 1.0,
+      "left_face": 0.0,
+      "right_face": 0.0,
+      "left_eye": 0.0,
+      "right_eye": 0.0
+    },
+    {
+      "angle": 5.5,
+      "base_face": 0.5,
+      "left_face": 0.0,
+      "right_face": 0.5,
+      "left_eye": 0.0,
+      "right_eye": 0.5
+    },
+    {
+      "angle": 5.51,
+      "base_face": 0.0,
+      "left_face": 0.0,
+      "right_face": 1.0,
+      "left_eye": 0.0,
+      "right_eye": 1.0
+    },
+    {
+      "angle": 6,
+      "base_face": 0.0,
+      "left_face": 0.0,
+      "right_face": 1.0,
+      "left_eye": 0.0,
+      "right_eye": 1.0
+    },
+    {
+      "angle": 8,
+      "base_face": 0.0,
+      "left_face": 0.0,
+      "right_face": 1.0,
+      "left_eye": 0.0,
+      "right_eye": 1.0
+    },
+    {
+      "angle": 15,
+      "base_face": 0.0,
+      "left_face": 0.0,
+      "right_face": 1.0,
+      "left_eye": 0.0,
+      "right_eye": 1.0
+    }
+  ],
+  "preview_frames": 156,
+  "vts_native_camera_verified": false
+}

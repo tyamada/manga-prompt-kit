@@ -1,0 +1,67 @@
+{
+  "version": "1.35.10",
+  "meshes": 94,
+  "arm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "bow": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "count": 385,
+  "readbackOnly": true,
+  "expressions": [
+    {
+      "name": "Smug",
+      "active": [
+        "smug.exp3.json"
+      ]
+    },
+    {
+      "name": "Surprise",
+      "active": [
+        "smug.exp3.json",
+        "surprise.exp3.json"
+      ]
+    },
+    {
+      "name": "Clear expressions",
+      "active": []
+    }
+  ],
+  "axes": [
+    {
+      "id": "ParamKurumiShoulderR",
+      "minimum": -0.7650893926620483,
+      "maximum": 1.1266357898712158
+    },
+    {
+      "id": "ParamKurumiElbowR",
+      "minimum": -0.5355625748634338,
+      "maximum": 0.7886450290679932
+    },
+    {
+      "id": "ParamKurumiWristR",
+      "minimum": -0.47435542941093445,
+      "maximum": 0.6985139846801758
+    }
+  ],
+  "zip_file_count": 25
+}

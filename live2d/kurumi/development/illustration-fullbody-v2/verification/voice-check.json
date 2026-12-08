@@ -1,0 +1,19 @@
+{
+  "voice": "VOICEVOX:四国めたん（ノーマル）",
+  "voice_source": "../vts-sdk50-v4-tracking/kurumi-v4-introduction.mp4",
+  "pcm_sha256": "af93b4e1b1442e4cced8b8e162f44822d53b98dbbaa17c08e1edee8f89c0b968",
+  "source_frames": 480000,
+  "preview_seconds": 24,
+  "sample_rate": 24000,
+  "fps": 30,
+  "audio_offset_seconds": 0,
+  "closed_at_gate": 422,
+  "max_mouth_open": 0.92,
+  "rms_gate": 0.0022,
+  "render": "Cubism Core + FFmpeg",
+  "ffmpeg_full_decode": "pass",
+  "best_lag_pcm_samples": 0,
+  "video_frames": 720,
+  "motion_sample_error_max": 7.377852443982408e-06,
+  "silent_after_wav": true
+}

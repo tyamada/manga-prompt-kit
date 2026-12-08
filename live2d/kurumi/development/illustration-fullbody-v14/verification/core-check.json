@@ -1,0 +1,92 @@
+{
+  "baseline": "2d6232ad866d3c70f54c10abb68cd9c0bb5672a5",
+  "core_version": "6.0.513",
+  "angle_range_degrees": [
+    -15,
+    15
+  ],
+  "angle_sample_count": 61,
+  "motion_frames": 156,
+  "tracking_pose_combinations": 405,
+  "neutral_pixels_match": true,
+  "full_body_cels_matching_baseline": 14,
+  "vertex_measurements_canvas_px": {
+    "v13": {
+      "Face": {
+        "endpoint_centroid_dx": 53.88,
+        "maximum_step_px": 1.19
+      },
+      "Neck": {
+        "endpoint_centroid_dx": 28.74,
+        "maximum_step_px": 1.05
+      },
+      "BlouseBody": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "Sleeve_L": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "MouthOpen": {
+        "endpoint_centroid_dx": 66.0,
+        "maximum_step_px": 1.19
+      },
+      "EyeLash_L": {
+        "endpoint_centroid_dx": 66.28,
+        "maximum_step_px": 1.37
+      },
+      "Shoe_L": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "Shoe_R": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "StandSkirt": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      }
+    },
+    "v14": {
+      "Face": {
+        "endpoint_centroid_dx": 117.05,
+        "maximum_step_px": 2.82
+      },
+      "Neck": {
+        "endpoint_centroid_dx": 72.37,
+        "maximum_step_px": 1.95
+      },
+      "BlouseBody": {
+        "endpoint_centroid_dx": 7.9,
+        "maximum_step_px": 0.46
+      },
+      "Sleeve_L": {
+        "endpoint_centroid_dx": 5.69,
+        "maximum_step_px": 0.31
+      },
+      "MouthOpen": {
+        "endpoint_centroid_dx": 145.1,
+        "maximum_step_px": 2.68
+      },
+      "EyeLash_L": {
+        "endpoint_centroid_dx": 147.98,
+        "maximum_step_px": 2.91
+      },
+      "Shoe_L": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "Shoe_R": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "StandSkirt": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      }
+    }
+  },
+  "actual_camera_or_mic_tested": false
+}

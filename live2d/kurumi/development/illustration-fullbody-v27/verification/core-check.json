@@ -1,0 +1,125 @@
+{
+  "core": "6.0.513",
+  "standing_and_14_art_poses_pixel_equal": true,
+  "arm_layers": 30,
+  "face_tracking_combinations": 72,
+  "gesture_motion": {
+    "greeting": {
+      "samples_120fps": 467,
+      "min_summed_layer_opacity": 1,
+      "neutral_pixels_at_end": true
+    },
+    "presentation": {
+      "samples_120fps": 497,
+      "min_summed_layer_opacity": 1,
+      "neutral_pixels_at_end": true
+    }
+  },
+  "vtube_studio_live_tested": false,
+  "focused_size_comparison": {
+    "26": {
+      "wave_hand_pixels": {
+        "0.650000": 4184,
+        "0.658333": 6191,
+        "change_pct": 47.97
+      },
+      "palm_forearm": {
+        "3.08": {
+          "art": "Gesture_Cel_palm_05_Elbow",
+          "width_px": 146.37,
+          "length_px": 148.65
+        },
+        "3.16": {
+          "art": "Gesture_Cel_palm_05_Elbow",
+          "width_px": 173.34,
+          "length_px": 176.04
+        },
+        "3.25": {
+          "art": "Gesture_Cel_palm_05_Elbow",
+          "width_px": 259.86,
+          "length_px": 263.91
+        },
+        "3.275": {
+          "art": "Gesture_Cel_palm_05_Elbow",
+          "width_px": 290.16,
+          "length_px": 294.68
+        },
+        "3.28334": {
+          "art": "Gesture_Cel_palm_06_Elbow",
+          "width_px": 70.66,
+          "length_px": 305.16
+        },
+        "3.33": {
+          "art": "Gesture_Cel_palm_06_Elbow",
+          "width_px": 84.14,
+          "length_px": 363.35
+        },
+        "3.42": {
+          "art": "Gesture_Cel_palm_06_Elbow",
+          "width_px": 104.67,
+          "length_px": 452.02
+        },
+        "3.48": {
+          "art": "Gesture_Cel_palm_06_Elbow",
+          "width_px": 109.6,
+          "length_px": 473.29
+        }
+      }
+    },
+    "27": {
+      "wave_hand_pixels": {
+        "0.650000": 6011,
+        "0.658333": 6362,
+        "change_pct": 5.84
+      },
+      "palm_forearm": {
+        "3.08": {
+          "art": "Gesture_Cel_palm_05_Elbow",
+          "width_px": 135.0,
+          "length_px": 148.65
+        },
+        "3.16": {
+          "art": "Gesture_Cel_palm_05_Elbow",
+          "width_px": 133.38,
+          "length_px": 176.04
+        },
+        "3.25": {
+          "art": "Gesture_Cel_palm_05_Elbow",
+          "width_px": 134.62,
+          "length_px": 263.91
+        },
+        "3.275": {
+          "art": "Gesture_Cel_palm_05_Elbow",
+          "width_px": 134.92,
+          "length_px": 294.68
+        },
+        "3.28334": {
+          "art": "Gesture_Cel_palm_06_Elbow",
+          "width_px": 134.98,
+          "length_px": 305.16
+        },
+        "3.33": {
+          "art": "Gesture_Cel_palm_06_Elbow",
+          "width_px": 134.91,
+          "length_px": 363.35
+        },
+        "3.42": {
+          "art": "Gesture_Cel_palm_06_Elbow",
+          "width_px": 134.96,
+          "length_px": 452.02
+        },
+        "3.48": {
+          "art": "Gesture_Cel_palm_06_Elbow",
+          "width_px": 135.0,
+          "length_px": 473.29
+        }
+      }
+    }
+  },
+  "final_export_matches_preview_geometry": {
+    "phase_samples": 1309,
+    "max_vertex_delta_canvas_px": 0.00031,
+    "max_opacity_delta": 0,
+    "sampled_render_comparisons": 10
+  }
+}

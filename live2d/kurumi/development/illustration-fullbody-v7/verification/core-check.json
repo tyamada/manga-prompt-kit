@@ -1,0 +1,125 @@
+{
+  "turns": [
+    {
+      "state": -2,
+      "art": [
+        "TurnHeadm2_FaceNeckBlouse",
+        "TurnHeadm2_HairBack",
+        "TurnHeadm2_HairFront"
+      ],
+      "front_face_opacity": 0.0
+    },
+    {
+      "state": -1,
+      "art": [
+        "TurnHeadm1_FaceNeckBlouse",
+        "TurnHeadm1_HairBack",
+        "TurnHeadm1_HairFront"
+      ],
+      "front_face_opacity": 0.0
+    },
+    {
+      "state": 0,
+      "art": [],
+      "front_face_opacity": 1.0
+    },
+    {
+      "state": 1,
+      "art": [
+        "TurnHead1_FaceNeckBlouse",
+        "TurnHead1_HairBack",
+        "TurnHead1_HairFront"
+      ],
+      "front_face_opacity": 0.0
+    },
+    {
+      "state": 2,
+      "art": [
+        "TurnHead2_FaceNeckBlouse",
+        "TurnHead2_HairBack",
+        "TurnHead2_HairFront"
+      ],
+      "front_face_opacity": 0.0
+    }
+  ],
+  "bows": [
+    {
+      "state": 0,
+      "art": [],
+      "foot_geometry_delta_px": 0.0
+    },
+    {
+      "state": 1,
+      "art": [
+        "BowUpper1_Torso",
+        "BowUpper1_ArmR",
+        "BowUpper1_ArmL",
+        "BowUpper1_Face",
+        "BowUpper1_HairBack",
+        "BowUpper1_HairFront"
+      ],
+      "foot_geometry_delta_px": 0.0
+    },
+    {
+      "state": 2,
+      "art": [
+        "BowUpper2_Torso",
+        "BowUpper2_ArmR",
+        "BowUpper2_ArmL",
+        "BowUpper2_Face",
+        "BowUpper2_HairBack",
+        "BowUpper2_HairFront"
+      ],
+      "foot_geometry_delta_px": 0.0
+    },
+    {
+      "state": 3,
+      "art": [
+        "BowUpper3_Torso",
+        "BowUpper3_ArmR",
+        "BowUpper3_ArmL",
+        "BowUpper3_Face",
+        "BowUpper3_HairBack",
+        "BowUpper3_HairFront"
+      ],
+      "foot_geometry_delta_px": 0.0
+    },
+    {
+      "state": 4,
+      "art": [
+        "BowUpper4_Torso",
+        "BowUpper4_ArmR",
+        "BowUpper4_ArmL",
+        "BowUpper4_Face",
+        "BowUpper4_HairBack",
+        "BowUpper4_HairFront"
+      ],
+      "foot_geometry_delta_px": 0.0
+    },
+    {
+      "state": 6,
+      "art": [
+        "BowUpper6_Torso",
+        "BowUpper6_ArmR",
+        "BowUpper6_ArmL",
+        "BowUpper6_Face",
+        "BowUpper6_HairBack",
+        "BowUpper6_HairFront"
+      ],
+      "foot_geometry_delta_px": 0.0
+    },
+    {
+      "state": 5,
+      "art": [
+        "BowUpper5_Torso",
+        "BowUpper5_ArmR",
+        "BowUpper5_ArmL",
+        "BowUpper5_Face",
+        "BowUpper5_HairBack",
+        "BowUpper5_HairFront"
+      ],
+      "foot_geometry_delta_px": 0.0
+    }
+  ],
+  "v3_active_tracking_rest_geometry_delta_px": 0.0001983642578125
+}

@@ -1,0 +1,346 @@
+{
+  "ink_centers_canvas_px": {
+    "reference": [
+      786.31896951163,
+      635.5751088870355
+    ],
+    "v8": [
+      826.9805765566415,
+      619.8854570041183
+    ],
+    "v9": [
+      791.9728434504792,
+      635.3860489882854
+    ],
+    "v9_first_open_frame": [
+      786.0684246781002,
+      635.576010738824
+    ]
+  },
+  "states": [
+    {
+      "face_z": -8,
+      "open": 0,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        777.9461395135149,
+        635.3676414489746
+      ]
+    },
+    {
+      "face_z": -8,
+      "open": 0.02,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        777.9461368983611,
+        635.3676414489746
+      ]
+    },
+    {
+      "face_z": -8,
+      "open": 0.035,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        777.946151911281,
+        635.3676414489746
+      ]
+    },
+    {
+      "face_z": -8,
+      "open": 0.049,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        777.9461395135149,
+        635.3676414489746
+      ]
+    },
+    {
+      "face_z": -8,
+      "open": 0.05,
+      "closed_opacity": 0.4999990463256836,
+      "open_opacity": 0.5000009536743164,
+      "closed_anchor": [
+        777.9461767068133,
+        635.3676662445068
+      ]
+    },
+    {
+      "face_z": -8,
+      "open": 0.051,
+      "closed_opacity": 0.0,
+      "open_opacity": 1.0,
+      "closed_anchor": [
+        777.9461395135149,
+        635.3676414489746
+      ]
+    },
+    {
+      "face_z": -8,
+      "open": 0.1,
+      "closed_opacity": 0.0,
+      "open_opacity": 1.0,
+      "closed_anchor": [
+        777.9461612096056,
+        635.3676166534424
+      ]
+    },
+    {
+      "face_z": -8,
+      "open": 0.55,
+      "closed_opacity": 0.0,
+      "open_opacity": 1.0,
+      "closed_anchor": [
+        777.9461333146319,
+        635.3676414489746
+      ]
+    },
+    {
+      "face_z": 0,
+      "open": 0,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        786.5000123977661,
+        635.4999504089355
+      ]
+    },
+    {
+      "face_z": 0,
+      "open": 0.02,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        786.5000123977661,
+        635.4999504089355
+      ]
+    },
+    {
+      "face_z": 0,
+      "open": 0.035,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        786.5000123977661,
+        635.4999504089355
+      ]
+    },
+    {
+      "face_z": 0,
+      "open": 0.049,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        786.5000123977661,
+        635.4999504089355
+      ]
+    },
+    {
+      "face_z": 0,
+      "open": 0.05,
+      "closed_opacity": 0.4999990463256836,
+      "open_opacity": 0.5000009536743164,
+      "closed_anchor": [
+        786.5000123977661,
+        635.4999504089355
+      ]
+    },
+    {
+      "face_z": 0,
+      "open": 0.051,
+      "closed_opacity": 0.0,
+      "open_opacity": 1.0,
+      "closed_anchor": [
+        786.5000123977661,
+        635.4999504089355
+      ]
+    },
+    {
+      "face_z": 0,
+      "open": 0.1,
+      "closed_opacity": 0.0,
+      "open_opacity": 1.0,
+      "closed_anchor": [
+        786.5000350624323,
+        635.5000247955322
+      ]
+    },
+    {
+      "face_z": 0,
+      "open": 0.55,
+      "closed_opacity": 0.0,
+      "open_opacity": 1.0,
+      "closed_anchor": [
+        786.5000123977661,
+        635.4999504089355
+      ]
+    },
+    {
+      "face_z": 8,
+      "open": 0,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        794.9474701583385,
+        636.8509101867676
+      ]
+    },
+    {
+      "face_z": 8,
+      "open": 0.02,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        794.9474616348743,
+        636.8508605957031
+      ]
+    },
+    {
+      "face_z": 8,
+      "open": 0.035,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        794.9474701583385,
+        636.8509101867676
+      ]
+    },
+    {
+      "face_z": 8,
+      "open": 0.049,
+      "closed_opacity": 1.0,
+      "open_opacity": 0.0,
+      "closed_anchor": [
+        794.9474701583385,
+        636.8509101867676
+      ]
+    },
+    {
+      "face_z": 8,
+      "open": 0.05,
+      "closed_opacity": 0.4999990463256836,
+      "open_opacity": 0.5000009536743164,
+      "closed_anchor": [
+        794.9474701583385,
+        636.8509101867676
+      ]
+    },
+    {
+      "face_z": 8,
+      "open": 0.051,
+      "closed_opacity": 0.0,
+      "open_opacity": 1.0,
+      "closed_anchor": [
+        794.9474701583385,
+        636.8509101867676
+      ]
+    },
+    {
+      "face_z": 8,
+      "open": 0.1,
+      "closed_opacity": 0.0,
+      "open_opacity": 1.0,
+      "closed_anchor": [
+        794.9474949538708,
+        636.8509349822998
+      ]
+    },
+    {
+      "face_z": 8,
+      "open": 0.55,
+      "closed_opacity": 0.0,
+      "open_opacity": 1.0,
+      "closed_anchor": [
+        794.9474612474442,
+        636.8508605957031
+      ]
+    }
+  ],
+  "unchanged_nonfront_frames": 3,
+  "gaze_and_expression_cases": [
+    {
+      "angle_x": -8,
+      "mouth_form": -0.5,
+      "checked_opening": [
+        0,
+        0.049,
+        0.36
+      ]
+    },
+    {
+      "angle_x": -8,
+      "mouth_form": 0,
+      "checked_opening": [
+        0,
+        0.049,
+        0.36
+      ]
+    },
+    {
+      "angle_x": -8,
+      "mouth_form": 0.65,
+      "checked_opening": [
+        0,
+        0.049,
+        0.36
+      ]
+    },
+    {
+      "angle_x": 0,
+      "mouth_form": -0.5,
+      "checked_opening": [
+        0,
+        0.049,
+        0.36
+      ]
+    },
+    {
+      "angle_x": 0,
+      "mouth_form": 0,
+      "checked_opening": [
+        0,
+        0.049,
+        0.36
+      ]
+    },
+    {
+      "angle_x": 0,
+      "mouth_form": 0.65,
+      "checked_opening": [
+        0,
+        0.049,
+        0.36
+      ]
+    },
+    {
+      "angle_x": 8,
+      "mouth_form": -0.5,
+      "checked_opening": [
+        0,
+        0.049,
+        0.36
+      ]
+    },
+    {
+      "angle_x": 8,
+      "mouth_form": 0,
+      "checked_opening": [
+        0,
+        0.049,
+        0.36
+      ]
+    },
+    {
+      "angle_x": 8,
+      "mouth_form": 0.65,
+      "checked_opening": [
+        0,
+        0.049,
+        0.36
+      ]
+    }
+  ]
+}

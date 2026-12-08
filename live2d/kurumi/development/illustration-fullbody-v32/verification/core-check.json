@@ -1,0 +1,32 @@
+{
+  "comparison_fps": 24,
+  "panel_px": [
+    296,
+    622
+  ],
+  "motion": {
+    "31": {
+      "max_changed_pixels": 39528,
+      "worst_frame_time_s": 1.375,
+      "max_average_rgb_delta": 13.8609,
+      "entry_peak_0_to_0.60": 35969,
+      "exit_peak_2.75_to_end": 36879
+    },
+    "32": {
+      "max_changed_pixels": 36422,
+      "worst_frame_time_s": 0.333,
+      "max_average_rgb_delta": 11.0942,
+      "entry_peak_0_to_0.60": 36422,
+      "exit_peak_2.75_to_end": 36327
+    }
+  },
+  "shoe_vertex_max_change_canvas_px": 18.14447784423828,
+  "minimum_summed_face_opacity": 1.0,
+  "return_matches_neutral": true,
+  "source_pose_keys_checked": [
+    1,
+    2,
+    3,
+    4
+  ]
+}

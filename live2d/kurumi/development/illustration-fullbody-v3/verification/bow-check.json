@@ -1,0 +1,74 @@
+{
+  "fixed_feet_max_px": 0.0001983642578125,
+  "bow_frames_checked": 97,
+  "pose_checks": [
+    {
+      "bow_depth": 0,
+      "foot_geometry_delta_px": 0.0,
+      "face_y_center": 489.9999491373698
+    },
+    {
+      "bow_depth": 0.22,
+      "foot_geometry_delta_px": 0.0,
+      "face_y_center": 523.8468465805054
+    },
+    {
+      "bow_depth": 0.58,
+      "foot_geometry_delta_px": 0.0,
+      "face_y_center": 579.113925743103
+    },
+    {
+      "bow_depth": 1,
+      "foot_geometry_delta_px": 0.0,
+      "face_y_center": 643.4061190923055
+    },
+    {
+      "bow_depth": 0.6,
+      "foot_geometry_delta_px": 0.0,
+      "face_y_center": 582.1800544738769
+    },
+    {
+      "bow_depth": 0.21,
+      "foot_geometry_delta_px": 0.0,
+      "face_y_center": 522.3095248222351
+    },
+    {
+      "bow_depth": 0,
+      "foot_geometry_delta_px": 0.0,
+      "face_y_center": 489.9999491373698
+    }
+  ],
+  "face_tracking": [
+    {
+      "bow_depth": 0,
+      "face_x_geometry_delta_px": 19.059904098510742,
+      "iris_geometry_delta_px": 6.600037574768066,
+      "mouth_geometry_delta_px": 38.722984313964844,
+      "closed_eye_white_opacity": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "bow_depth": 0.5,
+      "face_x_geometry_delta_px": 19.059904098510742,
+      "iris_geometry_delta_px": 6.600037574768066,
+      "mouth_geometry_delta_px": 36.78675079345703,
+      "closed_eye_white_opacity": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "bow_depth": 1,
+      "face_x_geometry_delta_px": 19.059904098510742,
+      "iris_geometry_delta_px": 6.600037574768066,
+      "mouth_geometry_delta_px": 34.85071563720703,
+      "closed_eye_white_opacity": [
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "v2_geometry_max_px_at_rest_in_all_cases": 0.0
+}

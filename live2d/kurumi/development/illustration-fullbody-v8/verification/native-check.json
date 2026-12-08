@@ -1,0 +1,33 @@
+{
+  "version": "1.35.10",
+  "meshes": 143,
+  "stages": {
+    "Head Turn": [
+      -2,
+      -1,
+      0,
+      1,
+      2
+    ],
+    "Bow": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "Illustration Introduction": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ]
+  },
+  "samples": 553,
+  "verification": "VTube Studio hotkey playback and parameter readback"
+}

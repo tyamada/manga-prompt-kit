@@ -1,0 +1,50 @@
+{
+  "29": {
+    "24fps": {
+      "max_mean_channel_delta": 1.357,
+      "mean_delta_p95": 1.067,
+      "max_pixels_over_8": 5950,
+      "peak_mean_time_s": 3.2917,
+      "start_2_to_3": [
+        0.31392666782538164,
+        2942
+      ],
+      "distance_samples": 93
+    },
+    "60fps": {
+      "max_mean_channel_delta": 1.353,
+      "mean_delta_p95": 0.746,
+      "max_pixels_over_8": 5917,
+      "peak_mean_time_s": 3.2667,
+      "start_2_to_3": [
+        0.06911915935227832,
+        82
+      ],
+      "distance_samples": 233
+    }
+  },
+  "30": {
+    "24fps": {
+      "max_mean_channel_delta": 0.984,
+      "mean_delta_p95": 0.88,
+      "max_pixels_over_8": 4569,
+      "peak_mean_time_s": 1.5,
+      "start_2_to_3": [
+        0.20684510877436924,
+        2125
+      ],
+      "distance_samples": 123
+    },
+    "60fps": {
+      "max_mean_channel_delta": 0.681,
+      "mean_delta_p95": 0.612,
+      "max_pixels_over_8": 4040,
+      "peak_mean_time_s": 1.5167,
+      "start_2_to_3": [
+        0.04580002027751224,
+        3
+      ],
+      "distance_samples": 308
+    }
+  }
+}

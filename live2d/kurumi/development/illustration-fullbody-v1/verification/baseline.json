@@ -1,0 +1,41 @@
+{
+  "base_commit": "66c5e3380b45c19e6bbb97bbb2b2c15b60156457",
+  "base_path": "live2d/kurumi/development/vts-sdk50-v5-forehead",
+  "comparison": "byte-identical",
+  "files": {
+    "LICENSE.md": "25fb5015b006ed951ccfde6b20715fed356c8fae99d0cfb2a07537ed1184a14b",
+    "README.md": "25ae74569cef832a7ce80f77a94e13f1c6313988b9b39d21e13d4f13beae4744",
+    "runtime/expressions/smug.exp3.json": "bce01148650550f503d24af5449a5375d832d5c6990f85676278d2eb67b12ce1",
+    "runtime/expressions/surprise.exp3.json": "df0b1dfce4a0fe3e3147a70154d01fc57acc8f743715ce80b1a1e9104285a440",
+    "runtime/kurumi-icon.png": "4786cb21ca7396d9147a6af188168c53e0a4e4b72e757be3841147a63b5a1a75",
+    "runtime/kurumi-v11-introduction.4096/texture_00.png": "36f99da154463b74d5a2a2cc6a75ddd314d294fdd8b9c3bb1cc5dbfb0bf17f67",
+    "runtime/kurumi-vts-v1.cdi3.json": "cd3c478ea1131cd2b494f4a645c6f84e0672bef64647fab5580e3079fc176dc9",
+    "runtime/kurumi-vts-v1.moc3": "1fcf0b2c0505414192cb2134f1e2e0af247fe8349affd39c0847c190efb0487e",
+    "runtime/kurumi-vts-v1.model3.json": "35b15853d09d1c6aeb0f3762bc30f81f9ab8f8dceb53c8c372e2af189ab44e7f",
+    "runtime/kurumi-vts-v1.vtube.json": "d26d5ee0d56608abc3b10e6331a9cfabf73376b52556e9c71641a8fcee51a516",
+    "runtime/motions/breathing.motion3.json": "7966f219c2667d3323bd10b9e5e836469d985fe21e99a3902aa85ec3a146e653",
+    "runtime/motions/brow-expression-check.motion3.json": "b14c61fc6a1766ae5837909636262e5c2a1b2c2fe763849e2d3d6ca6e88fe38b",
+    "runtime/motions/front-controls.motion3.json": "f123a4b36301c06944393898ec90117ef408314bda6a3bf54f2c23d43635a0d0",
+    "runtime/motions/front-speech.motion3.json": "dbcc08e60c56ab080fcc8ed4b3818f9bc74b4879d1934201f9a7eae65a30002f",
+    "runtime/motions/introduction-body-tilt.motion3.json": "ded0acdb60e14e355fb1976d57417f9ad87d706aee7b5751c4b266651a62d38c",
+    "runtime/motions/introduction-breathing.motion3.json": "a4656e6de4a5d8080f7db7b864961b17afa34025e72ab20d99ccd9922864694a",
+    "runtime/motions/introduction-brow-body.motion3.json": "afede35d2dc25d8547de3b3ae7f1f3e8099c7dd90bee9d209bc3d1106b9c0ec8",
+    "runtime/motions/introduction.motion3.json": "c15b5c25280d4d94142f584201131dbff7f8402df4f3044529b296b95c1a3235",
+    "source/kurumi-vts-v5.cmo3": "2b940c1c56d02fcaf82903ff8a6f46324ecdf7e6e498c51d3e98a499e25705b2",
+    "v4-v5-forehead-comparison.jpg": "a1a57178f5cb19c489998e13bd08dfe09d3f760c328f7084105fdc8d6dfda305",
+    "verification/vts-sdk50-v5-forehead-vts-introduction.csv": "8a296e774a1c60ef7b3419203bc4d1a715f4a834aa59b889fd2ed6eb40f95ff8",
+    "verification/vts-sdk50-v5-forehead-vts-tracking.csv": "753ac84764bb225e7905ba106092e813ea0b96ad1939fedc11cd1928a393837a",
+    "verification/vts-sdk50-v5-forehead-vts.json": "fc3deacf63dca8c8f4a97848bf30506995d96a5fb81e0c25f644f616040228be",
+    "vts-sdk50-v5-forehead.zip": "561995382f4a20f0487f92cf13e8f564fba170d0883927936044edc13ab7b1c3"
+  },
+  "art_references": {
+    "live2d/kurumi/development/v01/preview/kurumi-v01-adopted-reference.jpg": "148e0782be88bae480cd315073d3ca84234508667d74d3544266b109c4ae72bf",
+    "live2d/kurumi/development/v05/source/kurumi-v05-full-art.png": "4c8891b98ce08729c1eb2590243763c822815e890cd92d8536f3db50aacb3f20"
+  },
+  "height_cm": 157,
+  "voice": "VOICEVOX:四国めたん（ノーマル）",
+  "canvas_px": [
+    1664,
+    3520
+  ]
+}

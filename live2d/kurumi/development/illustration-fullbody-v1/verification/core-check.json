@@ -1,0 +1,163 @@
+{
+  "checks": [
+    {
+      "face_x": -8,
+      "eye": 0,
+      "max_geometry_difference_px": 0.0
+    },
+    {
+      "face_x": -8,
+      "eye": 0.5,
+      "max_geometry_difference_px": 0.0
+    },
+    {
+      "face_x": -8,
+      "eye": 1,
+      "max_geometry_difference_px": 0.0
+    },
+    {
+      "face_x": 0,
+      "eye": 0,
+      "max_geometry_difference_px": 0.0
+    },
+    {
+      "face_x": 0,
+      "eye": 0.5,
+      "max_geometry_difference_px": 0.0
+    },
+    {
+      "face_x": 0,
+      "eye": 1,
+      "max_geometry_difference_px": 0.0
+    },
+    {
+      "face_x": 8,
+      "eye": 0,
+      "max_geometry_difference_px": 0.0
+    },
+    {
+      "face_x": 8,
+      "eye": 0.5,
+      "max_geometry_difference_px": 0.0
+    },
+    {
+      "face_x": 8,
+      "eye": 1,
+      "max_geometry_difference_px": 0.0
+    }
+  ],
+  "opaque_states": [
+    {
+      "state": 0,
+      "active": []
+    },
+    {
+      "state": 1,
+      "active": [
+        "Cel_wave_01"
+      ]
+    },
+    {
+      "state": 2,
+      "active": [
+        "Cel_wave_02"
+      ]
+    },
+    {
+      "state": 3,
+      "active": [
+        "Cel_wave_03"
+      ]
+    },
+    {
+      "state": 4,
+      "active": [
+        "Cel_wave_04"
+      ]
+    },
+    {
+      "state": 5,
+      "active": [
+        "Cel_point_01"
+      ]
+    },
+    {
+      "state": 6,
+      "active": [
+        "Cel_point_02"
+      ]
+    },
+    {
+      "state": 7,
+      "active": [
+        "Cel_point_03"
+      ]
+    },
+    {
+      "state": 8,
+      "active": [
+        "Cel_point_04"
+      ]
+    },
+    {
+      "state": 9,
+      "active": [
+        "Cel_palm_01"
+      ]
+    },
+    {
+      "state": 10,
+      "active": [
+        "Cel_palm_02"
+      ]
+    },
+    {
+      "state": 11,
+      "active": [
+        "Cel_palm_03"
+      ]
+    },
+    {
+      "state": 12,
+      "active": [
+        "Cel_palm_04"
+      ]
+    },
+    {
+      "state": 13,
+      "active": [
+        "Cel_palm_05"
+      ]
+    },
+    {
+      "state": 14,
+      "active": [
+        "Cel_palm_06"
+      ]
+    },
+    {
+      "state": 15,
+      "active": [
+        "Cel_bow_01"
+      ]
+    },
+    {
+      "state": 16,
+      "active": [
+        "Cel_bow_02"
+      ]
+    },
+    {
+      "state": 17,
+      "active": [
+        "Cel_bow_03"
+      ]
+    },
+    {
+      "state": 18,
+      "active": [
+        "Cel_bow_04"
+      ]
+    }
+  ]
+}

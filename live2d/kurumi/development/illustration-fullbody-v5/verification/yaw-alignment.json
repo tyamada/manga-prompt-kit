@@ -1,0 +1,99 @@
+{
+  "yaw": [
+    {
+      "art_state": -2,
+      "silhouette_width_before_px": 772,
+      "silhouette_width_after_px": 888,
+      "body_angle_z_8": {
+        "v4": {
+          "head_max_px": 0.0,
+          "collar_max_px": 61.750940340655056
+        },
+        "v5": {
+          "head_max_px": 68.46722064229891,
+          "collar_max_px": 61.750940340655056
+        }
+      }
+    },
+    {
+      "art_state": -1,
+      "silhouette_width_before_px": 748,
+      "silhouette_width_after_px": 860,
+      "body_angle_z_8": {
+        "v4": {
+          "head_max_px": 0.0,
+          "collar_max_px": 61.750940340655056
+        },
+        "v5": {
+          "head_max_px": 65.34911705492185,
+          "collar_max_px": 61.750940340655056
+        }
+      }
+    },
+    {
+      "art_state": 0,
+      "silhouette_width_before_px": 884,
+      "silhouette_width_after_px": 884,
+      "body_angle_z_8": {}
+    },
+    {
+      "art_state": 1,
+      "silhouette_width_before_px": 708,
+      "silhouette_width_after_px": 808,
+      "body_angle_z_8": {
+        "v4": {
+          "head_max_px": 0.0,
+          "collar_max_px": 61.750940340655056
+        },
+        "v5": {
+          "head_max_px": 63.562580854206104,
+          "collar_max_px": 61.750940340655056
+        }
+      }
+    },
+    {
+      "art_state": 2,
+      "silhouette_width_before_px": 684,
+      "silhouette_width_after_px": 792,
+      "body_angle_z_8": {
+        "v4": {
+          "head_max_px": 0.0,
+          "collar_max_px": 61.750940340655056
+        },
+        "v5": {
+          "head_max_px": 63.17948289054568,
+          "collar_max_px": 61.750940340655056
+        }
+      }
+    }
+  ],
+  "regression": [
+    {
+      "inputs": {},
+      "max_delta_px": 0
+    },
+    {
+      "inputs": {
+        "ParamAngleX": 8,
+        "ParamBodyAngleZ": -8,
+        "ParamEyeLOpen": 0,
+        "ParamMouthOpenY": 0.7
+      },
+      "max_delta_px": 0
+    },
+    {
+      "inputs": {
+        "ParamKurumiBowUpperArt": 3,
+        "ParamKurumiBowDepth": 0.8
+      },
+      "max_delta_px": 0
+    },
+    {
+      "inputs": {
+        "ParamKurumiArmCel": 6,
+        "ParamKurumiShoulderR": 1
+      },
+      "max_delta_px": 0
+    }
+  ]
+}

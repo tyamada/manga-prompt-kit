@@ -1,0 +1,89 @@
+{
+  "core": "6.0.513",
+  "standing_and_14_art_poses_pixel_equal": true,
+  "arm_layers": 30,
+  "face_tracking_combinations": 72,
+  "gesture_motion": {
+    "greeting": {
+      "samples_120fps": 467,
+      "min_summed_layer_opacity": 1,
+      "neutral_pixels_at_end": true
+    },
+    "presentation": {
+      "samples_120fps": 523,
+      "min_summed_layer_opacity": 1,
+      "neutral_pixels_at_end": true
+    }
+  },
+  "vtube_studio_live_tested": false,
+  "source_elbow_overlap_comparison": {
+    "27": {
+      "wave_01": {
+        "overlap_px": 310,
+        "center_offset_from_elbow_canvas_px": 22.27
+      },
+      "wave_02": {
+        "overlap_px": 513,
+        "center_offset_from_elbow_canvas_px": -98.68
+      },
+      "palm_05": {
+        "overlap_px": 335,
+        "center_offset_from_elbow_canvas_px": -42.38
+      },
+      "palm_06": {
+        "overlap_px": 295,
+        "center_offset_from_elbow_canvas_px": 19.93
+      }
+    },
+    "28": {
+      "wave_01": {
+        "overlap_px": 421,
+        "center_offset_from_elbow_canvas_px": 3.89
+      },
+      "wave_02": {
+        "overlap_px": 536,
+        "center_offset_from_elbow_canvas_px": 2.45
+      },
+      "palm_05": {
+        "overlap_px": 505,
+        "center_offset_from_elbow_canvas_px": 2.77
+      },
+      "palm_06": {
+        "overlap_px": 463,
+        "center_offset_from_elbow_canvas_px": 2.85
+      }
+    }
+  },
+  "wrist_return": {
+    "27": {
+      "interval_s": [
+        3.08,
+        3.48
+      ],
+      "max_step_canvas_px_at_120fps": 11.25,
+      "intermediate_wrist_xy": [
+        242.4,
+        1499.8
+      ],
+      "end_wrist_xy": [
+        252.0,
+        1679.6
+      ]
+    },
+    "28": {
+      "interval_s": [
+        3.08,
+        3.7
+      ],
+      "max_step_canvas_px_at_120fps": 9.09,
+      "intermediate_wrist_xy": [
+        253.03,
+        1471.0
+      ],
+      "end_wrist_xy": [
+        252.0,
+        1679.6
+      ]
+    }
+  }
+}

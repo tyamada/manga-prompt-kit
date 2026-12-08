@@ -1,0 +1,123 @@
+{
+  "core": "6.0.513",
+  "reference": "v14 five-pose illustration",
+  "yaw_samples": 121,
+  "eye_centres_monotonic": true,
+  "tracking_combinations": 405,
+  "neutral_pose_images_unchanged": 15,
+  "actual_vtube_studio_camera_checked": false,
+  "angle_comparison": {
+    "0": {
+      "24": {
+        "screen_right_eye_white_width_canvas_px": 108.62,
+        "screen_right_iris_width_canvas_px": 80.12,
+        "drawable_alpha": {
+          "Ear_L": 1.0,
+          "Ponytail": 1.0
+        },
+        "visible_contribution_px_half_scale": {
+          "Ear_L": 413,
+          "Ponytail": 38632
+        }
+      },
+      "25": {
+        "screen_right_eye_white_width_canvas_px": 108.62,
+        "screen_right_iris_width_canvas_px": 80.12,
+        "drawable_alpha": {
+          "Ear_L": 1.0,
+          "Ponytail": 1.0,
+          "YawReferencePonyRight": 0.0
+        },
+        "visible_contribution_px_half_scale": {
+          "Ear_L": 413,
+          "Ponytail": 38632,
+          "YawReferencePonyRight": 0
+        }
+      }
+    },
+    "7.955": {
+      "24": {
+        "screen_right_eye_white_width_canvas_px": 98.87,
+        "screen_right_iris_width_canvas_px": 80.12,
+        "drawable_alpha": {
+          "Ear_L": 0.626,
+          "Ponytail": 1.0
+        },
+        "visible_contribution_px_half_scale": {
+          "Ear_L": 166,
+          "Ponytail": 35112
+        }
+      },
+      "25": {
+        "screen_right_eye_white_width_canvas_px": 84.86,
+        "screen_right_iris_width_canvas_px": 70.83,
+        "drawable_alpha": {
+          "Ear_L": 0.0056,
+          "Ponytail": 1.0,
+          "YawReferencePonyRight": 0.9944
+        },
+        "visible_contribution_px_half_scale": {
+          "Ear_L": 0,
+          "Ponytail": 37254,
+          "YawReferencePonyRight": 180
+        }
+      }
+    },
+    "8": {
+      "24": {
+        "screen_right_eye_white_width_canvas_px": 98.81,
+        "screen_right_iris_width_canvas_px": 80.12,
+        "drawable_alpha": {
+          "Ear_L": 0.6238,
+          "Ponytail": 1.0
+        },
+        "visible_contribution_px_half_scale": {
+          "Ear_L": 170,
+          "Ponytail": 35096
+        }
+      },
+      "25": {
+        "screen_right_eye_white_width_canvas_px": 84.72,
+        "screen_right_iris_width_canvas_px": 70.78,
+        "drawable_alpha": {
+          "Ear_L": 0.0,
+          "Ponytail": 1.0,
+          "YawReferencePonyRight": 1.0
+        },
+        "visible_contribution_px_half_scale": {
+          "Ear_L": 0,
+          "Ponytail": 37221,
+          "YawReferencePonyRight": 183
+        }
+      }
+    },
+    "15": {
+      "24": {
+        "screen_right_eye_white_width_canvas_px": 82.55,
+        "screen_right_iris_width_canvas_px": 80.12,
+        "drawable_alpha": {
+          "Ear_L": 0.0,
+          "Ponytail": 1.0
+        },
+        "visible_contribution_px_half_scale": {
+          "Ear_L": 0,
+          "Ponytail": 33789
+        }
+      },
+      "25": {
+        "screen_right_eye_white_width_canvas_px": 66.26,
+        "screen_right_iris_width_canvas_px": 63.56,
+        "drawable_alpha": {
+          "Ear_L": 0.0,
+          "Ponytail": 1.0,
+          "YawReferencePonyRight": 0.85
+        },
+        "visible_contribution_px_half_scale": {
+          "Ear_L": 0,
+          "Ponytail": 36881,
+          "YawReferencePonyRight": 821
+        }
+      }
+    }
+  }
+}

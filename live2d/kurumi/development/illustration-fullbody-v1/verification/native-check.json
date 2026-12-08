@@ -1,0 +1,101 @@
+{
+  "version": "1.35.10",
+  "meshes": 65,
+  "arm": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "bow": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "count": 407,
+  "readbackOnly": true,
+  "expressions": [
+    {
+      "name": "Smug",
+      "active": [
+        "smug.exp3.json"
+      ]
+    },
+    {
+      "name": "Surprise",
+      "active": [
+        "smug.exp3.json",
+        "surprise.exp3.json"
+      ]
+    },
+    {
+      "name": "Clear expressions",
+      "active": []
+    }
+  ],
+  "parameter_ranges": {
+    "ParamKurumiArmCel": [
+      0.0,
+      14.0
+    ],
+    "ParamKurumiBowCel": [
+      0.0,
+      4.0
+    ],
+    "ParamAngleX": [
+      -3.4874072074890137,
+      12.0
+    ],
+    "ParamEyeLOpen": [
+      0.011591009795665741,
+      1.0
+    ],
+    "ParamEyeROpen": [
+      0.011591009795665741,
+      1.0
+    ],
+    "ParamEyeBallX": [
+      -0.1792401671409607,
+      0.5600000023841858
+    ],
+    "ParamMouthOpenY": [
+      0.0,
+      0.885595977306366
+    ],
+    "ParamMouthForm": [
+      -0.3199213743209839,
+      0.8299999833106995
+    ],
+    "ParamBrowLY": [
+      0.0,
+      0.5996147990226746
+    ],
+    "ParamBrowRY": [
+      -0.4499990940093994,
+      0.5999535918235779
+    ],
+    "ParamBreath": [
+      0.0,
+      0.9999885559082031
+    ]
+  },
+  "recording": {
+    "status": "blocked",
+    "cause": "macOS screen-capture permission was unavailable to the recorder",
+    "audio_preview": "none",
+    "preview": "Cubism Core silent playback"
+  }
+}

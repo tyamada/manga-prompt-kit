@@ -1,0 +1,239 @@
+{
+  "baseline": "9178920b421783e2ec2c9c8a51a1e817836e0349",
+  "core_version": "6.0.513",
+  "angle_range_degrees": [
+    -15,
+    15
+  ],
+  "angle_sample_count": 121,
+  "motion_frames": 125,
+  "tracking_pose_combinations": 405,
+  "neutral_pixels_match": true,
+  "full_body_cels_matching_baseline": 14,
+  "former_threshold_image_comparison": {
+    "-1": {
+      "v16_image_mean_abs_change": 5.4839,
+      "v23_image_mean_abs_change": 0.1319
+    },
+    "1": {
+      "v16_image_mean_abs_change": 5.3556,
+      "v23_image_mean_abs_change": 0.2036
+    }
+  },
+  "non_hair_geometry_matches_v22_at_121_samples": true,
+  "eye_motion": {
+    "v22": {
+      "backward_steps_in_left_to_right_scan": [
+        0,
+        0
+      ],
+      "max_adjacent_displacement_px": [
+        0.875,
+        0.786
+      ],
+      "neutral_relative_x_at_keys_px": [
+        [
+          -35.0,
+          -43.0
+        ],
+        [
+          -18.0,
+          -21.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          28.0,
+          21.0
+        ],
+        [
+          52.0,
+          38.0
+        ]
+      ]
+    },
+    "v23": {
+      "backward_steps_in_left_to_right_scan": [
+        0,
+        0
+      ],
+      "max_adjacent_displacement_px": [
+        0.875,
+        0.786
+      ],
+      "neutral_relative_x_at_keys_px": [
+        [
+          -35.0,
+          -43.0
+        ],
+        [
+          -18.0,
+          -21.0
+        ],
+        [
+          0.0,
+          0.0
+        ],
+        [
+          28.0,
+          21.0
+        ],
+        [
+          52.0,
+          38.0
+        ]
+      ]
+    }
+  },
+  "occlusion": {
+    "-1": {
+      "far_lock": "SideHair_R",
+      "far_lock_render_order": 109,
+      "face_render_order": 114,
+      "near_lock_render_order": 158,
+      "near_ear_render_order": 159,
+      "fringe_render_order": 164,
+      "layer_crossings": [
+        {
+          "angle": -14.4,
+          "mean_abs_change_8bit": 1.865
+        },
+        {
+          "angle": -14.5,
+          "mean_abs_change_8bit": 2.206
+        }
+      ]
+    },
+    "1": {
+      "far_lock": "SideHair_L",
+      "far_lock_render_order": 109,
+      "face_render_order": 114,
+      "near_lock_render_order": 158,
+      "near_ear_render_order": 159,
+      "fringe_render_order": 162,
+      "layer_crossings": [
+        {
+          "angle": 14.4,
+          "mean_abs_change_8bit": 1.931
+        },
+        {
+          "angle": 14.5,
+          "mean_abs_change_8bit": 3.9
+        }
+      ]
+    }
+  },
+  "vertex_measurements_canvas_px": {
+    "v15": {
+      "Face": {
+        "endpoint_centroid_dx": 69.88,
+        "maximum_step_px": 0.73
+      },
+      "Neck": {
+        "endpoint_centroid_dx": 36.73,
+        "maximum_step_px": 0.66
+      },
+      "BlouseBody": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "Sleeve_L": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "MouthOpen": {
+        "endpoint_centroid_dx": 94.46,
+        "maximum_step_px": 0.84
+      },
+      "EyeLash_L": {
+        "endpoint_centroid_dx": 94.28,
+        "maximum_step_px": 0.91
+      },
+      "Shoe_L": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "Shoe_R": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "StandSkirt": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      }
+    },
+    "v23": {
+      "Face": {
+        "endpoint_centroid_dx": 61.89,
+        "maximum_step_px": 1.45
+      },
+      "Neck": {
+        "endpoint_centroid_dx": 43.46,
+        "maximum_step_px": 0.95
+      },
+      "BlouseBody": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "Sleeve_L": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "MouthOpen": {
+        "endpoint_centroid_dx": 103.98,
+        "maximum_step_px": 1.22
+      },
+      "EyeLash_L": {
+        "endpoint_centroid_dx": 78.58,
+        "maximum_step_px": 0.95
+      },
+      "Shoe_L": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "Shoe_R": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      },
+      "StandSkirt": {
+        "endpoint_centroid_dx": 0.0,
+        "maximum_step_px": 0.0
+      }
+    }
+  },
+  "actual_camera_or_mic_tested": false,
+  "hair_join_roi": {
+    "render_scale": 0.39,
+    "bounds_xyxy": [
+      354,
+      220,
+      390,
+      308
+    ],
+    "seconds": [
+      0.75,
+      0.9,
+      1,
+      1.1,
+      1.3
+    ],
+    "background_pixel_count": {
+      "v22": [
+        61,
+        91,
+        215,
+        210,
+        213
+      ],
+      "v23": [
+        32,
+        17,
+        21,
+        20,
+        18
+      ]
+    }
+  }
+}

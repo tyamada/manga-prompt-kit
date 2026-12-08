@@ -1,0 +1,495 @@
+{
+  "samples": [
+    {
+      "yaw_art": -2,
+      "body_angle_z": 0,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 0.0
+    },
+    {
+      "yaw_art": -1,
+      "body_angle_z": 0,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 0.0
+    },
+    {
+      "yaw_art": 1,
+      "body_angle_z": 0,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 0.0
+    },
+    {
+      "yaw_art": 2,
+      "body_angle_z": 0,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 0.0
+    },
+    {
+      "yaw_art": -2,
+      "body_angle_z": -8,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 79.97112307807959
+    },
+    {
+      "yaw_art": -1,
+      "body_angle_z": -8,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 76.75039878338673
+    },
+    {
+      "yaw_art": 1,
+      "body_angle_z": -8,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 73.80344238757262
+    },
+    {
+      "yaw_art": 2,
+      "body_angle_z": -8,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 73.51841465443799
+    },
+    {
+      "yaw_art": -2,
+      "body_angle_z": 8,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 79.97139046167128
+    },
+    {
+      "yaw_art": -1,
+      "body_angle_z": 8,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 76.75044343544485
+    },
+    {
+      "yaw_art": 1,
+      "body_angle_z": 8,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 73.8034275918771
+    },
+    {
+      "yaw_art": 2,
+      "body_angle_z": 8,
+      "old_neck_opacity": 0,
+      "old_body_underlay_opacity": 0,
+      "new_panel_opacity": 1,
+      "panel_displacement_px": 73.51847375067267
+    }
+  ],
+  "waist": [
+    {
+      "yaw": 0,
+      "body_z": 0,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": 0,
+      "body_z": -8,
+      "waist_transparent_pixels_v6": 1504,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": 0,
+      "body_z": 8,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": -2,
+      "body_z": 0,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": -2,
+      "body_z": -8,
+      "waist_transparent_pixels_v6": 1504,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": -2,
+      "body_z": 8,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": -1,
+      "body_z": 0,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": -1,
+      "body_z": -8,
+      "waist_transparent_pixels_v6": 1504,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": -1,
+      "body_z": 8,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": 1,
+      "body_z": 0,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": 1,
+      "body_z": -8,
+      "waist_transparent_pixels_v6": 1504,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": 1,
+      "body_z": 8,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": 2,
+      "body_z": 0,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": 2,
+      "body_z": -8,
+      "waist_transparent_pixels_v6": 1504,
+      "waist_transparent_pixels_v7": 0
+    },
+    {
+      "yaw": 2,
+      "body_z": 8,
+      "waist_transparent_pixels_v6": 0,
+      "waist_transparent_pixels_v7": 0
+    }
+  ],
+  "upper_body_regression": [
+    {},
+    {
+      "ParamAngleX": 8,
+      "ParamBodyAngleZ": -8,
+      "ParamEyeLOpen": 0,
+      "ParamMouthOpenY": 0.7
+    },
+    {
+      "ParamKurumiBowUpperArt": 3,
+      "ParamKurumiBowDepth": 0.8
+    },
+    {
+      "ParamKurumiArmCel": 6,
+      "ParamKurumiShoulderR": 1
+    }
+  ],
+  "additional_waist_samples": {
+    "scale": 0.5,
+    "crop_xyxy": [
+      355,
+      635,
+      455,
+      680
+    ],
+    "results": [
+      {
+        "yaw": 0,
+        "body_z": -10,
+        "waist_transparent_pixels": 5
+      },
+      {
+        "yaw": 0,
+        "body_z": -8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 0,
+        "body_z": -6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 0,
+        "body_z": -4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 0,
+        "body_z": -2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 0,
+        "body_z": 0,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 0,
+        "body_z": 2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 0,
+        "body_z": 4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 0,
+        "body_z": 6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 0,
+        "body_z": 8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 0,
+        "body_z": 10,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": -10,
+        "waist_transparent_pixels": 5
+      },
+      {
+        "yaw": -2,
+        "body_z": -8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": -6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": -4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": -2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": 0,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": 2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": 4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": 6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": 8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -2,
+        "body_z": 10,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": -10,
+        "waist_transparent_pixels": 5
+      },
+      {
+        "yaw": -1,
+        "body_z": -8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": -6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": -4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": -2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": 0,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": 2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": 4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": 6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": 8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": -1,
+        "body_z": 10,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": -10,
+        "waist_transparent_pixels": 5
+      },
+      {
+        "yaw": 1,
+        "body_z": -8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": -6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": -4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": -2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": 0,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": 2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": 4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": 6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": 8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 1,
+        "body_z": 10,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": -10,
+        "waist_transparent_pixels": 5
+      },
+      {
+        "yaw": 2,
+        "body_z": -8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": -6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": -4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": -2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": 0,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": 2,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": 4,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": 6,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": 8,
+        "waist_transparent_pixels": 0
+      },
+      {
+        "yaw": 2,
+        "body_z": 10,
+        "waist_transparent_pixels": 0
+      }
+    ]
+  }
+}

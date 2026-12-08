@@ -1,0 +1,196 @@
+{
+  "29": {
+    "3.250_to_3.292": {
+      "pixels_over_8": 5953,
+      "mean_channel_delta": 1.3583
+    },
+    "peak_in_final_return": {
+      "pixels_over_8": 5953,
+      "mean_channel_delta": 1.3583,
+      "frames": "78->79"
+    },
+    "adjacent_frames": {
+      "68->69": {
+        "pixels_over_8": 3231,
+        "mean_channel_delta": 0.7505
+      },
+      "69->70": {
+        "pixels_over_8": 4840,
+        "mean_channel_delta": 1.1962
+      },
+      "70->71": {
+        "pixels_over_8": 3472,
+        "mean_channel_delta": 0.8302
+      },
+      "71->72": {
+        "pixels_over_8": 3456,
+        "mean_channel_delta": 0.8355
+      },
+      "72->73": {
+        "pixels_over_8": 3301,
+        "mean_channel_delta": 0.8183
+      },
+      "73->74": {
+        "pixels_over_8": 3022,
+        "mean_channel_delta": 0.7499
+      },
+      "74->75": {
+        "pixels_over_8": 2575,
+        "mean_channel_delta": 0.5881
+      },
+      "75->76": {
+        "pixels_over_8": 1505,
+        "mean_channel_delta": 0.2667
+      },
+      "76->77": {
+        "pixels_over_8": 58,
+        "mean_channel_delta": 0.0079
+      },
+      "77->78": {
+        "pixels_over_8": 51,
+        "mean_channel_delta": 0.0071
+      },
+      "78->79": {
+        "pixels_over_8": 5953,
+        "mean_channel_delta": 1.3583
+      },
+      "79->80": {
+        "pixels_over_8": 51,
+        "mean_channel_delta": 0.0075
+      },
+      "80->81": {
+        "pixels_over_8": 40,
+        "mean_channel_delta": 0.0063
+      },
+      "81->82": {
+        "pixels_over_8": 38,
+        "mean_channel_delta": 0.0059
+      },
+      "82->83": {
+        "pixels_over_8": 28,
+        "mean_channel_delta": 0.0049
+      },
+      "83->84": {
+        "pixels_over_8": 12,
+        "mean_channel_delta": 0.0036
+      },
+      "84->85": {
+        "pixels_over_8": 5,
+        "mean_channel_delta": 0.0029
+      },
+      "85->86": {
+        "pixels_over_8": 0,
+        "mean_channel_delta": 0.0016
+      },
+      "86->87": {
+        "pixels_over_8": 0,
+        "mean_channel_delta": 0.0006
+      },
+      "87->88": {
+        "pixels_over_8": 0,
+        "mean_channel_delta": 0.0
+      },
+      "88->89": {
+        "pixels_over_8": 0,
+        "mean_channel_delta": 0.0
+      }
+    }
+  },
+  "31": {
+    "3.250_to_3.292": {
+      "pixels_over_8": 5125,
+      "mean_channel_delta": 0.8222
+    },
+    "peak_in_final_return": {
+      "pixels_over_8": 5125,
+      "mean_channel_delta": 0.8222,
+      "frames": "78->79"
+    },
+    "adjacent_frames": {
+      "68->69": {
+        "pixels_over_8": 3231,
+        "mean_channel_delta": 0.7505
+      },
+      "69->70": {
+        "pixels_over_8": 4840,
+        "mean_channel_delta": 1.1962
+      },
+      "70->71": {
+        "pixels_over_8": 3472,
+        "mean_channel_delta": 0.8302
+      },
+      "71->72": {
+        "pixels_over_8": 3456,
+        "mean_channel_delta": 0.8355
+      },
+      "72->73": {
+        "pixels_over_8": 3301,
+        "mean_channel_delta": 0.8183
+      },
+      "73->74": {
+        "pixels_over_8": 3022,
+        "mean_channel_delta": 0.7499
+      },
+      "74->75": {
+        "pixels_over_8": 2575,
+        "mean_channel_delta": 0.5881
+      },
+      "75->76": {
+        "pixels_over_8": 1505,
+        "mean_channel_delta": 0.2667
+      },
+      "76->77": {
+        "pixels_over_8": 4108,
+        "mean_channel_delta": 0.7643
+      },
+      "77->78": {
+        "pixels_over_8": 4842,
+        "mean_channel_delta": 0.8493
+      },
+      "78->79": {
+        "pixels_over_8": 5125,
+        "mean_channel_delta": 0.8222
+      },
+      "79->80": {
+        "pixels_over_8": 3560,
+        "mean_channel_delta": 0.704
+      },
+      "80->81": {
+        "pixels_over_8": 443,
+        "mean_channel_delta": 0.106
+      },
+      "81->82": {
+        "pixels_over_8": 2523,
+        "mean_channel_delta": 0.2806
+      },
+      "82->83": {
+        "pixels_over_8": 3212,
+        "mean_channel_delta": 0.345
+      },
+      "83->84": {
+        "pixels_over_8": 3236,
+        "mean_channel_delta": 0.3647
+      },
+      "84->85": {
+        "pixels_over_8": 2614,
+        "mean_channel_delta": 0.2728
+      },
+      "85->86": {
+        "pixels_over_8": 0,
+        "mean_channel_delta": 0.0381
+      },
+      "86->87": {
+        "pixels_over_8": 0,
+        "mean_channel_delta": 0.0006
+      },
+      "87->88": {
+        "pixels_over_8": 0,
+        "mean_channel_delta": 0.0
+      },
+      "88->89": {
+        "pixels_over_8": 0,
+        "mean_channel_delta": 0.0
+      }
+    }
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "fps": 24,
+  "frames": 83,
+  "render_px": [
+    832,
+    1760
+  ],
+  "waist_test_columns": [
+    365,
+    380,
+    392,
+    405,
+    420
+  ],
+  "waist_test_rows": [
+    655,
+    754
+  ],
+  "max_background_pixels_per_column": {
+    "34": 0,
+    "35": 0
+  },
+  "frames_with_background_at_waist": {
+    "34": 0,
+    "35": 0
+  },
+  "standing_start_and_end_unchanged": true,
+  "shoe_vertices_match_v34": true,
+  "frames_with_pleat_changes": 73,
+  "max_background_pixels_at_thighs": {
+    "34": 0,
+    "35": 0
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "core": "6.0.513",
+  "standing_and_14_art_poses_pixel_equal": true,
+  "arm_layers": 30,
+  "face_tracking_combinations": 72,
+  "gesture_motion": {
+    "greeting": {
+      "samples_120fps": 467,
+      "min_summed_layer_opacity": 1,
+      "neutral_pixels_at_end": true
+    },
+    "presentation": {
+      "samples_120fps": 497,
+      "min_summed_layer_opacity": 1,
+      "neutral_pixels_at_end": true
+    }
+  },
+  "vtube_studio_live_tested": false
+}
