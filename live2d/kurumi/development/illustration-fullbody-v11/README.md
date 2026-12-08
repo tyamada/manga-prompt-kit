@@ -18,7 +18,7 @@
 
 ZIP内の `kurumi-illustration-v11` をVTube Studioの `Live2DModels` に置き、各ホットキーにキーを割り当てます。6種の原画表情は従来どおり `Art Neutral`、`Art Smile`、`Art Laugh`、`Art Smug`、`Art Surprise`、`Art Worried` です。原画表示中は作画した姿勢と表情に固定され、モーション終了後に通常表示へ戻ります。
 
-Cubism Core 6.0.513でSDK 5.0書き出しを読み込み、全身14姿勢、6表情、3モーションの通常表示への復帰を確認しました。待機中は1枚ずつ表示され、同じ姿勢の表示中はメッシュの座標が変わらないことを30 fpsで確認しました。VTube Studio実機での動作確認は未実施です。
+Cubism Core 6.0.513でSDK 5.0書き出しを読み込み、全身14姿勢、6表情、3モーションの通常表示への復帰を確認しました。待機中は1枚ずつ表示され、同じ姿勢の表示中はメッシュの座標が変わらないことを30 fpsで確認しました。Steam版 VTube Studio の実機で行ったモーション確認は[制作履歴](../illustration-fullbody-history.md#v10-v11-vts-check)を参照してください。カメラ・マイクによる追従は未検証です。
 
 作画の登録値は [cel-registration.tsv](source/cel-registration.tsv)、組み込みと出力は [build.sh](source/build.sh) と [package_runtime.py](source/package_runtime.py) に記録しました。ビルドにはCubism Editor 5.3、Java 21、PythonのPillow・NumPy・OpenCVと、v9の編集用CMO3・補助コードを使用します。
 

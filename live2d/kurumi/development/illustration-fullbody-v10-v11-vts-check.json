@@ -1,0 +1,1078 @@
+{
+  "app": "VTube Studio (Steam/macOS)",
+  "app_version": "1.35.10",
+  "checked_at_jst": "2026-12-08T20:40:29+09:00",
+  "method": {
+    "input": "VTube Studio Public API HotkeyTrigger",
+    "output": "Live2DParameterList; sample every 55 ms plus response time",
+    "baseline": "Parameter values just before the motion",
+    "after": "Samples from configured duration + 850 ms through end of sampling",
+    "visual_scope": "Same full-body framing. Viewed weight shifts and the standard rendering on screen.",
+    "camera_microphone_tracking": "not tested"
+  },
+  "models": [
+    {
+      "version": 10,
+      "model_name": "kurumi-illustration-v10",
+      "package_sha256": "5508d93e7252866ada3ff773f4f68549b031bb1e5a5806e9adaf40ecc33fb571",
+      "model_position": {
+        "positionX": 0,
+        "positionY": 0,
+        "rotation": 360,
+        "size": -88
+      },
+      "motions": [
+        {
+          "name": "Guts Pose",
+          "file": "art-guts.motion3.json",
+          "seconds": 1.95,
+          "baseline": {
+            "ParamKurumiPoseArt": 0
+          },
+          "peakDelta": 5,
+          "sample_count": 52,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiPoseArt": 0
+          },
+          "observed_pose_values": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "pose_value_changes": [
+            {
+              "ms": 115,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            },
+            {
+              "ms": 181,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 317,
+              "value": {
+                "ParamKurumiPoseArt": 1
+              }
+            },
+            {
+              "ms": 516,
+              "value": {
+                "ParamKurumiPoseArt": 2
+              }
+            },
+            {
+              "ms": 649,
+              "value": {
+                "ParamKurumiPoseArt": 3
+              }
+            },
+            {
+              "ms": 1249,
+              "value": {
+                "ParamKurumiPoseArt": 2
+              }
+            },
+            {
+              "ms": 1448,
+              "value": {
+                "ParamKurumiPoseArt": 1
+              }
+            },
+            {
+              "ms": 1649,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 1915,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Idle Weight Shift",
+          "file": "art-idle-shift.motion3.json",
+          "seconds": 4.75,
+          "baseline": {
+            "ParamKurumiPoseArt": 0
+          },
+          "peakDelta": 15,
+          "sample_count": 94,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiPoseArt": 0
+          },
+          "observed_pose_values": [
+            0,
+            4,
+            5,
+            6,
+            10,
+            11,
+            12,
+            13,
+            14,
+            15
+          ],
+          "pose_value_changes": [
+            {
+              "ms": 100,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            },
+            {
+              "ms": 167,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 434,
+              "value": {
+                "ParamKurumiPoseArt": 12
+              }
+            },
+            {
+              "ms": 567,
+              "value": {
+                "ParamKurumiPoseArt": 11
+              }
+            },
+            {
+              "ms": 700,
+              "value": {
+                "ParamKurumiPoseArt": 10
+              }
+            },
+            {
+              "ms": 900,
+              "value": {
+                "ParamKurumiPoseArt": 4
+              }
+            },
+            {
+              "ms": 1700,
+              "value": {
+                "ParamKurumiPoseArt": 10
+              }
+            },
+            {
+              "ms": 1834,
+              "value": {
+                "ParamKurumiPoseArt": 11
+              }
+            },
+            {
+              "ms": 2034,
+              "value": {
+                "ParamKurumiPoseArt": 12
+              }
+            },
+            {
+              "ms": 2167,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 2434,
+              "value": {
+                "ParamKurumiPoseArt": 13
+              }
+            },
+            {
+              "ms": 2633,
+              "value": {
+                "ParamKurumiPoseArt": 14
+              }
+            },
+            {
+              "ms": 2766,
+              "value": {
+                "ParamKurumiPoseArt": 15
+              }
+            },
+            {
+              "ms": 2900,
+              "value": {
+                "ParamKurumiPoseArt": 6
+              }
+            },
+            {
+              "ms": 3767,
+              "value": {
+                "ParamKurumiPoseArt": 15
+              }
+            },
+            {
+              "ms": 3900,
+              "value": {
+                "ParamKurumiPoseArt": 14
+              }
+            },
+            {
+              "ms": 4034,
+              "value": {
+                "ParamKurumiPoseArt": 13
+              }
+            },
+            {
+              "ms": 4233,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 4700,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Smiling Greeting",
+          "file": "art-greeting.motion3.json",
+          "seconds": 1.83,
+          "baseline": {
+            "ParamKurumiPoseArt": 0
+          },
+          "peakDelta": 9,
+          "sample_count": 51,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiPoseArt": 0
+          },
+          "observed_pose_values": [
+            0,
+            5,
+            7,
+            8,
+            9
+          ],
+          "pose_value_changes": [
+            {
+              "ms": 50,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            },
+            {
+              "ms": 117,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 317,
+              "value": {
+                "ParamKurumiPoseArt": 7
+              }
+            },
+            {
+              "ms": 517,
+              "value": {
+                "ParamKurumiPoseArt": 8
+              }
+            },
+            {
+              "ms": 1184,
+              "value": {
+                "ParamKurumiPoseArt": 9
+              }
+            },
+            {
+              "ms": 1517,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 1716,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Introduction",
+          "file": "introduction-brow-body.motion3.json",
+          "seconds": 20,
+          "baseline": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.8024395108222961,
+            "ParamBodyAngleZ": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0
+          },
+          "peakDelta": 12,
+          "sample_count": 324,
+          "post_sample_count": 12,
+          "max_post_delta_by_parameter": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 0,
+            "ParamEyeROpen": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.7460206,
+            "ParamBodyAngleZ": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0
+          }
+        },
+        {
+          "name": "Brow expression check",
+          "file": "brow-expression-check.motion3.json",
+          "seconds": 20,
+          "baseline": {
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.031466543674468994,
+            "ParamBodyAngleZ": 0,
+            "ParamAngleX": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBrowLAngle": 0,
+            "ParamBrowRAngle": 0,
+            "ParamBrowLForm": 0,
+            "ParamBrowRForm": 0
+          },
+          "peakDelta": 8.5,
+          "sample_count": 324,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 0,
+            "ParamEyeROpen": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.9680063,
+            "ParamBodyAngleZ": 0,
+            "ParamAngleX": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBrowLAngle": 0,
+            "ParamBrowRAngle": 0,
+            "ParamBrowLForm": 0,
+            "ParamBrowRForm": 0
+          }
+        },
+        {
+          "name": "Wave",
+          "file": "wave.motion3.json",
+          "seconds": 3.2,
+          "baseline": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          },
+          "peakDelta": 4,
+          "sample_count": 72,
+          "post_sample_count": 12,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          }
+        },
+        {
+          "name": "Point",
+          "file": "point.motion3.json",
+          "seconds": 3.2,
+          "baseline": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          },
+          "peakDelta": 8,
+          "sample_count": 71,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          }
+        },
+        {
+          "name": "Palm",
+          "file": "palm.motion3.json",
+          "seconds": 4.3,
+          "baseline": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          },
+          "peakDelta": 14,
+          "sample_count": 88,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          }
+        },
+        {
+          "name": "Bow",
+          "file": "bow.motion3.json",
+          "seconds": 3.2,
+          "baseline": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0,
+            "ParamKurumiBowDepth": 0,
+            "ParamKurumiBowUpperArt": 0
+          },
+          "peakDelta": 6,
+          "sample_count": 72,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0,
+            "ParamKurumiBowDepth": 0,
+            "ParamKurumiBowUpperArt": 0
+          }
+        },
+        {
+          "name": "Illustration Introduction",
+          "file": "illustration-introduction.motion3.json",
+          "seconds": 24,
+          "baseline": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.08084225654602051,
+            "ParamBodyAngleZ": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0,
+            "ParamKurumiBowDepth": 0,
+            "ParamKurumiBowUpperArt": 0,
+            "ParamKurumiYawArt": 0,
+            "ParamMouthOpenY": 0,
+            "ParamKurumiShoulderR": 0,
+            "ParamKurumiElbowR": 0,
+            "ParamKurumiWristR": 0
+          },
+          "peakDelta": 14,
+          "sample_count": 383,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 0,
+            "ParamEyeROpen": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.9186772,
+            "ParamBodyAngleZ": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0,
+            "ParamKurumiBowDepth": 0,
+            "ParamKurumiBowUpperArt": 0,
+            "ParamKurumiYawArt": 0,
+            "ParamMouthOpenY": 0,
+            "ParamKurumiShoulderR": 0,
+            "ParamKurumiElbowR": 0,
+            "ParamKurumiWristR": 0
+          }
+        },
+        {
+          "name": "Head Turn",
+          "file": "head-turn.motion3.json",
+          "seconds": 6,
+          "baseline": {
+            "ParamKurumiYawArt": 0,
+            "ParamKurumiBowUpperArt": 0
+          },
+          "peakDelta": 2,
+          "sample_count": 114,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiYawArt": 0,
+            "ParamKurumiBowUpperArt": 0
+          }
+        }
+      ]
+    },
+    {
+      "version": 11,
+      "model_name": "kurumi-illustration-v11",
+      "package_sha256": "b21f0b6ea238396697abb5ebbec4f3b6616e0ca09593e95caa02314f61fd49c8",
+      "model_position": {
+        "positionX": 0,
+        "positionY": 0,
+        "rotation": 360,
+        "size": -88
+      },
+      "motions": [
+        {
+          "name": "Guts Pose",
+          "file": "art-guts.motion3.json",
+          "seconds": 1.8,
+          "baseline": {
+            "ParamKurumiPoseArt": 0
+          },
+          "peakDelta": 4,
+          "sample_count": 50,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiPoseArt": 0
+          },
+          "observed_pose_values": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "pose_value_changes": [
+            {
+              "ms": 101,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            },
+            {
+              "ms": 168,
+              "value": {
+                "ParamKurumiPoseArt": 1
+              }
+            },
+            {
+              "ms": 368,
+              "value": {
+                "ParamKurumiPoseArt": 2
+              }
+            },
+            {
+              "ms": 568,
+              "value": {
+                "ParamKurumiPoseArt": 3
+              }
+            },
+            {
+              "ms": 1101,
+              "value": {
+                "ParamKurumiPoseArt": 2
+              }
+            },
+            {
+              "ms": 1301,
+              "value": {
+                "ParamKurumiPoseArt": 4
+              }
+            },
+            {
+              "ms": 1568,
+              "value": {
+                "ParamKurumiPoseArt": 1
+              }
+            },
+            {
+              "ms": 1768,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Idle Weight Shift",
+          "file": "art-idle-shift.motion3.json",
+          "seconds": 3.8,
+          "baseline": {
+            "ParamKurumiPoseArt": 0
+          },
+          "peakDelta": 10,
+          "sample_count": 81,
+          "post_sample_count": 12,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiPoseArt": 0
+          },
+          "observed_pose_values": [
+            0,
+            5,
+            6,
+            7,
+            8,
+            9,
+            10
+          ],
+          "pose_value_changes": [
+            {
+              "ms": 67,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            },
+            {
+              "ms": 133,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 601,
+              "value": {
+                "ParamKurumiPoseArt": 6
+              }
+            },
+            {
+              "ms": 867,
+              "value": {
+                "ParamKurumiPoseArt": 7
+              }
+            },
+            {
+              "ms": 1334,
+              "value": {
+                "ParamKurumiPoseArt": 8
+              }
+            },
+            {
+              "ms": 1667,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 2200,
+              "value": {
+                "ParamKurumiPoseArt": 9
+              }
+            },
+            {
+              "ms": 2467,
+              "value": {
+                "ParamKurumiPoseArt": 10
+              }
+            },
+            {
+              "ms": 2934,
+              "value": {
+                "ParamKurumiPoseArt": 9
+              }
+            },
+            {
+              "ms": 3266,
+              "value": {
+                "ParamKurumiPoseArt": 5
+              }
+            },
+            {
+              "ms": 3734,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Smiling Greeting",
+          "file": "art-greeting.motion3.json",
+          "seconds": 1.65,
+          "baseline": {
+            "ParamKurumiPoseArt": 0
+          },
+          "peakDelta": 14,
+          "sample_count": 48,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiPoseArt": 0
+          },
+          "observed_pose_values": [
+            0,
+            11,
+            12,
+            13,
+            14
+          ],
+          "pose_value_changes": [
+            {
+              "ms": 83,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            },
+            {
+              "ms": 150,
+              "value": {
+                "ParamKurumiPoseArt": 11
+              }
+            },
+            {
+              "ms": 349,
+              "value": {
+                "ParamKurumiPoseArt": 12
+              }
+            },
+            {
+              "ms": 616,
+              "value": {
+                "ParamKurumiPoseArt": 13
+              }
+            },
+            {
+              "ms": 1216,
+              "value": {
+                "ParamKurumiPoseArt": 14
+              }
+            },
+            {
+              "ms": 1549,
+              "value": {
+                "ParamKurumiPoseArt": 0
+              }
+            }
+          ]
+        },
+        {
+          "name": "Introduction",
+          "file": "introduction-brow-body.motion3.json",
+          "seconds": 20,
+          "baseline": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.7378898859024048,
+            "ParamBodyAngleZ": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0
+          },
+          "peakDelta": 12,
+          "sample_count": 324,
+          "post_sample_count": 12,
+          "max_post_delta_by_parameter": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 0,
+            "ParamEyeROpen": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.6503423,
+            "ParamBodyAngleZ": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0
+          }
+        },
+        {
+          "name": "Brow expression check",
+          "file": "brow-expression-check.motion3.json",
+          "seconds": 20,
+          "baseline": {
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.056465983390808105,
+            "ParamBodyAngleZ": 0,
+            "ParamAngleX": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBrowLAngle": 0,
+            "ParamBrowRAngle": 0,
+            "ParamBrowLForm": 0,
+            "ParamBrowRForm": 0
+          },
+          "peakDelta": 8.5,
+          "sample_count": 324,
+          "post_sample_count": 12,
+          "max_post_delta_by_parameter": {
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 0,
+            "ParamEyeROpen": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.9430009,
+            "ParamBodyAngleZ": 0,
+            "ParamAngleX": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBrowLAngle": 0,
+            "ParamBrowRAngle": 0,
+            "ParamBrowLForm": 0,
+            "ParamBrowRForm": 0
+          }
+        },
+        {
+          "name": "Wave",
+          "file": "wave.motion3.json",
+          "seconds": 3.2,
+          "baseline": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          },
+          "peakDelta": 4,
+          "sample_count": 72,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          }
+        },
+        {
+          "name": "Point",
+          "file": "point.motion3.json",
+          "seconds": 3.2,
+          "baseline": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          },
+          "peakDelta": 8,
+          "sample_count": 71,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          }
+        },
+        {
+          "name": "Palm",
+          "file": "palm.motion3.json",
+          "seconds": 4.3,
+          "baseline": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          },
+          "peakDelta": 14,
+          "sample_count": 88,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0
+          }
+        },
+        {
+          "name": "Bow",
+          "file": "bow.motion3.json",
+          "seconds": 3.2,
+          "baseline": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0,
+            "ParamKurumiBowDepth": 0,
+            "ParamKurumiBowUpperArt": 0
+          },
+          "peakDelta": 6,
+          "sample_count": 72,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0,
+            "ParamKurumiBowDepth": 0,
+            "ParamKurumiBowUpperArt": 0
+          }
+        },
+        {
+          "name": "Illustration Introduction",
+          "file": "illustration-introduction.motion3.json",
+          "seconds": 24,
+          "baseline": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 1,
+            "ParamEyeROpen": 1,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.10887718200683594,
+            "ParamBodyAngleZ": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0,
+            "ParamKurumiBowDepth": 0,
+            "ParamKurumiBowUpperArt": 0,
+            "ParamKurumiYawArt": 0,
+            "ParamMouthOpenY": 0,
+            "ParamKurumiShoulderR": 0,
+            "ParamKurumiElbowR": 0,
+            "ParamKurumiWristR": 0
+          },
+          "peakDelta": 14,
+          "sample_count": 383,
+          "post_sample_count": 11,
+          "max_post_delta_by_parameter": {
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeBallX": 0,
+            "ParamEyeBallY": 0,
+            "ParamEyeLOpen": 0,
+            "ParamEyeROpen": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthForm": 0,
+            "ParamHairFront": 0,
+            "ParamHairSideL": 0,
+            "ParamHairSideR": 0,
+            "ParamHairBack": 0,
+            "ParamBreath": 0.8906415,
+            "ParamBodyAngleZ": 0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamBodyAngleX": 0,
+            "ParamBodyAngleY": 0,
+            "ParamKurumiArmCel": 0,
+            "ParamKurumiBowCel": 0,
+            "ParamKurumiBowDepth": 0,
+            "ParamKurumiBowUpperArt": 0,
+            "ParamKurumiYawArt": 0,
+            "ParamMouthOpenY": 0,
+            "ParamKurumiShoulderR": 0,
+            "ParamKurumiElbowR": 0,
+            "ParamKurumiWristR": 0
+          }
+        },
+        {
+          "name": "Head Turn",
+          "file": "head-turn.motion3.json",
+          "seconds": 6,
+          "baseline": {
+            "ParamKurumiYawArt": 0,
+            "ParamKurumiBowUpperArt": 0
+          },
+          "peakDelta": 2,
+          "sample_count": 114,
+          "post_sample_count": 12,
+          "max_post_delta_by_parameter": {
+            "ParamKurumiYawArt": 0,
+            "ParamKurumiBowUpperArt": 0
+          }
+        }
+      ]
+    }
+  ]
+}
