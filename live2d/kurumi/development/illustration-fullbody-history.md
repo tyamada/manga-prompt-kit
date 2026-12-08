@@ -104,3 +104,45 @@ v10・v11の配布ZIPに含まれる `.vtube.json` の `ParameterSettings` を�
 | 終了直後 | 再生後に値が `0` に戻った時点を起点とし、0〜0.5秒と0.5〜2秒を分けて応答と復帰時刻を記録。 |
 
 各試行で「版・モーション名・区間・入力の種類・入力値・出力値・画面上の反応」を時刻付きで記録します。顔が検出されなかった場合や、テスト音声を検出できなかった場合は、その試行を判定対象から外して理由を記録します。公式APIで計測する場合は `FaceFound`、`InputParameterList`、`Live2DParameterList` を使います。音声やカメラ映像を保存せずに、計測値とモデルの観察結果で記録できます。[VTube Studio公式API](https://github.com/DenchiSoft/VTubeStudio#checking-if-face-is-currently-found-by-tracker)
+
+<a name="v10-v11-tracking-record"></a>
+
+### 実機テスト記入表
+
+測定日（JST）：＿＿　VTube Studio版：＿＿　カメラ・マイク：＿＿　マイクのゲイン／カットオフ：＿＿
+
+入力の種類ごとに該当行を複製し、顔の向き・まばたき・無音での開口・閉口したままのテスト音声・発声（マイク有効／無効）を別々に記録します。入力と出力は `パラメーター名: 基準値 → 動作時の値` の形式で記入します。時刻は再生開始からの経過秒を記録し、終了直後は `ParamKurumiPoseArt` が `0` に戻った時点から数えます。入力を検出できなかった場合は、備考に理由を記入します。
+
+#### v10
+
+配布ZIPのSHA-256：＿＿
+
+| 区間 | モーション | 試行・時刻 | 入力値（VTube Studio） | 出力値（Live2D） | 画面上の反応 | 備考 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 通常表示 | — | | | | | |
+| 再生中 | Guts Pose | | | | | |
+| 終了直後（0〜0.5秒） | Guts Pose | | | | | |
+| 終了直後（0.5〜2秒） | Guts Pose | | | | | |
+| 再生中 | Idle Weight Shift | | | | | |
+| 終了直後（0〜0.5秒） | Idle Weight Shift | | | | | |
+| 終了直後（0.5〜2秒） | Idle Weight Shift | | | | | |
+| 再生中 | Smiling Greeting | | | | | |
+| 終了直後（0〜0.5秒） | Smiling Greeting | | | | | |
+| 終了直後（0.5〜2秒） | Smiling Greeting | | | | | |
+
+#### v11
+
+配布ZIPのSHA-256：＿＿
+
+| 区間 | モーション | 試行・時刻 | 入力値（VTube Studio） | 出力値（Live2D） | 画面上の反応 | 備考 |
+| --- | --- | --- | --- | --- | --- | --- |
+| 通常表示 | — | | | | | |
+| 再生中 | Guts Pose | | | | | |
+| 終了直後（0〜0.5秒） | Guts Pose | | | | | |
+| 終了直後（0.5〜2秒） | Guts Pose | | | | | |
+| 再生中 | Idle Weight Shift | | | | | |
+| 終了直後（0〜0.5秒） | Idle Weight Shift | | | | | |
+| 終了直後（0.5〜2秒） | Idle Weight Shift | | | | | |
+| 再生中 | Smiling Greeting | | | | | |
+| 終了直後（0〜0.5秒） | Smiling Greeting | | | | | |
+| 終了直後（0.5〜2秒） | Smiling Greeting | | | | | |
