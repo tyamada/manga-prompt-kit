@@ -1,0 +1,124 @@
+{
+  "fps": 24,
+  "resolution": [
+    832,
+    1760
+  ],
+  "roi_xyxy": [
+    30,
+    420,
+    790,
+    1100
+  ],
+  "pixel_rgb_threshold": 18,
+  "motions": {
+    "Wave": {
+      "37": {
+        "start_end_match": true,
+        "top_3_return_changes": [
+          {
+            "time_s": 2.917,
+            "changed_pixels": 28958
+          },
+          {
+            "time_s": 3.25,
+            "changed_pixels": 26077
+          },
+          {
+            "time_s": 3.292,
+            "changed_pixels": 23974
+          }
+        ]
+      },
+      "38": {
+        "start_end_match": true,
+        "top_3_return_changes": [
+          {
+            "time_s": 2.917,
+            "changed_pixels": 29321
+          },
+          {
+            "time_s": 3.25,
+            "changed_pixels": 27316
+          },
+          {
+            "time_s": 3.292,
+            "changed_pixels": 24549
+          }
+        ]
+      }
+    },
+    "Palm": {
+      "37": {
+        "start_end_match": true,
+        "top_3_return_changes": [
+          {
+            "time_s": 4.042,
+            "changed_pixels": 34467
+          },
+          {
+            "time_s": 3.417,
+            "changed_pixels": 27236
+          },
+          {
+            "time_s": 3.833,
+            "changed_pixels": 22594
+          }
+        ]
+      },
+      "38": {
+        "start_end_match": true,
+        "top_3_return_changes": [
+          {
+            "time_s": 4.042,
+            "changed_pixels": 34248
+          },
+          {
+            "time_s": 3.417,
+            "changed_pixels": 26758
+          },
+          {
+            "time_s": 3.833,
+            "changed_pixels": 21965
+          }
+        ]
+      }
+    },
+    "Bow": {
+      "37": {
+        "start_end_match": true,
+        "top_3_return_changes": [
+          {
+            "time_s": 3.042,
+            "changed_pixels": 169464
+          },
+          {
+            "time_s": 2.417,
+            "changed_pixels": 139046
+          },
+          {
+            "time_s": 3.0,
+            "changed_pixels": 102677
+          }
+        ]
+      },
+      "38": {
+        "start_end_match": true,
+        "top_3_return_changes": [
+          {
+            "time_s": 3.042,
+            "changed_pixels": 174727
+          },
+          {
+            "time_s": 2.417,
+            "changed_pixels": 137200
+          },
+          {
+            "time_s": 3.0,
+            "changed_pixels": 102540
+          }
+        ]
+      }
+    }
+  }
+}

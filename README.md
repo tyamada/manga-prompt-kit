@@ -405,7 +405,11 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 ## 三輪くるみLive2Dモデル
 
-**最新のVTube Studio公開開発版 v5** · [モデル詳細](live2d/kurumi/development/vts-sdk50-v5-forehead/README.md) · [配布ZIP](live2d/kurumi/development/vts-sdk50-v5-forehead/vts-sdk50-v5-forehead.zip) · [音声付き紹介動画（v4）](https://tyamada.github.io/manga-prompt-kit/#kurumi-v4-introduction)
+**全身原画版 v38（開発版）** · [モデル詳細](live2d/kurumi/development/illustration-fullbody-v38/README.md) · [SDK 5.0 モデルZIP](live2d/kurumi/development/illustration-fullbody-v38/kurumi-illustration-v38-sdk50.zip) · [全身比較動画](https://tyamada.github.io/manga-prompt-kit/#kurumi-v38-motion-comparison)
+
+あいさつ・紹介・おじぎの袖や裾の隙間を調整しました。Cubism Coreで全身の比較と標準姿勢への復帰を確認しました。v38のVTube Studio再生は未確認です。
+
+**VTube Studio用開発版 v5（顔の追従）** · [モデル詳細](live2d/kurumi/development/vts-sdk50-v5-forehead/README.md) · [配布ZIP](live2d/kurumi/development/vts-sdk50-v5-forehead/vts-sdk50-v5-forehead.zip) · [音声付き紹介動画（v4）](https://tyamada.github.io/manga-prompt-kit/#kurumi-v4-introduction)
 
 <details>
 <summary>過去版と開発履歴</summary>

@@ -1,0 +1,72 @@
+{
+  "fps": 24,
+  "test_resolution": [
+    832,
+    1760
+  ],
+  "motions": {
+    "Wave": {
+      "frames": 95,
+      "duration_seconds": 3.88,
+      "changed_frames": 85,
+      "roi_xyxy": [
+        125,
+        385,
+        365,
+        705
+      ],
+      "max_narrow_background_pixels": {
+        "37": 3235,
+        "38": 3236
+      },
+      "comparison_time_s": 3.292,
+      "comparison_narrow_background_pixels": {
+        "37": 1772,
+        "38": 1268
+      },
+      "neutral_start_end_match": true
+    },
+    "Palm": {
+      "frames": 106,
+      "duration_seconds": 4.35,
+      "changed_frames": 95,
+      "roi_xyxy": [
+        125,
+        470,
+        365,
+        755
+      ],
+      "max_narrow_background_pixels": {
+        "37": 970,
+        "38": 947
+      },
+      "comparison_time_s": 0.792,
+      "comparison_narrow_background_pixels": {
+        "37": 797,
+        "38": 638
+      },
+      "neutral_start_end_match": true
+    },
+    "Bow": {
+      "frames": 83,
+      "duration_seconds": 3.4,
+      "changed_frames": 65,
+      "roi_xyxy": [
+        195,
+        460,
+        590,
+        1085
+      ],
+      "max_narrow_background_pixels": {
+        "37": 4742,
+        "38": 4253
+      },
+      "comparison_time_s": 2.708,
+      "comparison_narrow_background_pixels": {
+        "37": 2967,
+        "38": 1867
+      },
+      "neutral_start_end_match": true
+    }
+  }
+}
