@@ -5,7 +5,8 @@ from datetime import date
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlparse,unquote
-from urllib.request import Request, urlopen
+from subprocess import check_output
+from time import time_ns
 import json
 ROOT=Path(__file__).resolve().parents[1]
 class Links(HTMLParser):
@@ -46,10 +47,9 @@ for file in sorted((ROOT/'docs/samples').glob('*/index.html')):
  p=Links();p.feed(content);assert p.lang==file.parent.name
  assert p.cards==dates,file
  if args.public:
-  from time import time_ns
   url='https://tyamada.github.io/manga-prompt-kit/samples/'+file.parent.name+'/?dates='+str(time_ns())
-  with urlopen(Request(url,headers={'Cache-Control':'no-cache'}),timeout=25) as response:
-   live=response.read().decode()
+  live=check_output(['curl','-qfsSL','--proto','=https','--proto-redir','=https',
+                     '--max-time','25','-H','Cache-Control: no-cache',url]).decode()
   assert live==content,url
  assert {link for link in p.links if link.endswith('.pdf')}==expected,file
  assert len([link for link in p.links if link.endswith('.pdf')])==len(expected)
