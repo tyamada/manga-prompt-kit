@@ -1050,10 +1050,10 @@
       "source_chat": "pixivマンガ投稿",
       "scheduled_for": "2026-12-08T18:00:00+09:00",
       "actual_publication_time": null,
-      "x_announcement": "unconfirmed",
-      "x_url": null,
-      "x_evidence": null,
-      "x_verified_at": null,
+      "x_announcement": "completed",
+      "x_url": "https://x.com/komairo_hiyori/status/2130970717428797737",
+      "x_evidence": "source_chat_report_with_url_and_image",
+      "x_verified_at": "2026-12-10T19:19:53.247895+09:00",
       "x_announced_at": null,
       "github_image_release": "not_created"
     },
@@ -1141,7 +1141,7 @@
   "latest_reconciliation": {
     "date": "2026-12-10",
     "current_adopted_works": 47,
-    "confirmed_x_announcements": 36,
+    "confirmed_x_announcements": 37,
     "excluded": "第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
     "source_chat": "pixivマンガ投稿",
     "direct_pixiv_page_verified": false,
