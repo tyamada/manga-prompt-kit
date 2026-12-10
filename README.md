@@ -8,11 +8,17 @@
 
 ### サンプルPDFをダウンロード
 
-『ためし部』第1〜13話を、各話17言語・地域版、計221冊のPDFで配布しています。
+『ためし部』第1〜14話を、各話17言語・地域版、計238冊のPDFで配布しています。
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
+
+### 2026年12月10日 第14話「片っぽ、待ってます」公開
+
+10月後半、東京の学校。昇降口で見つかった灰色の手袋は、二枚とも右手用。ためし部の4人が、持ち主に見つけてもらえる置き方を試します。 初版は全17言語・地域版です。
+
+[第14話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261210-ep14-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261210-ep14-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261210-ep14-v1)
 
 ### 2026年12月9日 第13話「秋は何色？」公開
 
