@@ -8,7 +8,7 @@
 
 1. [新話公開時の確認](pdf-workflow.md#新話公開時の確認)に従って以前の話と容量を比較する。新しいPDF Releaseを公開し、取得・容量・SHA-256を検証する。
 2. `releases/pdf-manifest.json`の公開済み一覧を更新する。アプリ用のraw URL・schemaを維持する。
-3. `python3 scripts/generate_sample_pages.py`を実行する。
+3. [公開日記録](../releases/pdf-publication-dates.json)に対象のサンプルID、初回公開日、出典、現在版のSHA-256を記録する。改版した場合は初回公開日を保ち、改版公開日と出典を更新する。日付は実際の一般公開時刻を日本時間に換算する。同じPDFを別の配布先へ移した日は改版公開日に数えない。旧配布はGitHub Pagesの成功したビルドとそのコミットに含まれるPDFを照合する。リリースは公開済みの添付PDFと公開時刻を照合する。続けて `python3 scripts/generate_sample_pages.py` を実行する。
 4. `python3 scripts/generate_sample_pages.py --check`と`python3 scripts/validate_sample_pages.py`を実行する。
 5. HTMLと一覧の差分を確認し、ルートのSHA256SUMSを更新して公開する。
 6. 公開先の全言語ページとPDFリンクを確認する。

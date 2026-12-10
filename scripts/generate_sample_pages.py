@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Generate static multilingual download pages from the published PDF manifest."""
 import argparse
+from datetime import date
 import hashlib
 import html
 import json
@@ -15,8 +16,32 @@ BASE = 'https://tyamada.github.io/manga-prompt-kit'
 RAW = 'https://raw.githubusercontent.com/tyamada/manga-prompt-kit/main/releases/pdf-manifest.json'
 esc = lambda x: html.escape(str(x), quote=True)
 
+def publication_dates(entry, records, translation):
+    record = records.get(entry['sample_id'])
+    if not record:
+        return ''
+    first = record['first_published_on']
+    updated = record.get('last_updated_on') if record['current_sha256'] == entry['sha256'] else None
+
+    def line(field, value):
+        day = date.fromisoformat(value)
+        months = translation.get('date_months')
+        label = translation['date_format'].format(y=day.year, m=day.month, d=day.day,
+                                                  month=months[day.month - 1] if months else '')
+        if 'date_digits' in translation:
+            label = label.translate(str.maketrans('0123456789', translation['date_digits']))
+        return '<dt>'+esc(translation[field])+'</dt><dd><time datetime="'+day.isoformat()+'">'+esc(label)+'</time></dd>'
+
+    content = line('first_published', first)
+    if updated:
+        content += line('updated', updated)
+    return '<dl class="publication-dates">'+content+'</dl>'
+
+
 def render():
     manifest = json.loads((ROOT/'releases/pdf-manifest.json').read_text())
+    dates_path = ROOT/'releases/pdf-publication-dates.json'
+    dates = json.loads(dates_path.read_text())
     locales = json.loads((ROOT/'scripts/sample-page-locales.json').read_text())
     assert manifest['schema_version'] == 1
     entries = manifest['entries']
@@ -46,7 +71,7 @@ def render():
             if key=='zh_hk':txt += '<p>'+esc(t['region_note'])+'</p>'
             txt += '<div class="cards">'
             for e in subset:
-                txt += '<article><p class="episode">'+esc(t['episode'].format(n=e['episode']))+'</p><h3>'+esc(e['title'])+'</h3><p class="meta">'+esc(e['locale'])+' · '+esc(t['pages'].format(n=e['pages']))+' · '+format(e['bytes']/1000000,'.1f')+' MB</p><a class="download" href="'+esc(e['new_download_url'])+'">'+esc(t['download'])+' · PDF</a><details><summary>'+esc(t['checksum'])+'</summary><code>'+e['sha256']+'</code><p>'+esc(t['size'])+': '+str(e['bytes'])+' bytes</p></details></article>'
+                txt += '<article><p class="episode">'+esc(t['episode'].format(n=e['episode']))+'</p><h3>'+esc(e['title'])+'</h3><p class="meta">'+esc(e['locale'])+' · '+esc(t['pages'].format(n=e['pages']))+' · '+format(e['bytes']/1000000,'.1f')+' MB</p>'+publication_dates(e, dates, t)+'<a class="download" href="'+esc(e['new_download_url'])+'">'+esc(t['download'])+' · PDF</a><details><summary>'+esc(t['checksum'])+'</summary><code>'+e['sha256']+'</code><p>'+esc(t['size'])+': '+str(e['bytes'])+' bytes</p></details></article>'
             return txt+'</div></section>'
         body += ''.join(section(k) for k in KEYS[lang])
         body += '<details class="others"><summary>'+esc(t['other_languages'])+'</summary>'+''.join(section(k) for ks in KEYS.values() for k in ks if k not in KEYS[lang])+'</details>'
@@ -57,7 +82,7 @@ def render():
     region_count = len({e['language_key'] for e in entries})
     landing = '<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Manga PDF downloads · 14 languages</title><link rel="stylesheet" href="samples.css"><main><p class="eyebrow">Komairo Hiyori · CC BY 4.0</p><h1>Manga PDF downloads</h1><p>サンプルPDFマンガ · Select your language</p><nav>'+''.join('<a lang="'+l+'" href="'+l+'/">'+esc(locales[l]['native_name'])+'</a>' for l in LANGUAGES)+'</nav><p>PDF · '+str(episode_count)+' episodes · '+str(region_count)+' language/region variants</p></main></html>\n'
     result[Path('docs/samples/index.html')] = landing
-    result[Path('docs/samples/build-manifest.json')] = json.dumps({'source':'releases/pdf-manifest.json','source_sha256':stamp,'pdf_count':len(entries),'languages':LANGUAGES,'pages':14},ensure_ascii=False,indent=2)+'\n'
+    result[Path('docs/samples/build-manifest.json')] = json.dumps({'source':'releases/pdf-manifest.json','source_sha256':stamp,'publication_dates_sha256':hashlib.sha256(dates_path.read_bytes()).hexdigest(),'pdf_count':len(entries),'languages':LANGUAGES,'pages':14},ensure_ascii=False,indent=2)+'\n'
     return result
 
 def main():

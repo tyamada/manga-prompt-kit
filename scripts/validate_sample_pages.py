@@ -1,20 +1,56 @@
 #!/usr/bin/env python3
 """Check generated sample download pages and all their local links."""
+import argparse
+from datetime import date
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlparse,unquote
+from urllib.request import Request, urlopen
 import json
 ROOT=Path(__file__).resolve().parents[1]
 class Links(HTMLParser):
- def __init__(self):super().__init__();self.links=[];self.ids=set();self.lang=None
+ def __init__(self):
+  super().__init__();self.links=[];self.ids=set();self.lang=None;self.cards={};self.card=None
+ def handle_endtag(self,tag):
+  if tag=='article':
+   assert self.card['url'] not in self.cards
+   self.cards[self.card['url']]=self.card['dates']
+   self.card=None
  def handle_starttag(self,tag,attrs):
   a=dict(attrs)
   if tag=='html':self.lang=a.get('lang')
   if 'id' in a:self.ids.add(a['id'])
-  if tag in ['a','link'] and 'href' in a:self.links.append(a['href'])
+  if tag=='article':self.card={'dates':[]}
+  if tag=='time' and self.card is not None:
+   self.card['dates'].append(date.fromisoformat(a['datetime']).isoformat())
+  if tag in ['a','link'] and 'href' in a:
+   self.links.append(a['href'])
+   if self.card is not None and a['href'].endswith('.pdf'): self.card['url']=a['href']
+cli=argparse.ArgumentParser()
+cli.add_argument('--public', action='store_true', help='also check the deployed GitHub Pages HTML')
+args=cli.parse_args()
 m=json.loads((ROOT/'releases/pdf-manifest.json').read_text());expected={e['new_download_url'] for e in m['entries']};count=0;linkcount=0
+records=json.loads((ROOT/'releases/pdf-publication-dates.json').read_text())
+dates={}
+for e in m['entries']:
+ record=records.get(e['sample_id'])
+ values=[]
+ if record:
+  values.append(record['first_published_on'])
+  if record['current_sha256']==e['sha256'] and 'last_updated_on' in record:
+   assert record['last_updated_on']>=values[0],e['sample_id']
+   values.append(record['last_updated_on'])
+ dates[e['new_download_url']]=values
 for file in sorted((ROOT/'docs/samples').glob('*/index.html')):
- p=Links();p.feed(file.read_text());assert p.lang==file.parent.name
+ content=file.read_text()
+ p=Links();p.feed(content);assert p.lang==file.parent.name
+ assert p.cards==dates,file
+ if args.public:
+  from time import time_ns
+  url='https://tyamada.github.io/manga-prompt-kit/samples/'+file.parent.name+'/?dates='+str(time_ns())
+  with urlopen(Request(url,headers={'Cache-Control':'no-cache'}),timeout=25) as response:
+   live=response.read().decode()
+  assert live==content,url
  assert {link for link in p.links if link.endswith('.pdf')}==expected,file
  assert len([link for link in p.links if link.endswith('.pdf')])==len(expected)
  assert p.ids=={e['language_key'] for e in m['entries']}

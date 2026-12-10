@@ -10,7 +10,7 @@
     "checksum": "チェックサム",
     "all_languages": "すべての言語",
     "other_languages": "ほかの言語",
-    "updated": "更新日",
+    "updated": "最終更新日",
     "source": "出典",
     "license": "ライセンス",
     "rights": "作者：こまいろ日和（Komairo Hiyori）。ライセンス：CC BY 4.0。",
@@ -18,7 +18,9 @@
     "note": "選んだPDFだけがダウンロードされます。PDF本文の言語・地域を確認してください。",
     "app_links": "対応アプリ",
     "json": "アプリ用最新版一覧（JSON）",
-    "region_note": "香港版は標準書面中国語です。会話体の広東語版とは異なります。"
+    "region_note": "香港版は標準書面中国語です。会話体の広東語版とは異なります。",
+    "first_published": "公開日",
+    "date_format": "{y}年{m}月{d}日"
   },
   "en": {
     "native_name": "English",
@@ -39,7 +41,23 @@
     "note": "Only the selected PDF is downloaded. Check the language and region of the PDF text.",
     "app_links": "Supported apps",
     "json": "Latest version list for apps (JSON)",
-    "region_note": "The Hong Kong edition uses standard written Chinese. It is not a colloquial Cantonese edition."
+    "region_note": "The Hong Kong edition uses standard written Chinese. It is not a colloquial Cantonese edition.",
+    "first_published": "First published",
+    "date_format": "{month} {d}, {y}",
+    "date_months": [
+      "January",
+      "February",
+      "March",
+      "April",
+      "May",
+      "June",
+      "July",
+      "August",
+      "September",
+      "October",
+      "November",
+      "December"
+    ]
   },
   "ko": {
     "native_name": "한국어",
@@ -52,7 +70,7 @@
     "checksum": "체크섬",
     "all_languages": "모든 언어",
     "other_languages": "다른 언어",
-    "updated": "마지막 업데이트",
+    "updated": "최종 업데이트",
     "source": "출처",
     "license": "라이선스",
     "rights": "작가: 코마이로 히요리(Komairo Hiyori, こまいろ日和). 라이선스: CC BY 4.0.",
@@ -60,7 +78,9 @@
     "note": "선택한 PDF만 다운로드됩니다. PDF 본문의 언어와 지역을 확인하세요.",
     "app_links": "지원 앱",
     "json": "앱용 최신 버전 목록(JSON)",
-    "region_note": "홍콩판은 표준 문어 중국어로 되어 있습니다. 구어체 광둥어판이 아닙니다."
+    "region_note": "홍콩판은 표준 문어 중국어로 되어 있습니다. 구어체 광둥어판이 아닙니다.",
+    "first_published": "최초 공개일",
+    "date_format": "{y}년 {m}월 {d}일"
   },
   "zh-Hans": {
     "native_name": "简体中文",
@@ -73,7 +93,7 @@
     "checksum": "校验和",
     "all_languages": "所有语言",
     "other_languages": "其他语言",
-    "updated": "最后更新",
+    "updated": "最后更新日期",
     "source": "来源",
     "license": "许可协议",
     "rights": "作者：こまいろ日和（Komairo Hiyori）。许可协议：CC BY 4.0。",
@@ -81,7 +101,9 @@
     "note": "仅下载所选的 PDF。请核对 PDF 正文的语言和地区版本。",
     "app_links": "支持的应用",
     "json": "供应用使用的最新版本列表（JSON）",
-    "region_note": "香港版采用标准书面中文，并非粤语口语版。"
+    "region_note": "香港版采用标准书面中文，并非粤语口语版。",
+    "first_published": "首次发布日期",
+    "date_format": "{y}年{m}月{d}日"
   },
   "zh-Hant": {
     "native_name": "繁體中文",
@@ -94,7 +116,7 @@
     "checksum": "校驗和",
     "all_languages": "所有語言",
     "other_languages": "其他語言",
-    "updated": "最後更新",
+    "updated": "最後更新日期",
     "source": "來源",
     "license": "授權條款",
     "rights": "作者：こまいろ日和（Komairo Hiyori）。授權條款：CC BY 4.0。",
@@ -102,7 +124,9 @@
     "note": "只會下載所選的 PDF。請核對 PDF 正文的語言和地區版本。",
     "app_links": "支援的應用程式",
     "json": "供應用程式使用的最新版本清單（JSON）",
-    "region_note": "香港版採用標準書面中文，並非粵語口語版。"
+    "region_note": "香港版採用標準書面中文，並非粵語口語版。",
+    "first_published": "首次公開日期",
+    "date_format": "{y}年{m}月{d}日"
   },
   "de": {
     "native_name": "Deutsch",
@@ -123,7 +147,9 @@
     "note": "Nur die ausgewählte PDF-Datei wird heruntergeladen. Prüfe die Sprache und die Regionalfassung des PDF-Textes.",
     "app_links": "Unterstützte Apps",
     "json": "Liste der neuesten Versionen für Apps (JSON)",
-    "region_note": "Die Hongkong-Ausgabe verwendet chinesische Standardschriftsprache. Sie ist keine Ausgabe in kantonesischer Umgangssprache."
+    "region_note": "Die Hongkong-Ausgabe verwendet chinesische Standardschriftsprache. Sie ist keine Ausgabe in kantonesischer Umgangssprache.",
+    "first_published": "Erstveröffentlichung",
+    "date_format": "{d:02d}.{m:02d}.{y}"
   },
   "fr": {
     "native_name": "Français",
@@ -144,7 +170,9 @@
     "note": "Seul le PDF sélectionné est téléchargé. Vérifiez la langue et la version régionale du texte du PDF.",
     "app_links": "Applications compatibles",
     "json": "Liste des dernières versions pour les applications (JSON)",
-    "region_note": "L’édition de Hong Kong utilise le chinois écrit standard. Il ne s’agit pas d’une édition en cantonais familier."
+    "region_note": "L’édition de Hong Kong utilise le chinois écrit standard. Il ne s’agit pas d’une édition en cantonais familier.",
+    "first_published": "Première publication",
+    "date_format": "{d:02d}/{m:02d}/{y}"
   },
   "es": {
     "native_name": "Español",
@@ -165,7 +193,9 @@
     "note": "Solo se descarga el PDF seleccionado. Comprueba el idioma y la variante regional del texto del PDF.",
     "app_links": "Aplicaciones compatibles",
     "json": "Lista de las versiones más recientes para aplicaciones (JSON)",
-    "region_note": "La edición de Hong Kong utiliza chino escrito estándar. No es una edición en cantonés coloquial."
+    "region_note": "La edición de Hong Kong utiliza chino escrito estándar. No es una edición en cantonés coloquial.",
+    "first_published": "Primera publicación",
+    "date_format": "{d:02d}/{m:02d}/{y}"
   },
   "pt": {
     "native_name": "Português",
@@ -186,7 +216,9 @@
     "note": "Apenas o PDF selecionado será baixado. Confira o idioma e a variante regional do texto do PDF.",
     "app_links": "Aplicativos compatíveis",
     "json": "Lista das versões mais recentes para aplicativos (JSON)",
-    "region_note": "A edição de Hong Kong usa chinês escrito padrão. Não é uma edição em cantonês coloquial."
+    "region_note": "A edição de Hong Kong usa chinês escrito padrão. Não é uma edição em cantonês coloquial.",
+    "first_published": "Primeira publicação",
+    "date_format": "{d:02d}/{m:02d}/{y}"
   },
   "vi": {
     "native_name": "Tiếng Việt",
@@ -207,7 +239,9 @@
     "note": "Chỉ tệp PDF đã chọn được tải xuống. Hãy kiểm tra ngôn ngữ và phiên bản khu vực của nội dung PDF.",
     "app_links": "Ứng dụng tương thích",
     "json": "Danh sách phiên bản mới nhất dành cho ứng dụng (JSON)",
-    "region_note": "Bản Hồng Kông sử dụng tiếng Trung viết chuẩn. Đây không phải bản tiếng Quảng Đông khẩu ngữ."
+    "region_note": "Bản Hồng Kông sử dụng tiếng Trung viết chuẩn. Đây không phải bản tiếng Quảng Đông khẩu ngữ.",
+    "first_published": "Ngày phát hành lần đầu",
+    "date_format": "{d:02d}/{m:02d}/{y}"
   },
   "fil": {
     "native_name": "Filipino",
@@ -228,7 +262,9 @@
     "note": "Ang napiling PDF lang ang mada-download. Suriin ang wika at rehiyonal na bersiyon ng teksto sa PDF.",
     "app_links": "Mga suportadong app",
     "json": "Listahan ng mga pinakabagong bersiyon para sa mga app (JSON)",
-    "region_note": "Gumagamit ang edisyon para sa Hong Kong ng pamantayang nakasulat na Tsino. Hindi ito edisyon sa pang-araw-araw na Cantonese."
+    "region_note": "Gumagamit ang edisyon para sa Hong Kong ng pamantayang nakasulat na Tsino. Hindi ito edisyon sa pang-araw-araw na Cantonese.",
+    "first_published": "Unang inilathala",
+    "date_format": "{m:02d}/{d:02d}/{y}"
   },
   "ne": {
     "native_name": "नेपाली",
@@ -241,7 +277,7 @@
     "checksum": "चेकसम",
     "all_languages": "सबै भाषा",
     "other_languages": "अन्य भाषा",
-    "updated": "पछिल्लो अद्यावधिक",
+    "updated": "अन्तिम अद्यावधिक",
     "source": "स्रोत",
     "license": "इजाजतपत्र",
     "rights": "सर्जक: Komairo Hiyori (こまいろ日和)। इजाजतपत्र: CC BY 4.0।",
@@ -249,7 +285,10 @@
     "note": "छानिएको PDF मात्र डाउनलोड हुन्छ। PDF को मुख्य पाठको भाषा र क्षेत्रीय संस्करण जाँच्नुहोस्।",
     "app_links": "समर्थित एपहरू",
     "json": "एपहरूका लागि नवीनतम संस्करणहरूको सूची (JSON)",
-    "region_note": "हङकङ संस्करणमा मानक लिखित चिनियाँ भाषा प्रयोग गरिएको छ। यो बोलचालको क्यान्टोनिज संस्करण होइन।"
+    "region_note": "हङकङ संस्करणमा मानक लिखित चिनियाँ भाषा प्रयोग गरिएको छ। यो बोलचालको क्यान्टोनिज संस्करण होइन।",
+    "first_published": "पहिलो प्रकाशन",
+    "date_format": "{y}/{m:02d}/{d:02d}",
+    "date_digits": "०१२३४५६७८९"
   },
   "id": {
     "native_name": "Bahasa Indonesia",
@@ -270,7 +309,9 @@
     "note": "Hanya PDF yang dipilih yang akan diunduh. Periksa bahasa dan varian wilayah teks PDF.",
     "app_links": "Aplikasi yang didukung",
     "json": "Daftar versi terbaru untuk aplikasi (JSON)",
-    "region_note": "Edisi Hong Kong menggunakan bahasa Tionghoa tulis baku. Edisi ini tidak menggunakan bahasa Kanton percakapan."
+    "region_note": "Edisi Hong Kong menggunakan bahasa Tionghoa tulis baku. Edisi ini tidak menggunakan bahasa Kanton percakapan.",
+    "first_published": "Pertama terbit",
+    "date_format": "{d:02d}/{m:02d}/{y}"
   },
   "it": {
     "native_name": "Italiano",
@@ -291,7 +332,9 @@
     "note": "Viene scaricato solo il PDF selezionato. Controlla la lingua e la variante regionale del testo del PDF.",
     "app_links": "App compatibili",
     "json": "Elenco delle versioni più recenti per le app (JSON)",
-    "region_note": "L’edizione di Hong Kong usa il cinese scritto standard. Non è un’edizione in cantonese colloquiale."
+    "region_note": "L’edizione di Hong Kong usa il cinese scritto standard. Non è un’edizione in cantonese colloquiale.",
+    "first_published": "Prima pubblicazione",
+    "date_format": "{d:02d}/{m:02d}/{y}"
   },
   "region_names": {
     "ja": "日本語（日本）",
