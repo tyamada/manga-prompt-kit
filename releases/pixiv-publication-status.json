@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-10",
   "evidence": "user_report",
   "direct_pixiv_page_verified": false,
   "note": "投稿完了報告と提供URLによる確認。サイト制限を迂回しない。予約日時を公開完了の根拠にしない。",
@@ -996,6 +996,36 @@
       "x_verified_at": null,
       "x_announced_at": null,
       "github_image_release": "not_created"
+    },
+    {
+      "work_id": "tameshibu-ep03-07",
+      "series": "ためし部",
+      "episode": 3,
+      "strip": 7,
+      "title": "第3話「出張、ためし部！」第7回「見える高さ」",
+      "filename": "ep03_07_strip.jpg",
+      "source_filename": "第07回_見える高さ.jpg",
+      "version": "枠合わせ修正版_v2",
+      "adopted_on": "2026-11-28",
+      "production_document": null,
+      "pixiv_url": "https://www.pixiv.net/artworks/153066590",
+      "sha256": "214641879e7f5fdf906048f41227f253d3e5bd030a816b04ea417e8dc760bc69",
+      "bytes": 790843,
+      "width": 800,
+      "height": 2400,
+      "evidence": "user_report",
+      "direct_page_verified": false,
+      "reported_on": "2026-12-10",
+      "recorded_on": "2026-12-10",
+      "source_chat": "pixivマンガ投稿",
+      "scheduled_for": "2026-12-10T18:00:00+09:00",
+      "actual_publication_time": null,
+      "x_announcement": "unconfirmed",
+      "x_url": null,
+      "x_evidence": null,
+      "x_verified_at": null,
+      "x_announced_at": null,
+      "github_image_release": "not_created"
     }
   ],
   "reconciliation": {
@@ -1019,8 +1049,8 @@
     }
   ],
   "latest_reconciliation": {
-    "date": "2026-12-06",
-    "current_adopted_works": 43,
+    "date": "2026-12-10",
+    "current_adopted_works": 44,
     "confirmed_x_announcements": 33,
     "excluded": "第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
     "source_chat": "pixivマンガ投稿",
