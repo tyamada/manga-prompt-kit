@@ -1,0 +1,228 @@
+{
+  "pose_samples": [
+    {
+      "motion": "idle",
+      "frame": 0,
+      "time": 0.0,
+      "overlap_pct": {
+        "silhouette": 97.9,
+        "sleeves_hands": 98.31,
+        "skirt_legs": 97.31,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "wave",
+      "frame": 8,
+      "time": 0.267,
+      "overlap_pct": {
+        "silhouette": 89.89,
+        "sleeves_hands": 88.88,
+        "skirt_legs": 88.0,
+        "shoe_contact": 94.17
+      }
+    },
+    {
+      "motion": "wave",
+      "frame": 29,
+      "time": 0.967,
+      "overlap_pct": {
+        "silhouette": 88.67,
+        "sleeves_hands": 87.49,
+        "skirt_legs": 90.57,
+        "shoe_contact": 94.17
+      }
+    },
+    {
+      "motion": "wave",
+      "frame": 30,
+      "time": 1.0,
+      "overlap_pct": {
+        "silhouette": 89.83,
+        "sleeves_hands": 89.47,
+        "skirt_legs": 90.73,
+        "shoe_contact": 94.17
+      }
+    },
+    {
+      "motion": "wave",
+      "frame": 48,
+      "time": 1.6,
+      "overlap_pct": {
+        "silhouette": 88.74,
+        "sleeves_hands": 87.47,
+        "skirt_legs": 91.02,
+        "shoe_contact": 94.17
+      }
+    },
+    {
+      "motion": "explain",
+      "frame": 14,
+      "time": 0.467,
+      "overlap_pct": {
+        "silhouette": 92.67,
+        "sleeves_hands": 92.55,
+        "skirt_legs": 91.86,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "explain",
+      "frame": 25,
+      "time": 0.833,
+      "overlap_pct": {
+        "silhouette": 94.25,
+        "sleeves_hands": 94.01,
+        "skirt_legs": 92.85,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "explain",
+      "frame": 36,
+      "time": 1.2,
+      "overlap_pct": {
+        "silhouette": 93.58,
+        "sleeves_hands": 93.42,
+        "skirt_legs": 92.68,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "explain",
+      "frame": 63,
+      "time": 2.1,
+      "overlap_pct": {
+        "silhouette": 93.52,
+        "sleeves_hands": 93.34,
+        "skirt_legs": 92.39,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "bow",
+      "frame": 13,
+      "time": 0.433,
+      "overlap_pct": {
+        "silhouette": 95.1,
+        "sleeves_hands": 96.27,
+        "skirt_legs": 97.38,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "bow",
+      "frame": 24,
+      "time": 0.8,
+      "overlap_pct": {
+        "silhouette": 96.51,
+        "sleeves_hands": 96.84,
+        "skirt_legs": 97.17,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "bow",
+      "frame": 37,
+      "time": 1.233,
+      "overlap_pct": {
+        "silhouette": 97.51,
+        "sleeves_hands": 97.94,
+        "skirt_legs": 97.34,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "bow",
+      "frame": 58,
+      "time": 1.933,
+      "overlap_pct": {
+        "silhouette": 97.33,
+        "sleeves_hands": 97.92,
+        "skirt_legs": 97.16,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "shift",
+      "frame": 15,
+      "time": 0.5,
+      "overlap_pct": {
+        "silhouette": 96.13,
+        "sleeves_hands": 95.62,
+        "skirt_legs": 96.57,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "shift",
+      "frame": 28,
+      "time": 0.933,
+      "overlap_pct": {
+        "silhouette": 97.07,
+        "sleeves_hands": 97.14,
+        "skirt_legs": 97.06,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "shift",
+      "frame": 53,
+      "time": 1.767,
+      "overlap_pct": {
+        "silhouette": 97.46,
+        "sleeves_hands": 97.58,
+        "skirt_legs": 97.46,
+        "shoe_contact": 95.68
+      }
+    },
+    {
+      "motion": "shift",
+      "frame": 68,
+      "time": 2.267,
+      "overlap_pct": {
+        "silhouette": 97.16,
+        "sleeves_hands": 97.33,
+        "skirt_legs": 97.17,
+        "shoe_contact": 95.68
+      }
+    }
+  ],
+  "frame_counts": {
+    "wave": 82,
+    "explain": 85,
+    "bow": 81,
+    "shift": 103
+  },
+  "wave_window_frames": [
+    [
+      5,
+      17
+    ],
+    [
+      18,
+      29
+    ],
+    [
+      30,
+      30
+    ],
+    [
+      46,
+      72
+    ]
+  ],
+  "wave_matches": [
+    8,
+    29,
+    30,
+    48
+  ],
+  "face_samples": 21,
+  "idle_return_exact": {
+    "wave": true,
+    "explain": true,
+    "bow": true,
+    "shift": true
+  }
+}
