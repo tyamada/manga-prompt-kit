@@ -1,0 +1,32 @@
+{
+  "unchanged_core_frames": 82,
+  "pixels_from_core_row_347_unchanged_all_frames": true,
+  "sleeve_notch": {
+    "roi_in_art_coordinates": [
+      209,
+      340,
+      215,
+      349
+    ],
+    "dark_navy_pixel_counts": [
+      {
+        "frame": 22,
+        "time_s": 0.733,
+        "v8": 27,
+        "v9": 9
+      },
+      {
+        "frame": 23,
+        "time_s": 0.767,
+        "v8": 24,
+        "v9": 0
+      },
+      {
+        "frame": 24,
+        "time_s": 0.8,
+        "v8": 12,
+        "v9": 0
+      }
+    ]
+  }
+}
