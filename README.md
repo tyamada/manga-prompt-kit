@@ -8,11 +8,17 @@
 
 ### サンプルPDFをダウンロード
 
-『ためし部』第1〜14話を、各話17言語・地域版、計238冊のPDFで配布しています。
+『ためし部』第1〜15話を、各話17言語・地域版、計255冊のPDFで配布しています。
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
+
+### 2026年12月11日 第15話「ひなた、移動中」公開
+
+11月前半、東京の学校。放課後の部室で、机の上の日なたが少しずつ移動します。ためし部の4人は、短い日なたをみんなで使う方法を試します。 初版は全17言語・地域版です。
+
+[第15話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261211-ep15-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261211-ep15-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261211-ep15-v1)
 
 ### 2026年12月10日 第14話「片っぽ、待ってます」公開
 
