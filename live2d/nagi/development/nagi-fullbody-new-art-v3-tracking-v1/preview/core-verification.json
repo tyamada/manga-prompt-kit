@@ -1,0 +1,1992 @@
+{
+  "samples": [
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "brow_l",
+      "changed_pixels": 57,
+      "box": [
+        332,
+        126,
+        352,
+        131
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "brow_r",
+      "changed_pixels": 54,
+      "box": [
+        291,
+        126,
+        311,
+        130
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "blink_both",
+      "changed_pixels": 344,
+      "box": [
+        288,
+        135,
+        353,
+        143
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "blink_left",
+      "changed_pixels": 158,
+      "box": [
+        331,
+        135,
+        353,
+        143
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "blink_right",
+      "changed_pixels": 186,
+      "box": [
+        288,
+        135,
+        314,
+        143
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "gaze_x",
+      "changed_pixels": 178,
+      "box": [
+        296,
+        136,
+        349,
+        143
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "gaze_y",
+      "changed_pixels": 95,
+      "box": [
+        296,
+        136,
+        347,
+        143
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "mouth_open",
+      "changed_pixels": 88,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "mouth_width_open",
+      "changed_pixels": 25,
+      "box": [
+        314,
+        168,
+        335,
+        174
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "mouth_smile_open",
+      "changed_pixels": 26,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "idle",
+      "control": "combined",
+      "changed_pixels": 451,
+      "box": [
+        288,
+        128,
+        352,
+        173
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "brow_l",
+      "changed_pixels": 56,
+      "box": [
+        330,
+        215,
+        350,
+        219
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "brow_r",
+      "changed_pixels": 40,
+      "box": [
+        294,
+        214,
+        314,
+        218
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "blink_both",
+      "changed_pixels": 340,
+      "box": [
+        290,
+        223,
+        350,
+        232
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "blink_left",
+      "changed_pixels": 162,
+      "box": [
+        329,
+        223,
+        350,
+        232
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "blink_right",
+      "changed_pixels": 178,
+      "box": [
+        290,
+        223,
+        316,
+        231
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "gaze_x",
+      "changed_pixels": 173,
+      "box": [
+        299,
+        224,
+        348,
+        232
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "gaze_y",
+      "changed_pixels": 98,
+      "box": [
+        299,
+        224,
+        345,
+        232
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        311,
+        242,
+        328,
+        247
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "mouth_width_open",
+      "changed_pixels": 20,
+      "box": [
+        309,
+        242,
+        330,
+        247
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "mouth_smile_open",
+      "changed_pixels": 20,
+      "box": [
+        310,
+        242,
+        329,
+        247
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "bow",
+      "control": "combined",
+      "changed_pixels": 449,
+      "box": [
+        290,
+        216,
+        350,
+        247
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "brow_l",
+      "changed_pixels": 60,
+      "box": [
+        342,
+        121,
+        362,
+        125
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "brow_r",
+      "changed_pixels": 58,
+      "box": [
+        306,
+        121,
+        326,
+        125
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "blink_both",
+      "changed_pixels": 345,
+      "box": [
+        303,
+        130,
+        363,
+        138
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "blink_left",
+      "changed_pixels": 159,
+      "box": [
+        341,
+        130,
+        363,
+        138
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "blink_right",
+      "changed_pixels": 186,
+      "box": [
+        303,
+        130,
+        329,
+        138
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "gaze_x",
+      "changed_pixels": 176,
+      "box": [
+        311,
+        131,
+        360,
+        138
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "gaze_y",
+      "changed_pixels": 100,
+      "box": [
+        311,
+        131,
+        357,
+        138
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        322,
+        161,
+        339,
+        166
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "mouth_width_open",
+      "changed_pixels": 23,
+      "box": [
+        320,
+        161,
+        341,
+        166
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "mouth_smile_open",
+      "changed_pixels": 32,
+      "box": [
+        321,
+        161,
+        340,
+        166
+      ]
+    },
+    {
+      "angle_x": -16,
+      "gesture": "shift",
+      "control": "combined",
+      "changed_pixels": 462,
+      "box": [
+        303,
+        123,
+        363,
+        166
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "brow_l",
+      "changed_pixels": 59,
+      "box": [
+        332,
+        126,
+        352,
+        131
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "brow_r",
+      "changed_pixels": 54,
+      "box": [
+        291,
+        126,
+        311,
+        131
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "blink_both",
+      "changed_pixels": 360,
+      "box": [
+        288,
+        135,
+        354,
+        143
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "blink_left",
+      "changed_pixels": 172,
+      "box": [
+        330,
+        135,
+        354,
+        143
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "blink_right",
+      "changed_pixels": 188,
+      "box": [
+        288,
+        135,
+        314,
+        143
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "gaze_x",
+      "changed_pixels": 179,
+      "box": [
+        296,
+        136,
+        349,
+        143
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "gaze_y",
+      "changed_pixels": 95,
+      "box": [
+        296,
+        136,
+        347,
+        143
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "mouth_open",
+      "changed_pixels": 88,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "mouth_width_open",
+      "changed_pixels": 25,
+      "box": [
+        314,
+        168,
+        335,
+        174
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "mouth_smile_open",
+      "changed_pixels": 26,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "idle",
+      "control": "combined",
+      "changed_pixels": 463,
+      "box": [
+        288,
+        128,
+        354,
+        173
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "brow_l",
+      "changed_pixels": 55,
+      "box": [
+        330,
+        215,
+        350,
+        219
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "brow_r",
+      "changed_pixels": 46,
+      "box": [
+        295,
+        214,
+        313,
+        218
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "blink_both",
+      "changed_pixels": 361,
+      "box": [
+        290,
+        223,
+        352,
+        232
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "blink_left",
+      "changed_pixels": 178,
+      "box": [
+        328,
+        223,
+        352,
+        232
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "blink_right",
+      "changed_pixels": 183,
+      "box": [
+        290,
+        223,
+        315,
+        231
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "gaze_x",
+      "changed_pixels": 175,
+      "box": [
+        299,
+        224,
+        348,
+        232
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "gaze_y",
+      "changed_pixels": 98,
+      "box": [
+        299,
+        224,
+        345,
+        232
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        311,
+        242,
+        328,
+        247
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "mouth_width_open",
+      "changed_pixels": 20,
+      "box": [
+        309,
+        242,
+        330,
+        247
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "mouth_smile_open",
+      "changed_pixels": 20,
+      "box": [
+        310,
+        242,
+        329,
+        247
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "bow",
+      "control": "combined",
+      "changed_pixels": 471,
+      "box": [
+        290,
+        216,
+        352,
+        247
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "brow_l",
+      "changed_pixels": 61,
+      "box": [
+        342,
+        121,
+        362,
+        125
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "brow_r",
+      "changed_pixels": 56,
+      "box": [
+        306,
+        121,
+        326,
+        125
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "blink_both",
+      "changed_pixels": 361,
+      "box": [
+        303,
+        130,
+        364,
+        138
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "blink_left",
+      "changed_pixels": 173,
+      "box": [
+        340,
+        130,
+        364,
+        138
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "blink_right",
+      "changed_pixels": 188,
+      "box": [
+        303,
+        130,
+        328,
+        138
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "gaze_x",
+      "changed_pixels": 178,
+      "box": [
+        311,
+        131,
+        360,
+        138
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "gaze_y",
+      "changed_pixels": 100,
+      "box": [
+        311,
+        131,
+        357,
+        138
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        322,
+        161,
+        339,
+        166
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "mouth_width_open",
+      "changed_pixels": 23,
+      "box": [
+        320,
+        161,
+        341,
+        166
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "mouth_smile_open",
+      "changed_pixels": 32,
+      "box": [
+        321,
+        161,
+        340,
+        166
+      ]
+    },
+    {
+      "angle_x": -8,
+      "gesture": "shift",
+      "control": "combined",
+      "changed_pixels": 475,
+      "box": [
+        303,
+        123,
+        364,
+        166
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "brow_l",
+      "changed_pixels": 58,
+      "box": [
+        332,
+        126,
+        352,
+        131
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "brow_r",
+      "changed_pixels": 51,
+      "box": [
+        292,
+        126,
+        311,
+        131
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "blink_both",
+      "changed_pixels": 376,
+      "box": [
+        288,
+        135,
+        355,
+        143
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "blink_left",
+      "changed_pixels": 188,
+      "box": [
+        329,
+        135,
+        355,
+        143
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "blink_right",
+      "changed_pixels": 188,
+      "box": [
+        288,
+        135,
+        314,
+        143
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "gaze_x",
+      "changed_pixels": 179,
+      "box": [
+        296,
+        136,
+        349,
+        143
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "gaze_y",
+      "changed_pixels": 95,
+      "box": [
+        296,
+        136,
+        347,
+        143
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "mouth_open",
+      "changed_pixels": 88,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "mouth_width_open",
+      "changed_pixels": 25,
+      "box": [
+        314,
+        168,
+        335,
+        174
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "mouth_smile_open",
+      "changed_pixels": 26,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "idle",
+      "control": "combined",
+      "changed_pixels": 476,
+      "box": [
+        288,
+        128,
+        355,
+        173
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "brow_l",
+      "changed_pixels": 54,
+      "box": [
+        330,
+        215,
+        350,
+        219
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "brow_r",
+      "changed_pixels": 41,
+      "box": [
+        297,
+        214,
+        314,
+        218
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "blink_both",
+      "changed_pixels": 382,
+      "box": [
+        291,
+        223,
+        354,
+        232
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "blink_left",
+      "changed_pixels": 195,
+      "box": [
+        327,
+        223,
+        354,
+        232
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "blink_right",
+      "changed_pixels": 187,
+      "box": [
+        291,
+        223,
+        317,
+        231
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "gaze_x",
+      "changed_pixels": 176,
+      "box": [
+        299,
+        224,
+        348,
+        232
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "gaze_y",
+      "changed_pixels": 98,
+      "box": [
+        299,
+        224,
+        345,
+        232
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        311,
+        242,
+        328,
+        247
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "mouth_width_open",
+      "changed_pixels": 20,
+      "box": [
+        309,
+        242,
+        330,
+        247
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "mouth_smile_open",
+      "changed_pixels": 20,
+      "box": [
+        310,
+        242,
+        329,
+        247
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "bow",
+      "control": "combined",
+      "changed_pixels": 484,
+      "box": [
+        291,
+        216,
+        354,
+        247
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "brow_l",
+      "changed_pixels": 55,
+      "box": [
+        343,
+        121,
+        362,
+        125
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "brow_r",
+      "changed_pixels": 47,
+      "box": [
+        310,
+        121,
+        326,
+        125
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "blink_both",
+      "changed_pixels": 377,
+      "box": [
+        303,
+        130,
+        366,
+        138
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "blink_left",
+      "changed_pixels": 188,
+      "box": [
+        339,
+        130,
+        366,
+        138
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "blink_right",
+      "changed_pixels": 189,
+      "box": [
+        303,
+        130,
+        329,
+        138
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "gaze_x",
+      "changed_pixels": 179,
+      "box": [
+        311,
+        131,
+        360,
+        138
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "gaze_y",
+      "changed_pixels": 101,
+      "box": [
+        311,
+        131,
+        357,
+        138
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        322,
+        161,
+        339,
+        166
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "mouth_width_open",
+      "changed_pixels": 23,
+      "box": [
+        320,
+        161,
+        341,
+        166
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "mouth_smile_open",
+      "changed_pixels": 32,
+      "box": [
+        321,
+        161,
+        340,
+        166
+      ]
+    },
+    {
+      "angle_x": 0,
+      "gesture": "shift",
+      "control": "combined",
+      "changed_pixels": 480,
+      "box": [
+        303,
+        123,
+        365,
+        166
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "brow_l",
+      "changed_pixels": 56,
+      "box": [
+        332,
+        126,
+        352,
+        130
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "brow_r",
+      "changed_pixels": 40,
+      "box": [
+        291,
+        126,
+        311,
+        131
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "blink_both",
+      "changed_pixels": 360,
+      "box": [
+        290,
+        135,
+        355,
+        143
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "blink_left",
+      "changed_pixels": 188,
+      "box": [
+        329,
+        135,
+        355,
+        143
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "blink_right",
+      "changed_pixels": 172,
+      "box": [
+        290,
+        135,
+        313,
+        143
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "gaze_x",
+      "changed_pixels": 178,
+      "box": [
+        296,
+        136,
+        349,
+        143
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "gaze_y",
+      "changed_pixels": 94,
+      "box": [
+        296,
+        136,
+        347,
+        143
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "mouth_open",
+      "changed_pixels": 88,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "mouth_width_open",
+      "changed_pixels": 25,
+      "box": [
+        314,
+        168,
+        335,
+        174
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "mouth_smile_open",
+      "changed_pixels": 26,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "idle",
+      "control": "combined",
+      "changed_pixels": 454,
+      "box": [
+        290,
+        128,
+        355,
+        173
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "brow_l",
+      "changed_pixels": 45,
+      "box": [
+        332,
+        215,
+        350,
+        219
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "brow_r",
+      "changed_pixels": 30,
+      "box": [
+        300,
+        214,
+        314,
+        218
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "blink_both",
+      "changed_pixels": 364,
+      "box": [
+        293,
+        223,
+        354,
+        232
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "blink_left",
+      "changed_pixels": 195,
+      "box": [
+        327,
+        223,
+        354,
+        232
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "blink_right",
+      "changed_pixels": 169,
+      "box": [
+        293,
+        223,
+        316,
+        231
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "gaze_x",
+      "changed_pixels": 174,
+      "box": [
+        299,
+        224,
+        348,
+        232
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "gaze_y",
+      "changed_pixels": 98,
+      "box": [
+        299,
+        224,
+        345,
+        232
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        311,
+        242,
+        328,
+        247
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "mouth_width_open",
+      "changed_pixels": 20,
+      "box": [
+        309,
+        242,
+        330,
+        247
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "mouth_smile_open",
+      "changed_pixels": 20,
+      "box": [
+        310,
+        242,
+        329,
+        247
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "bow",
+      "control": "combined",
+      "changed_pixels": 451,
+      "box": [
+        293,
+        216,
+        354,
+        247
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "brow_l",
+      "changed_pixels": 48,
+      "box": [
+        346,
+        121,
+        362,
+        125
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "brow_r",
+      "changed_pixels": 35,
+      "box": [
+        314,
+        121,
+        326,
+        125
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "blink_both",
+      "changed_pixels": 357,
+      "box": [
+        305,
+        130,
+        366,
+        138
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "blink_left",
+      "changed_pixels": 186,
+      "box": [
+        340,
+        130,
+        366,
+        138
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "blink_right",
+      "changed_pixels": 171,
+      "box": [
+        305,
+        130,
+        328,
+        138
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "gaze_x",
+      "changed_pixels": 179,
+      "box": [
+        311,
+        131,
+        360,
+        138
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "gaze_y",
+      "changed_pixels": 101,
+      "box": [
+        311,
+        131,
+        357,
+        138
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        322,
+        161,
+        339,
+        166
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "mouth_width_open",
+      "changed_pixels": 23,
+      "box": [
+        320,
+        161,
+        341,
+        166
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "mouth_smile_open",
+      "changed_pixels": 32,
+      "box": [
+        321,
+        161,
+        340,
+        166
+      ]
+    },
+    {
+      "angle_x": 8,
+      "gesture": "shift",
+      "control": "combined",
+      "changed_pixels": 450,
+      "box": [
+        306,
+        123,
+        365,
+        166
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "brow_l",
+      "changed_pixels": 53,
+      "box": [
+        332,
+        126,
+        352,
+        130
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "brow_r",
+      "changed_pixels": 38,
+      "box": [
+        291,
+        126,
+        311,
+        131
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "blink_both",
+      "changed_pixels": 338,
+      "box": [
+        290,
+        135,
+        355,
+        143
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "blink_left",
+      "changed_pixels": 188,
+      "box": [
+        329,
+        135,
+        355,
+        143
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "blink_right",
+      "changed_pixels": 150,
+      "box": [
+        290,
+        135,
+        312,
+        143
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "gaze_x",
+      "changed_pixels": 177,
+      "box": [
+        296,
+        136,
+        349,
+        143
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "gaze_y",
+      "changed_pixels": 93,
+      "box": [
+        296,
+        136,
+        347,
+        143
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "mouth_open",
+      "changed_pixels": 88,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "mouth_width_open",
+      "changed_pixels": 25,
+      "box": [
+        314,
+        168,
+        335,
+        174
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "mouth_smile_open",
+      "changed_pixels": 26,
+      "box": [
+        315,
+        168,
+        334,
+        174
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "idle",
+      "control": "combined",
+      "changed_pixels": 425,
+      "box": [
+        290,
+        128,
+        355,
+        173
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "brow_l",
+      "changed_pixels": 42,
+      "box": [
+        330,
+        215,
+        350,
+        219
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "brow_r",
+      "changed_pixels": 27,
+      "box": [
+        294,
+        214,
+        314,
+        218
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "blink_both",
+      "changed_pixels": 340,
+      "box": [
+        295,
+        223,
+        354,
+        232
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "blink_left",
+      "changed_pixels": 191,
+      "box": [
+        327,
+        223,
+        354,
+        232
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "blink_right",
+      "changed_pixels": 149,
+      "box": [
+        295,
+        223,
+        315,
+        231
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "gaze_x",
+      "changed_pixels": 172,
+      "box": [
+        299,
+        224,
+        348,
+        232
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "gaze_y",
+      "changed_pixels": 98,
+      "box": [
+        299,
+        224,
+        345,
+        232
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        311,
+        242,
+        328,
+        247
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "mouth_width_open",
+      "changed_pixels": 20,
+      "box": [
+        309,
+        242,
+        330,
+        247
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "mouth_smile_open",
+      "changed_pixels": 20,
+      "box": [
+        310,
+        242,
+        329,
+        247
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "bow",
+      "control": "combined",
+      "changed_pixels": 430,
+      "box": [
+        295,
+        216,
+        354,
+        247
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "brow_l",
+      "changed_pixels": 45,
+      "box": [
+        342,
+        121,
+        362,
+        125
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "brow_r",
+      "changed_pixels": 29,
+      "box": [
+        306,
+        122,
+        326,
+        125
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "blink_both",
+      "changed_pixels": 322,
+      "box": [
+        305,
+        130,
+        366,
+        138
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "blink_left",
+      "changed_pixels": 178,
+      "box": [
+        340,
+        130,
+        366,
+        138
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "blink_right",
+      "changed_pixels": 144,
+      "box": [
+        305,
+        130,
+        327,
+        138
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "gaze_x",
+      "changed_pixels": 177,
+      "box": [
+        311,
+        131,
+        360,
+        138
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "gaze_y",
+      "changed_pixels": 101,
+      "box": [
+        311,
+        131,
+        357,
+        138
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "mouth_open",
+      "changed_pixels": 84,
+      "box": [
+        322,
+        161,
+        339,
+        166
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "mouth_width_open",
+      "changed_pixels": 23,
+      "box": [
+        320,
+        161,
+        341,
+        166
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "mouth_smile_open",
+      "changed_pixels": 32,
+      "box": [
+        321,
+        161,
+        340,
+        166
+      ]
+    },
+    {
+      "angle_x": 16,
+      "gesture": "shift",
+      "control": "combined",
+      "changed_pixels": 415,
+      "box": [
+        305,
+        123,
+        365,
+        166
+      ]
+    }
+  ],
+  "distinct_cases": 165,
+  "motion_cels": 256,
+  "clips": {
+    "wave": 82,
+    "explain": 85,
+    "bow": 81,
+    "shift": 103
+  }
+}
