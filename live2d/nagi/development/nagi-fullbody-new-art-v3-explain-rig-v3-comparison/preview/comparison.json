@@ -1,0 +1,51 @@
+{
+  "core_render_samples": 85,
+  "render_fps": 30,
+  "start_and_end_equal": true,
+  "hold_matches_start_of_hold": true,
+  "art_is_fixed_reference_per_interval": true,
+  "pose_arm_raster_comparison": [
+    {
+      "frame": 0,
+      "time_s": 0.0,
+      "art": "idle",
+      "arm_average_absolute_rgb_difference": 3.11,
+      "arm_pixels_with_rgb_max_diff_at_most_12_percent": 94.5
+    },
+    {
+      "frame": 14,
+      "time_s": 0.467,
+      "art": "explain-01",
+      "arm_average_absolute_rgb_difference": 3.13,
+      "arm_pixels_with_rgb_max_diff_at_most_12_percent": 93.8
+    },
+    {
+      "frame": 25,
+      "time_s": 0.833,
+      "art": "explain-02",
+      "arm_average_absolute_rgb_difference": 4.0,
+      "arm_pixels_with_rgb_max_diff_at_most_12_percent": 91.2
+    },
+    {
+      "frame": 36,
+      "time_s": 1.2,
+      "art": "explain-03",
+      "arm_average_absolute_rgb_difference": 3.98,
+      "arm_pixels_with_rgb_max_diff_at_most_12_percent": 91.0
+    },
+    {
+      "frame": 63,
+      "time_s": 2.1,
+      "art": "explain-04",
+      "arm_average_absolute_rgb_difference": 3.77,
+      "arm_pixels_with_rgb_max_diff_at_most_12_percent": 92.2
+    },
+    {
+      "frame": 84,
+      "time_s": 2.8,
+      "art": "idle",
+      "arm_average_absolute_rgb_difference": 3.11,
+      "arm_pixels_with_rgb_max_diff_at_most_12_percent": 94.5
+    }
+  ]
+}
