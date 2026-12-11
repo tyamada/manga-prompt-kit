@@ -1,0 +1,53 @@
+{
+  "playback_samples_at_60_fps": 161,
+  "authored_frames_at_30_fps": 81,
+  "core_samples_including_keys": 166,
+  "single_opaque_drawing_per_sample": true,
+  "terminal_matches_idle": true,
+  "sole_y_range": [
+    920,
+    920
+  ],
+  "key_poses": [
+    {
+      "pose": "idle",
+      "old_time_s": 0,
+      "new_time_s": 0.0,
+      "old_hem_y": 636,
+      "v3_art_hem_y": 542,
+      "new_hem_y": 542
+    },
+    {
+      "pose": "bow-01",
+      "old_time_s": 0.43,
+      "new_time_s": 0.43333333333333335,
+      "old_hem_y": 619,
+      "v3_art_hem_y": 542,
+      "new_hem_y": 542
+    },
+    {
+      "pose": "bow-02",
+      "old_time_s": 0.8,
+      "new_time_s": 0.8,
+      "old_hem_y": 622,
+      "v3_art_hem_y": 542,
+      "new_hem_y": 542
+    },
+    {
+      "pose": "bow-03",
+      "old_time_s": 1.24,
+      "new_time_s": 1.2333333333333334,
+      "old_hem_y": 623,
+      "v3_art_hem_y": 546,
+      "new_hem_y": 546
+    },
+    {
+      "pose": "bow-04",
+      "old_time_s": 1.93,
+      "new_time_s": 1.9333333333333333,
+      "old_hem_y": 621,
+      "v3_art_hem_y": 544,
+      "new_hem_y": 544
+    }
+  ]
+}
