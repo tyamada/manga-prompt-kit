@@ -1,0 +1,69 @@
+{
+  "core_samples_at_60_fps": 161,
+  "motion_matches_v5": true,
+  "below_local_edits_matches_v5": true,
+  "hem_matches_v5_all_frames": true,
+  "hem_y_range": [
+    542,
+    546
+  ],
+  "terminal_matches_idle": true,
+  "changed_samples": [
+    {
+      "time": 1.633,
+      "pixel_count": 2959
+    },
+    {
+      "time": 1.65,
+      "pixel_count": 2959
+    },
+    {
+      "time": 1.667,
+      "pixel_count": 4879
+    },
+    {
+      "time": 1.683,
+      "pixel_count": 4879
+    },
+    {
+      "time": 1.7,
+      "pixel_count": 5570
+    },
+    {
+      "time": 1.717,
+      "pixel_count": 5570
+    },
+    {
+      "time": 1.733,
+      "pixel_count": 6068
+    },
+    {
+      "time": 1.75,
+      "pixel_count": 6068
+    },
+    {
+      "time": 1.767,
+      "pixel_count": 6143
+    },
+    {
+      "time": 1.783,
+      "pixel_count": 6143
+    },
+    {
+      "time": 1.8,
+      "pixel_count": 6204
+    },
+    {
+      "time": 1.817,
+      "pixel_count": 6204
+    },
+    {
+      "time": 1.833,
+      "pixel_count": 5682
+    },
+    {
+      "time": 1.85,
+      "pixel_count": 5682
+    }
+  ]
+}
