@@ -14,6 +14,8 @@
 - [指差しの実機比較](preview/point-before-after.png)。腕を下ろす途中で、袖口付近に細い輪郭の乱れが一瞬残ります。
 - [おじぎの実機比較](preview/bow-before-after.png)。立ち上がる途中で、スカートに薄い横の継ぎ目が見えます。
 
+[6表情版の実機確認と後日の追従確認項目](../illustration-fullbody-history.md#art-revision-six-expressions-vts-check)
+
 ## 制作素材と再生成
 
 `input/` に、輪郭を調整した原画、全身原画版v1の関節座標と指差し補間に使用した腕素材、モーションと入力設定の基になったファイルを収録しています。macOS、Cubism Editor 5.3、Java 21、Python 3とPillow・OpenCV・NumPyを用意し、`./build.sh` を実行すると `build/model/` にCMO3、`build/runtime/` に実行用モデルが出力されます。
