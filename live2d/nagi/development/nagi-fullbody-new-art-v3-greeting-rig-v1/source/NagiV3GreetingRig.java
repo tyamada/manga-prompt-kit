@@ -1,0 +1,348 @@
+package nagi;
+
+import com.live2d.cubism.CETargetVersion;
+import com.live2d.cubism.doc.animation.CAnimation;
+import com.live2d.cubism.doc.animation.io.s;
+import com.live2d.cubism.doc.animation.movie.track.ICMvTrack_Source;
+import com.live2d.cubism.doc.model.CModelSource;
+import com.live2d.cubism.doc.model.deformer.rotation.*;
+import com.live2d.cubism.doc.model.drawable.artMesh.CArtMeshSource;
+import com.live2d.cubism.doc.model.exporter.*;
+import com.live2d.cubism.doc.model.id.*;
+import com.live2d.cubism.doc.model.extension.textureInput.CTextureInput_TextureAtlasRegion;
+import com.live2d.cubism.doc.model.param.CParameterSource;
+import com.live2d.cubism.doc.model.texture.textureAtlas.CTextureAtlas;
+import com.live2d.cubism.doc.resources.CLayeredImage;
+import com.live2d.cubism.process.psd.CEPsdImport_Import;
+import com.live2d.cubism.process.psd.CEPsdImport_Import.a;
+import com.live2d.graphics.psd.CPsdDocument;
+import com.live2d.graphics3d.editableMesh.*;
+import com.live2d.type.*;
+import com.live2d.undo.GroupUndo;
+
+import java.awt.geom.AffineTransform;
+import java.io.File;
+import java.lang.reflect.Proxy;
+import java.nio.file.*;
+import java.util.*;
+
+public final class NagiV3GreetingRig {
+    static final String NAME = "nagi-fullbody-new-art-v3-greeting-rig-v1";
+    static final float[] ELBOW_KEYS={0,20,40,60,80,100,115,130,145};
+    record Pt(double x,double y) {
+        Pt plus(Pt p){return new Pt(x+p.x,y+p.y);}
+        Pt minus(Pt p){return new Pt(x-p.x,y-p.y);}
+        Pt times(double n){return new Pt(x*n,y*n);}
+        double dot(Pt p){return x*p.x+y*p.y;}
+        double length(){return Math.hypot(x,y);}
+        Pt unit(){return times(1/length());}
+        Pt rotate(double degrees){
+            double a=Math.toRadians(degrees), c=Math.cos(a),s=Math.sin(a);
+            return new Pt(x*c-y*s,x*s+y*c);
+        }
+    }
+    record Joint(CRotationDeformerSource d,Pt canvas,CParameterSource parameter) {}
+    static CParameterSource parameter(CModelSource m,String id,String label,float min,float max) {
+        var p=new CParameterSource(new CParameterId(id),label,min,max,0,"",null,CParameterSource.Type.NORMAL);
+        m.getParameterSourceSet().add(p,m.getAllParameters().size());
+        m.getRootParameterGroup().add(p,m.getRootParameterGroup().getChildGuids().size());
+        m.getParameterSourceSet().updateMap();
+        return p;
+    }
+    static float key(List<com.live2d.cubism.doc.model.interpolator.KeyOnParameter> keys,CParameterSource p){
+        return keys.stream().filter(x->x.getParameterGuid().equals(p.getGuid()))
+            .findFirst().orElseThrow().getValue();
+    }
+    static Joint joint(CModelSource model,Joint parent,Pt canvas,String id,String label,
+                       float[] keys,float sign) {
+        var rotation=new CRotationDeformerSource(model);
+        rotation.setId(new CDeformerId("NagiV3"+id));
+        rotation.setLocalName(label);
+        rotation.setVisible(true);
+        rotation.setHandleLengthOnCanvas(34);
+        rotation.setCircleRadiusOnCanvas(10);
+        var xy=parent==null?canvas:canvas.minus(parent.canvas);
+        if(parent!=null)rotation.setTargetDeformerGuid(parent.d.getGuid());
+        var shape=new CRotationDeformerForm(rotation,null,rotation.getCoordType());
+        shape.setOriginX((float)xy.x);
+        shape.setOriginY((float)xy.y);
+        shape.setScale(1);
+        shape.setAngle(0);
+        rotation.getKeyforms().add(shape);
+        var grid=rotation.getKeyformGridSource();
+        grid.setInitialKeyform(shape.getGuid());
+        model.getRootPart().addChild(rotation,model.getRootPart().getChildren().size());
+        var p=parameter(model,"ParamNagiV3"+id,label,keys[0],keys[keys.length-1]);
+        for(float k:keys) grid.addKey(k,p.getGuid());
+        for(var cell:grid.getKeyformsOnGrid()){
+            var form=rotation.getKeyForm(cell.b());
+            form.setOriginX((float)xy.x);
+            form.setOriginY((float)xy.y);
+            form.setScale(1);
+            form.setAngle(sign*key(cell.a().a(),p));
+            form.setUpdated();
+        }
+        rotation.setUpdatedFlag();
+        return new Joint(rotation,canvas,p);
+    }
+
+    static void attach(CArtMeshSource mesh,Joint joint) {
+        for(var form:mesh.getKeyforms()){
+            var xy=form.getPositions().clone();
+            for(int i=0;i<xy.length;i+=2){
+                xy[i]-=(float)joint.canvas.x; xy[i+1]-=(float)joint.canvas.y;
+            }
+            form.setPositions(xy);
+            form.setUpdated();
+        }
+        mesh.setTargetDeformerGuid(joint.d.getGuid());
+        mesh.setMeshUpdatedFlag__testImpl();
+    }
+
+    static float[] rectangle(float[] quad,int cols,int rows) {
+        if(quad.length!=8)throw new IllegalArgumentException("Imported ArtMesh must be a quad");
+        float[] out=new float[(cols+1)*(rows+1)*2];
+        int i=0;
+        for(int row=0;row<=rows;row++) for(int col=0;col<=cols;col++){
+            float u=(float)col/cols,v=(float)row/rows;
+            for(int j=0;j<2;j++)out[i++]=(1-v)*(quad[2+j]*(1-u)+quad[j]*u)
+                    +v*(quad[6+j]*(1-u)+quad[4+j]*u);
+        }
+        return out;
+    }
+
+    static void subdivide(CArtMeshSource mesh) {
+        int cols=12, rows=26;
+        var editable=new GEditableMesh2(new GEditableMeshGuid(UUID.randomUUID()));
+        editable.setCoordType(mesh.getCoordType());
+        editable.setUseDelaunayTriangulation(false);
+        var xy=rectangle(mesh.getPositions(),cols,rows);
+        var uv=rectangle(mesh.getUvs(),cols,rows);
+        for(int i=0;i<xy.length;i+=2)
+            editable.addPoint(xy[i],xy[i+1],MPoint2.PointType.NORMAL,i/2L+1);
+        int[] ix=new int[cols*rows*6];
+        int i=0;
+        for(int row=0;row<rows;row++) for(int col=0;col<cols;col++){
+            int a=row*(cols+1)+col,b=a+1,c=a+cols+1,d=c+1;
+            for(int index:new int[]{a,b,d,d,c,a})ix[i++]=index;
+            for(int[] pair:new int[][]{{a,b},{a,c},{a,d},{b,d},{c,d}})
+                editable.addEdgeIfNotExists(pair[0],pair[1],MEdge.EdgeType.NORMAL,false);
+        }
+        editable.setNextPointUid(xy.length/2L+1);
+        editable.setUpdated();
+        for(var form:mesh.getKeyforms()){
+            form.setPositions(rectangle(form.getPositions(),cols,rows));
+            form.setUpdated();
+        }
+        mesh.setEditableMesh(editable);
+        if(mesh.getEditableMeshExtension()!=null)mesh.getEditableMeshExtension().setEditableMesh(editable);
+        mesh.setPositions(xy);
+        mesh.setUvs(uv);
+        mesh.setIndices(ix);
+        mesh.setMeshUpdatedFlag__testImpl();
+    }
+
+    static double smooth(double t){
+        t=Math.max(0,Math.min(1,t));
+        return t*t*(3-2*t);
+    }
+
+    static void sleeve(CArtMeshSource mesh,Joint parent,Joint elbow,Joint wrist,boolean fore,float sign){
+        subdivide(mesh);
+        attach(mesh,parent);
+        var base=mesh.getDefaultKeyForm().getPositions().clone();
+        var grid=mesh.getKeyformGridSource();
+        for(float k:ELBOW_KEYS)grid.addKey(k,elbow.parameter.getGuid());
+        Pt center=elbow.canvas.minus(parent.canvas);
+        Pt axis=wrist.canvas.minus(elbow.canvas).unit();
+        for(var cell:grid.getKeyformsOnGrid()){
+            double value=key(cell.a().a(),elbow.parameter);
+            double angle=value*sign;
+            var form=mesh.getKeyForm(cell.b());
+            var xy=base.clone();
+            for(int i=0;i<xy.length;i+=2){
+                var point=new Pt(xy[i],xy[i+1]).minus(center);
+                double axial=point.dot(axis);
+                double weight=smooth((axial+20)/42);
+                // Both meshes share the same bend at the split. The upper
+                // and forearm regions return to their respective rigid bone.
+                var adjusted=point.rotate(angle*(weight-(fore?1:0)));
+                double strength=smooth((value-15)/115)*(1-smooth((point.length()-15)/34));
+                var intoFold=axis.rotate(angle*.5).times(-2.3*strength);
+                if(fore)intoFold=intoFold.rotate(-angle);
+                adjusted=adjusted.plus(intoFold).plus(center);
+                xy[i]=(float)adjusted.x;
+                xy[i+1]=(float)adjusted.y;
+            }
+            form.setPositions(xy);
+            form.setUpdated();
+        }
+        mesh.setMeshUpdatedFlag__testImpl();
+    }
+
+    static CModelSource readPsd(File file) throws Exception {
+        var document=CPsdDocument.a.a(file,false,false);
+        var image=new CLayeredImage(document,file,"瀬尾凪 原画v3 パーツ分け");
+        return CEPsdImport_Import.a.a(image,file,a.values()[0],new GroupUndo("Import v3 PSD"));
+    }
+
+    static void atlas(CModelSource model,Collection<CArtMeshSource> list) {
+        var sorted=list.stream().sorted(Comparator.comparingInt((CArtMeshSource m)->
+            m.getTextureInputExtension().getModelImageInput().getModelImage().getHeight()).reversed()).toList();
+        var manager=model.getTextureManager();
+        var atlas=new CTextureAtlas(model,"瀬尾凪 2048",2048,2048);
+        manager.addTextureAtlas(atlas,0);
+        int x=5,y=5,row=0;
+        for(var mesh:sorted){
+            var extension=mesh.getTextureInputExtension();
+            var image=extension.getModelImageInput().getModelImage();
+            int w=image.getWidth()+10,h=image.getHeight()+10;
+            if(x+w>2048){x=5;y+=row;row=0;}
+            if(y+h>2048)throw new IllegalStateException("Atlas capacity at "+image.getName());
+            var move=new CAffine(AffineTransform.getTranslateInstance(x,y));
+            var entry=new CTextureAtlas.ModelImageEntry(atlas,image.getGuid(),move);
+            atlas.getModelImages().add(entry);
+            entry.setupWithModelImageLocalToAtlasTransform(move);
+            var region=new CTextureInput_TextureAtlasRegion(extension,atlas);
+            region.setAtlasLocalToCanvasTransform(entry.getAtlasLocalToCanvasTransform());
+            extension.addTextureInput(region);
+            extension.setCurrentTextureInputData(region);
+            extension.updateArtMeshSourceUvs();
+            x+=w;row=Math.max(row,h);
+        }
+        atlas.setDirty_cachedAtlasImage(true);
+        atlas.updateTexture(true,false,null);
+        manager.changeModelTextureInput_toAtlas();
+    }
+
+    static CArtMeshSource take(Map<String,CArtMeshSource> layers,String label){
+        return Objects.requireNonNull(layers.remove(label),label);
+    }
+
+    static void setPalm(CArtMeshSource mesh,CParameterSource p,boolean open){
+        var grid=mesh.getKeyformGridSource();
+        for(float k:new float[]{0,.35f,.65f,1})grid.addKey(k,p.getGuid());
+        for(var cell:grid.getKeyformsOnGrid()){
+            boolean show=key(cell.a().a(),p)>=.5;
+            var form=mesh.getKeyForm(cell.b());
+            form.setOpacity(show==open?1:0);
+            form.setUpdated();
+        }
+    }
+
+    static CModelSource rig(File file) throws Exception {
+        var model=readPsd(file);
+        Map<String,CArtMeshSource> layers=new LinkedHashMap<>();
+        for(var d:model.getAllDrawables())if(d instanceof CArtMeshSource m)layers.put(m.getLocalName(),m);
+        if(layers.size()<40)throw new IllegalStateException("Layered PSD import was incomplete");
+        atlas(model,layers.values());
+        model.getRootParameterGroup().clear();
+        model.getParameterSourceSet().clear();
+        model.getParameterSourceSet().updateMap();
+        var body=joint(model,null,new Pt(320,389),"Body","胴体の傾き",new float[]{-8,0,8},1);
+        for(String side:List.of("R","L")){
+            boolean right=side.equals("R");
+            float sign=right?1:-1;
+            String label=right?"右":"左";
+            var shoulder=joint(model,body,right?new Pt(253,265):new Pt(386,264),
+                               "Shoulder"+side,label+"肩",new float[]{-12,0,24,42},sign);
+            var elbow=joint(model,shoulder,right?new Pt(229.91,387.32):new Pt(411,387),
+                            "Elbow"+side,label+"ひじ",ELBOW_KEYS,sign);
+            var wrist=joint(model,elbow,right?new Pt(202.44,523.64):new Pt(435,524),
+                            "Wrist"+side,label+"手首",new float[]{-24,0,24},sign);
+            sleeve(take(layers,"UpperSleeve_"+side),shoulder,elbow,wrist,false,sign);
+            sleeve(take(layers,"ForeSleeve_"+side),elbow,elbow,wrist,true,sign);
+            sleeve(take(layers,"ForeSleeve_ElbowOverlap_"+side),elbow,elbow,wrist,true,sign);
+            attach(take(layers,"Cuff_"+side),elbow);
+            attach(take(layers,"ForeSleeve_CuffOverlap_"+side),elbow);
+            attach(take(layers,"WristSkin_UnderCuff_"+side),wrist);
+            for(var name:List.of("UpperArmSkin_UnderSleeve_","ForearmSkin_UnderSleeve_")){
+                var mesh=take(layers,name+side);
+                attach(mesh,name.startsWith("Upper")?shoulder:elbow);
+                // Keep the editable skin ArtMesh available underneath the
+                // cloth without drawing it through the inside elbow fold.
+                for(var form:mesh.getKeyforms()){ form.setOpacity(0);form.setUpdated(); }
+            }
+            var hand=take(layers,"Hand_"+side);
+            attach(hand,wrist);
+            if(right && layers.containsKey("Wave_Hand_R")){
+                var open=take(layers,"Wave_Hand_R");
+                attach(open,wrist);
+                var palm=parameter(model,"ParamNagiV3PalmR","右手のひら",0,1);
+                setPalm(hand,palm,false);
+                setPalm(open,palm,true);
+            }
+        }
+        for(var e:layers.entrySet())if(!e.getKey().equals("LegsAndShoes"))attach(e.getValue(),body);
+        model.setName(NAME);
+        model.updateVisibleAndLockHierarchy();
+        model.updateModelInstances();
+        model.updateParamInstance(false);
+        return model;
+    }
+
+    static void previewExport(CModelSource model,Path out) throws Exception {
+        var options=new CModelExportSettingDialogData();
+        options.setup(model);
+        var settings=options.toMocSetting();
+        settings.setExportFormat(CMocExportFormat.V5_00_00);
+        settings.setOriginX(320);settings.setOriginY(512);settings.setPixelsPerUnit(640);
+        settings.setExportInvisibleArtMesh(true);
+        var exporter=new x();
+        exporter.a(settings);
+        var data=exporter.a(model,null);
+        byte[] raw=new byte[data.a().size()];
+        for(int i=0;i<raw.length;i++)raw[i]=data.a().get(i);
+        Files.write(out.resolve("greeting.moc3"),raw);
+        for(int i=0;i<data.b().size();i++){
+            try(var stream=Files.newOutputStream(out.resolve("texture_"+i+".png"))){
+                data.b().get(i).getImage().writeImageAsPng(stream);
+            }
+        }
+    }
+
+    static void project(CModelSource model,File modelFile,File output,File motion,int end) throws Exception {
+        var animation=new CAnimation("瀬尾凪 あいさつ");
+        animation.setFile(output);
+        animation.setHideAbsolutePathIfLinkError(true);
+        animation.setTargetVersion(CETargetVersion.Animation.FOR_MOVIE);
+        var track=animation.createNewSceneWithModel(model,modelFile,end+1,60,"あいさつ").getSecond();
+        var scene=animation.getCurrentScene();
+        if(!animation.getScenes().contains(scene))animation.addScene(scene);
+        scene.setTargetVersion(CETargetVersion.Animation.FOR_MOVIE);
+        var callbackClass=Class.forName("com.live2d.cubism.doc.modeling.ui.viewerForOriginalWorkflow.b.a");
+        var callback=Proxy.newProxyInstance(callbackClass.getClassLoader(),new Class<?>[]{callbackClass},(obj,m,arg)->{
+            if(m.getReturnType()==boolean.class)return true;
+            throw new IllegalArgumentException("Motion message: "+arg[0]);
+        });
+        if(s.class.getMethod("a",ICMvTrack_Source.class,File.class,boolean.class,callbackClass)
+                .invoke(s.a,track,motion,false,callback)==null) throw new IllegalStateException("Motion import failed");
+        var info=scene.getMovieInfo();
+        info.setWidth(640);info.setHeight(1024);
+        scene.getCanvas().setPixelSize(640,1024);
+        info.setDuration(end);info.setWorkspaceStart(0);info.setWorkspaceEnd(end);info.setLoopMotion(false);
+        track.setDuration(end+1);
+        scene.setExportMotionFile(true);
+        if(!animation.saveAnimation(output,false)) throw new IllegalStateException("CAN3 save failed");
+    }
+
+    public static void main(String[] args){
+        try{
+            com.live2d.graphics.filter.CubismStaticFilterLibrary.INSTANCE.initFilter();
+            var model=rig(new File(args[0]));
+            var modelFile=new File(args[1]).getCanonicalFile();
+            if(!model.saveModel(modelFile,false))throw new IllegalStateException("CMO3 save failed");
+            var reloaded=CModelSource.Companion.a(modelFile,false);
+            for(var d:reloaded.getAllDeformers()){
+                var parent=d.getTargetDeformerSource();
+                System.out.println(d.getId()+" <- "+(parent==null?"root":parent.getId()));
+            }
+            previewExport(reloaded,Path.of(args[4]));
+            project(reloaded,modelFile,new File(args[2]).getCanonicalFile(),new File(args[3]),162);
+            System.exit(0);
+        }catch(Throwable error){
+            error.printStackTrace();
+            System.exit(1);
+        }
+    }
+}
