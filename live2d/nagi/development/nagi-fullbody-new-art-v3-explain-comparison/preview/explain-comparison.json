@@ -1,0 +1,153 @@
+{
+  "reference": "nagi-fullbody-new-art-v3",
+  "model": "nagi-fullbody-new-art-v1",
+  "motion_duration_seconds": 2.8,
+  "render_samples_including_off_grid_key_times": 180,
+  "same_start_end_image": true,
+  "keyframes": [
+    {
+      "pose": "explain-01",
+      "time": 0.48,
+      "right_arm_iou_percent": 75.3,
+      "hand_centroid_model_minus_art_px": [
+        1.5,
+        -24.0
+      ],
+      "guide_model_v1_minus_art_v3_px": {
+        "shoulder": [
+          -7.0,
+          -12.0
+        ],
+        "elbow": [
+          0.0,
+          -9.0
+        ],
+        "wrist": [
+          -6.2,
+          -4.5
+        ]
+      }
+    },
+    {
+      "pose": "explain-02",
+      "time": 0.83,
+      "right_arm_iou_percent": 84.4,
+      "hand_centroid_model_minus_art_px": [
+        3.7,
+        -0.7
+      ],
+      "guide_model_v1_minus_art_v3_px": {
+        "shoulder": [
+          -7.0,
+          -12.0
+        ],
+        "elbow": [
+          -6.7,
+          -32.9
+        ],
+        "wrist": [
+          -3.2,
+          -4.2
+        ]
+      }
+    },
+    {
+      "pose": "explain-03",
+      "time": 1.2,
+      "right_arm_iou_percent": 76.9,
+      "hand_centroid_model_minus_art_px": [
+        6.3,
+        -1.8
+      ],
+      "guide_model_v1_minus_art_v3_px": {
+        "shoulder": [
+          -7.0,
+          -12.0
+        ],
+        "elbow": [
+          -2.8,
+          -46.0
+        ],
+        "wrist": [
+          3.2,
+          -4.1
+        ]
+      }
+    },
+    {
+      "pose": "explain-04",
+      "time": 2.1,
+      "right_arm_iou_percent": 78.8,
+      "hand_centroid_model_minus_art_px": [
+        -0.3,
+        -15.3
+      ],
+      "guide_model_v1_minus_art_v3_px": {
+        "shoulder": [
+          -7.0,
+          -12.0
+        ],
+        "elbow": [
+          -1.6,
+          -25.4
+        ],
+        "wrist": [
+          -9.2,
+          3.6
+        ]
+      }
+    }
+  ],
+  "interpolation": [
+    {
+      "time": 0.3,
+      "pose_value": 5.5,
+      "visible_hand_and_cuff_opacities": {
+        "Art05CuffR": 1.0,
+        "Art05HandR": 1.0,
+        "Art06CuffR": 0.78,
+        "Art06HandR": 0.78
+      }
+    },
+    {
+      "time": 0.655,
+      "pose_value": 6.499999999999999,
+      "visible_hand_and_cuff_opacities": {
+        "Art06CuffR": 1.0,
+        "Art06HandR": 1.0,
+        "Art07CuffR": 0.78,
+        "Art07HandR": 0.78
+      }
+    },
+    {
+      "time": 1.015,
+      "pose_value": 7.500000000000001,
+      "visible_hand_and_cuff_opacities": {
+        "Art07CuffR": 1.0,
+        "Art07HandR": 1.0,
+        "Art08CuffR": 0.78,
+        "Art08HandR": 0.78
+      }
+    },
+    {
+      "time": 1.88,
+      "pose_value": 8.499999999999996,
+      "visible_hand_and_cuff_opacities": {
+        "Art08CuffR": 1.0,
+        "Art08HandR": 1.0,
+        "Art09CuffR": 0.78,
+        "Art09HandR": 0.78
+      }
+    },
+    {
+      "time": 2.315,
+      "pose_value": 9.5,
+      "visible_hand_and_cuff_opacities": {
+        "Art09CuffR": 1.0,
+        "Art09HandR": 1.0,
+        "Art10CuffR": 0.78,
+        "Art10HandR": 0.78
+      }
+    }
+  ]
+}
