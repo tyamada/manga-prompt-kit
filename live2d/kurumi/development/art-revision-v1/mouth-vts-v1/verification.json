@@ -1,0 +1,115 @@
+{
+  "runtime": "kurumi-art-mouth-vts-v1",
+  "input": "VoiceVolumePlusMouthOpen",
+  "output": "ParamMouthOpenY",
+  "mouth_levels": [
+    0,
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "cases": [
+    {
+      "case": "通常",
+      "pixels_changed_at_each_input": [
+        0,
+        515,
+        690,
+        996,
+        1270
+      ]
+    },
+    {
+      "case": "左右向き +8",
+      "pixels_changed_at_each_input": [
+        0,
+        207,
+        296,
+        439,
+        579
+      ]
+    },
+    {
+      "case": "おじぎ・浅い姿勢",
+      "pixels_changed_at_each_input": [
+        0,
+        295,
+        396,
+        569,
+        751
+      ]
+    },
+    {
+      "case": "おじぎ・戻り",
+      "pixels_changed_at_each_input": [
+        0,
+        204,
+        282,
+        426,
+        548
+      ]
+    },
+    {
+      "case": "重心移動・画面左",
+      "pixels_changed_at_each_input": [
+        0,
+        586,
+        753,
+        1070,
+        1346
+      ]
+    },
+    {
+      "case": "重心移動・画面右",
+      "pixels_changed_at_each_input": [
+        0,
+        581,
+        756,
+        1073,
+        1338
+      ]
+    }
+  ],
+  "motion_terminal_values": {
+    "bow": {
+      "seconds": 3.78,
+      "end": {
+        "ParamKurumiNewPose": 0.0
+      }
+    },
+    "weight-shift": {
+      "seconds": 4.8,
+      "end": {
+        "ParamKurumiWeightPose": 42.0,
+        "ParamKurumiWeightGate": 0.0
+      }
+    }
+  },
+  "deepest_bow_mouth_occluded": true,
+  "motion_sample_seconds": {
+    "bow": [
+      0.3,
+      0.67875,
+      1.0574999999999999,
+      1.43625,
+      1.815,
+      2.1937499999999996,
+      2.5725,
+      2.9512499999999995,
+      3.3299999999999996
+    ],
+    "weight-shift": [
+      0.3,
+      0.8062499999999999,
+      1.3125,
+      1.8187499999999999,
+      2.3249999999999997,
+      2.83125,
+      3.3374999999999995,
+      3.8437499999999996,
+      4.35
+    ]
+  },
+  "live_microphone_checked": false
+}

@@ -2,6 +2,7 @@
 
 『ためし部』三輪くるみのLive2Dモデルを制作中です。
 
+- [原画修正版・口元修正版 v1（VTube Studio用開発版）](development/art-revision-v1/mouth-vts-v1/README.md) · [音声付き紹介動画（YouTube）](https://youtu.be/B9i5WSX_iX0)
 - [全身原画版の制作履歴と比較動画](development/illustration-fullbody-history.md)
 - [v38の再生成手順](development/illustration-fullbody-v38/source/README.md)
 - [全身原画版 v38（あいさつ・紹介・おじぎの調整、全身比較、SDK 5.0 モデル）](development/illustration-fullbody-v38/README.md)

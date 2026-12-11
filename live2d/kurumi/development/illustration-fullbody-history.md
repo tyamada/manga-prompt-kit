@@ -250,3 +250,15 @@ v10・v11の配布ZIPに含まれる `.vtube.json` の `ParameterSettings` を�
 [口元修正版の紹介動画（29.5秒）](art-revision-v1/introduction/kurumi-live2d-motion-introduction-mouth-position.mp4) · [口の位置の修正前後を並べた比較動画（15.93秒）](art-revision-v1/introduction/kurumi-live2d-motion-introduction-mouth-position-comparison.mp4) · [日本語字幕](art-revision-v1/introduction/kurumi-live2d-motion-introduction.vtt) · [台本](art-revision-v1/introduction/kurumi-live2d-motion-introduction-scenario.md)
 
 キャラクター・採用原画は、こまいろ日和 / Komairo Hiyori。音声は **VOICEVOX:四国めたん（ノーマル）** です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [四国めたんの利用ガイドライン](https://zunko.jp/guideline.html)
+
+<a id="art-revision-mouth-vts-v1"></a>
+
+### 口元修正版 v1のVTube Studio用データ
+
+[音声付き紹介動画はYouTubeで一般公開](https://youtu.be/B9i5WSX_iX0)しました。日本語字幕付きです。
+
+紹介動画の口形・描線・位置補正をモデル向けに移植しました。通常の待機と顔の左右向き、おじぎ、左右の重心移動に、口開閉入力に応じた5段階の口形を設定しました。VTube Studio設定では `VoiceVolumePlusMouthOpen` を `ParamMouthOpenY` に割り当てています。おじぎと重心移動のモーションはこの値を上書きしません。最も深いおじぎでは口は髪に隠れます。
+
+Cubism Coreで5段階の入力に対する姿勢別の口元を描画し、動作終了時の姿勢パラメーターも照合しました。VTube Studioでの実マイク・カメラ追従は未確認です。
+
+[モデル詳細と検証](art-revision-v1/mouth-vts-v1/README.md) · [VTube Studio用ZIP](art-revision-v1/mouth-vts-v1/kurumi-art-mouth-vts-v1-sdk50.zip) · [再生成用ソース](art-revision-v1/mouth-vts-v1/kurumi-art-mouth-vts-v1-source.zip)
