@@ -1,0 +1,206 @@
+{
+  "model": "koyomi-art-revision-v20",
+  "version": "1.35.10",
+  "windowSize": [
+    640,
+    536
+  ],
+  "durationSec": 50.326667,
+  "audioAndVideoCapturedTogether": true,
+  "recordingTracksShifted": false,
+  "authoredMotionFilesChangedForCapture": false,
+  "visualMetric": "Correlation of dark mouth-pixel area with approved audio envelope, using captured frame PTS",
+  "videoSha256": "b3d1f7a6994a4ec47f02182c42393010ae45bc4733b8836c05f17cc8d3fe0309",
+  "runs": [
+    {
+      "motion": "wave",
+      "triggerSecApprox": 1.055,
+      "durationSec": 2.46,
+      "apiSamples": 191,
+      "motionParam": "ParamRigWaveOpen",
+      "motionParamPeak": 1.0,
+      "restMaxParameterDifference": 0.0,
+      "leftEyeMinimum": 1.0
+    },
+    {
+      "motion": "point",
+      "triggerSecApprox": 4.292,
+      "durationSec": 2.46,
+      "apiSamples": 183,
+      "motionParam": "ParamHandShapeR",
+      "motionParamPeak": 2.0,
+      "restMaxParameterDifference": 0.0,
+      "leftEyeMinimum": 1.0
+    },
+    {
+      "motion": "fist",
+      "triggerSecApprox": 7.52,
+      "durationSec": 2.46,
+      "apiSamples": 183,
+      "motionParam": "ParamHandShapeR",
+      "motionParamPeak": 1.0,
+      "restMaxParameterDifference": 0.0,
+      "leftEyeMinimum": 1.0
+    },
+    {
+      "motion": "gesture-present",
+      "triggerSecApprox": 10.756,
+      "durationSec": 2.7,
+      "apiSamples": 200,
+      "motionParam": "ParamRigPalmTurnR",
+      "motionParamPeak": 1.0,
+      "restMaxParameterDifference": 0.0,
+      "leftEyeMinimum": 1.0
+    },
+    {
+      "motion": "gesture-thanks",
+      "triggerSecApprox": 14.241,
+      "durationSec": 2.1,
+      "apiSamples": 163,
+      "motionParam": "ParamRigBowTorso",
+      "motionParamPeak": 1.0,
+      "restMaxParameterDifference": 0.0,
+      "leftEyeMinimum": 0.45
+    },
+    {
+      "motion": "introduction",
+      "triggerSecApprox": 17.126,
+      "durationSec": 9.55,
+      "apiSamples": 600,
+      "motionParam": "ParamRigWaveOpen",
+      "motionParamPeak": 1.0,
+      "restMaxParameterDifference": 0.0,
+      "leftEyeMinimum": 0.0,
+      "audioOriginSec": 17.21675,
+      "capturedWaveformMatches": [
+        {
+          "windowSec": [
+            0.25,
+            1.85
+          ],
+          "audioOriginSec": 17.21675,
+          "waveformCorrelation": 0.93892
+        },
+        {
+          "windowSec": [
+            3.4,
+            4.85
+          ],
+          "audioOriginSec": 17.21675,
+          "waveformCorrelation": 0.98367
+        },
+        {
+          "windowSec": [
+            6.0,
+            7.65
+          ],
+          "audioOriginSec": 17.21675,
+          "waveformCorrelation": 0.99673
+        }
+      ],
+      "pixelMouthChecks": [
+        {
+          "windowSec": [
+            0.25,
+            1.85
+          ],
+          "visualMouthMinusAudioMs": 2,
+          "correlation": 0.9844
+        },
+        {
+          "windowSec": [
+            3.4,
+            4.85
+          ],
+          "visualMouthMinusAudioMs": 4,
+          "correlation": 0.9812
+        },
+        {
+          "windowSec": [
+            6.0,
+            7.65
+          ],
+          "visualMouthMinusAudioMs": 4,
+          "correlation": 0.9916
+        }
+      ],
+      "apiMouthFit": 0.9965,
+      "apiMouthStartAfterTriggerMs": 56
+    },
+    {
+      "motion": "gestures-showcase",
+      "triggerSecApprox": 27.465,
+      "durationSec": 9.55,
+      "apiSamples": 600,
+      "motionParam": "ParamRigPalmTurnR",
+      "motionParamPeak": 1.0,
+      "restMaxParameterDifference": 0.0,
+      "leftEyeMinimum": 0.0,
+      "audioOriginSec": 27.563417,
+      "capturedWaveformMatches": [
+        {
+          "windowSec": [
+            0.25,
+            1.85
+          ],
+          "audioOriginSec": 27.563417,
+          "waveformCorrelation": 0.99304
+        },
+        {
+          "windowSec": [
+            3.4,
+            4.85
+          ],
+          "audioOriginSec": 27.563417,
+          "waveformCorrelation": 0.97644
+        },
+        {
+          "windowSec": [
+            6.0,
+            7.65
+          ],
+          "audioOriginSec": 27.563334,
+          "waveformCorrelation": 0.92879
+        }
+      ],
+      "pixelMouthChecks": [
+        {
+          "windowSec": [
+            0.25,
+            1.85
+          ],
+          "visualMouthMinusAudioMs": 11,
+          "correlation": 0.9828
+        },
+        {
+          "windowSec": [
+            3.4,
+            4.85
+          ],
+          "visualMouthMinusAudioMs": 6,
+          "correlation": 0.9715
+        },
+        {
+          "windowSec": [
+            6.0,
+            7.65
+          ],
+          "visualMouthMinusAudioMs": 11,
+          "correlation": 0.9827
+        }
+      ],
+      "apiMouthFit": 0.9996,
+      "apiMouthStartAfterTriggerMs": 69
+    },
+    {
+      "motion": "idle-weight",
+      "triggerSecApprox": 37.801,
+      "durationSec": 6.8,
+      "apiSamples": 444,
+      "motionParam": "ParamRigWeightShift",
+      "motionParamPeak": 0.92,
+      "restMaxParameterDifference": 0.0,
+      "leftEyeMinimum": 1.0
+    }
+  ]
+}

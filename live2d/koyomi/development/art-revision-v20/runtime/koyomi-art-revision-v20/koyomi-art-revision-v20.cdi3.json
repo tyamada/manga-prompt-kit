@@ -1,0 +1,720 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の回転 Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "髪揺れ　横"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "髪揺れ　後"
+		},
+		{
+			"Id": "ParamRigArtVisible",
+			"GroupId": "",
+			"Name": "全身原画の表示"
+		},
+		{
+			"Id": "ParamRigArtPose",
+			"GroupId": "",
+			"Name": "全身原画の補間姿勢"
+		},
+		{
+			"Id": "ParamRigArtCel",
+			"GroupId": "",
+			"Name": "表示する原画"
+		},
+		{
+			"Id": "ParamRigWeightShift",
+			"GroupId": "",
+			"Name": "重心移動"
+		},
+		{
+			"Id": "ParamRigBowTorso",
+			"GroupId": "",
+			"Name": "上体のおじぎ"
+		},
+		{
+			"Id": "ParamRigBowHead",
+			"GroupId": "",
+			"Name": "おじぎの頭"
+		},
+		{
+			"Id": "ParamRigWaveDepth",
+			"GroupId": "",
+			"Name": "右前腕の奥行き"
+		},
+		{
+			"Id": "ParamRigPointFoldR",
+			"GroupId": "",
+			"Name": "右ひじの曲げ補助"
+		},
+		{
+			"Id": "ParamRigShoulderR",
+			"GroupId": "",
+			"Name": "Shoulder R"
+		},
+		{
+			"Id": "ParamRigElbowR",
+			"GroupId": "",
+			"Name": "Elbow R"
+		},
+		{
+			"Id": "ParamRigWristR",
+			"GroupId": "",
+			"Name": "Wrist R"
+		},
+		{
+			"Id": "ParamExprEyeNarrowR",
+			"GroupId": "",
+			"Name": "表情で目を細める量 R"
+		},
+		{
+			"Id": "ParamExprBrowR",
+			"GroupId": "",
+			"Name": "表情の眉 R"
+		},
+		{
+			"Id": "ParamRigShoulderL",
+			"GroupId": "",
+			"Name": "Shoulder L"
+		},
+		{
+			"Id": "ParamRigElbowL",
+			"GroupId": "",
+			"Name": "Elbow L"
+		},
+		{
+			"Id": "ParamRigWristL",
+			"GroupId": "",
+			"Name": "Wrist L"
+		},
+		{
+			"Id": "ParamExprEyeNarrowL",
+			"GroupId": "",
+			"Name": "表情で目を細める量 L"
+		},
+		{
+			"Id": "ParamExprBrowL",
+			"GroupId": "",
+			"Name": "表情の眉 L"
+		},
+		{
+			"Id": "ParamExprMouthOpen",
+			"GroupId": "",
+			"Name": "表情の開口加算"
+		},
+		{
+			"Id": "ParamHandShapeR",
+			"GroupId": "",
+			"Name": "右手の形"
+		},
+		{
+			"Id": "ParamRigPalmTurnR",
+			"GroupId": "",
+			"Name": "右手のひら返し"
+		},
+		{
+			"Id": "ParamRigWaveOpen",
+			"GroupId": "",
+			"Name": "手振りで指を開く"
+		},
+		{
+			"Id": "ParamRigBowGaze",
+			"GroupId": "",
+			"Name": "おじぎの視線"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "PartRough",
+			"Name": "ラフ"
+		},
+		{
+			"Id": "PartFace",
+			"Name": "顔"
+		},
+		{
+			"Id": "PartEye",
+			"Name": "目"
+		},
+		{
+			"Id": "PartEyeBall",
+			"Name": "目玉"
+		},
+		{
+			"Id": "PartBrow",
+			"Name": "まゆ毛"
+		},
+		{
+			"Id": "PartMouth",
+			"Name": "口"
+		},
+		{
+			"Id": "PartNose",
+			"Name": "鼻"
+		},
+		{
+			"Id": "PartEar",
+			"Name": "耳"
+		},
+		{
+			"Id": "PartHairFront",
+			"Name": "前髪"
+		},
+		{
+			"Id": "PartHairSide",
+			"Name": "横髪"
+		},
+		{
+			"Id": "PartHairBack",
+			"Name": "後ろ髪"
+		},
+		{
+			"Id": "PartNeck",
+			"Name": "首"
+		},
+		{
+			"Id": "PartBody",
+			"Name": "体"
+		},
+		{
+			"Id": "PartBackground",
+			"Name": "背景"
+		},
+		{
+			"Id": "PartSketch",
+			"Name": "[ 下絵 ]"
+		}
+	],
+	"ArtMeshes": [
+		{
+			"Id": "Legs",
+			"Name": "Legs"
+		},
+		{
+			"Id": "Neck",
+			"Name": "Neck"
+		},
+		{
+			"Id": "ShoulderUnderR",
+			"Name": "ShoulderUnderR"
+		},
+		{
+			"Id": "ShoulderUnderL",
+			"Name": "ShoulderUnderL"
+		},
+		{
+			"Id": "HandR",
+			"Name": "HandR"
+		},
+		{
+			"Id": "HandRFist",
+			"Name": "HandRFist"
+		},
+		{
+			"Id": "HandRPoint",
+			"Name": "HandRPoint"
+		},
+		{
+			"Id": "HandRWave",
+			"Name": "HandRWave"
+		},
+		{
+			"Id": "HandRPalmUp",
+			"Name": "HandRPalmUp"
+		},
+		{
+			"Id": "HandL",
+			"Name": "HandL"
+		},
+		{
+			"Id": "ElbowUnderR",
+			"Name": "ElbowUnderR"
+		},
+		{
+			"Id": "ElbowUnderL",
+			"Name": "ElbowUnderL"
+		},
+		{
+			"Id": "UpperSleeveR",
+			"Name": "UpperSleeveR"
+		},
+		{
+			"Id": "UpperSleeveL",
+			"Name": "UpperSleeveL"
+		},
+		{
+			"Id": "ForeSleeveR",
+			"Name": "ForeSleeveR"
+		},
+		{
+			"Id": "ForeSleeveL",
+			"Name": "ForeSleeveL"
+		},
+		{
+			"Id": "CuffR",
+			"Name": "CuffR"
+		},
+		{
+			"Id": "CuffL",
+			"Name": "CuffL"
+		},
+		{
+			"Id": "Torso",
+			"Name": "Torso"
+		},
+		{
+			"Id": "Skirt",
+			"Name": "Skirt"
+		},
+		{
+			"Id": "FaceAndHair",
+			"Name": "FaceAndHair"
+		},
+		{
+			"Id": "CheekOverlay",
+			"Name": "CheekOverlay"
+		},
+		{
+			"Id": "BrowR",
+			"Name": "BrowR"
+		},
+		{
+			"Id": "BrowL",
+			"Name": "BrowL"
+		},
+		{
+			"Id": "EyeR",
+			"Name": "EyeR"
+		},
+		{
+			"Id": "EyeDownR",
+			"Name": "EyeDownR"
+		},
+		{
+			"Id": "EyeL",
+			"Name": "EyeL"
+		},
+		{
+			"Id": "EyeDownL",
+			"Name": "EyeDownL"
+		},
+		{
+			"Id": "BlinkR",
+			"Name": "BlinkR"
+		},
+		{
+			"Id": "BlinkL",
+			"Name": "BlinkL"
+		},
+		{
+			"Id": "MouthClosed",
+			"Name": "MouthClosed"
+		},
+		{
+			"Id": "MouthOpen",
+			"Name": "MouthOpen"
+		},
+		{
+			"Id": "HandRWaveBridge1",
+			"Name": "HandRWaveBridge1"
+		},
+		{
+			"Id": "HandRWaveBridge2",
+			"Name": "HandRWaveBridge2"
+		},
+		{
+			"Id": "HandRWaveBridge3",
+			"Name": "HandRWaveBridge3"
+		},
+		{
+			"Id": "HandRPalmBridge1",
+			"Name": "HandRPalmBridge1"
+		},
+		{
+			"Id": "HandRPalmBridge2",
+			"Name": "HandRPalmBridge2"
+		},
+		{
+			"Id": "Art01",
+			"Name": "Art01"
+		},
+		{
+			"Id": "Art02",
+			"Name": "Art02"
+		},
+		{
+			"Id": "Art03",
+			"Name": "Art03"
+		},
+		{
+			"Id": "Art04",
+			"Name": "Art04"
+		},
+		{
+			"Id": "Art05",
+			"Name": "Art05"
+		},
+		{
+			"Id": "Art06",
+			"Name": "Art06"
+		},
+		{
+			"Id": "Art07",
+			"Name": "Art07"
+		},
+		{
+			"Id": "Art08",
+			"Name": "Art08"
+		},
+		{
+			"Id": "Art09",
+			"Name": "Art09"
+		},
+		{
+			"Id": "Art10",
+			"Name": "Art10"
+		},
+		{
+			"Id": "Art11",
+			"Name": "Art11"
+		},
+		{
+			"Id": "Art12",
+			"Name": "Art12"
+		},
+		{
+			"Id": "Art13",
+			"Name": "Art13"
+		},
+		{
+			"Id": "Art14",
+			"Name": "Art14"
+		},
+		{
+			"Id": "Art15",
+			"Name": "Art15"
+		},
+		{
+			"Id": "Art16",
+			"Name": "Art16"
+		},
+		{
+			"Id": "Art17",
+			"Name": "Art17"
+		},
+		{
+			"Id": "Art18",
+			"Name": "Art18"
+		},
+		{
+			"Id": "Art19",
+			"Name": "Art19"
+		},
+		{
+			"Id": "Art20",
+			"Name": "Art20"
+		},
+		{
+			"Id": "Art21",
+			"Name": "Art21"
+		},
+		{
+			"Id": "Art22",
+			"Name": "Art22"
+		},
+		{
+			"Id": "Art23",
+			"Name": "Art23"
+		},
+		{
+			"Id": "Art24",
+			"Name": "Art24"
+		},
+		{
+			"Id": "Art25",
+			"Name": "Art25"
+		},
+		{
+			"Id": "Art26",
+			"Name": "Art26"
+		},
+		{
+			"Id": "Art27",
+			"Name": "Art27"
+		},
+		{
+			"Id": "Art28",
+			"Name": "Art28"
+		},
+		{
+			"Id": "Art29",
+			"Name": "Art29"
+		},
+		{
+			"Id": "Art30",
+			"Name": "Art30"
+		},
+		{
+			"Id": "Art31",
+			"Name": "Art31"
+		},
+		{
+			"Id": "Art32",
+			"Name": "Art32"
+		},
+		{
+			"Id": "Art33",
+			"Name": "Art33"
+		},
+		{
+			"Id": "Art34",
+			"Name": "Art34"
+		},
+		{
+			"Id": "Art35",
+			"Name": "Art35"
+		},
+		{
+			"Id": "Art36",
+			"Name": "Art36"
+		},
+		{
+			"Id": "Art37",
+			"Name": "Art37"
+		},
+		{
+			"Id": "Art38",
+			"Name": "Art38"
+		},
+		{
+			"Id": "Art39",
+			"Name": "Art39"
+		},
+		{
+			"Id": "Art40",
+			"Name": "Art40"
+		},
+		{
+			"Id": "Art41",
+			"Name": "Art41"
+		},
+		{
+			"Id": "Art42",
+			"Name": "Art42"
+		},
+		{
+			"Id": "Art43",
+			"Name": "Art43"
+		},
+		{
+			"Id": "Art44",
+			"Name": "Art44"
+		},
+		{
+			"Id": "Art45",
+			"Name": "Art45"
+		},
+		{
+			"Id": "Art46",
+			"Name": "Art46"
+		},
+		{
+			"Id": "Art47",
+			"Name": "Art47"
+		},
+		{
+			"Id": "Art48",
+			"Name": "Art48"
+		},
+		{
+			"Id": "Art49",
+			"Name": "Art49"
+		},
+		{
+			"Id": "Art50",
+			"Name": "Art50"
+		},
+		{
+			"Id": "Art51",
+			"Name": "Art51"
+		},
+		{
+			"Id": "Art52",
+			"Name": "Art52"
+		},
+		{
+			"Id": "Art53",
+			"Name": "Art53"
+		},
+		{
+			"Id": "Art54",
+			"Name": "Art54"
+		},
+		{
+			"Id": "Art55",
+			"Name": "Art55"
+		},
+		{
+			"Id": "Art56",
+			"Name": "Art56"
+		},
+		{
+			"Id": "FaceBrowR",
+			"Name": "FaceBrowR"
+		},
+		{
+			"Id": "FaceBrowL",
+			"Name": "FaceBrowL"
+		},
+		{
+			"Id": "FaceEyeR",
+			"Name": "FaceEyeR"
+		},
+		{
+			"Id": "FaceEyeL",
+			"Name": "FaceEyeL"
+		},
+		{
+			"Id": "FaceBlinkR",
+			"Name": "FaceBlinkR"
+		},
+		{
+			"Id": "FaceBlinkL",
+			"Name": "FaceBlinkL"
+		},
+		{
+			"Id": "FaceMouthOpen",
+			"Name": "FaceMouthOpen"
+		}
+	]
+}

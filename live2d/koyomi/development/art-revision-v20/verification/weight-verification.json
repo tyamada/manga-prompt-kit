@@ -1,0 +1,138 @@
+{
+  "durationSec": 6.8,
+  "changedMotions": [
+    "idle-weight"
+  ],
+  "otherMotions": 7,
+  "otherMotionSamples": 945,
+  "otherMotionMaxVertexDifferencePx": 0.0,
+  "weightShiftSamples": 817,
+  "maxSoleVertexDeltaPx": 0.0001220703125,
+  "soleSilhouetteChecks": [
+    {
+      "timeSec": 0,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 0.895,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 1.53,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 2.415,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 3.3,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 4.175,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 5.05,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 5.695,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 6.529,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 6.756,
+      "changedPixels": 0
+    },
+    {
+      "timeSec": 6.8,
+      "changedPixels": 0
+    }
+  ],
+  "keyPoses": [
+    {
+      "timeSec": 1.533333,
+      "weight": -0.919999996600068,
+      "pelvisDeltaX": -14.719996343842125,
+      "pelvisDeltaY": 3.679993695789184,
+      "soleMaxDeltaPx": 0.0,
+      "kneeRDeltaX": -17.369415283203125,
+      "kneeRDeltaY": 6.43994140625,
+      "kneeLDeltaX": -11.84942626953125,
+      "kneeLDeltaY": 0.9200439453125
+    },
+    {
+      "timeSec": 3.3,
+      "weight": 0.0,
+      "pelvisDeltaX": 0.0,
+      "pelvisDeltaY": 0.0,
+      "soleMaxDeltaPx": 0.0,
+      "kneeRDeltaX": 0.0,
+      "kneeRDeltaY": 0.0,
+      "kneeLDeltaX": 0.0,
+      "kneeLDeltaY": 0.0
+    },
+    {
+      "timeSec": 5.05,
+      "weight": 0.88,
+      "pelvisDeltaX": 15.83996892497193,
+      "pelvisDeltaY": 3.520019536209497,
+      "soleMaxDeltaPx": 0.0,
+      "kneeRDeltaX": 12.641021728515625,
+      "kneeRDeltaY": 0.8800048828125,
+      "kneeLDeltaX": 17.9210205078125,
+      "kneeLDeltaY": 6.1600341796875
+    },
+    {
+      "timeSec": 6.4,
+      "weight": 0.0,
+      "pelvisDeltaX": 0.0,
+      "pelvisDeltaY": 0.0,
+      "soleMaxDeltaPx": 0.0,
+      "kneeRDeltaX": 0.0,
+      "kneeRDeltaY": 0.0,
+      "kneeLDeltaX": 0.0,
+      "kneeLDeltaY": 0.0
+    }
+  ],
+  "sameCamera": true,
+  "renderer": "Cubism Core",
+  "lastPoseMatchesIdle": true,
+  "checksByTime": [
+    {
+      "timeSec": 0.895,
+      "v19SilhouetteChangePct": 2.3925974148819558,
+      "v20SilhouetteChangePct": 0.4473941428412663
+    },
+    {
+      "timeSec": 2.415,
+      "v19SilhouetteChangePct": 2.496473161244007,
+      "v20SilhouetteChangePct": 0.29570697349473174
+    },
+    {
+      "timeSec": 4.175,
+      "v19SilhouetteChangePct": 2.9527881278108086,
+      "v20SilhouetteChangePct": 0.25273270806234455
+    },
+    {
+      "timeSec": 5.695,
+      "v19SilhouetteChangePct": 3.059454869849691,
+      "v20SilhouetteChangePct": 0.5488824388951712
+    },
+    {
+      "timeSec": 6.529,
+      "v19SilhouetteChangePct": 5.259545966125889,
+      "v20SilhouetteChangePct": 0.0
+    },
+    {
+      "timeSec": 6.756,
+      "v19SilhouetteChangePct": 0.854344122657581,
+      "v20SilhouetteChangePct": 0.0
+    }
+  ]
+}
