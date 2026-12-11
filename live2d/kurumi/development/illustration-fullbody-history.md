@@ -231,3 +231,22 @@ v10・v11の配布ZIPに含まれる `.vtube.json` の `ParameterSettings` を�
 [待機復帰修正版](#art-revision-weight-shift-idle-return-vts-check) `kurumi-art-expressions-shift-idle-fix` の映像をCubism Coreで描画しました。ナレーションから口の開きと字幕を同じ時間軸に配置し、全身原画を表示する区間は原画の口形を優先します。1280 × 720、30 fpsの動画を全尺デコードし、合成元とMP4内の音声を8区間で照合して時間ずれがないことを確認しました。
 
 キャラクター・採用原画は、こまいろ日和 / Komairo Hiyori。音声は新規合成した **VOICEVOX:四国めたん（ノーマル）** で、モデルや独自の映像素材に適用されるCC BY 4.0とは利用条件が異なります。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [四国めたんの利用ガイドライン](https://zunko.jp/guideline.html)
+
+<a id="art-revision-voiced-motion-introduction-mouth-position"></a>
+
+### 紹介動画の口元修正版
+
+2026年12月11日（JST）、音声入り動作紹介の口元を修正しました。閉じ口には原画修正版v1の[待機原画](art-revision-v1/input/idle.png)の短い描線と中央の淡い部分を使いました。開き口は[6表情版の制作ソース](art-revision-v1/six-expressions/kurumi-art-expressions-v1-source.zip)の笑顔・笑いの原画（`input/expressions/smile.png`、`input/expressions/laugh.png`）を参照し、上辺が持ち上がり、下唇が丸く開く形に補間しました。顔の向きや口の開きが変わる途中で描線が薄く見えたため、上唇と口角に限ってコントラストを調整しました。
+
+正面映像では、鼻のハイライトを基準に、閉じ口と大きく開いた口の中心がともに原画より画面左へ約1.5 px寄っていました。顔に対する横方向へ同じ量を補正し、開閉の途中でも同じ補正を適用しました。以下は原画座標に換算した着色部分の概算です。符号は鼻の中心から見た画面上の方向を示します。
+
+| 対象 | 修正前の中心 | 修正後の中心 | 原画の中心・左右端との照合 |
+| --- | ---: | ---: | --- |
+| 閉じ口（0.10秒） | 0.0 px | +1.5 px | 待機原画と中心、左端 −19 px、右端 +22 pxが一致 |
+| 大きく開いた口（0.90秒） | −6.5 px | −5.0 px | 笑顔・笑いの原画と中心が一致。左端 −36 px、右端 +26 pxは笑いの原画と一致 |
+
+ナレーションの音量から毎フレームの開き量を算出し、おじぎと左右の重心移動でも口元が見える間は音声に合わせて開閉することを映像で確認しました。おじぎの最も深い16.3秒前後は、髪が口元を隠します。全編885フレーム（29.5秒、30 fps）をデコードし、位置修正の前後で毎フレームの開き量が一致することを確認しました。初版と修正版のMP4から取り出した音声PCMのSHA-256も一致しました。確認対象は収録済みナレーションへの映像上の追従です。VTube Studioでの実マイク追従は未確認です。
+
+[口元修正版の紹介動画（29.5秒）](art-revision-v1/introduction/kurumi-live2d-motion-introduction-mouth-position.mp4) · [口の位置の修正前後を並べた比較動画（15.93秒）](art-revision-v1/introduction/kurumi-live2d-motion-introduction-mouth-position-comparison.mp4) · [日本語字幕](art-revision-v1/introduction/kurumi-live2d-motion-introduction.vtt) · [台本](art-revision-v1/introduction/kurumi-live2d-motion-introduction-scenario.md)
+
+キャラクター・採用原画は、こまいろ日和 / Komairo Hiyori。音声は **VOICEVOX:四国めたん（ノーマル）** です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [四国めたんの利用ガイドライン](https://zunko.jp/guideline.html)
