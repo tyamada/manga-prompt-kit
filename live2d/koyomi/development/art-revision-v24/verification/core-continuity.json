@@ -1,0 +1,15 @@
+{
+  "allMotionFilesByteIdentical": true,
+  "maximumVertexDifferencePx": 0.0,
+  "otherMotionSamples": 1086,
+  "bowSamples": 257,
+  "bowSamplesAboveOne": 79,
+  "forearmCuffAndHandDrawOrderCheckedAboveTorso": [
+    "ForeSleeveR",
+    "ForeSleeveL",
+    "CuffR",
+    "CuffL",
+    "HandR",
+    "HandL"
+  ]
+}

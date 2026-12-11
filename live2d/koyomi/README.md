@@ -1,5 +1,9 @@
 # こよみ Live2Dモデル v38
 
+**全身原画修正版 v24（開発版）** · [音声付き紹介動画（YouTube、15.7秒）](https://www.youtube.com/watch?v=9oYV-6olwFk) · [編集データ・VTube Studio用モデル・検証結果](development/art-revision-v24/README.md)
+
+紹介動画の映像部分には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。**VOICEVOX:春日部つむぎ（採用音声I）** の合成音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) に従います。
+
 **VTube Studio用 全身原画版 v9** · [モデル詳細](development/illustration-fullbody-v9/README.md) · [配布ZIP（SDK 5.0）](development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50.zip) · [音声付き紹介動画（19.4秒）](https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction) · [MP4](development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [実機確認動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video)
 
 [VTube Studio用 v3（左右の眉・胴体・呼吸）](development/vts-sdk50-v3-tracking/README.md) · [比較動画と採用音声Iの通し再生](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)

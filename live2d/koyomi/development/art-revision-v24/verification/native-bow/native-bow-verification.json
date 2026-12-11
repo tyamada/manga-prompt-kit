@@ -1,0 +1,576 @@
+{
+  "appVersion": "1.35.10",
+  "recordedWindow": [
+    640,
+    536
+  ],
+  "camera": {
+    "timeInSeconds": 0,
+    "valuesAreRelativeToModel": false,
+    "positionX": 0.1,
+    "positionY": 0.25,
+    "rotation": 0,
+    "size": -94
+  },
+  "timelineMethod": "Only VTube Studio capture frames appear in the video. Start times are aligned to each bow silhouette.",
+  "comparisonVideoSha256": "f2fd6257f1470346575530b58ffe6c771b79db92b32b3e8939df5ea293420f34",
+  "sourceCaptures": [
+    {
+      "version": 23,
+      "motionStartSec": 1.20452554099937,
+      "fitAbsoluteError": 0.01602051726895617,
+      "riseAlignmentSec": 1.20852554099937,
+      "returnAlignmentSec": 1.19252554099937,
+      "sourceFrame": [
+        640,
+        536
+      ],
+      "placement": [
+        366.98944417095566,
+        295.1387205387206
+      ],
+      "scale": 158.94410774410775
+    },
+    {
+      "version": 24,
+      "motionStartSec": 1.1739592910148207,
+      "fitAbsoluteError": 0.017560740760739248,
+      "riseAlignmentSec": 1.1719592910148204,
+      "returnAlignmentSec": 1.1799592910148204,
+      "sourceFrame": [
+        640,
+        536
+      ],
+      "placement": [
+        367.05386230814463,
+        294.64444444444445
+      ],
+      "scale": 159.2888888888889
+    }
+  ],
+  "nativeChecks": [
+    {
+      "bothHandsAbsentInCropSec": [
+        0.6338,
+        1.2605
+      ],
+      "bothHandsAbsentFrames": 37,
+      "framesCheckedInBend": 49,
+      "eitherHandAbsentFrames": 37,
+      "version": 23,
+      "maximumSoleDriftPx": 0.253,
+      "restSolePx": [
+        [
+          346.265,
+          523
+        ],
+        [
+          388.812,
+          523
+        ]
+      ],
+      "frames": [
+        {
+          "motionTimeSec": 0.14,
+          "capturedFrameSec": 0.13214,
+          "handSkinCentroidsPx": [
+            [
+              294.55,
+              305.32
+            ],
+            [
+              441.09,
+              305.03
+            ]
+          ],
+          "headDropFromIdlePx": 0,
+          "solePx": [
+            [
+              346.265,
+              523
+            ],
+            [
+              388.812,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.08470392227172852,
+          "torsoBowApi": 0.033223751932382584
+        },
+        {
+          "motionTimeSec": 0.45,
+          "capturedFrameSec": 0.44547,
+          "handSkinCentroidsPx": [
+            [
+              338.79,
+              312.74
+            ],
+            [
+              389.13,
+              311.68
+            ]
+          ],
+          "headDropFromIdlePx": 8,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.0,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.7128593921661377,
+          "torsoBowApi": 0.6755852103233337
+        },
+        {
+          "motionTimeSec": 0.48,
+          "capturedFrameSec": 0.47881,
+          "handSkinCentroidsPx": [
+            [
+              341.13,
+              312.98
+            ],
+            [
+              387.17,
+              312.07
+            ]
+          ],
+          "headDropFromIdlePx": 10,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.0,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.7503069043159485,
+          "torsoBowApi": 0.7606990337371826
+        },
+        {
+          "motionTimeSec": 0.51,
+          "capturedFrameSec": 0.51214,
+          "handSkinCentroidsPx": [
+            [
+              342.8,
+              313.65
+            ],
+            [
+              385.99,
+              312.8
+            ]
+          ],
+          "headDropFromIdlePx": 11,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.0,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.7867165803909302,
+          "torsoBowApi": 0.8531850576400757
+        },
+        {
+          "motionTimeSec": 0.96,
+          "capturedFrameSec": 0.96381,
+          "handSkinCentroidsPx": [
+            null,
+            null
+          ],
+          "headDropFromIdlePx": 29,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -1.0,
+          "torsoBowApi": 1.5
+        },
+        {
+          "motionTimeSec": 1.43,
+          "capturedFrameSec": 1.43214,
+          "handSkinCentroidsPx": [
+            [
+              335.24,
+              312.66
+            ],
+            [
+              386.21,
+              311.52
+            ]
+          ],
+          "headDropFromIdlePx": 7,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.355471670627594,
+          "torsoBowApi": 0.4468696415424347
+        },
+        {
+          "motionTimeSec": 1.65,
+          "capturedFrameSec": 1.64381,
+          "handSkinCentroidsPx": [
+            [
+              308.07,
+              310.13
+            ],
+            [
+              422.53,
+              311.14
+            ]
+          ],
+          "headDropFromIdlePx": 1,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.008337433449923992,
+          "torsoBowApi": 0.10565456002950668
+        },
+        {
+          "motionTimeSec": 1.79,
+          "capturedFrameSec": 1.79881,
+          "handSkinCentroidsPx": [
+            [
+              297.83,
+              307.5
+            ],
+            [
+              437.58,
+              307.15
+            ]
+          ],
+          "headDropFromIdlePx": -1,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": 0.0,
+          "torsoBowApi": 0.019224734976887703
+        },
+        {
+          "motionTimeSec": 2.1,
+          "capturedFrameSec": 2.09547,
+          "handSkinCentroidsPx": [
+            [
+              293.63,
+              306.12
+            ],
+            [
+              441.95,
+              305.66
+            ]
+          ],
+          "headDropFromIdlePx": -1,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": 0.0,
+          "torsoBowApi": 0.0
+        }
+      ]
+    },
+    {
+      "bothHandsAbsentInCropSec": [],
+      "bothHandsAbsentFrames": 0,
+      "framesCheckedInBend": 48,
+      "eitherHandAbsentFrames": 0,
+      "version": 24,
+      "maximumSoleDriftPx": 0.253,
+      "restSolePx": [
+        [
+          346.176,
+          523
+        ],
+        [
+          389.065,
+          523
+        ]
+      ],
+      "frames": [
+        {
+          "motionTimeSec": 0.14,
+          "capturedFrameSec": 0.14604,
+          "handSkinCentroidsPx": [
+            [
+              293.99,
+              305.88
+            ],
+            [
+              441.6,
+              305.85
+            ]
+          ],
+          "headDropFromIdlePx": 1,
+          "solePx": [
+            [
+              346.176,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.051848094910383224,
+          "torsoBowApi": 0.01775551773607731
+        },
+        {
+          "motionTimeSec": 0.45,
+          "capturedFrameSec": 0.44437,
+          "handSkinCentroidsPx": [
+            [
+              338.48,
+              312.55
+            ],
+            [
+              389.23,
+              311.59
+            ]
+          ],
+          "headDropFromIdlePx": 9,
+          "solePx": [
+            [
+              346.176,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.7128223776817322,
+          "torsoBowApi": 0.6755046844482422
+        },
+        {
+          "motionTimeSec": 0.48,
+          "capturedFrameSec": 0.47937,
+          "handSkinCentroidsPx": [
+            [
+              341.12,
+              312.94
+            ],
+            [
+              387.26,
+              312.18
+            ]
+          ],
+          "headDropFromIdlePx": 11,
+          "solePx": [
+            [
+              346.176,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.7503117322921753,
+          "torsoBowApi": 0.7607110738754272
+        },
+        {
+          "motionTimeSec": 0.51,
+          "capturedFrameSec": 0.51437,
+          "handSkinCentroidsPx": [
+            [
+              342.82,
+              313.35
+            ],
+            [
+              386.3,
+              312.34
+            ]
+          ],
+          "headDropFromIdlePx": 12,
+          "solePx": [
+            [
+              346.176,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.7686654925346375,
+          "torsoBowApi": 0.8063279390335083
+        },
+        {
+          "motionTimeSec": 0.96,
+          "capturedFrameSec": 0.96771,
+          "handSkinCentroidsPx": [
+            [
+              343.89,
+              317.78
+            ],
+            [
+              382.15,
+              318.3
+            ]
+          ],
+          "headDropFromIdlePx": 31,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -1.0,
+          "torsoBowApi": 1.5
+        },
+        {
+          "motionTimeSec": 1.43,
+          "capturedFrameSec": 1.43771,
+          "handSkinCentroidsPx": [
+            [
+              335.75,
+              312.51
+            ],
+            [
+              386.14,
+              311.52
+            ]
+          ],
+          "headDropFromIdlePx": 10,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.355284184217453,
+          "torsoBowApi": 0.4466872811317444
+        },
+        {
+          "motionTimeSec": 1.65,
+          "capturedFrameSec": 1.64604,
+          "handSkinCentroidsPx": [
+            [
+              308.59,
+              310.37
+            ],
+            [
+              422.0,
+              310.76
+            ]
+          ],
+          "headDropFromIdlePx": 4,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": -0.008834684267640114,
+          "torsoBowApi": 0.10647199302911758
+        },
+        {
+          "motionTimeSec": 1.79,
+          "capturedFrameSec": 1.78604,
+          "handSkinCentroidsPx": [
+            [
+              299.52,
+              306.96
+            ],
+            [
+              435.14,
+              306.43
+            ]
+          ],
+          "headDropFromIdlePx": 2,
+          "solePx": [
+            [
+              346.36,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": 0.0,
+          "torsoBowApi": 0.024558262899518013
+        },
+        {
+          "motionTimeSec": 2.1,
+          "capturedFrameSec": 2.09937,
+          "handSkinCentroidsPx": [
+            [
+              294.49,
+              305.69
+            ],
+            [
+              441.17,
+              305.17
+            ]
+          ],
+          "headDropFromIdlePx": 1,
+          "solePx": [
+            [
+              346.265,
+              523
+            ],
+            [
+              389.065,
+              523
+            ]
+          ],
+          "verticalGazeApi": 0.0,
+          "torsoBowApi": 0.0
+        }
+      ]
+    }
+  ]
+}

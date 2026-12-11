@@ -1,0 +1,30 @@
+# 小坂こよみ 全身原画修正版 v24 おじぎの描画順
+
+全身原画修正版v23（`f27499a2d832b9bef87ef5809ade30ffe1bdd6e0`）のおじぎでは、`ParamRigBowTorso` の上限を1.5まで広げた際、両前腕袖・袖口・手の描画順のキーが1.0までのままでした。Mac版VTube Studioでは1.0を超える区間で、これらのパーツが胴体やスカートの裏に隠れました。
+
+v24では1.5にも1.0と同じ手前側の描画順キーを追加しました。モーションは8本すべてv23とバイト単位で一致します。Cubism Coreでおじぎ257点と他のモーション1,086点を比較し、頂点位置がv23とすべて一致しました。[Cubism Coreの検証結果](verification/core-continuity.json)
+
+[Mac版VTube Studioの比較動画](preview/koyomi-bow-v23-v24-vts-native-comparison.mp4)は左がv23、右がv24です。v23を確認したときと同じ固定画角で、等速と1/3倍速のおじぎを収録しました。動画は無音です。
+
+| 動作時間 | 実機での確認結果 |
+| --- | --- |
+| 0.48秒 | 両手を太ももの前に寄せる姿勢が保たれ、手の肌色領域の中心は左右ともv23と1 px以内で一致しました。 |
+| 0.96秒 | 深い前傾と下向きの視線を保ったまま、両前腕・袖口・手が見えます。両版で縦視線のAPI値は−1.0でした。 |
+| 約0.64〜1.27秒 | v23で前腕と手が隠れた区間です。v24では切り替えの前後を含むコマ送りで、両手が見えることを確認しました。 |
+| 1.43〜2.10秒 | 両手が太ももの前から体の脇へ戻り、待機姿勢に復帰しました。足裏下端の高さは全区間で一定でした。 |
+
+[コマ送り画像](preview/native-bow-contact.jpg) · [実機の測定結果](verification/native-bow/native-bow-verification.json) · [API測定ログ](verification/native-bow/api-log.json) · [利用条件](runtime/koyomi-art-revision-v24/LICENSE.md)
+
+[Cubism編集用CMO3](koyomi-art-revision-v24.cmo3) · [SDK 5.0 model3.json](runtime/koyomi-art-revision-v24/koyomi-art-revision-v24.model3.json)
+
+[採用音声I付き紹介動画](introduction/README.md)では自己紹介、手のひら返し、おじぎを全身と手元の拡大で確認できます。
+
+VTube Studioで使うには、`runtime/koyomi-art-revision-v24/` をフォルダーごとアプリの `Live2DModels` にコピーします。モデルを読み込んで「おじぎ」のホットキーを実行できます。
+
+## 再現
+
+以下の再生成・修正前比較には、制作作業で使用した旧版の原画・ランタイムと共通の補助スクリプトが必要です。公開するv24のランタイム、編集原本、収録済みの比較動画はそのまま利用できます。
+
+1. `./build.sh /path/to/build` でCMO3とSDK 5.0ランタイムを書き出します。
+2. `python3 source/check_bow.py runtime/koyomi-art-revision-v24 /path/to/core-continuity.json` で既存モーションとメッシュの位置を照合します。
+3. `verification/native-bow/` の `capture_window.swift` を `swiftc -parse-as-library capture_window.swift -o capture-window` でコンパイルし、`record_pair.py stage STAGING_DIR` でv23・v24の比較用モデルを用意します。VTube Studioで公式APIによる録画を行い、`compare_pair.py CAPTURE_DIR OUTPUT_DIR` で比較を再生成します。

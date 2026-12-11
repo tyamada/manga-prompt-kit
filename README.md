@@ -179,6 +179,12 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 
 ## 小坂こよみLive2Dモデル
 
+**全身原画修正版 v24（開発版）** · [音声付き紹介動画（YouTube、15.7秒）](https://www.youtube.com/watch?v=9oYV-6olwFk) · [モデルと実機検証](live2d/koyomi/development/art-revision-v24/README.md) · [GitHub Pages](https://tyamada.github.io/manga-prompt-kit/#koyomi-v24-introduction)
+
+深いおじぎでも前腕・袖口・両手が手前に表示されるように調整し、Mac版VTube Studioで確認しました。
+
+紹介動画の映像部分には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。**VOICEVOX:春日部つむぎ（採用音声I）** の合成音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) に従います。
+
 **VTube Studio用 全身原画版 v9** · [モデル詳細](live2d/koyomi/development/illustration-fullbody-v9/README.md) · [配布ZIP（SDK 5.0）](live2d/koyomi/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50.zip) · [音声付き紹介動画（19.4秒）](https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction) · [MP4](live2d/koyomi/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [実機確認動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video)
 
 手のひら返しの指先の二重線を修正し、Mac版VTube Studioで採用音声Iと一緒に確認しました。指差しの手は65×146原画pxで、v8と一致します。

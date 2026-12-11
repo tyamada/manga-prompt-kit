@@ -15,6 +15,7 @@ AI生成・補完部分を含みます。著作権が成立しない部分につ
 
 以下の動画に含まれる**音声はCC BY 4.0の対象外**です。
 
+- `development/art-revision-v24/introduction/koyomi-v24-introduction-voice-i.mp4`（採用音声I）
 - `preview/showcase-30s.mp4`
 - `preview/showcase-l45-30s.mp4`
 - `preview/self-introduction.mp4`

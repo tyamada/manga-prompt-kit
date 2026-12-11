@@ -1,0 +1,58 @@
+{
+  "baseCommit": "2211796b132cb0fd81a9b266e74dfa9991908464",
+  "renderer": "Cubism Core",
+  "originalVoiceSha256": "588970d8b6e6ee412efc47dfa1be587ad77b9708a2ac4bcb7235497e2fb03178",
+  "voiceCredit": "VOICEVOX:春日部つむぎ",
+  "audioOffsetApplied": false,
+  "encodedAudioOffsetChecks": [
+    {
+      "windowSec": [
+        0.25,
+        1.85
+      ],
+      "shiftMs": 0.0,
+      "correlation": 0.9999906872108203
+    },
+    {
+      "windowSec": [
+        3.4,
+        4.85
+      ],
+      "shiftMs": 0.0,
+      "correlation": 0.9999916433407696
+    },
+    {
+      "windowSec": [
+        6.0,
+        7.65
+      ],
+      "shiftMs": 0.0,
+      "correlation": 0.9999884013647931
+    }
+  ],
+  "mouthInputToRenderedMeshBestLagFrames": 0,
+  "mouthInputToRenderedMeshSameFrameCorrelation": 0.9993332749104967,
+  "bowFrontDrawOrderFramesChecked": 39,
+  "videoSha256": "8f5938133ce3cb2a0f52a16dc07e1352c46663782651a44c128c21fc038d367c",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_type": "video",
+        "width": 1280,
+        "height": 720,
+        "start_time": "0.000000",
+        "nb_frames": "942"
+      },
+      {
+        "codec_type": "audio",
+        "start_time": "0.000000",
+        "nb_frames": "677"
+      }
+    ],
+    "format": {
+      "duration": "15.700000"
+    }
+  }
+}
