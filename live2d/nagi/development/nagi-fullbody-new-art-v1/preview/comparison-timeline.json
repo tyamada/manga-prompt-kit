@@ -1,0 +1,31 @@
+{
+  "fps": 24,
+  "frames": 386,
+  "voice_credit": "VOICEVOX:波音リツ",
+  "clips": [
+    {
+      "start_frame": 0,
+      "frame_count": 99,
+      "key": "wave",
+      "label": "あいさつ"
+    },
+    {
+      "start_frame": 99,
+      "frame_count": 92,
+      "key": "explain",
+      "label": "説明"
+    },
+    {
+      "start_frame": 191,
+      "frame_count": 94,
+      "key": "bow",
+      "label": "お礼"
+    },
+    {
+      "start_frame": 285,
+      "frame_count": 101,
+      "key": "shift",
+      "label": "左右の重心移動"
+    }
+  ]
+}

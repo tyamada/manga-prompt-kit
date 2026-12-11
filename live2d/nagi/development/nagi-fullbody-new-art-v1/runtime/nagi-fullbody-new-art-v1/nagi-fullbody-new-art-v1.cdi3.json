@@ -1,0 +1,2441 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamNagiArtPose",
+			"GroupId": "",
+			"Name": "修正全身原画"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目開閉"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目開閉"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口の開閉"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口の形"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉の上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉の上下"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "視線 左右"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "視線 上下"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "ParamBodyAngleX"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "ParamBodyAngleY"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "ParamBodyAngleZ"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "ParamBreath"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "ParamAngleX"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "ParamAngleY"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "ParamAngleZ"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [],
+	"ArtMeshes": [
+		{
+			"Id": "Art00UpperSleeveR",
+			"Name": "Art00UpperSleeveR"
+		},
+		{
+			"Id": "Art00ForeSleeveR",
+			"Name": "Art00ForeSleeveR"
+		},
+		{
+			"Id": "Art00CuffR",
+			"Name": "Art00CuffR"
+		},
+		{
+			"Id": "Art00HandR",
+			"Name": "Art00HandR"
+		},
+		{
+			"Id": "Art00UpperSleeveL",
+			"Name": "Art00UpperSleeveL"
+		},
+		{
+			"Id": "Art00ForeSleeveL",
+			"Name": "Art00ForeSleeveL"
+		},
+		{
+			"Id": "Art00CuffL",
+			"Name": "Art00CuffL"
+		},
+		{
+			"Id": "Art00HandL",
+			"Name": "Art00HandL"
+		},
+		{
+			"Id": "Art00Face",
+			"Name": "Art00Face"
+		},
+		{
+			"Id": "Art00FrontHair",
+			"Name": "Art00FrontHair"
+		},
+		{
+			"Id": "Art00BackHair",
+			"Name": "Art00BackHair"
+		},
+		{
+			"Id": "Art00Collar",
+			"Name": "Art00Collar"
+		},
+		{
+			"Id": "Art00Base",
+			"Name": "Art00Base"
+		},
+		{
+			"Id": "Art00EyeR",
+			"Name": "Art00EyeR"
+		},
+		{
+			"Id": "Art00EyeRHalf",
+			"Name": "Art00EyeRHalf"
+		},
+		{
+			"Id": "Art00BrowRLow",
+			"Name": "Art00BrowRLow"
+		},
+		{
+			"Id": "Art00BrowRHigh",
+			"Name": "Art00BrowRHigh"
+		},
+		{
+			"Id": "Art00EyeL",
+			"Name": "Art00EyeL"
+		},
+		{
+			"Id": "Art00EyeLHalf",
+			"Name": "Art00EyeLHalf"
+		},
+		{
+			"Id": "Art00BrowLLow",
+			"Name": "Art00BrowLLow"
+		},
+		{
+			"Id": "Art00BrowLHigh",
+			"Name": "Art00BrowLHigh"
+		},
+		{
+			"Id": "Art00GazeXLow",
+			"Name": "Art00GazeXLow"
+		},
+		{
+			"Id": "Art00GazeXHigh",
+			"Name": "Art00GazeXHigh"
+		},
+		{
+			"Id": "Art00GazeYLow",
+			"Name": "Art00GazeYLow"
+		},
+		{
+			"Id": "Art00GazeYHigh",
+			"Name": "Art00GazeYHigh"
+		},
+		{
+			"Id": "Art00Mouth",
+			"Name": "Art00Mouth"
+		},
+		{
+			"Id": "Art00MouthFormLow",
+			"Name": "Art00MouthFormLow"
+		},
+		{
+			"Id": "Art00MouthFormHigh",
+			"Name": "Art00MouthFormHigh"
+		},
+		{
+			"Id": "Art01UpperSleeveR",
+			"Name": "Art01UpperSleeveR"
+		},
+		{
+			"Id": "Art01ForeSleeveR",
+			"Name": "Art01ForeSleeveR"
+		},
+		{
+			"Id": "Art01CuffR",
+			"Name": "Art01CuffR"
+		},
+		{
+			"Id": "Art01HandR",
+			"Name": "Art01HandR"
+		},
+		{
+			"Id": "Art01UpperSleeveL",
+			"Name": "Art01UpperSleeveL"
+		},
+		{
+			"Id": "Art01ForeSleeveL",
+			"Name": "Art01ForeSleeveL"
+		},
+		{
+			"Id": "Art01CuffL",
+			"Name": "Art01CuffL"
+		},
+		{
+			"Id": "Art01HandL",
+			"Name": "Art01HandL"
+		},
+		{
+			"Id": "Art01Face",
+			"Name": "Art01Face"
+		},
+		{
+			"Id": "Art01FrontHair",
+			"Name": "Art01FrontHair"
+		},
+		{
+			"Id": "Art01BackHair",
+			"Name": "Art01BackHair"
+		},
+		{
+			"Id": "Art01Collar",
+			"Name": "Art01Collar"
+		},
+		{
+			"Id": "Art01Base",
+			"Name": "Art01Base"
+		},
+		{
+			"Id": "Art01EyeR",
+			"Name": "Art01EyeR"
+		},
+		{
+			"Id": "Art01EyeRHalf",
+			"Name": "Art01EyeRHalf"
+		},
+		{
+			"Id": "Art01BrowRLow",
+			"Name": "Art01BrowRLow"
+		},
+		{
+			"Id": "Art01BrowRHigh",
+			"Name": "Art01BrowRHigh"
+		},
+		{
+			"Id": "Art01EyeL",
+			"Name": "Art01EyeL"
+		},
+		{
+			"Id": "Art01EyeLHalf",
+			"Name": "Art01EyeLHalf"
+		},
+		{
+			"Id": "Art01BrowLLow",
+			"Name": "Art01BrowLLow"
+		},
+		{
+			"Id": "Art01BrowLHigh",
+			"Name": "Art01BrowLHigh"
+		},
+		{
+			"Id": "Art01GazeXLow",
+			"Name": "Art01GazeXLow"
+		},
+		{
+			"Id": "Art01GazeXHigh",
+			"Name": "Art01GazeXHigh"
+		},
+		{
+			"Id": "Art01GazeYLow",
+			"Name": "Art01GazeYLow"
+		},
+		{
+			"Id": "Art01GazeYHigh",
+			"Name": "Art01GazeYHigh"
+		},
+		{
+			"Id": "Art01Mouth",
+			"Name": "Art01Mouth"
+		},
+		{
+			"Id": "Art01MouthFormLow",
+			"Name": "Art01MouthFormLow"
+		},
+		{
+			"Id": "Art01MouthFormHigh",
+			"Name": "Art01MouthFormHigh"
+		},
+		{
+			"Id": "Art02UpperSleeveR",
+			"Name": "Art02UpperSleeveR"
+		},
+		{
+			"Id": "Art02ForeSleeveR",
+			"Name": "Art02ForeSleeveR"
+		},
+		{
+			"Id": "Art02CuffR",
+			"Name": "Art02CuffR"
+		},
+		{
+			"Id": "Art02HandR",
+			"Name": "Art02HandR"
+		},
+		{
+			"Id": "Art02UpperSleeveL",
+			"Name": "Art02UpperSleeveL"
+		},
+		{
+			"Id": "Art02ForeSleeveL",
+			"Name": "Art02ForeSleeveL"
+		},
+		{
+			"Id": "Art02CuffL",
+			"Name": "Art02CuffL"
+		},
+		{
+			"Id": "Art02HandL",
+			"Name": "Art02HandL"
+		},
+		{
+			"Id": "Art02Face",
+			"Name": "Art02Face"
+		},
+		{
+			"Id": "Art02FrontHair",
+			"Name": "Art02FrontHair"
+		},
+		{
+			"Id": "Art02BackHair",
+			"Name": "Art02BackHair"
+		},
+		{
+			"Id": "Art02Collar",
+			"Name": "Art02Collar"
+		},
+		{
+			"Id": "Art02Base",
+			"Name": "Art02Base"
+		},
+		{
+			"Id": "Art02EyeR",
+			"Name": "Art02EyeR"
+		},
+		{
+			"Id": "Art02EyeRHalf",
+			"Name": "Art02EyeRHalf"
+		},
+		{
+			"Id": "Art02BrowRLow",
+			"Name": "Art02BrowRLow"
+		},
+		{
+			"Id": "Art02BrowRHigh",
+			"Name": "Art02BrowRHigh"
+		},
+		{
+			"Id": "Art02EyeL",
+			"Name": "Art02EyeL"
+		},
+		{
+			"Id": "Art02EyeLHalf",
+			"Name": "Art02EyeLHalf"
+		},
+		{
+			"Id": "Art02BrowLLow",
+			"Name": "Art02BrowLLow"
+		},
+		{
+			"Id": "Art02BrowLHigh",
+			"Name": "Art02BrowLHigh"
+		},
+		{
+			"Id": "Art02GazeXLow",
+			"Name": "Art02GazeXLow"
+		},
+		{
+			"Id": "Art02GazeXHigh",
+			"Name": "Art02GazeXHigh"
+		},
+		{
+			"Id": "Art02GazeYLow",
+			"Name": "Art02GazeYLow"
+		},
+		{
+			"Id": "Art02GazeYHigh",
+			"Name": "Art02GazeYHigh"
+		},
+		{
+			"Id": "Art02Mouth",
+			"Name": "Art02Mouth"
+		},
+		{
+			"Id": "Art02MouthFormLow",
+			"Name": "Art02MouthFormLow"
+		},
+		{
+			"Id": "Art02MouthFormHigh",
+			"Name": "Art02MouthFormHigh"
+		},
+		{
+			"Id": "Art03UpperSleeveR",
+			"Name": "Art03UpperSleeveR"
+		},
+		{
+			"Id": "Art03ForeSleeveR",
+			"Name": "Art03ForeSleeveR"
+		},
+		{
+			"Id": "Art03CuffR",
+			"Name": "Art03CuffR"
+		},
+		{
+			"Id": "Art03HandR",
+			"Name": "Art03HandR"
+		},
+		{
+			"Id": "Art03UpperSleeveL",
+			"Name": "Art03UpperSleeveL"
+		},
+		{
+			"Id": "Art03ForeSleeveL",
+			"Name": "Art03ForeSleeveL"
+		},
+		{
+			"Id": "Art03CuffL",
+			"Name": "Art03CuffL"
+		},
+		{
+			"Id": "Art03HandL",
+			"Name": "Art03HandL"
+		},
+		{
+			"Id": "Art03Face",
+			"Name": "Art03Face"
+		},
+		{
+			"Id": "Art03FrontHair",
+			"Name": "Art03FrontHair"
+		},
+		{
+			"Id": "Art03BackHair",
+			"Name": "Art03BackHair"
+		},
+		{
+			"Id": "Art03Collar",
+			"Name": "Art03Collar"
+		},
+		{
+			"Id": "Art03Base",
+			"Name": "Art03Base"
+		},
+		{
+			"Id": "Art03EyeR",
+			"Name": "Art03EyeR"
+		},
+		{
+			"Id": "Art03EyeRHalf",
+			"Name": "Art03EyeRHalf"
+		},
+		{
+			"Id": "Art03BrowRLow",
+			"Name": "Art03BrowRLow"
+		},
+		{
+			"Id": "Art03BrowRHigh",
+			"Name": "Art03BrowRHigh"
+		},
+		{
+			"Id": "Art03EyeL",
+			"Name": "Art03EyeL"
+		},
+		{
+			"Id": "Art03EyeLHalf",
+			"Name": "Art03EyeLHalf"
+		},
+		{
+			"Id": "Art03BrowLLow",
+			"Name": "Art03BrowLLow"
+		},
+		{
+			"Id": "Art03BrowLHigh",
+			"Name": "Art03BrowLHigh"
+		},
+		{
+			"Id": "Art03GazeXLow",
+			"Name": "Art03GazeXLow"
+		},
+		{
+			"Id": "Art03GazeXHigh",
+			"Name": "Art03GazeXHigh"
+		},
+		{
+			"Id": "Art03GazeYLow",
+			"Name": "Art03GazeYLow"
+		},
+		{
+			"Id": "Art03GazeYHigh",
+			"Name": "Art03GazeYHigh"
+		},
+		{
+			"Id": "Art03Mouth",
+			"Name": "Art03Mouth"
+		},
+		{
+			"Id": "Art03MouthFormLow",
+			"Name": "Art03MouthFormLow"
+		},
+		{
+			"Id": "Art03MouthFormHigh",
+			"Name": "Art03MouthFormHigh"
+		},
+		{
+			"Id": "Art04UpperSleeveR",
+			"Name": "Art04UpperSleeveR"
+		},
+		{
+			"Id": "Art04ForeSleeveR",
+			"Name": "Art04ForeSleeveR"
+		},
+		{
+			"Id": "Art04CuffR",
+			"Name": "Art04CuffR"
+		},
+		{
+			"Id": "Art04HandR",
+			"Name": "Art04HandR"
+		},
+		{
+			"Id": "Art04UpperSleeveL",
+			"Name": "Art04UpperSleeveL"
+		},
+		{
+			"Id": "Art04ForeSleeveL",
+			"Name": "Art04ForeSleeveL"
+		},
+		{
+			"Id": "Art04CuffL",
+			"Name": "Art04CuffL"
+		},
+		{
+			"Id": "Art04HandL",
+			"Name": "Art04HandL"
+		},
+		{
+			"Id": "Art04Face",
+			"Name": "Art04Face"
+		},
+		{
+			"Id": "Art04FrontHair",
+			"Name": "Art04FrontHair"
+		},
+		{
+			"Id": "Art04BackHair",
+			"Name": "Art04BackHair"
+		},
+		{
+			"Id": "Art04Collar",
+			"Name": "Art04Collar"
+		},
+		{
+			"Id": "Art04Base",
+			"Name": "Art04Base"
+		},
+		{
+			"Id": "Art04EyeR",
+			"Name": "Art04EyeR"
+		},
+		{
+			"Id": "Art04EyeRHalf",
+			"Name": "Art04EyeRHalf"
+		},
+		{
+			"Id": "Art04BrowRLow",
+			"Name": "Art04BrowRLow"
+		},
+		{
+			"Id": "Art04BrowRHigh",
+			"Name": "Art04BrowRHigh"
+		},
+		{
+			"Id": "Art04EyeL",
+			"Name": "Art04EyeL"
+		},
+		{
+			"Id": "Art04EyeLHalf",
+			"Name": "Art04EyeLHalf"
+		},
+		{
+			"Id": "Art04BrowLLow",
+			"Name": "Art04BrowLLow"
+		},
+		{
+			"Id": "Art04BrowLHigh",
+			"Name": "Art04BrowLHigh"
+		},
+		{
+			"Id": "Art04GazeXLow",
+			"Name": "Art04GazeXLow"
+		},
+		{
+			"Id": "Art04GazeXHigh",
+			"Name": "Art04GazeXHigh"
+		},
+		{
+			"Id": "Art04GazeYLow",
+			"Name": "Art04GazeYLow"
+		},
+		{
+			"Id": "Art04GazeYHigh",
+			"Name": "Art04GazeYHigh"
+		},
+		{
+			"Id": "Art04Mouth",
+			"Name": "Art04Mouth"
+		},
+		{
+			"Id": "Art04MouthFormLow",
+			"Name": "Art04MouthFormLow"
+		},
+		{
+			"Id": "Art04MouthFormHigh",
+			"Name": "Art04MouthFormHigh"
+		},
+		{
+			"Id": "Art05UpperSleeveR",
+			"Name": "Art05UpperSleeveR"
+		},
+		{
+			"Id": "Art05ForeSleeveR",
+			"Name": "Art05ForeSleeveR"
+		},
+		{
+			"Id": "Art05CuffR",
+			"Name": "Art05CuffR"
+		},
+		{
+			"Id": "Art05HandR",
+			"Name": "Art05HandR"
+		},
+		{
+			"Id": "Art05UpperSleeveL",
+			"Name": "Art05UpperSleeveL"
+		},
+		{
+			"Id": "Art05ForeSleeveL",
+			"Name": "Art05ForeSleeveL"
+		},
+		{
+			"Id": "Art05CuffL",
+			"Name": "Art05CuffL"
+		},
+		{
+			"Id": "Art05HandL",
+			"Name": "Art05HandL"
+		},
+		{
+			"Id": "Art05Face",
+			"Name": "Art05Face"
+		},
+		{
+			"Id": "Art05FrontHair",
+			"Name": "Art05FrontHair"
+		},
+		{
+			"Id": "Art05BackHair",
+			"Name": "Art05BackHair"
+		},
+		{
+			"Id": "Art05Collar",
+			"Name": "Art05Collar"
+		},
+		{
+			"Id": "Art05Base",
+			"Name": "Art05Base"
+		},
+		{
+			"Id": "Art05EyeR",
+			"Name": "Art05EyeR"
+		},
+		{
+			"Id": "Art05EyeRHalf",
+			"Name": "Art05EyeRHalf"
+		},
+		{
+			"Id": "Art05BrowRLow",
+			"Name": "Art05BrowRLow"
+		},
+		{
+			"Id": "Art05BrowRHigh",
+			"Name": "Art05BrowRHigh"
+		},
+		{
+			"Id": "Art05EyeL",
+			"Name": "Art05EyeL"
+		},
+		{
+			"Id": "Art05EyeLHalf",
+			"Name": "Art05EyeLHalf"
+		},
+		{
+			"Id": "Art05BrowLLow",
+			"Name": "Art05BrowLLow"
+		},
+		{
+			"Id": "Art05BrowLHigh",
+			"Name": "Art05BrowLHigh"
+		},
+		{
+			"Id": "Art05GazeXLow",
+			"Name": "Art05GazeXLow"
+		},
+		{
+			"Id": "Art05GazeXHigh",
+			"Name": "Art05GazeXHigh"
+		},
+		{
+			"Id": "Art05GazeYLow",
+			"Name": "Art05GazeYLow"
+		},
+		{
+			"Id": "Art05GazeYHigh",
+			"Name": "Art05GazeYHigh"
+		},
+		{
+			"Id": "Art05Mouth",
+			"Name": "Art05Mouth"
+		},
+		{
+			"Id": "Art05MouthFormLow",
+			"Name": "Art05MouthFormLow"
+		},
+		{
+			"Id": "Art05MouthFormHigh",
+			"Name": "Art05MouthFormHigh"
+		},
+		{
+			"Id": "Art06UpperSleeveR",
+			"Name": "Art06UpperSleeveR"
+		},
+		{
+			"Id": "Art06ForeSleeveR",
+			"Name": "Art06ForeSleeveR"
+		},
+		{
+			"Id": "Art06CuffR",
+			"Name": "Art06CuffR"
+		},
+		{
+			"Id": "Art06HandR",
+			"Name": "Art06HandR"
+		},
+		{
+			"Id": "Art06UpperSleeveL",
+			"Name": "Art06UpperSleeveL"
+		},
+		{
+			"Id": "Art06ForeSleeveL",
+			"Name": "Art06ForeSleeveL"
+		},
+		{
+			"Id": "Art06CuffL",
+			"Name": "Art06CuffL"
+		},
+		{
+			"Id": "Art06HandL",
+			"Name": "Art06HandL"
+		},
+		{
+			"Id": "Art06Face",
+			"Name": "Art06Face"
+		},
+		{
+			"Id": "Art06FrontHair",
+			"Name": "Art06FrontHair"
+		},
+		{
+			"Id": "Art06BackHair",
+			"Name": "Art06BackHair"
+		},
+		{
+			"Id": "Art06Collar",
+			"Name": "Art06Collar"
+		},
+		{
+			"Id": "Art06Base",
+			"Name": "Art06Base"
+		},
+		{
+			"Id": "Art06EyeR",
+			"Name": "Art06EyeR"
+		},
+		{
+			"Id": "Art06EyeRHalf",
+			"Name": "Art06EyeRHalf"
+		},
+		{
+			"Id": "Art06BrowRLow",
+			"Name": "Art06BrowRLow"
+		},
+		{
+			"Id": "Art06BrowRHigh",
+			"Name": "Art06BrowRHigh"
+		},
+		{
+			"Id": "Art06EyeL",
+			"Name": "Art06EyeL"
+		},
+		{
+			"Id": "Art06EyeLHalf",
+			"Name": "Art06EyeLHalf"
+		},
+		{
+			"Id": "Art06BrowLLow",
+			"Name": "Art06BrowLLow"
+		},
+		{
+			"Id": "Art06BrowLHigh",
+			"Name": "Art06BrowLHigh"
+		},
+		{
+			"Id": "Art06GazeXLow",
+			"Name": "Art06GazeXLow"
+		},
+		{
+			"Id": "Art06GazeXHigh",
+			"Name": "Art06GazeXHigh"
+		},
+		{
+			"Id": "Art06GazeYLow",
+			"Name": "Art06GazeYLow"
+		},
+		{
+			"Id": "Art06GazeYHigh",
+			"Name": "Art06GazeYHigh"
+		},
+		{
+			"Id": "Art06Mouth",
+			"Name": "Art06Mouth"
+		},
+		{
+			"Id": "Art06MouthFormLow",
+			"Name": "Art06MouthFormLow"
+		},
+		{
+			"Id": "Art06MouthFormHigh",
+			"Name": "Art06MouthFormHigh"
+		},
+		{
+			"Id": "Art07UpperSleeveR",
+			"Name": "Art07UpperSleeveR"
+		},
+		{
+			"Id": "Art07ForeSleeveR",
+			"Name": "Art07ForeSleeveR"
+		},
+		{
+			"Id": "Art07CuffR",
+			"Name": "Art07CuffR"
+		},
+		{
+			"Id": "Art07HandR",
+			"Name": "Art07HandR"
+		},
+		{
+			"Id": "Art07UpperSleeveL",
+			"Name": "Art07UpperSleeveL"
+		},
+		{
+			"Id": "Art07ForeSleeveL",
+			"Name": "Art07ForeSleeveL"
+		},
+		{
+			"Id": "Art07CuffL",
+			"Name": "Art07CuffL"
+		},
+		{
+			"Id": "Art07HandL",
+			"Name": "Art07HandL"
+		},
+		{
+			"Id": "Art07Face",
+			"Name": "Art07Face"
+		},
+		{
+			"Id": "Art07FrontHair",
+			"Name": "Art07FrontHair"
+		},
+		{
+			"Id": "Art07BackHair",
+			"Name": "Art07BackHair"
+		},
+		{
+			"Id": "Art07Collar",
+			"Name": "Art07Collar"
+		},
+		{
+			"Id": "Art07Base",
+			"Name": "Art07Base"
+		},
+		{
+			"Id": "Art07EyeR",
+			"Name": "Art07EyeR"
+		},
+		{
+			"Id": "Art07EyeRHalf",
+			"Name": "Art07EyeRHalf"
+		},
+		{
+			"Id": "Art07BrowRLow",
+			"Name": "Art07BrowRLow"
+		},
+		{
+			"Id": "Art07BrowRHigh",
+			"Name": "Art07BrowRHigh"
+		},
+		{
+			"Id": "Art07EyeL",
+			"Name": "Art07EyeL"
+		},
+		{
+			"Id": "Art07EyeLHalf",
+			"Name": "Art07EyeLHalf"
+		},
+		{
+			"Id": "Art07BrowLLow",
+			"Name": "Art07BrowLLow"
+		},
+		{
+			"Id": "Art07BrowLHigh",
+			"Name": "Art07BrowLHigh"
+		},
+		{
+			"Id": "Art07GazeXLow",
+			"Name": "Art07GazeXLow"
+		},
+		{
+			"Id": "Art07GazeXHigh",
+			"Name": "Art07GazeXHigh"
+		},
+		{
+			"Id": "Art07GazeYLow",
+			"Name": "Art07GazeYLow"
+		},
+		{
+			"Id": "Art07GazeYHigh",
+			"Name": "Art07GazeYHigh"
+		},
+		{
+			"Id": "Art07Mouth",
+			"Name": "Art07Mouth"
+		},
+		{
+			"Id": "Art07MouthFormLow",
+			"Name": "Art07MouthFormLow"
+		},
+		{
+			"Id": "Art07MouthFormHigh",
+			"Name": "Art07MouthFormHigh"
+		},
+		{
+			"Id": "Art08UpperSleeveR",
+			"Name": "Art08UpperSleeveR"
+		},
+		{
+			"Id": "Art08ForeSleeveR",
+			"Name": "Art08ForeSleeveR"
+		},
+		{
+			"Id": "Art08CuffR",
+			"Name": "Art08CuffR"
+		},
+		{
+			"Id": "Art08HandR",
+			"Name": "Art08HandR"
+		},
+		{
+			"Id": "Art08UpperSleeveL",
+			"Name": "Art08UpperSleeveL"
+		},
+		{
+			"Id": "Art08ForeSleeveL",
+			"Name": "Art08ForeSleeveL"
+		},
+		{
+			"Id": "Art08CuffL",
+			"Name": "Art08CuffL"
+		},
+		{
+			"Id": "Art08HandL",
+			"Name": "Art08HandL"
+		},
+		{
+			"Id": "Art08Face",
+			"Name": "Art08Face"
+		},
+		{
+			"Id": "Art08FrontHair",
+			"Name": "Art08FrontHair"
+		},
+		{
+			"Id": "Art08BackHair",
+			"Name": "Art08BackHair"
+		},
+		{
+			"Id": "Art08Collar",
+			"Name": "Art08Collar"
+		},
+		{
+			"Id": "Art08Base",
+			"Name": "Art08Base"
+		},
+		{
+			"Id": "Art08EyeR",
+			"Name": "Art08EyeR"
+		},
+		{
+			"Id": "Art08EyeRHalf",
+			"Name": "Art08EyeRHalf"
+		},
+		{
+			"Id": "Art08BrowRLow",
+			"Name": "Art08BrowRLow"
+		},
+		{
+			"Id": "Art08BrowRHigh",
+			"Name": "Art08BrowRHigh"
+		},
+		{
+			"Id": "Art08EyeL",
+			"Name": "Art08EyeL"
+		},
+		{
+			"Id": "Art08EyeLHalf",
+			"Name": "Art08EyeLHalf"
+		},
+		{
+			"Id": "Art08BrowLLow",
+			"Name": "Art08BrowLLow"
+		},
+		{
+			"Id": "Art08BrowLHigh",
+			"Name": "Art08BrowLHigh"
+		},
+		{
+			"Id": "Art08GazeXLow",
+			"Name": "Art08GazeXLow"
+		},
+		{
+			"Id": "Art08GazeXHigh",
+			"Name": "Art08GazeXHigh"
+		},
+		{
+			"Id": "Art08GazeYLow",
+			"Name": "Art08GazeYLow"
+		},
+		{
+			"Id": "Art08GazeYHigh",
+			"Name": "Art08GazeYHigh"
+		},
+		{
+			"Id": "Art08Mouth",
+			"Name": "Art08Mouth"
+		},
+		{
+			"Id": "Art08MouthFormLow",
+			"Name": "Art08MouthFormLow"
+		},
+		{
+			"Id": "Art08MouthFormHigh",
+			"Name": "Art08MouthFormHigh"
+		},
+		{
+			"Id": "Art09UpperSleeveR",
+			"Name": "Art09UpperSleeveR"
+		},
+		{
+			"Id": "Art09ForeSleeveR",
+			"Name": "Art09ForeSleeveR"
+		},
+		{
+			"Id": "Art09CuffR",
+			"Name": "Art09CuffR"
+		},
+		{
+			"Id": "Art09HandR",
+			"Name": "Art09HandR"
+		},
+		{
+			"Id": "Art09UpperSleeveL",
+			"Name": "Art09UpperSleeveL"
+		},
+		{
+			"Id": "Art09ForeSleeveL",
+			"Name": "Art09ForeSleeveL"
+		},
+		{
+			"Id": "Art09CuffL",
+			"Name": "Art09CuffL"
+		},
+		{
+			"Id": "Art09HandL",
+			"Name": "Art09HandL"
+		},
+		{
+			"Id": "Art09Face",
+			"Name": "Art09Face"
+		},
+		{
+			"Id": "Art09FrontHair",
+			"Name": "Art09FrontHair"
+		},
+		{
+			"Id": "Art09BackHair",
+			"Name": "Art09BackHair"
+		},
+		{
+			"Id": "Art09Collar",
+			"Name": "Art09Collar"
+		},
+		{
+			"Id": "Art09Base",
+			"Name": "Art09Base"
+		},
+		{
+			"Id": "Art09EyeR",
+			"Name": "Art09EyeR"
+		},
+		{
+			"Id": "Art09EyeRHalf",
+			"Name": "Art09EyeRHalf"
+		},
+		{
+			"Id": "Art09BrowRLow",
+			"Name": "Art09BrowRLow"
+		},
+		{
+			"Id": "Art09BrowRHigh",
+			"Name": "Art09BrowRHigh"
+		},
+		{
+			"Id": "Art09EyeL",
+			"Name": "Art09EyeL"
+		},
+		{
+			"Id": "Art09EyeLHalf",
+			"Name": "Art09EyeLHalf"
+		},
+		{
+			"Id": "Art09BrowLLow",
+			"Name": "Art09BrowLLow"
+		},
+		{
+			"Id": "Art09BrowLHigh",
+			"Name": "Art09BrowLHigh"
+		},
+		{
+			"Id": "Art09GazeXLow",
+			"Name": "Art09GazeXLow"
+		},
+		{
+			"Id": "Art09GazeXHigh",
+			"Name": "Art09GazeXHigh"
+		},
+		{
+			"Id": "Art09GazeYLow",
+			"Name": "Art09GazeYLow"
+		},
+		{
+			"Id": "Art09GazeYHigh",
+			"Name": "Art09GazeYHigh"
+		},
+		{
+			"Id": "Art09Mouth",
+			"Name": "Art09Mouth"
+		},
+		{
+			"Id": "Art09MouthFormLow",
+			"Name": "Art09MouthFormLow"
+		},
+		{
+			"Id": "Art09MouthFormHigh",
+			"Name": "Art09MouthFormHigh"
+		},
+		{
+			"Id": "Art10UpperSleeveR",
+			"Name": "Art10UpperSleeveR"
+		},
+		{
+			"Id": "Art10ForeSleeveR",
+			"Name": "Art10ForeSleeveR"
+		},
+		{
+			"Id": "Art10CuffR",
+			"Name": "Art10CuffR"
+		},
+		{
+			"Id": "Art10HandR",
+			"Name": "Art10HandR"
+		},
+		{
+			"Id": "Art10UpperSleeveL",
+			"Name": "Art10UpperSleeveL"
+		},
+		{
+			"Id": "Art10ForeSleeveL",
+			"Name": "Art10ForeSleeveL"
+		},
+		{
+			"Id": "Art10CuffL",
+			"Name": "Art10CuffL"
+		},
+		{
+			"Id": "Art10HandL",
+			"Name": "Art10HandL"
+		},
+		{
+			"Id": "Art10Face",
+			"Name": "Art10Face"
+		},
+		{
+			"Id": "Art10FrontHair",
+			"Name": "Art10FrontHair"
+		},
+		{
+			"Id": "Art10BackHair",
+			"Name": "Art10BackHair"
+		},
+		{
+			"Id": "Art10Collar",
+			"Name": "Art10Collar"
+		},
+		{
+			"Id": "Art10Base",
+			"Name": "Art10Base"
+		},
+		{
+			"Id": "Art10EyeR",
+			"Name": "Art10EyeR"
+		},
+		{
+			"Id": "Art10EyeRHalf",
+			"Name": "Art10EyeRHalf"
+		},
+		{
+			"Id": "Art10BrowRLow",
+			"Name": "Art10BrowRLow"
+		},
+		{
+			"Id": "Art10BrowRHigh",
+			"Name": "Art10BrowRHigh"
+		},
+		{
+			"Id": "Art10EyeL",
+			"Name": "Art10EyeL"
+		},
+		{
+			"Id": "Art10EyeLHalf",
+			"Name": "Art10EyeLHalf"
+		},
+		{
+			"Id": "Art10BrowLLow",
+			"Name": "Art10BrowLLow"
+		},
+		{
+			"Id": "Art10BrowLHigh",
+			"Name": "Art10BrowLHigh"
+		},
+		{
+			"Id": "Art10GazeXLow",
+			"Name": "Art10GazeXLow"
+		},
+		{
+			"Id": "Art10GazeXHigh",
+			"Name": "Art10GazeXHigh"
+		},
+		{
+			"Id": "Art10GazeYLow",
+			"Name": "Art10GazeYLow"
+		},
+		{
+			"Id": "Art10GazeYHigh",
+			"Name": "Art10GazeYHigh"
+		},
+		{
+			"Id": "Art10Mouth",
+			"Name": "Art10Mouth"
+		},
+		{
+			"Id": "Art10MouthFormLow",
+			"Name": "Art10MouthFormLow"
+		},
+		{
+			"Id": "Art10MouthFormHigh",
+			"Name": "Art10MouthFormHigh"
+		},
+		{
+			"Id": "Art11UpperSleeveR",
+			"Name": "Art11UpperSleeveR"
+		},
+		{
+			"Id": "Art11ForeSleeveR",
+			"Name": "Art11ForeSleeveR"
+		},
+		{
+			"Id": "Art11CuffR",
+			"Name": "Art11CuffR"
+		},
+		{
+			"Id": "Art11HandR",
+			"Name": "Art11HandR"
+		},
+		{
+			"Id": "Art11UpperSleeveL",
+			"Name": "Art11UpperSleeveL"
+		},
+		{
+			"Id": "Art11ForeSleeveL",
+			"Name": "Art11ForeSleeveL"
+		},
+		{
+			"Id": "Art11CuffL",
+			"Name": "Art11CuffL"
+		},
+		{
+			"Id": "Art11HandL",
+			"Name": "Art11HandL"
+		},
+		{
+			"Id": "Art11Face",
+			"Name": "Art11Face"
+		},
+		{
+			"Id": "Art11FrontHair",
+			"Name": "Art11FrontHair"
+		},
+		{
+			"Id": "Art11BackHair",
+			"Name": "Art11BackHair"
+		},
+		{
+			"Id": "Art11Collar",
+			"Name": "Art11Collar"
+		},
+		{
+			"Id": "Art11Base",
+			"Name": "Art11Base"
+		},
+		{
+			"Id": "Art11EyeR",
+			"Name": "Art11EyeR"
+		},
+		{
+			"Id": "Art11EyeRHalf",
+			"Name": "Art11EyeRHalf"
+		},
+		{
+			"Id": "Art11BrowRLow",
+			"Name": "Art11BrowRLow"
+		},
+		{
+			"Id": "Art11BrowRHigh",
+			"Name": "Art11BrowRHigh"
+		},
+		{
+			"Id": "Art11EyeL",
+			"Name": "Art11EyeL"
+		},
+		{
+			"Id": "Art11EyeLHalf",
+			"Name": "Art11EyeLHalf"
+		},
+		{
+			"Id": "Art11BrowLLow",
+			"Name": "Art11BrowLLow"
+		},
+		{
+			"Id": "Art11BrowLHigh",
+			"Name": "Art11BrowLHigh"
+		},
+		{
+			"Id": "Art11GazeXLow",
+			"Name": "Art11GazeXLow"
+		},
+		{
+			"Id": "Art11GazeXHigh",
+			"Name": "Art11GazeXHigh"
+		},
+		{
+			"Id": "Art11GazeYLow",
+			"Name": "Art11GazeYLow"
+		},
+		{
+			"Id": "Art11GazeYHigh",
+			"Name": "Art11GazeYHigh"
+		},
+		{
+			"Id": "Art11Mouth",
+			"Name": "Art11Mouth"
+		},
+		{
+			"Id": "Art11MouthFormLow",
+			"Name": "Art11MouthFormLow"
+		},
+		{
+			"Id": "Art11MouthFormHigh",
+			"Name": "Art11MouthFormHigh"
+		},
+		{
+			"Id": "Art12UpperSleeveR",
+			"Name": "Art12UpperSleeveR"
+		},
+		{
+			"Id": "Art12ForeSleeveR",
+			"Name": "Art12ForeSleeveR"
+		},
+		{
+			"Id": "Art12CuffR",
+			"Name": "Art12CuffR"
+		},
+		{
+			"Id": "Art12HandR",
+			"Name": "Art12HandR"
+		},
+		{
+			"Id": "Art12UpperSleeveL",
+			"Name": "Art12UpperSleeveL"
+		},
+		{
+			"Id": "Art12ForeSleeveL",
+			"Name": "Art12ForeSleeveL"
+		},
+		{
+			"Id": "Art12CuffL",
+			"Name": "Art12CuffL"
+		},
+		{
+			"Id": "Art12HandL",
+			"Name": "Art12HandL"
+		},
+		{
+			"Id": "Art12Face",
+			"Name": "Art12Face"
+		},
+		{
+			"Id": "Art12FrontHair",
+			"Name": "Art12FrontHair"
+		},
+		{
+			"Id": "Art12BackHair",
+			"Name": "Art12BackHair"
+		},
+		{
+			"Id": "Art12Collar",
+			"Name": "Art12Collar"
+		},
+		{
+			"Id": "Art12Base",
+			"Name": "Art12Base"
+		},
+		{
+			"Id": "Art12EyeR",
+			"Name": "Art12EyeR"
+		},
+		{
+			"Id": "Art12EyeRHalf",
+			"Name": "Art12EyeRHalf"
+		},
+		{
+			"Id": "Art12BrowRLow",
+			"Name": "Art12BrowRLow"
+		},
+		{
+			"Id": "Art12BrowRHigh",
+			"Name": "Art12BrowRHigh"
+		},
+		{
+			"Id": "Art12EyeL",
+			"Name": "Art12EyeL"
+		},
+		{
+			"Id": "Art12EyeLHalf",
+			"Name": "Art12EyeLHalf"
+		},
+		{
+			"Id": "Art12BrowLLow",
+			"Name": "Art12BrowLLow"
+		},
+		{
+			"Id": "Art12BrowLHigh",
+			"Name": "Art12BrowLHigh"
+		},
+		{
+			"Id": "Art12GazeXLow",
+			"Name": "Art12GazeXLow"
+		},
+		{
+			"Id": "Art12GazeXHigh",
+			"Name": "Art12GazeXHigh"
+		},
+		{
+			"Id": "Art12GazeYLow",
+			"Name": "Art12GazeYLow"
+		},
+		{
+			"Id": "Art12GazeYHigh",
+			"Name": "Art12GazeYHigh"
+		},
+		{
+			"Id": "Art12Mouth",
+			"Name": "Art12Mouth"
+		},
+		{
+			"Id": "Art12MouthFormLow",
+			"Name": "Art12MouthFormLow"
+		},
+		{
+			"Id": "Art12MouthFormHigh",
+			"Name": "Art12MouthFormHigh"
+		},
+		{
+			"Id": "Art13UpperSleeveR",
+			"Name": "Art13UpperSleeveR"
+		},
+		{
+			"Id": "Art13ForeSleeveR",
+			"Name": "Art13ForeSleeveR"
+		},
+		{
+			"Id": "Art13CuffR",
+			"Name": "Art13CuffR"
+		},
+		{
+			"Id": "Art13HandR",
+			"Name": "Art13HandR"
+		},
+		{
+			"Id": "Art13UpperSleeveL",
+			"Name": "Art13UpperSleeveL"
+		},
+		{
+			"Id": "Art13ForeSleeveL",
+			"Name": "Art13ForeSleeveL"
+		},
+		{
+			"Id": "Art13CuffL",
+			"Name": "Art13CuffL"
+		},
+		{
+			"Id": "Art13HandL",
+			"Name": "Art13HandL"
+		},
+		{
+			"Id": "Art13Face",
+			"Name": "Art13Face"
+		},
+		{
+			"Id": "Art13FrontHair",
+			"Name": "Art13FrontHair"
+		},
+		{
+			"Id": "Art13BackHair",
+			"Name": "Art13BackHair"
+		},
+		{
+			"Id": "Art13Collar",
+			"Name": "Art13Collar"
+		},
+		{
+			"Id": "Art13Base",
+			"Name": "Art13Base"
+		},
+		{
+			"Id": "Art13EyeR",
+			"Name": "Art13EyeR"
+		},
+		{
+			"Id": "Art13EyeRHalf",
+			"Name": "Art13EyeRHalf"
+		},
+		{
+			"Id": "Art13BrowRLow",
+			"Name": "Art13BrowRLow"
+		},
+		{
+			"Id": "Art13BrowRHigh",
+			"Name": "Art13BrowRHigh"
+		},
+		{
+			"Id": "Art13EyeL",
+			"Name": "Art13EyeL"
+		},
+		{
+			"Id": "Art13EyeLHalf",
+			"Name": "Art13EyeLHalf"
+		},
+		{
+			"Id": "Art13BrowLLow",
+			"Name": "Art13BrowLLow"
+		},
+		{
+			"Id": "Art13BrowLHigh",
+			"Name": "Art13BrowLHigh"
+		},
+		{
+			"Id": "Art13GazeXLow",
+			"Name": "Art13GazeXLow"
+		},
+		{
+			"Id": "Art13GazeXHigh",
+			"Name": "Art13GazeXHigh"
+		},
+		{
+			"Id": "Art13GazeYLow",
+			"Name": "Art13GazeYLow"
+		},
+		{
+			"Id": "Art13GazeYHigh",
+			"Name": "Art13GazeYHigh"
+		},
+		{
+			"Id": "Art13Mouth",
+			"Name": "Art13Mouth"
+		},
+		{
+			"Id": "Art13MouthFormLow",
+			"Name": "Art13MouthFormLow"
+		},
+		{
+			"Id": "Art13MouthFormHigh",
+			"Name": "Art13MouthFormHigh"
+		},
+		{
+			"Id": "Art14UpperSleeveR",
+			"Name": "Art14UpperSleeveR"
+		},
+		{
+			"Id": "Art14ForeSleeveR",
+			"Name": "Art14ForeSleeveR"
+		},
+		{
+			"Id": "Art14CuffR",
+			"Name": "Art14CuffR"
+		},
+		{
+			"Id": "Art14HandR",
+			"Name": "Art14HandR"
+		},
+		{
+			"Id": "Art14UpperSleeveL",
+			"Name": "Art14UpperSleeveL"
+		},
+		{
+			"Id": "Art14ForeSleeveL",
+			"Name": "Art14ForeSleeveL"
+		},
+		{
+			"Id": "Art14CuffL",
+			"Name": "Art14CuffL"
+		},
+		{
+			"Id": "Art14HandL",
+			"Name": "Art14HandL"
+		},
+		{
+			"Id": "Art14Face",
+			"Name": "Art14Face"
+		},
+		{
+			"Id": "Art14FrontHair",
+			"Name": "Art14FrontHair"
+		},
+		{
+			"Id": "Art14BackHair",
+			"Name": "Art14BackHair"
+		},
+		{
+			"Id": "Art14Collar",
+			"Name": "Art14Collar"
+		},
+		{
+			"Id": "Art14Base",
+			"Name": "Art14Base"
+		},
+		{
+			"Id": "Art14EyeR",
+			"Name": "Art14EyeR"
+		},
+		{
+			"Id": "Art14EyeRHalf",
+			"Name": "Art14EyeRHalf"
+		},
+		{
+			"Id": "Art14BrowRLow",
+			"Name": "Art14BrowRLow"
+		},
+		{
+			"Id": "Art14BrowRHigh",
+			"Name": "Art14BrowRHigh"
+		},
+		{
+			"Id": "Art14EyeL",
+			"Name": "Art14EyeL"
+		},
+		{
+			"Id": "Art14EyeLHalf",
+			"Name": "Art14EyeLHalf"
+		},
+		{
+			"Id": "Art14BrowLLow",
+			"Name": "Art14BrowLLow"
+		},
+		{
+			"Id": "Art14BrowLHigh",
+			"Name": "Art14BrowLHigh"
+		},
+		{
+			"Id": "Art14GazeXLow",
+			"Name": "Art14GazeXLow"
+		},
+		{
+			"Id": "Art14GazeXHigh",
+			"Name": "Art14GazeXHigh"
+		},
+		{
+			"Id": "Art14GazeYLow",
+			"Name": "Art14GazeYLow"
+		},
+		{
+			"Id": "Art14GazeYHigh",
+			"Name": "Art14GazeYHigh"
+		},
+		{
+			"Id": "Art14Mouth",
+			"Name": "Art14Mouth"
+		},
+		{
+			"Id": "Art14MouthFormLow",
+			"Name": "Art14MouthFormLow"
+		},
+		{
+			"Id": "Art14MouthFormHigh",
+			"Name": "Art14MouthFormHigh"
+		},
+		{
+			"Id": "Art15UpperSleeveR",
+			"Name": "Art15UpperSleeveR"
+		},
+		{
+			"Id": "Art15ForeSleeveR",
+			"Name": "Art15ForeSleeveR"
+		},
+		{
+			"Id": "Art15CuffR",
+			"Name": "Art15CuffR"
+		},
+		{
+			"Id": "Art15HandR",
+			"Name": "Art15HandR"
+		},
+		{
+			"Id": "Art15UpperSleeveL",
+			"Name": "Art15UpperSleeveL"
+		},
+		{
+			"Id": "Art15ForeSleeveL",
+			"Name": "Art15ForeSleeveL"
+		},
+		{
+			"Id": "Art15CuffL",
+			"Name": "Art15CuffL"
+		},
+		{
+			"Id": "Art15HandL",
+			"Name": "Art15HandL"
+		},
+		{
+			"Id": "Art15Face",
+			"Name": "Art15Face"
+		},
+		{
+			"Id": "Art15FrontHair",
+			"Name": "Art15FrontHair"
+		},
+		{
+			"Id": "Art15BackHair",
+			"Name": "Art15BackHair"
+		},
+		{
+			"Id": "Art15Collar",
+			"Name": "Art15Collar"
+		},
+		{
+			"Id": "Art15Base",
+			"Name": "Art15Base"
+		},
+		{
+			"Id": "Art15EyeR",
+			"Name": "Art15EyeR"
+		},
+		{
+			"Id": "Art15EyeRHalf",
+			"Name": "Art15EyeRHalf"
+		},
+		{
+			"Id": "Art15BrowRLow",
+			"Name": "Art15BrowRLow"
+		},
+		{
+			"Id": "Art15BrowRHigh",
+			"Name": "Art15BrowRHigh"
+		},
+		{
+			"Id": "Art15EyeL",
+			"Name": "Art15EyeL"
+		},
+		{
+			"Id": "Art15EyeLHalf",
+			"Name": "Art15EyeLHalf"
+		},
+		{
+			"Id": "Art15BrowLLow",
+			"Name": "Art15BrowLLow"
+		},
+		{
+			"Id": "Art15BrowLHigh",
+			"Name": "Art15BrowLHigh"
+		},
+		{
+			"Id": "Art15GazeXLow",
+			"Name": "Art15GazeXLow"
+		},
+		{
+			"Id": "Art15GazeXHigh",
+			"Name": "Art15GazeXHigh"
+		},
+		{
+			"Id": "Art15GazeYLow",
+			"Name": "Art15GazeYLow"
+		},
+		{
+			"Id": "Art15GazeYHigh",
+			"Name": "Art15GazeYHigh"
+		},
+		{
+			"Id": "Art15Mouth",
+			"Name": "Art15Mouth"
+		},
+		{
+			"Id": "Art15MouthFormLow",
+			"Name": "Art15MouthFormLow"
+		},
+		{
+			"Id": "Art15MouthFormHigh",
+			"Name": "Art15MouthFormHigh"
+		},
+		{
+			"Id": "Art16UpperSleeveR",
+			"Name": "Art16UpperSleeveR"
+		},
+		{
+			"Id": "Art16ForeSleeveR",
+			"Name": "Art16ForeSleeveR"
+		},
+		{
+			"Id": "Art16CuffR",
+			"Name": "Art16CuffR"
+		},
+		{
+			"Id": "Art16HandR",
+			"Name": "Art16HandR"
+		},
+		{
+			"Id": "Art16UpperSleeveL",
+			"Name": "Art16UpperSleeveL"
+		},
+		{
+			"Id": "Art16ForeSleeveL",
+			"Name": "Art16ForeSleeveL"
+		},
+		{
+			"Id": "Art16CuffL",
+			"Name": "Art16CuffL"
+		},
+		{
+			"Id": "Art16HandL",
+			"Name": "Art16HandL"
+		},
+		{
+			"Id": "Art16Face",
+			"Name": "Art16Face"
+		},
+		{
+			"Id": "Art16FrontHair",
+			"Name": "Art16FrontHair"
+		},
+		{
+			"Id": "Art16BackHair",
+			"Name": "Art16BackHair"
+		},
+		{
+			"Id": "Art16Collar",
+			"Name": "Art16Collar"
+		},
+		{
+			"Id": "Art16Base",
+			"Name": "Art16Base"
+		},
+		{
+			"Id": "Art16EyeR",
+			"Name": "Art16EyeR"
+		},
+		{
+			"Id": "Art16EyeRHalf",
+			"Name": "Art16EyeRHalf"
+		},
+		{
+			"Id": "Art16BrowRLow",
+			"Name": "Art16BrowRLow"
+		},
+		{
+			"Id": "Art16BrowRHigh",
+			"Name": "Art16BrowRHigh"
+		},
+		{
+			"Id": "Art16EyeL",
+			"Name": "Art16EyeL"
+		},
+		{
+			"Id": "Art16EyeLHalf",
+			"Name": "Art16EyeLHalf"
+		},
+		{
+			"Id": "Art16BrowLLow",
+			"Name": "Art16BrowLLow"
+		},
+		{
+			"Id": "Art16BrowLHigh",
+			"Name": "Art16BrowLHigh"
+		},
+		{
+			"Id": "Art16GazeXLow",
+			"Name": "Art16GazeXLow"
+		},
+		{
+			"Id": "Art16GazeXHigh",
+			"Name": "Art16GazeXHigh"
+		},
+		{
+			"Id": "Art16GazeYLow",
+			"Name": "Art16GazeYLow"
+		},
+		{
+			"Id": "Art16GazeYHigh",
+			"Name": "Art16GazeYHigh"
+		},
+		{
+			"Id": "Art16Mouth",
+			"Name": "Art16Mouth"
+		},
+		{
+			"Id": "Art16MouthFormLow",
+			"Name": "Art16MouthFormLow"
+		},
+		{
+			"Id": "Art16MouthFormHigh",
+			"Name": "Art16MouthFormHigh"
+		},
+		{
+			"Id": "Art17UpperSleeveR",
+			"Name": "Art17UpperSleeveR"
+		},
+		{
+			"Id": "Art17ForeSleeveR",
+			"Name": "Art17ForeSleeveR"
+		},
+		{
+			"Id": "Art17CuffR",
+			"Name": "Art17CuffR"
+		},
+		{
+			"Id": "Art17HandR",
+			"Name": "Art17HandR"
+		},
+		{
+			"Id": "Art17UpperSleeveL",
+			"Name": "Art17UpperSleeveL"
+		},
+		{
+			"Id": "Art17ForeSleeveL",
+			"Name": "Art17ForeSleeveL"
+		},
+		{
+			"Id": "Art17CuffL",
+			"Name": "Art17CuffL"
+		},
+		{
+			"Id": "Art17HandL",
+			"Name": "Art17HandL"
+		},
+		{
+			"Id": "Art17Face",
+			"Name": "Art17Face"
+		},
+		{
+			"Id": "Art17FrontHair",
+			"Name": "Art17FrontHair"
+		},
+		{
+			"Id": "Art17BackHair",
+			"Name": "Art17BackHair"
+		},
+		{
+			"Id": "Art17Collar",
+			"Name": "Art17Collar"
+		},
+		{
+			"Id": "Art17Base",
+			"Name": "Art17Base"
+		},
+		{
+			"Id": "Art17EyeR",
+			"Name": "Art17EyeR"
+		},
+		{
+			"Id": "Art17EyeRHalf",
+			"Name": "Art17EyeRHalf"
+		},
+		{
+			"Id": "Art17BrowRLow",
+			"Name": "Art17BrowRLow"
+		},
+		{
+			"Id": "Art17BrowRHigh",
+			"Name": "Art17BrowRHigh"
+		},
+		{
+			"Id": "Art17EyeL",
+			"Name": "Art17EyeL"
+		},
+		{
+			"Id": "Art17EyeLHalf",
+			"Name": "Art17EyeLHalf"
+		},
+		{
+			"Id": "Art17BrowLLow",
+			"Name": "Art17BrowLLow"
+		},
+		{
+			"Id": "Art17BrowLHigh",
+			"Name": "Art17BrowLHigh"
+		},
+		{
+			"Id": "Art17GazeXLow",
+			"Name": "Art17GazeXLow"
+		},
+		{
+			"Id": "Art17GazeXHigh",
+			"Name": "Art17GazeXHigh"
+		},
+		{
+			"Id": "Art17GazeYLow",
+			"Name": "Art17GazeYLow"
+		},
+		{
+			"Id": "Art17GazeYHigh",
+			"Name": "Art17GazeYHigh"
+		},
+		{
+			"Id": "Art17Mouth",
+			"Name": "Art17Mouth"
+		},
+		{
+			"Id": "Art17MouthFormLow",
+			"Name": "Art17MouthFormLow"
+		},
+		{
+			"Id": "Art17MouthFormHigh",
+			"Name": "Art17MouthFormHigh"
+		},
+		{
+			"Id": "Art18UpperSleeveR",
+			"Name": "Art18UpperSleeveR"
+		},
+		{
+			"Id": "Art18ForeSleeveR",
+			"Name": "Art18ForeSleeveR"
+		},
+		{
+			"Id": "Art18CuffR",
+			"Name": "Art18CuffR"
+		},
+		{
+			"Id": "Art18HandR",
+			"Name": "Art18HandR"
+		},
+		{
+			"Id": "Art18UpperSleeveL",
+			"Name": "Art18UpperSleeveL"
+		},
+		{
+			"Id": "Art18ForeSleeveL",
+			"Name": "Art18ForeSleeveL"
+		},
+		{
+			"Id": "Art18CuffL",
+			"Name": "Art18CuffL"
+		},
+		{
+			"Id": "Art18HandL",
+			"Name": "Art18HandL"
+		},
+		{
+			"Id": "Art18Face",
+			"Name": "Art18Face"
+		},
+		{
+			"Id": "Art18FrontHair",
+			"Name": "Art18FrontHair"
+		},
+		{
+			"Id": "Art18BackHair",
+			"Name": "Art18BackHair"
+		},
+		{
+			"Id": "Art18Collar",
+			"Name": "Art18Collar"
+		},
+		{
+			"Id": "Art18Base",
+			"Name": "Art18Base"
+		},
+		{
+			"Id": "Art18EyeR",
+			"Name": "Art18EyeR"
+		},
+		{
+			"Id": "Art18EyeRHalf",
+			"Name": "Art18EyeRHalf"
+		},
+		{
+			"Id": "Art18BrowRLow",
+			"Name": "Art18BrowRLow"
+		},
+		{
+			"Id": "Art18BrowRHigh",
+			"Name": "Art18BrowRHigh"
+		},
+		{
+			"Id": "Art18EyeL",
+			"Name": "Art18EyeL"
+		},
+		{
+			"Id": "Art18EyeLHalf",
+			"Name": "Art18EyeLHalf"
+		},
+		{
+			"Id": "Art18BrowLLow",
+			"Name": "Art18BrowLLow"
+		},
+		{
+			"Id": "Art18BrowLHigh",
+			"Name": "Art18BrowLHigh"
+		},
+		{
+			"Id": "Art18GazeXLow",
+			"Name": "Art18GazeXLow"
+		},
+		{
+			"Id": "Art18GazeXHigh",
+			"Name": "Art18GazeXHigh"
+		},
+		{
+			"Id": "Art18GazeYLow",
+			"Name": "Art18GazeYLow"
+		},
+		{
+			"Id": "Art18GazeYHigh",
+			"Name": "Art18GazeYHigh"
+		},
+		{
+			"Id": "Art18Mouth",
+			"Name": "Art18Mouth"
+		},
+		{
+			"Id": "Art18MouthFormLow",
+			"Name": "Art18MouthFormLow"
+		},
+		{
+			"Id": "Art18MouthFormHigh",
+			"Name": "Art18MouthFormHigh"
+		},
+		{
+			"Id": "Art19UpperSleeveR",
+			"Name": "Art19UpperSleeveR"
+		},
+		{
+			"Id": "Art19ForeSleeveR",
+			"Name": "Art19ForeSleeveR"
+		},
+		{
+			"Id": "Art19CuffR",
+			"Name": "Art19CuffR"
+		},
+		{
+			"Id": "Art19HandR",
+			"Name": "Art19HandR"
+		},
+		{
+			"Id": "Art19UpperSleeveL",
+			"Name": "Art19UpperSleeveL"
+		},
+		{
+			"Id": "Art19ForeSleeveL",
+			"Name": "Art19ForeSleeveL"
+		},
+		{
+			"Id": "Art19CuffL",
+			"Name": "Art19CuffL"
+		},
+		{
+			"Id": "Art19HandL",
+			"Name": "Art19HandL"
+		},
+		{
+			"Id": "Art19Face",
+			"Name": "Art19Face"
+		},
+		{
+			"Id": "Art19FrontHair",
+			"Name": "Art19FrontHair"
+		},
+		{
+			"Id": "Art19BackHair",
+			"Name": "Art19BackHair"
+		},
+		{
+			"Id": "Art19Collar",
+			"Name": "Art19Collar"
+		},
+		{
+			"Id": "Art19Base",
+			"Name": "Art19Base"
+		},
+		{
+			"Id": "Art19EyeR",
+			"Name": "Art19EyeR"
+		},
+		{
+			"Id": "Art19EyeRHalf",
+			"Name": "Art19EyeRHalf"
+		},
+		{
+			"Id": "Art19BrowRLow",
+			"Name": "Art19BrowRLow"
+		},
+		{
+			"Id": "Art19BrowRHigh",
+			"Name": "Art19BrowRHigh"
+		},
+		{
+			"Id": "Art19EyeL",
+			"Name": "Art19EyeL"
+		},
+		{
+			"Id": "Art19EyeLHalf",
+			"Name": "Art19EyeLHalf"
+		},
+		{
+			"Id": "Art19BrowLLow",
+			"Name": "Art19BrowLLow"
+		},
+		{
+			"Id": "Art19BrowLHigh",
+			"Name": "Art19BrowLHigh"
+		},
+		{
+			"Id": "Art19GazeXLow",
+			"Name": "Art19GazeXLow"
+		},
+		{
+			"Id": "Art19GazeXHigh",
+			"Name": "Art19GazeXHigh"
+		},
+		{
+			"Id": "Art19GazeYLow",
+			"Name": "Art19GazeYLow"
+		},
+		{
+			"Id": "Art19GazeYHigh",
+			"Name": "Art19GazeYHigh"
+		},
+		{
+			"Id": "Art19Mouth",
+			"Name": "Art19Mouth"
+		},
+		{
+			"Id": "Art19MouthFormLow",
+			"Name": "Art19MouthFormLow"
+		},
+		{
+			"Id": "Art19MouthFormHigh",
+			"Name": "Art19MouthFormHigh"
+		},
+		{
+			"Id": "Art20UpperSleeveR",
+			"Name": "Art20UpperSleeveR"
+		},
+		{
+			"Id": "Art20ForeSleeveR",
+			"Name": "Art20ForeSleeveR"
+		},
+		{
+			"Id": "Art20CuffR",
+			"Name": "Art20CuffR"
+		},
+		{
+			"Id": "Art20HandR",
+			"Name": "Art20HandR"
+		},
+		{
+			"Id": "Art20UpperSleeveL",
+			"Name": "Art20UpperSleeveL"
+		},
+		{
+			"Id": "Art20ForeSleeveL",
+			"Name": "Art20ForeSleeveL"
+		},
+		{
+			"Id": "Art20CuffL",
+			"Name": "Art20CuffL"
+		},
+		{
+			"Id": "Art20HandL",
+			"Name": "Art20HandL"
+		},
+		{
+			"Id": "Art20Face",
+			"Name": "Art20Face"
+		},
+		{
+			"Id": "Art20FrontHair",
+			"Name": "Art20FrontHair"
+		},
+		{
+			"Id": "Art20BackHair",
+			"Name": "Art20BackHair"
+		},
+		{
+			"Id": "Art20Collar",
+			"Name": "Art20Collar"
+		},
+		{
+			"Id": "Art20Base",
+			"Name": "Art20Base"
+		},
+		{
+			"Id": "Art20EyeR",
+			"Name": "Art20EyeR"
+		},
+		{
+			"Id": "Art20EyeRHalf",
+			"Name": "Art20EyeRHalf"
+		},
+		{
+			"Id": "Art20BrowRLow",
+			"Name": "Art20BrowRLow"
+		},
+		{
+			"Id": "Art20BrowRHigh",
+			"Name": "Art20BrowRHigh"
+		},
+		{
+			"Id": "Art20EyeL",
+			"Name": "Art20EyeL"
+		},
+		{
+			"Id": "Art20EyeLHalf",
+			"Name": "Art20EyeLHalf"
+		},
+		{
+			"Id": "Art20BrowLLow",
+			"Name": "Art20BrowLLow"
+		},
+		{
+			"Id": "Art20BrowLHigh",
+			"Name": "Art20BrowLHigh"
+		},
+		{
+			"Id": "Art20GazeXLow",
+			"Name": "Art20GazeXLow"
+		},
+		{
+			"Id": "Art20GazeXHigh",
+			"Name": "Art20GazeXHigh"
+		},
+		{
+			"Id": "Art20GazeYLow",
+			"Name": "Art20GazeYLow"
+		},
+		{
+			"Id": "Art20GazeYHigh",
+			"Name": "Art20GazeYHigh"
+		},
+		{
+			"Id": "Art20Mouth",
+			"Name": "Art20Mouth"
+		},
+		{
+			"Id": "Art20MouthFormLow",
+			"Name": "Art20MouthFormLow"
+		},
+		{
+			"Id": "Art20MouthFormHigh",
+			"Name": "Art20MouthFormHigh"
+		}
+	]
+}
