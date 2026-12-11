@@ -174,6 +174,8 @@ v10・v11の配布ZIPに含まれる `.vtube.json` の `ParameterSettings` を�
 
 [表情表示と通常顔への復帰の実機比較画像](art-revision-v1/preview/six-expressions-vts-native.png)。試験に使用したVTube Studio用ZIPのSHA-256は `17cd2ec95e6a91affcfe14502b0ed52254c12821b90fdaff7a900467c9f1291f` です。比較画像はVTube Studioのモデル表示を使用しています。
 
+[6表情版のVTube Studio用モデル・Cubism編集原本・再生成用ソース](art-revision-v1/six-expressions/README.md)
+
 ### 後日の実機確認項目
 
 - **表情を表示したままのまばたき（未確認）**。通常顔と各表情で、実カメラの `EyeOpenLeft`・`EyeOpenRight` と、モデルの `ParamEyeLOpen`・`ParamEyeROpen`、画面上の目の開閉を照合します。左右を別々に確認し、細める表情では開眼入力への倍率が効き、閉眼入力で閉じるかを見ます。「笑い」は両目を閉じた表情のため、意図した閉眼が続くかを別に確認します。
