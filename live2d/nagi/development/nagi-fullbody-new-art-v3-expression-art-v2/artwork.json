@@ -1,0 +1,418 @@
+[
+  {
+    "file": "art/face-x-minus16.png",
+    "label": "画面左　大",
+    "sheet": "sheets/angles.png",
+    "source_box": [
+      0,
+      0,
+      512,
+      504
+    ],
+    "scale_ratio": 1.00356,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "bow"
+  },
+  {
+    "file": "art/face-x-minus08.png",
+    "label": "画面左　小",
+    "sheet": "sheets/angles.png",
+    "source_box": [
+      512,
+      0,
+      1024,
+      504
+    ],
+    "scale_ratio": 0.97917,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "bow"
+  },
+  {
+    "file": "art/face-x-zero.png",
+    "label": "正面",
+    "sheet": "sheets/angles.png",
+    "source_box": [
+      1024,
+      0,
+      1536,
+      504
+    ],
+    "scale_ratio": 0.97241,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "bow"
+  },
+  {
+    "file": "art/face-x-plus16.png",
+    "label": "画面右　大",
+    "sheet": "sheets/angles.png",
+    "source_box": [
+      512,
+      512,
+      1024,
+      1016
+    ],
+    "scale_ratio": 1.0,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "bow"
+  },
+  {
+    "file": "art/neutral.png",
+    "label": "通常顔",
+    "sheet": "sheets/expressions-a.png",
+    "source_box": [
+      0,
+      0,
+      600,
+      652
+    ],
+    "scale_ratio": 0.73822,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/thinking-50.png",
+    "label": "少し考える　中間",
+    "sheet": "sheets/expressions-a.png",
+    "source_box": [
+      600,
+      0,
+      1199,
+      652
+    ],
+    "scale_ratio": 0.74603,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/thinking-100.png",
+    "label": "少し考える　決め形",
+    "sheet": "sheets/expressions-a.png",
+    "source_box": [
+      0,
+      656,
+      600,
+      1312
+    ],
+    "scale_ratio": 0.74801,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/surprise-50.png",
+    "label": "静かに驚く　中間",
+    "sheet": "sheets/expressions-a.png",
+    "source_box": [
+      600,
+      656,
+      1199,
+      1312
+    ],
+    "scale_ratio": 0.73629,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/surprise-100.png",
+    "label": "静かに驚く　決め形",
+    "sheet": "sheets/expressions-b.png",
+    "source_box": [
+      0,
+      0,
+      591,
+      635
+    ],
+    "scale_ratio": 0.76011,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/relieved-50.png",
+    "label": "安心して笑う　中間",
+    "sheet": "sheets/expressions-b.png",
+    "source_box": [
+      591,
+      0,
+      1183,
+      635
+    ],
+    "scale_ratio": 0.76011,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/relieved-100.png",
+    "label": "安心して笑う　決め形",
+    "sheet": "sheets/expressions-b.png",
+    "source_box": [
+      0,
+      657,
+      591,
+      1312
+    ],
+    "scale_ratio": 0.76216,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/relieved-speaking.png",
+    "label": "安心した表情で発話",
+    "sheet": "sheets/expressions-b.png",
+    "source_box": [
+      591,
+      657,
+      1183,
+      1312
+    ],
+    "scale_ratio": 0.76423,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/mouth-000.png",
+    "label": "開口 0.00",
+    "sheet": "sheets/mouth.png",
+    "source_box": [
+      0,
+      0,
+      512,
+      504
+    ],
+    "scale_ratio": 0.98947,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/mouth-018.png",
+    "label": "開口 0.18",
+    "sheet": "sheets/mouth.png",
+    "source_box": [
+      512,
+      0,
+      1024,
+      504
+    ],
+    "scale_ratio": 0.98947,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/mouth-042.png",
+    "label": "開口 0.42",
+    "sheet": "sheets/mouth.png",
+    "source_box": [
+      1024,
+      0,
+      1536,
+      504
+    ],
+    "scale_ratio": 0.98947,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/mouth-070.png",
+    "label": "開口 0.70",
+    "sheet": "sheets/mouth.png",
+    "source_box": [
+      0,
+      512,
+      512,
+      1016
+    ],
+    "scale_ratio": 0.99296,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/mouth-100.png",
+    "label": "開口 1.00",
+    "sheet": "sheets/mouth.png",
+    "source_box": [
+      512,
+      512,
+      1024,
+      1016
+    ],
+    "scale_ratio": 0.99296,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/blink-half.png",
+    "label": "半目",
+    "sheet": "sheets/blink.png",
+    "source_box": [
+      0,
+      0,
+      512,
+      505
+    ],
+    "scale_ratio": 0.92459,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/blink-both.png",
+    "label": "両目閉じ",
+    "sheet": "sheets/blink.png",
+    "source_box": [
+      512,
+      0,
+      1024,
+      505
+    ],
+    "scale_ratio": 0.92459,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/blink-left.png",
+    "label": "左目閉じ（画面右）",
+    "sheet": "sheets/blink.png",
+    "source_box": [
+      1024,
+      0,
+      1536,
+      505
+    ],
+    "scale_ratio": 0.92459,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/blink-right.png",
+    "label": "右目閉じ（画面左）",
+    "sheet": "sheets/blink.png",
+    "source_box": [
+      0,
+      512,
+      512,
+      1015
+    ],
+    "scale_ratio": 0.94,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/gaze-left.png",
+    "label": "視線　画面左",
+    "sheet": "sheets/gaze.png",
+    "source_box": [
+      0,
+      0,
+      512,
+      505
+    ],
+    "scale_ratio": 0.96575,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/gaze-right.png",
+    "label": "視線　画面右",
+    "sheet": "sheets/gaze.png",
+    "source_box": [
+      512,
+      0,
+      1024,
+      505
+    ],
+    "scale_ratio": 0.96575,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/gaze-up.png",
+    "label": "視線　上",
+    "sheet": "sheets/gaze.png",
+    "source_box": [
+      1024,
+      0,
+      1536,
+      505
+    ],
+    "scale_ratio": 0.96575,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/gaze-down.png",
+    "label": "視線　下",
+    "sheet": "sheets/gaze.png",
+    "source_box": [
+      0,
+      512,
+      512,
+      1015
+    ],
+    "scale_ratio": 0.96575,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "nose"
+  },
+  {
+    "file": "art/face-x-plus08.png",
+    "label": "画面右　小",
+    "sheet": "sheets/angle-right-small.png",
+    "source_box": [
+      0,
+      0,
+      1254,
+      1254
+    ],
+    "scale_ratio": 0.37057,
+    "head_crown_y": 18,
+    "chin_y": 300,
+    "alignment_x": 260,
+    "alignment_anchor": "bow"
+  }
+]
