@@ -207,3 +207,27 @@ v10・v11の配布ZIPに含まれる `.vtube.json` の `ParameterSettings` を�
 両試行とも共通の `ParamKurumiExtraPose` は再生開始前から終了後まで0でした。足元は開始前の靴の画像と各フレームを照合しました。確認範囲は、左右の重心移動の再生と通常待機への復帰です。
 
 実機確認に使用したVTube Studio用ZIPのSHA-256は `a7747ed6ea974c53d0c2c422004e75817bcfd58e44e994e80c36293a7d86d6e7` です。
+
+<a id="art-revision-voiced-motion-introduction"></a>
+
+## 原画修正版 音声入り動作紹介
+
+2026年12月11日（JST）、三輪くるみの全身モデルを、四国めたんのナレーションで紹介する29.5秒の動画を制作しました。全編で全身を左に置き、右には動作に応じて上半身、腰・足元、顔の拡大を表示します。
+
+[小坂こよみ全身原画版v9の字幕](../../koyomi/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.vtt)では、自己紹介、手振り、手のひらを上に向ける説明、おじぎの後に、口の動きと重心移動を紹介します。[瀬尾凪全身トラッキングv17の制作記録](../../nagi/development/nagi-fullbody-temple-v17/README.md#動作紹介動画)では、同じ流れで身振りを紹介し、最後に顔の向き、視線、まばたきを拡大します。くるみ版はこの流れと全身・拡大を並べる画面構成を参考に、指差しを手振りの後に加え、終盤は足元を保つ左右の重心移動と待機への復帰を見せてから顔と表情を拡大します。
+
+| 開始時刻 | 紹介する内容 |
+| --- | --- |
+| 0.00秒 | 自己紹介 |
+| 3.20秒 | 手振りであいさつ |
+| 6.80秒 | 指差し |
+| 10.40秒 | 手のひらを上に向けて説明 |
+| 14.80秒 | お礼のおじぎ |
+| 18.70秒 | 左右の重心移動と待機復帰 |
+| 23.70秒 | 顔の左右向き、まばたき、口の動き |
+
+[音声入り動画（MP4）](art-revision-v1/introduction/kurumi-live2d-motion-introduction.mp4) · [日本語字幕（WebVTT）](art-revision-v1/introduction/kurumi-live2d-motion-introduction.vtt) · [台本](art-revision-v1/introduction/kurumi-live2d-motion-introduction-scenario.md)
+
+[待機復帰修正版](#art-revision-weight-shift-idle-return-vts-check) `kurumi-art-expressions-shift-idle-fix` の映像をCubism Coreで描画しました。ナレーションから口の開きと字幕を同じ時間軸に配置し、全身原画を表示する区間は原画の口形を優先します。1280 × 720、30 fpsの動画を全尺デコードし、合成元とMP4内の音声を8区間で照合して時間ずれがないことを確認しました。
+
+キャラクター・採用原画は、こまいろ日和 / Komairo Hiyori。音声は新規合成した **VOICEVOX:四国めたん（ノーマル）** で、モデルや独自の映像素材に適用されるCC BY 4.0とは利用条件が異なります。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [四国めたんの利用ガイドライン](https://zunko.jp/guideline.html)
