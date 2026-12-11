@@ -1,0 +1,874 @@
+{
+  "canvas_px": [
+    640,
+    1024
+  ],
+  "source": "nagi-fullbody-new-art-v2/art",
+  "idle": {
+    "top": 51,
+    "floor": 982,
+    "feet": [
+      286.5,
+      352.5
+    ],
+    "waist": 389,
+    "hem": 578,
+    "head": 319.5,
+    "ribbon": [
+      323.0,
+      258.0
+    ],
+    "hem_center": 318.0,
+    "hem_width": 182.0
+  },
+  "poses": {
+    "bow-01": {
+      "before": {
+        "top": 57,
+        "floor": 982,
+        "feet": [
+          288.0,
+          349.5
+        ],
+        "waist": 383,
+        "hem": 572,
+        "head": 319.5,
+        "ribbon": [
+          321.0,
+          254.0
+        ],
+        "hem_center": 320.0,
+        "hem_width": 192.0
+      },
+      "target": {
+        "top": 57,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          254.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182
+      },
+      "after": {
+        "top": 57,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          254.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      }
+    },
+    "bow-02": {
+      "before": {
+        "top": 77,
+        "floor": 982,
+        "feet": [
+          287.0,
+          350.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.0,
+        "ribbon": [
+          320.0,
+          274.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 178.0
+      },
+      "target": {
+        "top": 77,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          274.0
+        ],
+        "waist": 390,
+        "hem": 579,
+        "hem_center": 318.0,
+        "hem_width": 180
+      },
+      "after": {
+        "top": 77,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 390,
+        "hem": 579,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          274.0
+        ],
+        "hem_center": 318.21999999999997,
+        "hem_width": 180.43999999999994
+      }
+    },
+    "bow-03": {
+      "before": {
+        "top": 118,
+        "floor": 982,
+        "feet": [
+          287.0,
+          350.5
+        ],
+        "waist": 395,
+        "hem": 584,
+        "head": 315.5,
+        "ribbon": [
+          318.0,
+          307.0
+        ],
+        "hem_center": 317.5,
+        "hem_width": 191.0
+      },
+      "target": {
+        "top": 118,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          307.0
+        ],
+        "waist": 393,
+        "hem": 582,
+        "hem_center": 318.0,
+        "hem_width": 179
+      },
+      "after": {
+        "top": 118,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 393,
+        "hem": 582,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          307.0
+        ],
+        "hem_center": 318.5,
+        "hem_width": 179.59999999999997
+      }
+    },
+    "bow-04": {
+      "before": {
+        "top": 96,
+        "floor": 982,
+        "feet": [
+          287.0,
+          350.5
+        ],
+        "waist": 394,
+        "hem": 583,
+        "head": 316.0,
+        "ribbon": [
+          318.5,
+          294.0
+        ],
+        "hem_center": 317.2,
+        "hem_width": 178.39999999999998
+      },
+      "target": {
+        "top": 96,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          294.0
+        ],
+        "waist": 391,
+        "hem": 580,
+        "hem_center": 318.0,
+        "hem_width": 181
+      },
+      "after": {
+        "top": 96,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 391,
+        "hem": 580,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          294.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 180.51999999999998
+      }
+    },
+    "explain-01": {
+      "before": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          287.0,
+          352.0
+        ],
+        "waist": 366,
+        "hem": 555,
+        "head": 317.5,
+        "ribbon": [
+          322.0,
+          243.0
+        ],
+        "hem_center": 319.0,
+        "hem_width": 178.0
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          323.5,
+          257.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      }
+    },
+    "explain-02": {
+      "before": {
+        "top": 50,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 366,
+        "hem": 555,
+        "head": 320.5,
+        "ribbon": [
+          325.0,
+          243.0
+        ],
+        "hem_center": 318.5,
+        "hem_width": 189.0
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          322.0,
+          257.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      }
+    },
+    "explain-03": {
+      "before": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          287.0,
+          352.0
+        ],
+        "waist": 366,
+        "hem": 555,
+        "head": 319.5,
+        "ribbon": [
+          324.0,
+          243.0
+        ],
+        "hem_center": 317.30999999999995,
+        "hem_width": 180.6199999999999
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          256.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      }
+    },
+    "explain-04": {
+      "before": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          287.5,
+          352.5
+        ],
+        "waist": 366,
+        "hem": 555,
+        "head": 319.0,
+        "ribbon": [
+          323.0,
+          243.0
+        ],
+        "hem_center": 317.5,
+        "hem_width": 181.0
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          257.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      }
+    },
+    "shift-01": {
+      "before": {
+        "top": 50,
+        "floor": 982,
+        "feet": [
+          287.0,
+          352.0
+        ],
+        "waist": 377,
+        "hem": 566,
+        "head": 319.0,
+        "ribbon": [
+          323.0,
+          250.0
+        ],
+        "hem_center": 318.5,
+        "hem_width": 183.07999999999996
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 315.5,
+        "ribbon": [
+          319.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 314.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 315.5,
+        "ribbon": [
+          318.0,
+          258.0
+        ],
+        "hem_center": 314.09000000000003,
+        "hem_width": 182.18000000000006
+      }
+    },
+    "shift-02": {
+      "before": {
+        "top": 49,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 378,
+        "hem": 567,
+        "head": 304.0,
+        "ribbon": [
+          307.0,
+          250.0
+        ],
+        "hem_center": 301.0,
+        "hem_width": 176.0
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 304.5,
+        "ribbon": [
+          308.0,
+          257.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 303.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 304.5,
+        "ribbon": [
+          308.0,
+          257.0
+        ],
+        "hem_center": 303.0,
+        "hem_width": 182.0
+      }
+    },
+    "shift-03": {
+      "before": {
+        "top": 49,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 376,
+        "hem": 565,
+        "head": 319.5,
+        "ribbon": [
+          321.0,
+          247.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          257.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      }
+    },
+    "shift-04": {
+      "before": {
+        "top": 50,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 377,
+        "hem": 566,
+        "head": 327.0,
+        "ribbon": [
+          335.0,
+          249.0
+        ],
+        "hem_center": 332.09000000000003,
+        "hem_width": 177.82
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 334.5,
+        "ribbon": [
+          338.0,
+          257.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 333.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 334.5,
+        "ribbon": [
+          338.0,
+          256.0
+        ],
+        "hem_center": 333.0,
+        "hem_width": 182.0
+      }
+    },
+    "wave-01": {
+      "before": {
+        "top": 52,
+        "floor": 982,
+        "feet": [
+          286.0,
+          352.5
+        ],
+        "waist": 374,
+        "hem": 563,
+        "head": 318.5,
+        "ribbon": [
+          324.0,
+          246.0
+        ],
+        "hem_center": 319.0,
+        "hem_width": 188.0
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          256.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      }
+    },
+    "wave-02": {
+      "before": {
+        "top": 52,
+        "floor": 982,
+        "feet": [
+          287.0,
+          352.5
+        ],
+        "waist": 374,
+        "hem": 563,
+        "head": 318.5,
+        "ribbon": [
+          322.0,
+          247.0
+        ],
+        "hem_center": 317.0,
+        "hem_width": 186.0
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          257.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      }
+    },
+    "wave-03": {
+      "before": {
+        "top": 52,
+        "floor": 982,
+        "feet": [
+          286.0,
+          352.0
+        ],
+        "waist": 374,
+        "hem": 563,
+        "head": 315.0,
+        "ribbon": [
+          319.0,
+          246.0
+        ],
+        "hem_center": 316.15,
+        "hem_width": 190.29999999999995
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          257.0
+        ],
+        "hem_center": 318.32,
+        "hem_width": 181.36
+      }
+    },
+    "wave-04": {
+      "before": {
+        "top": 52,
+        "floor": 982,
+        "feet": [
+          286.0,
+          352.5
+        ],
+        "waist": 374,
+        "hem": 563,
+        "head": 317.0,
+        "ribbon": [
+          322.0,
+          246.0
+        ],
+        "hem_center": 321.0,
+        "hem_width": 180.0
+      },
+      "target": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          258.0
+        ],
+        "waist": 389,
+        "hem": 578,
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      },
+      "after": {
+        "top": 51,
+        "floor": 982,
+        "feet": [
+          286.5,
+          352.5
+        ],
+        "waist": 389,
+        "hem": 578,
+        "head": 319.5,
+        "ribbon": [
+          323.0,
+          257.0
+        ],
+        "hem_center": 318.0,
+        "hem_width": 182.0
+      }
+    }
+  }
+}
