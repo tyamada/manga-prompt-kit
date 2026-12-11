@@ -1,0 +1,1699 @@
+{
+  "bow-01": {
+    "source_sha256": "905890793955e3582c5b89f22784ec22e7aed7e3dba7fdc56e8d9ed70b78a3cc",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          254.5399932861328,
+          259.5500030517578
+        ],
+        "elbow": [
+          244.72999572753906,
+          378.489990234375
+        ],
+        "wrist": [
+          241.9601990426067,
+          499.6003300469042
+        ]
+      },
+      "L": {
+        "shoulder": [
+          389.67999267578125,
+          270.79998779296875
+        ],
+        "elbow": [
+          402.30999755859375,
+          381.29998779296875
+        ],
+        "wrist": [
+          393.2328139185621,
+          500.6113188410079
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5024,
+      "Hairline_UnderBangs": 5527,
+      "Collar_UnderLocks": 533,
+      "Blouse_UnderLocks": 2235,
+      "Face_UnderFeatures": 867,
+      "UpperArmSkin_UnderSleeve_R": 3963,
+      "ForearmSkin_UnderSleeve_R": 2304,
+      "WristSkin_UnderCuff_R": 262,
+      "ShoulderBlouse_UnderSleeve_R": 97,
+      "ForeSleeve_ElbowOverlap_R": 486,
+      "ForeSleeve_CuffOverlap_R": 227,
+      "UpperArmSkin_UnderSleeve_L": 3155,
+      "ForearmSkin_UnderSleeve_L": 2015,
+      "WristSkin_UnderCuff_L": 238,
+      "ShoulderBlouse_UnderSleeve_L": 178,
+      "ForeSleeve_ElbowOverlap_L": 394,
+      "ForeSleeve_CuffOverlap_L": 224
+    }
+  },
+  "bow-02": {
+    "source_sha256": "b5e0215e1b715ea2403420544e046ca5b359dca8ade26ed4ebdf886c732b7dc0",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          254.3000030517578,
+          270.79998779296875
+        ],
+        "elbow": [
+          253.8699951171875,
+          389.739990234375
+        ],
+        "wrist": [
+          262.78888919094743,
+          499.60930298316555
+        ]
+      },
+      "L": {
+        "shoulder": [
+          395.07000732421875,
+          273.6199951171875
+        ],
+        "elbow": [
+          392.70001220703125,
+          386.92999267578125
+        ],
+        "wrist": [
+          377.3126644504903,
+          499.6204536269701
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5252,
+      "Hairline_UnderBangs": 6676,
+      "Collar_UnderLocks": 509,
+      "Blouse_UnderLocks": 2139,
+      "Face_UnderFeatures": 863,
+      "UpperArmSkin_UnderSleeve_R": 3963,
+      "ForearmSkin_UnderSleeve_R": 2073,
+      "WristSkin_UnderCuff_R": 233,
+      "ShoulderBlouse_UnderSleeve_R": 172,
+      "ForeSleeve_ElbowOverlap_R": 489,
+      "ForeSleeve_CuffOverlap_R": 271,
+      "UpperArmSkin_UnderSleeve_L": 3375,
+      "ForearmSkin_UnderSleeve_L": 2073,
+      "WristSkin_UnderCuff_L": 241,
+      "ShoulderBlouse_UnderSleeve_L": 183,
+      "ForeSleeve_ElbowOverlap_L": 433,
+      "ForeSleeve_CuffOverlap_L": 274
+    }
+  },
+  "bow-03": {
+    "source_sha256": "2b351d992384ad1e282fb11ea8252b5642046d89b7ae0c6cb904ef3cf7dd10e5",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 4,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          250.5500030517578,
+          285.80999755859375
+        ],
+        "elbow": [
+          256.69000244140625,
+          398.17999267578125
+        ],
+        "wrist": [
+          275.5951590549057,
+          501.6343914505618
+        ]
+      },
+      "L": {
+        "shoulder": [
+          385.70001220703125,
+          285.80999755859375
+        ],
+        "elbow": [
+          381.44000244140625,
+          397.25
+        ],
+        "wrist": [
+          360.4336310157577,
+          501.6394991755619
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5315,
+      "Hairline_UnderBangs": 7230,
+      "Collar_UnderLocks": 517,
+      "Blouse_UnderLocks": 1602,
+      "Face_UnderFeatures": 671,
+      "UpperArmSkin_UnderSleeve_R": 3701,
+      "ForearmSkin_UnderSleeve_R": 1955,
+      "WristSkin_UnderCuff_R": 220,
+      "ShoulderBlouse_UnderSleeve_R": 185,
+      "ForeSleeve_ElbowOverlap_R": 463,
+      "ForeSleeve_CuffOverlap_R": 265,
+      "UpperArmSkin_UnderSleeve_L": 3641,
+      "ForearmSkin_UnderSleeve_L": 1969,
+      "WristSkin_UnderCuff_L": 217,
+      "ShoulderBlouse_UnderSleeve_L": 198,
+      "ForeSleeve_ElbowOverlap_L": 458,
+      "ForeSleeve_CuffOverlap_L": 263
+    }
+  },
+  "bow-04": {
+    "source_sha256": "872227d24e3bcfe379fffb155ada4752ecd93898faaa5221422d62601e79524f",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 4,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          248.67999267578125,
+          272.67999267578125
+        ],
+        "elbow": [
+          257.6199951171875,
+          393.489990234375
+        ],
+        "wrist": [
+          274.16893535536923,
+          507.1229437951375
+        ]
+      },
+      "L": {
+        "shoulder": [
+          392.260009765625,
+          274.54998779296875
+        ],
+        "elbow": [
+          388.010009765625,
+          397.25
+        ],
+        "wrist": [
+          365.4384071864084,
+          506.6403815692139
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5179,
+      "Hairline_UnderBangs": 6257,
+      "Collar_UnderLocks": 516,
+      "Blouse_UnderLocks": 1909,
+      "Face_UnderFeatures": 855,
+      "UpperArmSkin_UnderSleeve_R": 3943,
+      "ForearmSkin_UnderSleeve_R": 2166,
+      "WristSkin_UnderCuff_R": 239,
+      "ShoulderBlouse_UnderSleeve_R": 119,
+      "ForeSleeve_ElbowOverlap_R": 477,
+      "ForeSleeve_CuffOverlap_R": 272,
+      "UpperArmSkin_UnderSleeve_L": 3685,
+      "ForearmSkin_UnderSleeve_L": 1982,
+      "WristSkin_UnderCuff_L": 237,
+      "ShoulderBlouse_UnderSleeve_L": 110,
+      "ForeSleeve_ElbowOverlap_L": 404,
+      "ForeSleeve_CuffOverlap_L": 273
+    }
+  },
+  "explain-01": {
+    "source_sha256": "d7fc78dd44b1fc3faa6d0f0b57b6bb3cd6de930554dcbd0a6b20086f5ac65487",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_R",
+      "Brow_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          249.5800018310547,
+          240.64999389648438
+        ],
+        "elbow": [
+          220.72999572753906,
+          334.54998779296875
+        ],
+        "wrist": [
+          167.03690432906257,
+          429.8355533242024
+        ]
+      },
+      "L": {
+        "shoulder": [
+          390.42999267578125,
+          248.25
+        ],
+        "elbow": [
+          405.0199890136719,
+          373.5
+        ],
+        "wrist": [
+          426.6653439090419,
+          519.6234467603724
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5083,
+      "Hairline_UnderBangs": 5687,
+      "Collar_UnderLocks": 411,
+      "Blouse_UnderLocks": 2371,
+      "Face_UnderFeatures": 940,
+      "UpperArmSkin_UnderSleeve_R": 2713,
+      "ForearmSkin_UnderSleeve_R": 2024,
+      "WristSkin_UnderCuff_R": 174,
+      "ShoulderBlouse_UnderSleeve_R": 77,
+      "ForeSleeve_ElbowOverlap_R": 509,
+      "ForeSleeve_CuffOverlap_R": 236,
+      "UpperArmSkin_UnderSleeve_L": 3877,
+      "ForearmSkin_UnderSleeve_L": 2654,
+      "WristSkin_UnderCuff_L": 286,
+      "ShoulderBlouse_UnderSleeve_L": 51,
+      "ForeSleeve_ElbowOverlap_L": 426,
+      "ForeSleeve_CuffOverlap_L": 179
+    }
+  },
+  "explain-02": {
+    "source_sha256": "1c7f429c3b543cd2f80bf4426822646158e5e982aebf7351f2d17a01101eebc5",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_R",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          258.6000061035156,
+          243.5
+        ],
+        "elbow": [
+          226.0,
+          366.0
+        ],
+        "wrist": [
+          205.36176764764082,
+          364.9266773705707
+        ]
+      },
+      "L": {
+        "shoulder": [
+          390.8999938964844,
+          248.25
+        ],
+        "elbow": [
+          413.1000061035156,
+          375.3999938964844
+        ],
+        "wrist": [
+          427.7467857305796,
+          514.6133951869315
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5085,
+      "Hairline_UnderBangs": 5687,
+      "Collar_UnderLocks": 460,
+      "Blouse_UnderLocks": 2265,
+      "Face_UnderFeatures": 955,
+      "UpperArmSkin_UnderSleeve_R": 3807,
+      "ForearmSkin_UnderSleeve_R": 409,
+      "WristSkin_UnderCuff_R": 13,
+      "ShoulderBlouse_UnderSleeve_R": 90,
+      "ForeSleeve_ElbowOverlap_R": 416,
+      "ForeSleeve_CuffOverlap_R": 382,
+      "UpperArmSkin_UnderSleeve_L": 3819,
+      "ForearmSkin_UnderSleeve_L": 2441,
+      "WristSkin_UnderCuff_L": 275,
+      "ShoulderBlouse_UnderSleeve_L": 99,
+      "ForeSleeve_ElbowOverlap_L": 382,
+      "ForeSleeve_CuffOverlap_L": 205
+    }
+  },
+  "explain-03": {
+    "source_sha256": "fe9c19e9040b183c0a5ab683fe4c840f7c40e22c91ef22bc75791f20c1d29968",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_R",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          259.5500030517578,
+          244.4499969482422
+        ],
+        "elbow": [
+          244.0,
+          382.0
+        ],
+        "wrist": [
+          210.39031419342012,
+          375.21540208154585
+        ]
+      },
+      "L": {
+        "shoulder": [
+          394.70001220703125,
+          245.39999389648438
+        ],
+        "elbow": [
+          411.20001220703125,
+          375.3999938964844
+        ],
+        "wrist": [
+          427.72616408314065,
+          514.6156732835792
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5010,
+      "Hairline_UnderBangs": 5644,
+      "Collar_UnderLocks": 386,
+      "Blouse_UnderLocks": 2010,
+      "Face_UnderFeatures": 928,
+      "UpperArmSkin_UnderSleeve_R": 4473,
+      "ForearmSkin_UnderSleeve_R": 391,
+      "WristSkin_UnderCuff_R": 19,
+      "ShoulderBlouse_UnderSleeve_R": 227,
+      "ForeSleeve_ElbowOverlap_R": 549,
+      "ForeSleeve_CuffOverlap_R": 464,
+      "UpperArmSkin_UnderSleeve_L": 3284,
+      "ForearmSkin_UnderSleeve_L": 2361,
+      "WristSkin_UnderCuff_L": 254,
+      "ShoulderBlouse_UnderSleeve_L": 51,
+      "ForeSleeve_ElbowOverlap_L": 444,
+      "ForeSleeve_CuffOverlap_L": 175
+    }
+  },
+  "explain-04": {
+    "source_sha256": "692714345fe63c11bd1cf115f3eddde61b6e1992fe82c409aa7623974e7a9f68",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          261.2100067138672,
+          245.39999389648438
+        ],
+        "elbow": [
+          233.0,
+          369.0
+        ],
+        "wrist": [
+          186.4427676704776,
+          415.082078873096
+        ]
+      },
+      "L": {
+        "shoulder": [
+          392.55999755859375,
+          248.25
+        ],
+        "elbow": [
+          411.9100036621094,
+          375.3999938964844
+        ],
+        "wrist": [
+          427.73351501430375,
+          520.6148405184562
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5114,
+      "Hairline_UnderBangs": 5715,
+      "Collar_UnderLocks": 394,
+      "Blouse_UnderLocks": 2126,
+      "Face_UnderFeatures": 941,
+      "UpperArmSkin_UnderSleeve_R": 4111,
+      "ForearmSkin_UnderSleeve_R": 1104,
+      "WristSkin_UnderCuff_R": 99,
+      "ShoulderBlouse_UnderSleeve_R": 109,
+      "ForeSleeve_ElbowOverlap_R": 533,
+      "ForeSleeve_CuffOverlap_R": 367,
+      "UpperArmSkin_UnderSleeve_L": 3370,
+      "ForearmSkin_UnderSleeve_L": 2399,
+      "WristSkin_UnderCuff_L": 267,
+      "ShoulderBlouse_UnderSleeve_L": 59,
+      "ForeSleeve_ElbowOverlap_L": 391,
+      "ForeSleeve_CuffOverlap_L": 185
+    }
+  },
+  "idle": {
+    "source_sha256": "f3a1c315a1001d30a47dcede052d930877a03a6e981f22d73bce2623d4f7cea4",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          260.92999267578125,
+          268.9700012207031
+        ],
+        "elbow": [
+          229.91000366210938,
+          387.32000732421875
+        ],
+        "wrist": [
+          202.4423047973869,
+          523.6411090601283
+        ]
+      },
+      "L": {
+        "shoulder": [
+          393.5400085449219,
+          270.20001220703125
+        ],
+        "elbow": [
+          409.7799987792969,
+          392.25
+        ],
+        "wrist": [
+          436.5526722516027,
+          523.6420564286833
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 4843,
+      "Hairline_UnderBangs": 6594,
+      "Collar_UnderLocks": 606,
+      "Blouse_UnderLocks": 2341,
+      "Face_UnderFeatures": 955,
+      "UpperArmSkin_UnderSleeve_R": 3856,
+      "ForearmSkin_UnderSleeve_R": 2660,
+      "WristSkin_UnderCuff_R": 279,
+      "ShoulderBlouse_UnderSleeve_R": 293,
+      "ForeSleeve_ElbowOverlap_R": 459,
+      "ForeSleeve_CuffOverlap_R": 191,
+      "UpperArmSkin_UnderSleeve_L": 4075,
+      "ForearmSkin_UnderSleeve_L": 2562,
+      "WristSkin_UnderCuff_L": 268,
+      "ShoulderBlouse_UnderSleeve_L": 156,
+      "ForeSleeve_ElbowOverlap_L": 480,
+      "ForeSleeve_CuffOverlap_L": 184
+    }
+  },
+  "shift-01": {
+    "source_sha256": "68f381cc44c34cd81ad0e9f5af7db8ece24622a242aa9057200fd924a8c968cf",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          250.1199951171875,
+          254.99000549316406
+        ],
+        "elbow": [
+          235.42999267578125,
+          381.7300109863281
+        ],
+        "wrist": [
+          205.46680821667655,
+          519.6458355858515
+        ]
+      },
+      "L": {
+        "shoulder": [
+          396.6099853515625,
+          260.75999450683594
+        ],
+        "elbow": [
+          410.3299865722656,
+          381.7300109863281
+        ],
+        "wrist": [
+          426.73044741968835,
+          519.6151852469327
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5253,
+      "Hairline_UnderBangs": 6114,
+      "Collar_UnderLocks": 507,
+      "Blouse_UnderLocks": 2287,
+      "Face_UnderFeatures": 916,
+      "UpperArmSkin_UnderSleeve_R": 4151,
+      "ForearmSkin_UnderSleeve_R": 2703,
+      "WristSkin_UnderCuff_R": 280,
+      "ShoulderBlouse_UnderSleeve_R": 210,
+      "ForeSleeve_ElbowOverlap_R": 460,
+      "ForeSleeve_CuffOverlap_R": 201,
+      "UpperArmSkin_UnderSleeve_L": 2762,
+      "ForearmSkin_UnderSleeve_L": 2421,
+      "WristSkin_UnderCuff_L": 279,
+      "ShoulderBlouse_UnderSleeve_L": 111,
+      "ForeSleeve_ElbowOverlap_L": 372,
+      "ForeSleeve_CuffOverlap_L": 203
+    }
+  },
+  "shift-02": {
+    "source_sha256": "55968bf216cc9cce0d0e091550175d2ee04f7766270372d504316d4788209465",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_R",
+      "Brow_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          235.22000122070312,
+          254.02999877929688
+        ],
+        "elbow": [
+          220.5399932861328,
+          380.760009765625
+        ],
+        "wrist": [
+          198.36964728431832,
+          515.6286373357927
+        ]
+      },
+      "L": {
+        "shoulder": [
+          378.8299865722656,
+          261.7200012207031
+        ],
+        "elbow": [
+          394.4800109863281,
+          380.760009765625
+        ],
+        "wrist": [
+          412.69130159269736,
+          517.6199358636102
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5378,
+      "Hairline_UnderBangs": 5789,
+      "Collar_UnderLocks": 495,
+      "Blouse_UnderLocks": 2172,
+      "Face_UnderFeatures": 892,
+      "UpperArmSkin_UnderSleeve_R": 3862,
+      "ForearmSkin_UnderSleeve_R": 2581,
+      "WristSkin_UnderCuff_R": 276,
+      "ShoulderBlouse_UnderSleeve_R": 91,
+      "ForeSleeve_ElbowOverlap_R": 459,
+      "ForeSleeve_CuffOverlap_R": 181,
+      "UpperArmSkin_UnderSleeve_L": 3459,
+      "ForearmSkin_UnderSleeve_L": 2487,
+      "WristSkin_UnderCuff_L": 252,
+      "ShoulderBlouse_UnderSleeve_L": 91,
+      "ForeSleeve_ElbowOverlap_L": 422,
+      "ForeSleeve_CuffOverlap_L": 175
+    }
+  },
+  "shift-03": {
+    "source_sha256": "1e65dd8c5a3d2f838f120d344ed6d67de4ae079915801ed1614d215aa928f285",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          252.52000427246094,
+          253.07000732421875
+        ],
+        "elbow": [
+          236.8699951171875,
+          380.760009765625
+        ],
+        "wrist": [
+          211.39825494024615,
+          522.6332737795492
+        ]
+      },
+      "L": {
+        "shoulder": [
+          394.20001220703125,
+          255.9499969482422
+        ],
+        "elbow": [
+          411.7799987792969,
+          380.760009765625
+        ],
+        "wrist": [
+          429.70643310167236,
+          522.6180221503536
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5120,
+      "Hairline_UnderBangs": 5916,
+      "Collar_UnderLocks": 496,
+      "Blouse_UnderLocks": 2236,
+      "Face_UnderFeatures": 966,
+      "UpperArmSkin_UnderSleeve_R": 4174,
+      "ForearmSkin_UnderSleeve_R": 2769,
+      "WristSkin_UnderCuff_R": 294,
+      "ShoulderBlouse_UnderSleeve_R": 68,
+      "ForeSleeve_ElbowOverlap_R": 437,
+      "ForeSleeve_CuffOverlap_R": 194,
+      "UpperArmSkin_UnderSleeve_L": 3848,
+      "ForearmSkin_UnderSleeve_L": 2642,
+      "WristSkin_UnderCuff_L": 290,
+      "ShoulderBlouse_UnderSleeve_L": 404,
+      "ForeSleeve_ElbowOverlap_L": 465,
+      "ForeSleeve_CuffOverlap_L": 192
+    }
+  },
+  "shift-04": {
+    "source_sha256": "36522f113831f98b69f76187db050af4cb3b002eac2b8ad8fd9668385ca043c4",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          266.4599914550781,
+          253.07000732421875
+        ],
+        "elbow": [
+          246.0,
+          376.9200134277344
+        ],
+        "wrist": [
+          220.40288784023355,
+          521.6340580336382
+        ]
+      },
+      "L": {
+        "shoulder": [
+          401.4100036621094,
+          255.9499969482422
+        ],
+        "elbow": [
+          421.8699951171875,
+          378.8399963378906
+        ],
+        "wrist": [
+          445.63835118839353,
+          520.6274043460666
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5165,
+      "Hairline_UnderBangs": 5861,
+      "Collar_UnderLocks": 471,
+      "Blouse_UnderLocks": 2036,
+      "Face_UnderFeatures": 931,
+      "UpperArmSkin_UnderSleeve_R": 3885,
+      "ForearmSkin_UnderSleeve_R": 2694,
+      "WristSkin_UnderCuff_R": 272,
+      "ShoulderBlouse_UnderSleeve_R": 66,
+      "ForeSleeve_ElbowOverlap_R": 413,
+      "ForeSleeve_CuffOverlap_R": 181,
+      "UpperArmSkin_UnderSleeve_L": 4056,
+      "ForearmSkin_UnderSleeve_L": 2759,
+      "WristSkin_UnderCuff_L": 293,
+      "ShoulderBlouse_UnderSleeve_L": 109,
+      "ForeSleeve_ElbowOverlap_L": 455,
+      "ForeSleeve_CuffOverlap_L": 188
+    }
+  },
+  "wave-01": {
+    "source_sha256": "dd670de88b75b1c3619f3924317e6ca5609e63fb2c6f2231fc24ea6e5087dbcf",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_R",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          254.8000030517578,
+          244.4499969482422
+        ],
+        "elbow": [
+          228.8000030517578,
+          351.6499938964844
+        ],
+        "wrist": [
+          185.722226767611,
+          478.71124739297886
+        ]
+      },
+      "L": {
+        "shoulder": [
+          388.04998779296875,
+          253.0
+        ],
+        "elbow": [
+          405.5,
+          374.45001220703125
+        ],
+        "wrist": [
+          423.21635157085376,
+          520.6168207015328
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 4938,
+      "Hairline_UnderBangs": 5728,
+      "Collar_UnderLocks": 422,
+      "Blouse_UnderLocks": 2222,
+      "Face_UnderFeatures": 913,
+      "UpperArmSkin_UnderSleeve_R": 3691,
+      "ForearmSkin_UnderSleeve_R": 2554,
+      "WristSkin_UnderCuff_R": 262,
+      "ShoulderBlouse_UnderSleeve_R": 126,
+      "ForeSleeve_ElbowOverlap_R": 467,
+      "ForeSleeve_CuffOverlap_R": 223,
+      "UpperArmSkin_UnderSleeve_L": 3867,
+      "ForearmSkin_UnderSleeve_L": 2807,
+      "WristSkin_UnderCuff_L": 318,
+      "ShoulderBlouse_UnderSleeve_L": 49,
+      "ForeSleeve_ElbowOverlap_L": 465,
+      "ForeSleeve_CuffOverlap_L": 240
+    }
+  },
+  "wave-02": {
+    "source_sha256": "77045d86df587d2b37a5da05aecf1938074a7e9d5ecfa96b4b0d29088fe042e4",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          261.2100067138672,
+          246.35000610351562
+        ],
+        "elbow": [
+          189.61000061035156,
+          336.95001220703125
+        ],
+        "wrist": [
+          212.8784932832183,
+          380.87815582942255
+        ]
+      },
+      "L": {
+        "shoulder": [
+          391.6099853515625,
+          253.9499969482422
+        ],
+        "elbow": [
+          407.1600036621094,
+          374.45001220703125
+        ],
+        "wrist": [
+          424.7355177342461,
+          527.6146176132323
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5048,
+      "Hairline_UnderBangs": 5851,
+      "Collar_UnderLocks": 427,
+      "Blouse_UnderLocks": 2322,
+      "Face_UnderFeatures": 944,
+      "UpperArmSkin_UnderSleeve_R": 3861,
+      "ForearmSkin_UnderSleeve_R": 751,
+      "WristSkin_UnderCuff_R": 61,
+      "ShoulderBlouse_UnderSleeve_R": 277,
+      "ForeSleeve_ElbowOverlap_R": 489,
+      "ForeSleeve_CuffOverlap_R": 351,
+      "UpperArmSkin_UnderSleeve_L": 3805,
+      "ForearmSkin_UnderSleeve_L": 2968,
+      "WristSkin_UnderCuff_L": 325,
+      "ShoulderBlouse_UnderSleeve_L": 11,
+      "ForeSleeve_ElbowOverlap_L": 473,
+      "ForeSleeve_CuffOverlap_L": 237
+    }
+  },
+  "wave-03": {
+    "source_sha256": "c4f28c1278ef2fe2ff9b7ca7d731d6b8a1c224988c1082de29fa4cba42dd162c",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_R",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          263.1099853515625,
+          246.35000610351562
+        ],
+        "elbow": [
+          220.0,
+          346.0
+        ],
+        "wrist": [
+          206.30415810921303,
+          267.38064861846516
+        ]
+      },
+      "L": {
+        "shoulder": [
+          384.010009765625,
+          253.9499969482422
+        ],
+        "elbow": [
+          407.1600036621094,
+          375.3999938964844
+        ],
+        "wrist": [
+          422.72496432629913,
+          519.6158113794853
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 4961,
+      "Hairline_UnderBangs": 5753,
+      "Collar_UnderLocks": 393,
+      "Blouse_UnderLocks": 2072,
+      "Face_UnderFeatures": 902,
+      "UpperArmSkin_UnderSleeve_R": 3658,
+      "ForearmSkin_UnderSleeve_R": 1079,
+      "WristSkin_UnderCuff_R": 116,
+      "ShoulderBlouse_UnderSleeve_R": 373,
+      "ForeSleeve_ElbowOverlap_R": 607,
+      "ForeSleeve_CuffOverlap_R": 259,
+      "UpperArmSkin_UnderSleeve_L": 3940,
+      "ForearmSkin_UnderSleeve_L": 2724,
+      "WristSkin_UnderCuff_L": 296,
+      "ShoulderBlouse_UnderSleeve_L": 85,
+      "ForeSleeve_ElbowOverlap_L": 436,
+      "ForeSleeve_CuffOverlap_L": 255
+    }
+  },
+  "wave-04": {
+    "source_sha256": "66c6881084837649eea4ad411f3d85099455be7c3207a498f76323a7e93e7e07",
+    "layers": [
+      "ForeheadAndTemples_UnderHair",
+      "Hairline_UnderBangs",
+      "Collar_UnderLocks",
+      "Blouse_UnderLocks",
+      "Face_UnderFeatures",
+      "UpperArmSkin_UnderSleeve_R",
+      "ForearmSkin_UnderSleeve_R",
+      "WristSkin_UnderCuff_R",
+      "ShoulderBlouse_UnderSleeve_R",
+      "ForeSleeve_ElbowOverlap_R",
+      "ForeSleeve_CuffOverlap_R",
+      "UpperArmSkin_UnderSleeve_L",
+      "ForearmSkin_UnderSleeve_L",
+      "WristSkin_UnderCuff_L",
+      "ShoulderBlouse_UnderSleeve_L",
+      "ForeSleeve_ElbowOverlap_L",
+      "ForeSleeve_CuffOverlap_L",
+      "RearHair",
+      "LegsAndShoes",
+      "Skirt",
+      "Blouse",
+      "Neck",
+      "FaceSkin",
+      "Ear_R",
+      "Ear_L",
+      "Brow_R",
+      "Eye_R",
+      "Eye_L",
+      "Nose",
+      "Mouth",
+      "Collar_R",
+      "Collar_L",
+      "Ribbon",
+      "SideLock_R",
+      "SideLock_L",
+      "FrontBangs",
+      "UpperSleeve_R",
+      "ForeSleeve_R",
+      "Cuff_R",
+      "Hand_R",
+      "UpperSleeve_L",
+      "ForeSleeve_L",
+      "Cuff_L",
+      "Hand_L"
+    ],
+    "default_composite_max_channel_delta": 5,
+    "psd_readback_max_channel_delta": 1,
+    "arm_pivots_px": {
+      "R": {
+        "shoulder": [
+          263.5899963378906,
+          245.39999389648438
+        ],
+        "elbow": [
+          224.0,
+          375.0
+        ],
+        "wrist": [
+          210.6373545237074,
+          321.31382350474485
+        ]
+      },
+      "L": {
+        "shoulder": [
+          390.19000244140625,
+          250.14999389648438
+        ],
+        "elbow": [
+          404.7900085449219,
+          373.5
+        ],
+        "wrist": [
+          423.22406264639835,
+          523.6159155684231
+        ]
+      }
+    },
+    "hidden_patch_opacity_px": {
+      "ForeheadAndTemples_UnderHair": 5019,
+      "Hairline_UnderBangs": 5839,
+      "Collar_UnderLocks": 449,
+      "Blouse_UnderLocks": 2172,
+      "Face_UnderFeatures": 907,
+      "UpperArmSkin_UnderSleeve_R": 4100,
+      "ForearmSkin_UnderSleeve_R": 541,
+      "WristSkin_UnderCuff_R": 45,
+      "ShoulderBlouse_UnderSleeve_R": 72,
+      "ForeSleeve_ElbowOverlap_R": 575,
+      "ForeSleeve_CuffOverlap_R": 355,
+      "UpperArmSkin_UnderSleeve_L": 3625,
+      "ForearmSkin_UnderSleeve_L": 2804,
+      "WristSkin_UnderCuff_L": 313,
+      "ShoulderBlouse_UnderSleeve_L": 4,
+      "ForeSleeve_ElbowOverlap_L": 445,
+      "ForeSleeve_CuffOverlap_L": 234
+    }
+  }
+}
