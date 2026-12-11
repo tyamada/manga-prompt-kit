@@ -1,0 +1,4781 @@
+{
+  "canvas_px": [
+    832,
+    1760
+  ],
+  "ground_y_px": 1725,
+  "character_center_x_px": 392,
+  "left_right": "character",
+  "landmarks": "visual registration; review stage",
+  "poses": [
+    {
+      "id": "idle",
+      "action": "待機",
+      "phase": "正面",
+      "intent": "両肩を下げ、肘を伸ばし気味にし、手首をまっすぐにして指を軽く曲げる",
+      "source": "boards/idle.png",
+      "cell": [
+        0,
+        0,
+        862,
+        1824
+      ],
+      "pose": "poses/idle.png",
+      "scale": 0.963277,
+      "joints_px": {
+        "waist": [
+          393.9,
+          677.9
+        ],
+        "knee_R": [
+          311.1,
+          1205.8
+        ],
+        "knee_L": [
+          472.0,
+          1205.8
+        ],
+        "sole_R": [
+          284.1,
+          1726.0
+        ],
+        "sole_L": [
+          499.9,
+          1726.0
+        ],
+        "shoulder_R": [
+          259.1,
+          445.8
+        ],
+        "elbow_R": [
+          217.6,
+          642.3
+        ],
+        "cuff_R": [
+          208.0,
+          711.6
+        ],
+        "wrist_R": [
+          156.0,
+          917.8
+        ],
+        "shoulder_L": [
+          526.9,
+          445.8
+        ],
+        "elbow_L": [
+          553.8,
+          646.1
+        ],
+        "cuff_L": [
+          565.4,
+          712.6
+        ],
+        "wrist_L": [
+          616.4,
+          911.0
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/idle/right-arm.png",
+          "bounds_px": [
+            123,
+            415,
+            280,
+            1022
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/idle/upper-sleeve-R.png",
+          "bounds_px": [
+            193,
+            415,
+            280,
+            650
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/idle/elbow-sleeve-R.png",
+          "bounds_px": [
+            176,
+            635,
+            235,
+            714
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/idle/cuff-R.png",
+          "bounds_px": [
+            176,
+            698,
+            231,
+            723
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/idle/forearm-R.png",
+          "bounds_px": [
+            133,
+            703,
+            230,
+            921
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/idle/hand-R.png",
+          "bounds_px": [
+            123,
+            910,
+            177,
+            1022
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/idle/left-arm.png",
+          "bounds_px": [
+            503,
+            398,
+            669,
+            1018
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/idle/upper-sleeve-L.png",
+          "bounds_px": [
+            503,
+            398,
+            594,
+            653
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/idle/elbow-sleeve-L.png",
+          "bounds_px": [
+            536,
+            637,
+            610,
+            715
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/idle/cuff-L.png",
+          "bounds_px": [
+            542,
+            696,
+            610,
+            724
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/idle/forearm-L.png",
+          "bounds_px": [
+            543,
+            699,
+            654,
+            915
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/idle/hand-L.png",
+          "bounds_px": [
+            601,
+            899,
+            669,
+            1018
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wave-01",
+      "action": "手振り",
+      "phase": "構え",
+      "intent": "右肩を保って右上腕を少し外へ出し、肘を曲げ始め、手首と指は脱力する",
+      "source": "boards/wave.png",
+      "cell": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "pose": "poses/wave-01.png",
+      "scale": 2.42532,
+      "joints_px": {
+        "waist": [
+          388.4,
+          640.9
+        ],
+        "knee_R": [
+          310.8,
+          1172.0
+        ],
+        "knee_L": [
+          478.1,
+          1172.0
+        ],
+        "sole_R": [
+          276.8,
+          1720.1
+        ],
+        "sole_L": [
+          507.2,
+          1720.1
+        ],
+        "shoulder_R": [
+          264.7,
+          422.6
+        ],
+        "elbow_R": [
+          218.6,
+          606.9
+        ],
+        "cuff_R": [
+          182.2,
+          660.3
+        ],
+        "wrist_R": [
+          102.2,
+          740.3
+        ],
+        "shoulder_L": [
+          524.2,
+          422.6
+        ],
+        "elbow_L": [
+          563.0,
+          602.1
+        ],
+        "cuff_L": [
+          565.4,
+          667.6
+        ],
+        "wrist_L": [
+          621.2,
+          817.9
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/wave-01/right-arm.png",
+          "bounds_px": [
+            21,
+            388,
+            328,
+            845
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/wave-01/upper-sleeve-R.png",
+          "bounds_px": [
+            166,
+            388,
+            328,
+            631
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/wave-01/elbow-sleeve-R.png",
+          "bounds_px": [
+            154,
+            584,
+            270,
+            687
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/wave-01/cuff-R.png",
+          "bounds_px": [
+            147,
+            615,
+            226,
+            697
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/wave-01/forearm-R.png",
+          "bounds_px": [
+            86,
+            623,
+            218,
+            758
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/wave-01/hand-R.png",
+          "bounds_px": [
+            21,
+            719,
+            128,
+            845
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/wave-01/left-arm.png",
+          "bounds_px": [
+            498,
+            373,
+            677,
+            987
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/wave-01/upper-sleeve-L.png",
+          "bounds_px": [
+            498,
+            373,
+            590,
+            617
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/wave-01/elbow-sleeve-L.png",
+          "bounds_px": [
+            540,
+            588,
+            606,
+            668
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/wave-01/cuff-L.png",
+          "bounds_px": [
+            540,
+            639,
+            614,
+            689
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/wave-01/forearm-L.png",
+          "bounds_px": [
+            542,
+            644,
+            647,
+            823
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/wave-01/hand-L.png",
+          "bounds_px": [
+            598,
+            802,
+            677,
+            987
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wave-02",
+      "action": "手振り",
+      "phase": "開く途中",
+      "intent": "右肘を曲げて前腕を上げ、手首を起こしながら指を半分開く",
+      "source": "boards/wave.png",
+      "cell": [
+        512,
+        0,
+        1024,
+        768
+      ],
+      "pose": "poses/wave-02.png",
+      "scale": 2.42532,
+      "joints_px": {
+        "waist": [
+          389.6,
+          643.3
+        ],
+        "knee_R": [
+          312.0,
+          1174.5
+        ],
+        "knee_L": [
+          476.9,
+          1174.5
+        ],
+        "sole_R": [
+          278.0,
+          1722.6
+        ],
+        "sole_L": [
+          506.0,
+          1722.6
+        ],
+        "shoulder_R": [
+          263.5,
+          425.0
+        ],
+        "elbow_R": [
+          219.8,
+          604.5
+        ],
+        "cuff_R": [
+          202.8,
+          628.8
+        ],
+        "wrist_R": [
+          120.4,
+          556.0
+        ],
+        "shoulder_L": [
+          530.2,
+          425.0
+        ],
+        "elbow_L": [
+          569.0,
+          604.5
+        ],
+        "cuff_L": [
+          571.5,
+          670.0
+        ],
+        "wrist_L": [
+          620.0,
+          820.4
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/wave-02/right-arm.png",
+          "bounds_px": [
+            22,
+            390,
+            327,
+            682
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/wave-02/upper-sleeve-R.png",
+          "bounds_px": [
+            209,
+            390,
+            327,
+            597
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/wave-02/elbow-sleeve-R.png",
+          "bounds_px": [
+            182,
+            574,
+            281,
+            682
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/wave-02/cuff-R.png",
+          "bounds_px": [
+            165,
+            535,
+            295,
+            672
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/wave-02/forearm-R.png",
+          "bounds_px": [
+            107,
+            518,
+            288,
+            667
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/wave-02/hand-R.png",
+          "bounds_px": [
+            22,
+            451,
+            147,
+            580
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/wave-02/left-arm.png",
+          "bounds_px": [
+            509,
+            394,
+            676,
+            986
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/wave-02/upper-sleeve-L.png",
+          "bounds_px": [
+            509,
+            394,
+            591,
+            619
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/wave-02/elbow-sleeve-L.png",
+          "bounds_px": [
+            546,
+            593,
+            608,
+            668
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/wave-02/cuff-L.png",
+          "bounds_px": [
+            546,
+            644,
+            612,
+            692
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/wave-02/forearm-L.png",
+          "bounds_px": [
+            546,
+            652,
+            647,
+            825
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/wave-02/hand-L.png",
+          "bounds_px": [
+            597,
+            804,
+            676,
+            986
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wave-03",
+      "action": "手振り",
+      "phase": "決め姿勢",
+      "intent": "右肩は耳から離し、肘を肩より低く保ち、手首を立てて掌と五指を見せる",
+      "source": "boards/wave.png",
+      "cell": [
+        0,
+        768,
+        512,
+        1536
+      ],
+      "pose": "poses/wave-03.png",
+      "scale": 2.42532,
+      "joints_px": {
+        "waist": [
+          388.4,
+          643.3
+        ],
+        "knee_R": [
+          310.8,
+          1176.9
+        ],
+        "knee_L": [
+          478.1,
+          1176.9
+        ],
+        "sole_R": [
+          276.8,
+          1720.1
+        ],
+        "sole_L": [
+          507.2,
+          1720.1
+        ],
+        "shoulder_R": [
+          259.8,
+          434.7
+        ],
+        "elbow_R": [
+          145.8,
+          565.7
+        ],
+        "cuff_R": [
+          143.4,
+          541.4
+        ],
+        "wrist_R": [
+          143.4,
+          408.1
+        ],
+        "shoulder_L": [
+          524.2,
+          422.6
+        ],
+        "elbow_L": [
+          563.0,
+          602.1
+        ],
+        "cuff_L": [
+          567.8,
+          667.6
+        ],
+        "wrist_L": [
+          621.2,
+          817.9
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/wave-03/right-arm.png",
+          "bounds_px": [
+            62,
+            254,
+            328,
+            624
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/wave-03/upper-sleeve-R.png",
+          "bounds_px": [
+            132,
+            387,
+            328,
+            592
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/wave-03/elbow-sleeve-R.png",
+          "bounds_px": [
+            96,
+            552,
+            221,
+            624
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/wave-03/cuff-R.png",
+          "bounds_px": [
+            96,
+            525,
+            255,
+            558
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/wave-03/forearm-R.png",
+          "bounds_px": [
+            96,
+            411,
+            255,
+            551
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/wave-03/hand-R.png",
+          "bounds_px": [
+            62,
+            254,
+            214,
+            418
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/wave-03/left-arm.png",
+          "bounds_px": [
+            501,
+            389,
+            677,
+            987
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/wave-03/upper-sleeve-L.png",
+          "bounds_px": [
+            501,
+            389,
+            590,
+            617
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/wave-03/elbow-sleeve-L.png",
+          "bounds_px": [
+            542,
+            588,
+            606,
+            665
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/wave-03/cuff-L.png",
+          "bounds_px": [
+            542,
+            640,
+            613,
+            689
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/wave-03/forearm-L.png",
+          "bounds_px": [
+            544,
+            647,
+            650,
+            823
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/wave-03/hand-L.png",
+          "bounds_px": [
+            598,
+            802,
+            677,
+            987
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "wave-04",
+      "action": "手振り",
+      "phase": "戻る途中",
+      "intent": "右肘を下げ、手首を内へ戻しながら指をゆるく曲げる",
+      "source": "boards/wave.png",
+      "cell": [
+        512,
+        768,
+        1024,
+        1536
+      ],
+      "pose": "poses/wave-04.png",
+      "scale": 2.42532,
+      "joints_px": {
+        "waist": [
+          389.6,
+          643.3
+        ],
+        "knee_R": [
+          312.0,
+          1176.9
+        ],
+        "knee_L": [
+          476.9,
+          1176.9
+        ],
+        "sole_R": [
+          278.0,
+          1720.1
+        ],
+        "sole_L": [
+          506.0,
+          1720.1
+        ],
+        "shoulder_R": [
+          263.5,
+          422.6
+        ],
+        "elbow_R": [
+          217.4,
+          631.2
+        ],
+        "cuff_R": [
+          202.8,
+          628.8
+        ],
+        "wrist_R": [
+          144.6,
+          536.6
+        ],
+        "shoulder_L": [
+          527.8,
+          422.6
+        ],
+        "elbow_L": [
+          569.0,
+          602.1
+        ],
+        "cuff_L": [
+          571.5,
+          667.6
+        ],
+        "wrist_L": [
+          620.0,
+          817.9
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/wave-04/right-arm.png",
+          "bounds_px": [
+            92,
+            387,
+            327,
+            684
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/wave-04/upper-sleeve-R.png",
+          "bounds_px": [
+            209,
+            387,
+            327,
+            619
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/wave-04/elbow-sleeve-R.png",
+          "bounds_px": [
+            172,
+            598,
+            278,
+            684
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/wave-04/cuff-R.png",
+          "bounds_px": [
+            160,
+            545,
+            319,
+            665
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/wave-04/forearm-R.png",
+          "bounds_px": [
+            121,
+            518,
+            319,
+            660
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/wave-04/hand-R.png",
+          "bounds_px": [
+            92,
+            419,
+            181,
+            561
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/wave-04/left-arm.png",
+          "bounds_px": [
+            505,
+            388,
+            678,
+            985
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/wave-04/upper-sleeve-L.png",
+          "bounds_px": [
+            505,
+            388,
+            591,
+            617
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/wave-04/elbow-sleeve-L.png",
+          "bounds_px": [
+            546,
+            591,
+            607,
+            665
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/wave-04/cuff-L.png",
+          "bounds_px": [
+            546,
+            642,
+            612,
+            689
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/wave-04/forearm-L.png",
+          "bounds_px": [
+            546,
+            649,
+            647,
+            823
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/wave-04/hand-L.png",
+          "bounds_px": [
+            597,
+            802,
+            678,
+            985
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "point-01",
+      "action": "指差し",
+      "phase": "構え",
+      "intent": "右上腕は胴の脇、肘を曲げ始め、手首は立てずに指を集める",
+      "source": "boards/point.png",
+      "cell": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "pose": "poses/point-01.png",
+      "scale": 2.449713,
+      "joints_px": {
+        "waist": [
+          395.7,
+          637.3
+        ],
+        "knee_R": [
+          309.9,
+          1173.8
+        ],
+        "knee_L": [
+          486.3,
+          1173.8
+        ],
+        "sole_R": [
+          278.1,
+          1722.6
+        ],
+        "sole_L": [
+          505.9,
+          1722.6
+        ],
+        "shoulder_R": [
+          273.2,
+          421.8
+        ],
+        "elbow_R": [
+          204.6,
+          595.7
+        ],
+        "cuff_R": [
+          197.2,
+          585.9
+        ],
+        "wrist_R": [
+          172.8,
+          448.7
+        ],
+        "shoulder_L": [
+          542.7,
+          421.8
+        ],
+        "elbow_L": [
+          569.6,
+          590.8
+        ],
+        "cuff_L": [
+          574.5,
+          654.5
+        ],
+        "wrist_L": [
+          618.6,
+          808.8
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/point-01/right-arm.png",
+          "bounds_px": [
+            120,
+            305,
+            332,
+            654
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/point-01/upper-sleeve-R.png",
+          "bounds_px": [
+            145,
+            386,
+            332,
+            601
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/point-01/elbow-sleeve-R.png",
+          "bounds_px": [
+            154,
+            582,
+            276,
+            654
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/point-01/cuff-R.png",
+          "bounds_px": [
+            149,
+            548,
+            325,
+            608
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/point-01/forearm-R.png",
+          "bounds_px": [
+            147,
+            464,
+            325,
+            601
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/point-01/hand-R.png",
+          "bounds_px": [
+            120,
+            305,
+            211,
+            461
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/point-01/left-arm.png",
+          "bounds_px": [
+            519,
+            395,
+            678,
+            971
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/point-01/upper-sleeve-L.png",
+          "bounds_px": [
+            519,
+            395,
+            599,
+            603
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/point-01/elbow-sleeve-L.png",
+          "bounds_px": [
+            549,
+            577,
+            609,
+            652
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/point-01/cuff-L.png",
+          "bounds_px": [
+            548,
+            631,
+            614,
+            677
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/point-01/forearm-L.png",
+          "bounds_px": [
+            548,
+            638,
+            648,
+            811
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/point-01/hand-L.png",
+          "bounds_px": [
+            595,
+            793,
+            678,
+            971
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "point-02",
+      "action": "指差し",
+      "phase": "伸ばす途中",
+      "intent": "右肩をすくめず右肘を前に出し、人差し指の第一関節を半分伸ばす",
+      "source": "boards/point.png",
+      "cell": [
+        512,
+        0,
+        1024,
+        768
+      ],
+      "pose": "poses/point-02.png",
+      "scale": 2.449713,
+      "joints_px": {
+        "waist": [
+          395.7,
+          637.3
+        ],
+        "knee_R": [
+          309.9,
+          1173.8
+        ],
+        "knee_L": [
+          486.3,
+          1173.8
+        ],
+        "sole_R": [
+          278.1,
+          1722.6
+        ],
+        "sole_L": [
+          505.9,
+          1722.6
+        ],
+        "shoulder_R": [
+          273.2,
+          421.8
+        ],
+        "elbow_R": [
+          204.6,
+          595.7
+        ],
+        "cuff_R": [
+          197.2,
+          585.9
+        ],
+        "wrist_R": [
+          163.0,
+          448.7
+        ],
+        "shoulder_L": [
+          542.7,
+          421.8
+        ],
+        "elbow_L": [
+          569.6,
+          590.8
+        ],
+        "cuff_L": [
+          574.5,
+          654.5
+        ],
+        "wrist_L": [
+          618.6,
+          808.8
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/point-02/right-arm.png",
+          "bounds_px": [
+            125,
+            318,
+            330,
+            654
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/point-02/upper-sleeve-R.png",
+          "bounds_px": [
+            142,
+            386,
+            330,
+            600
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/point-02/elbow-sleeve-R.png",
+          "bounds_px": [
+            154,
+            577,
+            275,
+            654
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/point-02/cuff-R.png",
+          "bounds_px": [
+            145,
+            540,
+            325,
+            613
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/point-02/forearm-R.png",
+          "bounds_px": [
+            140,
+            459,
+            325,
+            606
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/point-02/hand-R.png",
+          "bounds_px": [
+            125,
+            318,
+            215,
+            463
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/point-02/left-arm.png",
+          "bounds_px": [
+            519,
+            396,
+            677,
+            973
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/point-02/upper-sleeve-L.png",
+          "bounds_px": [
+            519,
+            396,
+            596,
+            603
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/point-02/elbow-sleeve-L.png",
+          "bounds_px": [
+            549,
+            579,
+            606,
+            652
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/point-02/cuff-L.png",
+          "bounds_px": [
+            548,
+            631,
+            611,
+            677
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/point-02/forearm-L.png",
+          "bounds_px": [
+            548,
+            638,
+            648,
+            811
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/point-02/hand-L.png",
+          "bounds_px": [
+            595,
+            795,
+            677,
+            973
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "point-03",
+      "action": "指差し",
+      "phase": "決め姿勢",
+      "intent": "右肘を曲げ、手首を前腕とそろえ、人差し指だけを立てる",
+      "source": "boards/point.png",
+      "cell": [
+        0,
+        768,
+        512,
+        1536
+      ],
+      "pose": "poses/point-03.png",
+      "scale": 2.449713,
+      "joints_px": {
+        "waist": [
+          395.7,
+          637.3
+        ],
+        "knee_R": [
+          309.9,
+          1173.8
+        ],
+        "knee_L": [
+          486.3,
+          1173.8
+        ],
+        "sole_R": [
+          278.1,
+          1722.6
+        ],
+        "sole_L": [
+          505.9,
+          1722.6
+        ],
+        "shoulder_R": [
+          273.2,
+          421.8
+        ],
+        "elbow_R": [
+          204.6,
+          595.7
+        ],
+        "cuff_R": [
+          197.2,
+          585.9
+        ],
+        "wrist_R": [
+          182.5,
+          453.6
+        ],
+        "shoulder_L": [
+          542.7,
+          421.8
+        ],
+        "elbow_L": [
+          569.6,
+          590.8
+        ],
+        "cuff_L": [
+          574.5,
+          654.5
+        ],
+        "wrist_L": [
+          618.6,
+          808.8
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/point-03/right-arm.png",
+          "bounds_px": [
+            137,
+            310,
+            332,
+            662
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/point-03/upper-sleeve-R.png",
+          "bounds_px": [
+            146,
+            388,
+            332,
+            601
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/point-03/elbow-sleeve-R.png",
+          "bounds_px": [
+            151,
+            587,
+            273,
+            662
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/point-03/cuff-R.png",
+          "bounds_px": [
+            149,
+            557,
+            322,
+            606
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/point-03/forearm-R.png",
+          "bounds_px": [
+            147,
+            462,
+            325,
+            601
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/point-03/hand-R.png",
+          "bounds_px": [
+            137,
+            310,
+            224,
+            466
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/point-03/left-arm.png",
+          "bounds_px": [
+            519,
+            394,
+            679,
+            970
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/point-03/upper-sleeve-L.png",
+          "bounds_px": [
+            519,
+            394,
+            599,
+            603
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/point-03/elbow-sleeve-L.png",
+          "bounds_px": [
+            549,
+            579,
+            611,
+            652
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/point-03/cuff-L.png",
+          "bounds_px": [
+            548,
+            631,
+            613,
+            677
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/point-03/forearm-L.png",
+          "bounds_px": [
+            548,
+            638,
+            648,
+            811
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/point-03/hand-L.png",
+          "bounds_px": [
+            595,
+            793,
+            679,
+            970
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "point-04",
+      "action": "指差し",
+      "phase": "戻る途中",
+      "intent": "右肘を下げながら人差し指をゆるめ、手首を自然に下げる",
+      "source": "boards/point.png",
+      "cell": [
+        512,
+        768,
+        1024,
+        1536
+      ],
+      "pose": "poses/point-04.png",
+      "scale": 2.449713,
+      "joints_px": {
+        "waist": [
+          395.7,
+          637.3
+        ],
+        "knee_R": [
+          309.9,
+          1173.8
+        ],
+        "knee_L": [
+          486.3,
+          1173.8
+        ],
+        "sole_R": [
+          278.1,
+          1722.6
+        ],
+        "sole_L": [
+          505.9,
+          1722.6
+        ],
+        "shoulder_R": [
+          273.2,
+          421.8
+        ],
+        "elbow_R": [
+          204.6,
+          630.0
+        ],
+        "cuff_R": [
+          199.7,
+          615.3
+        ],
+        "wrist_R": [
+          160.5,
+          544.2
+        ],
+        "shoulder_L": [
+          542.7,
+          421.8
+        ],
+        "elbow_L": [
+          569.6,
+          590.8
+        ],
+        "cuff_L": [
+          574.5,
+          654.5
+        ],
+        "wrist_L": [
+          618.6,
+          808.8
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/point-04/right-arm.png",
+          "bounds_px": [
+            117,
+            388,
+            335,
+            679
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/point-04/upper-sleeve-R.png",
+          "bounds_px": [
+            220,
+            388,
+            335,
+            623
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/point-04/elbow-sleeve-R.png",
+          "bounds_px": [
+            164,
+            599,
+            278,
+            679
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/point-04/cuff-R.png",
+          "bounds_px": [
+            155,
+            543,
+            325,
+            650
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/point-04/forearm-R.png",
+          "bounds_px": [
+            137,
+            510,
+            325,
+            645
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/point-04/hand-R.png",
+          "bounds_px": [
+            117,
+            431,
+            209,
+            566
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/point-04/left-arm.png",
+          "bounds_px": [
+            519,
+            394,
+            677,
+            971
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/point-04/upper-sleeve-L.png",
+          "bounds_px": [
+            519,
+            394,
+            595,
+            603
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/point-04/elbow-sleeve-L.png",
+          "bounds_px": [
+            549,
+            579,
+            607,
+            652
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/point-04/cuff-L.png",
+          "bounds_px": [
+            548,
+            631,
+            609,
+            677
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/point-04/forearm-L.png",
+          "bounds_px": [
+            548,
+            638,
+            648,
+            811
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/point-04/hand-L.png",
+          "bounds_px": [
+            595,
+            795,
+            677,
+            971
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "palm-01",
+      "action": "説明",
+      "phase": "構え",
+      "intent": "肩を水平にし、右肘を脇で曲げ、手を腰の前へ運ぶ",
+      "source": "boards/palm.png",
+      "cell": [
+        0,
+        0,
+        341,
+        768
+      ],
+      "pose": "poses/palm-01.png",
+      "scale": 2.428775,
+      "joints_px": {
+        "waist": [
+          392.0,
+          658.8
+        ],
+        "knee_R": [
+          314.3,
+          1205.2
+        ],
+        "knee_L": [
+          474.6,
+          1205.2
+        ],
+        "sole_R": [
+          285.1,
+          1720.1
+        ],
+        "sole_L": [
+          498.9,
+          1720.1
+        ],
+        "shoulder_R": [
+          273.0,
+          442.6
+        ],
+        "elbow_R": [
+          180.7,
+          632.1
+        ],
+        "cuff_R": [
+          197.7,
+          646.6
+        ],
+        "wrist_R": [
+          285.1,
+          663.6
+        ],
+        "shoulder_L": [
+          518.3,
+          442.6
+        ],
+        "elbow_L": [
+          552.3,
+          622.3
+        ],
+        "cuff_L": [
+          554.7,
+          673.3
+        ],
+        "wrist_L": [
+          596.0,
+          833.6
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/palm-01/right-arm.png",
+          "bounds_px": [
+            140,
+            398,
+            375,
+            722
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/palm-01/upper-sleeve-R.png",
+          "bounds_px": [
+            153,
+            398,
+            331,
+            615
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/palm-01/elbow-sleeve-R.png",
+          "bounds_px": [
+            140,
+            573,
+            198,
+            690
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/palm-01/cuff-R.png",
+          "bounds_px": [
+            174,
+            531,
+            234,
+            693
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/palm-01/forearm-R.png",
+          "bounds_px": [
+            182,
+            533,
+            314,
+            698
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/palm-01/hand-R.png",
+          "bounds_px": [
+            267,
+            618,
+            375,
+            722
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/palm-01/left-arm.png",
+          "bounds_px": [
+            492,
+            395,
+            649,
+            996
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/palm-01/upper-sleeve-L.png",
+          "bounds_px": [
+            492,
+            395,
+            595,
+            637
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/palm-01/elbow-sleeve-L.png",
+          "bounds_px": [
+            529,
+            607,
+            604,
+            671
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/palm-01/cuff-L.png",
+          "bounds_px": [
+            529,
+            648,
+            606,
+            693
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/palm-01/forearm-L.png",
+          "bounds_px": [
+            529,
+            655,
+            628,
+            836
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/palm-01/hand-L.png",
+          "bounds_px": [
+            565,
+            820,
+            649,
+            996
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "palm-02",
+      "action": "説明",
+      "phase": "返す手前",
+      "intent": "右上腕は脇の近くに残し、右肘を曲げ、親指側を起こす",
+      "source": "boards/palm.png",
+      "cell": [
+        341,
+        0,
+        682,
+        768
+      ],
+      "pose": "poses/palm-02.png",
+      "scale": 2.428775,
+      "joints_px": {
+        "waist": [
+          393.2,
+          658.8
+        ],
+        "knee_R": [
+          315.5,
+          1205.2
+        ],
+        "knee_L": [
+          475.8,
+          1205.2
+        ],
+        "sole_R": [
+          283.9,
+          1720.1
+        ],
+        "sole_L": [
+          500.1,
+          1720.1
+        ],
+        "shoulder_R": [
+          269.3,
+          442.6
+        ],
+        "elbow_R": [
+          181.9,
+          634.5
+        ],
+        "cuff_R": [
+          186.8,
+          651.5
+        ],
+        "wrist_R": [
+          211.1,
+          653.9
+        ],
+        "shoulder_L": [
+          521.9,
+          442.6
+        ],
+        "elbow_L": [
+          553.5,
+          622.3
+        ],
+        "cuff_L": [
+          558.4,
+          673.3
+        ],
+        "wrist_L": [
+          599.7,
+          833.6
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/palm-02/right-arm.png",
+          "bounds_px": [
+            144,
+            400,
+            328,
+            700
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/palm-02/upper-sleeve-R.png",
+          "bounds_px": [
+            158,
+            400,
+            328,
+            610
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/palm-02/elbow-sleeve-R.png",
+          "bounds_px": [
+            144,
+            577,
+            184,
+            690
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/palm-02/cuff-R.png",
+          "bounds_px": [
+            168,
+            529,
+            214,
+            695
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/palm-02/forearm-R.png",
+          "bounds_px": [
+            176,
+            531,
+            308,
+            695
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/palm-02/hand-R.png",
+          "bounds_px": [
+            200,
+            546,
+            283,
+            700
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/palm-02/left-arm.png",
+          "bounds_px": [
+            496,
+            395,
+            648,
+            1001
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/palm-02/upper-sleeve-L.png",
+          "bounds_px": [
+            496,
+            395,
+            592,
+            637
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/palm-02/elbow-sleeve-L.png",
+          "bounds_px": [
+            533,
+            608,
+            604,
+            671
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/palm-02/cuff-L.png",
+          "bounds_px": [
+            533,
+            648,
+            607,
+            693
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/palm-02/forearm-L.png",
+          "bounds_px": [
+            533,
+            655,
+            629,
+            836
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/palm-02/hand-L.png",
+          "bounds_px": [
+            569,
+            820,
+            648,
+            1001
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "palm-03",
+      "action": "説明",
+      "phase": "返す途中",
+      "intent": "肘の位置を保ち、右前腕を回して右掌を斜めに見せる",
+      "source": "boards/palm.png",
+      "cell": [
+        682,
+        0,
+        1024,
+        768
+      ],
+      "pose": "poses/palm-03.png",
+      "scale": 2.428775,
+      "joints_px": {
+        "waist": [
+          392.0,
+          658.8
+        ],
+        "knee_R": [
+          314.3,
+          1205.2
+        ],
+        "knee_L": [
+          474.6,
+          1205.2
+        ],
+        "sole_R": [
+          285.1,
+          1720.1
+        ],
+        "sole_L": [
+          498.9,
+          1720.1
+        ],
+        "shoulder_R": [
+          270.6,
+          442.6
+        ],
+        "elbow_R": [
+          219.6,
+          634.5
+        ],
+        "cuff_R": [
+          212.3,
+          653.9
+        ],
+        "wrist_R": [
+          173.4,
+          651.5
+        ],
+        "shoulder_L": [
+          520.7,
+          442.6
+        ],
+        "elbow_L": [
+          552.3,
+          622.3
+        ],
+        "cuff_L": [
+          557.2,
+          673.3
+        ],
+        "wrist_L": [
+          598.4,
+          833.6
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/palm-03/right-arm.png",
+          "bounds_px": [
+            89,
+            402,
+            329,
+            700
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/palm-03/upper-sleeve-R.png",
+          "bounds_px": [
+            196,
+            402,
+            329,
+            625
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/palm-03/elbow-sleeve-R.png",
+          "bounds_px": [
+            220,
+            594,
+            273,
+            695
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/palm-03/cuff-R.png",
+          "bounds_px": [
+            196,
+            536,
+            234,
+            693
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/palm-03/forearm-R.png",
+          "bounds_px": [
+            174,
+            533,
+            227,
+            690
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/palm-03/hand-R.png",
+          "bounds_px": [
+            89,
+            580,
+            186,
+            700
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/palm-03/left-arm.png",
+          "bounds_px": [
+            495,
+            395,
+            649,
+            999
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/palm-03/upper-sleeve-L.png",
+          "bounds_px": [
+            495,
+            395,
+            593,
+            637
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/palm-03/elbow-sleeve-L.png",
+          "bounds_px": [
+            531,
+            607,
+            605,
+            671
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/palm-03/cuff-L.png",
+          "bounds_px": [
+            531,
+            648,
+            606,
+            693
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/palm-03/forearm-L.png",
+          "bounds_px": [
+            531,
+            655,
+            628,
+            836
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/palm-03/hand-L.png",
+          "bounds_px": [
+            568,
+            820,
+            649,
+            999
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "palm-04",
+      "action": "説明",
+      "phase": "決め姿勢",
+      "intent": "右肩を下げ、肘を少し外へ、前腕を水平に近づけ、掌を上へ向ける",
+      "source": "boards/palm.png",
+      "cell": [
+        0,
+        768,
+        341,
+        1536
+      ],
+      "pose": "poses/palm-04.png",
+      "scale": 2.428775,
+      "joints_px": {
+        "waist": [
+          392.0,
+          658.8
+        ],
+        "knee_R": [
+          314.3,
+          1205.2
+        ],
+        "knee_L": [
+          474.6,
+          1205.2
+        ],
+        "sole_R": [
+          285.1,
+          1720.1
+        ],
+        "sole_L": [
+          498.9,
+          1720.1
+        ],
+        "shoulder_R": [
+          273.0,
+          442.6
+        ],
+        "elbow_R": [
+          234.1,
+          641.8
+        ],
+        "cuff_R": [
+          214.7,
+          658.8
+        ],
+        "wrist_R": [
+          122.4,
+          661.2
+        ],
+        "shoulder_L": [
+          518.3,
+          442.6
+        ],
+        "elbow_L": [
+          552.3,
+          622.3
+        ],
+        "cuff_L": [
+          554.7,
+          673.3
+        ],
+        "wrist_L": [
+          596.0,
+          833.6
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/palm-04/right-arm.png",
+          "bounds_px": [
+            0,
+            402,
+            331,
+            700
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/palm-04/upper-sleeve-R.png",
+          "bounds_px": [
+            204,
+            402,
+            331,
+            630
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/palm-04/elbow-sleeve-R.png",
+          "bounds_px": [
+            223,
+            597,
+            285,
+            700
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/palm-04/cuff-R.png",
+          "bounds_px": [
+            199,
+            538,
+            232,
+            700
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/palm-04/forearm-R.png",
+          "bounds_px": [
+            123,
+            538,
+            224,
+            700
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/palm-04/hand-R.png",
+          "bounds_px": [
+            0,
+            611,
+            132,
+            695
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/palm-04/left-arm.png",
+          "bounds_px": [
+            492,
+            395,
+            649,
+            996
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/palm-04/upper-sleeve-L.png",
+          "bounds_px": [
+            492,
+            395,
+            589,
+            637
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/palm-04/elbow-sleeve-L.png",
+          "bounds_px": [
+            529,
+            606,
+            601,
+            671
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/palm-04/cuff-L.png",
+          "bounds_px": [
+            529,
+            648,
+            604,
+            693
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/palm-04/forearm-L.png",
+          "bounds_px": [
+            529,
+            655,
+            628,
+            836
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/palm-04/hand-L.png",
+          "bounds_px": [
+            565,
+            820,
+            649,
+            996
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "palm-05",
+      "action": "説明",
+      "phase": "戻す途中",
+      "intent": "肩を保ったまま肘を内側へ引き、手首を回して指を戻す",
+      "source": "boards/palm.png",
+      "cell": [
+        341,
+        768,
+        682,
+        1536
+      ],
+      "pose": "poses/palm-05.png",
+      "scale": 2.428775,
+      "joints_px": {
+        "waist": [
+          393.2,
+          658.8
+        ],
+        "knee_R": [
+          315.5,
+          1205.2
+        ],
+        "knee_L": [
+          475.8,
+          1205.2
+        ],
+        "sole_R": [
+          283.9,
+          1720.1
+        ],
+        "sole_L": [
+          500.1,
+          1720.1
+        ],
+        "shoulder_R": [
+          269.3,
+          442.6
+        ],
+        "elbow_R": [
+          196.5,
+          617.5
+        ],
+        "cuff_R": [
+          191.6,
+          634.5
+        ],
+        "wrist_R": [
+          138.2,
+          663.6
+        ],
+        "shoulder_L": [
+          521.9,
+          442.6
+        ],
+        "elbow_L": [
+          553.5,
+          622.3
+        ],
+        "cuff_L": [
+          558.4,
+          673.3
+        ],
+        "wrist_L": [
+          599.7,
+          833.6
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/palm-05/right-arm.png",
+          "bounds_px": [
+            69,
+            402,
+            328,
+            761
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/palm-05/upper-sleeve-R.png",
+          "bounds_px": [
+            163,
+            402,
+            328,
+            622
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/palm-05/elbow-sleeve-R.png",
+          "bounds_px": [
+            168,
+            565,
+            262,
+            668
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/palm-05/cuff-R.png",
+          "bounds_px": [
+            152,
+            570,
+            226,
+            679
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/palm-05/forearm-R.png",
+          "bounds_px": [
+            127,
+            575,
+            221,
+            701
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/palm-05/hand-R.png",
+          "bounds_px": [
+            69,
+            635,
+            160,
+            761
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/palm-05/left-arm.png",
+          "bounds_px": [
+            496,
+            395,
+            649,
+            1001
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/palm-05/upper-sleeve-L.png",
+          "bounds_px": [
+            496,
+            395,
+            590,
+            637
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/palm-05/elbow-sleeve-L.png",
+          "bounds_px": [
+            533,
+            609,
+            607,
+            671
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/palm-05/cuff-L.png",
+          "bounds_px": [
+            533,
+            648,
+            606,
+            693
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/palm-05/forearm-L.png",
+          "bounds_px": [
+            533,
+            655,
+            629,
+            836
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/palm-05/hand-L.png",
+          "bounds_px": [
+            569,
+            820,
+            649,
+            1001
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "palm-06",
+      "action": "説明",
+      "phase": "下ろす途中",
+      "intent": "肘を伸ばしながら手首を中立へ戻し、手を右腰の横へ下ろす",
+      "source": "boards/palm.png",
+      "cell": [
+        682,
+        768,
+        1024,
+        1536
+      ],
+      "pose": "poses/palm-06.png",
+      "scale": 2.428775,
+      "joints_px": {
+        "waist": [
+          392.0,
+          658.8
+        ],
+        "knee_R": [
+          314.3,
+          1205.2
+        ],
+        "knee_L": [
+          474.6,
+          1205.2
+        ],
+        "sole_R": [
+          285.1,
+          1720.1
+        ],
+        "sole_L": [
+          498.9,
+          1720.1
+        ],
+        "shoulder_R": [
+          270.6,
+          442.6
+        ],
+        "elbow_R": [
+          219.6,
+          617.5
+        ],
+        "cuff_R": [
+          202.6,
+          663.6
+        ],
+        "wrist_R": [
+          149.1,
+          843.4
+        ],
+        "shoulder_L": [
+          520.7,
+          442.6
+        ],
+        "elbow_L": [
+          552.3,
+          622.3
+        ],
+        "cuff_L": [
+          557.2,
+          673.3
+        ],
+        "wrist_L": [
+          598.4,
+          833.6
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/palm-06/right-arm.png",
+          "bounds_px": [
+            102,
+            399,
+            334,
+            962
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/palm-06/upper-sleeve-R.png",
+          "bounds_px": [
+            174,
+            399,
+            334,
+            642
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/palm-06/elbow-sleeve-R.png",
+          "bounds_px": [
+            158,
+            594,
+            275,
+            671
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/palm-06/cuff-R.png",
+          "bounds_px": [
+            150,
+            638,
+            263,
+            695
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/palm-06/forearm-R.png",
+          "bounds_px": [
+            123,
+            645,
+            261,
+            848
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/palm-06/hand-R.png",
+          "bounds_px": [
+            102,
+            830,
+            178,
+            962
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/palm-06/left-arm.png",
+          "bounds_px": [
+            495,
+            395,
+            647,
+            999
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/palm-06/upper-sleeve-L.png",
+          "bounds_px": [
+            495,
+            395,
+            592,
+            637
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/palm-06/elbow-sleeve-L.png",
+          "bounds_px": [
+            531,
+            609,
+            605,
+            671
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/palm-06/cuff-L.png",
+          "bounds_px": [
+            531,
+            648,
+            606,
+            693
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/palm-06/forearm-L.png",
+          "bounds_px": [
+            531,
+            655,
+            630,
+            836
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/palm-06/hand-L.png",
+          "bounds_px": [
+            568,
+            818,
+            647,
+            999
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bow-01",
+      "action": "おじぎ",
+      "phase": "構え",
+      "intent": "両手を腿の外側に添え、膝と足裏を保ち、視線を先に下げる",
+      "source": "boards/bow.png",
+      "cell": [
+        0,
+        0,
+        512,
+        768
+      ],
+      "pose": "poses/bow-01.png",
+      "scale": 2.300945,
+      "joints_px": {
+        "waist": [
+          386.2,
+          664.3
+        ],
+        "knee_R": [
+          335.6,
+          1209.6
+        ],
+        "knee_L": [
+          443.8,
+          1209.6
+        ],
+        "sole_R": [
+          326.4,
+          1725.0
+        ],
+        "sole_L": [
+          457.6,
+          1725.0
+        ],
+        "shoulder_R": [
+          245.9,
+          438.8
+        ],
+        "elbow_R": [
+          232.1,
+          632.1
+        ],
+        "cuff_R": [
+          227.5,
+          682.7
+        ],
+        "wrist_R": [
+          211.4,
+          873.7
+        ],
+        "shoulder_L": [
+          524.3,
+          438.8
+        ],
+        "elbow_L": [
+          547.3,
+          634.4
+        ],
+        "cuff_L": [
+          554.2,
+          682.7
+        ],
+        "wrist_L": [
+          563.4,
+          850.6
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/bow-01/right-arm.png",
+          "bounds_px": [
+            189,
+            387,
+            271,
+            1039
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/bow-01/upper-sleeve-R.png",
+          "bounds_px": [
+            192,
+            387,
+            271,
+            644
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/bow-01/elbow-sleeve-R.png",
+          "bounds_px": [
+            192,
+            621,
+            253,
+            676
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/bow-01/cuff-R.png",
+          "bounds_px": [
+            194,
+            665,
+            253,
+            699
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/bow-01/forearm-R.png",
+          "bounds_px": [
+            189,
+            672,
+            253,
+            874
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/bow-01/hand-R.png",
+          "bounds_px": [
+            189,
+            865,
+            244,
+            1039
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/bow-01/left-arm.png",
+          "bounds_px": [
+            498,
+            387,
+            591,
+            1035
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/bow-01/upper-sleeve-L.png",
+          "bounds_px": [
+            498,
+            387,
+            582,
+            648
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/bow-01/elbow-sleeve-L.png",
+          "bounds_px": [
+            525,
+            621,
+            584,
+            676
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/bow-01/cuff-L.png",
+          "bounds_px": [
+            528,
+            667,
+            579,
+            699
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/bow-01/forearm-L.png",
+          "bounds_px": [
+            528,
+            674,
+            591,
+            851
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/bow-01/hand-L.png",
+          "bounds_px": [
+            528,
+            842,
+            591,
+            1035
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bow-02",
+      "action": "おじぎ",
+      "phase": "途中",
+      "intent": "腰から前へ傾き、肩と首が追従し、両腕は腿に沿って下がる",
+      "source": "boards/bow.png",
+      "cell": [
+        512,
+        0,
+        1024,
+        768
+      ],
+      "pose": "poses/bow-02.png",
+      "scale": 2.300945,
+      "joints_px": {
+        "waist": [
+          378.2,
+          687.3
+        ],
+        "knee_R": [
+          329.9,
+          1228.0
+        ],
+        "knee_L": [
+          440.3,
+          1228.0
+        ],
+        "sole_R": [
+          325.3,
+          1725.0
+        ],
+        "sole_L": [
+          458.7,
+          1725.0
+        ],
+        "shoulder_R": [
+          228.6,
+          459.5
+        ],
+        "elbow_R": [
+          219.4,
+          666.6
+        ],
+        "cuff_R": [
+          212.5,
+          717.2
+        ],
+        "wrist_R": [
+          187.2,
+          894.4
+        ],
+        "shoulder_L": [
+          525.5,
+          461.8
+        ],
+        "elbow_L": [
+          546.2,
+          671.2
+        ],
+        "cuff_L": [
+          553.1,
+          717.2
+        ],
+        "wrist_L": [
+          571.5,
+          878.3
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/bow-02/right-arm.png",
+          "bounds_px": [
+            163,
+            405,
+            256,
+            1065
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/bow-02/upper-sleeve-R.png",
+          "bounds_px": [
+            181,
+            405,
+            256,
+            678
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/bow-02/elbow-sleeve-R.png",
+          "bounds_px": [
+            179,
+            656,
+            240,
+            713
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/bow-02/cuff-R.png",
+          "bounds_px": [
+            181,
+            700,
+            240,
+            736
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/bow-02/forearm-R.png",
+          "bounds_px": [
+            166,
+            707,
+            240,
+            894
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/bow-02/hand-R.png",
+          "bounds_px": [
+            163,
+            884,
+            222,
+            1065
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/bow-02/left-arm.png",
+          "bounds_px": [
+            496,
+            407,
+            606,
+            1064
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/bow-02/upper-sleeve-L.png",
+          "bounds_px": [
+            496,
+            407,
+            583,
+            683
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/bow-02/elbow-sleeve-L.png",
+          "bounds_px": [
+            524,
+            658,
+            583,
+            713
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/bow-02/cuff-L.png",
+          "bounds_px": [
+            524,
+            702,
+            579,
+            736
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/bow-02/forearm-L.png",
+          "bounds_px": [
+            524,
+            709,
+            606,
+            878
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/bow-02/hand-L.png",
+          "bounds_px": [
+            534,
+            868,
+            606,
+            1064
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bow-03",
+      "action": "おじぎ",
+      "phase": "決め姿勢",
+      "intent": "両足を接地し、腰を支点に上体を前へ、首と視線を下げ、両手を腿の脇に置く",
+      "source": "boards/bow.png",
+      "cell": [
+        0,
+        768,
+        512,
+        1536
+      ],
+      "pose": "poses/bow-03.png",
+      "scale": 2.300945,
+      "joints_px": {
+        "waist": [
+          390.8,
+          687.3
+        ],
+        "knee_R": [
+          328.7,
+          1234.9
+        ],
+        "knee_L": [
+          443.8,
+          1234.9
+        ],
+        "sole_R": [
+          317.2,
+          1722.7
+        ],
+        "sole_L": [
+          466.8,
+          1722.7
+        ],
+        "shoulder_R": [
+          220.6,
+          464.1
+        ],
+        "elbow_R": [
+          229.8,
+          671.2
+        ],
+        "cuff_R": [
+          222.9,
+          719.5
+        ],
+        "wrist_R": [
+          211.4,
+          899.0
+        ],
+        "shoulder_L": [
+          549.6,
+          480.2
+        ],
+        "elbow_L": [
+          528.9,
+          678.1
+        ],
+        "cuff_L": [
+          540.4,
+          724.1
+        ],
+        "wrist_L": [
+          554.2,
+          878.3
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/bow-03/right-arm.png",
+          "bounds_px": [
+            183,
+            403,
+            253,
+            1060
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/bow-03/upper-sleeve-R.png",
+          "bounds_px": [
+            185,
+            403,
+            253,
+            683
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/bow-03/elbow-sleeve-R.png",
+          "bounds_px": [
+            187,
+            661,
+            253,
+            713
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/bow-03/cuff-R.png",
+          "bounds_px": [
+            192,
+            704,
+            253,
+            736
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/bow-03/forearm-R.png",
+          "bounds_px": [
+            182,
+            711,
+            253,
+            899
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/bow-03/hand-R.png",
+          "bounds_px": [
+            182,
+            891,
+            246,
+            1060
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/bow-03/left-arm.png",
+          "bounds_px": [
+            505,
+            419,
+            621,
+            1074
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/bow-03/upper-sleeve-L.png",
+          "bounds_px": [
+            505,
+            419,
+            621,
+            690
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/bow-03/elbow-sleeve-L.png",
+          "bounds_px": [
+            504,
+            667,
+            575,
+            720
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/bow-03/cuff-L.png",
+          "bounds_px": [
+            509,
+            707,
+            570,
+            743
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/bow-03/forearm-L.png",
+          "bounds_px": [
+            509,
+            716,
+            587,
+            878
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/bow-03/hand-L.png",
+          "bounds_px": [
+            516,
+            868,
+            587,
+            1074
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    },
+    {
+      "id": "bow-04",
+      "action": "おじぎ",
+      "phase": "戻る途中",
+      "intent": "腰から上体を起こし、肩と首を順に戻し、視線は少し下に残す",
+      "source": "boards/bow.png",
+      "cell": [
+        512,
+        768,
+        1024,
+        1536
+      ],
+      "pose": "poses/bow-04.png",
+      "scale": 2.300945,
+      "joints_px": {
+        "waist": [
+          381.6,
+          685.0
+        ],
+        "knee_R": [
+          328.7,
+          1228.0
+        ],
+        "knee_L": [
+          448.4,
+          1228.0
+        ],
+        "sole_R": [
+          321.8,
+          1722.7
+        ],
+        "sole_L": [
+          462.2,
+          1722.7
+        ],
+        "shoulder_R": [
+          239.0,
+          448.0
+        ],
+        "elbow_R": [
+          216.0,
+          664.3
+        ],
+        "cuff_R": [
+          216.0,
+          714.9
+        ],
+        "wrist_R": [
+          202.2,
+          901.3
+        ],
+        "shoulder_L": [
+          524.3,
+          450.3
+        ],
+        "elbow_L": [
+          547.3,
+          664.3
+        ],
+        "cuff_L": [
+          554.2,
+          714.9
+        ],
+        "wrist_L": [
+          568.0,
+          871.3
+        ]
+      },
+      "parts": {
+        "right-arm": {
+          "file": "parts/bow-04/right-arm.png",
+          "bounds_px": [
+            173,
+            394,
+            264,
+            1051
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "upper-sleeve-R": {
+          "file": "parts/bow-04/upper-sleeve-R.png",
+          "bounds_px": [
+            177,
+            394,
+            264,
+            676
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "elbow-sleeve-R": {
+          "file": "parts/bow-04/elbow-sleeve-R.png",
+          "bounds_px": [
+            176,
+            651,
+            241,
+            708
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "cuff-R": {
+          "file": "parts/bow-04/cuff-R.png",
+          "bounds_px": [
+            182,
+            700,
+            241,
+            731
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "forearm-R": {
+          "file": "parts/bow-04/forearm-R.png",
+          "bounds_px": [
+            173,
+            707,
+            241,
+            901
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "hand-R": {
+          "file": "parts/bow-04/hand-R.png",
+          "bounds_px": [
+            173,
+            893,
+            234,
+            1051
+          ],
+          "joints": [
+            "shoulder_R",
+            "elbow_R",
+            "cuff_R",
+            "wrist_R"
+          ]
+        },
+        "left-arm": {
+          "file": "parts/bow-04/left-arm.png",
+          "bounds_px": [
+            498,
+            396,
+            600,
+            1055
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "upper-sleeve-L": {
+          "file": "parts/bow-04/upper-sleeve-L.png",
+          "bounds_px": [
+            498,
+            396,
+            600,
+            676
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "elbow-sleeve-L": {
+          "file": "parts/bow-04/elbow-sleeve-L.png",
+          "bounds_px": [
+            525,
+            651,
+            582,
+            708
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "cuff-L": {
+          "file": "parts/bow-04/cuff-L.png",
+          "bounds_px": [
+            527,
+            700,
+            575,
+            731
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "forearm-L": {
+          "file": "parts/bow-04/forearm-L.png",
+          "bounds_px": [
+            527,
+            707,
+            596,
+            871
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        },
+        "hand-L": {
+          "file": "parts/bow-04/hand-L.png",
+          "bounds_px": [
+            532,
+            863,
+            596,
+            1055
+          ],
+          "joints": [
+            "shoulder_L",
+            "elbow_L",
+            "cuff_L",
+            "wrist_L"
+          ]
+        }
+      }
+    }
+  ]
+}
