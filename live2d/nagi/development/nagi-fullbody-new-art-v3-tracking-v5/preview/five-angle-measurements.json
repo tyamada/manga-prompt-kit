@@ -1,0 +1,937 @@
+[
+  {
+    "angle": -16,
+    "v4": {
+      "angle_x": -16,
+      "far_ear": "screen_left",
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            275,
+            165
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v4_xy": [
+            276,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            330,
+            165
+          ],
+          "dx_px": 3,
+          "dy_px": 0,
+          "v4_xy": [
+            333,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            280,
+            175
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v4_xy": [
+            281,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            326,
+            175
+          ],
+          "dx_px": -3,
+          "dy_px": 0,
+          "v4_xy": [
+            323,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            297,
+            190
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v4_xy": [
+            297,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 4,
+            "width_px": 2,
+            "height_px": 3
+          },
+          "screen_right": {
+            "visible_px2": 423,
+            "width_px": 23,
+            "height_px": 31
+          }
+        },
+        "v4": {
+          "screen_left": {
+            "visible_px2": 0,
+            "width_px": 0,
+            "height_px": 0
+          },
+          "screen_right": {
+            "visible_px2": 505,
+            "width_px": 26,
+            "height_px": 33
+          }
+        }
+      }
+    },
+    "v5": {
+      "angle_x": -16,
+      "far_ear": "screen_left",
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            275,
+            165
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v5_xy": [
+            276,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            330,
+            165
+          ],
+          "dx_px": 3,
+          "dy_px": 0,
+          "v5_xy": [
+            333,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            280,
+            175
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v5_xy": [
+            281,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            326,
+            175
+          ],
+          "dx_px": -3,
+          "dy_px": 0,
+          "v5_xy": [
+            323,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            297,
+            190
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v5_xy": [
+            297,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 4,
+            "width_px": 2,
+            "height_px": 3
+          },
+          "screen_right": {
+            "visible_px2": 423,
+            "width_px": 23,
+            "height_px": 31
+          }
+        },
+        "v5": {
+          "screen_left": {
+            "visible_px2": 0,
+            "width_px": 0,
+            "height_px": 0
+          },
+          "screen_right": {
+            "visible_px2": 505,
+            "width_px": 26,
+            "height_px": 33
+          }
+        }
+      }
+    }
+  },
+  {
+    "angle": -8,
+    "v4": {
+      "angle_x": -8,
+      "far_ear": "screen_left",
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            287,
+            165
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v4_xy": [
+            287,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            347,
+            165
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v4_xy": [
+            347,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            296,
+            175
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v4_xy": [
+            295,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            337,
+            175
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v4_xy": [
+            338,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            316,
+            189
+          ],
+          "dx_px": 1,
+          "dy_px": 1,
+          "v4_xy": [
+            317,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 20,
+            "width_px": 3,
+            "height_px": 16
+          },
+          "screen_right": {
+            "visible_px2": 188,
+            "width_px": 12,
+            "height_px": 26
+          }
+        },
+        "v4": {
+          "screen_left": {
+            "visible_px2": 31,
+            "width_px": 3,
+            "height_px": 14
+          },
+          "screen_right": {
+            "visible_px2": 164,
+            "width_px": 12,
+            "height_px": 22
+          }
+        }
+      }
+    },
+    "v5": {
+      "angle_x": -8,
+      "far_ear": "screen_left",
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            287,
+            165
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v5_xy": [
+            287,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            347,
+            165
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v5_xy": [
+            347,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            296,
+            175
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v5_xy": [
+            295,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            337,
+            175
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v5_xy": [
+            338,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            316,
+            189
+          ],
+          "dx_px": 1,
+          "dy_px": 1,
+          "v5_xy": [
+            317,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 20,
+            "width_px": 3,
+            "height_px": 16
+          },
+          "screen_right": {
+            "visible_px2": 188,
+            "width_px": 12,
+            "height_px": 26
+          }
+        },
+        "v5": {
+          "screen_left": {
+            "visible_px2": 31,
+            "width_px": 3,
+            "height_px": 14
+          },
+          "screen_right": {
+            "visible_px2": 164,
+            "width_px": 12,
+            "height_px": 22
+          }
+        }
+      }
+    }
+  },
+  {
+    "angle": 0,
+    "v4": {
+      "angle_x": 0,
+      "far_ear": null,
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            293,
+            165
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v4_xy": [
+            292,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            352,
+            165
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v4_xy": [
+            352,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            302,
+            175
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v4_xy": [
+            301,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            343,
+            175
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v4_xy": [
+            343,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            322,
+            189
+          ],
+          "dx_px": 0,
+          "dy_px": 1,
+          "v4_xy": [
+            322,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 61,
+            "width_px": 6,
+            "height_px": 20
+          },
+          "screen_right": {
+            "visible_px2": 64,
+            "width_px": 6,
+            "height_px": 21
+          }
+        },
+        "v4": {
+          "screen_left": {
+            "visible_px2": 97,
+            "width_px": 7,
+            "height_px": 21
+          },
+          "screen_right": {
+            "visible_px2": 98,
+            "width_px": 7,
+            "height_px": 22
+          }
+        }
+      }
+    },
+    "v5": {
+      "angle_x": 0,
+      "far_ear": null,
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            293,
+            165
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v5_xy": [
+            292,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            352,
+            165
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v5_xy": [
+            352,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            302,
+            175
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v5_xy": [
+            301,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            343,
+            175
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v5_xy": [
+            343,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            322,
+            189
+          ],
+          "dx_px": 0,
+          "dy_px": 1,
+          "v5_xy": [
+            322,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 61,
+            "width_px": 6,
+            "height_px": 20
+          },
+          "screen_right": {
+            "visible_px2": 64,
+            "width_px": 6,
+            "height_px": 21
+          }
+        },
+        "v5": {
+          "screen_left": {
+            "visible_px2": 97,
+            "width_px": 7,
+            "height_px": 21
+          },
+          "screen_right": {
+            "visible_px2": 98,
+            "width_px": 7,
+            "height_px": 22
+          }
+        }
+      }
+    }
+  },
+  {
+    "angle": 8,
+    "v4": {
+      "angle_x": 8,
+      "far_ear": "screen_right",
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            293,
+            165
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v4_xy": [
+            293,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            352,
+            165
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v4_xy": [
+            353,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            303,
+            175
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v4_xy": [
+            302,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            343,
+            175
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v4_xy": [
+            344,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            325,
+            189
+          ],
+          "dx_px": 0,
+          "dy_px": 1,
+          "v4_xy": [
+            325,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 151,
+            "width_px": 12,
+            "height_px": 23
+          },
+          "screen_right": {
+            "visible_px2": 25,
+            "width_px": 4,
+            "height_px": 14
+          }
+        },
+        "v4": {
+          "screen_left": {
+            "visible_px2": 126,
+            "width_px": 9,
+            "height_px": 22
+          },
+          "screen_right": {
+            "visible_px2": 45,
+            "width_px": 4,
+            "height_px": 14
+          }
+        }
+      }
+    },
+    "v5": {
+      "angle_x": 8,
+      "far_ear": "screen_right",
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            293,
+            165
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v5_xy": [
+            293,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            352,
+            165
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v5_xy": [
+            353,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            303,
+            175
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v5_xy": [
+            302,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            343,
+            175
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v5_xy": [
+            344,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            325,
+            189
+          ],
+          "dx_px": 0,
+          "dy_px": 1,
+          "v5_xy": [
+            325,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 151,
+            "width_px": 12,
+            "height_px": 23
+          },
+          "screen_right": {
+            "visible_px2": 25,
+            "width_px": 4,
+            "height_px": 14
+          }
+        },
+        "v5": {
+          "screen_left": {
+            "visible_px2": 126,
+            "width_px": 9,
+            "height_px": 22
+          },
+          "screen_right": {
+            "visible_px2": 45,
+            "width_px": 4,
+            "height_px": 14
+          }
+        }
+      }
+    }
+  },
+  {
+    "angle": 16,
+    "v4": {
+      "angle_x": 16,
+      "far_ear": "screen_right",
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            311,
+            165
+          ],
+          "dx_px": -2,
+          "dy_px": 0,
+          "v4_xy": [
+            309,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            370,
+            165
+          ],
+          "dx_px": 2,
+          "dy_px": 0,
+          "v4_xy": [
+            372,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            318,
+            175
+          ],
+          "dx_px": 5,
+          "dy_px": 0,
+          "v4_xy": [
+            323,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            364,
+            175
+          ],
+          "dx_px": 3,
+          "dy_px": 0,
+          "v4_xy": [
+            367,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            353,
+            190
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v4_xy": [
+            352,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 327,
+            "width_px": 20,
+            "height_px": 24
+          },
+          "screen_right": {
+            "visible_px2": 0,
+            "width_px": 0,
+            "height_px": 0
+          }
+        },
+        "v4": {
+          "screen_left": {
+            "visible_px2": 337,
+            "width_px": 20,
+            "height_px": 30
+          },
+          "screen_right": {
+            "visible_px2": 22,
+            "width_px": 2,
+            "height_px": 22
+          }
+        }
+      }
+    },
+    "v5": {
+      "angle_x": 16,
+      "far_ear": "screen_right",
+      "contour": {
+        "left_cheek": {
+          "art_xy": [
+            311,
+            165
+          ],
+          "dx_px": -3,
+          "dy_px": 0,
+          "v5_xy": [
+            308,
+            165
+          ]
+        },
+        "right_cheek": {
+          "art_xy": [
+            370,
+            165
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v5_xy": [
+            371,
+            165
+          ]
+        },
+        "left_jaw": {
+          "art_xy": [
+            318,
+            175
+          ],
+          "dx_px": 0,
+          "dy_px": 0,
+          "v5_xy": [
+            318,
+            175
+          ]
+        },
+        "right_jaw": {
+          "art_xy": [
+            364,
+            175
+          ],
+          "dx_px": 1,
+          "dy_px": 0,
+          "v5_xy": [
+            365,
+            175
+          ]
+        },
+        "chin": {
+          "art_xy": [
+            353,
+            190
+          ],
+          "dx_px": -1,
+          "dy_px": 0,
+          "v5_xy": [
+            352,
+            190
+          ]
+        }
+      },
+      "ears": {
+        "art": {
+          "screen_left": {
+            "visible_px2": 327,
+            "width_px": 20,
+            "height_px": 24
+          },
+          "screen_right": {
+            "visible_px2": 0,
+            "width_px": 0,
+            "height_px": 0
+          }
+        },
+        "v5": {
+          "screen_left": {
+            "visible_px2": 337,
+            "width_px": 20,
+            "height_px": 30
+          },
+          "screen_right": {
+            "visible_px2": 22,
+            "width_px": 2,
+            "height_px": 22
+          }
+        }
+      }
+    }
+  }
+]
