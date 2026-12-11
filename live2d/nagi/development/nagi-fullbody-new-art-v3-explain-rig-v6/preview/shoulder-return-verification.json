@@ -1,0 +1,32 @@
+{
+  "roi_in_art_coordinates": [
+    237,
+    239,
+    285,
+    300
+  ],
+  "rgb_min_threshold": 239,
+  "rgb_spread_limit": 10,
+  "pale_pixel_counts": [
+    {
+      "frame": 68,
+      "time_s": 2.267,
+      "v5": 24,
+      "v6": 2
+    },
+    {
+      "frame": 70,
+      "time_s": 2.333,
+      "v5": 57,
+      "v6": 0
+    },
+    {
+      "frame": 72,
+      "time_s": 2.4,
+      "v5": 89,
+      "v6": 0
+    }
+  ],
+  "unchanged_core_frames": 73,
+  "pixels_from_core_row_347_unchanged_all_frames": true
+}
