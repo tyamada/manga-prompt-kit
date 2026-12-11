@@ -1,0 +1,117 @@
+{
+  "core_samples_at_60_fps": 161,
+  "motion_matches_v2": true,
+  "cuffs_hands_and_lower_body_match_v2": true,
+  "hem_matches_v2_all_frames": true,
+  "hem_y_range": [
+    542,
+    546
+  ],
+  "terminal_matches_idle": true,
+  "changed_samples": [
+    {
+      "time": 0.167,
+      "pixel_count": 3377
+    },
+    {
+      "time": 0.183,
+      "pixel_count": 3377
+    },
+    {
+      "time": 0.2,
+      "pixel_count": 3413
+    },
+    {
+      "time": 0.217,
+      "pixel_count": 3413
+    },
+    {
+      "time": 0.233,
+      "pixel_count": 3391
+    },
+    {
+      "time": 0.25,
+      "pixel_count": 3391
+    },
+    {
+      "time": 0.267,
+      "pixel_count": 3506
+    },
+    {
+      "time": 0.283,
+      "pixel_count": 3506
+    },
+    {
+      "time": 0.3,
+      "pixel_count": 3513
+    },
+    {
+      "time": 0.317,
+      "pixel_count": 3513
+    },
+    {
+      "time": 0.333,
+      "pixel_count": 3386
+    },
+    {
+      "time": 0.35,
+      "pixel_count": 3386
+    },
+    {
+      "time": 0.367,
+      "pixel_count": 3234
+    },
+    {
+      "time": 0.383,
+      "pixel_count": 3234
+    },
+    {
+      "time": 0.4,
+      "pixel_count": 3103
+    },
+    {
+      "time": 0.417,
+      "pixel_count": 3103
+    },
+    {
+      "time": 2.2,
+      "pixel_count": 3610
+    },
+    {
+      "time": 2.217,
+      "pixel_count": 3610
+    },
+    {
+      "time": 2.233,
+      "pixel_count": 3568
+    },
+    {
+      "time": 2.25,
+      "pixel_count": 3568
+    },
+    {
+      "time": 2.267,
+      "pixel_count": 3541
+    },
+    {
+      "time": 2.283,
+      "pixel_count": 3541
+    },
+    {
+      "time": 2.3,
+      "pixel_count": 3522
+    },
+    {
+      "time": 2.317,
+      "pixel_count": 3522
+    },
+    {
+      "time": 2.333,
+      "pixel_count": 3460
+    },
+    {
+      "time": 2.35,
+      "pixel_count": 3460
+    }
+  ]
+}
