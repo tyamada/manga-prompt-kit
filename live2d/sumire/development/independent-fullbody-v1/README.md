@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[握り込みのコマ送り比較](verification/wave-grip-close-frames.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
+
 [腕を下ろすときの握り込みの3画面比較](preview/sumire-wave-grip-original-before-after.mp4) · [原画・修正前・修正後の拡大](verification/wave-grip-original-before-after.jpg)
 
 [手首と指先の比較（音声付き）](preview/sumire-wrist-fingers-before-after-voiced.mp4) · [原画・修正前・修正後の拡大比較](verification/wrist-fingers-original-comparison.jpg)
@@ -85,7 +87,15 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## 手振りで腕を下ろすときの握り込み
+## 握り込みと手を緩めるときの指先の補間
+
+比較元は `46da3bc`。5.917秒付近では、指を先にすぼめ、握った手の原画へ移る境界に傾きを付けて、複数の指先が一斉に切り替わるのを抑えた。6.625〜6.667秒では、緩めた手の指先を短い形から伸ばしながら、手首側から表示する範囲を広げた。動作の入力曲線は引き継ぎ、原画の握り込みを使う6.250秒の描画は修正前と全画素で一致した。
+
+同じ固定画角で24 fpsの隣接コマを比較した。手の移動を整数画素の平行移動で合わせた後、外形の差は5.917秒で755→653画素、6.625秒で309→172画素、6.667秒で622→193画素。握り込みの区間全体では最大値が993→992画素で、手の回転に伴う形の差は残る。緩める区間の最大値は622→320画素。[握り込みのコマ送り](verification/wave-grip-close-frames.jpg) · [緩めて待機に戻るコマ送り](verification/wave-grip-release-frames.jpg) · [フレーム別の測定](verification/wave-grip-transition-frames.tsv)
+
+Cubism Coreで手振りの84コマと姿勢の中間値・手首回転を含む327入力を確認した。アルファ値64以上で異なる手の重複は0画素、袖口との重なりは最小59画素。指定区間で手本体から離れた領域は最大1画素だった。全631コマで靴底が固定され、最終コマは開始の正面と全画素で一致した。SDK 5.0 ZIPの参照は照合済み。この版のVTube Studio実機再生は未確認。[検証要約](verification/wave-grip-transitions-check.json)
+
+## 手振りで腕を下ろすときの握り込み（前回）
 
 比較元は `6b8a96a`。腕を下ろす姿勢の原画 `wave-04` から、曲げた指と掌の重なりを含む右手を切り出した。開いた手から握った手へ移り、最後は採用正面原画で力を抜いた手に戻る。肩・肘・手首が通る位置と通しモーションの入力は引き継いだ。
 

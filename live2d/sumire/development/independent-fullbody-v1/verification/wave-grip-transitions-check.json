@@ -1,0 +1,158 @@
+{
+  "baseline": "46da3bc628cd7320ae2201ef7bee31cd2a4bc9d8",
+  "motion_frames": 84,
+  "direct_input_count": 327,
+  "max_double_px": 0,
+  "min_cuff_contact_px": 59,
+  "largest_secondary_component_px": 2,
+  "largest_secondary_in_requested_motion_windows_px": 1,
+  "shoe_pixels_identical_frames": 631,
+  "start_and_end_identical": true,
+  "grip_pose_frame": {
+    "mode": "motion",
+    "frame_or_gesture": "150",
+    "value": "22.0880",
+    "wrist": "0.000",
+    "open_px": "0",
+    "grip_px": "2106",
+    "rest_px": "0",
+    "double_px": "0",
+    "cuff_contact_px": "347",
+    "secondary_component_px": "0"
+  },
+  "relaxed_pose_frame": {
+    "mode": "motion",
+    "frame_or_gesture": "163",
+    "value": "27.9317",
+    "wrist": "0.000",
+    "open_px": "0",
+    "grip_px": "0",
+    "rest_px": "1839",
+    "double_px": "0",
+    "cuff_contact_px": "71",
+    "secondary_component_px": "0"
+  },
+  "transitions": {
+    "close": {
+      "max_aligned_change_before_after": [
+        993,
+        992
+      ],
+      "per_frame": [
+        [
+          138,
+          993,
+          992
+        ],
+        [
+          139,
+          955,
+          939
+        ],
+        [
+          140,
+          824,
+          763
+        ],
+        [
+          141,
+          750,
+          797
+        ],
+        [
+          142,
+          755,
+          653
+        ],
+        [
+          143,
+          527,
+          598
+        ],
+        [
+          144,
+          295,
+          532
+        ],
+        [
+          145,
+          358,
+          461
+        ],
+        [
+          146,
+          328,
+          373
+        ],
+        [
+          147,
+          310,
+          318
+        ],
+        [
+          148,
+          343,
+          286
+        ],
+        [
+          149,
+          318,
+          366
+        ]
+      ]
+    },
+    "release": {
+      "max_aligned_change_before_after": [
+        622,
+        320
+      ],
+      "per_frame": [
+        [
+          155,
+          122,
+          91
+        ],
+        [
+          156,
+          107,
+          115
+        ],
+        [
+          157,
+          113,
+          320
+        ],
+        [
+          158,
+          348,
+          179
+        ],
+        [
+          159,
+          309,
+          172
+        ],
+        [
+          160,
+          622,
+          193
+        ],
+        [
+          161,
+          179,
+          215
+        ],
+        [
+          162,
+          140,
+          300
+        ],
+        [
+          163,
+          136,
+          267
+        ]
+      ]
+    }
+  }
+}

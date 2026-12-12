@@ -162,6 +162,7 @@ class ArmRig:
 
     def __init__(self,guide,rest,peak,poses,keys,peak_name,peak_offset,grip=None):
         self.keys=keys
+        self.has_grip=grip is not None
         self.points=np.asarray([[m[k] for k in self.joints] for m in poses])
         palms=np.asarray([m["palm_R"]-m["wrist_R"] for m in poses])
         self.angles=np.unwrap(np.arctan2(palms[:,1],palms[:,0]))
@@ -270,6 +271,13 @@ class ArmRig:
             weights+=weight
         return grid+amount*move/np.maximum(weights,1)
 
+    @staticmethod
+    def shape_fingertips(grid,wrist,axis,scale):
+        along=np.sum((grid-wrist[:,None,None])*axis[:,None,None],axis=0)
+        # Keep the wrist and palm widths unchanged near the sleeve opening.
+        change=np.maximum(0,along-12)*(scale-1)
+        return grid+axis[:,None,None]*change
+
     def pose(self,part,grid,value):
         points=np.asarray([np.interp(value,self.keys,values)
                            for values in self.points.reshape(len(self.keys),-1).T]).reshape(3,2)
@@ -277,21 +285,36 @@ class ArmRig:
             return self.sleeve_surface(grid,points)
         angle=np.interp(value,self.keys,self.angles)
         axis=np.array([np.cos(angle),np.sin(angle)])
-        if part=="ClosedHand":
-            return self.transform(grid,self.grip_wrist,self.grip_axis,points[2],axis)
-        if part=="RestHand":
-            return self.transform(grid,self.rest_wrist,self.rest_axis,points[2],axis)
-        if part.endswith("Clip"):
+        if self.has_grip:
             lift,grip=self.keys[3:5]
             end=self.keys[-1]
-            close=np.clip((value-lift-.6)/(grip-1.1-lift-.6),0,1)
-            release=np.clip((value-grip-2.5)/(end-.20-grip-2.5),0,1)
-            grip_edge=110-147*close*close*(3-2*close)
-            rest_edge=max(grip_edge,-58+201*release*release*(3-2*release))
+        if part=="ClosedHand":
+            length=np.interp(value,[lift,lift+1.8,grip-.25,grip+1.9,grip+3.5,end],
+                             [1.10,1.22,1,1,1.12,1.12])
+            shaped=self.shape_fingertips(grid,self.grip_wrist,self.grip_axis,length)
+            return self.transform(shaped,self.grip_wrist,self.grip_axis,points[2],axis)
+        if part=="RestHand":
+            length=np.interp(value,[grip+1.8,grip+2.7,grip+3.4,end-.55],[.71,.73,.86,1])
+            shaped=self.shape_fingertips(grid,self.rest_wrist,self.rest_axis,length)
+            return self.transform(shaped,self.rest_wrist,self.rest_axis,points[2],axis)
+        if part.endswith("Clip"):
+            # Slow the shared edges where there is painted hand on both
+            # sides. Move quickly only beyond the fingers and cuff.
+            grip_edge=np.interp(value,[lift+.55,lift+1.15,lift+1.75,lift+2.40,
+                                      lift+3.10,grip-.95,grip-.55,grip-.15],
+                                [110,80,63,50,34,18,0,-37])
+            rest_edge=np.interp(value,[grip+2.15,grip+2.55,grip+3.05,grip+3.60,
+                                      grip+4.15,grip+4.70,grip+5.15,grip+5.55,grip+5.90,end],
+                                [-58,-27,-7,10,26,41,58,77,98,143])
+            across=(grid[1]/16-.5)*160
+            # Stagger the boundary over the width of the hand, so it does
+            # not pass multiple fingertips at once as the hand closes.
+            stagger=np.interp(value,[lift+.55,lift+1.5,grip-.75,grip-.15],[0,.42,.42,0])
+            grip_edge=grip_edge+stagger*np.clip(across,-36,36)
+            rest_edge=np.maximum(grip_edge,rest_edge)
             lo,hi={"OpenClip":(-58,grip_edge),"ClosedClip":(rest_edge,145),
                    "RestClip":(grip_edge,rest_edge)}[part]
             along=lo+(hi-lo)*grid[0]/16
-            across=(grid[1]/16-.5)*160
             # Neighboring masks share moving edges. Each piece of the hand
             # is painted once through the closing and release.
             return points[2]+np.stack((along*axis[0]-across*axis[1],
@@ -299,7 +322,13 @@ class ArmRig:
         if part=="Hand":
             width=np.interp(value,self.keys,[.81,.84,.93,1,.85,.81])
             length=np.interp(value,self.keys,self.hand_lengths)/self.hand_lengths[3]
-            flex=self.flex_fingers(grid,np.interp(value,self.keys,self.curl))
+            bend=np.interp(value,self.keys,self.curl)
+            if self.has_grip and value>lift:
+                bend=np.interp(value,[lift,lift+.60,lift+1.40,lift+2.35,grip],
+                               [0,.26,.60,.80,self.curl[4]])
+                scale=np.interp(value,[lift,lift+.65,lift+2.15,grip],[1,.97,.84,.84])
+                grid=self.shape_fingertips(grid,self.peak,self.peak_axis,scale)
+            flex=self.flex_fingers(grid,bend)
             return self.transform(flex,self.peak,self.peak_axis,points[2],axis,
                                   length=np.clip(length,.77,1.12),width=width)
 
