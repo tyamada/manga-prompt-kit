@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[腕を下ろすときの握り込みの3画面比較](preview/sumire-wave-grip-original-before-after.mp4) · [原画・修正前・修正後の拡大](verification/wave-grip-original-before-after.jpg)
+
 [手首と指先の比較（音声付き）](preview/sumire-wrist-fingers-before-after-voiced.mp4) · [原画・修正前・修正後の拡大比較](verification/wrist-fingers-original-comparison.jpg)
 
 [腕の連続動作の比較（音声付き）](preview/sumire-arm-continuity-before-after-voiced.mp4) · [中間値の比較](verification/arm-continuity-intermediate.jpg)
@@ -83,7 +85,17 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## 手首と指先の修正
+## 手振りで腕を下ろすときの握り込み
+
+比較元は `6b8a96a`。腕を下ろす姿勢の原画 `wave-04` から、曲げた指と掌の重なりを含む右手を切り出した。開いた手から握った手へ移り、最後は採用正面原画で力を抜いた手に戻る。肩・肘・手首が通る位置と通しモーションの入力は引き継いだ。
+
+手の絵を重ねて半透明にする工程を、境界を共有するクリッピングに変更した。閉じるときは指先側から、力を抜くときは手首側から表示を切り替える。これにより、長い指先だけが途中で浮く形を避ける。[クリッピングの対応](verification/clipping.tsv)
+
+比較映像は手振り区間を同じ全身画角で切り出し、左が対応する原画、中央が修正前、右が修正後。原画は姿勢キーに合わせて切り替える。拡大画像は3列とも同じ範囲。[3画面比較](preview/sumire-wave-grip-original-before-after.mp4) · [拡大比較](verification/wave-grip-original-before-after.jpg)
+
+6.250秒では `wave-04` から切り出した握りだけが表示され、6.792秒では正面の力を抜いた手に戻った。Cubism Coreで手振り84コマと、姿勢値1〜28を0.25刻みで手首回転−1・0・+1と組み合わせた327入力を検証した。アルファ値64以上の画素で、異なる手の重複はなく、袖口との重なりは全入力で維持された。手の本体から離れた領域の最大は2画素だった。全631コマの靴底は固定され、最終コマは開始の正面と全画素で一致した。SDK 5.0 ZIPの参照は照合済み。この版のVTube Studio実機再生は未確認。[測定要約](verification/wave-grip-check.json) · [フレームと中間値の測定](verification/wave-grip-inputs.tsv)
+
+## 手首と指先の修正（前回）
 
 比較元は `06c8bc7`。手振りの決め姿勢で、肌色による手の抽出から指先の明るい部分が外れていた。原画の指先のアルファを残し、袖口との境界に沿って手を切り出し直した。上げ下げの途中は、各指の付け根から先にかけて曲げ量を配分し、原画のように指をすぼめる形へ近づけた。一枚の手のメッシュで補間するため、原画の強い握り込みや指が重なる線には差が残る。
 

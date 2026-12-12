@@ -204,7 +204,7 @@ def main():
     dump(runtime/(NAME+".model3.json"),model)
     dump(runtime/(NAME+".vtube.json"),hotkey_config(names))
     shutil.copy2(HERE/"LICENSE.md",runtime)
-    for f in ("cels.tsv","contacts.json","parameters.tsv","gesture-ranges.json","layers.tsv"):
+    for f in ("cels.tsv","contacts.json","parameters.tsv","gesture-ranges.json","layers.tsv","clipping.tsv"):
         shutil.copy2(parts/f,HERE/"verification")
     with wave.open(str(args.audio),"rb") as inp:
         frames=inp.readframes(inp.getnframes())

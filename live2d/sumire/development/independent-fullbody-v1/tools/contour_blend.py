@@ -144,6 +144,14 @@ OPEN_HANDS={
     },
 }
 
+# Painted outline of the curled hand in the registered wave-04 drawing.
+WAVE_GRIP=[(169,423),(218,411),(229,417),(238,424),(245,436),(245,446),
+           (239,452),(222,461),(215,478),(211,489),(186,493),(172,481),(166,455)]
+WAVE_GRIP_WRIST=(235,436)
+WAVE_GRIP_PALM=(210,451)
+WAVE_REST=[(152,534),(193,526),(209,533),(226,537),(229,568),(224,601),
+           (207,632),(153,632)]
+
 class ArmRig:
     """Use one painted surface for each part through an entire arm gesture."""
     joints=("shoulder_R","elbow_R","wrist_R")
@@ -152,7 +160,7 @@ class ArmRig:
     strip_length=320
     strip_half_width=58
 
-    def __init__(self,guide,rest,peak,poses,keys,peak_name,peak_offset):
+    def __init__(self,guide,rest,peak,poses,keys,peak_name,peak_offset,grip=None):
         self.keys=keys
         self.points=np.asarray([[m[k] for k in self.joints] for m in poses])
         palms=np.asarray([m["palm_R"]-m["wrist_R"] for m in poses])
@@ -194,6 +202,27 @@ class ArmRig:
             ("Sleeve",strip),
             ("Hand",self.hand),
         )
+        if grip is not None:
+            drawing,offset=grip
+            shape=np.zeros_like(cuff_mask)
+            points=np.rint(np.asarray(WAVE_GRIP)+offset).astype(np.int32)
+            cv2.fillPoly(shape,[points],255,lineType=cv2.LINE_AA)
+            self.grip_wrist=np.asarray(WAVE_GRIP_WRIST)+offset
+            axis=np.asarray(WAVE_GRIP_PALM)-WAVE_GRIP_WRIST
+            self.grip_axis=axis/np.linalg.norm(axis)
+            closed=clean_arm(drawing*(shape.astype(np.float32)/255)[...,None])
+            along=(guide.x-self.grip_wrist[0])*self.grip_axis[0]+(guide.y-self.grip_wrist[1])*self.grip_axis[1]
+            extend=7*np.clip((19-along)/27,0,1)
+            closed=guide.warp(closed,guide.x+self.grip_axis[0]*extend,guide.y+self.grip_axis[1]*extend)
+            shape.fill(0)
+            cv2.fillPoly(shape,[np.asarray(WAVE_REST,dtype=np.int32)],255,lineType=cv2.LINE_AA)
+            resting=clean_arm(rest*(shape.astype(np.float32)/255)[...,None])
+            self.rest_wrist=poses[0]["wrist_R"]
+            self.rest_axis=palms[0]/self.hand_lengths[0]
+            mask_art=np.zeros_like(closed)
+            mask_art[:16,:16]=1
+            self.parts+=(("ClosedHand",closed),("RestHand",resting),
+                         ("OpenClip",mask_art),("ClosedClip",mask_art),("RestClip",mask_art))
 
     def sleeve_surface(self,grid,points):
         shoulder,elbow,wrist=points
@@ -246,9 +275,28 @@ class ArmRig:
                            for values in self.points.reshape(len(self.keys),-1).T]).reshape(3,2)
         if part=="Sleeve":
             return self.sleeve_surface(grid,points)
+        angle=np.interp(value,self.keys,self.angles)
+        axis=np.array([np.cos(angle),np.sin(angle)])
+        if part=="ClosedHand":
+            return self.transform(grid,self.grip_wrist,self.grip_axis,points[2],axis)
+        if part=="RestHand":
+            return self.transform(grid,self.rest_wrist,self.rest_axis,points[2],axis)
+        if part.endswith("Clip"):
+            lift,grip=self.keys[3:5]
+            end=self.keys[-1]
+            close=np.clip((value-lift-.6)/(grip-1.1-lift-.6),0,1)
+            release=np.clip((value-grip-2.5)/(end-.20-grip-2.5),0,1)
+            grip_edge=110-147*close*close*(3-2*close)
+            rest_edge=max(grip_edge,-58+201*release*release*(3-2*release))
+            lo,hi={"OpenClip":(-58,grip_edge),"ClosedClip":(rest_edge,145),
+                   "RestClip":(grip_edge,rest_edge)}[part]
+            along=lo+(hi-lo)*grid[0]/16
+            across=(grid[1]/16-.5)*160
+            # Neighboring masks share moving edges. Each piece of the hand
+            # is painted once through the closing and release.
+            return points[2]+np.stack((along*axis[0]-across*axis[1],
+                                       along*axis[1]+across*axis[0]),axis=-1)
         if part=="Hand":
-            angle=np.interp(value,self.keys,self.angles)
-            axis=np.array([np.cos(angle),np.sin(angle)])
             width=np.interp(value,self.keys,[.81,.84,.93,1,.85,.81])
             length=np.interp(value,self.keys,self.hand_lengths)/self.hand_lengths[3]
             flex=self.flex_fingers(grid,np.interp(value,self.keys,self.curl))

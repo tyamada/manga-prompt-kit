@@ -204,6 +204,26 @@
 			"Name": "WaveHand"
 		},
 		{
+			"Id": "WaveClosedHand",
+			"Name": "WaveClosedHand"
+		},
+		{
+			"Id": "WaveRestHand",
+			"Name": "WaveRestHand"
+		},
+		{
+			"Id": "WaveOpenClip",
+			"Name": "WaveOpenClip"
+		},
+		{
+			"Id": "WaveClosedClip",
+			"Name": "WaveClosedClip"
+		},
+		{
+			"Id": "WaveRestClip",
+			"Name": "WaveRestClip"
+		},
+		{
 			"Id": "PalmSleeve",
 			"Name": "PalmSleeve"
 		},

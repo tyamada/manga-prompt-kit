@@ -230,6 +230,7 @@ def main():
             gate(ANGLE,points.items()),open_spec())
 
     poses=[]
+    clips=[]
     info={}
     registers={r["pose"]:r for r in table(ART/"art-register.tsv")}
     body_guide=Guide((H,W))
@@ -277,19 +278,27 @@ def main():
                 points.append({k:v+offset for k,v in marks[name].items()})
             delta=marks["neutral"]["shoulder_R"]-marks[peak_name]["shoulder_R"]
             peak=clean_arm(remap(peak,X-delta[0],Y-delta[1]))
-            rig=ArmRig(arm_guide,arm_base,peak,points,keys,peak_name,delta)
+            grip=None
+            if action=="wave":
+                folded,_=separate_arm(names[4],outline[4],registers,GROUND)
+                offset=marks["neutral"]["shoulder_R"]-marks[names[4]]["shoulder_R"]
+                grip=(remap(folded,X-offset[0],Y-offset[1]),offset)
+                clips.extend([("WaveHand","WaveOpenClip"),("WaveClosedHand","WaveClosedClip"),
+                              ("WaveRestHand","WaveRestClip")])
+            rig=ArmRig(arm_guide,arm_base,peak,points,keys,peak_name,delta,grip=grip)
             grid_keys=[start-.02,*[i/4 for i in range(start*4,end*4+1)],end+.02]
             for i,(part,art) in enumerate(rig.parts):
                 axis=()
                 rotation=""
                 part_keys=grid_keys
-                if action=="wave" and part=="Hand":
+                if action=="wave" and part in ("Hand","ClosedHand","RestHand"):
                     # The hand also has three wrist keys. Keep the gesture
                     # grid small enough for Cubism's two-axis keyforms.
                     part_keys=[start-.02,*range(start,end+1),end+.02]
                     axis=(gate(WRIST,[(-1,1),(0,1),(1,1)]),)
-                    rotation=f"{WRIST}:{rig.peak[0]}:{rig.peak[1]}:12"
-                opacity=gate(MOTION,[(0,0),*((k,int(start<=k<=end)) for k in part_keys),(maximum,0)])
+                    pivot={"Hand":rig.peak,"ClosedHand":rig.grip_wrist,"RestHand":rig.rest_wrist}[part]
+                    rotation=f"{WRIST}:{pivot[0]}:{pivot[1]}:12"
+                opacity=gate(MOTION,[(0,0),*((k,int(start<=k<=end and not part.endswith("Clip"))) for k in part_keys),(maximum,0)])
                 add_grid(action.capitalize()+part,art,530+i,part_keys,
                          lambda grid,key:rig.pose(part,grid,key),opacity,*axis,rotation=rotation,
                          spacing=11 if part=="Sleeve" else 4)
@@ -327,6 +336,7 @@ def main():
          (MOUTH,"口の開き",0,0,1),(BLINK_L,"左まぶた",0,1,1),(BLINK_R,"右まぶた",0,1,1),
          (WRIST,"手振りの手首",-1,0,1)])
     write(out/"layers.tsv",("id","left","top","right","bottom","draw_order","opacity_keyforms","rotation"),rows)
+    write(out/"clipping.tsv",("drawable","mask"),clips)
     write(out/"cels.tsv",("key","action","before","after","fraction"),poses)
     (out/"gesture-ranges.json").write_text(json.dumps(info,indent=2)+"\n")
     (out/"contacts.json").write_text(json.dumps({"reference_shoes_1024":anchors,

@@ -28,6 +28,7 @@ public final class BuildSumireIndependent {
     private final CModelSource model = new CModelSource(NAME, false);
     private final Map<String,CParameterSource> parameters = new LinkedHashMap<>();
     private final List<CTextureAtlas> atlases = new ArrayList<>();
+    private final Map<String,CArtMeshSource> drawables = new LinkedHashMap<>();
     private int x=SIZE, y=SIZE, rowHeight=0;
 
     private CParameterSource parameter(String id, String label, float min, float initial, float max) {
@@ -78,6 +79,7 @@ public final class BuildSumireIndependent {
         atlas.getModelImages().add(entry);
         var mesh=new CArtMeshSource(model);
         mesh.setId(new CDrawableId(id));
+        drawables.put(id,mesh);
         mesh.setLocalName(id);
         model.addParameterControllableSource(mesh);
         var root=model.getRootPart();
@@ -211,6 +213,12 @@ public final class BuildSumireIndependent {
         }
         for(String line:Files.readAllLines(parts.resolve("layers.tsv")).stream().skip(1).toList())
             add(parts,line.split("\t",-1));
+        for(String line:Files.readAllLines(parts.resolve("clipping.tsv")).stream().skip(1).toList()) {
+            String[] pair=line.split("\t");
+            var drawable=Objects.requireNonNull(drawables.get(pair[0]),pair[0]);
+            var mask=Objects.requireNonNull(drawables.get(pair[1]),pair[1]);
+            drawable.getClipGuidList().add(mask.getGuid());
+        }
         var progress=Class.forName("com.live2d.util.a.a");
         var zero=progress.getMethod("e").invoke(null);
         for(var page:atlases)page.getClass().getMethod("updateTexture",boolean.class,boolean.class,progress)
