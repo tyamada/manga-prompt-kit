@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[指先・袖・髪の補間修正前後（音声付き）](preview/sumire-contour-before-after-voiced.mp4) · [修正前後の拡大比較](verification/contour-before-after.jpg) · [輪郭と接地の測定](verification/contour-results.json)
+
 [全身原画の一覧](verification/fullbody-contact.jpg) · [採用正面との重ね合わせ](verification/fullbody-overlays.jpg) · [顔向き・表情一覧](verification/face-contact.jpg)
 
 ## 基準原画
@@ -49,7 +51,7 @@ Live2D用に採用済みの[全身v03正面原画](../../v03-full-body-draft/sum
 
 | パラメータ | 既定値 | 範囲・用途 |
 | --- | ---: | --- |
-| `ParamSumireGesture` | 0 | 0〜95。0は正面。あいさつ1〜21、説明23〜43、おじぎ45〜65、重心移動67〜95 |
+| `ParamSumireGesture` | 0 | 0〜112。0は正面。あいさつ1〜28、説明30〜57、おじぎ59〜82、重心移動84〜112 |
 | `ParamSumireWave` | 0 | −1〜+1。あいさつの決め姿勢で手首が回転 |
 | `ParamAngleX` | 0 | −25〜+25。顔の左右 |
 | `ParamMouthOpenY` | 0 | 0〜1。口の開き。深いおじぎ中は原画の口を保持 |
@@ -67,7 +69,21 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## 比較と確認範囲
+## 指先・袖・髪の補間修正
+
+修正前は `2ce203f`。掌返しの入りで指先の一部が消え、礼から起き上がる途中で袖が二重に見えた。顔が中間角度を通ると、髪の輪郭や眼鏡が短く薄くなる区間があった。肩・ひじ・手首・掌・指先、頭頂と髪の外形、顔の対応点を合わせてから中間画像を作った。手首と指が大きく移動する区間では原画の対応点で先に移動させ、画像同士の残りのずれだけを補間で整えた。顔の切り替えは、次の絵が重なる間も下の髪を表示し、両方が半透明になる箇所を減らした。
+
+手振りと掌返しは右腕を胴から分け、肩位置を固定した。袖は関節に合わせて補間し、指の形が変わる区間では、どちらか一方の手の原画を手首に載せて回転させた。ベストと裾はポーズ間の腕補間から外し、手が腰帯に重なる箇所で背後の衣装が引きずられないようにした。おじぎの起き上がりでは、位置合わせ後も線が重なる箇所について片方の原画の線を優先した。
+
+全身補間は84から101段階、顔向きの表示キーは9から17段階に増やした。両靴のレイヤーと正面原画を引き継いだ。比較動画では左が修正前、右が修正後。全身画角・26.29秒の尺を維持し、承認済みの雨晴はうの音声を再符号化せずに使用した。[比較動画](preview/sumire-contour-before-after-voiced.mp4) · [フレーム別測定](verification/contour-frames.tsv)
+
+24 fpsの全631フレームで、修正前後の靴の画素は一致した。4動作の戻りで胴が待機位置に戻り、通しの最終フレームは開始時の正面に全画素で一致した。隣接コマで輪郭付近の変化が大きい側の目安となる90パーセンタイルは、掌返しの戻りで10,940→4,575画素、右向きから正面への戻りで17,919→6,840画素に減った。掌返しの入りでは同じ値が5,227→5,915画素に増え、手の位置が切り替わる短い変化が残る。礼の起き上がりも、袖の前後関係が大きく変わる区間に輪郭変化が残る。[拡大比較](verification/contour-before-after.jpg) · [測定要約](verification/contour-results.json)
+
+Windows Steam版VTube Studio 1.35.10で修正版ZIPを展開して再生した。公式APIの248測定点で4動作と顔X±25°を確認し、終了後の12点で動作・顔X・手首・口の開きが0だった。[修正版の実機測定](verification/vts-contour-showcase.csv) · [実機測定要約](verification/vts-contour-showcase.json)
+
+再測定するには、修正前コミット `2ce203f` のランタイムと通しモーションを同じCore描画設定で631フレーム書き出し、修正後のランタイムと通しモーションでも同様に書き出す。 `tools/audit_contours.py 修正前のフレームフォルダー 修正後のフレームフォルダー` で前後比較と拡大画像を再生成する。
+
+## v14との比較記録（補間修正前）
 
 左がv14、右が本版。24 fpsの同一全身画角で、手振り、掌返し、深い礼、左右の重心移動、顔の左右往復を比較した。重心移動の区間ではv14の従来の胴体Z傾き（±4）を使用した。両版の顔向きには同じ−25°〜+25°の入力を入れた。音声は画面全体に共通。おじぎは発話後に入る。
 

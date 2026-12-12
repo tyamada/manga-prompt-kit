@@ -87,7 +87,7 @@ def gesture_at(stage,s,e,t,wave=False):
     else:
         anchors.extend(zip((.20,.34,.56,.73,.90),keys[1:]))
     anchors.append((1,stage["end"]))
-    return round(sample(anchors,p,True))
+    return round(sample(anchors,p))
 
 def wrist(s,e,t):
     p=(t-s)/(e-s)
@@ -138,6 +138,10 @@ def main():
         shutil.copy2(source,atlas)
         textures.append(atlas.name+"/"+source.name)
     assert textures
+    texture_files={Path(name).name for name in textures}
+    for older in atlas.iterdir():
+        if older.is_file() and re.fullmatch(r"texture_\d+\.png",older.name) and older.name not in texture_files:
+            older.unlink()
     ranges=read(parts/"gesture-ranges.json")
     old=previous_samples()
     def elapsed(t):

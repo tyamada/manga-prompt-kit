@@ -1,5 +1,6 @@
 """Replay the packaged motion through VTube Studio's localhost Public API."""
 from contextlib import closing
+import argparse
 import csv
 import itertools
 import json
@@ -27,6 +28,9 @@ def ask(ws,action,**data):
         return packet["data"]
 
 def main():
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--tag",choices=("full-showcase","contour-showcase"),default="full-showcase")
+    args=parser.parse_args()
     with closing(create_connection("ws://127.0.0.1:8001",timeout=120)) as ws:
         api=ask(ws,"APIState")
         token=ask(ws,"AuthenticationToken",**IDENTITY)["authenticationToken"]
@@ -55,7 +59,8 @@ def main():
                 values={p["name"]:p["value"] for p in ask(ws,"Live2DParameterList")["parameters"]}
                 rows.append([round(elapsed,4),*(round(values[k],6) for k in IDS)])
                 time.sleep(.095)
-            limits=[(1,21),(23,43),(45,65),(67,95)]
+            ranges=json.loads((HERE/"verification/gesture-ranges.json").read_text(encoding="utf-8"))
+            limits=[(ranges[name]["start"],ranges[name]["end"]) for name in ("wave","palm","bow","weight")]
             counts=[len({round(r[1]) for r in rows if lo<r[1]<hi}) for lo,hi in limits]
             angles=[r[2] for r in rows]
             tail=[r for r in rows if r[0]>=26.7]
@@ -63,7 +68,7 @@ def main():
             assert min(angles)<-24 and max(angles)>24,(min(angles),max(angles))
             assert all(max(abs(x) for x in r[1:5])<.05 for r in tail) and len(tail)>5
             out=HERE/"verification"
-            with (out/"vts-full-showcase.csv").open("w",encoding="utf-8",newline="") as dest:
+            with (out/f"vts-{args.tag}.csv").open("w",encoding="utf-8",newline="") as dest:
                 writer=csv.writer(dest,lineterminator="\n")
                 writer.writerow(("seconds",*IDS))
                 writer.writerows(rows)
@@ -71,7 +76,7 @@ def main():
                         texture_count=model["numberOfTextures"],motion="FullShowcase",samples=len(rows),
                         distinct_art_states_wave_palm_bow_weight=counts,
                         measured_angle=[min(angles),max(angles)],neutral_tail_samples=len(tail))
-            (out/"vts-full-showcase.json").write_text(json.dumps(result,indent=2)+"\n")
+            (out/f"vts-{args.tag}.json").write_text(json.dumps(result,indent=2)+"\n")
             print(result,flush=True)
         finally:
             if previous.get("modelLoaded") and previous.get("modelID")!=target:

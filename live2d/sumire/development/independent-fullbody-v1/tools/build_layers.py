@@ -11,6 +11,7 @@ from PIL import Image, ImageDraw
 MODEL = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(MODEL))
 from separate_art import PARTS
+from contour_blend import Guide, arm_between, body_marks, face_marks, over, separate_arm, split_hand
 ART = MODEL/"art"
 REF = MODEL.parents[1]/"v03-full-body-draft/sumire-full-body-front-draft.png"
 W,H = 768,1152
@@ -24,6 +25,8 @@ MOUTH = "ParamMouthOpenY"
 BLINK_L,BLINK_R = "ParamEyeLOpen","ParamEyeROpen"
 WRIST = "ParamSumireWave"
 ACTIONS = {"wave":4,"palm":4,"bow":4,"weight":6}
+INTERVALS = {"wave":[5,6,5,5,6],"palm":[6,5,5,5,6],
+             "bow":[5,4,4,4,6],"weight":[4,4,4,4,4,4,4]}
 EYES = ((354,153),(410,153)) # v03 eyes in the 768-pixel canvas
 
 def table(path):
@@ -63,34 +66,6 @@ def register_feet(a, incoming, reference, base):
     mix=smooth((Y-926)/(SHOE_TOP-10-926))[...,None]
     return fixed*(1-mix)+base*mix
 
-def grey(a):
-    rgb=np.uint8(np.clip((a[:,:,:3]+1-a[:,:,3:4])*255,0,255))
-    return cv2.resize(cv2.cvtColor(rgb,cv2.COLOR_RGB2GRAY),(W//2,H//2),interpolation=cv2.INTER_AREA)
-
-def inbetween(a,b,count):
-    if count<=0:
-        return
-    l,r=grey(a),grey(b)
-    dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST)
-    fa=cv2.resize(dis.calc(l,r,None),SIZE)*2
-    fb=cv2.resize(dis.calc(r,l,None),SIZE)*2
-    attenuation=1-smooth((Y-925)/(SHOE_TOP-925))
-    fa=np.clip(fa,-62,62)*attenuation[...,None]
-    fb=np.clip(fb,-62,62)*attenuation[...,None]
-    def sd(alpha):
-        fg=(alpha>.50).astype(np.uint8)
-        return cv2.distanceTransform(fg,cv2.DIST_L2,3)-cv2.distanceTransform(1-fg,cv2.DIST_L2,3)
-    for i in range(1,count+1):
-        t=i/(count+1)
-        left=remap(a,X-fa[:,:,0]*t,Y-fa[:,:,1]*t)
-        right=remap(b,X-fb[:,:,0]*(1-t),Y-fb[:,:,1]*(1-t))
-        mixed=left*(1-t)+right*t
-        alpha=np.clip(.5+(sd(left[:,:,3])*(1-t)+sd(right[:,:,3])*t)/1.5,0,1)
-        scale=np.divide(alpha,mixed[:,:,3],out=np.zeros_like(alpha),where=mixed[:,:,3]>.03)
-        mixed*=scale[...,None]
-        mixed[SHOE_TOP:]=a[SHOE_TOP:]
-        yield mixed
-
 def gate(param, entries):
     return param+":"+ ",".join(f"{x:g}={y:g}" for x,y in sorted(dict(entries).items()))
 
@@ -102,7 +77,12 @@ def between_gate(axis, points, pos):
     left=max(0,pos-1)
     right=min(len(points)-1,pos+1)
     values={x:0 for x in (points[0],points[left],points[right],points[-1])}
-    values[points[pos]]=1
+    value=points[pos]
+    values[value]=1
+    if right!=pos:
+        # A full-opacity lower cel supports the incoming one. Complementary
+        # opacities alone would dim the overlapping hair and glasses.
+        values[points[right]-.08]=1
     return gate(axis, values.items())
 
 def expression_patch(source, origin, target, size, scale=.70):
@@ -151,20 +131,29 @@ def main():
         return b
 
     neutral_keys=[(0,1)]
+    quiet_or_arm=[(0,1)]
+    arm_keys=[(0,0)]
     cursor=1
-    for n in ACTIONS.values():
-        last=cursor+(n+1)*4
+    for action,intervals in INTERVALS.items():
+        last=cursor+sum(intervals)
         neutral_keys.extend([(cursor,1),(cursor+1,0),(last-1,0),(last,1)])
+        enabled=action in ("wave","palm")
+        quiet_or_arm.extend([(cursor,1),(cursor+1,int(enabled)),(last-1,int(enabled)),(last,1)])
+        arm_keys.extend([(cursor,0),(cursor+1,int(enabled)),(last-1,int(enabled)),(last,0)])
         cursor=last+2
     maximum=cursor-2
     neutral_gate=gate(MOTION,neutral_keys)
-    turn_points=[-25,-19,-12,-6,0,6,12,19,25]
-    neutral_angle=between_gate(ANGLE,turn_points,4)
+    turn_points=[-25,-22,-19,-16,-12,-9,-6,-3,0,3,6,9,12,16,19,22,25]
+    front=len(turn_points)//2
+    neutral_angle=between_gate(ANGLE,turn_points,front)
+    neutral_face_detail=gate(ANGLE,[(-25,0),(-3,0),(0,1),(3,0),(25,0)])
 
     # Planted legs and the entire neutral body share the fixed baseline.
     add("NeutralLower",isolate(base,376,SHOE_TOP),500,neutral_gate)
     add("NeutralUpper",isolate(base,244,384),510,neutral_gate)
-    add("NeutralHead",isolate(base,0,251),520,neutral_gate,neutral_angle)
+    add("NeutralHead",isolate(base,0,251),520+front,neutral_gate,neutral_angle)
+    arm_base,body_holdout=separate_arm("neutral",base,{},GROUND)
+    add("ArmActionTorso",isolate(body_holdout,0,SHOE_TOP),498,gate(MOTION,arm_keys))
 
     # Face artwork is registered on the bow knot so the neckline stays planted.
     landmark={(r["pose"],r["landmark"]):(float(r["registered_x"]),float(r["registered_y"]))
@@ -172,15 +161,17 @@ def main():
     def mapped_face(id):
         raw=premul(Image.open(ART/"poses"/(id+".png")).convert("RGBA"))
         return remap(raw,(X-384)/.69+320,(Y-273.75)/.69+420)
-    direction=[mapped_face("direction-01"),mapped_face("direction-02"),base,
-               mapped_face("direction-04"),mapped_face("direction-05")]
+    direction_names=["direction-01","direction-02","neutral","direction-04","direction-05"]
+    direction=[base if name=="neutral" else mapped_face(name) for name in direction_names]
     turn_cels=[direction[0]]
-    for a,b in zip(direction,direction[1:]):
-        turn_cels.extend(inbetween(a,b,1))
+    head_guide=Guide((H,W),face=True)
+    for i,(a,b) in enumerate(zip(direction,direction[1:])):
+        turn_cels.extend(head_guide.between(a,b,3,face_marks(direction_names[i],landmark),
+                                           face_marks(direction_names[i+1],landmark)))
         turn_cels.append(b)
     for i,a in enumerate(turn_cels):
-        if i!=4:
-            add(f"Turn{i:02d}HairFace",isolate(a,0,251),520,neutral_gate,between_gate(ANGLE,turn_points,i))
+        if i!=front:
+            add(f"Turn{i:02d}HairFace",isolate(a,0,251),520+i,neutral_gate,between_gate(ANGLE,turn_points,i))
 
     # Use the new smile drawing for left/right eyelid replacement, each on its own key.
     expression=mapped_face("expression-02")
@@ -189,7 +180,7 @@ def main():
         gx,gy=landmark[("expression-02","eye_screen_left" if side=="R" else "eye_screen_right")]
         source=(round(384+(gx-320)*.69),round(273.75+(gy-420)*.69))
         patch=expression_patch(expression,source,(x,y),(15,10),1)
-        add("Eyelid"+side,patch,700,neutral_gate,neutral_angle,gate(BLINK_R if side=="R" else BLINK_L,[(0,1),(.35,1),(1,0)]))
+        add("Eyelid"+side,patch,700,neutral_gate,neutral_face_detail,gate(BLINK_R if side=="R" else BLINK_L,[(0,1),(.35,1),(1,0)]))
 
     # Use the expression sheet's open mouth closed onto each head position by its own tag.
     sample_point=landmark[("expression-04","mouth")]
@@ -209,35 +200,33 @@ def main():
         return patch
     def open_spec():
         return gate(MOUTH,[(0,0),(.15,.10),(.40,.75),(1,1)])
-    add("NeutralSpeech",mouth_patch(base,(383,192)),705,neutral_gate,neutral_angle,open_spec())
+    add("NeutralSpeech",mouth_patch(base,(383,192)),705,gate(MOTION,quiet_or_arm),neutral_face_detail,open_spec())
 
-    face_specs={0:("direction-01",),2:("direction-02",),6:("direction-04",),8:("direction-05",)}
-    flight=[]
-    for i in sorted(face_specs):
-        name=face_specs[i][0]
-        x,y=landmark[(name,"mouth")]
-        flight.append((i,(round(384+(x-320)*.69),round(273.75+(y-420)*.69))))
-    for i in (0,1,2,3,5,6,7,8):
-        xs,ys=zip(*[v for _,v in flight])
-        ticks=[n for n,_ in flight]
-        if i in (3,5):
-            ticks=[0,2,4,6,8]
-            xs=[*xs[:2],383,*xs[2:]]
-            ys=[*ys[:2],192,*ys[2:]]
+    ticks=range(0,17,4)
+    xs,ys=zip(*(face_marks(n,landmark)["mouth"] for n in direction_names))
+    for i in range(len(turn_points)):
+        if i==front: continue
         center=(round(np.interp(i,ticks,xs)),round(np.interp(i,ticks,ys)))
-        add(f"Turn{i:02d}Speech",mouth_patch(turn_cels[i],center),705,neutral_gate,between_gate(ANGLE,turn_points,i),open_spec())
+        # Mouth overlays crossfade locally; each outline is supported by the head.
+        left,right=max(0,i-1),min(len(turn_points)-1,i+1)
+        points={turn_points[j]:0 for j in (0,left,right,len(turn_points)-1)}
+        points[turn_points[i]]=1
+        add(f"Turn{i:02d}Speech",mouth_patch(turn_cels[i],center),705+i,neutral_gate,
+            gate(ANGLE,points.items()),open_spec())
 
     poses=[]
     info={}
     registers={r["pose"]:r for r in table(ART/"art-register.tsv")}
-    def separate_peak(art,name,tag,spec):
+    body_guide=Guide((H,W))
+    arm_guide=Guide((H,W),arm=True)
+    def separate_peak(art,name,tag,spec,offset):
         # Reuse the reviewed PSD boundaries. Each pixel in these regions is
         # assigned exactly once; the remaining visible raster stays underneath.
         row=registers[name]
         scale=float(row["scale"])*.75
         fx,fy=float(row["sheet_floor_x"]),float(row["sheet_floor_y"])
         def point(x,y):
-            return round(384+(x-fx)*scale),round(GROUND+(y-fy)*scale)
+            return round(384+(x-fx)*scale+offset[0]),round(GROUND+(y-fy)*scale+offset[1])
         claimed=np.zeros((H,W),bool)
         for i,part in enumerate(("Hand_R","Cuff_R","ForearmSleeve_R","UpperSleeve_R")):
             shape=Image.new("1",SIZE)
@@ -250,7 +239,9 @@ def main():
                 px,py=point(322,642)
                 args.append(gate(WRIST,[(-1,1),(0,1),(1,1)]))
                 rotation=f"{WRIST}:{px}:{py}:{12 if part=='Hand_R' else 3}"
-            add(tag+part.replace("_",""),art*owned[...,None],535-i,*args,rotation=rotation)
+            piece=art*owned[...,None]
+            if np.any(piece[:,:,3]>.01):
+                add(tag+part.replace("_",""),piece,535-i,*args,rotation=rotation)
         return art*~claimed[...,None]
     phase=1
     for action,n in ACTIONS.items():
@@ -265,37 +256,63 @@ def main():
             names.append(name)
         outline.append(base)
         names.append("neutral")
+        marks=body_marks(dict(zip(names,outline)),landmark,registers,GROUND)
+        offset={}
+        is_arm=action in ("wave","palm")
+        guide=arm_guide if is_arm else body_guide
+        if is_arm:
+            shapes=[]
+            for name,art in zip(names,outline):
+                delta=marks["neutral"]["shoulder_R"]-marks[name]["shoulder_R"]
+                offset[name]=delta
+                arm,_=separate_arm(name,art,registers,GROUND)
+                arm=remap(arm,X-delta[0],Y-delta[1])
+                marks[name]={k:np.asarray(v)+delta for k,v in marks[name].items()
+                             if k in ("shoulder_R","elbow_R","wrist_R","palm_R","tip_R")}
+                sleeve,hand=split_hand(arm,marks[name],arm_guide)
+                arm=over(sleeve,hand)
+                # Feather only the sewn shoulder. A raised hand can be at
+                # the same height and must stay outside this holdout.
+                shoulder=smooth((X-273)/15)*(1-smooth((Y-252)/51))
+                shapes.append(arm*(1-shoulder[...,None])+arm_base*shoulder[...,None])
+            outline=shapes
         keys=[phase]
+        section=phase
         for step,(a,b) in enumerate(zip(outline,outline[1:])):
-            # Bow is a perspective change. Keep denser in-betweens on that section.
-            samples=3
-            sprites=[a,*inbetween(a,b,samples)]
+            span=INTERVALS[action][step]
+            left_marks,right_marks=marks[names[step]],marks[names[step+1]]
+            tween=arm_between(guide,a,b,span-1,left_marks,right_marks) if is_arm else guide.between(
+                a,b,span-1,left_marks,right_marks)
+            sprites=[a,*tween]
             for sub,art in enumerate(sprites):
                 if step==0 and sub==0:
                     continue
-                current=phase+step*(samples+1)+sub
+                current=section+sub
                 spec=cel_gate(MOTION,current,0,maximum,.99)
                 tag=f"{action.capitalize()}{current:03d}"
-                if action=="bow":
+                if is_arm:
+                    sleeve=art
+                    if sub==0 and names[step] in ("wave-03","palm-03"):
+                        sleeve=separate_peak(art,names[step],tag,spec,offset[names[step]])
+                    add(tag+"Arm",sleeve,530,spec)
+                elif action=="bow":
                     add(tag+"Body",isolate(art,0,SHOE_TOP),500,spec)
                 else:
-                    torso=art
-                    if sub==0 and names[step] in ("wave-03","palm-03"):
-                        torso=separate_peak(art,names[step],tag,spec)
-                    add(tag+"Upper",isolate(torso,0,582),500,spec)
+                    add(tag+"Upper",isolate(art,0,582),500,spec)
                     add(tag+"Legs",isolate(art,574,SHOE_TOP),501,spec)
                 # The bow drawings already contain the lowered face in perspective.
                 # Other body poses carry a separate cutout from the new mouth art.
-                if action!="bow":
+                if action=="weight":
                     ys,xs=np.where(art[:100,:,3]>.70)
                     center_x=round(np.median(xs[(ys>=40)&(ys<65)]))
                     center_y=round(float(ys.min())+161)
                     if center_x and 170<=center_y<=222:
                         add(tag+"Speech",mouth_patch(art,(center_x,center_y)),705,spec,open_spec())
-                poses.append((current,action,names[step],names[step+1],sub/(samples+1)))
+                poses.append((current,action,names[step],names[step+1],sub/span))
+            section+=span
             if step<len(outline)-2:
-                keys.append(phase+(step+1)*(samples+1))
-        end=phase+(len(outline)-1)*4
+                keys.append(section)
+        end=section
         info[action]=dict(start=phase,end=end,keys=keys[1:])
         phase=end+2
     write(out/"parameters.tsv",("id","name","min","default","max"),
