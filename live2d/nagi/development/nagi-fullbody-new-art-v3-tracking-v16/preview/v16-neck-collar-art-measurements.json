@@ -1,0 +1,1042 @@
+{
+  "method": "640x960 Core, fixed camera, neutral expression and only AngleX changed. Skin boundary is a color estimate (R >= 164, R-G > 10, R-B > 20). Width is right x minus left x; V end is the last warm skin row near center.",
+  "five_directions": [
+    {
+      "angle": -16,
+      "art": {
+        "rows": {
+          "194": {
+            "left": 305,
+            "right": 342,
+            "width": 37,
+            "center": 323.5
+          },
+          "200": {
+            "left": 306,
+            "right": 342,
+            "width": 36,
+            "center": 324.0
+          },
+          "204": {
+            "left": 305,
+            "right": 342,
+            "width": 37,
+            "center": 323.5
+          },
+          "208": {
+            "left": 308,
+            "right": 338,
+            "width": 30,
+            "center": 323.0
+          },
+          "212": {
+            "left": 312,
+            "right": 335,
+            "width": 23,
+            "center": 323.5
+          },
+          "216": {
+            "left": 314,
+            "right": 331,
+            "width": 17,
+            "center": 322.5
+          },
+          "220": {
+            "left": 316,
+            "right": 328,
+            "width": 12,
+            "center": 322.0
+          }
+        },
+        "collar_skin_end_y": 231
+      },
+      "v16": {
+        "rows": {
+          "194": {
+            "left": 305,
+            "right": 336,
+            "width": 31,
+            "center": 320.5
+          },
+          "200": {
+            "left": 307,
+            "right": 337,
+            "width": 30,
+            "center": 322.0
+          },
+          "204": {
+            "left": 309,
+            "right": 335,
+            "width": 26,
+            "center": 322.0
+          },
+          "208": {
+            "left": 312,
+            "right": 332,
+            "width": 20,
+            "center": 322.0
+          },
+          "212": {
+            "left": 316,
+            "right": 329,
+            "width": 13,
+            "center": 322.5
+          },
+          "216": {
+            "left": 320,
+            "right": 326,
+            "width": 6,
+            "center": 323.0
+          },
+          "220": {
+            "left": 322,
+            "right": 324,
+            "width": 2,
+            "center": 323.0
+          }
+        },
+        "collar_skin_end_y": 223
+      }
+    },
+    {
+      "angle": -8,
+      "art": {
+        "rows": {
+          "194": {
+            "left": 307,
+            "right": 339,
+            "width": 32,
+            "center": 323.0
+          },
+          "200": {
+            "left": 307,
+            "right": 339,
+            "width": 32,
+            "center": 323.0
+          },
+          "204": {
+            "left": 309,
+            "right": 337,
+            "width": 28,
+            "center": 323.0
+          },
+          "208": {
+            "left": 312,
+            "right": 334,
+            "width": 22,
+            "center": 323.0
+          },
+          "212": {
+            "left": 314,
+            "right": 331,
+            "width": 17,
+            "center": 322.5
+          },
+          "216": {
+            "left": 317,
+            "right": 328,
+            "width": 11,
+            "center": 322.5
+          },
+          "220": {
+            "left": 320,
+            "right": 325,
+            "width": 5,
+            "center": 322.5
+          }
+        },
+        "collar_skin_end_y": 228
+      },
+      "v16": {
+        "rows": {
+          "194": {
+            "left": 306,
+            "right": 337,
+            "width": 31,
+            "center": 321.5
+          },
+          "200": {
+            "left": 307,
+            "right": 337,
+            "width": 30,
+            "center": 322.0
+          },
+          "204": {
+            "left": 309,
+            "right": 335,
+            "width": 26,
+            "center": 322.0
+          },
+          "208": {
+            "left": 312,
+            "right": 332,
+            "width": 20,
+            "center": 322.0
+          },
+          "212": {
+            "left": 316,
+            "right": 329,
+            "width": 13,
+            "center": 322.5
+          },
+          "216": {
+            "left": 320,
+            "right": 326,
+            "width": 6,
+            "center": 323.0
+          },
+          "220": {
+            "left": 322,
+            "right": 324,
+            "width": 2,
+            "center": 323.0
+          }
+        },
+        "collar_skin_end_y": 223
+      }
+    },
+    {
+      "angle": 0,
+      "art": {
+        "rows": {
+          "194": {
+            "left": 307,
+            "right": 338,
+            "width": 31,
+            "center": 322.5
+          },
+          "200": {
+            "left": 307,
+            "right": 338,
+            "width": 31,
+            "center": 322.5
+          },
+          "204": {
+            "left": 309,
+            "right": 337,
+            "width": 28,
+            "center": 323.0
+          },
+          "208": {
+            "left": 311,
+            "right": 334,
+            "width": 23,
+            "center": 322.5
+          },
+          "212": {
+            "left": 315,
+            "right": 331,
+            "width": 16,
+            "center": 323.0
+          },
+          "216": {
+            "left": 318,
+            "right": 328,
+            "width": 10,
+            "center": 323.0
+          },
+          "220": {
+            "left": 321,
+            "right": 325,
+            "width": 4,
+            "center": 323.0
+          }
+        },
+        "collar_skin_end_y": 226
+      },
+      "v16": {
+        "rows": {
+          "194": {
+            "left": 307,
+            "right": 337,
+            "width": 30,
+            "center": 322.0
+          },
+          "200": {
+            "left": 307,
+            "right": 337,
+            "width": 30,
+            "center": 322.0
+          },
+          "204": {
+            "left": 309,
+            "right": 335,
+            "width": 26,
+            "center": 322.0
+          },
+          "208": {
+            "left": 312,
+            "right": 332,
+            "width": 20,
+            "center": 322.0
+          },
+          "212": {
+            "left": 316,
+            "right": 329,
+            "width": 13,
+            "center": 322.5
+          },
+          "216": {
+            "left": 320,
+            "right": 326,
+            "width": 6,
+            "center": 323.0
+          },
+          "220": {
+            "left": 322,
+            "right": 324,
+            "width": 2,
+            "center": 323.0
+          }
+        },
+        "collar_skin_end_y": 223
+      }
+    },
+    {
+      "angle": 8,
+      "art": {
+        "rows": {
+          "194": {
+            "left": 306,
+            "right": 338,
+            "width": 32,
+            "center": 322.0
+          },
+          "200": {
+            "left": 306,
+            "right": 338,
+            "width": 32,
+            "center": 322.0
+          },
+          "204": {
+            "left": 308,
+            "right": 338,
+            "width": 30,
+            "center": 323.0
+          },
+          "208": {
+            "left": 311,
+            "right": 335,
+            "width": 24,
+            "center": 323.0
+          },
+          "212": {
+            "left": 314,
+            "right": 332,
+            "width": 18,
+            "center": 323.0
+          },
+          "216": {
+            "left": 317,
+            "right": 329,
+            "width": 12,
+            "center": 323.0
+          },
+          "220": {
+            "left": 321,
+            "right": 326,
+            "width": 5,
+            "center": 323.5
+          }
+        },
+        "collar_skin_end_y": 227
+      },
+      "v16": {
+        "rows": {
+          "194": {
+            "left": 307,
+            "right": 338,
+            "width": 31,
+            "center": 322.5
+          },
+          "200": {
+            "left": 307,
+            "right": 337,
+            "width": 30,
+            "center": 322.0
+          },
+          "204": {
+            "left": 309,
+            "right": 335,
+            "width": 26,
+            "center": 322.0
+          },
+          "208": {
+            "left": 312,
+            "right": 332,
+            "width": 20,
+            "center": 322.0
+          },
+          "212": {
+            "left": 316,
+            "right": 329,
+            "width": 13,
+            "center": 322.5
+          },
+          "216": {
+            "left": 320,
+            "right": 326,
+            "width": 6,
+            "center": 323.0
+          },
+          "220": {
+            "left": 322,
+            "right": 324,
+            "width": 2,
+            "center": 323.0
+          }
+        },
+        "collar_skin_end_y": 223
+      }
+    },
+    {
+      "angle": 16,
+      "art": {
+        "rows": {
+          "194": {
+            "left": 301,
+            "right": 339,
+            "width": 38,
+            "center": 320.0
+          },
+          "200": {
+            "left": 301,
+            "right": 339,
+            "width": 38,
+            "center": 320.0
+          },
+          "204": {
+            "left": 304,
+            "right": 339,
+            "width": 35,
+            "center": 321.5
+          },
+          "208": {
+            "left": 307,
+            "right": 338,
+            "width": 31,
+            "center": 322.5
+          },
+          "212": {
+            "left": 313,
+            "right": 335,
+            "width": 22,
+            "center": 324.0
+          },
+          "216": {
+            "left": 318,
+            "right": 331,
+            "width": 13,
+            "center": 324.5
+          },
+          "220": {
+            "left": 320,
+            "right": 328,
+            "width": 8,
+            "center": 324.0
+          }
+        },
+        "collar_skin_end_y": 230
+      },
+      "v16": {
+        "rows": {
+          "194": {
+            "left": 308,
+            "right": 338,
+            "width": 30,
+            "center": 323.0
+          },
+          "200": {
+            "left": 307,
+            "right": 337,
+            "width": 30,
+            "center": 322.0
+          },
+          "204": {
+            "left": 309,
+            "right": 335,
+            "width": 26,
+            "center": 322.0
+          },
+          "208": {
+            "left": 312,
+            "right": 332,
+            "width": 20,
+            "center": 322.0
+          },
+          "212": {
+            "left": 316,
+            "right": 329,
+            "width": 13,
+            "center": 322.5
+          },
+          "216": {
+            "left": 320,
+            "right": 326,
+            "width": 6,
+            "center": 323.0
+          },
+          "220": {
+            "left": 322,
+            "right": 324,
+            "width": 2,
+            "center": 323.0
+          }
+        },
+        "collar_skin_end_y": 223
+      }
+    }
+  ],
+  "intermediate_checked_angles": [
+    -16.0,
+    -15.5,
+    -15.0,
+    -14.5,
+    -14.0,
+    -13.5,
+    -13.0,
+    -12.5,
+    -12.0,
+    -11.5,
+    -11.0,
+    -10.5,
+    -10.0,
+    -9.5,
+    -9.0,
+    -8.5,
+    -8.0,
+    -7.5,
+    -7.0,
+    -6.5,
+    -6.0,
+    -5.5,
+    -5.0,
+    -4.5,
+    -4.0,
+    -3.5,
+    -3.0,
+    -2.5,
+    -2.0,
+    -1.5,
+    -1.0,
+    -0.5,
+    0.0,
+    0.5,
+    1.0,
+    1.5,
+    2.0,
+    2.5,
+    3.0,
+    3.5,
+    4.0,
+    4.5,
+    5.0,
+    5.5,
+    6.0,
+    6.5,
+    7.0,
+    7.5,
+    8.0,
+    8.5,
+    9.0,
+    9.5,
+    10.0,
+    10.5,
+    11.0,
+    11.5,
+    12.0,
+    12.5,
+    13.0,
+    13.5,
+    14.0,
+    14.5,
+    15.0,
+    15.5,
+    16.0,
+    -11.89,
+    -11.43,
+    -9.75,
+    9.75,
+    11.43,
+    11.89
+  ],
+  "intermediate_widths_at_y200": {
+    "-16.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-15.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-15.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-14.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-14.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-13.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-13.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-12.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-12.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-11.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-11.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-10.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-10.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-9.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-9.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-8.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-8.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-7.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-7.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-6.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-6.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-5.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-5.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-4.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-4.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-3.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-3.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-2.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-2.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-1.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-1.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-0.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "0.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "0.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "1.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "1.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "2.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "2.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "3.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "3.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "4.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "4.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "5.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "5.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "6.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "6.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "7.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "7.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "8.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "8.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "9.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "9.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "10.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "10.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "11.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "11.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "12.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "12.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "13.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "13.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "14.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "14.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "15.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "15.5": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "16.0": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-11.89": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-11.43": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "-9.75": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "9.75": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "11.43": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    },
+    "11.89": {
+      "left": 307,
+      "right": 337,
+      "width": 30,
+      "center": 322.0
+    }
+  },
+  "center_neck_non_skin_samples_xy315_329_y198_204": [],
+  "visual_notes": [
+    {
+      "angle": -14,
+      "center_xy": [
+        338,
+        193
+      ],
+      "note": "画面右　襟の上に淡い帯"
+    },
+    {
+      "angle": -11.43,
+      "center_xy": [
+        303,
+        194
+      ],
+      "note": "画面左　首と髪の境に短い筋"
+    },
+    {
+      "angle": 9.75,
+      "center_xy": [
+        306,
+        188
+      ],
+      "note": "画面左　顎の下に影と細い筋"
+    },
+    {
+      "angle": 11.43,
+      "center_xy": [
+        303,
+        193
+      ],
+      "note": "画面左　首の脇に灰色の帯"
+    },
+    {
+      "angle": 11.89,
+      "center_xy": [
+        340,
+        194
+      ],
+      "note": "画面右　襟上に淡い帯"
+    },
+    {
+      "angle": 14,
+      "center_xy": [
+        304,
+        192
+      ],
+      "note": "画面左　首の縁に淡い筋"
+    }
+  ]
+}
