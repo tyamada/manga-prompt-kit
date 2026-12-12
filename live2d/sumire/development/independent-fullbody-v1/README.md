@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[右袖と重心移動のスカートの比較（音声付き）](preview/sumire-sleeve-skirt-before-after-voiced.mp4) · [検証結果](verification/sleeve-skirt-results.json)
+
 [おじぎの右手・裾・脚の再比較（音声付き）](preview/sumire-bow-contact-before-after-voiced.mp4) · [右手・裾と脚の拡大比較](verification/bow-contact-before-after.jpg) · [脚の測定](verification/bow-contact-legs.tsv)
 
 [掌返しの入り・おじぎの起き上がりの再比較（音声付き）](preview/sumire-palm-and-bow-before-after-voiced.mp4) · [輪郭の拡大比較](verification/transition-round2-before-after.jpg) · [測定結果](verification/transition-round2-results.json)
@@ -51,7 +53,7 @@ Live2D用に採用済みの[全身v03正面原画](../../v03-full-body-draft/sum
 
 ## リグとランタイム
 
-新規のCubismモデルに、採用済みの正面原画、新規動作原画と補間画像、顔向きの原画、口とまぶたのパーツを登録した。あいさつと説明の決め姿勢では右上腕袖、前腕袖、カフス、手を個別のArtMeshにした。手振りは手首を軸に手とカフスを別々の量で回転する。前傾と重心移動は新規全身原画と中間画像による変形。ひざ下を左右別に位置合わせし、足首より下は採用原画の固定メッシュを全キーで共有する。顔は襟を基準に5方向を合わせ、中間位置を加えた。
+新規のCubismモデルに、採用済みの正面原画、新規動作原画と補間画像、顔向きの原画、口とまぶたのパーツを登録した。あいさつと説明の決め姿勢では右上腕袖、前腕袖、カフス、手を個別のArtMeshにした。手振りは手首を軸に手とカフスを別々の量で回転する。前傾は新規全身原画と中間画像を使う。重心移動では原画の対応点に合わせて、ひだを含む一枚の全身絵のメッシュを変形させる。足首より下は採用原画の固定メッシュを全キーで共有する。顔は襟を基準に5方向を合わせ、中間位置を加えた。
 
 | パラメータ | 既定値 | 範囲・用途 |
 | --- | ---: | --- |
@@ -73,7 +75,17 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## おじぎの右手・裾と脚の再調整
+## 手を動かすときの右袖と、重心移動時のスカートの修正
+
+比較元は `753b87a`。手振り・掌返しの固定胴体 `ArmActionTorso` と動く右袖の切り分けを、肩の縫い目から脇下の透過部分に沿って調整した。元の袖の外周と離れた点を固定胴体から除いた。
+
+重心移動は6枚の原画の肩・腰・膝などの位置に沿って、一枚の絵の頂点を動かす方式に変更した。スカートのひだと裾は同じ絵にあり、同じメッシュ上で動く。発話用の口も同じ変形に追従する。靴底のメッシュ、既存のパラメータIDと通しモーションの曲線はそのまま使った。
+
+再測定は比較元と修正後を同じCubism Core設定で書き出し、`tools/audit_contours.py 修正前のフレームフォルダー 修正後のフレームフォルダー --sleeve-skirt` を実行する。比較は前回と同じ全身画角、24 fps、雨晴はう（ノーマル）の同一AAC音声を使用。左が修正前、右が修正後。[音声付き比較](preview/sumire-sleeve-skirt-before-after-voiced.mp4) · [比較静止画](verification/sleeve-skirt-before-after.jpg)
+
+4.917秒・5.500秒・9.333秒の胴体単独表示では、脇下の袖残りを調べた範囲で背景と異なる画素が131→0となった。重心移動の `ParamSumireGesture` を105.25〜132.75の0.25刻みで直接入力した111点で、`WeightBody` 一枚が不透明で表示され、1,800三角形に反転や潰れがなかった。旧版で横帯と二重の裾が出た105.5と117.5も拡大比較した。全631コマで両靴底の検査範囲は画素単位で固定され、最終コマは開始の正面と全画素で一致した。SDK 5.0 ZIPの参照を照合済み。VTube Studio実機での再生は未確認。[袖のレイヤー比較](verification/sleeve-isolation.jpg) · [スカートの中間値比較](verification/skirt-isolation.jpg) · [入力と描画の測定](verification/sleeve-skirt-isolation.json)
+
+## おじぎの右手・裾と脚の再調整（前回）
 
 比較元は `2a8f260`。16.6秒付近では、右手と裾が重なった姿勢と離れた姿勢を一枚の画像として補間していたため、手の陰影と裾の色が太もも側に短くにじんでいた。16秒付近では、靴底の位置が一定でも、姿勢ごとに異なる脚の絵を補間することで膝の輪郭と靴下の上端が揺れていた。
 

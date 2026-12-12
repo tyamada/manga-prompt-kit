@@ -1,0 +1,61 @@
+{
+  "fixed_torso_residue_roi": [
+    177,
+    338,
+    236,
+    430
+  ],
+  "fixed_torso_residue_pixels": {
+    "118": [
+      131,
+      0
+    ],
+    "132": [
+      131,
+      0
+    ],
+    "224": [
+      131,
+      0
+    ]
+  },
+  "fractional_skirt_band_difference_rgb_median_before_after": {
+    "117.5": [
+      35.0,
+      1.0
+    ],
+    "105.5": [
+      23.0,
+      0.0
+    ]
+  },
+  "new_visible_drawables": [
+    "96\t9.00\tShoesFixed=1.000 ArmActionTorso=1.000 NeutralSpeech=0.037 Wave009Arm=1.000 ",
+    "118\t16.00\tShoesFixed=1.000 ArmActionTorso=1.000 NeutralSpeech=0.088 Wave016Arm=1.000 ",
+    "132\t17.00\tShoesFixed=1.000 ArmActionTorso=1.000 Wave017HandR=1.000 Wave017CuffR=1.000 Wave017ForearmSleeveR=1.000 Wave017UpperSleeveR=1.000 Wave017Arm=1.000 ",
+    "194\t42.00\tShoesFixed=1.000 ArmActionTorso=1.000 Palm042Arm=1.000 ",
+    "201\t45.00\tShoesFixed=1.000 ArmActionTorso=1.000 NeutralSpeech=0.415 Palm045Arm=1.000 ",
+    "224\t53.00\tShoesFixed=1.000 ArmActionTorso=1.000 NeutralSpeech=0.807 Palm053HandR=1.000 Palm053CuffR=1.000 Palm053ForearmSleeveR=1.000 Palm053UpperSleeveR=1.000 Palm053Arm=1.000 ",
+    "242\t56.00\tShoesFixed=1.000 ArmActionTorso=1.000 NeutralSpeech=0.767 Palm056Arm=1.000 ",
+    "421\t109.00\tShoesFixed=1.000 WeightBody=1.000 ",
+    "442\t116.00\tShoesFixed=1.000 WeightBody=1.000 ",
+    "452\t118.00\tShoesFixed=1.000 WeightBody=1.000 ",
+    "462\t120.00\tShoesFixed=1.000 WeightBody=1.000 ",
+    "470\t121.00\tShoesFixed=1.000 WeightBody=1.000 ",
+    "479\t124.00\tShoesFixed=1.000 WeightBody=1.000 ",
+    "488\t126.00\tShoesFixed=1.000 WeightBody=1.000 ",
+    "509\t131.00\tShoesFixed=1.000 WeightBody=1.000 ",
+    "515\t0.00\tShoesFixed=1.000 NeutralLower=1.000 NeutralUpper=1.000 NeutralHead=1.000 ",
+    "900\t117.50\tShoesFixed=1.000 WeightBody=1.000 ",
+    "901\t105.50\tShoesFixed=1.000 WeightBody=1.000 "
+  ],
+  "weight_sweep": {
+    "minimum": 105.25,
+    "maximum": 132.75,
+    "increment": 0.25,
+    "samples": 111,
+    "fully_visible_body_drawable": "WeightBody",
+    "body_triangles": 1800,
+    "folded_or_degenerate_triangles": 0
+  }
+}

@@ -30,6 +30,11 @@ BOW_CONTACT_SECTIONS=[
     ("right_hand_and_hem",16.29,16.92,(180,436,410,592)),
     ("knees_and_socks",15.55,17.04,(218,570,420,855)),
 ]
+SLEEVE_SKIRT_SECTIONS=[
+    ("wave_right_sleeve",4.00,6.63,(147,214,272,505)),
+    ("palm_right_sleeve",7.70,10.88,(145,214,283,505)),
+    ("weight_shift_skirt",17.16,21.38,(197,392,435,562)),
+]
 LEG_ROWS=(590,625,670,750,805)
 TITLES=[(0,3.32,"名乗り"),(3.32,7.28,"あいさつ  /  指先・袖"),(7.28,11.06,"説明  /  掌と袖口"),
         (11.06,17.12,"おじぎ  /  起き上がりの髪・袖"),(17.12,21.55,"重心移動  /  輪郭と接地"),
@@ -121,7 +126,7 @@ def audit(old,new,out,sections,stem,baseline_commit):
             rows.append((name,before[0],round(before[0]/FPS,4),before[1],after[1],before[2],after[2]))
         peak_before=max(stages[0],key=lambda row:row[1])[0]
         stills.append((name,peak_before,rect))
-        if stem in ("transition-round2","bow-contact"):
+        if stem in ("transition-round2","bow-contact","sleeve-skirt"):
             peak_after=max(stages[1],key=lambda row:row[1])[0]
             if peak_before!=peak_after:
                 stills.append((name,peak_after,rect))
@@ -211,9 +216,16 @@ if __name__=="__main__":
     revision=parser.add_mutually_exclusive_group()
     revision.add_argument("--repeat",action="store_true",help="Compare the palm entrance and bow recovery against the first revision")
     revision.add_argument("--bow-contact",action="store_true",help="Measure the cuff, hem and planted legs in the bow")
+    revision.add_argument("--sleeve-skirt",action="store_true",help="Compare the right sleeve and weight-shift skirt")
     args=parser.parse_args()
     before,after=args.before.resolve(),args.after.resolve()
-    if args.bow_contact:
+    if args.sleeve_skirt:
+        sections=SLEEVE_SKIRT_SECTIONS
+        stem="sleeve-skirt"
+        commit="753b87a406f4d26594117283913bfbdc810f20d4"
+        prior="sumire-bow-contact-before-after-voiced.mp4"
+        result="sumire-sleeve-skirt-before-after-voiced.mp4"
+    elif args.bow_contact:
         sections=BOW_CONTACT_SECTIONS
         stem="bow-contact"
         commit="2a8f260b09d697133e9ab920044202be511b4790"

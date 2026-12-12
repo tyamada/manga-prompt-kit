@@ -32,10 +32,6 @@ BASE_FACE={
     "nose":(383,174),"mouth":(383,192),"jaw":(384,216),
 }
 ARM_OUTLINES={
-    "neutral": [(390,340),(410,343),(415,371),(414,420),(412,475),(395,523),
-                (367,589),(351,650),(325,683),(305,724),(286,719),(280,775),
-                (256,837),(215,837),(216,748),(238,704),(251,669),(272,612),
-                (300,559),(330,510),(351,428),(371,368)],
     "wave-01": [(345,109),(355,112),(354,155),(346,174),(340,200),(333,218),
                 (322,240),(320,261),(309,282),(288,278),(288,246),(303,227),
                 (305,209),(317,188),(329,153),(336,122)],
@@ -67,12 +63,21 @@ def over(background,foreground):
 
 def separate_arm(id,art,registers,ground):
     if id=="neutral":
-        points=[(round(x*.75),round(y*.75)) for x,y in ARM_OUTLINES[id]]
-    else:
-        row=registers[id]
-        scale=float(row["scale"])*.75
-        fx,fy=float(row["sheet_floor_x"]),float(row["sheet_floor_y"])
-        points=[(round(384+(x-fx)*scale),round(ground+(y-fy)*scale)) for x,y in ARM_OUTLINES[id]]
+        # Follow the sewn edge, then pass through empty space below the armpit.
+        seam=[(250,298),(258,301),(300,307),(325,312),(350,314),(371,314),
+              (389,313),(416,301),(455,288),(497,269),(555,238),(630,220)]
+        ys,xs=np.asarray(seam).T
+        y,x=np.indices(art.shape[:2])
+        matte=(y>=ys[0])&(y<=ys[-1])&(x<np.interp(y,ys,xs))
+        # Discard detached specks outside the connected sleeve and hand.
+        n,labels,stats,_=cv2.connectedComponentsWithStats(np.uint8(matte&(art[:,:,3]>.05)),8)
+        main=1+stats[1:n,cv2.CC_STAT_AREA].argmax()
+        attached=cv2.dilate(np.uint8(labels==main),np.ones((3,3),np.uint8))>0
+        return art*(matte&attached)[...,None],art*(~matte)[...,None]
+    row=registers[id]
+    scale=float(row["scale"])*.75
+    fx,fy=float(row["sheet_floor_x"]),float(row["sheet_floor_y"])
+    points=[(round(384+(x-fx)*scale),round(ground+(y-fy)*scale)) for x,y in ARM_OUTLINES[id]]
     shape=Image.new("1",(art.shape[1],art.shape[0]))
     ImageDraw.Draw(shape).polygon(points,fill=1)
     mat=np.asarray(shape)
@@ -300,6 +305,12 @@ class Guide:
     def warp(self,image,x,y):
         return cv2.remap(image,x.astype(np.float32),y.astype(np.float32),cv2.INTER_LINEAR,
                          borderMode=cv2.BORDER_CONSTANT)
+
+    def pose_grid(self,coords,start,end):
+        field,_,_=self.fields(start,end,0)
+        x,y=coords[0].astype(np.float32),coords[1].astype(np.float32)
+        offset=cv2.remap(field,x,y,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+        return np.moveaxis(coords,0,-1)+offset
 
     def distance(self,alpha):
         mask=(alpha>.49).astype(np.uint8)

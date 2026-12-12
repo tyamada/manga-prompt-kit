@@ -136,7 +136,8 @@ def main():
     cursor=1
     for action,intervals in INTERVALS.items():
         last=cursor+sum(intervals)
-        neutral_keys.extend([(cursor,1),(cursor+1,0),(last-1,0),(last,1)])
+        edge=.02 if action=="weight" else 1
+        neutral_keys.extend([(cursor,1),(cursor+edge,0),(last-edge,0),(last,1)])
         enabled=action in ("wave","palm")
         quiet_or_arm.extend([(cursor,1),(cursor+1,int(enabled)),(last-1,int(enabled)),(last,1)])
         arm_keys.extend([(cursor,0),(cursor+1,int(enabled)),(last-1,int(enabled)),(last,0)])
@@ -257,6 +258,30 @@ def main():
         outline.append(base)
         names.append("neutral")
         marks=body_marks(dict(zip(names,outline)),landmark,registers,GROUND)
+        if action=="weight":
+            keys=(phase+np.r_[0,np.cumsum(INTERVALS[action])]).tolist()
+            start,end=keys[0],keys[-1]
+            blended_keys=[(start,0),(start+.02,1),*((key,1) for key in keys[1:-1]),
+                          (end-.02,1),(end,0)]
+            pose_keys=dict(zip(keys,names))
+            pose_keys.update({start+.02:"neutral",end-.02:"neutral"})
+            weight_gate=gate(MOTION,[(0,0),*blended_keys])
+            for id,art,order,axis in (
+                    ("WeightBody",isolate(base,0,SHOE_TOP),500,()),
+                    ("WeightSpeech",mouth_patch(base,(383,192)),705,(open_spec(),))):
+                add(id,art,order,weight_gate,*axis)
+                _,l,t,r,b,*_=rows[-1]
+                cols=max(3,(r-l+21)//22+1)
+                lines=max(3,(b-t+21)//22+1)
+                coords=np.asarray(np.meshgrid(np.linspace(l,r,cols),np.linspace(t,b,lines)))
+                with (out/(id+".grid")).open("w",encoding="utf-8") as stream:
+                    stream.write(f"{cols}\t{lines}\n")
+                    for key,name in sorted(pose_keys.items()):
+                        points=body_guide.pose_grid(coords,marks["neutral"],marks[name])
+                        stream.write(f"{key:g}\t"+"\t".join(f"{x:.4f}" for x in points.ravel())+"\n")
+            info[action]=dict(start=start,end=end,keys=keys[1:-1])
+            phase=end+2
+            continue
         offset={}
         is_arm=action in ("wave","palm")
         guide=arm_guide if is_arm else body_guide
@@ -304,17 +329,6 @@ def main():
                 elif action=="bow":
                     art=bow_lower.stitch(art,names[step],names[step+1],sub/span)
                     add(tag+"Body",isolate(art,0,SHOE_TOP),500,spec)
-                else:
-                    add(tag+"Upper",isolate(art,0,582),500,spec)
-                    add(tag+"Legs",isolate(art,574,SHOE_TOP),501,spec)
-                # The bow drawings already contain the lowered face in perspective.
-                # Other body poses carry a separate cutout from the new mouth art.
-                if action=="weight":
-                    ys,xs=np.where(art[:100,:,3]>.70)
-                    center_x=round(np.median(xs[(ys>=40)&(ys<65)]))
-                    center_y=round(float(ys.min())+161)
-                    if center_x and 170<=center_y<=222:
-                        add(tag+"Speech",mouth_patch(art,(center_x,center_y)),705,spec,open_spec())
                 poses.append((current,action,names[step],names[step+1],sub/span))
             section+=span
             if step<len(outline)-2:

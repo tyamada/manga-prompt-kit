@@ -94,16 +94,48 @@ public final class BuildSumireIndependent {
         var geometry=new GEditableMesh2(new GEditableMeshGuid(UUID.randomUUID()));
         geometry.setCoordType(CANVAS);
         geometry.setUseDelaunayTriangulation(false);
-        float[] coords={l,t,r,t,l,b,r,b};
-        for(int i=0;i<4;i++)geometry.addPoint(coords[i*2],coords[i*2+1],MPoint2.PointType.NORMAL,i+1);
-        for(int[] pair:new int[][]{{0,1},{1,3},{3,2},{2,0},{0,3}})
-            geometry.addEdgeIfNotExists(pair[0],pair[1],MEdge.EdgeType.NORMAL,false);
-        geometry.setNextPointUid(5);
+        var positions=new HashMap<Float,float[]>();
+        int columns=2,rows=2;
+        var gridFile=folder.resolve(id+".grid");
+        if(Files.exists(gridFile)) {
+            var lines=Files.readAllLines(gridFile);
+            var dimensions=lines.get(0).split("\t");
+            columns=Integer.parseInt(dimensions[0]);
+            rows=Integer.parseInt(dimensions[1]);
+            for(String line:lines.subList(1,lines.size())) {
+                var values=line.split("\t");
+                if(values.length!=columns*rows*2+1)throw new IllegalStateException(id);
+                var vertices=new float[values.length-1];
+                for(int i=0;i<vertices.length;i++)vertices[i]=Float.parseFloat(values[i+1]);
+                positions.put(Float.parseFloat(values[0]),vertices);
+            }
+        }
+        var coords=new float[columns*rows*2];
+        for(int rowIndex=0;rowIndex<rows;rowIndex++) {
+            for(int col=0;col<columns;col++) {
+                int i=rowIndex*columns+col;
+                coords[i*2]=l+(r-l)*col/(float)(columns-1);
+                coords[i*2+1]=t+(b-t)*rowIndex/(float)(rows-1);
+                geometry.addPoint(coords[i*2],coords[i*2+1],MPoint2.PointType.NORMAL,i+1);
+            }
+        }
+        var indices=new int[(rows-1)*(columns-1)*6];
+        int offset=0;
+        for(int rowIndex=0;rowIndex<rows-1;rowIndex++) {
+            for(int col=0;col<columns-1;col++) {
+                int a=rowIndex*columns+col,c=a+columns;
+                System.arraycopy(new int[]{a,a+1,c+1,c+1,c,a},0,indices,offset,6);
+                offset+=6;
+                for(int[] pair:new int[][]{{a,a+1},{a+1,c+1},{c+1,c},{c,a},{a,c+1}})
+                    geometry.addEdgeIfNotExists(pair[0],pair[1],MEdge.EdgeType.NORMAL,false);
+            }
+        }
+        geometry.setNextPointUid(columns*rows+1);
         geometry.setUpdated();
         mesh.setEditableMesh(geometry);
         mesh.setUvs(coords.clone());
         mesh.setPositions(coords.clone());
-        mesh.setIndices(new int[]{0,1,3,3,2,0});
+        mesh.setIndices(indices);
         var base=new CArtMeshForm(mesh,order,1,coords.clone(),CANVAS);
         mesh.getKeyforms().clear();
         mesh.getKeyforms().add(base);
@@ -126,13 +158,17 @@ public final class BuildSumireIndependent {
             for(var point:grid.getKeyformsOnGrid()){
                 float opacity=1;
                 float bend=0;
+                float[] pose=null;
                 for(var key:point.a().a()) {
                     opacity*=axes.get(key.getParameterGuid()).get(key.getValue());
                     if(rotation.length>0 && parameters.get(rotation[0]).getGuid().equals(key.getParameterGuid()))
                         bend=key.getValue();
+                    if(!positions.isEmpty() && parameters.get("ParamSumireGesture").getGuid().equals(key.getParameterGuid()))
+                        pose=positions.get(key.getValue());
                 }
                 var form=mesh.getKeyForm(point.b());
                 form.setOpacity(opacity);
+                if(pose!=null)form.setPositions(pose.clone());
                 if(rotation.length>0) {
                     double pivotX=Double.parseDouble(rotation[1]), pivotY=Double.parseDouble(rotation[2]);
                     double angle=Math.toRadians(Double.parseDouble(rotation[3])*bend);
