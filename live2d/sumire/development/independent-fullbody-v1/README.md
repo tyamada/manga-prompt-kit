@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[音声付き紹介動画（MP4）](preview/sumire-independent-fullbody-v1-introduction.mp4) · [YouTubeで視聴](https://www.youtube.com/watch?v=V6-wctwDzqw) · [GitHub Pages](https://tyamada.github.io/manga-prompt-kit/#sumire-independent-fullbody-v1-introduction) · [日本語字幕](preview/sumire-independent-fullbody-v1-introduction.vtt)
+
 [5.792〜5.917秒のコマ送り比較](verification/wave-grip-eased-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-eased-close-detail.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
 
 [VTube Studio実機の前後比較動画](preview/vts-wave-before-after.mp4) · [実機の指先と袖口のコマ送り](verification/vts-wave-close-frames.jpg) · [実機の全身コマ送り](verification/vts-wave-fullbody-frames.jpg)
@@ -27,6 +29,21 @@
 [指先・袖・髪の補間修正前後（音声付き）](preview/sumire-contour-before-after-voiced.mp4) · [修正前後の拡大比較](verification/contour-before-after.jpg) · [輪郭と接地の測定](verification/contour-results.json)
 
 [全身原画の一覧](verification/fullbody-contact.jpg) · [採用正面との重ね合わせ](verification/fullbody-overlays.jpg) · [顔向き・表情一覧](verification/face-contact.jpg)
+
+## 音声付き紹介動画
+
+モデルは指先調整後の `2efeea5`。全身原画版v14の採用台本と収録済み音声を引き継ぎ、現行の `FullShowcase` で描画した。画面の左は終始同じ全身画角。右は手元が入る上半身を映し、最後の台詞で顔の拡大に切り替える。[採用台本と合成クエリ](../illustration-fullbody-v14-motion-showcase/README.md) · [使用モーション](runtime/sumire-independent-fullbody-v1/motions/full-showcase.motion3.json)
+
+| 時間（秒） | 台詞・動作 |
+| --- | --- |
+| 0.200〜2.952 | こんにちは、折原すみれです。 |
+| 3.102〜6.558 | あいさつでは、顔の横で右手を振ります。 |
+| 6.978〜10.829 | 説明するときは、手のひらを上に返します。 |
+| 11.249〜14.097 | お礼は、腰からゆっくりおじぎを。 |
+| 14.132〜21.380 | 台詞なし。おじぎで頭頂を見せ、正面に戻ってから左右の重心移動を見せる。 |
+| 21.547〜25.589 | 顔の向きや、視線、まばたきも見てください。 |
+
+1280×720、24 fps、26.292秒。深い礼から重心移動までの閉口、終盤の左右の顔向きと正面復帰、映像と音声の全尺デコードを確認した。音声は **VOICEVOX:雨晴はう**（ノーマル、話速0.94、音高−0.04、抑揚1.07）。[比較・再利用時の利用条件](LICENSE.md)
 
 ## 基準原画
 
