@@ -66,7 +66,7 @@
 
 - [第1話の表紙と全13回のカラー画像・ZIPをダウンロード](https://github.com/tyamada/manga-prompt-kit/releases/tag/pixiv-tameshibu-ep01-20261111-v1)
 
-- 『ためし部』第3話「出張、ためし部！」をpixivで読む · [表紙](https://www.pixiv.net/artworks/152827105) · [第1回「初めての出張」](https://www.pixiv.net/artworks/152827109) · [第2回「図書室の歩幅」](https://www.pixiv.net/artworks/152868605) · [第3回「このくらいの場所」](https://www.pixiv.net/artworks/152912833) · [第4回「一冊ずつ」](https://www.pixiv.net/artworks/152953643) · [第5回「おすすめの長さ」](https://www.pixiv.net/artworks/152990927) · [第6回「ひとことの入口」](https://www.pixiv.net/artworks/153028446) · [第7回「見える高さ」](https://www.pixiv.net/artworks/153066590) · [第8回「手に取る練習」](https://www.pixiv.net/artworks/153104179)
+- 『ためし部』第3話「出張、ためし部！」をpixivで読む · [表紙](https://www.pixiv.net/artworks/152827105) · [第1回「初めての出張」](https://www.pixiv.net/artworks/152827109) · [第2回「図書室の歩幅」](https://www.pixiv.net/artworks/152868605) · [第3回「このくらいの場所」](https://www.pixiv.net/artworks/152912833) · [第4回「一冊ずつ」](https://www.pixiv.net/artworks/152953643) · [第5回「おすすめの長さ」](https://www.pixiv.net/artworks/152990927) · [第6回「ひとことの入口」](https://www.pixiv.net/artworks/153028446) · [第7回「見える高さ」](https://www.pixiv.net/artworks/153066590) · [第8回「手に取る練習」](https://www.pixiv.net/artworks/153104179) · [第9回「もう少し、右」](https://www.pixiv.net/artworks/153146489)
 - [第1話の第1回をpixivで読む](https://www.pixiv.net/artworks/151828086)
 - [マンガ制作記事の連載一覧](https://qiita.com/tyamada22/stocks/ea14e9a9d04ec8292263)
 - [PDF改訂と配布を扱った記事](https://qiita.com/tyamada22/items/eee3433d069cbdd2db04)

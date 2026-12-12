@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-12",
   "evidence": "user_report",
   "direct_pixiv_page_verified": false,
   "note": "投稿完了報告と提供URLによる確認。サイト制限を迂回しない。予約日時を公開完了の根拠にしない。",
@@ -1146,6 +1146,36 @@
       "x_verified_at": null,
       "x_announced_at": null,
       "github_image_release": "not_created"
+    },
+    {
+      "work_id": "tameshibu-ep03-09",
+      "series": "ためし部",
+      "episode": 3,
+      "strip": 9,
+      "title": "第3話「出張、ためし部！」第9回「もう少し、右」",
+      "filename": "ep03_09_strip.jpg",
+      "source_filename": "第09回_もう少し、右.jpg",
+      "version": "枠合わせ修正版_v2",
+      "adopted_on": "2026-11-28",
+      "production_document": null,
+      "pixiv_url": "https://www.pixiv.net/artworks/153146489",
+      "sha256": "6e746d296db35c4b814abff4b05fc440ca22dc66a12ffd3c0a0b88550a5791cd",
+      "bytes": 732809,
+      "width": 800,
+      "height": 2400,
+      "evidence": "user_report",
+      "direct_page_verified": false,
+      "reported_on": "2026-12-12",
+      "recorded_on": "2026-12-12",
+      "source_chat": "pixivマンガ投稿",
+      "scheduled_for": "2026-12-12T18:00:00+09:00",
+      "actual_publication_time": null,
+      "x_announcement": "unconfirmed",
+      "x_url": null,
+      "x_evidence": null,
+      "x_verified_at": null,
+      "x_announced_at": null,
+      "github_image_release": "not_created"
     }
   ],
   "reconciliation": {
@@ -1169,8 +1199,8 @@
     }
   ],
   "latest_reconciliation": {
-    "date": "2026-12-11",
-    "current_adopted_works": 48,
+    "date": "2026-12-12",
+    "current_adopted_works": 49,
     "confirmed_x_announcements": 37,
     "excluded": "第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
     "source_chat": "pixivマンガ投稿",
