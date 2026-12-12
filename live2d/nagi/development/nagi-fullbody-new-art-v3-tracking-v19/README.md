@@ -6,6 +6,23 @@
 - [1.25秒とその前後の拡大比較](preview/v18-v19-wave-sleeve-closeups.png)
 - [Cubism Coreの検証記録](preview/v19-verification.json) · [SDK 5.0ランタイム入口](runtime/nagi-fullbody-new-art-v3-tracking-v19.model3.json)
 
+## 音声付き紹介動画
+
+[凪v19の音声付き紹介（36.6秒）](preview/nagi-v19-introduction-ritsu.mp4)では、全身と上半身を同時に表示します。冒頭は制作履歴で採用された[ナレーションv2の台本](../voice-audition/narration-v2.txt)と[アクセント試聴版3の合成設定](../nagi-angle-xyz-v30/narration-v2-accent-preview-3-query.json)を使用しました。後半は[全身トラッキング版v17の紹介](../nagi-fullbody-temple-v17/#動作紹介動画)の台詞を引き継ぎ、左右の重心移動を加えています。
+
+| 動画の開始時刻 | 内容 |
+| --- | --- |
+| 0:00 | 自己紹介 |
+| 0:13.83 | あいさつ |
+| 0:18.54 | 説明 |
+| 0:22.92 | お礼 |
+| 0:27.33 | 左右の重心移動 |
+| 0:31.83 | 表情・視線・まばたき |
+
+Cubism Coreでv19のモーションを描画し、合成時の母音区間と音量に合わせて口の開閉と口幅を設定しました。音声は **VOICEVOX:波音リツ**。音声部分には[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[波音リツの利用規約](https://www.canon-voice.com/terms/)が適用されます。
+
+Windowsでの再生成には下の手順で用意するv19作業先、Cubismの `app` ディレクトリ、Python（NumPy、Pillow）、FFmpeg、VOICEVOX Engineを使います。`python source/make_introduction.py <v19作業先> <Cubismのapp>` を実行します。稼働中のエンジンの既定接続先は `http://127.0.0.1:50021` です。直接起動する場合は `--engine <VOICEVOX Engineのrun.exe>` を指定できます。音声は作業先に、動画は `preview/` に保存します。
+
 ## 修正と確認
 
 袖から胴を横切る薄い線は、上下2枚に分かれたArtMeshが接する高さに出ていました。「あいさつ」で使う72コマで上下を一枚にまとめました。約1.25秒の前後では、同じ袖の内側から色を取り、外側に重なっていた陰影を一筋に整えました。この陰影修正では素材のアルファを保ち、手首やひじの座標とモーションのキーはv18と共通です。
