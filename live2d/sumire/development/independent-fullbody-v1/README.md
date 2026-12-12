@@ -4,7 +4,7 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
-[音声付き紹介動画](preview/sumire-independent-fullbody-v1-introduction.mp4) · [日本語字幕](preview/sumire-independent-fullbody-v1-introduction.vtt)
+[音声付き紹介動画（MP4）](preview/sumire-independent-fullbody-v1-introduction.mp4) · [YouTubeで視聴](https://www.youtube.com/watch?v=V6-wctwDzqw) · [GitHub Pages](https://tyamada.github.io/manga-prompt-kit/#sumire-independent-fullbody-v1-introduction) · [日本語字幕](preview/sumire-independent-fullbody-v1-introduction.vtt)
 
 [5.792〜5.917秒のコマ送り比較](verification/wave-grip-eased-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-eased-close-detail.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
 
