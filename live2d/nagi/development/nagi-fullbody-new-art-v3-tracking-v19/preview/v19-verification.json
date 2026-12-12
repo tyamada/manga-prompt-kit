@@ -1,0 +1,611 @@
+{
+  "app": "Cubism Core",
+  "probe_screen_y": 334,
+  "probe_screen_x": [
+    178,
+    353
+  ],
+  "sleeve_row_measurements": {
+    "1.04": {
+      "v18": {
+        "mean_row_peak": 18.84,
+        "columns_over_six_levels": 97
+      },
+      "v19": {
+        "mean_row_peak": 0.16,
+        "columns_over_six_levels": 10
+      }
+    },
+    "1.16": {
+      "v18": {
+        "mean_row_peak": 22.735,
+        "columns_over_six_levels": 140
+      },
+      "v19": {
+        "mean_row_peak": 0.233,
+        "columns_over_six_levels": 10
+      }
+    },
+    "1.25": {
+      "v18": {
+        "mean_row_peak": 26.774,
+        "columns_over_six_levels": 151
+      },
+      "v19": {
+        "mean_row_peak": 0.044,
+        "columns_over_six_levels": 10
+      }
+    },
+    "1.3": {
+      "v18": {
+        "mean_row_peak": 26.313,
+        "columns_over_six_levels": 152
+      },
+      "v19": {
+        "mean_row_peak": -0.964,
+        "columns_over_six_levels": 11
+      }
+    },
+    "1.4": {
+      "v18": {
+        "mean_row_peak": 30.86,
+        "columns_over_six_levels": 145
+      },
+      "v19": {
+        "mean_row_peak": 0.539,
+        "columns_over_six_levels": 17
+      }
+    },
+    "1.5": {
+      "v18": {
+        "mean_row_peak": 28.835,
+        "columns_over_six_levels": 144
+      },
+      "v19": {
+        "mean_row_peak": 0.208,
+        "columns_over_six_levels": 10
+      }
+    }
+  },
+  "wave": {
+    "first_post_frame_equal": true,
+    "last_frame_equal": true,
+    "duration": 2.7,
+    "fps": 30,
+    "total_frames": 116,
+    "foot_xy_at_idle_screen_left_right": [
+      289.5,
+      920.0,
+      349.0,
+      920.0
+    ],
+    "max_foot_drift_xy_screen_left_right": [
+      0.5,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "maximum_frame_silhouette_difference_px": 315
+  },
+  "non_wave": {
+    "motions": [
+      "explain",
+      "bow",
+      "shift"
+    ],
+    "tested": 15,
+    "identical": 3
+  },
+  "motion_files_identical": true,
+  "mac_vtube_studio": "not tested",
+  "preparation": {
+    "join_y_removed": 357,
+    "joined_cels": 72,
+    "details": {
+      "1": {
+        "previous_bands": [
+          "Body0004",
+          "Body0005"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "2": {
+        "previous_bands": [
+          "Body0008",
+          "Body0009"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "3": {
+        "previous_bands": [
+          "Body0010",
+          "Body0011"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "4": {
+        "previous_bands": [
+          "Body0012",
+          "Body0013"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "5": {
+        "previous_bands": [
+          "Body0014",
+          "Body0015"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "6": {
+        "previous_bands": [
+          "Body0016",
+          "Body0017"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "7": {
+        "previous_bands": [
+          "Body0018",
+          "Body0019"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "8": {
+        "previous_bands": [
+          "WaveArmV6_008_0",
+          "WaveArmV6_008_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "9": {
+        "previous_bands": [
+          "WaveArmV6_009_0",
+          "WaveArmV6_009_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "10": {
+        "previous_bands": [
+          "WaveArmV6_010_0",
+          "WaveArmV6_010_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "11": {
+        "previous_bands": [
+          "WaveArmV6_011_0",
+          "WaveArmV6_011_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "12": {
+        "previous_bands": [
+          "WaveArmV6_012_0",
+          "WaveArmV6_012_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "13": {
+        "previous_bands": [
+          "WaveArmV6_013_0",
+          "WaveArmV6_013_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "14": {
+        "previous_bands": [
+          "WaveArmV6_014_0",
+          "WaveArmV6_014_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "15": {
+        "previous_bands": [
+          "WaveArmV6_015_0",
+          "WaveArmV6_015_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "16": {
+        "previous_bands": [
+          "WaveArmV6_016_0",
+          "WaveArmV6_016_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "17": {
+        "previous_bands": [
+          "WaveArmV6_017_0",
+          "WaveArmV6_017_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "18": {
+        "previous_bands": [
+          "WaveArmV6_018_0",
+          "WaveArmV6_018_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "19": {
+        "previous_bands": [
+          "WaveArmV6_019_0",
+          "WaveArmV6_019_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "20": {
+        "previous_bands": [
+          "WaveArmV6_020_0",
+          "WaveArmV6_020_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "21": {
+        "previous_bands": [
+          "WaveArmV6_021_0",
+          "WaveArmV6_021_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "22": {
+        "previous_bands": [
+          "WaveArmV6_022_0",
+          "WaveArmV6_022_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "23": {
+        "previous_bands": [
+          "WaveArmV6_023_0",
+          "WaveArmV6_023_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "24": {
+        "previous_bands": [
+          "WaveArmV6_024_0",
+          "WaveArmV6_024_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "25": {
+        "previous_bands": [
+          "WaveArmV6_025_0",
+          "WaveArmV6_025_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "26": {
+        "previous_bands": [
+          "WaveArmV6_026_0",
+          "WaveArmV6_026_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "27": {
+        "previous_bands": [
+          "WaveArmV6_027_0",
+          "WaveArmV6_027_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "28": {
+        "previous_bands": [
+          "WaveArmV6_028_0",
+          "WaveArmV6_028_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "29": {
+        "previous_bands": [
+          "WaveArmV6_029_0",
+          "WaveArmV6_029_1"
+        ],
+        "rgb_corrected_pixels": 237
+      },
+      "30": {
+        "previous_bands": [
+          "WaveArmV6_030_0",
+          "WaveArmV6_030_1"
+        ],
+        "rgb_corrected_pixels": 306
+      },
+      "31": {
+        "previous_bands": [
+          "WaveArmV6_031_0",
+          "WaveArmV6_031_1"
+        ],
+        "rgb_corrected_pixels": 350
+      },
+      "32": {
+        "previous_bands": [
+          "WaveArmV6_032_0",
+          "WaveArmV6_032_1"
+        ],
+        "rgb_corrected_pixels": 367
+      },
+      "33": {
+        "previous_bands": [
+          "WaveArmV6_033_0",
+          "WaveArmV6_033_1"
+        ],
+        "rgb_corrected_pixels": 403
+      },
+      "34": {
+        "previous_bands": [
+          "WaveArmV6_034_0",
+          "WaveArmV6_034_1"
+        ],
+        "rgb_corrected_pixels": 415
+      },
+      "35": {
+        "previous_bands": [
+          "WaveArmV6_035_0",
+          "WaveArmV6_035_1"
+        ],
+        "rgb_corrected_pixels": 430
+      },
+      "36": {
+        "previous_bands": [
+          "WaveArmV6_036_0",
+          "WaveArmV6_036_1"
+        ],
+        "rgb_corrected_pixels": 406
+      },
+      "37": {
+        "previous_bands": [
+          "WaveArmV6_037_0",
+          "WaveArmV6_037_1"
+        ],
+        "rgb_corrected_pixels": 436
+      },
+      "38": {
+        "previous_bands": [
+          "WaveArmV6_038_0",
+          "WaveArmV6_038_1"
+        ],
+        "rgb_corrected_pixels": 434
+      },
+      "39": {
+        "previous_bands": [
+          "WaveArmV6_039_0",
+          "WaveArmV6_039_1"
+        ],
+        "rgb_corrected_pixels": 377
+      },
+      "40": {
+        "previous_bands": [
+          "WaveArmV6_040_0",
+          "WaveArmV6_040_1"
+        ],
+        "rgb_corrected_pixels": 269
+      },
+      "41": {
+        "previous_bands": [
+          "Body0076",
+          "Body0077"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "42": {
+        "previous_bands": [
+          "Body0078",
+          "Body0079"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "43": {
+        "previous_bands": [
+          "Body0080",
+          "Body0081"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "44": {
+        "previous_bands": [
+          "Body0082",
+          "Body0083"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "45": {
+        "previous_bands": [
+          "Body0084",
+          "Body0085"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "46": {
+        "previous_bands": [
+          "Body0086",
+          "Body0087"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "47": {
+        "previous_bands": [
+          "Body0088",
+          "Body0089"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "48": {
+        "previous_bands": [
+          "Body0090",
+          "Body0091"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "49": {
+        "previous_bands": [
+          "Body0092",
+          "Body0093"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "50": {
+        "previous_bands": [
+          "Body0094",
+          "Body0095"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "51": {
+        "previous_bands": [
+          "Body0096",
+          "Body0097"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "52": {
+        "previous_bands": [
+          "Body0098",
+          "Body0099"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "53": {
+        "previous_bands": [
+          "Body0100",
+          "Body0101"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "54": {
+        "previous_bands": [
+          "Body0102",
+          "Body0103"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "55": {
+        "previous_bands": [
+          "Body0104",
+          "Body0105"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "56": {
+        "previous_bands": [
+          "WaveArmV6_056_0",
+          "WaveArmV6_056_1"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "57": {
+        "previous_bands": [
+          "Body0108",
+          "Body0109"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "58": {
+        "previous_bands": [
+          "Body0110",
+          "Body0111"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "59": {
+        "previous_bands": [
+          "Body0112",
+          "Body0113"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "60": {
+        "previous_bands": [
+          "Body0114",
+          "Body0115"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "61": {
+        "previous_bands": [
+          "Body0116",
+          "Body0117"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "62": {
+        "previous_bands": [
+          "Body0118",
+          "Body0119"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "63": {
+        "previous_bands": [
+          "Body0120",
+          "Body0121"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "64": {
+        "previous_bands": [
+          "Body0122",
+          "Body0123"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "65": {
+        "previous_bands": [
+          "Body0124",
+          "Body0125"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "66": {
+        "previous_bands": [
+          "Body0126",
+          "Body0127"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "67": {
+        "previous_bands": [
+          "Body0128",
+          "Body0129"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "68": {
+        "previous_bands": [
+          "Body0130",
+          "Body0131"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "69": {
+        "previous_bands": [
+          "Body0132",
+          "Body0133"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "70": {
+        "previous_bands": [
+          "Body0134",
+          "Body0135"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "71": {
+        "previous_bands": [
+          "Body0136",
+          "Body0137"
+        ],
+        "rgb_corrected_pixels": 0
+      },
+      "72": {
+        "previous_bands": [
+          "Body0138",
+          "Body0139"
+        ],
+        "rgb_corrected_pixels": 0
+      }
+    }
+  }
+}
