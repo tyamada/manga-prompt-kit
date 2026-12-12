@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 272,
-  "unique_bytes": 4116309057,
+  "pdf_count": 289,
+  "unique_bytes": 4314635535,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -7507,13 +7507,506 @@
       "published_on": "2026-12-12",
       "release_tag": "manga-pdf-20261212-ep16-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_tw.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 17 / Ein zweiter Raum im Fenster",
+      "filename": "tameshibu_episode17_de.pdf",
+      "pages": 8,
+      "bytes": 10896177,
+      "sha256": "fec4b37dac129fc44cb498781e404a08fd29fbded7ac9bd5a74ec32729c60951",
+      "language_key": "de",
+      "sample_id": "ep17_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_de.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_de.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 17 / Another Room in the Window",
+      "filename": "tameshibu_episode17_en.pdf",
+      "pages": 8,
+      "bytes": 10867971,
+      "sha256": "147c29f22fbedd1f29a0b59af4a54d260bac98aa96d1ebf85e730c64b16032bd",
+      "language_key": "en",
+      "sample_id": "ep17_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_en.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_en.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 17 / Otra sala en la ventana",
+      "filename": "tameshibu_episode17_es.pdf",
+      "pages": 8,
+      "bytes": 10871801,
+      "sha256": "12de1f81aa0e565e2cfad0d7ba91cc85c1829eaeb525998901dfaa80f5049344",
+      "language_key": "es",
+      "sample_id": "ep17_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 17 / Otra sala en la ventana",
+      "filename": "tameshibu_episode17_es_419.pdf",
+      "pages": 8,
+      "bytes": 10866714,
+      "sha256": "a9638ce153e8db512abbc98da87a47d6f81b894dad32f2eb01efab65eed81a6a",
+      "language_key": "es_419",
+      "sample_id": "ep17_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es_419.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 17 / Une autre salle dans la fenêtre",
+      "filename": "tameshibu_episode17_fr.pdf",
+      "pages": 8,
+      "bytes": 10908064,
+      "sha256": "2c08e2ed1ef36a4792fcb9fb441b5a2a082afb160bcfb3d23b2860424bc5aa6f",
+      "language_key": "fr",
+      "sample_id": "ep17_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_fr.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 17 / Satu Ruang Lagi di Jendela",
+      "filename": "tameshibu_episode17_id.pdf",
+      "pages": 8,
+      "bytes": 10948904,
+      "sha256": "049d4631ee6d8f8cef3c2d74dc4e822b5dc7f889e4bd3f7b30979dd9d6be494e",
+      "language_key": "id",
+      "sample_id": "ep17_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_id.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_id.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 17 / Un’altra stanza nella finestra",
+      "filename": "tameshibu_episode17_it.pdf",
+      "pages": 8,
+      "bytes": 10863505,
+      "sha256": "ba592b61ab68621438f8e08a5d1c2c71c919737a1125c650dd4f87031ae1d912",
+      "language_key": "it",
+      "sample_id": "ep17_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_it.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_it.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "ja-JP",
+      "title": "ためし部 第１７話　窓にもうひと部屋",
+      "filename": "tameshibu_episode17_ja.pdf",
+      "pages": 8,
+      "bytes": 10946229,
+      "sha256": "defe0bfc9849045999b7a49495ae9fa7266a13213db64005a0458238d6a4a8c8",
+      "language_key": "ja",
+      "sample_id": "ep17_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ja.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제17화 / 창에 방 하나 더",
+      "filename": "tameshibu_episode17_ko.pdf",
+      "pages": 8,
+      "bytes": 10523692,
+      "sha256": "7624018b5b6a019044362b21caf7dc3109d8ee2820c94db370289ff6f05d09b5",
+      "language_key": "ko",
+      "sample_id": "ep17_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ko.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग १७ / झ्यालमा अर्को कोठा",
+      "filename": "tameshibu_episode17_ne.pdf",
+      "pages": 8,
+      "bytes": 14541762,
+      "sha256": "96ad63b7c54eb828d2f9dec7436a70a6ec365760fc7eb6c64098bda6d69d4282",
+      "language_key": "ne",
+      "sample_id": "ep17_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ne.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 17 / Outra sala na janela",
+      "filename": "tameshibu_episode17_pt.pdf",
+      "pages": 8,
+      "bytes": 10866221,
+      "sha256": "f2267a183fff265166082dde14ed64d0b23d12ef408a7cb23c1fe1e86946b982",
+      "language_key": "pt",
+      "sample_id": "ep17_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 17 / Outra sala na janela",
+      "filename": "tameshibu_episode17_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 10883001,
+      "sha256": "d42b2f9a515c5648aa5a782b6377270351e343ba9246b4680a0ff7b5cc4b3357",
+      "language_key": "pt_pt",
+      "sample_id": "ep17_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt_pt.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 17 / May Isa Pang Silid sa Bintana",
+      "filename": "tameshibu_episode17_tl.pdf",
+      "pages": 8,
+      "bytes": 10969673,
+      "sha256": "e63b73222e7e18da77acbef42c612117557897c994e6b36262cf68161cf6834b",
+      "language_key": "fil",
+      "sample_id": "ep17_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_tl.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 17 / Thêm một căn phòng trong cửa kính",
+      "filename": "tameshibu_episode17_vi.pdf",
+      "pages": 8,
+      "bytes": 14174200,
+      "sha256": "0fc126ed2ab0cd0a16a5613b9ce54f24c19eccf6113a7b9a26b10e1376443e85",
+      "language_key": "vi",
+      "sample_id": "ep17_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_vi.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第17话 / 窗里还有一间活动室",
+      "filename": "tameshibu_episode17_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 10725559,
+      "sha256": "25557559657ba5f5e292de3486625e5c1f3780ea867908027178bc568c830043",
+      "language_key": "zh_cn",
+      "sample_id": "ep17_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_cn.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第17話 / 窗裏還有一間部室",
+      "filename": "tameshibu_episode17_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 14229561,
+      "sha256": "2a0c834fcf41ec89ef1007b70c297a69c0f6a3bc86337eed615807ea2faa0cd0",
+      "language_key": "zh_hk",
+      "sample_id": "ep17_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_hk.pdf"
+    },
+    {
+      "episode": 17,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第17話 / 窗裡還有一間社辦",
+      "filename": "tameshibu_episode17_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 14243444,
+      "sha256": "bf7deb7250df4d5d1e8ac7080631c91d6186783458e6d31d75068995a1f5c73c",
+      "language_key": "zh_tw",
+      "sample_id": "ep17_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode17_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode17_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-13 初版",
+      "published_on": "2026-12-13",
+      "release_tag": "manga-pdf-20261213-ep17-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
-  "updated_on": "2026-12-12",
-  "latest_release_tag": "manga-pdf-20261212-ep16-v1",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "updated_on": "2026-12-13",
+  "latest_release_tag": "manga-pdf-20261213-ep17-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -7587,6 +8080,10 @@
     },
     {
       "tag": "manga-pdf-20261212-ep16-v1",
+      "pdf_count": 17
+    },
+    {
+      "tag": "manga-pdf-20261213-ep17-v1",
       "pdf_count": 17
     }
   ],
