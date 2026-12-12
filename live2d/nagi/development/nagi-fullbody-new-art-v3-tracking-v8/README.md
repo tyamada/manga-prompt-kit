@@ -4,6 +4,7 @@
 
 - [1.17〜1.37秒の手の返しを並べた比較画像](preview/wave-v7-v8-hand-turn-frames.png)
 - [上げ始めから待機復帰までの同じ画角の比較動画](preview/wave-v7-v8-full-run.mp4)
+- [5方向の表情一覧](preview/five-angle-expressions.png)
 - [ランタイム入口](runtime/nagi-fullbody-new-art-v3-tracking-v8.model3.json)
 
 手のひらが返る動きに少し遅れて、指が広がるようにしました。原画02と03の輪郭を手首で揃え、途中の輪郭を一つの形として補間しました。手首近くの幅と袖口の軌道は従来の設定です。
