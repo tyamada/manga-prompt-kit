@@ -277,7 +277,7 @@ def main():
                 points.append({k:v+offset for k,v in marks[name].items()})
             delta=marks["neutral"]["shoulder_R"]-marks[peak_name]["shoulder_R"]
             peak=clean_arm(remap(peak,X-delta[0],Y-delta[1]))
-            rig=ArmRig(arm_guide,arm_base,peak,points,keys)
+            rig=ArmRig(arm_guide,arm_base,peak,points,keys,peak_name,delta)
             grid_keys=[start-.02,*[i/4 for i in range(start*4,end*4+1)],end+.02]
             for i,(part,art) in enumerate(rig.parts):
                 axis=()
@@ -292,7 +292,7 @@ def main():
                 opacity=gate(MOTION,[(0,0),*((k,int(start<=k<=end)) for k in part_keys),(maximum,0)])
                 add_grid(action.capitalize()+part,art,530+i,part_keys,
                          lambda grid,key:rig.pose(part,grid,key),opacity,*axis,rotation=rotation,
-                         spacing=11 if part=="Sleeve" else 22)
+                         spacing=11 if part=="Sleeve" else 4)
             info[action]=dict(start=start,end=end,keys=keys[1:-1])
             phase=end+2
             continue

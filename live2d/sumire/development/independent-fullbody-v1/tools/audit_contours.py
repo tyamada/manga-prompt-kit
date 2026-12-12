@@ -50,6 +50,10 @@ ARM_CONTINUITY_SECTIONS=[
     ("wave_return",5.74,6.25,(110,83,307,507)),
     ("palm_return",9.74,10.32,(63,211,308,545)),
 ]
+WRIST_FINGER_SECTIONS=[
+    ("wave_hand",3.33,6.80,(103,75,285,543)),
+    ("palm_wrist",7.29,11.04,(55,198,313,570)),
+]
 LEG_ROWS=(590,625,670,750,805)
 TITLES=[(0,3.32,"名乗り"),(3.32,7.28,"あいさつ  /  指先・袖"),(7.28,11.06,"説明  /  掌と袖口"),
         (11.06,17.12,"おじぎ  /  起き上がりの髪・袖"),(17.12,21.55,"重心移動  /  輪郭と接地"),
@@ -171,7 +175,7 @@ def audit(old,new,out,sections,stem,baseline_commit):
             rows.append((name,before[0],round(before[0]/FPS,4),before[1],after[1],before[2],after[2]))
         peak_before=max(stages[0],key=lambda row:row[1])[0]
         stills.append((name,peak_before,rect))
-        if stem in ("transition-round2","bow-contact","sleeve-skirt","bow-hand-edge","arm-hem","arm-continuity"):
+        if stem in ("transition-round2","bow-contact","sleeve-skirt","bow-hand-edge","arm-hem","arm-continuity","wrist-fingers"):
             peak_after=max(stages[1],key=lambda row:row[1])[0]
             if peak_before!=peak_after:
                 stills.append((name,peak_after,rect))
@@ -184,6 +188,9 @@ def audit(old,new,out,sections,stem,baseline_commit):
             stills.append((name,lookup[name],rect))
         if stem=="arm-continuity":
             lookup={"wave_lift":95,"wave_return":144,"palm_return":242}
+            stills.append((name,lookup[name],rect))
+        if stem=="wrist-fingers":
+            lookup={"wave_hand":119,"palm_wrist":262}
             stills.append((name,lookup[name],rect))
     report={
         "baseline_commit":baseline_commit,
@@ -285,9 +292,16 @@ if __name__=="__main__":
     revision.add_argument("--bow-hand-edge",action="store_true",help="Compare both cuff and skirt boundaries during the bow")
     revision.add_argument("--arm-hem",action="store_true",help="Compare arm contours and skirt hem heights")
     revision.add_argument("--arm-continuity",action="store_true",help="Compare the three reported arm transitions")
+    revision.add_argument("--wrist-fingers",action="store_true",help="Compare the hand outline and the cuff seam")
     args=parser.parse_args()
     before,after=args.before.resolve(),args.after.resolve()
-    if args.arm_continuity:
+    if args.wrist_fingers:
+        sections=WRIST_FINGER_SECTIONS
+        stem="wrist-fingers"
+        commit="06c8bc74394bb7546ee738a5748b1c2fade69693"
+        prior="sumire-arm-continuity-before-after-voiced.mp4"
+        result="sumire-wrist-fingers-before-after-voiced.mp4"
+    elif args.arm_continuity:
         sections=ARM_CONTINUITY_SECTIONS
         stem="arm-continuity"
         commit="e8e642b936b3f02f1bddbb65589c11f4044459c8"

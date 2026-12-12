@@ -113,6 +113,37 @@ def clean_arm(arm):
     edge=cv2.dilate(np.uint8(labels==main),np.ones((5,5),np.uint8))
     return arm*edge[...,None]
 
+OPEN_HANDS={
+    "wave-03":{
+        "outline":[(175,175),(278,175),(280,253),(266,279),(264,294),(252,300),
+                   (231,300),(221,295),(219,278),(198,267),(175,247)],
+        "digits":[((216,249),(192,238),10),((221,240),(202,211),10),
+                  ((233,232),(218,196),9),((247,229),(241,194),9),
+                  ((255,254),(272,226),10)],
+        "flex":[.88,.74,.70,0,.94,.88],
+        "shorten":.49,
+        "thumb_index":4,
+        "thumb_flex":.40,
+        "flex_profile":1.20,
+        "draw_together":.28,
+        "wrist_underlap":0,
+    },
+    "palm-03":{
+        "outline":[(89,372),(177,373),(196,388),(203,399),(204,417),
+                   (192,420),(174,432),(89,433)],
+        "digits":[((151,389),(115,390),7),((145,401),(99,410),6),
+                  ((149,406),(100,415),6),((151,413),(108,419),6),
+                  ((156,420),(120,423),6)],
+        "flex":[.70,.59,.26,0,.65,.70],
+        "shorten":.24,
+        "thumb_index":0,
+        "thumb_flex":1,
+        "flex_profile":1.65,
+        "draw_together":.23,
+        "wrist_underlap":9,
+    },
+}
+
 class ArmRig:
     """Use one painted surface for each part through an entire arm gesture."""
     joints=("shoulder_R","elbow_R","wrist_R")
@@ -121,7 +152,7 @@ class ArmRig:
     strip_length=320
     strip_half_width=58
 
-    def __init__(self,guide,rest,peak,poses,keys):
+    def __init__(self,guide,rest,peak,poses,keys,peak_name,peak_offset):
         self.keys=keys
         self.points=np.asarray([[m[k] for k in self.joints] for m in poses])
         palms=np.asarray([m["palm_R"]-m["wrist_R"] for m in poses])
@@ -131,8 +162,28 @@ class ArmRig:
         self.peak=self.points[3,2]
         self.peak_axis=palms[3]/self.hand_lengths[3]
         sleeve,_=split_hand(rest,poses[0],guide)
-        _,hand=split_hand(peak,poses[3],guide)
-        self.hand=clean_arm(hand)
+        hand_shape=OPEN_HANDS[peak_name]
+        cuff_mask=np.zeros(peak.shape[:2],dtype=np.uint8)
+        polygon=np.rint(np.asarray(hand_shape["outline"])+peak_offset).astype(np.int32)
+        cv2.fillPoly(cuff_mask,[polygon],255,lineType=cv2.LINE_AA)
+        # Retain the original alpha, including highlights on fingers that
+        # fall outside a skin-color selection.
+        hand=peak*(cuff_mask.astype(np.float32)/255)[...,None]
+        underlap=hand_shape["wrist_underlap"]
+        if underlap:
+            along=(guide.x-self.peak[0])*self.peak_axis[0]+(guide.y-self.peak[1])*self.peak_axis[1]
+            pull=underlap*np.clip((19-along)/27,0,1)
+            hand=guide.warp(hand,guide.x+self.peak_axis[0]*pull,guide.y+self.peak_axis[1]*pull)
+        self.hand=hand
+        self.digits=[(np.asarray(base)+peak_offset,np.asarray(tip)-base,width)
+                     for base,tip,width in hand_shape["digits"]]
+        self.curl=np.asarray(hand_shape["flex"])
+        self.shorten=hand_shape["shorten"]
+        self.thumb_index=hand_shape["thumb_index"]
+        self.thumb_flex=hand_shape["thumb_flex"]
+        self.flex_profile=hand_shape["flex_profile"]
+        self.draw_together=hand_shape["draw_together"]
+        self.peak_palm=poses[3]["palm_R"]
         cols=slice(self.strip_x-self.strip_half_width,self.strip_x+self.strip_half_width+1)
         rows=slice(self.strip_y,self.strip_y+self.strip_length+1)
         strip=np.zeros_like(sleeve)
@@ -173,6 +224,23 @@ class ArmRig:
         return np.stack((target[0]+along*new_axis[0]-across*new_axis[1],
                          target[1]+along*new_axis[1]+across*new_axis[0]),axis=-1)
 
+    def flex_fingers(self,grid,amount):
+        move=np.zeros_like(grid,dtype=np.float64)
+        weights=np.zeros(grid.shape[1:],dtype=np.float64)
+        for index,(base,vector,width) in enumerate(self.digits):
+            offset=grid-base[:,None,None]
+            u=np.clip(np.sum(offset*vector[:,None,None],axis=0)/np.dot(vector,vector),0,1.04)
+            distance=np.linalg.norm(offset-vector[:,None,None]*u,axis=0)
+            weight=np.clip(1-(distance/width)**2,0,1)**2
+            across=np.array([-vector[1],vector[0]])/np.linalg.norm(vector)
+            inward=np.clip(np.dot(self.peak_palm-base,across)*self.draw_together,-8,8)
+            # Bend the distal section. Keep the knuckle and wrist in place.
+            u=np.clip((u-.12)/.88,0,1)
+            curl=(-self.shorten*vector+inward*across)[:,None,None]*u**self.flex_profile
+            move+=curl*weight*(self.thumb_flex if index==self.thumb_index else 1)
+            weights+=weight
+        return grid+amount*move/np.maximum(weights,1)
+
     def pose(self,part,grid,value):
         points=np.asarray([np.interp(value,self.keys,values)
                            for values in self.points.reshape(len(self.keys),-1).T]).reshape(3,2)
@@ -181,11 +249,10 @@ class ArmRig:
         if part=="Hand":
             angle=np.interp(value,self.keys,self.angles)
             axis=np.array([np.cos(angle),np.sin(angle)])
-            # Tighten the same fingers on approach and release, avoiding a
-            # second outline when the palm is between its posed angles.
-            width=np.interp(value,self.keys,[.72,.77,.88,1,.78,.72])
+            width=np.interp(value,self.keys,[.81,.84,.93,1,.85,.81])
             length=np.interp(value,self.keys,self.hand_lengths)/self.hand_lengths[3]
-            return self.transform(grid,self.peak,self.peak_axis,points[2],axis,
+            flex=self.flex_fingers(grid,np.interp(value,self.keys,self.curl))
+            return self.transform(flex,self.peak,self.peak_axis,points[2],axis,
                                   length=np.clip(length,.77,1.12),width=width)
 
 def body_marks(images,landmarks,registers,ground):

@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[手首と指先の比較（音声付き）](preview/sumire-wrist-fingers-before-after-voiced.mp4) · [原画・修正前・修正後の拡大比較](verification/wrist-fingers-original-comparison.jpg)
+
 [腕の連続動作の比較（音声付き）](preview/sumire-arm-continuity-before-after-voiced.mp4) · [中間値の比較](verification/arm-continuity-intermediate.jpg)
 
 [腕の輪郭と裾の高さの比較（音声付き）](preview/sumire-arm-hem-before-after-voiced.mp4) · [裾の高さの測定](verification/arm-hem-height.tsv)
@@ -81,7 +83,17 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## 手振り・掌返しの連続変形と中間値の二重表示
+## 手首と指先の修正
+
+比較元は `06c8bc7`。手振りの決め姿勢で、肌色による手の抽出から指先の明るい部分が外れていた。原画の指先のアルファを残し、袖口との境界に沿って手を切り出し直した。上げ下げの途中は、各指の付け根から先にかけて曲げ量を配分し、原画のように指をすぼめる形へ近づけた。一枚の手のメッシュで補間するため、原画の強い握り込みや指が重なる線には差が残る。
+
+掌返しでは手首の肌を袖口の下まで延長し、手の向きが変わっても袖口との重なりを保つようにした。手振り・掌返しの姿勢キーと通しモーションの曲線は引き継いだ。
+
+比較映像は同じ全身画角・24 fps・雨晴はう（ノーマル）の同一AAC音声。左が修正前、右が修正後。再測定は修正前後のCore描画を `tools/audit_contours.py 修正前のフレームフォルダー 修正後のフレームフォルダー --wrist-fingers` に渡す。[音声付き比較](preview/sumire-wrist-fingers-before-after-voiced.mp4) · [原画を含む手の拡大](verification/wrist-fingers-original-comparison.jpg)
+
+手振りの切り出し画像で、アルファ値166超の指先の上端は制作座標でY=220から203 pxに戻った。手振りと掌返しの手のメッシュで、姿勢キーにおける着色部の三角形の反転は検出されなかった。アルファ値64以上の手首と袖口の重なりがゼロの入力は、通し174コマで5→0、中間値と手首回転を含む464入力で8→0。464入力すべてで袖と手はそれぞれ一枚ずつ不透明だった。靴底の検査範囲は全631コマで固定され、最後のコマは開始時の正面と全画素で一致した。SDK 5.0 ZIPの参照を照合済み。この版のVTube Studio実機再生は未確認。[手首の重なり測定](verification/wrist-fingers-contact.tsv) · [通しの測定](verification/wrist-fingers-results.json)
+
+## 手振り・掌返しの連続変形と中間値の二重表示（前回）
 
 比較元は `e8e642b`。手振り3.958秒・6.000秒と掌返し10.083秒の前後では、袖・手に使う絵が別の原画へ切り替わっていた。姿勢パラメータの中間値では、隣り合う絵がそれぞれ約49.5%の不透明度で重なっていた。
 
