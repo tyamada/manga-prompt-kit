@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[腕の連続動作の比較（音声付き）](preview/sumire-arm-continuity-before-after-voiced.mp4) · [中間値の比較](verification/arm-continuity-intermediate.jpg)
+
 [腕の輪郭と裾の高さの比較（音声付き）](preview/sumire-arm-hem-before-after-voiced.mp4) · [裾の高さの測定](verification/arm-hem-height.tsv)
 
 [おじぎの両手の外側の比較（音声付き）](preview/sumire-bow-hand-edge-before-after-voiced.mp4) · [15秒付近の拡大](verification/bow-hand-edge-before-after.jpg)
@@ -57,7 +59,7 @@ Live2D用に採用済みの[全身v03正面原画](../../v03-full-body-draft/sum
 
 ## リグとランタイム
 
-新規のCubismモデルに、採用済みの正面原画、新規動作原画と補間画像、顔向きの原画、口とまぶたのパーツを登録した。あいさつと説明の決め姿勢では右上腕袖、前腕袖、カフス、手を個別のArtMeshにした。手振りは手首を軸に手とカフスを別々の量で回転する。前傾は新規全身原画と中間画像を使う。重心移動では原画の対応点に合わせて、ひだを含む一枚の全身絵のメッシュを変形させる。足首より下は採用原画の固定メッシュを全キーで共有する。顔は襟を基準に5方向を合わせ、中間位置を加えた。
+新規のCubismモデルに、採用済みの正面原画、新規動作原画と補間画像、顔向きの原画、口とまぶたのパーツを登録した。あいさつと説明では、右袖と右手のArtMeshを肩・肘・手首の対応点に沿って連続変形させる。手振りでは `ParamSumireWave` が移動先の手首を軸に手を回す。前傾は新規全身原画と中間画像を使う。重心移動では原画の対応点に合わせて、ひだを含む一枚の全身絵のメッシュを変形させる。足首より下は採用原画の固定メッシュを全キーで共有する。顔は襟を基準に5方向を合わせ、中間位置を加えた。
 
 | パラメータ | 既定値 | 範囲・用途 |
 | --- | ---: | --- |
@@ -79,7 +81,17 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## 手の動作中の腕の輪郭と、おじぎ・重心移動時の裾
+## 手振り・掌返しの連続変形と中間値の二重表示
+
+比較元は `e8e642b`。手振り3.958秒・6.000秒と掌返し10.083秒の前後では、袖・手に使う絵が別の原画へ切り替わっていた。姿勢パラメータの中間値では、隣り合う絵がそれぞれ約49.5%の不透明度で重なっていた。
+
+右袖は採用正面の塗りを連続した一枚のメッシュへ写し、肩・肘・手首で曲がるようにした。手は動作ごとに決め姿勢の一枚を使い、手首の移動・回転と手幅の変形を連動させた。手を下ろす区間では、修正前より指を開いた形に見える。手振り・掌返しの姿勢値のみ、通しモーションと個別モーションで連続補間するようにした。おじぎ・重心移動・顔向き・まばたき・口パクの入力は引き継いだ。
+
+指定の時刻と各直前コマを、同じ全身画角の腕周辺で比較した。RGBのいずれかが20階調を超えて変わった画素は3.958秒で7,408→3,606、6.000秒で7,998→3,362、10.083秒で7,916→3,874。手振り範囲1〜28と掌返し範囲30〜64を0.25刻みで、手振りは手首の−1・0・+1を合わせた464入力で調べ、袖と手がそれぞれ一枚ずつ不透明で表示されることを確認した。旧版で二重表示を再現した8.5・18.5・43.5・54.5も比較した。[指定フレームの測定](verification/arm-continuity-requested-frames.tsv) · [中間値の拡大比較](verification/arm-continuity-intermediate.jpg)
+
+全631コマで靴底の検査範囲は画素単位で一致し、最終コマは開始の正面と全画素で一致。比較映像は左が修正前、右が修正後で、前回と同じ全身画角、24 fps、雨晴はう（ノーマル）の同一AAC音声。SDK 5.0 ZIPの参照ファイルを照合した。この版のVTube Studio実機再生は未確認。再測定は `tools/audit_contours.py 修正前のフレームフォルダー 修正後のフレームフォルダー --arm-continuity` で行う。[音声付き比較](preview/sumire-arm-continuity-before-after-voiced.mp4) · [時刻別の拡大比較](verification/arm-continuity-before-after.jpg)
+
+## 手の動作中の腕の輪郭と、おじぎ・重心移動時の裾（前回）
 
 比較元は `f0f6eda`。手振り・掌返しの途中で、位置の離れた袖の輪郭を混ぜると袖が細くなり、手や袖の線が離れて見えた。肩・肘・手首を基準に、上腕袖と前腕袖を別々に移動させ、肘で重ねて接続するようにした。手と袖口は同じ手首座標を基準にした。決め姿勢の原画と手振りの手首キーは引き継いだ。
 

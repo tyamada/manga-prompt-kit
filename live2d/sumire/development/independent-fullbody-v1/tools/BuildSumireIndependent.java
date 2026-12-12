@@ -172,9 +172,15 @@ public final class BuildSumireIndependent {
                 if(rotation.length>0) {
                     double pivotX=Double.parseDouble(rotation[1]), pivotY=Double.parseDouble(rotation[2]);
                     double angle=Math.toRadians(Double.parseDouble(rotation[3])*bend);
-                    float[] shape=coords.clone();
+                    float[] shape=pose==null?coords.clone():pose.clone();
+                    if(pose!=null) {
+                        double u=(pivotX-l)/(r-l), v=(pivotY-t)/(b-t);
+                        int right=2*(columns-1), bottom=2*(rows-1)*columns;
+                        pivotX=pose[0]+u*(pose[right]-pose[0])+v*(pose[bottom]-pose[0]);
+                        pivotY=pose[1]+u*(pose[right+1]-pose[1])+v*(pose[bottom+1]-pose[1]);
+                    }
                     for(int i=0;i<shape.length;i+=2) {
-                        double dx=coords[i]-pivotX, dy=coords[i+1]-pivotY;
+                        double dx=shape[i]-pivotX, dy=shape[i+1]-pivotY;
                         shape[i]=(float)(pivotX+dx*Math.cos(angle)-dy*Math.sin(angle));
                         shape[i+1]=(float)(pivotY+dx*Math.sin(angle)+dy*Math.cos(angle));
                     }

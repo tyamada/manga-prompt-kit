@@ -6,12 +6,11 @@ from pathlib import Path
 import sys
 import cv2
 import numpy as np
-from PIL import Image, ImageDraw
+from PIL import Image
 
 MODEL = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(MODEL))
-from separate_art import PARTS
-from contour_blend import BowLower, Guide, arm_between, body_marks, clean_arm, face_marks, over, separate_arm, split_hand
+from contour_blend import ArmRig, BowLower, Guide, body_marks, clean_arm, face_marks, separate_arm
 ART = MODEL/"art"
 REF = MODEL.parents[1]/"v03-full-body-draft/sumire-full-body-front-draft.png"
 W,H = 768,1152
@@ -109,6 +108,17 @@ def main():
             raise ValueError(id)
         im.crop(rect).save(out/(id+".png"),compress_level=3)
         rows.append((id,*rect,order,";".join(axes) or "-",rotation or "-"))
+    def add_grid(id,art,order,keys,pose,*axes,rotation="",spacing=22):
+        add(id,art,order,*axes,rotation=rotation)
+        _,l,t,r,b,*_=rows[-1]
+        cols=max(3,(r-l+spacing-1)//spacing+1)
+        lines=max(3,(b-t+spacing-1)//spacing+1)
+        coords=np.asarray(np.meshgrid(np.linspace(l,r,cols),np.linspace(t,b,lines)))
+        with (out/(id+".grid")).open("w",encoding="utf-8") as stream:
+            stream.write(f"{cols}\t{lines}\n")
+            for key in keys:
+                points=pose(coords,key)
+                stream.write(f"{key:g}\t"+"\t".join(f"{x:.4f}" for x in points.ravel())+"\n")
     def open_body(p):
         return premul(Image.open(p).convert("RGBA").resize(SIZE,Image.Resampling.LANCZOS))
     base=open_body(REF)
@@ -136,11 +146,15 @@ def main():
     cursor=1
     for action,intervals in INTERVALS.items():
         last=cursor+sum(intervals)
-        edge=.02 if action=="weight" else 1
-        neutral_keys.extend([(cursor,1),(cursor+edge,0),(last-edge,0),(last,1)])
         enabled=action in ("wave","palm")
+        edge=1 if action=="bow" else .02
+        if enabled:
+            neutral_keys.extend([(cursor-.02,1),(cursor,0),(last,0),(last+.02,1)])
+            arm_keys.extend([(cursor-.02,0),(cursor,1),(last,1),(last+.02,0)])
+        else:
+            neutral_keys.extend([(cursor,1),(cursor+edge,0),(last-edge,0),(last,1)])
+            arm_keys.extend([(cursor,0),(last,0)])
         quiet_or_arm.extend([(cursor,1),(cursor+1,int(enabled)),(last-1,int(enabled)),(last,1)])
-        arm_keys.extend([(cursor,0),(cursor+1,int(enabled)),(last-1,int(enabled)),(last,0)])
         cursor=last+2
     maximum=cursor-2
     neutral_gate=gate(MOTION,neutral_keys)
@@ -220,30 +234,6 @@ def main():
     registers={r["pose"]:r for r in table(ART/"art-register.tsv")}
     body_guide=Guide((H,W))
     arm_guide=Guide((H,W),arm=True)
-    def separate_peak(art,name,tag,spec,offset):
-        # Reuse the reviewed PSD boundaries. Each pixel in these regions is
-        # assigned exactly once; the remaining visible raster stays underneath.
-        row=registers[name]
-        scale=float(row["scale"])*.75
-        fx,fy=float(row["sheet_floor_x"]),float(row["sheet_floor_y"])
-        def point(x,y):
-            return round(384+(x-fx)*scale+offset[0]),round(GROUND+(y-fy)*scale+offset[1])
-        claimed=np.zeros((H,W),bool)
-        for i,part in enumerate(("Hand_R","Cuff_R","ForearmSleeve_R","UpperSleeve_R")):
-            shape=Image.new("1",SIZE)
-            ImageDraw.Draw(shape).polygon([point(x,y) for x,y in PARTS[name][part]],fill=1)
-            owned=np.asarray(shape) & ~claimed
-            claimed|=owned
-            args=[spec]
-            rotation=""
-            if name=="wave-03" and part in ("Hand_R","Cuff_R"):
-                px,py=point(322,642)
-                args.append(gate(WRIST,[(-1,1),(0,1),(1,1)]))
-                rotation=f"{WRIST}:{px}:{py}:{12 if part=='Hand_R' else 3}"
-            piece=art*owned[...,None]
-            if np.any(piece[:,:,3]>.01):
-                add(tag+part.replace("_",""),piece,535-i,*args,rotation=rotation)
-        return art*~claimed[...,None]
     phase=1
     for action,n in ACTIONS.items():
         outline=[base]
@@ -269,48 +259,51 @@ def main():
             for id,art,order,axis in (
                     ("WeightBody",isolate(base,0,SHOE_TOP),500,()),
                     ("WeightSpeech",mouth_patch(base,(383,192)),705,(open_spec(),))):
-                add(id,art,order,weight_gate,*axis)
-                _,l,t,r,b,*_=rows[-1]
-                cols=max(3,(r-l+21)//22+1)
-                lines=max(3,(b-t+21)//22+1)
-                coords=np.asarray(np.meshgrid(np.linspace(l,r,cols),np.linspace(t,b,lines)))
-                with (out/(id+".grid")).open("w",encoding="utf-8") as stream:
-                    stream.write(f"{cols}\t{lines}\n")
-                    for key,name in sorted(pose_keys.items()):
-                        points=body_guide.pose_grid(coords,marks["neutral"],marks[name])
-                        stream.write(f"{key:g}\t"+"\t".join(f"{x:.4f}" for x in points.ravel())+"\n")
+                add_grid(id,art,order,sorted(pose_keys),
+                         lambda grid,key:body_guide.pose_grid(grid,marks["neutral"],marks[pose_keys[key]]),
+                         weight_gate,*axis)
             info[action]=dict(start=start,end=end,keys=keys[1:-1])
             phase=end+2
             continue
-        offset={}
         is_arm=action in ("wave","palm")
-        guide=arm_guide if is_arm else body_guide
-        if action=="bow":
-            bow_lower=BowLower(guide,dict(zip(names,outline)),marks)
         if is_arm:
-            shapes=[]
-            for name,art in zip(names,outline):
-                delta=marks["neutral"]["shoulder_R"]-marks[name]["shoulder_R"]
-                offset[name]=delta
-                arm,_=separate_arm(name,art,registers,GROUND)
-                arm=remap(arm,X-delta[0],Y-delta[1])
-                marks[name]={k:np.asarray(v)+delta for k,v in marks[name].items()
-                             if k in ("shoulder_R","elbow_R","wrist_R","palm_R","tip_R")}
-                sleeve,hand=split_hand(arm,marks[name],arm_guide)
-                arm=over(sleeve,hand)
-                # Feather only the sewn shoulder. A raised hand can be at
-                # the same height and must stay outside this holdout.
-                shoulder=smooth((X-273)/15)*(1-smooth((Y-252)/51))
-                shapes.append(arm*(1-shoulder[...,None])+arm_base*shoulder[...,None])
-            outline=shapes
+            keys=(phase+np.r_[0,np.cumsum(INTERVALS[action])]).tolist()
+            start,end=keys[0],keys[-1]
+            peak_name=names[3]
+            peak,_=separate_arm(peak_name,outline[3],registers,GROUND)
+            points=[]
+            for name in names:
+                offset=marks["neutral"]["shoulder_R"]-marks[name]["shoulder_R"]
+                points.append({k:v+offset for k,v in marks[name].items()})
+            delta=marks["neutral"]["shoulder_R"]-marks[peak_name]["shoulder_R"]
+            peak=clean_arm(remap(peak,X-delta[0],Y-delta[1]))
+            rig=ArmRig(arm_guide,arm_base,peak,points,keys)
+            grid_keys=[start-.02,*[i/4 for i in range(start*4,end*4+1)],end+.02]
+            for i,(part,art) in enumerate(rig.parts):
+                axis=()
+                rotation=""
+                part_keys=grid_keys
+                if action=="wave" and part=="Hand":
+                    # The hand also has three wrist keys. Keep the gesture
+                    # grid small enough for Cubism's two-axis keyforms.
+                    part_keys=[start-.02,*range(start,end+1),end+.02]
+                    axis=(gate(WRIST,[(-1,1),(0,1),(1,1)]),)
+                    rotation=f"{WRIST}:{rig.peak[0]}:{rig.peak[1]}:12"
+                opacity=gate(MOTION,[(0,0),*((k,int(start<=k<=end)) for k in part_keys),(maximum,0)])
+                add_grid(action.capitalize()+part,art,530+i,part_keys,
+                         lambda grid,key:rig.pose(part,grid,key),opacity,*axis,rotation=rotation,
+                         spacing=11 if part=="Sleeve" else 22)
+            info[action]=dict(start=start,end=end,keys=keys[1:-1])
+            phase=end+2
+            continue
+        guide=body_guide
+        bow_lower=BowLower(guide,dict(zip(names,outline)),marks)
         keys=[phase]
         section=phase
         for step,(a,b) in enumerate(zip(outline,outline[1:])):
             span=INTERVALS[action][step]
             left_marks,right_marks=marks[names[step]],marks[names[step+1]]
-            if is_arm:
-                tween=arm_between(guide,a,b,span-1,left_marks,right_marks)
-            elif action=="bow" and step>=3:
+            if step>=3:
                 tween=guide.recover(a,b,span-1,left_marks,right_marks)
             else:
                 tween=guide.between(a,b,span-1,left_marks,right_marks)
@@ -320,15 +313,8 @@ def main():
                     continue
                 current=section+sub
                 spec=cel_gate(MOTION,current,0,maximum,.99)
-                tag=f"{action.capitalize()}{current:03d}"
-                if is_arm:
-                    sleeve=clean_arm(art)
-                    if sub==0 and names[step] in ("wave-03","palm-03"):
-                        sleeve=separate_peak(sleeve,names[step],tag,spec,offset[names[step]])
-                    add(tag+"Arm",sleeve,530,spec)
-                elif action=="bow":
-                    art=bow_lower.stitch(art,names[step],names[step+1],sub/span)
-                    add(tag+"Body",isolate(art,0,SHOE_TOP),500,spec)
+                art=bow_lower.stitch(art,names[step],names[step+1],sub/span)
+                add(f"Bow{current:03d}Body",isolate(art,0,SHOE_TOP),500,spec)
                 poses.append((current,action,names[step],names[step+1],sub/span))
             section+=span
             if step<len(outline)-2:

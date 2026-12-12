@@ -113,53 +113,80 @@ def clean_arm(arm):
     edge=cv2.dilate(np.uint8(labels==main),np.ones((5,5),np.uint8))
     return arm*edge[...,None]
 
-def arm_between(guide,a,b,count,left,right):
+class ArmRig:
+    """Use one painted surface for each part through an entire arm gesture."""
     joints=("shoulder_R","elbow_R","wrist_R")
-    def directions(points):
-        arms=np.diff(points,axis=0)
-        return arms/np.linalg.norm(arms,axis=1)[:,None]
-    def pieces(image,marks,points):
-        sleeve,hand=split_hand(image,marks,guide)
-        up,fore=directions(points)
-        center=up+fore
-        center/=max(np.linalg.norm(center),.05)
-        dx,dy=guide.x-points[1,0],guide.y-points[1,1]
-        seam=dx*center[0]+dy*center[1]
-        upper=sleeve*np.clip((17-seam)/9,0,1)[...,None]
-        lower=sleeve*np.clip((17+seam)/9,0,1)[...,None]
-        elbow=sleeve*np.clip((28-np.hypot(dx,dy))/5,0,1)[...,None]
-        return upper,lower,elbow,hand,center
-    def place(image,origin,old_axis,new_origin,new_axis,stretch=1):
-        dx,dy=guide.x-new_origin[0],guide.y-new_origin[1]
-        along=(dx*new_axis[0]+dy*new_axis[1])*stretch
-        across=-dx*new_axis[1]+dy*new_axis[0]
-        return guide.warp(image,origin[0]+along*old_axis[0]-across*old_axis[1],
-                         origin[1]+along*old_axis[1]+across*old_axis[0])
-    lp,rp=(np.asarray([marks[k] for k in joints]) for marks in (left,right))
-    donors=(pieces(a,left,lp),pieces(b,right,rp))
-    va=left["palm_R"]-left["wrist_R"]
-    vb=right["palm_R"]-right["wrist_R"]
-    angle=np.arctan2(va[1],va[0])
-    turn=(np.arctan2(vb[1],vb[0])-angle+np.pi)%(2*np.pi)-np.pi
-    for i in range(1,count+1):
-        t=i/(count+1)
-        index=0 if t<.5 else 1
-        sleeve,forearm,elbow,hand,old_center=donors[index]
-        source=(lp,rp)[index]
-        destination=lp*(1-t)+rp*t
-        old_axes=directions(source)
-        new_axes=directions(destination)
-        stretch=np.linalg.norm(np.diff(source,axis=0),axis=1)/np.linalg.norm(np.diff(destination,axis=0),axis=1)
-        upper=place(sleeve,source[0],old_axes[0],destination[0],new_axes[0],stretch[0])
-        lower=place(forearm,source[1],old_axes[1],destination[1],new_axes[1],stretch[1])
-        new_center=new_axes.sum(axis=0)
-        new_center/=max(np.linalg.norm(new_center),.05)
-        joint=place(elbow,source[1],old_center,destination[1],new_center)
-        theta=angle+turn*t
-        direction=np.array([np.cos(theta),np.sin(theta)])
-        v=(va,vb)[index]
-        fingers=place(hand,source[2],v/np.linalg.norm(v),destination[2],direction)
-        yield over(over(over(joint,upper),lower),fingers)
+    strip_x=384
+    strip_y=180
+    strip_length=320
+    strip_half_width=58
+
+    def __init__(self,guide,rest,peak,poses,keys):
+        self.keys=keys
+        self.points=np.asarray([[m[k] for k in self.joints] for m in poses])
+        palms=np.asarray([m["palm_R"]-m["wrist_R"] for m in poses])
+        self.angles=np.unwrap(np.arctan2(palms[:,1],palms[:,0]))
+        self.hand_lengths=np.linalg.norm(palms,axis=1)
+        self.rest=self.points[0]
+        self.peak=self.points[3,2]
+        self.peak_axis=palms[3]/self.hand_lengths[3]
+        sleeve,_=split_hand(rest,poses[0],guide)
+        _,hand=split_hand(peak,poses[3],guide)
+        self.hand=clean_arm(hand)
+        cols=slice(self.strip_x-self.strip_half_width,self.strip_x+self.strip_half_width+1)
+        rows=slice(self.strip_y,self.strip_y+self.strip_length+1)
+        strip=np.zeros_like(sleeve)
+        grid=np.stack((guide.x[rows,cols],guide.y[rows,cols]))
+        lookup=self.sleeve_surface(grid,self.rest)
+        strip[rows,cols]=guide.warp(sleeve,lookup[:,:,0],lookup[:,:,1])
+        self.parts=(
+            ("Sleeve",strip),
+            ("Hand",self.hand),
+        )
+
+    def sleeve_surface(self,grid,points):
+        shoulder,elbow,wrist=points
+        upper,lower=elbow-shoulder,wrist-elbow
+        along=(grid[1]-self.strip_y)*(2.32/self.strip_length)-.16
+        across=grid[0]-self.strip_x
+        # Ease the sleeve around a rounded elbow. The same strip is sampled
+        # on the rest drawing and deformed through every rendered pose.
+        a,b=.57,1.43
+        f=np.clip((along-a)/(b-a),0,1)[...,None]
+        p0=shoulder+a*upper
+        p1=elbow+(b-1)*lower
+        path=(1-f)**2*p0+2*f*(1-f)*elbow+f**2*p1
+        tangent=(1-f)*(elbow-p0)+f*(p1-elbow)
+        path=np.where((along<a)[...,None],shoulder+along[...,None]*upper,path)
+        path=np.where((along>b)[...,None],elbow+(along[...,None]-1)*lower,path)
+        tangent=np.where((along<a)[...,None],upper,tangent)
+        tangent=np.where((along>b)[...,None],lower,tangent)
+        normal=tangent[...,::-1]*np.array([-1,1])
+        normal/=np.maximum(np.linalg.norm(normal,axis=-1,keepdims=True),1e-6)
+        return path+normal*across[...,None]
+
+    @staticmethod
+    def transform(grid,origin,old_axis,target,new_axis,length=1,width=1):
+        dx,dy=grid[0]-origin[0],grid[1]-origin[1]
+        along=(dx*old_axis[0]+dy*old_axis[1])*length
+        across=(-dx*old_axis[1]+dy*old_axis[0])*width
+        return np.stack((target[0]+along*new_axis[0]-across*new_axis[1],
+                         target[1]+along*new_axis[1]+across*new_axis[0]),axis=-1)
+
+    def pose(self,part,grid,value):
+        points=np.asarray([np.interp(value,self.keys,values)
+                           for values in self.points.reshape(len(self.keys),-1).T]).reshape(3,2)
+        if part=="Sleeve":
+            return self.sleeve_surface(grid,points)
+        if part=="Hand":
+            angle=np.interp(value,self.keys,self.angles)
+            axis=np.array([np.cos(angle),np.sin(angle)])
+            # Tighten the same fingers on approach and release, avoiding a
+            # second outline when the palm is between its posed angles.
+            width=np.interp(value,self.keys,[.72,.77,.88,1,.78,.72])
+            length=np.interp(value,self.keys,self.hand_lengths)/self.hand_lengths[3]
+            return self.transform(grid,self.peak,self.peak_axis,points[2],axis,
+                                  length=np.clip(length,.77,1.12),width=width)
 
 def body_marks(images,landmarks,registers,ground):
     result={"neutral":{k:np.asarray(v,dtype=np.float32)*.75 for k,v in BASE_MARKS.items()}}

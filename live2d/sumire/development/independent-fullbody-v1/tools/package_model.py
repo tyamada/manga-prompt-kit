@@ -56,7 +56,7 @@ def previous_samples():
         curves[curve["Id"]]=[(s[0],s[1]),*zip(s[3::3],s[4::3])]
     return curves
 
-def make_motion(path, tracks, duration):
+def make_motion(path, tracks, duration, continuous=()):
     num=round(duration*FPS)
     times=[i/FPS for i in range(num+1)]
     curves=[]
@@ -66,7 +66,10 @@ def make_motion(path, tracks, duration):
         points=[0,values[0]]
         for i,v in enumerate(values[1:],1):
             if i==num or v!=values[i-1] or v!=values[i+1]:
-                points.extend((2 if id==AXIS else 0,round(times[i],6),v))
+                segment=0
+                if id==AXIS and not any(lo<=points[-1]<=hi and lo<=v<=hi for lo,hi in continuous):
+                    segment=2
+                points.extend((segment,round(times[i],6),v))
         curves.append(dict(Target="Parameter",Id=id,Segments=points))
         seg_count+=(len(points)-2)//3
     data=dict(Version=3,Meta=dict(Duration=duration,Fps=FPS,Loop=False,AreBeziersRestricted=True,
@@ -96,7 +99,8 @@ def gesture_at(stage,s,e,t,action):
     else:
         anchors.extend(zip((.20,.34,.56,.73,.90),keys[1:]))
     anchors.append((1,stage["end"]))
-    return round(sample(anchors,p))
+    value=sample(anchors,p)
+    return value if action in ("wave","palm") else round(value)
 
 def wrist(s,e,t):
     p=(t-s)/(e-s)
@@ -152,6 +156,7 @@ def main():
         if older.is_file() and re.fullmatch(r"texture_\d+\.png",older.name) and older.name not in texture_files:
             older.unlink()
     ranges=read(parts/"gesture-ranges.json")
+    continuous=tuple((ranges[k]["start"],ranges[k]["end"]) for k in ("wave","palm"))
     old=previous_samples()
     def elapsed(t):
         return t if t<CUT else t-WEIGHT_INSERT if t>=CUT+WEIGHT_INSERT else CUT
@@ -183,13 +188,13 @@ def main():
         tracks={AXIS:lambda t:gesture_at(stage,.16,total-.2,t,k),ANGLE:lambda _:0}
         if k=="wave":
             tracks["ParamSumireWave"]=lambda t:wrist(.16,total-.2,t)
-        make_motion(path,tracks,math.ceil(total*FPS)/FPS)
+        make_motion(path,tracks,math.ceil(total*FPS)/FPS,continuous)
         names[label]=path.name
     path=motion/"face-return.motion3.json"
     make_motion(path,{AXIS:lambda _:0,ANGLE:lambda t:sample(TURN,t,True)},4.5)
     names["AngleReturn"]=path.name
     path=motion/"full-showcase.motion3.json"
-    make_motion(path,fresh,DURATION)
+    make_motion(path,fresh,DURATION,continuous)
     names["FullShowcase"]=path.name
     make_motion(args.build/"v14-comparison.motion3.json",base,DURATION)
     model=dict(Version=3,FileReferences=dict(Moc=NAME+".moc3",Textures=textures,DisplayInfo=NAME+".cdi3.json",
