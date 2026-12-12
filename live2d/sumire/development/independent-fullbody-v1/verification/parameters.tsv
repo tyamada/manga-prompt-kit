@@ -1,0 +1,7 @@
+id	name	min	default	max
+ParamSumireGesture	全身原画の動作	0	0	95
+ParamAngleX	顔の左右	-25	0	25
+ParamMouthOpenY	口の開き	0	0	1
+ParamEyeLOpen	左まぶた	0	1	1
+ParamEyeROpen	右まぶた	0	1	1
+ParamSumireWave	手振りの手首	-1	0	1

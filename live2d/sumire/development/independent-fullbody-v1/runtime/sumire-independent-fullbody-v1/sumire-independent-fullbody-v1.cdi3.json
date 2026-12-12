@@ -1,0 +1,1019 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamSumireGesture",
+			"GroupId": "",
+			"Name": "全身原画の動作"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "顔の左右"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口の開き"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左まぶた"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右まぶた"
+		},
+		{
+			"Id": "ParamSumireWave",
+			"GroupId": "",
+			"Name": "手振りの手首"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [],
+	"ArtMeshes": [
+		{
+			"Id": "ShoesFixed",
+			"Name": "ShoesFixed"
+		},
+		{
+			"Id": "NeutralLower",
+			"Name": "NeutralLower"
+		},
+		{
+			"Id": "NeutralUpper",
+			"Name": "NeutralUpper"
+		},
+		{
+			"Id": "NeutralHead",
+			"Name": "NeutralHead"
+		},
+		{
+			"Id": "Turn00HairFace",
+			"Name": "Turn00HairFace"
+		},
+		{
+			"Id": "Turn01HairFace",
+			"Name": "Turn01HairFace"
+		},
+		{
+			"Id": "Turn02HairFace",
+			"Name": "Turn02HairFace"
+		},
+		{
+			"Id": "Turn03HairFace",
+			"Name": "Turn03HairFace"
+		},
+		{
+			"Id": "Turn05HairFace",
+			"Name": "Turn05HairFace"
+		},
+		{
+			"Id": "Turn06HairFace",
+			"Name": "Turn06HairFace"
+		},
+		{
+			"Id": "Turn07HairFace",
+			"Name": "Turn07HairFace"
+		},
+		{
+			"Id": "Turn08HairFace",
+			"Name": "Turn08HairFace"
+		},
+		{
+			"Id": "EyelidR",
+			"Name": "EyelidR"
+		},
+		{
+			"Id": "EyelidL",
+			"Name": "EyelidL"
+		},
+		{
+			"Id": "NeutralSpeech",
+			"Name": "NeutralSpeech"
+		},
+		{
+			"Id": "Turn00Speech",
+			"Name": "Turn00Speech"
+		},
+		{
+			"Id": "Turn01Speech",
+			"Name": "Turn01Speech"
+		},
+		{
+			"Id": "Turn02Speech",
+			"Name": "Turn02Speech"
+		},
+		{
+			"Id": "Turn03Speech",
+			"Name": "Turn03Speech"
+		},
+		{
+			"Id": "Turn05Speech",
+			"Name": "Turn05Speech"
+		},
+		{
+			"Id": "Turn06Speech",
+			"Name": "Turn06Speech"
+		},
+		{
+			"Id": "Turn07Speech",
+			"Name": "Turn07Speech"
+		},
+		{
+			"Id": "Turn08Speech",
+			"Name": "Turn08Speech"
+		},
+		{
+			"Id": "Wave002Upper",
+			"Name": "Wave002Upper"
+		},
+		{
+			"Id": "Wave002Legs",
+			"Name": "Wave002Legs"
+		},
+		{
+			"Id": "Wave002Speech",
+			"Name": "Wave002Speech"
+		},
+		{
+			"Id": "Wave003Upper",
+			"Name": "Wave003Upper"
+		},
+		{
+			"Id": "Wave003Legs",
+			"Name": "Wave003Legs"
+		},
+		{
+			"Id": "Wave003Speech",
+			"Name": "Wave003Speech"
+		},
+		{
+			"Id": "Wave004Upper",
+			"Name": "Wave004Upper"
+		},
+		{
+			"Id": "Wave004Legs",
+			"Name": "Wave004Legs"
+		},
+		{
+			"Id": "Wave004Speech",
+			"Name": "Wave004Speech"
+		},
+		{
+			"Id": "Wave005Upper",
+			"Name": "Wave005Upper"
+		},
+		{
+			"Id": "Wave005Legs",
+			"Name": "Wave005Legs"
+		},
+		{
+			"Id": "Wave005Speech",
+			"Name": "Wave005Speech"
+		},
+		{
+			"Id": "Wave006Upper",
+			"Name": "Wave006Upper"
+		},
+		{
+			"Id": "Wave006Legs",
+			"Name": "Wave006Legs"
+		},
+		{
+			"Id": "Wave006Speech",
+			"Name": "Wave006Speech"
+		},
+		{
+			"Id": "Wave007Upper",
+			"Name": "Wave007Upper"
+		},
+		{
+			"Id": "Wave007Legs",
+			"Name": "Wave007Legs"
+		},
+		{
+			"Id": "Wave007Speech",
+			"Name": "Wave007Speech"
+		},
+		{
+			"Id": "Wave008Upper",
+			"Name": "Wave008Upper"
+		},
+		{
+			"Id": "Wave008Legs",
+			"Name": "Wave008Legs"
+		},
+		{
+			"Id": "Wave008Speech",
+			"Name": "Wave008Speech"
+		},
+		{
+			"Id": "Wave009Upper",
+			"Name": "Wave009Upper"
+		},
+		{
+			"Id": "Wave009Legs",
+			"Name": "Wave009Legs"
+		},
+		{
+			"Id": "Wave009Speech",
+			"Name": "Wave009Speech"
+		},
+		{
+			"Id": "Wave010Upper",
+			"Name": "Wave010Upper"
+		},
+		{
+			"Id": "Wave010Legs",
+			"Name": "Wave010Legs"
+		},
+		{
+			"Id": "Wave010Speech",
+			"Name": "Wave010Speech"
+		},
+		{
+			"Id": "Wave011Upper",
+			"Name": "Wave011Upper"
+		},
+		{
+			"Id": "Wave011Legs",
+			"Name": "Wave011Legs"
+		},
+		{
+			"Id": "Wave011Speech",
+			"Name": "Wave011Speech"
+		},
+		{
+			"Id": "Wave012Upper",
+			"Name": "Wave012Upper"
+		},
+		{
+			"Id": "Wave012Legs",
+			"Name": "Wave012Legs"
+		},
+		{
+			"Id": "Wave012Speech",
+			"Name": "Wave012Speech"
+		},
+		{
+			"Id": "Wave013HandR",
+			"Name": "Wave013HandR"
+		},
+		{
+			"Id": "Wave013CuffR",
+			"Name": "Wave013CuffR"
+		},
+		{
+			"Id": "Wave013ForearmSleeveR",
+			"Name": "Wave013ForearmSleeveR"
+		},
+		{
+			"Id": "Wave013UpperSleeveR",
+			"Name": "Wave013UpperSleeveR"
+		},
+		{
+			"Id": "Wave013Upper",
+			"Name": "Wave013Upper"
+		},
+		{
+			"Id": "Wave013Legs",
+			"Name": "Wave013Legs"
+		},
+		{
+			"Id": "Wave013Speech",
+			"Name": "Wave013Speech"
+		},
+		{
+			"Id": "Wave014Upper",
+			"Name": "Wave014Upper"
+		},
+		{
+			"Id": "Wave014Legs",
+			"Name": "Wave014Legs"
+		},
+		{
+			"Id": "Wave014Speech",
+			"Name": "Wave014Speech"
+		},
+		{
+			"Id": "Wave015Upper",
+			"Name": "Wave015Upper"
+		},
+		{
+			"Id": "Wave015Legs",
+			"Name": "Wave015Legs"
+		},
+		{
+			"Id": "Wave015Speech",
+			"Name": "Wave015Speech"
+		},
+		{
+			"Id": "Wave016Upper",
+			"Name": "Wave016Upper"
+		},
+		{
+			"Id": "Wave016Legs",
+			"Name": "Wave016Legs"
+		},
+		{
+			"Id": "Wave016Speech",
+			"Name": "Wave016Speech"
+		},
+		{
+			"Id": "Wave017Upper",
+			"Name": "Wave017Upper"
+		},
+		{
+			"Id": "Wave017Legs",
+			"Name": "Wave017Legs"
+		},
+		{
+			"Id": "Wave017Speech",
+			"Name": "Wave017Speech"
+		},
+		{
+			"Id": "Wave018Upper",
+			"Name": "Wave018Upper"
+		},
+		{
+			"Id": "Wave018Legs",
+			"Name": "Wave018Legs"
+		},
+		{
+			"Id": "Wave018Speech",
+			"Name": "Wave018Speech"
+		},
+		{
+			"Id": "Wave019Upper",
+			"Name": "Wave019Upper"
+		},
+		{
+			"Id": "Wave019Legs",
+			"Name": "Wave019Legs"
+		},
+		{
+			"Id": "Wave019Speech",
+			"Name": "Wave019Speech"
+		},
+		{
+			"Id": "Wave020Upper",
+			"Name": "Wave020Upper"
+		},
+		{
+			"Id": "Wave020Legs",
+			"Name": "Wave020Legs"
+		},
+		{
+			"Id": "Wave020Speech",
+			"Name": "Wave020Speech"
+		},
+		{
+			"Id": "Palm024Upper",
+			"Name": "Palm024Upper"
+		},
+		{
+			"Id": "Palm024Legs",
+			"Name": "Palm024Legs"
+		},
+		{
+			"Id": "Palm024Speech",
+			"Name": "Palm024Speech"
+		},
+		{
+			"Id": "Palm025Upper",
+			"Name": "Palm025Upper"
+		},
+		{
+			"Id": "Palm025Legs",
+			"Name": "Palm025Legs"
+		},
+		{
+			"Id": "Palm025Speech",
+			"Name": "Palm025Speech"
+		},
+		{
+			"Id": "Palm026Upper",
+			"Name": "Palm026Upper"
+		},
+		{
+			"Id": "Palm026Legs",
+			"Name": "Palm026Legs"
+		},
+		{
+			"Id": "Palm026Speech",
+			"Name": "Palm026Speech"
+		},
+		{
+			"Id": "Palm027Upper",
+			"Name": "Palm027Upper"
+		},
+		{
+			"Id": "Palm027Legs",
+			"Name": "Palm027Legs"
+		},
+		{
+			"Id": "Palm027Speech",
+			"Name": "Palm027Speech"
+		},
+		{
+			"Id": "Palm028Upper",
+			"Name": "Palm028Upper"
+		},
+		{
+			"Id": "Palm028Legs",
+			"Name": "Palm028Legs"
+		},
+		{
+			"Id": "Palm028Speech",
+			"Name": "Palm028Speech"
+		},
+		{
+			"Id": "Palm029Upper",
+			"Name": "Palm029Upper"
+		},
+		{
+			"Id": "Palm029Legs",
+			"Name": "Palm029Legs"
+		},
+		{
+			"Id": "Palm029Speech",
+			"Name": "Palm029Speech"
+		},
+		{
+			"Id": "Palm030Upper",
+			"Name": "Palm030Upper"
+		},
+		{
+			"Id": "Palm030Legs",
+			"Name": "Palm030Legs"
+		},
+		{
+			"Id": "Palm030Speech",
+			"Name": "Palm030Speech"
+		},
+		{
+			"Id": "Palm031Upper",
+			"Name": "Palm031Upper"
+		},
+		{
+			"Id": "Palm031Legs",
+			"Name": "Palm031Legs"
+		},
+		{
+			"Id": "Palm031Speech",
+			"Name": "Palm031Speech"
+		},
+		{
+			"Id": "Palm032Upper",
+			"Name": "Palm032Upper"
+		},
+		{
+			"Id": "Palm032Legs",
+			"Name": "Palm032Legs"
+		},
+		{
+			"Id": "Palm032Speech",
+			"Name": "Palm032Speech"
+		},
+		{
+			"Id": "Palm033Upper",
+			"Name": "Palm033Upper"
+		},
+		{
+			"Id": "Palm033Legs",
+			"Name": "Palm033Legs"
+		},
+		{
+			"Id": "Palm033Speech",
+			"Name": "Palm033Speech"
+		},
+		{
+			"Id": "Palm034Upper",
+			"Name": "Palm034Upper"
+		},
+		{
+			"Id": "Palm034Legs",
+			"Name": "Palm034Legs"
+		},
+		{
+			"Id": "Palm034Speech",
+			"Name": "Palm034Speech"
+		},
+		{
+			"Id": "Palm035HandR",
+			"Name": "Palm035HandR"
+		},
+		{
+			"Id": "Palm035CuffR",
+			"Name": "Palm035CuffR"
+		},
+		{
+			"Id": "Palm035ForearmSleeveR",
+			"Name": "Palm035ForearmSleeveR"
+		},
+		{
+			"Id": "Palm035UpperSleeveR",
+			"Name": "Palm035UpperSleeveR"
+		},
+		{
+			"Id": "Palm035Upper",
+			"Name": "Palm035Upper"
+		},
+		{
+			"Id": "Palm035Legs",
+			"Name": "Palm035Legs"
+		},
+		{
+			"Id": "Palm035Speech",
+			"Name": "Palm035Speech"
+		},
+		{
+			"Id": "Palm036Upper",
+			"Name": "Palm036Upper"
+		},
+		{
+			"Id": "Palm036Legs",
+			"Name": "Palm036Legs"
+		},
+		{
+			"Id": "Palm036Speech",
+			"Name": "Palm036Speech"
+		},
+		{
+			"Id": "Palm037Upper",
+			"Name": "Palm037Upper"
+		},
+		{
+			"Id": "Palm037Legs",
+			"Name": "Palm037Legs"
+		},
+		{
+			"Id": "Palm037Speech",
+			"Name": "Palm037Speech"
+		},
+		{
+			"Id": "Palm038Upper",
+			"Name": "Palm038Upper"
+		},
+		{
+			"Id": "Palm038Legs",
+			"Name": "Palm038Legs"
+		},
+		{
+			"Id": "Palm038Speech",
+			"Name": "Palm038Speech"
+		},
+		{
+			"Id": "Palm039Upper",
+			"Name": "Palm039Upper"
+		},
+		{
+			"Id": "Palm039Legs",
+			"Name": "Palm039Legs"
+		},
+		{
+			"Id": "Palm039Speech",
+			"Name": "Palm039Speech"
+		},
+		{
+			"Id": "Palm040Upper",
+			"Name": "Palm040Upper"
+		},
+		{
+			"Id": "Palm040Legs",
+			"Name": "Palm040Legs"
+		},
+		{
+			"Id": "Palm040Speech",
+			"Name": "Palm040Speech"
+		},
+		{
+			"Id": "Palm041Upper",
+			"Name": "Palm041Upper"
+		},
+		{
+			"Id": "Palm041Legs",
+			"Name": "Palm041Legs"
+		},
+		{
+			"Id": "Palm041Speech",
+			"Name": "Palm041Speech"
+		},
+		{
+			"Id": "Palm042Upper",
+			"Name": "Palm042Upper"
+		},
+		{
+			"Id": "Palm042Legs",
+			"Name": "Palm042Legs"
+		},
+		{
+			"Id": "Palm042Speech",
+			"Name": "Palm042Speech"
+		},
+		{
+			"Id": "Bow046Body",
+			"Name": "Bow046Body"
+		},
+		{
+			"Id": "Bow047Body",
+			"Name": "Bow047Body"
+		},
+		{
+			"Id": "Bow048Body",
+			"Name": "Bow048Body"
+		},
+		{
+			"Id": "Bow049Body",
+			"Name": "Bow049Body"
+		},
+		{
+			"Id": "Bow050Body",
+			"Name": "Bow050Body"
+		},
+		{
+			"Id": "Bow051Body",
+			"Name": "Bow051Body"
+		},
+		{
+			"Id": "Bow052Body",
+			"Name": "Bow052Body"
+		},
+		{
+			"Id": "Bow053Body",
+			"Name": "Bow053Body"
+		},
+		{
+			"Id": "Bow054Body",
+			"Name": "Bow054Body"
+		},
+		{
+			"Id": "Bow055Body",
+			"Name": "Bow055Body"
+		},
+		{
+			"Id": "Bow056Body",
+			"Name": "Bow056Body"
+		},
+		{
+			"Id": "Bow057Body",
+			"Name": "Bow057Body"
+		},
+		{
+			"Id": "Bow058Body",
+			"Name": "Bow058Body"
+		},
+		{
+			"Id": "Bow059Body",
+			"Name": "Bow059Body"
+		},
+		{
+			"Id": "Bow060Body",
+			"Name": "Bow060Body"
+		},
+		{
+			"Id": "Bow061Body",
+			"Name": "Bow061Body"
+		},
+		{
+			"Id": "Bow062Body",
+			"Name": "Bow062Body"
+		},
+		{
+			"Id": "Bow063Body",
+			"Name": "Bow063Body"
+		},
+		{
+			"Id": "Bow064Body",
+			"Name": "Bow064Body"
+		},
+		{
+			"Id": "Weight068Upper",
+			"Name": "Weight068Upper"
+		},
+		{
+			"Id": "Weight068Legs",
+			"Name": "Weight068Legs"
+		},
+		{
+			"Id": "Weight068Speech",
+			"Name": "Weight068Speech"
+		},
+		{
+			"Id": "Weight069Upper",
+			"Name": "Weight069Upper"
+		},
+		{
+			"Id": "Weight069Legs",
+			"Name": "Weight069Legs"
+		},
+		{
+			"Id": "Weight069Speech",
+			"Name": "Weight069Speech"
+		},
+		{
+			"Id": "Weight070Upper",
+			"Name": "Weight070Upper"
+		},
+		{
+			"Id": "Weight070Legs",
+			"Name": "Weight070Legs"
+		},
+		{
+			"Id": "Weight070Speech",
+			"Name": "Weight070Speech"
+		},
+		{
+			"Id": "Weight071Upper",
+			"Name": "Weight071Upper"
+		},
+		{
+			"Id": "Weight071Legs",
+			"Name": "Weight071Legs"
+		},
+		{
+			"Id": "Weight071Speech",
+			"Name": "Weight071Speech"
+		},
+		{
+			"Id": "Weight072Upper",
+			"Name": "Weight072Upper"
+		},
+		{
+			"Id": "Weight072Legs",
+			"Name": "Weight072Legs"
+		},
+		{
+			"Id": "Weight072Speech",
+			"Name": "Weight072Speech"
+		},
+		{
+			"Id": "Weight073Upper",
+			"Name": "Weight073Upper"
+		},
+		{
+			"Id": "Weight073Legs",
+			"Name": "Weight073Legs"
+		},
+		{
+			"Id": "Weight073Speech",
+			"Name": "Weight073Speech"
+		},
+		{
+			"Id": "Weight074Upper",
+			"Name": "Weight074Upper"
+		},
+		{
+			"Id": "Weight074Legs",
+			"Name": "Weight074Legs"
+		},
+		{
+			"Id": "Weight074Speech",
+			"Name": "Weight074Speech"
+		},
+		{
+			"Id": "Weight075Upper",
+			"Name": "Weight075Upper"
+		},
+		{
+			"Id": "Weight075Legs",
+			"Name": "Weight075Legs"
+		},
+		{
+			"Id": "Weight075Speech",
+			"Name": "Weight075Speech"
+		},
+		{
+			"Id": "Weight076Upper",
+			"Name": "Weight076Upper"
+		},
+		{
+			"Id": "Weight076Legs",
+			"Name": "Weight076Legs"
+		},
+		{
+			"Id": "Weight076Speech",
+			"Name": "Weight076Speech"
+		},
+		{
+			"Id": "Weight077Upper",
+			"Name": "Weight077Upper"
+		},
+		{
+			"Id": "Weight077Legs",
+			"Name": "Weight077Legs"
+		},
+		{
+			"Id": "Weight077Speech",
+			"Name": "Weight077Speech"
+		},
+		{
+			"Id": "Weight078Upper",
+			"Name": "Weight078Upper"
+		},
+		{
+			"Id": "Weight078Legs",
+			"Name": "Weight078Legs"
+		},
+		{
+			"Id": "Weight078Speech",
+			"Name": "Weight078Speech"
+		},
+		{
+			"Id": "Weight079Upper",
+			"Name": "Weight079Upper"
+		},
+		{
+			"Id": "Weight079Legs",
+			"Name": "Weight079Legs"
+		},
+		{
+			"Id": "Weight079Speech",
+			"Name": "Weight079Speech"
+		},
+		{
+			"Id": "Weight080Upper",
+			"Name": "Weight080Upper"
+		},
+		{
+			"Id": "Weight080Legs",
+			"Name": "Weight080Legs"
+		},
+		{
+			"Id": "Weight080Speech",
+			"Name": "Weight080Speech"
+		},
+		{
+			"Id": "Weight081Upper",
+			"Name": "Weight081Upper"
+		},
+		{
+			"Id": "Weight081Legs",
+			"Name": "Weight081Legs"
+		},
+		{
+			"Id": "Weight081Speech",
+			"Name": "Weight081Speech"
+		},
+		{
+			"Id": "Weight082Upper",
+			"Name": "Weight082Upper"
+		},
+		{
+			"Id": "Weight082Legs",
+			"Name": "Weight082Legs"
+		},
+		{
+			"Id": "Weight082Speech",
+			"Name": "Weight082Speech"
+		},
+		{
+			"Id": "Weight083Upper",
+			"Name": "Weight083Upper"
+		},
+		{
+			"Id": "Weight083Legs",
+			"Name": "Weight083Legs"
+		},
+		{
+			"Id": "Weight083Speech",
+			"Name": "Weight083Speech"
+		},
+		{
+			"Id": "Weight084Upper",
+			"Name": "Weight084Upper"
+		},
+		{
+			"Id": "Weight084Legs",
+			"Name": "Weight084Legs"
+		},
+		{
+			"Id": "Weight084Speech",
+			"Name": "Weight084Speech"
+		},
+		{
+			"Id": "Weight085Upper",
+			"Name": "Weight085Upper"
+		},
+		{
+			"Id": "Weight085Legs",
+			"Name": "Weight085Legs"
+		},
+		{
+			"Id": "Weight085Speech",
+			"Name": "Weight085Speech"
+		},
+		{
+			"Id": "Weight086Upper",
+			"Name": "Weight086Upper"
+		},
+		{
+			"Id": "Weight086Legs",
+			"Name": "Weight086Legs"
+		},
+		{
+			"Id": "Weight086Speech",
+			"Name": "Weight086Speech"
+		},
+		{
+			"Id": "Weight087Upper",
+			"Name": "Weight087Upper"
+		},
+		{
+			"Id": "Weight087Legs",
+			"Name": "Weight087Legs"
+		},
+		{
+			"Id": "Weight087Speech",
+			"Name": "Weight087Speech"
+		},
+		{
+			"Id": "Weight088Upper",
+			"Name": "Weight088Upper"
+		},
+		{
+			"Id": "Weight088Legs",
+			"Name": "Weight088Legs"
+		},
+		{
+			"Id": "Weight088Speech",
+			"Name": "Weight088Speech"
+		},
+		{
+			"Id": "Weight089Upper",
+			"Name": "Weight089Upper"
+		},
+		{
+			"Id": "Weight089Legs",
+			"Name": "Weight089Legs"
+		},
+		{
+			"Id": "Weight089Speech",
+			"Name": "Weight089Speech"
+		},
+		{
+			"Id": "Weight090Upper",
+			"Name": "Weight090Upper"
+		},
+		{
+			"Id": "Weight090Legs",
+			"Name": "Weight090Legs"
+		},
+		{
+			"Id": "Weight090Speech",
+			"Name": "Weight090Speech"
+		},
+		{
+			"Id": "Weight091Upper",
+			"Name": "Weight091Upper"
+		},
+		{
+			"Id": "Weight091Legs",
+			"Name": "Weight091Legs"
+		},
+		{
+			"Id": "Weight091Speech",
+			"Name": "Weight091Speech"
+		},
+		{
+			"Id": "Weight092Upper",
+			"Name": "Weight092Upper"
+		},
+		{
+			"Id": "Weight092Legs",
+			"Name": "Weight092Legs"
+		},
+		{
+			"Id": "Weight092Speech",
+			"Name": "Weight092Speech"
+		},
+		{
+			"Id": "Weight093Upper",
+			"Name": "Weight093Upper"
+		},
+		{
+			"Id": "Weight093Legs",
+			"Name": "Weight093Legs"
+		},
+		{
+			"Id": "Weight093Speech",
+			"Name": "Weight093Speech"
+		},
+		{
+			"Id": "Weight094Upper",
+			"Name": "Weight094Upper"
+		},
+		{
+			"Id": "Weight094Legs",
+			"Name": "Weight094Legs"
+		},
+		{
+			"Id": "Weight094Speech",
+			"Name": "Weight094Speech"
+		}
+	]
+}

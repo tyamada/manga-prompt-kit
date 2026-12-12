@@ -1,6 +1,8 @@
 # 折原すみれ 新規全身モデル v1
 
-フォルダー名は `independent-fullbody-v1`、新規モデルIDは `sumire-independent-fullbody-v1`。採用原画の確定、新規原画の初回制作、あいさつ・説明の決め姿勢の分割までを記録する。作業開始時の公開 `main` は `f1d806414b0d29087c5265994deb2cb6a4fb9402`。
+フォルダー名は `independent-fullbody-v1`、新規モデルIDは `sumire-independent-fullbody-v1`。作業開始時の公開 `main` は `f1d806414b0d29087c5265994deb2cb6a4fb9402`。新規原画を基に作った開発用モデル。
+
+[編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
 [全身原画の一覧](verification/fullbody-contact.jpg) · [採用正面との重ね合わせ](verification/fullbody-overlays.jpg) · [顔向き・表情一覧](verification/face-contact.jpg)
 
@@ -41,10 +43,38 @@ Live2D用に採用済みの[全身v03正面原画](../../v03-full-body-draft/sum
 
 各PSDで、右と左の上腕袖・前腕袖・カフス・手を分け、右の袖付け根に隠れ布を描き足した。両PSDを読み戻し、表示レイヤーの合成RGBAが対応する登録済み原画に全画素一致することを確認した。顔・前髪・眼鏡は、この段階では頭部の1レイヤーにまとまっている。
 
+## リグとランタイム
+
+新規のCubismモデルに、採用済みの正面原画、新規動作原画と補間画像、顔向きの原画、口とまぶたのパーツを登録した。あいさつと説明の決め姿勢では右上腕袖、前腕袖、カフス、手を個別のArtMeshにした。手振りは手首を軸に手とカフスを別々の量で回転する。前傾と重心移動は新規全身原画と中間画像による変形。ひざ下を左右別に位置合わせし、足首より下は採用原画の固定メッシュを全キーで共有する。顔は襟を基準に5方向を合わせ、中間位置を加えた。
+
+| パラメータ | 既定値 | 範囲・用途 |
+| --- | ---: | --- |
+| `ParamSumireGesture` | 0 | 0〜95。0は正面。あいさつ1〜21、説明23〜43、おじぎ45〜65、重心移動67〜95 |
+| `ParamSumireWave` | 0 | −1〜+1。あいさつの決め姿勢で手首が回転 |
+| `ParamAngleX` | 0 | −25〜+25。顔の左右 |
+| `ParamMouthOpenY` | 0 | 0〜1。口の開き。深いおじぎ中は原画の口を保持 |
+| `ParamEyeLOpen` / `ParamEyeROpen` | 各1 | 0〜1。正面近傍で独立して開閉 |
+
+[原画とキーの対応](verification/cels.tsv) · [ArtMeshのパーツと設定値](verification/layers.tsv) · [接地点](verification/contacts.json)
+
+ZIPを展開し、`sumire-independent-fullbody-v1` フォルダーをVTube Studioの `Live2DModels` に置く。ホットキー `GreetingWave`、`PresentPalm`、`PoliteBow`、`WeightShift`、`AngleReturn` を単独で、`FullShowcase` を通しで再生できる。
+
 ## 再生成
 
 PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `python register_art.py`、`python register_landmarks.py`、`python separate_art.py` の順に実行する。原画を生成し直す場合は、同じv03を参照にして[画像生成指示](art/generation-prompts.json)を使い、元シートのセル内で対応点と切り出し境界を取り直す。座標は保存したシートに対する目視推定値。
 
-今回の確認範囲は原画の比較とPSDの再合成。新規CMO3、個別リグ、統合ランタイム、VTube Studio用ZIP、音声付き比較動画、Cubism Core・Editor／Viewer・VTube Studio・実カメラ／マイクでの動作検証は後続工程。
+リグは `tools/build_layers.py BUILD/parts` で描画用レイヤーを準備し、`tools/BuildSumireIndependent.java` をCubism Editor 5.3.05のライブラリとJava 17でビルドして、引数 `BUILD/parts BUILD/export` で実行する。Cubismのアプリライブラリとネイティブライブラリはインストール済みのものを使う。続いて `tools/package_model.py BUILD 収録済みWAV` でモデル一式と比較モーションを作る。WAVはv14の公開用5台詞を使用し、重心移動を見せる4.5秒を無音で加えた。公開動画から同じ音声を復元する際は、FFmpegで24 kHzのモノラルPCMに展開できる。
+
+比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
+
+## 比較と確認範囲
+
+左がv14、右が本版。24 fpsの同一全身画角で、手振り、掌返し、深い礼、左右の重心移動、顔の左右往復を比較した。重心移動の区間ではv14の従来の胴体Z傾き（±4）を使用した。両版の顔向きには同じ−25°〜+25°の入力を入れた。音声は画面全体に共通。おじぎは発話後に入る。
+
+Cubism Coreで描画した631フレームすべてで、両靴の検査範囲は開始時と画素単位で一致した。最終フレームは開始時の正面と全画素で一致した。深い礼では全身画角における髪の上端がY=26からY=81に下がり、頭頂が見えた。発話を含めて26.29秒のMP4を全尺デコードした。[比較静止画](verification/core-comparison-stills.jpg) · [Cubism Core測定](verification/core-results.json) · [フレーム別測定](verification/core-frames.tsv)
+
+Windows Steam版VTube Studio 1.35.10で最終ZIPを展開してSDK 5.0ランタイムを読み込み、公式APIで通しモーションを再生した。250点を取り、4動作の原画番号と顔Xの−25°、+25°を測定した。再生後の11点で動作・顔X・手首・口の開きが0に戻った。再試写でスカートとすねの分割境界が見える箇所を確認し、レイヤー境界に重なりを加えた最終版を再読み込みした。[実機測定CSV](verification/vts-full-showcase.csv) · [測定要約](verification/vts-full-showcase.json)
+
+原画の切り替えと補間が大きい箇所には、袖・髪・指先に短い輪郭変化が残る。視線と眉の独立追従、斜め方向の独立まばたき、Cubism Viewerの再生、実カメラ・実マイクは今回の検証範囲外。編集データはCubism Editor 5.3.05ライブラリで作成し、再読み込みしてSDK 5.0で書き出した。
 
 『ためし部』折原すみれ © こまいろ日和／校内くらし試作部。[出典と利用条件](../illustration-fullbody-v14/LICENSE.md)
