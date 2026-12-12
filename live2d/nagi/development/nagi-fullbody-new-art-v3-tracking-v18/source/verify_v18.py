@@ -110,11 +110,25 @@ def camera_video(before,after,angles,fonts):
             raise RuntimeError("Comparison movie failed")
 
 
+def finalize_vts(runtime):
+    path=runtime/(ROOT.name+".vtube.json")
+    model=previous.read(path)
+    model["Name"]="瀬尾凪 全身原画v3 表情・追従 v18"
+    # This model exposes no ParamBreath. Remove the mapping inherited from
+    # the older VTube Studio preset rather than displaying a dead control.
+    model["ParameterSettings"]=[p for p in model["ParameterSettings"] if p["OutputLive2D"]!="ParamBreath"]
+    previous.write(path,model)
+
+
 def main(args):
     OUT.mkdir(exist_ok=True)
     previous.ROOT=ROOT
     previous.V12=V17
     old,new,expressions=previous.package(args.work)
+    finalize_vts(new)
+    if args.package_only:
+        previous.make_zip(new,args.work/(ROOT.name+"-VTS.zip"))
+        return
     fonts=previous.fonts()
     row=previous.row
     def render(model,rows,tag):
@@ -175,5 +189,7 @@ if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("work",type=Path)
     p.add_argument("cubism",type=Path)
-    p.add_argument("--quick",action="store_true")
+    options=p.add_mutually_exclusive_group()
+    options.add_argument("--quick",action="store_true")
+    options.add_argument("--package-only",action="store_true")
     main(p.parse_args())

@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Name": "瀬尾凪 全身原画v3 表情・追従 v13",
+  "Name": "瀬尾凪 全身原画v3 表情・追従 v18",
   "ModelID": "7772189eae4d5c2f840f2f00d9c59388",
   "FileReferences": {
     "Icon": "",
@@ -209,22 +209,6 @@
       "UseBlinking": false,
       "UseBreathing": false,
       "OutputLive2D": "ParamMouthOpenY",
-      "Smoothing": 0,
-      "Minimized": false
-    },
-    {
-      "Folder": "",
-      "Name": "Auto Breath",
-      "Input": "",
-      "InputRangeLower": 0.0,
-      "InputRangeUpper": 1.0,
-      "OutputRangeLower": 0.0,
-      "OutputRangeUpper": 1.0,
-      "ClampInput": false,
-      "ClampOutput": false,
-      "UseBlinking": false,
-      "UseBreathing": true,
-      "OutputLive2D": "ParamBreath",
       "Smoothing": 0,
       "Minimized": false
     }
