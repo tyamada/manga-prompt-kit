@@ -4,7 +4,7 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
-[手を回しながら握り込むコマ送り比較](verification/wave-grip-tip-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-tip-close-detail.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
+[5.875秒と5.917秒のコマ送り比較](verification/wave-grip-balanced-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-balanced-close-detail.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
 
 [腕を下ろすときの握り込みの3画面比較](preview/sumire-wave-grip-original-before-after.mp4) · [原画・修正前・修正後の拡大](verification/wave-grip-original-before-after.jpg)
 
@@ -87,7 +87,23 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## 手を回しながら握り込む途中の指先
+## 握り込み始めの指先を再調整
+
+比較元は `0999849`。手を回し始める段階から、開いた手と握った手が共有する表示境界に傾きを付けた。手首の軌道と回転、袖口、モーションの入力曲線は引き継いだ。Cubism Coreの24 fps描画で手首の位置と回転をそろえ、1コマ前との輪郭差を比較した。
+
+| 時刻 | 修正前 | 修正後 |
+| --- | ---: | ---: |
+| 5.792秒 | 686 | 701 |
+| 5.833秒 | 676 | 676 |
+| 5.875秒 | 690 | 593 |
+| 5.917秒 | 401 | 323 |
+| 5.958秒 | 358 | 348 |
+
+表の値は形が変化したサンプル数。5.875秒と5.917秒の輪郭差は減り、5.792秒には小さな増加があった。画面座標での差は5.875秒が1783→1770画素、5.917秒が1881→1900画素だった。[同じ画角のコマ送り](verification/wave-grip-balanced-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-balanced-close-detail.jpg) · [フレーム別の測定](verification/wave-grip-balanced-frames.tsv)
+
+全631コマで靴底は比較元と一致し、終了時の正面は開始時と全画素で一致した。6.250秒の原画の握り込みと、手を緩める区間の描画も一致した。手振り84コマと中間値327入力で、手の素材同士の重複は0画素、袖口との重なりは最小59画素。SDK 5.0 ZIPの参照を照合済み。この修正のVTube Studio実機再生は未確認。[検証結果](verification/wave-grip-balanced-check.json)
+
+## 手を回しながら握り込む途中の指先（前回）
 
 比較元は `11d3833`。手を回しながら閉じる途中で、開いた手から握った手の原画へ移る境界の速度と傾きを調整した。Cubism Coreの24 fps描画で変化したのは5.833〜6.042秒の6コマ。手首の位置と回転は測定した範囲で一致し、原画の握り込みを使う6.250秒と、手を緩めて待機に戻る区間も全画素で一致した。
 
