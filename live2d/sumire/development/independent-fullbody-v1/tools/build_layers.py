@@ -25,8 +25,8 @@ MOUTH = "ParamMouthOpenY"
 BLINK_L,BLINK_R = "ParamEyeLOpen","ParamEyeROpen"
 WRIST = "ParamSumireWave"
 ACTIONS = {"wave":4,"palm":4,"bow":4,"weight":6}
-INTERVALS = {"wave":[5,6,5,5,6],"palm":[6,5,5,5,6],
-             "bow":[5,4,4,4,6],"weight":[4,4,4,4,4,4,4]}
+INTERVALS = {"wave":[5,6,5,5,6],"palm":[12,6,5,5,6],
+             "bow":[5,4,4,8,16],"weight":[4,4,4,4,4,4,4]}
 EYES = ((354,153),(410,153)) # v03 eyes in the 768-pixel canvas
 
 def table(path):
@@ -281,8 +281,12 @@ def main():
         for step,(a,b) in enumerate(zip(outline,outline[1:])):
             span=INTERVALS[action][step]
             left_marks,right_marks=marks[names[step]],marks[names[step+1]]
-            tween=arm_between(guide,a,b,span-1,left_marks,right_marks) if is_arm else guide.between(
-                a,b,span-1,left_marks,right_marks)
+            if is_arm:
+                tween=arm_between(guide,a,b,span-1,left_marks,right_marks)
+            elif action=="bow" and step>=3:
+                tween=guide.recover(a,b,span-1,left_marks,right_marks)
+            else:
+                tween=guide.between(a,b,span-1,left_marks,right_marks)
             sprites=[a,*tween]
             for sub,art in enumerate(sprites):
                 if step==0 and sub==0:

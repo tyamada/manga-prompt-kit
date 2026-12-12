@@ -218,6 +218,72 @@ class Guide:
         return cv2.resize(cv2.cvtColor(rgb,cv2.COLOR_RGB2GRAY),(self.w//3,self.h//3),
                           interpolation=cv2.INTER_AREA)
 
+    def recover(self,a,b,count,left_marks,right_marks):
+        """Register silhouette and paint separately as the body straightens."""
+        dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST)
+        fade=np.clip((1006-self.y)/80,0,1)[...,None]
+        for step in range(1,count+1):
+            t=step/(count+1)
+            field,mid,names=self.fields(left_marks,right_marks,t)
+            left=self.warp(a,self.x-field[:,:,0]*t,self.y-field[:,:,1]*t)
+            right=self.warp(b,self.x+field[:,:,0]*(1-t),self.y+field[:,:,1]*(1-t))
+            gl,gr=self.grey(left),self.grey(right)
+            forward=np.clip(cv2.resize(dis.calc(gl,gr,None),self.hw)*3,-31,31)*fade
+            reverse=np.clip(cv2.resize(dis.calc(gr,gl,None),self.hw)*3,-31,31)*fade
+            left=self.warp(left,self.x-forward[:,:,0]*t,self.y-forward[:,:,1]*t)
+            right=self.warp(right,self.x-reverse[:,:,0]*(1-t),self.y-reverse[:,:,1]*(1-t))
+            dl,dr=self.distance(left[:,:,3]),self.distance(right[:,:,3])
+            alpha=np.clip(.5+(dl*(1-t)+dr*t)/1.4,0,1)
+            # The return drawing takes over at the collar first, then over
+            # the vest, wrists and hem as the weight comes back over the feet.
+            # Use the local ink of one registered source where the colors
+            # disagree, with a short spatial transition at each boundary.
+            threshold=.35+.28*np.clip((self.y-230)/430,0,1)
+            confidence=np.clip((dr-dl)/96,-.2,.2)
+            pick=np.clip((t-threshold+confidence+.035)/.07,0,1)
+            disagreement=np.clip((np.max(np.abs(left[:,:,:3]-right[:,:,:3]),axis=2)-.045)/.10,0,1)
+            weight=(t*(1-disagreement)+pick*disagreement)[...,None]
+            color=left*(1-weight)+right*weight
+            # When only one source has ink at the interpolated contour, its
+            # edge color supplies the silhouette instead of a transparent halo.
+            both=(left[:,:,3]>.06)&(right[:,:,3]>.06)
+            fallback=np.where((dl>dr)[...,None],left,right)
+            color=np.where((both|(color[:,:,3]>.6))[...,None],color,fallback)
+            scale=np.divide(alpha,color[:,:,3],out=np.zeros_like(alpha),where=color[:,:,3]>.025)
+            output=np.dstack((np.minimum(color[:,:,:3]*scale[...,None],alpha[...,None]),alpha))
+            # A face cannot borrow individual lines from each projection.
+            # Carry one complete face down to the soft boundary at the collar.
+            center_y=mid[names.index("head_center"),1]
+            head_weight=np.clip((center_y+150-self.y)/20,0,1)[...,None]
+            head=left if t<.46 else right
+            output=output*(1-head_weight)+head*head_weight
+
+            # The changing split between the wrists and hem can enclose a
+            # small gap in the interpolated silhouette. Fill only newly
+            # enclosed gaps; leave the open space between the legs intact.
+            material=(output[:,:,3]>.5).astype(np.uint8)
+            n,labels,stats,centroids=cv2.connectedComponentsWithStats(1-material,8)
+            holes=[index for index in range(1,n)
+                   if 13<=stats[index,cv2.CC_STAT_AREA]<=4000
+                   and 430<centroids[index,1]<810
+                   and not np.any((left[:,:,3]<.5)&(right[:,:,3]<.5)&(labels==index)
+                                  & (self.y>760))]
+            if holes:
+                opening=np.isin(labels,holes).astype(np.uint8)
+                rgb=output[:,:,:3]
+                red,green,blue=rgb.transpose(2,0,1)
+                skin=(output[:,:,3]>.98)&(red>.62)&(red-green>.05)&(green-blue>.02)&(self.y>430)&(self.y<810)
+                _,nearest=cv2.distanceTransformWithLabels(
+                    np.uint8(~skin),cv2.DIST_L2,5,labelType=cv2.DIST_LABEL_PIXEL)
+                pixels=np.zeros((nearest.max()+1,3),dtype=np.float32)
+                pixels[nearest[skin]]=rgb[skin]
+                close=cv2.dilate(skin.astype(np.uint8),np.ones((25,25),np.uint8))
+                target=(opening>0)&(close>0)
+                output[target,:3]=pixels[nearest[target]]
+                output[target,3]=1
+            output[1006:]=a[1006:]
+            yield output
+
     def between(self,a,b,count,left_marks,right_marks):
         dis=cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_FAST)
         for step in range(1,count+1):

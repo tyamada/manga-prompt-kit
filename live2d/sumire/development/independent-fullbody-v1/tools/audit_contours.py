@@ -22,6 +22,10 @@ SECTIONS=[
     ("weight_transfer",18.73,19.80,(149,14,493,540)),
     ("face_right_to_center",24.35,25.42,(190,18,450,244)),
 ]
+RECOVERY_SECTIONS=[
+    ("palm_enter",7.28,8.80,(66,180,330,535)),
+    ("bow_rise",15.55,17.04,(90,18,550,810)),
+]
 TITLES=[(0,3.32,"名乗り"),(3.32,7.28,"あいさつ  /  指先・袖"),(7.28,11.06,"説明  /  掌と袖口"),
         (11.06,17.12,"おじぎ  /  起き上がりの髪・袖"),(17.12,21.55,"重心移動  /  輪郭と接地"),
         (21.55,26.30,"顔向き  /  髪と眼鏡")]
@@ -43,7 +47,7 @@ def edge_info(a,b,rect):
     fg_b=np.max(np.abs(pb.astype(np.int16)-BG),axis=2)>35
     return bilateral,int(np.logical_xor(fg_a,fg_b).sum())
 
-def audit(old,new,out):
+def audit(old,new,out,sections,stem,baseline_commit):
     files=[len(list(p.glob("frame-*.png"))) for p in (old,new)]
     assert files==[COUNT,COUNT],files
     begin=[read(p,0) for p in (old,new)]
@@ -52,7 +56,7 @@ def audit(old,new,out):
     assert all(np.array_equal(a,b) for a,b in zip(begin,ended))
     assert np.array_equal(ended[0],ended[1])
     baseline=begin[0][855:940,210:432]
-    tables={k:[[],[]] for k,*_ in SECTIONS}
+    tables={k:[[],[]] for k,*_ in sections}
     previous=begin
     stills=[]
     body_returns={}
@@ -67,14 +71,14 @@ def audit(old,new,out):
                 roi=(slice(238,830),slice(100,562))
                 assert np.array_equal(pair[1][roi],begin[1][roi]),(i,"not back to body rest")
                 body_returns[str(i)]=round(t,4)
-        for name,s,e,rect in SECTIONS:
+        for name,s,e,rect in sections:
             if s<=t<=e:
                 for variant,(a,b) in enumerate(zip(previous,pair)):
                     tables[name][variant].append((i,*edge_info(a,b,rect)))
         previous=pair
     rows=[]
     metrics={}
-    for name,s,e,rect in SECTIONS:
+    for name,s,e,rect in sections:
         stages=tables[name]
         old1,new1=[[[v[1],v[2]] for v in seq] for seq in stages]
         a=np.asarray(old1)
@@ -82,18 +86,23 @@ def audit(old,new,out):
         stats={"window_s":[s,e],"roi":rect,"frames_evaluated":len(a),
                "edge_change_mean_before_after":[round(float(a[:,0].mean()),1),round(float(b[:,0].mean()),1)],
                "edge_change_p90_before_after":[round(float(np.percentile(a[:,0],90)),1),round(float(np.percentile(b[:,0],90)),1)],
+               "edge_change_max_before_after":[int(a[:,0].max()),int(b[:,0].max())],
                "silhouette_change_max_before_after":[int(a[:,1].max()),int(b[:,1].max())]}
         metrics[name]=stats
         for before,after in zip(*stages):
             rows.append((name,before[0],round(before[0]/FPS,4),before[1],after[1],before[2],after[2]))
-        j=max(stages[0],key=lambda row:row[1])[0]
-        stills.append((name,j,rect))
-    (out/"contour-results.json").write_text(json.dumps({
-        "baseline_commit":"2ce203f8235d10f3e8d46b2b03455e2b14b9d306",
+        peak_before=max(stages[0],key=lambda row:row[1])[0]
+        stills.append((name,peak_before,rect))
+        if stem=="transition-round2":
+            peak_after=max(stages[1],key=lambda row:row[1])[0]
+            if peak_before!=peak_after:
+                stills.append((name,peak_after,rect))
+    (out/f"{stem}-results.json").write_text(json.dumps({
+        "baseline_commit":baseline_commit,
         "fps":FPS,"frames":COUNT,"shoe_roi":[210,855,432,940],
         "changed_shoe_frames_before_after":[0,0],"exact_initial_and_final_match":True,
         "body_return_frames":body_returns,"comparison":metrics},indent=2)+"\n",encoding="utf-8")
-    with (out/"contour-frames.tsv").open("w",encoding="utf-8",newline="") as f:
+    with (out/f"{stem}-frames.tsv").open("w",encoding="utf-8",newline="") as f:
         writer=csv.writer(f,delimiter="\t",lineterminator="\n")
         writer.writerow(("section","frame","time_s","edge_before","edge_after","silhouette_before","silhouette_after"))
         writer.writerows(rows)
@@ -112,10 +121,10 @@ def audit(old,new,out):
             tile=Image.fromarray(read(folder,idx)).crop(box)
             tile.thumbnail((230,193),Image.Resampling.LANCZOS)
             montage.paste(tile,(col*250+(250-tile.width)//2,y+22))
-    montage.save(out/"contour-before-after.jpg",quality=94,subsampling=0)
+    montage.save(out/f"{stem}-before-after.jpg",quality=94,subsampling=0)
     print(json.dumps(metrics,indent=2))
 
-def encode(old,new,prior,out,work):
+def encode(old,new,prior,result,work,check,baseline_commit):
     def text(key,value,size,x,y,extra=""):
         (work/(key+".txt")).write_text(value,encoding="utf-8")
         return (f"drawtext=fontfile='C\\:/Windows/Fonts/YuGothB.ttc':textfile={key}.txt:"
@@ -123,13 +132,12 @@ def encode(old,new,prior,out,work):
     filters=("[0:v]scale=446:686:flags=lanczos[a];[1:v]scale=446:686:flags=lanczos[b];"
              "[a][b]hstack,pad=920:788:14:53:color=0xF8F6FA,"
              "drawbox=x=459:y=53:w=2:h=676:color=0xCEBFD7:t=fill,")
-    titles=[text("before-title","補間修正前  /  2ce203f",25,"230-tw/2",15),
+    titles=[text("before-title","補間修正前  /  "+baseline_commit[:7],25,"230-tw/2",15),
             text("after-title","補間修正後",25,"690-tw/2",15),
             text("audio-credit","VOICEVOX:雨晴はう（ノーマル）  /  © こまいろ日和",16,"(w-tw)/2",766)]
     for i,(a,b,label) in enumerate(TITLES):
         titles.append(text("caption-"+str(i),label,22,"(w-tw)/2",733,
                            f":enable='gte(t,{a})*lt(t,{b})'"))
-    result=out/"sumire-contour-before-after-voiced.mp4"
     subprocess.run(["ffmpeg","-hide_banner","-y","-loglevel","error","-framerate","24","-i",str(old/"frame-%04d.png"),
         "-framerate","24","-i",str(new/"frame-%04d.png"),"-i",str(prior),"-filter_complex_threads","2",
         "-filter_complex",filters+",".join(titles)+"[output]","-map","[output]","-map","2:a:0",
@@ -141,7 +149,6 @@ def encode(old,new,prior,out,work):
         return hashlib.sha256(raw).hexdigest()
     before,after=audio_hash(prior),audio_hash(result)
     assert before==after
-    check=HERE/"verification"/"contour-results.json"
     record=json.loads(check.read_text(encoding="utf-8"))
     record["same_aac_audio_sha256"]=after
     check.write_text(json.dumps(record,indent=2)+"\n",encoding="utf-8")
@@ -150,7 +157,22 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("before",type=Path)
     parser.add_argument("after",type=Path)
+    parser.add_argument("--repeat",action="store_true",help="Compare the palm entrance and bow recovery against the first revision")
     args=parser.parse_args()
     before,after=args.before.resolve(),args.after.resolve()
-    audit(before,after,HERE/"verification")
-    encode(before,after,HERE/"preview"/"sumire-v14-independent-v1-voiced-comparison.mp4",HERE/"preview",after.parent)
+    if args.repeat:
+        sections=RECOVERY_SECTIONS
+        stem="transition-round2"
+        commit="abe8b7449b68f9268ea041d205145e74baab3ca5"
+        prior="sumire-contour-before-after-voiced.mp4"
+        result="sumire-palm-and-bow-before-after-voiced.mp4"
+    else:
+        sections=SECTIONS
+        stem="contour"
+        commit="2ce203f8235d10f3e8d46b2b03455e2b14b9d306"
+        prior="sumire-v14-independent-v1-voiced-comparison.mp4"
+        result="sumire-contour-before-after-voiced.mp4"
+    verification=HERE/"verification"
+    preview=HERE/"preview"
+    audit(before,after,verification,sections,stem,commit)
+    encode(before,after,preview/prior,preview/result,after.parent,verification/f"{stem}-results.json",commit)

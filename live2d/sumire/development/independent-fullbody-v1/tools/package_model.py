@@ -74,14 +74,23 @@ def make_motion(path, tracks, duration):
               UserDataCount=0,TotalUserDataSize=0,FadeInTime=0,FadeOutTime=0),Curves=curves)
     dump(path,data,True)
 
-def gesture_at(stage,s,e,t,wave=False):
+def gesture_at(stage,s,e,t,action):
     if t<s or t>e:
         return 0
     keys=stage["keys"]
     p=(t-s)/(e-s)
     anchors=[(0,stage["start"]),(.08,keys[0])]
-    if wave:
+    if action=="wave":
         anchors.extend(zip((.30,.47,.68,.84),(keys[1],keys[2],keys[2],keys[3])))
+    elif action=="palm":
+        # Spend enough frames on bringing the hand in front of the waist.
+        anchors=[(0,stage["start"]),(.22,keys[0]),(.37,keys[1]),
+                 (.54,keys[2]),(.63,keys[2]),(.81,keys[3])]
+    elif action=="bow":
+        # Begin recovery during the silent bow and distribute the last
+        # transition across the approach to the already established endpoint.
+        anchors=[(0,stage["start"]),(.08,keys[0]),(.24,keys[1]),(.42,keys[2]),
+                 (.50,keys[2]),(.70,keys[3])]
     elif len(keys)==4:
         anchors.extend(zip((.33,.50,.78),keys[1:]))
     else:
@@ -153,7 +162,7 @@ def main():
     def mouth(t):
         return 0 if CUT<=t<CUT+WEIGHT_INSERT else control("ParamMouthOpenY",t)
     def body(t):
-        return max(gesture_at(ranges[k],a,b,t,k=="wave") for k,(_,a,b) in ACTIONS.items())
+        return max(gesture_at(ranges[k],a,b,t,k) for k,(_,a,b) in ACTIONS.items())
     fresh={AXIS:body,ANGLE:face,"ParamMouthOpenY":mouth,
            "ParamSumireWave":lambda t:wrist(*ACTIONS["wave"][1:],t)}
     for id in ("ParamEyeLOpen","ParamEyeROpen"):
@@ -171,7 +180,7 @@ def main():
         stage=ranges[k]
         total=4.4 if k=="weight" else 3.7
         path=motion/(k+".motion3.json")
-        tracks={AXIS:lambda t:gesture_at(stage,.16,total-.2,t,k=="wave"),ANGLE:lambda _:0}
+        tracks={AXIS:lambda t:gesture_at(stage,.16,total-.2,t,k),ANGLE:lambda _:0}
         if k=="wave":
             tracks["ParamSumireWave"]=lambda t:wrist(.16,total-.2,t)
         make_motion(path,tracks,math.ceil(total*FPS)/FPS)
