@@ -1,0 +1,85 @@
+{
+  "single_source_owner_checks": 2178,
+  "shared_body_rows_262_to_959_identical": true,
+  "handoff_samples": [
+    {
+      "cut_degrees": -14.25,
+      "silhouette_difference_pixels": 571
+    },
+    {
+      "cut_degrees": -10.25,
+      "silhouette_difference_pixels": 591
+    },
+    {
+      "cut_degrees": -6.25,
+      "silhouette_difference_pixels": 501
+    },
+    {
+      "cut_degrees": -2.25,
+      "silhouette_difference_pixels": 431
+    },
+    {
+      "cut_degrees": 1.75,
+      "silhouette_difference_pixels": 679
+    },
+    {
+      "cut_degrees": 5.75,
+      "silhouette_difference_pixels": 633
+    },
+    {
+      "cut_degrees": 9.75,
+      "silhouette_difference_pixels": 776
+    },
+    {
+      "cut_degrees": 13.75,
+      "silhouette_difference_pixels": 597
+    }
+  ],
+  "method": "Cubism Core, no camera, constant render camera",
+  "mac_vtube_studio": "not tested",
+  "expression_returns": {
+    "通常顔": {
+      "start_equals_first_return": true,
+      "start_equals_last_return": true,
+      "initial_frame_checksum": "30b0fb3772988237e055c126c3460a91af65a1f8c2ad9f4c51ddc7b108e2a1b5",
+      "fixed_inputs_first_return_equal": true,
+      "fixed_inputs_second_return_equal": true
+    },
+    "少し考える": {
+      "start_equals_first_return": true,
+      "start_equals_last_return": true,
+      "initial_frame_checksum": "ea595f46415b66a1c5f5ecdc29f886627eb1ffba90a26880ea5fd878aa0043df",
+      "fixed_inputs_first_return_equal": true,
+      "fixed_inputs_second_return_equal": true
+    },
+    "静かに驚く": {
+      "start_equals_first_return": true,
+      "start_equals_last_return": true,
+      "initial_frame_checksum": "15407e155a843873a6715d601764c2cf1ce7bdb4cce877e91e23387665ca6b5a",
+      "fixed_inputs_first_return_equal": true,
+      "fixed_inputs_second_return_equal": true
+    },
+    "安心して笑う": {
+      "start_equals_first_return": true,
+      "start_equals_last_return": true,
+      "initial_frame_checksum": "d344965f93f26a722c7bbca239e2e474f9a6f20793fe9d1c97480a88fd8ace14",
+      "fixed_inputs_first_return_equal": true,
+      "fixed_inputs_second_return_equal": true
+    },
+    "微笑む": {
+      "start_equals_first_return": true,
+      "start_equals_last_return": true,
+      "initial_frame_checksum": "b4923ea49f14b915495c8df1055434bd996868f5e5e33c627844409817fd1e09",
+      "fixed_inputs_first_return_equal": true,
+      "fixed_inputs_second_return_equal": true
+    },
+    "少し困る": {
+      "start_equals_first_return": true,
+      "start_equals_last_return": true,
+      "initial_frame_checksum": "b709056b283dca46b46fb1690a6c0ea9c8a3bb6fd68e95a7ee68501d5d665c69",
+      "fixed_inputs_first_return_equal": true,
+      "fixed_inputs_second_return_equal": true
+    }
+  },
+  "sample_count": 366
+}

@@ -1,0 +1,104 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "nagi-fullbody-new-art-v3-tracking-v13.moc3",
+    "Textures": [
+      "texture_0.png",
+      "texture_1.png",
+      "texture_2.png",
+      "texture_3.png",
+      "texture_4.png",
+      "texture_5.png",
+      "texture_6.png",
+      "texture_7.png",
+      "texture_8.png",
+      "texture_9.png",
+      "texture_10.png",
+      "texture_11.png",
+      "texture_12.png",
+      "texture_13.png",
+      "texture_14.png"
+    ],
+    "Expressions": [
+      {
+        "Name": "通常顔",
+        "File": "expressions/Neutral.exp3.json"
+      },
+      {
+        "Name": "少し考える",
+        "File": "expressions/Think.exp3.json"
+      },
+      {
+        "Name": "静かに驚く",
+        "File": "expressions/Surprised.exp3.json"
+      },
+      {
+        "Name": "安心して笑う",
+        "File": "expressions/Relieved.exp3.json"
+      },
+      {
+        "Name": "微笑む",
+        "File": "expressions/Smile.exp3.json"
+      },
+      {
+        "Name": "少し困る",
+        "File": "expressions/Concern.exp3.json"
+      }
+    ],
+    "Motions": {
+      "あいさつ": [
+        {
+          "File": "motions/wave.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "説明": [
+        {
+          "File": "motions/explain.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "お礼": [
+        {
+          "File": "motions/bow.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "左右の重心移動": [
+        {
+          "File": "motions/shift.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "左右往復 確認": [
+        {
+          "File": "motions/TurnCheck.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ],
+  "HitAreas": []
+}

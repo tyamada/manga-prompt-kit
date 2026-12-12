@@ -1,0 +1,971 @@
+{
+  "canvas": [
+    640,
+    960
+  ],
+  "crop": [
+    207,
+    39,
+    438,
+    241
+  ],
+  "units": "px",
+  "eye_side": "screen-relative",
+  "coordinate_kind": "artist reference points",
+  "angles": {
+    "-16": {
+      "crown": [
+        315.0,
+        47.0
+      ],
+      "hair_left": [
+        249.0,
+        146.0
+      ],
+      "hair_right": [
+        383.0,
+        146.0
+      ],
+      "eye_left": [
+        276.0,
+        138.0
+      ],
+      "eye_right": [
+        310.0,
+        138.0
+      ],
+      "brow_left": [
+        276.0,
+        129.0
+      ],
+      "brow_right": [
+        310.0,
+        129.0
+      ],
+      "nose": [
+        280.0,
+        154.0
+      ],
+      "mouth": [
+        292.0,
+        170.0
+      ],
+      "chin": [
+        288.16,
+        183.0
+      ],
+      "neck_left": [
+        294.0,
+        206.0
+      ],
+      "neck_right": [
+        345.0,
+        206.0
+      ],
+      "collar": [
+        322.008,
+        226.984
+      ],
+      "bow": [
+        322.733,
+        239.534
+      ],
+      "hair_outer_left_y76": [
+        263,
+        76
+      ],
+      "hair_outer_right_y76": [
+        369,
+        76
+      ],
+      "hair_outer_left_y101": [
+        251,
+        101
+      ],
+      "hair_outer_right_y101": [
+        379,
+        101
+      ],
+      "hair_outer_left_y126": [
+        247,
+        126
+      ],
+      "hair_outer_right_y126": [
+        381,
+        126
+      ],
+      "hair_outer_left_y153": [
+        252,
+        153
+      ],
+      "hair_outer_right_y153": [
+        384,
+        153
+      ],
+      "hair_outer_left_y181": [
+        255,
+        181
+      ],
+      "hair_outer_right_y181": [
+        388,
+        181
+      ],
+      "hair_outer_left_y207": [
+        250,
+        207
+      ],
+      "hair_outer_right_y207": [
+        394,
+        207
+      ]
+    },
+    "-12": {
+      "crown": [
+        318.243,
+        47.55
+      ],
+      "hair_left": [
+        251.938,
+        146.255
+      ],
+      "hair_right": [
+        384.603,
+        146.255
+      ],
+      "eye_left": [
+        285.225,
+        137.475
+      ],
+      "eye_right": [
+        321.65,
+        137.475
+      ],
+      "brow_left": [
+        284.95,
+        128.35
+      ],
+      "brow_right": [
+        321.3,
+        128.35
+      ],
+      "nose": [
+        294.347,
+        154.436
+      ],
+      "mouth": [
+        304.05,
+        169.35
+      ],
+      "chin": [
+        303.383,
+        187.58
+      ],
+      "neck_left": [
+        298.892,
+        210.328
+      ],
+      "neck_right": [
+        345.801,
+        210.328
+      ],
+      "collar": [
+        322.162,
+        221.408
+      ],
+      "bow": [
+        323.0,
+        239.0
+      ],
+      "hair_outer_left_y76": [
+        270,
+        76
+      ],
+      "hair_outer_right_y76": [
+        368,
+        76
+      ],
+      "hair_outer_left_y101": [
+        258,
+        101
+      ],
+      "hair_outer_right_y101": [
+        378,
+        101
+      ],
+      "hair_outer_left_y126": [
+        252,
+        126
+      ],
+      "hair_outer_right_y126": [
+        380,
+        126
+      ],
+      "hair_outer_left_y153": [
+        258,
+        153
+      ],
+      "hair_outer_right_y153": [
+        381,
+        153
+      ],
+      "hair_outer_left_y181": [
+        256,
+        181
+      ],
+      "hair_outer_right_y181": [
+        386,
+        181
+      ],
+      "hair_outer_left_y207": [
+        249,
+        207
+      ],
+      "hair_outer_right_y207": [
+        393,
+        207
+      ]
+    },
+    "-8": {
+      "crown": [
+        316.0,
+        47.0
+      ],
+      "hair_left": [
+        255.0,
+        146.0
+      ],
+      "hair_right": [
+        383.0,
+        146.0
+      ],
+      "eye_left": [
+        295.0,
+        137.0
+      ],
+      "eye_right": [
+        334.0,
+        137.0
+      ],
+      "brow_left": [
+        295.0,
+        128.0
+      ],
+      "brow_right": [
+        334.0,
+        128.0
+      ],
+      "nose": [
+        311.0,
+        154.0
+      ],
+      "mouth": [
+        317.0,
+        169.0
+      ],
+      "chin": [
+        315.08,
+        192.0
+      ],
+      "neck_left": [
+        294.0,
+        206.0
+      ],
+      "neck_right": [
+        345.0,
+        206.0
+      ],
+      "collar": [
+        322.008,
+        226.984
+      ],
+      "bow": [
+        322.733,
+        239.534
+      ],
+      "hair_outer_left_y76": [
+        268,
+        76
+      ],
+      "hair_outer_right_y76": [
+        370,
+        76
+      ],
+      "hair_outer_left_y101": [
+        258,
+        101
+      ],
+      "hair_outer_right_y101": [
+        379,
+        101
+      ],
+      "hair_outer_left_y126": [
+        254,
+        126
+      ],
+      "hair_outer_right_y126": [
+        382,
+        126
+      ],
+      "hair_outer_left_y153": [
+        256,
+        153
+      ],
+      "hair_outer_right_y153": [
+        384,
+        153
+      ],
+      "hair_outer_left_y181": [
+        254,
+        181
+      ],
+      "hair_outer_right_y181": [
+        389,
+        181
+      ],
+      "hair_outer_left_y207": [
+        248,
+        207
+      ],
+      "hair_outer_right_y207": [
+        394,
+        207
+      ]
+    },
+    "-4": {
+      "crown": [
+        320.763,
+        47.775
+      ],
+      "hair_left": [
+        256.973,
+        146.133
+      ],
+      "hair_right": [
+        384.884,
+        146.133
+      ],
+      "eye_left": [
+        298.475,
+        137.425
+      ],
+      "eye_right": [
+        338.7,
+        137.475
+      ],
+      "brow_left": [
+        298.45,
+        128.25
+      ],
+      "brow_right": [
+        338.4,
+        128.35
+      ],
+      "nose": [
+        316.97,
+        154.806
+      ],
+      "mouth": [
+        319.5,
+        169.35
+      ],
+      "chin": [
+        320.169,
+        191.135
+      ],
+      "neck_left": [
+        298.381,
+        209.804
+      ],
+      "neck_right": [
+        344.469,
+        209.804
+      ],
+      "collar": [
+        323.841,
+        221.33
+      ],
+      "bow": [
+        323.0,
+        239.0
+      ],
+      "hair_outer_left_y76": [
+        272,
+        76
+      ],
+      "hair_outer_right_y76": [
+        371,
+        76
+      ],
+      "hair_outer_left_y101": [
+        260,
+        101
+      ],
+      "hair_outer_right_y101": [
+        381,
+        101
+      ],
+      "hair_outer_left_y126": [
+        254,
+        126
+      ],
+      "hair_outer_right_y126": [
+        383,
+        126
+      ],
+      "hair_outer_left_y153": [
+        256,
+        153
+      ],
+      "hair_outer_right_y153": [
+        384,
+        153
+      ],
+      "hair_outer_left_y181": [
+        253,
+        181
+      ],
+      "hair_outer_right_y181": [
+        389,
+        181
+      ],
+      "hair_outer_left_y207": [
+        248,
+        207
+      ],
+      "hair_outer_right_y207": [
+        396,
+        207
+      ]
+    },
+    "0": {
+      "crown": [
+        318.0,
+        48.0
+      ],
+      "hair_left": [
+        255.0,
+        146.0
+      ],
+      "hair_right": [
+        385.0,
+        146.0
+      ],
+      "eye_left": [
+        302.0,
+        138.0
+      ],
+      "eye_right": [
+        344.0,
+        138.0
+      ],
+      "brow_left": [
+        302.0,
+        129.0
+      ],
+      "brow_right": [
+        344.0,
+        129.0
+      ],
+      "nose": [
+        322.0,
+        155.0
+      ],
+      "mouth": [
+        323.0,
+        170.0
+      ],
+      "chin": [
+        323.0,
+        192.0
+      ],
+      "neck_left": [
+        294.0,
+        206.0
+      ],
+      "neck_right": [
+        345.0,
+        206.0
+      ],
+      "collar": [
+        322.0,
+        227.0
+      ],
+      "bow": [
+        323.0,
+        239.0
+      ],
+      "hair_outer_left_y76": [
+        270,
+        76
+      ],
+      "hair_outer_right_y76": [
+        370,
+        76
+      ],
+      "hair_outer_left_y101": [
+        260,
+        101
+      ],
+      "hair_outer_right_y101": [
+        379,
+        101
+      ],
+      "hair_outer_left_y126": [
+        256,
+        126
+      ],
+      "hair_outer_right_y126": [
+        383,
+        126
+      ],
+      "hair_outer_left_y153": [
+        255,
+        153
+      ],
+      "hair_outer_right_y153": [
+        385,
+        153
+      ],
+      "hair_outer_left_y181": [
+        251,
+        181
+      ],
+      "hair_outer_right_y181": [
+        389,
+        181
+      ],
+      "hair_outer_left_y207": [
+        246,
+        207
+      ],
+      "hair_outer_right_y207": [
+        395,
+        207
+      ]
+    },
+    "4": {
+      "crown": [
+        322.168,
+        48.0
+      ],
+      "hair_left": [
+        253.722,
+        145.887
+      ],
+      "hair_right": [
+        385.659,
+        145.887
+      ],
+      "eye_left": [
+        304.925,
+        137.85
+      ],
+      "eye_right": [
+        346.825,
+        137.85
+      ],
+      "brow_left": [
+        305.35,
+        128.6
+      ],
+      "brow_right": [
+        347.15,
+        128.6
+      ],
+      "nose": [
+        327.801,
+        155.121
+      ],
+      "mouth": [
+        326.6,
+        169.8
+      ],
+      "chin": [
+        327.526,
+        190.874
+      ],
+      "neck_left": [
+        300.145,
+        210.143
+      ],
+      "neck_right": [
+        345.506,
+        210.143
+      ],
+      "collar": [
+        323.0,
+        221.173
+      ],
+      "bow": [
+        323.0,
+        239.0
+      ],
+      "hair_outer_left_y76": [
+        267,
+        76
+      ],
+      "hair_outer_right_y76": [
+        364,
+        76
+      ],
+      "hair_outer_left_y101": [
+        257,
+        101
+      ],
+      "hair_outer_right_y101": [
+        374,
+        101
+      ],
+      "hair_outer_left_y126": [
+        254,
+        126
+      ],
+      "hair_outer_right_y126": [
+        378,
+        126
+      ],
+      "hair_outer_left_y153": [
+        254,
+        153
+      ],
+      "hair_outer_right_y153": [
+        380,
+        153
+      ],
+      "hair_outer_left_y181": [
+        250,
+        181
+      ],
+      "hair_outer_right_y181": [
+        386,
+        181
+      ],
+      "hair_outer_left_y207": [
+        244,
+        207
+      ],
+      "hair_outer_right_y207": [
+        394,
+        207
+      ]
+    },
+    "8": {
+      "crown": [
+        316.0,
+        48.0
+      ],
+      "hair_left": [
+        252.0,
+        146.0
+      ],
+      "hair_right": [
+        384.0,
+        146.0
+      ],
+      "eye_left": [
+        307.0,
+        138.0
+      ],
+      "eye_right": [
+        349.0,
+        138.0
+      ],
+      "brow_left": [
+        307.0,
+        129.0
+      ],
+      "brow_right": [
+        349.0,
+        129.0
+      ],
+      "nose": [
+        332.0,
+        155.0
+      ],
+      "mouth": [
+        329.0,
+        170.0
+      ],
+      "chin": [
+        330.92,
+        192.0
+      ],
+      "neck_left": [
+        294.0,
+        206.0
+      ],
+      "neck_right": [
+        345.0,
+        206.0
+      ],
+      "collar": [
+        322.0,
+        226.992
+      ],
+      "bow": [
+        323.0,
+        239.325
+      ],
+      "hair_outer_left_y76": [
+        266,
+        76
+      ],
+      "hair_outer_right_y76": [
+        370,
+        76
+      ],
+      "hair_outer_left_y101": [
+        256,
+        101
+      ],
+      "hair_outer_right_y101": [
+        379,
+        101
+      ],
+      "hair_outer_left_y126": [
+        253,
+        126
+      ],
+      "hair_outer_right_y126": [
+        383,
+        126
+      ],
+      "hair_outer_left_y153": [
+        252,
+        153
+      ],
+      "hair_outer_right_y153": [
+        384,
+        153
+      ],
+      "hair_outer_left_y181": [
+        249,
+        181
+      ],
+      "hair_outer_right_y181": [
+        388,
+        181
+      ],
+      "hair_outer_left_y207": [
+        243,
+        207
+      ],
+      "hair_outer_right_y207": [
+        394,
+        207
+      ]
+    },
+    "12": {
+      "crown": [
+        323.084,
+        47.775
+      ],
+      "hair_left": [
+        253.691,
+        145.887
+      ],
+      "hair_right": [
+        387.728,
+        145.887
+      ],
+      "eye_left": [
+        322.225,
+        137.425
+      ],
+      "eye_right": [
+        359.55,
+        137.8
+      ],
+      "brow_left": [
+        322.95,
+        128.25
+      ],
+      "brow_right": [
+        360.1,
+        128.5
+      ],
+      "nose": [
+        350.446,
+        154.569
+      ],
+      "mouth": [
+        343.2,
+        169.25
+      ],
+      "chin": [
+        344.748,
+        187.044
+      ],
+      "neck_left": [
+        302.013,
+        210.143
+      ],
+      "neck_right": [
+        347.374,
+        210.143
+      ],
+      "collar": [
+        325.547,
+        221.173
+      ],
+      "bow": [
+        323.0,
+        239.0
+      ],
+      "hair_outer_left_y76": [
+        268,
+        76
+      ],
+      "hair_outer_right_y76": [
+        369,
+        76
+      ],
+      "hair_outer_left_y101": [
+        257,
+        101
+      ],
+      "hair_outer_right_y101": [
+        381,
+        101
+      ],
+      "hair_outer_left_y126": [
+        254,
+        126
+      ],
+      "hair_outer_right_y126": [
+        386,
+        126
+      ],
+      "hair_outer_left_y153": [
+        254,
+        153
+      ],
+      "hair_outer_right_y153": [
+        380,
+        153
+      ],
+      "hair_outer_left_y181": [
+        250,
+        181
+      ],
+      "hair_outer_right_y181": [
+        384,
+        181
+      ],
+      "hair_outer_left_y207": [
+        245,
+        207
+      ],
+      "hair_outer_right_y207": [
+        393,
+        207
+      ]
+    },
+    "16": {
+      "crown": [
+        320.0,
+        47.0
+      ],
+      "hair_left": [
+        252.0,
+        146.0
+      ],
+      "hair_right": [
+        388.0,
+        146.0
+      ],
+      "eye_left": [
+        336.0,
+        137.0
+      ],
+      "eye_right": [
+        369.0,
+        138.0
+      ],
+      "brow_left": [
+        336.0,
+        128.0
+      ],
+      "brow_right": [
+        369.0,
+        129.0
+      ],
+      "nose": [
+        363.0,
+        154.0
+      ],
+      "mouth": [
+        355.0,
+        169.0
+      ],
+      "chin": [
+        358.84,
+        182.0
+      ],
+      "neck_left": [
+        294.0,
+        206.0
+      ],
+      "neck_right": [
+        345.0,
+        206.0
+      ],
+      "collar": [
+        322.008,
+        227.0
+      ],
+      "bow": [
+        322.733,
+        239.0
+      ],
+      "hair_outer_left_y76": [
+        265,
+        76
+      ],
+      "hair_outer_right_y76": [
+        373,
+        76
+      ],
+      "hair_outer_left_y101": [
+        256,
+        101
+      ],
+      "hair_outer_right_y101": [
+        384,
+        101
+      ],
+      "hair_outer_left_y126": [
+        253,
+        126
+      ],
+      "hair_outer_right_y126": [
+        389,
+        126
+      ],
+      "hair_outer_left_y153": [
+        252,
+        153
+      ],
+      "hair_outer_right_y153": [
+        387,
+        153
+      ],
+      "hair_outer_left_y181": [
+        249,
+        181
+      ],
+      "hair_outer_right_y181": [
+        383,
+        181
+      ],
+      "hair_outer_left_y207": [
+        243,
+        207
+      ],
+      "hair_outer_right_y207": [
+        389,
+        207
+      ]
+    }
+  }
+}
