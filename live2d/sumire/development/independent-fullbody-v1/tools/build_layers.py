@@ -23,6 +23,7 @@ ANGLE = "ParamAngleX"
 MOUTH = "ParamMouthOpenY"
 BLINK_L,BLINK_R = "ParamEyeLOpen","ParamEyeROpen"
 WRIST = "ParamSumireWave"
+BREATH = "ParamBreath"
 ACTIONS = {"wave":4,"palm":4,"bow":4,"weight":6}
 INTERVALS = {"wave":[5,6,5,5,6],"palm":[12,6,5,5,6],
              "bow":[5,4,4,8,16],"weight":[4,4,4,4,4,4,4]}
@@ -108,14 +109,15 @@ def main():
             raise ValueError(id)
         im.crop(rect).save(out/(id+".png"),compress_level=3)
         rows.append((id,*rect,order,";".join(axes) or "-",rotation or "-"))
-    def add_grid(id,art,order,keys,pose,*axes,rotation="",spacing=22):
+    def add_grid(id,art,order,keys,pose,*axes,rotation="",spacing=22,shape_axis=MOTION):
         add(id,art,order,*axes,rotation=rotation)
         _,l,t,r,b,*_=rows[-1]
         cols=max(3,(r-l+spacing-1)//spacing+1)
         lines=max(3,(b-t+spacing-1)//spacing+1)
         coords=np.asarray(np.meshgrid(np.linspace(l,r,cols),np.linspace(t,b,lines)))
         with (out/(id+".grid")).open("w",encoding="utf-8") as stream:
-            stream.write(f"{cols}\t{lines}\n")
+            source = "" if shape_axis == MOTION else f"\t{shape_axis}"
+            stream.write(f"{cols}\t{lines}{source}\n")
             for key in keys:
                 points=pose(coords,key)
                 stream.write(f"{key:g}\t"+"\t".join(f"{x:.4f}" for x in points.ravel())+"\n")
@@ -165,7 +167,14 @@ def main():
 
     # Planted legs and the entire neutral body share the fixed baseline.
     add("NeutralLower",isolate(base,376,SHOE_TOP),500,neutral_gate)
-    add("NeutralUpper",isolate(base,244,384),510,neutral_gate)
+    def breathe(grid,amount):
+        x,y=grid
+        falloff=smooth((y-267)/28)*(1-smooth((y-304)/52))
+        # Keep the neckline and the overlap with NeutralLower planted.
+        return np.stack((x+2.4*amount*falloff*np.tanh((x-384)/48),
+                         y-2.8*amount*falloff),axis=-1)
+    add_grid("NeutralUpper",isolate(base,244,384),510,(0,1),breathe,neutral_gate,
+             gate(BREATH,[(0,1),(1,1)]),spacing=19,shape_axis=BREATH)
     add("NeutralHead",isolate(base,0,251),520+front,neutral_gate,neutral_angle)
     arm_base,body_holdout=separate_arm("neutral",base,{},GROUND)
     add("ArmActionTorso",isolate(body_holdout,0,SHOE_TOP),498,gate(MOTION,arm_keys))
@@ -334,7 +343,7 @@ def main():
     write(out/"parameters.tsv",("id","name","min","default","max"),
         [(MOTION,"全身原画の動作",0,0,maximum),(ANGLE,"顔の左右",-25,0,25),
          (MOUTH,"口の開き",0,0,1),(BLINK_L,"左まぶた",0,1,1),(BLINK_R,"右まぶた",0,1,1),
-         (WRIST,"手振りの手首",-1,0,1)])
+         (WRIST,"手振りの手首",-1,0,1),(BREATH,"呼吸",0,0,1)])
     write(out/"layers.tsv",("id","left","top","right","bottom","draw_order","opacity_keyforms","rotation"),rows)
     write(out/"clipping.tsv",("drawable","mask"),clips)
     write(out/"cels.tsv",("key","action","before","after","fraction"),poses)

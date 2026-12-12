@@ -16,6 +16,8 @@ OLDNAME = "sumire-illustration-v14"
 PRIOR = HERE.parent/"illustration-fullbody-v14"/"runtime"/OLDNAME
 SHOW = HERE.parent/"illustration-fullbody-v14-motion-showcase"
 FPS = 24
+BREATH_PERIOD = 4.5
+BREATH_FILE = "breathing.motion3.json"
 WEIGHT_INSERT = 4.5
 ACTIONS = {
     "wave": ("GreetingWave",3.322,6.798),
@@ -56,7 +58,7 @@ def previous_samples():
         curves[curve["Id"]]=[(s[0],s[1]),*zip(s[3::3],s[4::3])]
     return curves
 
-def make_motion(path, tracks, duration, continuous=()):
+def make_motion(path, tracks, duration, continuous=(), *, loop=False):
     num=round(duration*FPS)
     times=[i/FPS for i in range(num+1)]
     curves=[]
@@ -72,7 +74,7 @@ def make_motion(path, tracks, duration, continuous=()):
                 points.extend((segment,round(times[i],6),v))
         curves.append(dict(Target="Parameter",Id=id,Segments=points))
         seg_count+=(len(points)-2)//3
-    data=dict(Version=3,Meta=dict(Duration=duration,Fps=FPS,Loop=False,AreBeziersRestricted=True,
+    data=dict(Version=3,Meta=dict(Duration=duration,Fps=FPS,Loop=loop,AreBeziersRestricted=True,
               CurveCount=len(curves),TotalSegmentCount=seg_count,TotalPointCount=seg_count+len(curves),
               UserDataCount=0,TotalUserDataSize=0,FadeInTime=0,FadeOutTime=0),Curves=curves)
     dump(path,data,True)
@@ -109,7 +111,7 @@ def wrist(s,e,t):
 def hotkey_config(names):
     cfg=read(PRIOR/(OLDNAME+".vtube.json"))
     cfg.update(Name=NAME,ModelID=uuid.uuid5(uuid.NAMESPACE_URL,NAME).hex)
-    cfg["FileReferences"].update(Model=NAME+".model3.json",Icon="",IdleAnimation="",
+    cfg["FileReferences"].update(Model=NAME+".model3.json",Icon="",IdleAnimation=BREATH_FILE,
                                  IdleAnimationWhenTrackingLost="")
     keep={"ParamAngleX","ParamMouthOpenY","ParamEyeLOpen","ParamEyeROpen"}
     cfg["ParameterSettings"]=[p for p in cfg["ParameterSettings"] if p["OutputLive2D"] in keep]
@@ -196,11 +198,15 @@ def main():
     path=motion/"full-showcase.motion3.json"
     make_motion(path,fresh,DURATION,continuous)
     names["FullShowcase"]=path.name
+    make_motion(motion/BREATH_FILE,
+                {"ParamBreath":lambda t:(1-math.cos(math.tau*t/BREATH_PERIOD))/2},
+                BREATH_PERIOD,loop=True)
     make_motion(args.build/"v14-comparison.motion3.json",base,DURATION)
     model=dict(Version=3,FileReferences=dict(Moc=NAME+".moc3",Textures=textures,DisplayInfo=NAME+".cdi3.json",
         Motions={n:[dict(File="motions/"+f,FadeInTime=0,FadeOutTime=0)] for n,f in names.items()}),
         Groups=[dict(Target="Parameter",Name="EyeBlink",Ids=["ParamEyeLOpen","ParamEyeROpen"]),
                 dict(Target="Parameter",Name="LipSync",Ids=["ParamMouthOpenY"])])
+    model["FileReferences"]["Motions"]["Idle"]=[dict(File="motions/"+BREATH_FILE,FadeInTime=0,FadeOutTime=0)]
     dump(runtime/(NAME+".model3.json"),model)
     dump(runtime/(NAME+".vtube.json"),hotkey_config(names))
     shutil.copy2(HERE/"LICENSE.md",runtime)

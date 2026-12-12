@@ -30,6 +30,11 @@
 			"Id": "ParamSumireWave",
 			"GroupId": "",
 			"Name": "手振りの手首"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
 		}
 	],
 	"ParameterGroups": [],
