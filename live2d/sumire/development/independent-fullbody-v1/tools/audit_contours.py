@@ -35,6 +35,10 @@ SLEEVE_SKIRT_SECTIONS=[
     ("palm_right_sleeve",7.70,10.88,(145,214,283,505)),
     ("weight_shift_skirt",17.16,21.38,(197,392,435,562)),
 ]
+BOW_HAND_EDGE_SECTIONS=[
+    ("outside_right_hand",14.55,15.84,(210,381,312,532)),
+    ("outside_left_hand",14.55,15.84,(327,381,429,532)),
+]
 LEG_ROWS=(590,625,670,750,805)
 TITLES=[(0,3.32,"名乗り"),(3.32,7.28,"あいさつ  /  指先・袖"),(7.28,11.06,"説明  /  掌と袖口"),
         (11.06,17.12,"おじぎ  /  起き上がりの髪・袖"),(17.12,21.55,"重心移動  /  輪郭と接地"),
@@ -77,6 +81,13 @@ def measure_legs(frame):
         socks.append(int(rows[0]+665))
     return borders,socks
 
+def bow_side_fragments(frame):
+    mask=np.uint8(np.max(np.abs(frame.astype(np.int16)-BG),axis=2)>14)
+    count,_,stats,centers=cv2.connectedComponentsWithStats(mask,8)
+    return [int(stats[i,cv2.CC_STAT_AREA]) for i in range(1,count)
+            if 3<=stats[i,cv2.CC_STAT_AREA]<=150 and 365<centers[i,1]<458
+            and (195<centers[i,0]<246 or 400<centers[i,0]<450)]
+
 def audit(old,new,out,sections,stem,baseline_commit):
     files=[len(list(p.glob("frame-*.png"))) for p in (old,new)]
     assert files==[COUNT,COUNT],files
@@ -91,6 +102,7 @@ def audit(old,new,out,sections,stem,baseline_commit):
     stills=[]
     body_returns={}
     leg_rows=[]
+    fragments={}
     audits_at=[7.00,11.12,17.04,21.46,26.25]
     for i in range(COUNT):
         pair=[read(p,i) for p in (old,new)]
@@ -108,6 +120,10 @@ def audit(old,new,out,sections,stem,baseline_commit):
                     tables[name][variant].append((i,*edge_info(a,b,rect)))
         if stem=="bow-contact" and 15.55<=t<=17.04:
             leg_rows.append((i,*map(measure_legs,pair)))
+        if stem=="bow-hand-edge" and i in (359,360,364,370):
+            before_fragments,after_fragments=map(bow_side_fragments,pair)
+            assert not after_fragments,(i,after_fragments)
+            fragments[str(i)]={"time_s":round(t,4),"areas_before_after":[before_fragments,after_fragments]}
         previous=pair
     rows=[]
     metrics={}
@@ -126,17 +142,21 @@ def audit(old,new,out,sections,stem,baseline_commit):
             rows.append((name,before[0],round(before[0]/FPS,4),before[1],after[1],before[2],after[2]))
         peak_before=max(stages[0],key=lambda row:row[1])[0]
         stills.append((name,peak_before,rect))
-        if stem in ("transition-round2","bow-contact","sleeve-skirt"):
+        if stem in ("transition-round2","bow-contact","sleeve-skirt","bow-hand-edge"):
             peak_after=max(stages[1],key=lambda row:row[1])[0]
             if peak_before!=peak_after:
                 stills.append((name,peak_after,rect))
         if stem=="bow-contact" and name=="right_hand_and_hem":
             stills.append((name,398,rect))
+        if stem=="bow-hand-edge":
+            stills.append((name,360,rect))
     report={
         "baseline_commit":baseline_commit,
         "fps":FPS,"frames":COUNT,"shoe_roi":[210,855,432,940],
         "changed_shoe_frames_before_after":[0,0],"exact_initial_and_final_match":True,
         "body_return_frames":body_returns,"comparison":metrics}
+    if fragments:
+        report["detached_fragments"]=fragments
     if leg_rows:
         leg_stats=[]
         for variant in (1,2):
@@ -217,9 +237,16 @@ if __name__=="__main__":
     revision.add_argument("--repeat",action="store_true",help="Compare the palm entrance and bow recovery against the first revision")
     revision.add_argument("--bow-contact",action="store_true",help="Measure the cuff, hem and planted legs in the bow")
     revision.add_argument("--sleeve-skirt",action="store_true",help="Compare the right sleeve and weight-shift skirt")
+    revision.add_argument("--bow-hand-edge",action="store_true",help="Compare both cuff and skirt boundaries during the bow")
     args=parser.parse_args()
     before,after=args.before.resolve(),args.after.resolve()
-    if args.sleeve_skirt:
+    if args.bow_hand_edge:
+        sections=BOW_HAND_EDGE_SECTIONS
+        stem="bow-hand-edge"
+        commit="5bc7da23df399860844bf411ccf6a3387e492cf5"
+        prior="sumire-sleeve-skirt-before-after-voiced.mp4"
+        result="sumire-bow-hand-edge-before-after-voiced.mp4"
+    elif args.sleeve_skirt:
         sections=SLEEVE_SKIRT_SECTIONS
         stem="sleeve-skirt"
         commit="753b87a406f4d26594117283913bfbdc810f20d4"

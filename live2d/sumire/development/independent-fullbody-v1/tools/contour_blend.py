@@ -208,13 +208,25 @@ class BowLower:
             mask=np.zeros(self.x.shape,dtype=np.uint8)
             for polygon in BOW_HANDS[name]:
                 cv2.fillPoly(mask,[np.asarray(polygon,dtype=np.int32)],255,lineType=cv2.LINE_AA)
-            r,g,b=drawing[:,:,:3].transpose(2,0,1)
-            # The outline masks the overlap with the thigh. Remove adjacent
-            # navy, retaining the painted hand and light fabric of the cuff.
-            fabric=(b-r>.023)&(b-g>.012)&(r<.35)
-            fabric=cv2.erode(np.uint8(fabric),np.ones((3,3),np.uint8))
-            matte=cv2.GaussianBlur(mask.astype(np.float32)/255,(3,3),.60)*(1-fabric)
-            hand_colors[name]=(r>.68)&(r-g>.085)&(g-b>.029)&(drawing[:,:,3]>.98)&(matte>.9)
+            alpha=drawing[:,:,3]
+            color=np.divide(drawing[:,:,:3],alpha[...,None],out=np.zeros_like(drawing[:,:,:3]),
+                            where=alpha[...,None]>.04)
+            r,g,b=color.transpose(2,0,1)
+            skin=(r>.55)&(r-g>.049)&(g-b>.016)
+            cuff=(r>.44)&(g>.41)&(b>.48)&(r-g<.13)&(b-r<.23)
+            solid=np.uint8((skin|cuff)&(mask>128)&(alpha>.50))
+            solid=cv2.morphologyEx(solid,cv2.MORPH_OPEN,np.ones((3,3),np.uint8))
+            solid=cv2.morphologyEx(solid,cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
+            contours,_=cv2.findContours(solid,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_SIMPLE)
+            shapes=np.zeros_like(solid)
+            cv2.drawContours(shapes,[c for c in contours if cv2.contourArea(c)>35],-1,1,cv2.FILLED)
+            # Allow the ink just outside the opaque cuff or hand, without
+            # carrying any of the original navy skirt around either wrist.
+            edge=cv2.dilate(shapes,np.ones((3,3),np.uint8))
+            navy=(b-r>.026)&(b-g>.017)&(r<.44)
+            matte=(mask.astype(np.float32)/255)*edge*(1-np.uint8(navy&~shapes.astype(bool)))
+            matte=cv2.GaussianBlur(matte,(3,3),.55)
+            hand_colors[name]=(r>.68)&(r-g>.085)&(g-b>.029)&(alpha>.98)&(matte>.9)
             self.hands[name]=drawing*matte[...,None]
         reference_skin=np.median(self.hands["neutral"][hand_colors["neutral"],:3],axis=0)
         for name,hand in self.hands.items():
@@ -261,9 +273,26 @@ class BowLower:
         hands=guide.warp(self.hands[donor],self.x+field[:,:,0]*amount,
                          self.y+field[:,:,1]*amount)
         lower=over(lower,hands)
+        alpha=upper[:,:,3]
+        color=np.divide(upper[:,:,:3],alpha[...,None],out=np.zeros_like(upper[:,:,:3]),
+                        where=alpha[...,None]>.04)
+        r,g,b=color.transpose(2,0,1)
+        # The upper original still includes the high outer pleats behind the
+        # forearms. From here down the separate skirt owns those pixels.
+        sides=(self.y>waist[1]-64)&(self.y<waist[1]+28)&(np.abs(self.x-waist[0])>80)
+        old_skirt=sides&(r<.45)&(b-r>.018)&(b-g>.012)&(alpha>.10)
+        fringe=cv2.dilate(np.uint8(old_skirt),np.ones((5,5),np.uint8))>0
+        upper=upper*(~(sides&fringe&(r<.56)))[...,None]
         mix=np.clip((self.y-(waist[1]+1))/27,0,1)[...,None]
         mix=mix*mix*(3-2*mix)
         result=upper*(1-mix)+lower*mix
+        # A faded pleat edge can detach only after the waistband layers are
+        # composed. Clean it on the result, above the painted palms.
+        n,labels,stats,_=cv2.connectedComponentsWithStats(np.uint8(result[:,:,3]>.047),8)
+        specks=[i for i in range(1,n) if stats[i,cv2.CC_STAT_AREA]<240]
+        if specks:
+            tiny=cv2.dilate(np.uint8(np.isin(labels,specks)),np.ones((5,5),np.uint8))>0
+            result=result*(~(sides&tiny))[...,None]
         result[1006:]=self.rest[1006:]
         return result
 

@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[おじぎの両手の外側の比較（音声付き）](preview/sumire-bow-hand-edge-before-after-voiced.mp4) · [15秒付近の拡大](verification/bow-hand-edge-before-after.jpg)
+
 [右袖と重心移動のスカートの比較（音声付き）](preview/sumire-sleeve-skirt-before-after-voiced.mp4) · [検証結果](verification/sleeve-skirt-results.json)
 
 [おじぎの右手・裾・脚の再比較（音声付き）](preview/sumire-bow-contact-before-after-voiced.mp4) · [右手・裾と脚の拡大比較](verification/bow-contact-before-after.jpg) · [脚の測定](verification/bow-contact-legs.tsv)
@@ -75,7 +77,15 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## 手を動かすときの右袖と、重心移動時のスカートの修正
+## おじぎで両手の外側に出る布片の修正
+
+比較元は `5bc7da2`。15秒付近では、手と袖口の切り出しに原画のスカートの縁が入り、前腕の背後にも元のひだが残っていた。手・袖口の切り出しを肌と袖の塗りに合わせ直し、腰の左右ではスカートの外形を専用レイヤーから表示するように調整した。重ね合わせのあとで、前腕の外側に離れて残る小さな布片も除いた。本来のスカートの輪郭と足の描画に使うパーツは引き継いだ。
+
+14.55〜15.84秒を左右に分けて比較した。比較映像は前回と同じ全身画角・24 fps・雨晴はう（ノーマル）の同一AAC音声。左が修正前、右が修正後。再測定は比較元と修正後のCore描画を `tools/audit_contours.py 修正前のフレームフォルダー 修正後のフレームフォルダー --bow-hand-edge` に渡す。[音声付き比較](preview/sumire-bow-hand-edge-before-after-voiced.mp4) · [比較静止画](verification/bow-hand-edge-before-after.jpg) · [フレーム別の値](verification/bow-hand-edge-frames.tsv)
+
+14.958、15.000、15.167、15.417秒の4コマで、両手の外側の検査範囲にあった独立した布片は各コマ2個から0個になった。全631コマで両靴底の検査範囲は開始時と一致し、最後は開始時の正面と全画素一致した。通しモーションの曲線は同一。SDK 5.0 ZIPは参照ファイルを照合した。この版のVTube Studio実機再生は未確認。[測定要約](verification/bow-hand-edge-results.json)
+
+## 手を動かすときの右袖と、重心移動時のスカートの修正（前回）
 
 比較元は `753b87a`。手振り・掌返しの固定胴体 `ArmActionTorso` と動く右袖の切り分けを、肩の縫い目から脇下の透過部分に沿って調整した。元の袖の外周と離れた点を固定胴体から除いた。
 
