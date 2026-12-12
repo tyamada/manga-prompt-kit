@@ -26,6 +26,11 @@ RECOVERY_SECTIONS=[
     ("palm_enter",7.28,8.80,(66,180,330,535)),
     ("bow_rise",15.55,17.04,(90,18,550,810)),
 ]
+BOW_CONTACT_SECTIONS=[
+    ("right_hand_and_hem",16.29,16.92,(180,436,410,592)),
+    ("knees_and_socks",15.55,17.04,(218,570,420,855)),
+]
+LEG_ROWS=(590,625,670,750,805)
 TITLES=[(0,3.32,"名乗り"),(3.32,7.28,"あいさつ  /  指先・袖"),(7.28,11.06,"説明  /  掌と袖口"),
         (11.06,17.12,"おじぎ  /  起き上がりの髪・袖"),(17.12,21.55,"重心移動  /  輪郭と接地"),
         (21.55,26.30,"顔向き  /  髪と眼鏡")]
@@ -47,6 +52,26 @@ def edge_info(a,b,rect):
     fg_b=np.max(np.abs(pb.astype(np.int16)-BG),axis=2)>35
     return bilateral,int(np.logical_xor(fg_a,fg_b).sum())
 
+def measure_legs(frame):
+    sample=frame[np.asarray(LEG_ROWS),220:420].astype(np.int16)
+    paint=np.max(np.abs(sample-BG),axis=2)>24
+    borders=[]
+    for row in paint:
+        for start,stop in ((0,100),(100,200)):
+            columns=np.flatnonzero(row[start:stop])+start+220
+            assert len(columns)>20,columns
+            borders.extend((int(columns[0]),int(columns[-1])))
+    # Median of interior columns avoids the sock rim, the knee ink and the
+    # antialiased outer pixels when finding the height of each sock opening.
+    socks=[]
+    for x0,x1 in ((270,288),(350,368)):
+        band=frame[665:750,x0:x1].astype(np.int16)
+        navy=((band[:,:,0]<130)&(band[:,:,2]-band[:,:,0]>10)).mean(axis=1)>.65
+        rows=np.flatnonzero(np.convolve(navy.astype(int),np.ones(6,dtype=int),mode="valid")==6)
+        assert len(rows)>0
+        socks.append(int(rows[0]+665))
+    return borders,socks
+
 def audit(old,new,out,sections,stem,baseline_commit):
     files=[len(list(p.glob("frame-*.png"))) for p in (old,new)]
     assert files==[COUNT,COUNT],files
@@ -60,6 +85,7 @@ def audit(old,new,out,sections,stem,baseline_commit):
     previous=begin
     stills=[]
     body_returns={}
+    leg_rows=[]
     audits_at=[7.00,11.12,17.04,21.46,26.25]
     for i in range(COUNT):
         pair=[read(p,i) for p in (old,new)]
@@ -75,6 +101,8 @@ def audit(old,new,out,sections,stem,baseline_commit):
             if s<=t<=e:
                 for variant,(a,b) in enumerate(zip(previous,pair)):
                     tables[name][variant].append((i,*edge_info(a,b,rect)))
+        if stem=="bow-contact" and 15.55<=t<=17.04:
+            leg_rows.append((i,*map(measure_legs,pair)))
         previous=pair
     rows=[]
     metrics={}
@@ -93,15 +121,38 @@ def audit(old,new,out,sections,stem,baseline_commit):
             rows.append((name,before[0],round(before[0]/FPS,4),before[1],after[1],before[2],after[2]))
         peak_before=max(stages[0],key=lambda row:row[1])[0]
         stills.append((name,peak_before,rect))
-        if stem=="transition-round2":
+        if stem in ("transition-round2","bow-contact"):
             peak_after=max(stages[1],key=lambda row:row[1])[0]
             if peak_before!=peak_after:
                 stills.append((name,peak_after,rect))
-    (out/f"{stem}-results.json").write_text(json.dumps({
+        if stem=="bow-contact" and name=="right_hand_and_hem":
+            stills.append((name,398,rect))
+    report={
         "baseline_commit":baseline_commit,
         "fps":FPS,"frames":COUNT,"shoe_roi":[210,855,432,940],
         "changed_shoe_frames_before_after":[0,0],"exact_initial_and_final_match":True,
-        "body_return_frames":body_returns,"comparison":metrics},indent=2)+"\n",encoding="utf-8")
+        "body_return_frames":body_returns,"comparison":metrics}
+    if leg_rows:
+        leg_stats=[]
+        for variant in (1,2):
+            edges=np.array([row[variant][0] for row in leg_rows])
+            socks=np.array([row[variant][1] for row in leg_rows])
+            leg_stats.append({
+                "largest_adjacent_edge_step_px":int(np.abs(np.diff(edges,axis=0)).max()),
+                "largest_adjacent_width_step_px":int(np.abs(np.diff(edges[:,1::2]-edges[:,::2],axis=0)).max()),
+                "largest_adjacent_sock_top_step_px":int(np.abs(np.diff(socks,axis=0)).max()),
+                "sock_top_peak_to_peak_right_left_px":np.ptp(socks,axis=0).tolist(),
+            })
+        report["leg_geometry"]={"rows_y":LEG_ROWS,"before":leg_stats[0],"after":leg_stats[1]}
+        with (out/"bow-contact-legs.tsv").open("w",encoding="utf-8",newline="") as f:
+            writer=csv.writer(f,delimiter="\t",lineterminator="\n")
+            fields=[f"{side}_{edge}_at_y{y}" for y in LEG_ROWS
+                    for side in ("right","left") for edge in ("left_edge","right_edge")]
+            fields+=["right_sock_top_y","left_sock_top_y"]
+            writer.writerow(["frame","time_s",*(f"{variant}_{name}" for variant in ("before","after") for name in fields)])
+            writer.writerows([i,round(i/FPS,4),*a[0],*a[1],*b[0],*b[1]] for i,a,b in leg_rows)
+        print(json.dumps(report["leg_geometry"],indent=2))
+    (out/f"{stem}-results.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
     with (out/f"{stem}-frames.tsv").open("w",encoding="utf-8",newline="") as f:
         writer=csv.writer(f,delimiter="\t",lineterminator="\n")
         writer.writerow(("section","frame","time_s","edge_before","edge_after","silhouette_before","silhouette_after"))
@@ -157,10 +208,18 @@ if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("before",type=Path)
     parser.add_argument("after",type=Path)
-    parser.add_argument("--repeat",action="store_true",help="Compare the palm entrance and bow recovery against the first revision")
+    revision=parser.add_mutually_exclusive_group()
+    revision.add_argument("--repeat",action="store_true",help="Compare the palm entrance and bow recovery against the first revision")
+    revision.add_argument("--bow-contact",action="store_true",help="Measure the cuff, hem and planted legs in the bow")
     args=parser.parse_args()
     before,after=args.before.resolve(),args.after.resolve()
-    if args.repeat:
+    if args.bow_contact:
+        sections=BOW_CONTACT_SECTIONS
+        stem="bow-contact"
+        commit="2a8f260b09d697133e9ab920044202be511b4790"
+        prior="sumire-palm-and-bow-before-after-voiced.mp4"
+        result="sumire-bow-contact-before-after-voiced.mp4"
+    elif args.repeat:
         sections=RECOVERY_SECTIONS
         stem="transition-round2"
         commit="abe8b7449b68f9268ea041d205145e74baab3ca5"

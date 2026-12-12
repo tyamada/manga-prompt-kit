@@ -171,6 +171,98 @@ def face_marks(id,landmarks):
 def gaussian(a,b,width):
     return np.exp(-((a[:,None,:]-b[None,:,:])**2).sum(axis=2)/(2*width**2))
 
+BOW_HANDS={
+    "neutral":(
+        [(162,472),(240,472),(229,527),(209,543),(201,564),(201,586),(187,617),(167,615),(159,583)],
+        [(529,472),(605,472),(614,579),(602,618),(580,620),(568,599),(551,555),(536,533)]),
+    "bow-01":(
+        [(258,467),(333,467),(340,555),(339,598),(329,637),(320,640),(304,625),(289,598),(280,565),(263,516)],
+        [(429,467),(512,467),(512,518),(489,558),(482,600),(457,639),(435,639),(427,624),(425,591),(436,548)]),
+    "bow-02":(
+        [(254,467),(338,467),(339,549),(337,582),(347,637),(345,662),(333,664),(314,644),(298,605),(287,568),(265,530)],
+        [(426,467),(504,467),(503,532),(477,566),(472,602),(454,646),(437,664),(422,663),(411,645),(412,609),(424,569)]),
+    "bow-03":(
+        [(260,467),(344,467),(365,562),(367,598),(380,640),(379,678),(367,682),(350,667),(328,632),(317,592),(303,556),(278,529)],
+        [(428,467),(513,467),(501,529),(480,553),(466,590),(461,630),(437,672),(417,682),(404,676),(397,654),(400,618),(414,573)]),
+    "bow-04":(
+        [(250,467),(329,467),(345,536),(344,567),(353,598),(360,645),(354,667),(338,665),(317,642),(300,608),(293,569),(275,531)],
+        [(426,467),(501,467),(498,529),(477,559),(469,593),(458,626),(443,650),(430,666),(416,662),(407,645),(410,602),(424,565)]),
+}
+
+
+class BowLower:
+    """Composite distinct foreground hands, skirt and planted legs."""
+
+    def __init__(self,guide,drawings,marks):
+        self.guide=guide
+        self.x,self.y=guide.x,guide.y
+        self.marks=marks
+        self.hands={}
+        hand_colors={}
+        for name,drawing in drawings.items():
+            mask=np.zeros(self.x.shape,dtype=np.uint8)
+            for polygon in BOW_HANDS[name]:
+                cv2.fillPoly(mask,[np.asarray(polygon,dtype=np.int32)],255,lineType=cv2.LINE_AA)
+            r,g,b=drawing[:,:,:3].transpose(2,0,1)
+            # The outline masks the overlap with the thigh. Remove adjacent
+            # navy, retaining the painted hand and light fabric of the cuff.
+            fabric=(b-r>.023)&(b-g>.012)&(r<.35)
+            fabric=cv2.erode(np.uint8(fabric),np.ones((3,3),np.uint8))
+            matte=cv2.GaussianBlur(mask.astype(np.float32)/255,(3,3),.60)*(1-fabric)
+            hand_colors[name]=(r>.68)&(r-g>.085)&(g-b>.029)&(drawing[:,:,3]>.98)&(matte>.9)
+            self.hands[name]=drawing*matte[...,None]
+        reference_skin=np.median(self.hands["neutral"][hand_colors["neutral"],:3],axis=0)
+        for name,hand in self.hands.items():
+            skin=hand_colors[name]
+            offset=np.clip(reference_skin-np.median(hand[skin,:3],axis=0),-.04,.04)
+            weight=cv2.GaussianBlur(skin.astype(np.float32),(9,9),2)
+            hand[:,:,:3]=np.clip(hand[:,:,:3]+offset*weight[...,None],0,hand[:,:,3:4])
+
+        neutral=drawings["neutral"]
+        r,g,b=neutral[:,:,:3].transpose(2,0,1)
+        navy=(b-r>.018)&(b-g>.009)&(r<.35)&(neutral[:,:,3]>.55)&(self.y>=492)&(self.y<650)
+        hem=np.where(navy,self.y,0).max(axis=0)
+        skirt=(self.x>=247)&(self.x<=522)&(self.y>=487)&(self.y<=hem[None,:]+1)
+        self.skirt=neutral*skirt[...,None]
+        # Extend the registered thigh paint under the lifted skirt hem.
+        thigh_y=np.maximum(self.y,646+(self.y-646)*.12)
+        legs=guide.warp(neutral,self.x,thigh_y)
+        self.legs=legs*((self.y>=562)&(self.x>266)&(self.x<502))[...,None]
+        self.rest=neutral
+
+    def stitch(self,upper,start,end,t):
+        guide=self.guide
+        left,right=self.marks[start],self.marks[end]
+        waist=left["waist"]*(1-t)+right["waist"]*t
+        bow=(start!="neutral")*(1-t)+(end!="neutral")*t
+        skirt=guide.warp(self.skirt,
+                         384+(self.x-waist[0])/(1-.065*bow),
+                         487.5+(self.y-waist[1])/(1+.065*bow))
+        fade=np.clip((1006-self.y)/176,0,1)
+        side=np.clip((self.x-374)/20,0,1)
+        knees=[]
+        for name in ("knee_R","knee_L"):
+            target=left[name]*(1-t)+right[name]*t
+            knees.append(np.clip(target-self.marks["neutral"][name],[-7,-5],[7,5]))
+        dx=(knees[0][0]*(1-side)+knees[1][0]*side)*fade
+        dy=(knees[0][1]*(1-side)+knees[1][1]*side)*fade
+        legs=guide.warp(self.legs,self.x-dx,self.y-dy)
+        lower=over(legs,skirt)
+
+        # Carry one hand drawing to the common wrist position so its color
+        # follows the hand, independent of what passes underneath.
+        field,_,_=guide.fields(left,right,t)
+        donor,amount=(start,-t) if t<.5 else (end,1-t)
+        hands=guide.warp(self.hands[donor],self.x+field[:,:,0]*amount,
+                         self.y+field[:,:,1]*amount)
+        lower=over(lower,hands)
+        mix=np.clip((self.y-(waist[1]+1))/27,0,1)[...,None]
+        mix=mix*mix*(3-2*mix)
+        result=upper*(1-mix)+lower*mix
+        result[1006:]=self.rest[1006:]
+        return result
+
+
 class Guide:
     def __init__(self,shape,face=False,arm=False):
         self.h,self.w=shape
@@ -258,29 +350,6 @@ class Guide:
             head=left if t<.46 else right
             output=output*(1-head_weight)+head*head_weight
 
-            # The changing split between the wrists and hem can enclose a
-            # small gap in the interpolated silhouette. Fill only newly
-            # enclosed gaps; leave the open space between the legs intact.
-            material=(output[:,:,3]>.5).astype(np.uint8)
-            n,labels,stats,centroids=cv2.connectedComponentsWithStats(1-material,8)
-            holes=[index for index in range(1,n)
-                   if 13<=stats[index,cv2.CC_STAT_AREA]<=4000
-                   and 430<centroids[index,1]<810
-                   and not np.any((left[:,:,3]<.5)&(right[:,:,3]<.5)&(labels==index)
-                                  & (self.y>760))]
-            if holes:
-                opening=np.isin(labels,holes).astype(np.uint8)
-                rgb=output[:,:,:3]
-                red,green,blue=rgb.transpose(2,0,1)
-                skin=(output[:,:,3]>.98)&(red>.62)&(red-green>.05)&(green-blue>.02)&(self.y>430)&(self.y<810)
-                _,nearest=cv2.distanceTransformWithLabels(
-                    np.uint8(~skin),cv2.DIST_L2,5,labelType=cv2.DIST_LABEL_PIXEL)
-                pixels=np.zeros((nearest.max()+1,3),dtype=np.float32)
-                pixels[nearest[skin]]=rgb[skin]
-                close=cv2.dilate(skin.astype(np.uint8),np.ones((25,25),np.uint8))
-                target=(opening>0)&(close>0)
-                output[target,:3]=pixels[nearest[target]]
-                output[target,3]=1
             output[1006:]=a[1006:]
             yield output
 

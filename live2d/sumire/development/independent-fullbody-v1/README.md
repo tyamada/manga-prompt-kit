@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[おじぎの右手・裾・脚の再比較（音声付き）](preview/sumire-bow-contact-before-after-voiced.mp4) · [右手・裾と脚の拡大比較](verification/bow-contact-before-after.jpg) · [脚の測定](verification/bow-contact-legs.tsv)
+
 [掌返しの入り・おじぎの起き上がりの再比較（音声付き）](preview/sumire-palm-and-bow-before-after-voiced.mp4) · [輪郭の拡大比較](verification/transition-round2-before-after.jpg) · [測定結果](verification/transition-round2-results.json)
 
 [指先・袖・髪の補間修正前後（音声付き）](preview/sumire-contour-before-after-voiced.mp4) · [修正前後の拡大比較](verification/contour-before-after.jpg) · [輪郭と接地の測定](verification/contour-results.json)
@@ -71,7 +73,19 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## 掌返しの入りと、おじぎの起き上がりの再調整
+## おじぎの右手・裾と脚の再調整
+
+比較元は `2a8f260`。16.6秒付近では、右手と裾が重なった姿勢と離れた姿勢を一枚の画像として補間していたため、手の陰影と裾の色が太もも側に短くにじんでいた。16秒付近では、靴底の位置が一定でも、姿勢ごとに異なる脚の絵を補間することで膝の輪郭と靴下の上端が揺れていた。
+
+原画から手と袖口を切り分け、手首の対応点を通して、独立した裾と脚の手前に重ねた。手の色は基準正面に合わせ、指の線は原画から引き継いだ。脚は採用正面原画の太ももと靴下を共通にし、裾の下に隠れる部分まで延長した。膝の移動は原画の座標を参照し、最大で左右7 px、上下5 px（768×1152の制作座標）に抑え、足首に向かって移動量がゼロになるようにした。既存の通しモーションは同じ曲線を使用した。
+
+再測定は比較元と修正後を同じCore設定で書き出し、`tools/audit_contours.py 修正前のフレームフォルダー 修正後のフレームフォルダー --bow-contact` を実行する。24 fpsの固定全身画角で、左が修正前、右が修正後。雨晴はう（ノーマル）の音声は前回のAACと同一。[音声付き比較](preview/sumire-bow-contact-before-after-voiced.mp4) · [フレーム別輪郭測定](verification/bow-contact-frames.tsv) · [測定要約](verification/bow-contact-results.json)
+
+Cubism Coreの拡大確認で、16.58秒付近にあった右手と裾の間の白っぽいにじみが消えた。16.29〜16.92秒の右手と裾では、隣接フレーム間の外形変化の最大値が4,289→2,438画素だった。裾から手が離れる際の指の向きには短い切り替わりが残る。[拡大比較](verification/bow-contact-before-after.jpg)
+
+15.55〜17.04秒の35コマで、脚の幅が隣接コマ間で変わった最大値は16→2 px、靴下上端の一コマの上下移動は4→1 px。起き上がり区間全体での靴下上端の高さの変動幅は右10→4 px、左11→4 px。両靴底の検査範囲は全631コマで変化せず、4動作からの待機復帰を確認した。通しの開始と終了は正面の全画素が一致した。SDK 5.0 ZIPはモデルが参照する18ファイルをランタイムと照合した。この版のVTube Studio実機再生は未確認。[脚の座標と靴下上端](verification/bow-contact-legs.tsv)
+
+## 掌返しの入りと、おじぎの起き上がりの再調整（前回）
 
 比較元は指先・袖・髪を修正した `abe8b74`。掌返しの入りでは、右腕を腰の前に運ぶ区間に時間と中間コマを配分した。おじぎは深い礼を保つ時間を調整して起き上がりの補間を増やした。起き上がりの外周は連続して補間し、髪・顔・袖の線がずれる箇所は局所的に片方の原画を優先した。襟元から手首・裾へ段階的に切り替え、全身の原画が同じコマで入れ替わるのを抑えた。全身の動作画像は101から122段階に増やした。
 

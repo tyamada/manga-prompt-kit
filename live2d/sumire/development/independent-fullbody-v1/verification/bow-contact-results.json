@@ -1,0 +1,111 @@
+{
+  "baseline_commit": "2a8f260b09d697133e9ab920044202be511b4790",
+  "fps": 24,
+  "frames": 631,
+  "shoe_roi": [
+    210,
+    855,
+    432,
+    940
+  ],
+  "changed_shoe_frames_before_after": [
+    0,
+    0
+  ],
+  "exact_initial_and_final_match": true,
+  "body_return_frames": {
+    "168": 7.0,
+    "267": 11.125,
+    "409": 17.0417,
+    "515": 21.4583,
+    "630": 26.25
+  },
+  "comparison": {
+    "right_hand_and_hem": {
+      "window_s": [
+        16.29,
+        16.92
+      ],
+      "roi": [
+        180,
+        436,
+        410,
+        592
+      ],
+      "frames_evaluated": 16,
+      "edge_change_mean_before_after": [
+        5870.1,
+        3061.9
+      ],
+      "edge_change_p90_before_after": [
+        10870.0,
+        6629.0
+      ],
+      "edge_change_max_before_after": [
+        13415,
+        8986
+      ],
+      "silhouette_change_max_before_after": [
+        4289,
+        2438
+      ]
+    },
+    "knees_and_socks": {
+      "window_s": [
+        15.55,
+        17.04
+      ],
+      "roi": [
+        218,
+        570,
+        420,
+        855
+      ],
+      "frames_evaluated": 35,
+      "edge_change_mean_before_after": [
+        1175.7,
+        888.7
+      ],
+      "edge_change_p90_before_after": [
+        2568.2,
+        2059.6
+      ],
+      "edge_change_max_before_after": [
+        3587,
+        2735
+      ],
+      "silhouette_change_max_before_after": [
+        1605,
+        909
+      ]
+    }
+  },
+  "leg_geometry": {
+    "rows_y": [
+      590,
+      625,
+      670,
+      750,
+      805
+    ],
+    "before": {
+      "largest_adjacent_edge_step_px": 12,
+      "largest_adjacent_width_step_px": 16,
+      "largest_adjacent_sock_top_step_px": 4,
+      "sock_top_peak_to_peak_right_left_px": [
+        10,
+        11
+      ]
+    },
+    "after": {
+      "largest_adjacent_edge_step_px": 2,
+      "largest_adjacent_width_step_px": 2,
+      "largest_adjacent_sock_top_step_px": 1,
+      "sock_top_peak_to_peak_right_left_px": [
+        4,
+        4
+      ]
+    }
+  },
+  "same_aac_audio_sha256": "a442312068e344fd7402765769997f86ea34f5260b970b3cbc97ebd8b074e6af"
+}
