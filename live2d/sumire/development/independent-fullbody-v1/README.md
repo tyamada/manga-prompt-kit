@@ -6,6 +6,8 @@
 
 [5.792〜5.917秒のコマ送り比較](verification/wave-grip-eased-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-eased-close-detail.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
 
+[VTube Studio実機の前後比較動画](preview/vts-wave-before-after.mp4) · [実機の指先と袖口のコマ送り](verification/vts-wave-close-frames.jpg) · [実機の全身コマ送り](verification/vts-wave-fullbody-frames.jpg)
+
 [腕を下ろすときの握り込みの3画面比較](preview/sumire-wave-grip-original-before-after.mp4) · [原画・修正前・修正後の拡大](verification/wave-grip-original-before-after.jpg)
 
 [手首と指先の比較（音声付き）](preview/sumire-wrist-fingers-before-after-voiced.mp4) · [原画・修正前・修正後の拡大比較](verification/wrist-fingers-original-comparison.jpg)
@@ -93,7 +95,13 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 Cubism Coreの24 fps描画を固定画角で比較した。手首の位置と回転をそろえて1コマ前との輪郭差を測ると、5.792秒で701→687となり、増加前の686に近づいた。5.750秒は718→718、5.833秒は676→675、5.875秒は593→583、5.917秒は323→320。画面座標での差は5.792秒で2071→2069画素だった。[同じ画角のコマ送り](verification/wave-grip-eased-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-eased-close-detail.jpg) · [フレーム別の測定](verification/wave-grip-eased-frames.tsv)
 
-手首の位置と回転は測定範囲で一致し、袖口との接続は手振り84コマと中間値327入力で確認した。手の素材同士の重複は0画素だった。6.250秒で原画の握り込みを使う姿勢と手を緩める区間は比較元と全画素で一致した。靴底は全631コマで比較元と一致し、最終コマは開始時の正面と一致した。SDK 5.0 ZIPの参照は照合済み。この修正のVTube Studio実機再生は未確認。[検証結果](verification/wave-grip-eased-check.json)
+Cubism Coreでは手首の位置と回転が測定範囲で一致し、袖口との接続は手振り84コマと中間値327入力で確認した。手の素材同士の重複は0画素だった。6.250秒で原画の握り込みを使う姿勢と手を緩める区間は比較元と全画素で一致した。靴底は全631コマで比較元と一致し、最終コマは開始時の正面と一致した。SDK 5.0 ZIPの参照は照合済み。[検証結果](verification/wave-grip-eased-check.json)
+
+### VTube Studioでの手振り確認
+
+Windows Steam版VTube Studio 1.35.10で、修正前 `de7cc7c` と修正後 `2efeea5` のSDK 5.0ランタイムを同じ位置と倍率で読み込み、`FullShowcase` を再生した。手振りの入りから、手首を回して握りながら腕を下ろし、約6.83秒で正面の待機姿勢へ戻るまでを確認した。公式APIの測定は修正前375点、修正後372点。待機区間では両版とも `ParamSumireGesture` と `ParamSumireWave` が0に戻った。[測定結果](verification/vts-wave-measurements.json)
+
+5.792〜5.917秒の固定拡大では、手首が回りながら指が順に曲がり、袖口との間に目立つ隙間や二重輪郭は見えなかった。5.792秒の修正前後の差は実機映像では小さい。各ラベルはモーション上の時刻を示し、姿勢パラメータから時刻を推定して最も近い収録コマを並べた。確認範囲はアプリ内のモーション再生で、実カメラ・実マイクへの追従は未確認。比較映像は無音。[実機の前後比較動画](preview/vts-wave-before-after.mp4) · [指先と袖口のコマ送り](verification/vts-wave-close-frames.jpg) · [手振りから待機までの全身コマ送り](verification/vts-wave-fullbody-frames.jpg)
 
 ## 握り込み始めの指先を再調整（前回）
 

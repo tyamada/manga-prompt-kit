@@ -1,0 +1,229 @@
+{
+  "app": "Steam VTube Studio 1.35.10",
+  "fixed_crop_1160x1870": true,
+  "before_commit": "de7cc7c",
+  "after_commit": "2efeea5",
+  "timing": "nearest screen capture; motion time estimated from the measured gesture parameter",
+  "variants": {
+    "before": {
+      "app_parameter_samples": 375,
+      "capture_frames": 617,
+      "median_capture_frame_interval_ms": 16.67,
+      "motion_alignment_median_error_ms": 1.97,
+      "pose_samples": [
+        {
+          "requested_motion_s": 3.167,
+          "capture_motion_s": 3.166,
+          "capture_frame": 264,
+          "nearest_API_gesture": 0.0
+        },
+        {
+          "requested_motion_s": 4.208,
+          "capture_motion_s": 4.216,
+          "capture_frame": 324,
+          "nearest_API_gesture": 10.71303
+        },
+        {
+          "requested_motion_s": 4.958,
+          "capture_motion_s": 4.966,
+          "capture_frame": 369,
+          "nearest_API_gesture": 16.94148
+        },
+        {
+          "requested_motion_s": 5.125,
+          "capture_motion_s": 5.1327,
+          "capture_frame": 379,
+          "nearest_API_gesture": 17.0
+        },
+        {
+          "requested_motion_s": 5.375,
+          "capture_motion_s": 5.3827,
+          "capture_frame": 394,
+          "nearest_API_gesture": 17.0
+        },
+        {
+          "requested_motion_s": 5.7083,
+          "capture_motion_s": 5.716,
+          "capture_frame": 414,
+          "nearest_API_gesture": 17.16765
+        },
+        {
+          "requested_motion_s": 5.75,
+          "capture_motion_s": 5.7493,
+          "capture_frame": 416,
+          "nearest_API_gesture": 17.73681
+        },
+        {
+          "requested_motion_s": 5.7917,
+          "capture_motion_s": 5.7993,
+          "capture_frame": 419,
+          "nearest_API_gesture": 17.88665
+        },
+        {
+          "requested_motion_s": 5.8333,
+          "capture_motion_s": 5.8327,
+          "capture_frame": 421,
+          "nearest_API_gesture": 18.33618
+        },
+        {
+          "requested_motion_s": 5.875,
+          "capture_motion_s": 5.8827,
+          "capture_frame": 424,
+          "nearest_API_gesture": 18.63586
+        },
+        {
+          "requested_motion_s": 5.9167,
+          "capture_motion_s": 5.916,
+          "capture_frame": 426,
+          "nearest_API_gesture": 19.23522
+        },
+        {
+          "requested_motion_s": 5.9583,
+          "capture_motion_s": 5.966,
+          "capture_frame": 429,
+          "nearest_API_gesture": 19.5349
+        },
+        {
+          "requested_motion_s": 6.0,
+          "capture_motion_s": 5.9993,
+          "capture_frame": 431,
+          "nearest_API_gesture": 19.83458
+        },
+        {
+          "requested_motion_s": 6.25,
+          "capture_motion_s": 6.266,
+          "capture_frame": 445,
+          "nearest_API_gesture": 22.09861
+        },
+        {
+          "requested_motion_s": 6.792,
+          "capture_motion_s": 6.7993,
+          "capture_frame": 475,
+          "nearest_API_gesture": 27.8539
+        },
+        {
+          "requested_motion_s": 7.083,
+          "capture_motion_s": 7.0827,
+          "capture_frame": 492,
+          "nearest_API_gesture": 0.0
+        }
+      ],
+      "wave_range": [
+        -0.8249,
+        0.8283
+      ],
+      "gesture_max_before_return": 27.9317,
+      "neutral_samples": 11
+    },
+    "after": {
+      "app_parameter_samples": 372,
+      "capture_frames": 621,
+      "median_capture_frame_interval_ms": 16.67,
+      "motion_alignment_median_error_ms": 1.57,
+      "pose_samples": [
+        {
+          "requested_motion_s": 3.167,
+          "capture_motion_s": 3.1673,
+          "capture_frame": 258,
+          "nearest_API_gesture": 0.0
+        },
+        {
+          "requested_motion_s": 4.208,
+          "capture_motion_s": 4.2007,
+          "capture_frame": 318,
+          "nearest_API_gesture": 10.78566
+        },
+        {
+          "requested_motion_s": 4.958,
+          "capture_motion_s": 4.9507,
+          "capture_frame": 363,
+          "nearest_API_gesture": 17.0
+        },
+        {
+          "requested_motion_s": 5.125,
+          "capture_motion_s": 5.1173,
+          "capture_frame": 373,
+          "nearest_API_gesture": 17.0
+        },
+        {
+          "requested_motion_s": 5.375,
+          "capture_motion_s": 5.3673,
+          "capture_frame": 388,
+          "nearest_API_gesture": 17.0
+        },
+        {
+          "requested_motion_s": 5.7083,
+          "capture_motion_s": 5.7007,
+          "capture_frame": 408,
+          "nearest_API_gesture": 17.21907
+        },
+        {
+          "requested_motion_s": 5.75,
+          "capture_motion_s": 5.7507,
+          "capture_frame": 411,
+          "nearest_API_gesture": 17.51876
+        },
+        {
+          "requested_motion_s": 5.7917,
+          "capture_motion_s": 5.784,
+          "capture_frame": 413,
+          "nearest_API_gesture": 17.96827
+        },
+        {
+          "requested_motion_s": 5.8333,
+          "capture_motion_s": 5.834,
+          "capture_frame": 416,
+          "nearest_API_gesture": 18.26796
+        },
+        {
+          "requested_motion_s": 5.875,
+          "capture_motion_s": 5.8673,
+          "capture_frame": 418,
+          "nearest_API_gesture": 18.71915
+        },
+        {
+          "requested_motion_s": 5.9167,
+          "capture_motion_s": 5.9173,
+          "capture_frame": 421,
+          "nearest_API_gesture": 19.01883
+        },
+        {
+          "requested_motion_s": 5.9583,
+          "capture_motion_s": 5.9507,
+          "capture_frame": 423,
+          "nearest_API_gesture": 19.46835
+        },
+        {
+          "requested_motion_s": 6.0,
+          "capture_motion_s": 6.0007,
+          "capture_frame": 426,
+          "nearest_API_gesture": 19.76802
+        },
+        {
+          "requested_motion_s": 6.25,
+          "capture_motion_s": 6.2507,
+          "capture_frame": 440,
+          "nearest_API_gesture": 22.19854
+        },
+        {
+          "requested_motion_s": 6.792,
+          "capture_motion_s": 6.784,
+          "capture_frame": 472,
+          "nearest_API_gesture": 27.93167
+        },
+        {
+          "requested_motion_s": 7.083,
+          "capture_motion_s": 7.084,
+          "capture_frame": 490,
+          "nearest_API_gesture": 0.0
+        }
+      ],
+      "wave_range": [
+        -0.844,
+        0.8066
+      ],
+      "gesture_max_before_return": 27.9317,
+      "neutral_samples": 12
+    }
+  }
+}
