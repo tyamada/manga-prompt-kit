@@ -13,4 +13,14 @@ Cubism Coreで全82フレームを照合しました。0.97秒の手首と2.00�
 
 `source/prepare_v8.py <v5中間出力> <v8作業先>` でv7の構成を再生成し、手の返しを調整します。`source/build.ps1` でCMO3とMOC3を書き出し、`source/verify_v8.py <v8作業先> <Cubismのapp>` で比較資料を生成します。比較動画は無音です。
 
+## 顔向き・表情の原画比較
+
+[5方向の輪郭と耳の重ね合わせ](preview/five-angle-original-overlay.png) · [表情原画と試作v8の5方向](preview/five-angle-expression-originals.png) · [計測値](preview/five-angle-original-measurements.json)
+
+顔向き原画は頭頂・顎の高さとリボンの位置を基準に揃え、試作v8をCubism Coreの固定画角で描画しました。頬・顎脇の横差は計測点で最大3 px、顎先の横差は最大1 pxです。＋16°では原画で隠れる奥側の耳の肌色が試作にわずかに残り、左右端では前髪と目元の向きにも差があります。耳の面積は、耳周辺の範囲内で肌色を抽出した目安です。数値は640×960 pxの描画座標で、輪郭点は試作v5との顔部分の画素差がRGB各1以内であることを確認したうえで引き継ぎました。
+
+表情原画は正面の決め形を使いました。正面同士では「静かに驚く」の丸い開口と目の見開き、「安心して笑う」の口角、「少し考える」の視線の上がり方が原画より控えめです。左右4方向は試作で同じ表情を適用したときの見え方を並べました。
+
+`source/compare_expression_originals.py <描画作業先> <Cubismのapp>` で比較画像と計測値を生成できます。
+
 瀬尾凪 / こまいろ日和 / [CC BY 4.0](../../LICENSE.md)

@@ -15,11 +15,7 @@ ANGLES=(-16,-8,0,8,16)
 CAPTIONS=("画面左・大","画面左・小","正面","画面右・小","画面右・大")
 
 
-def main():
-    parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("work",type=Path)
-    parser.add_argument("cubism",type=Path)
-    args=parser.parse_args()
+def render_expressions(work, cubism):
     runtime=ROOT/"runtime"
     model=json.loads(next(runtime.glob("*.model3.json")).read_text(encoding="utf-8"))
     expressions=[("通常顔",{})]
@@ -28,8 +24,16 @@ def main():
         controls={param["Id"]:param["Value"] for param in preset["Parameters"]}
         expressions.append((entry["Name"],controls))
     rows=[tracking.row(ParamAngleX=x,**values) for _,values in expressions for x in ANGLES]
-    work=args.work.resolve()
-    frames=tracking.render(runtime,rows,work,work,args.cubism,"v8-five-angle-expressions")
+    frames=tracking.render(runtime,rows,work,work,cubism,"v8-five-angle-expressions")
+    return expressions, frames
+
+
+def main():
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("work",type=Path)
+    parser.add_argument("cubism",type=Path)
+    args=parser.parse_args()
+    expressions, frames = render_expressions(args.work.resolve(), args.cubism)
     xstep,ystep=252,315
     canvas=Image.new("RGB",(xstep*5+20,ystep*len(expressions)+105),BG)
     draw=ImageDraw.Draw(canvas)
