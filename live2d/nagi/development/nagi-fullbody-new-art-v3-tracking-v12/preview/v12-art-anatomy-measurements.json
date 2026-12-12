@@ -1,0 +1,1477 @@
+{
+  "camera_canvas_px": [
+    640,
+    960
+  ],
+  "torso_common_crop_xyxy": [
+    215,
+    187,
+    433,
+    269
+  ],
+  "notes": {
+    "eyes": "Centroid and area of detected violet pixels near each registered iris, not the physical iris size.",
+    "mouth": "Largest contiguous mouth-ink region in the surprise preset; visual comparison used for faint closed lips.",
+    "torso": "Neck at y200, garment edges at y235 and y250. Collar V read visually, ribbon measured in common visible crop.",
+    "references": "Registered directional drawings, with composited facial expression art for the three non-neutral presets."
+  },
+  "face": [
+    {
+      "angle_x": -16,
+      "expression": "通常顔",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 34,
+          "center_xy": [
+            277.85,
+            138.03
+          ]
+        },
+        "v12": {
+          "pixels": 24,
+          "center_xy": [
+            275.25,
+            138.04
+          ]
+        },
+        "center_delta_xy": [
+          -2.6,
+          0.01
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 41,
+          "center_xy": [
+            309.46,
+            137.8
+          ]
+        },
+        "v12": {
+          "pixels": 34,
+          "center_xy": [
+            310.26,
+            137.97
+          ]
+        },
+        "center_delta_xy": [
+          0.8,
+          0.17
+        ]
+      }
+    },
+    {
+      "angle_x": -8,
+      "expression": "通常顔",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 31,
+          "center_xy": [
+            294.0,
+            137.65
+          ]
+        },
+        "v12": {
+          "pixels": 41,
+          "center_xy": [
+            296.9,
+            137.56
+          ]
+        },
+        "center_delta_xy": [
+          2.9,
+          -0.09
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 38,
+          "center_xy": [
+            333.37,
+            137.21
+          ]
+        },
+        "v12": {
+          "pixels": 34,
+          "center_xy": [
+            333.5,
+            136.56
+          ]
+        },
+        "center_delta_xy": [
+          0.13,
+          -0.65
+        ]
+      }
+    },
+    {
+      "angle_x": 0,
+      "expression": "通常顔",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 46,
+          "center_xy": [
+            301.83,
+            137.8
+          ]
+        },
+        "v12": {
+          "pixels": 41,
+          "center_xy": [
+            302.0,
+            138.51
+          ]
+        },
+        "center_delta_xy": [
+          0.17,
+          0.71
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 51,
+          "center_xy": [
+            343.84,
+            137.94
+          ]
+        },
+        "v12": {
+          "pixels": 31,
+          "center_xy": [
+            343.94,
+            138.61
+          ]
+        },
+        "center_delta_xy": [
+          0.1,
+          0.67
+        ]
+      }
+    },
+    {
+      "angle_x": 8,
+      "expression": "通常顔",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 52,
+          "center_xy": [
+            306.83,
+            137.81
+          ]
+        },
+        "v12": {
+          "pixels": 40,
+          "center_xy": [
+            307.07,
+            138.05
+          ]
+        },
+        "center_delta_xy": [
+          0.24,
+          0.24
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 47,
+          "center_xy": [
+            347.94,
+            138.26
+          ]
+        },
+        "v12": {
+          "pixels": 35,
+          "center_xy": [
+            349.43,
+            137.63
+          ]
+        },
+        "center_delta_xy": [
+          1.49,
+          -0.63
+        ]
+      }
+    },
+    {
+      "angle_x": 16,
+      "expression": "通常顔",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 42,
+          "center_xy": [
+            335.69,
+            137.71
+          ]
+        },
+        "v12": {
+          "pixels": 40,
+          "center_xy": [
+            335.93,
+            137.3
+          ]
+        },
+        "center_delta_xy": [
+          0.24,
+          -0.41
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 29,
+          "center_xy": [
+            372.21,
+            136.52
+          ]
+        },
+        "v12": {
+          "pixels": 30,
+          "center_xy": [
+            368.23,
+            138.23
+          ]
+        },
+        "center_delta_xy": [
+          -3.98,
+          1.71
+        ]
+      }
+    },
+    {
+      "angle_x": -16,
+      "expression": "少し考える",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 29,
+          "center_xy": [
+            278.45,
+            135.59
+          ]
+        },
+        "v12": {
+          "pixels": 24,
+          "center_xy": [
+            275.29,
+            137.5
+          ]
+        },
+        "center_delta_xy": [
+          -3.16,
+          1.91
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 17,
+          "center_xy": [
+            307.29,
+            130.59
+          ]
+        },
+        "v12": {
+          "pixels": 25,
+          "center_xy": [
+            310.12,
+            136.44
+          ]
+        },
+        "center_delta_xy": [
+          2.83,
+          5.85
+        ]
+      }
+    },
+    {
+      "angle_x": -8,
+      "expression": "少し考える",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 27,
+          "center_xy": [
+            293.19,
+            133.52
+          ]
+        },
+        "v12": {
+          "pixels": 38,
+          "center_xy": [
+            296.95,
+            136.42
+          ]
+        },
+        "center_delta_xy": [
+          3.76,
+          2.9
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 14,
+          "center_xy": [
+            332.07,
+            129.64
+          ]
+        },
+        "v12": {
+          "pixels": 26,
+          "center_xy": [
+            333.38,
+            135.54
+          ]
+        },
+        "center_delta_xy": [
+          1.31,
+          5.9
+        ]
+      }
+    },
+    {
+      "angle_x": 0,
+      "expression": "少し考える",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 32,
+          "center_xy": [
+            299.62,
+            134.44
+          ]
+        },
+        "v12": {
+          "pixels": 38,
+          "center_xy": [
+            301.95,
+            137.42
+          ]
+        },
+        "center_delta_xy": [
+          2.33,
+          2.98
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 15,
+          "center_xy": [
+            342.07,
+            130.67
+          ]
+        },
+        "v12": {
+          "pixels": 29,
+          "center_xy": [
+            344.07,
+            137.24
+          ]
+        },
+        "center_delta_xy": [
+          2.0,
+          6.57
+        ]
+      }
+    },
+    {
+      "angle_x": 8,
+      "expression": "少し考える",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 31,
+          "center_xy": [
+            304.77,
+            134.52
+          ]
+        },
+        "v12": {
+          "pixels": 30,
+          "center_xy": [
+            307.1,
+            136.6
+          ]
+        },
+        "center_delta_xy": [
+          2.33,
+          2.08
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 10,
+          "center_xy": [
+            347.3,
+            130.5
+          ]
+        },
+        "v12": {
+          "pixels": 27,
+          "center_xy": [
+            349.59,
+            136.52
+          ]
+        },
+        "center_delta_xy": [
+          2.29,
+          6.02
+        ]
+      }
+    },
+    {
+      "angle_x": 16,
+      "expression": "少し考える",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 30,
+          "center_xy": [
+            333.53,
+            133.27
+          ]
+        },
+        "v12": {
+          "pixels": 36,
+          "center_xy": [
+            336.14,
+            136.39
+          ]
+        },
+        "center_delta_xy": [
+          2.61,
+          3.12
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 20,
+          "center_xy": [
+            374.0,
+            133.55
+          ]
+        },
+        "v12": {
+          "pixels": 27,
+          "center_xy": [
+            368.07,
+            137.44
+          ]
+        },
+        "center_delta_xy": [
+          -5.93,
+          3.89
+        ]
+      }
+    },
+    {
+      "angle_x": -16,
+      "expression": "静かに驚く",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 51,
+          "center_xy": [
+            277.45,
+            136.71
+          ]
+        },
+        "v12": {
+          "pixels": 27,
+          "center_xy": [
+            275.37,
+            138.11
+          ]
+        },
+        "center_delta_xy": [
+          -2.08,
+          1.4
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 61,
+          "center_xy": [
+            307.48,
+            136.62
+          ]
+        },
+        "v12": {
+          "pixels": 31,
+          "center_xy": [
+            310.23,
+            137.77
+          ]
+        },
+        "center_delta_xy": [
+          2.75,
+          1.15
+        ]
+      },
+      "open_mouth_color": {
+        "art": {
+          "pixels": 37,
+          "width_px": 7,
+          "height_px": 7,
+          "center_xy": [
+            291.19,
+            170.41
+          ]
+        },
+        "v12": {
+          "pixels": 26,
+          "width_px": 8,
+          "height_px": 7,
+          "center_xy": [
+            292.96,
+            170.35
+          ]
+        },
+        "center_delta_xy": [
+          1.77,
+          -0.06
+        ]
+      }
+    },
+    {
+      "angle_x": -8,
+      "expression": "静かに驚く",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 49,
+          "center_xy": [
+            294.29,
+            135.84
+          ]
+        },
+        "v12": {
+          "pixels": 44,
+          "center_xy": [
+            296.98,
+            137.61
+          ]
+        },
+        "center_delta_xy": [
+          2.69,
+          1.77
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 62,
+          "center_xy": [
+            332.08,
+            135.87
+          ]
+        },
+        "v12": {
+          "pixels": 33,
+          "center_xy": [
+            333.55,
+            136.45
+          ]
+        },
+        "center_delta_xy": [
+          1.47,
+          0.58
+        ]
+      },
+      "open_mouth_color": {
+        "art": {
+          "pixels": 39,
+          "width_px": 7,
+          "height_px": 7,
+          "center_xy": [
+            316.03,
+            169.41
+          ]
+        },
+        "v12": {
+          "pixels": 27,
+          "width_px": 8,
+          "height_px": 7,
+          "center_xy": [
+            317.0,
+            169.48
+          ]
+        },
+        "center_delta_xy": [
+          0.97,
+          0.07
+        ]
+      }
+    },
+    {
+      "angle_x": 0,
+      "expression": "静かに驚く",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 68,
+          "center_xy": [
+            301.18,
+            137.15
+          ]
+        },
+        "v12": {
+          "pixels": 44,
+          "center_xy": [
+            302.07,
+            138.57
+          ]
+        },
+        "center_delta_xy": [
+          0.89,
+          1.42
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 62,
+          "center_xy": [
+            342.1,
+            136.85
+          ]
+        },
+        "v12": {
+          "pixels": 33,
+          "center_xy": [
+            343.88,
+            138.61
+          ]
+        },
+        "center_delta_xy": [
+          1.78,
+          1.76
+        ]
+      },
+      "open_mouth_color": {
+        "art": {
+          "pixels": 40,
+          "width_px": 7,
+          "height_px": 7,
+          "center_xy": [
+            321.95,
+            170.47
+          ]
+        },
+        "v12": {
+          "pixels": 24,
+          "width_px": 8,
+          "height_px": 7,
+          "center_xy": [
+            323.58,
+            170.25
+          ]
+        },
+        "center_delta_xy": [
+          1.63,
+          -0.22
+        ]
+      }
+    },
+    {
+      "angle_x": 8,
+      "expression": "静かに驚く",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 59,
+          "center_xy": [
+            306.19,
+            136.73
+          ]
+        },
+        "v12": {
+          "pixels": 44,
+          "center_xy": [
+            307.07,
+            137.7
+          ]
+        },
+        "center_delta_xy": [
+          0.88,
+          0.97
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 48,
+          "center_xy": [
+            347.27,
+            136.88
+          ]
+        },
+        "v12": {
+          "pixels": 35,
+          "center_xy": [
+            349.6,
+            137.46
+          ]
+        },
+        "center_delta_xy": [
+          2.33,
+          0.58
+        ]
+      },
+      "open_mouth_color": {
+        "art": {
+          "pixels": 39,
+          "width_px": 7,
+          "height_px": 7,
+          "center_xy": [
+            328.03,
+            170.41
+          ]
+        },
+        "v12": {
+          "pixels": 24,
+          "width_px": 8,
+          "height_px": 6,
+          "center_xy": [
+            327.58,
+            170.62
+          ]
+        },
+        "center_delta_xy": [
+          -0.45,
+          0.21
+        ]
+      }
+    },
+    {
+      "angle_x": 16,
+      "expression": "静かに驚く",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 58,
+          "center_xy": [
+            335.02,
+            135.64
+          ]
+        },
+        "v12": {
+          "pixels": 42,
+          "center_xy": [
+            335.88,
+            137.26
+          ]
+        },
+        "center_delta_xy": [
+          0.86,
+          1.62
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 41,
+          "center_xy": [
+            370.95,
+            136.12
+          ]
+        },
+        "v12": {
+          "pixels": 31,
+          "center_xy": [
+            367.94,
+            138.29
+          ]
+        },
+        "center_delta_xy": [
+          -3.01,
+          2.17
+        ]
+      },
+      "open_mouth_color": {
+        "art": {
+          "pixels": 37,
+          "width_px": 7,
+          "height_px": 7,
+          "center_xy": [
+            354.19,
+            169.41
+          ]
+        },
+        "v12": {
+          "pixels": 31,
+          "width_px": 8,
+          "height_px": 7,
+          "center_xy": [
+            356.81,
+            170.42
+          ]
+        },
+        "center_delta_xy": [
+          2.62,
+          1.01
+        ]
+      }
+    },
+    {
+      "angle_x": -16,
+      "expression": "安心して笑う",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 34,
+          "center_xy": [
+            278.53,
+            137.03
+          ]
+        },
+        "v12": {
+          "pixels": 20,
+          "center_xy": [
+            275.15,
+            137.65
+          ]
+        },
+        "center_delta_xy": [
+          -3.38,
+          0.62
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 32,
+          "center_xy": [
+            308.09,
+            137.09
+          ]
+        },
+        "v12": {
+          "pixels": 29,
+          "center_xy": [
+            310.14,
+            137.59
+          ]
+        },
+        "center_delta_xy": [
+          2.05,
+          0.5
+        ]
+      }
+    },
+    {
+      "angle_x": -8,
+      "expression": "安心して笑う",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 25,
+          "center_xy": [
+            293.84,
+            136.56
+          ]
+        },
+        "v12": {
+          "pixels": 36,
+          "center_xy": [
+            297.06,
+            137.22
+          ]
+        },
+        "center_delta_xy": [
+          3.22,
+          0.66
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 31,
+          "center_xy": [
+            332.42,
+            136.68
+          ]
+        },
+        "v12": {
+          "pixels": 37,
+          "center_xy": [
+            333.62,
+            136.62
+          ]
+        },
+        "center_delta_xy": [
+          1.2,
+          -0.06
+        ]
+      }
+    },
+    {
+      "angle_x": 0,
+      "expression": "安心して笑う",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 34,
+          "center_xy": [
+            300.47,
+            137.65
+          ]
+        },
+        "v12": {
+          "pixels": 37,
+          "center_xy": [
+            302.05,
+            138.11
+          ]
+        },
+        "center_delta_xy": [
+          1.58,
+          0.46
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 33,
+          "center_xy": [
+            342.36,
+            137.73
+          ]
+        },
+        "v12": {
+          "pixels": 30,
+          "center_xy": [
+            344.03,
+            138.33
+          ]
+        },
+        "center_delta_xy": [
+          1.67,
+          0.6
+        ]
+      }
+    },
+    {
+      "angle_x": 8,
+      "expression": "安心して笑う",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 31,
+          "center_xy": [
+            305.48,
+            137.32
+          ]
+        },
+        "v12": {
+          "pixels": 41,
+          "center_xy": [
+            306.93,
+            137.88
+          ]
+        },
+        "center_delta_xy": [
+          1.45,
+          0.56
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 21,
+          "center_xy": [
+            348.1,
+            137.71
+          ]
+        },
+        "v12": {
+          "pixels": 38,
+          "center_xy": [
+            349.58,
+            137.71
+          ]
+        },
+        "center_delta_xy": [
+          1.48,
+          0.0
+        ]
+      }
+    },
+    {
+      "angle_x": 16,
+      "expression": "安心して笑う",
+      "eye_screen_left": {
+        "art": {
+          "pixels": 29,
+          "center_xy": [
+            334.34,
+            136.03
+          ]
+        },
+        "v12": {
+          "pixels": 37,
+          "center_xy": [
+            335.95,
+            137.24
+          ]
+        },
+        "center_delta_xy": [
+          1.61,
+          1.21
+        ]
+      },
+      "eye_screen_right": {
+        "art": {
+          "pixels": 29,
+          "center_xy": [
+            372.41,
+            136.41
+          ]
+        },
+        "v12": {
+          "pixels": 27,
+          "center_xy": [
+            368.15,
+            138.04
+          ]
+        },
+        "center_delta_xy": [
+          -4.26,
+          1.63
+        ]
+      }
+    }
+  ],
+  "torso": [
+    {
+      "angle_x": -16,
+      "neck_y200": {
+        "art": {
+          "left_x": 305,
+          "right_x": 342,
+          "width_px": 38,
+          "center_x": 323.5
+        },
+        "v12": {
+          "left_x": 303,
+          "right_x": 344,
+          "width_px": 42,
+          "center_x": 323.5
+        }
+      },
+      "collar_v": {
+        "art": [
+          322,
+          227
+        ],
+        "v12": [
+          324,
+          228
+        ],
+        "delta_xy_px": [
+          2,
+          1
+        ]
+      },
+      "shoulders_upper_torso_scanlines": {
+        "235": {
+          "art": {
+            "outer_x": [
+              231,
+              410
+            ],
+            "width_px": 179
+          },
+          "v12": {
+            "outer_x": [
+              232,
+              409
+            ],
+            "width_px": 177
+          }
+        },
+        "250": {
+          "art": {
+            "outer_x": [
+              223,
+              419
+            ],
+            "width_px": 196
+          },
+          "v12": {
+            "outer_x": [
+              228,
+              414
+            ],
+            "width_px": 186
+          }
+        }
+      },
+      "visible_ribbon": {
+        "art": {
+          "left_x": 288,
+          "right_x": 357,
+          "width_px": 70,
+          "visible_pixels": 1926
+        },
+        "v12": {
+          "left_x": 289,
+          "right_x": 359,
+          "width_px": 71,
+          "visible_pixels": 2047
+        }
+      },
+      "torso_changed_pixels_vs_neutral": {
+        "art": [
+          0,
+          0,
+          0
+        ],
+        "v12": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "angle_x": -8,
+      "neck_y200": {
+        "art": {
+          "left_x": 307,
+          "right_x": 339,
+          "width_px": 33,
+          "center_x": 323.0
+        },
+        "v12": {
+          "left_x": 305,
+          "right_x": 338,
+          "width_px": 34,
+          "center_x": 321.5
+        }
+      },
+      "collar_v": {
+        "art": [
+          322,
+          227
+        ],
+        "v12": [
+          322,
+          229
+        ],
+        "delta_xy_px": [
+          0,
+          2
+        ]
+      },
+      "shoulders_upper_torso_scanlines": {
+        "235": {
+          "art": {
+            "outer_x": [
+              231,
+              411
+            ],
+            "width_px": 180
+          },
+          "v12": {
+            "outer_x": [
+              231,
+              409
+            ],
+            "width_px": 178
+          }
+        },
+        "250": {
+          "art": {
+            "outer_x": [
+              224,
+              418
+            ],
+            "width_px": 194
+          },
+          "v12": {
+            "outer_x": [
+              228,
+              413
+            ],
+            "width_px": 185
+          }
+        }
+      },
+      "visible_ribbon": {
+        "art": {
+          "left_x": 290,
+          "right_x": 355,
+          "width_px": 66,
+          "visible_pixels": 1909
+        },
+        "v12": {
+          "left_x": 290,
+          "right_x": 355,
+          "width_px": 66,
+          "visible_pixels": 1945
+        }
+      },
+      "torso_changed_pixels_vs_neutral": {
+        "art": [
+          0,
+          0,
+          0
+        ],
+        "v12": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "angle_x": 0,
+      "neck_y200": {
+        "art": {
+          "left_x": 307,
+          "right_x": 338,
+          "width_px": 32,
+          "center_x": 322.5
+        },
+        "v12": {
+          "left_x": 307,
+          "right_x": 338,
+          "width_px": 32,
+          "center_x": 322.5
+        }
+      },
+      "collar_v": {
+        "art": [
+          322,
+          227
+        ],
+        "v12": [
+          323,
+          228
+        ],
+        "delta_xy_px": [
+          1,
+          1
+        ]
+      },
+      "shoulders_upper_torso_scanlines": {
+        "235": {
+          "art": {
+            "outer_x": [
+              230,
+              410
+            ],
+            "width_px": 180
+          },
+          "v12": {
+            "outer_x": [
+              232,
+              410
+            ],
+            "width_px": 178
+          }
+        },
+        "250": {
+          "art": {
+            "outer_x": [
+              224,
+              418
+            ],
+            "width_px": 194
+          },
+          "v12": {
+            "outer_x": [
+              228,
+              414
+            ],
+            "width_px": 186
+          }
+        }
+      },
+      "visible_ribbon": {
+        "art": {
+          "left_x": 291,
+          "right_x": 356,
+          "width_px": 66,
+          "visible_pixels": 1970
+        },
+        "v12": {
+          "left_x": 291,
+          "right_x": 355,
+          "width_px": 65,
+          "visible_pixels": 1877
+        }
+      },
+      "torso_changed_pixels_vs_neutral": {
+        "art": [
+          0,
+          0,
+          0
+        ],
+        "v12": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "angle_x": 8,
+      "neck_y200": {
+        "art": {
+          "left_x": 306,
+          "right_x": 338,
+          "width_px": 33,
+          "center_x": 322.0
+        },
+        "v12": {
+          "left_x": 304,
+          "right_x": 336,
+          "width_px": 33,
+          "center_x": 320.0
+        }
+      },
+      "collar_v": {
+        "art": [
+          322,
+          227
+        ],
+        "v12": [
+          322,
+          229
+        ],
+        "delta_xy_px": [
+          0,
+          2
+        ]
+      },
+      "shoulders_upper_torso_scanlines": {
+        "235": {
+          "art": {
+            "outer_x": [
+              228,
+              412
+            ],
+            "width_px": 184
+          },
+          "v12": {
+            "outer_x": [
+              226,
+              410
+            ],
+            "width_px": 184
+          }
+        },
+        "250": {
+          "art": {
+            "outer_x": [
+              221,
+              418
+            ],
+            "width_px": 197
+          },
+          "v12": {
+            "outer_x": [
+              222,
+              414
+            ],
+            "width_px": 192
+          }
+        }
+      },
+      "visible_ribbon": {
+        "art": {
+          "left_x": 290,
+          "right_x": 356,
+          "width_px": 67,
+          "visible_pixels": 1942
+        },
+        "v12": {
+          "left_x": 289,
+          "right_x": 353,
+          "width_px": 65,
+          "visible_pixels": 1942
+        }
+      },
+      "torso_changed_pixels_vs_neutral": {
+        "art": [
+          0,
+          0,
+          0
+        ],
+        "v12": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "angle_x": 16,
+      "neck_y200": {
+        "art": {
+          "left_x": 301,
+          "right_x": 339,
+          "width_px": 39,
+          "center_x": 320.0
+        },
+        "v12": {
+          "left_x": 295,
+          "right_x": 349,
+          "width_px": 55,
+          "center_x": 322.0
+        }
+      },
+      "collar_v": {
+        "art": [
+          322,
+          227
+        ],
+        "v12": [
+          325,
+          228
+        ],
+        "delta_xy_px": [
+          3,
+          1
+        ]
+      },
+      "shoulders_upper_torso_scanlines": {
+        "235": {
+          "art": {
+            "outer_x": [
+              229,
+              408
+            ],
+            "width_px": 179
+          },
+          "v12": {
+            "outer_x": [
+              231,
+              407
+            ],
+            "width_px": 176
+          }
+        },
+        "250": {
+          "art": {
+            "outer_x": [
+              221,
+              416
+            ],
+            "width_px": 195
+          },
+          "v12": {
+            "outer_x": [
+              227,
+              410
+            ],
+            "width_px": 183
+          }
+        }
+      },
+      "visible_ribbon": {
+        "art": {
+          "left_x": 289,
+          "right_x": 359,
+          "width_px": 71,
+          "visible_pixels": 2020
+        },
+        "v12": {
+          "left_x": 290,
+          "right_x": 355,
+          "width_px": 66,
+          "visible_pixels": 1875
+        }
+      },
+      "torso_changed_pixels_vs_neutral": {
+        "art": [
+          0,
+          0,
+          0
+        ],
+        "v12": [
+          0,
+          0,
+          0
+        ]
+      }
+    }
+  ]
+}
