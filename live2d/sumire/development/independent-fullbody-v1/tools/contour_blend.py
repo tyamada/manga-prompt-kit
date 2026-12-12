@@ -300,16 +300,18 @@ class ArmRig:
         if part.endswith("Clip"):
             # Slow the shared edges where there is painted hand on both
             # sides. Move quickly only beyond the fingers and cuff.
-            grip_edge=np.interp(value,[lift+.55,lift+1.15,lift+1.75,lift+2.40,
-                                      lift+3.10,grip-.95,grip-.55,grip-.15],
-                                [110,80,63,50,34,18,0,-37])
+            grip_edge=np.interp(value,[lift+.55,lift+1.15,lift+1.70,lift+2.08,
+                                      lift+2.45,lift+3.10,grip-.95,grip-.55,grip-.15],
+                                [110,80,57,53,49,34,18,0,-37])
             rest_edge=np.interp(value,[grip+2.15,grip+2.55,grip+3.05,grip+3.60,
                                       grip+4.15,grip+4.70,grip+5.15,grip+5.55,grip+5.90,end],
                                 [-58,-27,-7,10,26,41,58,77,98,143])
             across=(grid[1]/16-.5)*160
-            # Stagger the boundary over the width of the hand, so it does
-            # not pass multiple fingertips at once as the hand closes.
-            stagger=np.interp(value,[lift+.55,lift+1.5,grip-.75,grip-.15],[0,.42,.42,0])
+            # Angle the shared boundary as the hand turns into the grip
+            # so the fingertip silhouettes enter the grip on different frames.
+            stagger=np.interp(value,[lift+.55,lift+1.32,lift+1.70,lift+2.08,
+                                     lift+3.10,grip-.75,grip-.15],
+                              [0,.34,.63,.63,.42,.42,0])
             grip_edge=grip_edge+stagger*np.clip(across,-36,36)
             rest_edge=np.maximum(grip_edge,rest_edge)
             lo,hi={"OpenClip":(-58,grip_edge),"ClosedClip":(rest_edge,145),

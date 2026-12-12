@@ -1,0 +1,34 @@
+{
+  "baseline_commit": "11d3833105d303d587d8710c407dafd7754deb4f",
+  "fps": 24,
+  "core_frames": 631,
+  "changed_frames": [
+    140,
+    141,
+    142,
+    143,
+    144,
+    145
+  ],
+  "shoe_band_identical_frames": 631,
+  "start_end_identical": true,
+  "grip_frame_150_identical": true,
+  "release_identical": true,
+  "motion_frames": 84,
+  "direct_input_count": 327,
+  "max_double_px": 0,
+  "min_cuff_contact_px": 59,
+  "largest_secondary_component_px": 2,
+  "max_wrist_delta_screen_px": 0,
+  "max_angle_delta_deg": 0,
+  "frame_142": {
+    "screen_before": 1929,
+    "aligned_before": 514,
+    "screen_after": 1881,
+    "aligned_after": 401
+  },
+  "frames_140_to_146_aligned_change_before_after": [
+    3322,
+    3062
+  ]
+}

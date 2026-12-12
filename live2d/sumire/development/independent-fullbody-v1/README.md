@@ -4,7 +4,7 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
-[握り込みのコマ送り比較](verification/wave-grip-close-frames.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
+[手を回しながら握り込むコマ送り比較](verification/wave-grip-tip-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-tip-close-detail.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
 
 [腕を下ろすときの握り込みの3画面比較](preview/sumire-wave-grip-original-before-after.mp4) · [原画・修正前・修正後の拡大](verification/wave-grip-original-before-after.jpg)
 
@@ -86,6 +86,14 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 リグは `tools/build_layers.py BUILD/parts` で描画用レイヤーを準備し、`tools/BuildSumireIndependent.java` をCubism Editor 5.3.05のライブラリとJava 17でビルドして、引数 `BUILD/parts BUILD/export` で実行する。Cubismのアプリライブラリとネイティブライブラリはインストール済みのものを使う。続いて `tools/package_model.py BUILD 収録済みWAV` でモデル一式と比較モーションを作る。WAVはv14の公開用5台詞を使用し、重心移動を見せる4.5秒を無音で加えた。公開動画から同じ音声を復元する際は、FFmpegで24 kHzのモノラルPCMに展開できる。
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
+
+## 手を回しながら握り込む途中の指先
+
+比較元は `11d3833`。手を回しながら閉じる途中で、開いた手から握った手の原画へ移る境界の速度と傾きを調整した。Cubism Coreの24 fps描画で変化したのは5.833〜6.042秒の6コマ。手首の位置と回転は測定した範囲で一致し、原画の握り込みを使う6.250秒と、手を緩めて待機に戻る区間も全画素で一致した。
+
+手首の位置と回転をそろえ、1コマ前から変化した手の輪郭領域のサンプル数を比較した。5.917秒で514→401、5.958秒で487→358。直前の5.875秒では660→690。5.833〜6.083秒の合計は3322→3062だった。[同じ画角のコマ送り](verification/wave-grip-tip-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-tip-close-detail.jpg) · [コマごとの測定](verification/wave-grip-tip-frames.tsv)
+
+手振り84コマと中間値327入力で、手の素材同士の重複は0画素、袖口との重なりは最小59画素だった。全631コマで靴底部分は比較元と全画素一致し、終了時は開始時の正面と一致した。SDK 5.0 ZIP内の参照を照合した。この修正のVTube Studio実機再生は未確認。[検証結果](verification/wave-grip-tip-check.json)
 
 ## 握り込みと手を緩めるときの指先の補間
 
