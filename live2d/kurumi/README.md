@@ -4,6 +4,7 @@
 
 - [原画修正版・口元修正版 v1（VTube Studio用開発版）](development/art-revision-v1/mouth-vts-v1/README.md) · [音声付き紹介動画（YouTube）](https://youtu.be/B9i5WSX_iX0)
 - [全身原画版の制作履歴と比較動画](development/illustration-fullbody-history.md)
+- [Live2D制作依頼の原文と引き継ぎ記録（Qiita第12回）](handoff-prompts.md)
 - [v38の再生成手順](development/illustration-fullbody-v38/source/README.md)
 - [全身原画版 v38（あいさつ・紹介・おじぎの調整、全身比較、SDK 5.0 モデル）](development/illustration-fullbody-v38/README.md)
 - [全身原画版 v12（開発用・VTube Studioで動作確認）](development/illustration-fullbody-v12/README.md) · [横長紹介動画（YouTube）](https://youtu.be/gjG-SFkI418)
