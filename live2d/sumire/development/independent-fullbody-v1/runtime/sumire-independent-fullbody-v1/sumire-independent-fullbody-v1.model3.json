@@ -1,0 +1,74 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "sumire-independent-fullbody-v1.moc3",
+    "Textures": [
+      "sumire-independent-fullbody-v1.2048/texture_00.png",
+      "sumire-independent-fullbody-v1.2048/texture_01.png",
+      "sumire-independent-fullbody-v1.2048/texture_02.png",
+      "sumire-independent-fullbody-v1.2048/texture_03.png"
+    ],
+    "DisplayInfo": "sumire-independent-fullbody-v1.cdi3.json",
+    "Motions": {
+      "GreetingWave": [
+        {
+          "File": "motions/wave.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "PresentPalm": [
+        {
+          "File": "motions/palm.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "PoliteBow": [
+        {
+          "File": "motions/bow.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "WeightShift": [
+        {
+          "File": "motions/weight.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "AngleReturn": [
+        {
+          "File": "motions/face-return.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "FullShowcase": [
+        {
+          "File": "motions/full-showcase.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

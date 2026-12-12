@@ -1,0 +1,387 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamSumireGesture",
+			"GroupId": "",
+			"Name": "全身原画の動作"
+		},
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "顔の左右"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口の開き"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左まぶた"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右まぶた"
+		},
+		{
+			"Id": "ParamSumireWave",
+			"GroupId": "",
+			"Name": "手振りの手首"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [],
+	"ArtMeshes": [
+		{
+			"Id": "ShoesFixed",
+			"Name": "ShoesFixed"
+		},
+		{
+			"Id": "NeutralLower",
+			"Name": "NeutralLower"
+		},
+		{
+			"Id": "NeutralUpper",
+			"Name": "NeutralUpper"
+		},
+		{
+			"Id": "NeutralHead",
+			"Name": "NeutralHead"
+		},
+		{
+			"Id": "ArmActionTorso",
+			"Name": "ArmActionTorso"
+		},
+		{
+			"Id": "Turn00HairFace",
+			"Name": "Turn00HairFace"
+		},
+		{
+			"Id": "Turn01HairFace",
+			"Name": "Turn01HairFace"
+		},
+		{
+			"Id": "Turn02HairFace",
+			"Name": "Turn02HairFace"
+		},
+		{
+			"Id": "Turn03HairFace",
+			"Name": "Turn03HairFace"
+		},
+		{
+			"Id": "Turn04HairFace",
+			"Name": "Turn04HairFace"
+		},
+		{
+			"Id": "Turn05HairFace",
+			"Name": "Turn05HairFace"
+		},
+		{
+			"Id": "Turn06HairFace",
+			"Name": "Turn06HairFace"
+		},
+		{
+			"Id": "Turn07HairFace",
+			"Name": "Turn07HairFace"
+		},
+		{
+			"Id": "Turn09HairFace",
+			"Name": "Turn09HairFace"
+		},
+		{
+			"Id": "Turn10HairFace",
+			"Name": "Turn10HairFace"
+		},
+		{
+			"Id": "Turn11HairFace",
+			"Name": "Turn11HairFace"
+		},
+		{
+			"Id": "Turn12HairFace",
+			"Name": "Turn12HairFace"
+		},
+		{
+			"Id": "Turn13HairFace",
+			"Name": "Turn13HairFace"
+		},
+		{
+			"Id": "Turn14HairFace",
+			"Name": "Turn14HairFace"
+		},
+		{
+			"Id": "Turn15HairFace",
+			"Name": "Turn15HairFace"
+		},
+		{
+			"Id": "Turn16HairFace",
+			"Name": "Turn16HairFace"
+		},
+		{
+			"Id": "EyelidR",
+			"Name": "EyelidR"
+		},
+		{
+			"Id": "EyelidL",
+			"Name": "EyelidL"
+		},
+		{
+			"Id": "NeutralSpeech",
+			"Name": "NeutralSpeech"
+		},
+		{
+			"Id": "Turn00Speech",
+			"Name": "Turn00Speech"
+		},
+		{
+			"Id": "Turn01Speech",
+			"Name": "Turn01Speech"
+		},
+		{
+			"Id": "Turn02Speech",
+			"Name": "Turn02Speech"
+		},
+		{
+			"Id": "Turn03Speech",
+			"Name": "Turn03Speech"
+		},
+		{
+			"Id": "Turn04Speech",
+			"Name": "Turn04Speech"
+		},
+		{
+			"Id": "Turn05Speech",
+			"Name": "Turn05Speech"
+		},
+		{
+			"Id": "Turn06Speech",
+			"Name": "Turn06Speech"
+		},
+		{
+			"Id": "Turn07Speech",
+			"Name": "Turn07Speech"
+		},
+		{
+			"Id": "Turn09Speech",
+			"Name": "Turn09Speech"
+		},
+		{
+			"Id": "Turn10Speech",
+			"Name": "Turn10Speech"
+		},
+		{
+			"Id": "Turn11Speech",
+			"Name": "Turn11Speech"
+		},
+		{
+			"Id": "Turn12Speech",
+			"Name": "Turn12Speech"
+		},
+		{
+			"Id": "Turn13Speech",
+			"Name": "Turn13Speech"
+		},
+		{
+			"Id": "Turn14Speech",
+			"Name": "Turn14Speech"
+		},
+		{
+			"Id": "Turn15Speech",
+			"Name": "Turn15Speech"
+		},
+		{
+			"Id": "Turn16Speech",
+			"Name": "Turn16Speech"
+		},
+		{
+			"Id": "WaveSleeve",
+			"Name": "WaveSleeve"
+		},
+		{
+			"Id": "WaveHand",
+			"Name": "WaveHand"
+		},
+		{
+			"Id": "WaveClosedHand",
+			"Name": "WaveClosedHand"
+		},
+		{
+			"Id": "WaveRestHand",
+			"Name": "WaveRestHand"
+		},
+		{
+			"Id": "WaveOpenClip",
+			"Name": "WaveOpenClip"
+		},
+		{
+			"Id": "WaveClosedClip",
+			"Name": "WaveClosedClip"
+		},
+		{
+			"Id": "WaveRestClip",
+			"Name": "WaveRestClip"
+		},
+		{
+			"Id": "PalmSleeve",
+			"Name": "PalmSleeve"
+		},
+		{
+			"Id": "PalmHand",
+			"Name": "PalmHand"
+		},
+		{
+			"Id": "Bow067Body",
+			"Name": "Bow067Body"
+		},
+		{
+			"Id": "Bow068Body",
+			"Name": "Bow068Body"
+		},
+		{
+			"Id": "Bow069Body",
+			"Name": "Bow069Body"
+		},
+		{
+			"Id": "Bow070Body",
+			"Name": "Bow070Body"
+		},
+		{
+			"Id": "Bow071Body",
+			"Name": "Bow071Body"
+		},
+		{
+			"Id": "Bow072Body",
+			"Name": "Bow072Body"
+		},
+		{
+			"Id": "Bow073Body",
+			"Name": "Bow073Body"
+		},
+		{
+			"Id": "Bow074Body",
+			"Name": "Bow074Body"
+		},
+		{
+			"Id": "Bow075Body",
+			"Name": "Bow075Body"
+		},
+		{
+			"Id": "Bow076Body",
+			"Name": "Bow076Body"
+		},
+		{
+			"Id": "Bow077Body",
+			"Name": "Bow077Body"
+		},
+		{
+			"Id": "Bow078Body",
+			"Name": "Bow078Body"
+		},
+		{
+			"Id": "Bow079Body",
+			"Name": "Bow079Body"
+		},
+		{
+			"Id": "Bow080Body",
+			"Name": "Bow080Body"
+		},
+		{
+			"Id": "Bow081Body",
+			"Name": "Bow081Body"
+		},
+		{
+			"Id": "Bow082Body",
+			"Name": "Bow082Body"
+		},
+		{
+			"Id": "Bow083Body",
+			"Name": "Bow083Body"
+		},
+		{
+			"Id": "Bow084Body",
+			"Name": "Bow084Body"
+		},
+		{
+			"Id": "Bow085Body",
+			"Name": "Bow085Body"
+		},
+		{
+			"Id": "Bow086Body",
+			"Name": "Bow086Body"
+		},
+		{
+			"Id": "Bow087Body",
+			"Name": "Bow087Body"
+		},
+		{
+			"Id": "Bow088Body",
+			"Name": "Bow088Body"
+		},
+		{
+			"Id": "Bow089Body",
+			"Name": "Bow089Body"
+		},
+		{
+			"Id": "Bow090Body",
+			"Name": "Bow090Body"
+		},
+		{
+			"Id": "Bow091Body",
+			"Name": "Bow091Body"
+		},
+		{
+			"Id": "Bow092Body",
+			"Name": "Bow092Body"
+		},
+		{
+			"Id": "Bow093Body",
+			"Name": "Bow093Body"
+		},
+		{
+			"Id": "Bow094Body",
+			"Name": "Bow094Body"
+		},
+		{
+			"Id": "Bow095Body",
+			"Name": "Bow095Body"
+		},
+		{
+			"Id": "Bow096Body",
+			"Name": "Bow096Body"
+		},
+		{
+			"Id": "Bow097Body",
+			"Name": "Bow097Body"
+		},
+		{
+			"Id": "Bow098Body",
+			"Name": "Bow098Body"
+		},
+		{
+			"Id": "Bow099Body",
+			"Name": "Bow099Body"
+		},
+		{
+			"Id": "Bow100Body",
+			"Name": "Bow100Body"
+		},
+		{
+			"Id": "Bow101Body",
+			"Name": "Bow101Body"
+		},
+		{
+			"Id": "Bow102Body",
+			"Name": "Bow102Body"
+		},
+		{
+			"Id": "WeightBody",
+			"Name": "WeightBody"
+		},
+		{
+			"Id": "WeightSpeech",
+			"Name": "WeightSpeech"
+		}
+	]
+}

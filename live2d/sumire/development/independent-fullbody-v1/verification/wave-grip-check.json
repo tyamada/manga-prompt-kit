@@ -1,0 +1,41 @@
+{
+  "baseline": "6b8a96a1f1d773e071ac4a307db8be70fb5ecf9a",
+  "fixed_shoes_frames": 631,
+  "initial_and_final_identical": true,
+  "scope": {
+    "motion": {
+      "samples": 84,
+      "max_double_px": 0,
+      "min_cuff_contact_px": 62
+    },
+    "direct": {
+      "samples": 327,
+      "max_double_px": 0,
+      "min_cuff_contact_px": 59
+    }
+  },
+  "grip_at_6_25s": {
+    "mode": "motion",
+    "frame_or_gesture": "150",
+    "value": "22.0880",
+    "wrist": "0.000",
+    "open_px": "0",
+    "grip_px": "2106",
+    "rest_px": "0",
+    "double_px": "0",
+    "cuff_contact_px": "347",
+    "secondary_component_px": "0"
+  },
+  "release_at_6_792s": {
+    "mode": "motion",
+    "frame_or_gesture": "163",
+    "value": "27.9317",
+    "wrist": "0.000",
+    "open_px": "0",
+    "grip_px": "0",
+    "rest_px": "1844",
+    "double_px": "0",
+    "cuff_contact_px": "71",
+    "secondary_component_px": "0"
+  }
+}

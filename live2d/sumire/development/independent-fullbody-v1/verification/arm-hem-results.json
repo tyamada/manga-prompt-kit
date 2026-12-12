@@ -1,0 +1,279 @@
+{
+  "baseline_commit": "f0f6eda716c75dd09945f2837e36a3049afe3b92",
+  "fps": 24,
+  "frames": 631,
+  "shoe_roi": [
+    210,
+    855,
+    432,
+    940
+  ],
+  "changed_shoe_frames_before_after": [
+    0,
+    0
+  ],
+  "exact_initial_and_final_match": true,
+  "body_return_frames": {
+    "168": 7.0,
+    "267": 11.125,
+    "409": 17.0417,
+    "515": 21.4583,
+    "630": 26.25
+  },
+  "comparison": {
+    "wave_arm": {
+      "window_s": [
+        3.46,
+        6.7
+      ],
+      "roi": [
+        115,
+        82,
+        300,
+        519
+      ],
+      "frames_evaluated": 77,
+      "edge_change_mean_before_after": [
+        2059.9,
+        2025.3
+      ],
+      "edge_change_p90_before_after": [
+        6002.0,
+        5695.8
+      ],
+      "edge_change_max_before_after": [
+        7155,
+        7457
+      ],
+      "silhouette_change_max_before_after": [
+        6233,
+        6590
+      ]
+    },
+    "palm_arm": {
+      "window_s": [
+        7.4,
+        10.94
+      ],
+      "roi": [
+        53,
+        180,
+        288,
+        538
+      ],
+      "frames_evaluated": 85,
+      "edge_change_mean_before_after": [
+        1596.7,
+        1743.5
+      ],
+      "edge_change_p90_before_after": [
+        5099.6,
+        5665.6
+      ],
+      "edge_change_max_before_after": [
+        6388,
+        7349
+      ],
+      "silhouette_change_max_before_after": [
+        5809,
+        6698
+      ]
+    },
+    "bow_hem": {
+      "window_s": [
+        14.16,
+        17.04
+      ],
+      "roi": [
+        195,
+        412,
+        447,
+        558
+      ],
+      "frames_evaluated": 69,
+      "edge_change_mean_before_after": [
+        3257.1,
+        3187.0
+      ],
+      "edge_change_p90_before_after": [
+        8371.4,
+        8232.0
+      ],
+      "edge_change_max_before_after": [
+        10718,
+        10376
+      ],
+      "silhouette_change_max_before_after": [
+        5180,
+        5012
+      ]
+    },
+    "weight_hem": {
+      "window_s": [
+        17.16,
+        21.38
+      ],
+      "roi": [
+        195,
+        412,
+        447,
+        558
+      ],
+      "frames_evaluated": 102,
+      "edge_change_mean_before_after": [
+        1593.2,
+        1553.7
+      ],
+      "edge_change_p90_before_after": [
+        8409.0,
+        8517.9
+      ],
+      "edge_change_max_before_after": [
+        9224,
+        9397
+      ],
+      "silhouette_change_max_before_after": [
+        2291,
+        2533
+      ]
+    }
+  },
+  "hem_samples": {
+    "338": {
+      "time_s": 14.0833,
+      "y_before_after": [
+        [
+          526,
+          535,
+          525
+        ],
+        [
+          526,
+          535,
+          525
+        ]
+      ]
+    },
+    "346": {
+      "time_s": 14.4167,
+      "y_before_after": [
+        [
+          510,
+          521,
+          509
+        ],
+        [
+          526,
+          535,
+          524
+        ]
+      ]
+    },
+    "356": {
+      "time_s": 14.8333,
+      "y_before_after": [
+        [
+          514,
+          525,
+          512
+        ],
+        [
+          526,
+          535,
+          522
+        ]
+      ]
+    },
+    "371": {
+      "time_s": 15.4583,
+      "y_before_after": [
+        [
+          514,
+          524,
+          513
+        ],
+        [
+          526,
+          532,
+          524
+        ]
+      ]
+    },
+    "387": {
+      "time_s": 16.125,
+      "y_before_after": [
+        [
+          514,
+          525,
+          513
+        ],
+        [
+          526,
+          535,
+          524
+        ]
+      ]
+    },
+    "409": {
+      "time_s": 17.0417,
+      "y_before_after": [
+        [
+          526,
+          535,
+          525
+        ],
+        [
+          526,
+          535,
+          525
+        ]
+      ]
+    },
+    "446": {
+      "time_s": 18.5833,
+      "y_before_after": [
+        [
+          525,
+          538,
+          516
+        ],
+        [
+          529,
+          533,
+          524
+        ]
+      ]
+    },
+    "486": {
+      "time_s": 20.25,
+      "y_before_after": [
+        [
+          518,
+          540,
+          519
+        ],
+        [
+          526,
+          535,
+          525
+        ]
+      ]
+    },
+    "515": {
+      "time_s": 21.4583,
+      "y_before_after": [
+        [
+          526,
+          535,
+          525
+        ],
+        [
+          526,
+          535,
+          525
+        ]
+      ]
+    }
+  },
+  "same_aac_audio_sha256": "a442312068e344fd7402765769997f86ea34f5260b970b3cbc97ebd8b074e6af"
+}

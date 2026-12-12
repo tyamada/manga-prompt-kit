@@ -1,0 +1,126 @@
+{
+  "baseline_commit": "5bc7da23df399860844bf411ccf6a3387e492cf5",
+  "fps": 24,
+  "frames": 631,
+  "shoe_roi": [
+    210,
+    855,
+    432,
+    940
+  ],
+  "changed_shoe_frames_before_after": [
+    0,
+    0
+  ],
+  "exact_initial_and_final_match": true,
+  "body_return_frames": {
+    "168": 7.0,
+    "267": 11.125,
+    "409": 17.0417,
+    "515": 21.4583,
+    "630": 26.25
+  },
+  "comparison": {
+    "outside_right_hand": {
+      "window_s": [
+        14.55,
+        15.84
+      ],
+      "roi": [
+        210,
+        381,
+        312,
+        532
+      ],
+      "frames_evaluated": 31,
+      "edge_change_mean_before_after": [
+        1302.3,
+        1222.4
+      ],
+      "edge_change_p90_before_after": [
+        4268.0,
+        3984.0
+      ],
+      "edge_change_max_before_after": [
+        4836,
+        4574
+      ],
+      "silhouette_change_max_before_after": [
+        1954,
+        1835
+      ]
+    },
+    "outside_left_hand": {
+      "window_s": [
+        14.55,
+        15.84
+      ],
+      "roi": [
+        327,
+        381,
+        429,
+        532
+      ],
+      "frames_evaluated": 31,
+      "edge_change_mean_before_after": [
+        1146.5,
+        1041.8
+      ],
+      "edge_change_p90_before_after": [
+        4269.0,
+        3936.0
+      ],
+      "edge_change_max_before_after": [
+        4389,
+        4170
+      ],
+      "silhouette_change_max_before_after": [
+        1884,
+        1698
+      ]
+    }
+  },
+  "detached_fragments": {
+    "359": {
+      "time_s": 14.9583,
+      "areas_before_after": [
+        [
+          29,
+          42
+        ],
+        []
+      ]
+    },
+    "360": {
+      "time_s": 15.0,
+      "areas_before_after": [
+        [
+          29,
+          42
+        ],
+        []
+      ]
+    },
+    "364": {
+      "time_s": 15.1667,
+      "areas_before_after": [
+        [
+          31,
+          63
+        ],
+        []
+      ]
+    },
+    "370": {
+      "time_s": 15.4167,
+      "areas_before_after": [
+        [
+          33,
+          41
+        ],
+        []
+      ]
+    }
+  },
+  "same_aac_audio_sha256": "a442312068e344fd7402765769997f86ea34f5260b970b3cbc97ebd8b074e6af"
+}

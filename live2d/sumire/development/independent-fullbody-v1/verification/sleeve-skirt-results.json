@@ -1,0 +1,113 @@
+{
+  "baseline_commit": "753b87a406f4d26594117283913bfbdc810f20d4",
+  "fps": 24,
+  "frames": 631,
+  "shoe_roi": [
+    210,
+    855,
+    432,
+    940
+  ],
+  "changed_shoe_frames_before_after": [
+    0,
+    0
+  ],
+  "exact_initial_and_final_match": true,
+  "body_return_frames": {
+    "168": 7.0,
+    "267": 11.125,
+    "409": 17.0417,
+    "515": 21.4583,
+    "630": 26.25
+  },
+  "comparison": {
+    "wave_right_sleeve": {
+      "window_s": [
+        4.0,
+        6.63
+      ],
+      "roi": [
+        147,
+        214,
+        272,
+        505
+      ],
+      "frames_evaluated": 64,
+      "edge_change_mean_before_after": [
+        1492.5,
+        1492.5
+      ],
+      "edge_change_p90_before_after": [
+        5344.4,
+        5502.0
+      ],
+      "edge_change_max_before_after": [
+        6464,
+        6588
+      ],
+      "silhouette_change_max_before_after": [
+        5720,
+        5660
+      ]
+    },
+    "palm_right_sleeve": {
+      "window_s": [
+        7.7,
+        10.88
+      ],
+      "roi": [
+        145,
+        214,
+        283,
+        505
+      ],
+      "frames_evaluated": 77,
+      "edge_change_mean_before_after": [
+        1414.4,
+        1388.2
+      ],
+      "edge_change_p90_before_after": [
+        4786.4,
+        4727.8
+      ],
+      "edge_change_max_before_after": [
+        5567,
+        5757
+      ],
+      "silhouette_change_max_before_after": [
+        4481,
+        4706
+      ]
+    },
+    "weight_shift_skirt": {
+      "window_s": [
+        17.16,
+        21.38
+      ],
+      "roi": [
+        197,
+        392,
+        435,
+        562
+      ],
+      "frames_evaluated": 102,
+      "edge_change_mean_before_after": [
+        2183.0,
+        1862.7
+      ],
+      "edge_change_p90_before_after": [
+        10308.6,
+        9603.5
+      ],
+      "edge_change_max_before_after": [
+        11978,
+        10266
+      ],
+      "silhouette_change_max_before_after": [
+        3825,
+        2574
+      ]
+    }
+  },
+  "same_aac_audio_sha256": "a442312068e344fd7402765769997f86ea34f5260b970b3cbc97ebd8b074e6af"
+}

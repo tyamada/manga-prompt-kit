@@ -1,0 +1,66 @@
+{
+  "frames": 631,
+  "fps": 24,
+  "shoe_roi": [
+    210,
+    855,
+    432,
+    940
+  ],
+  "shoe_difference_frames": 0,
+  "exact_final_neutral": true,
+  "head_peak_bow_y": 81,
+  "head_neutral_y": 26,
+  "test_stages": [
+    {
+      "action": "GreetingWave",
+      "timeline_seconds": [
+        3.33,
+        6.8
+      ],
+      "peak_seconds": 5.17,
+      "peak_changed_pixels": 104694,
+      "body_neutral_after": true
+    },
+    {
+      "action": "PresentPalm",
+      "timeline_seconds": [
+        7.28,
+        11.07
+      ],
+      "peak_seconds": 9.17,
+      "peak_changed_pixels": 106430,
+      "body_neutral_after": true
+    },
+    {
+      "action": "PoliteBow",
+      "timeline_seconds": [
+        14.13,
+        16.99
+      ],
+      "peak_seconds": 15.56,
+      "peak_changed_pixels": 107452,
+      "body_neutral_after": true
+    },
+    {
+      "action": "WeightShift",
+      "timeline_seconds": [
+        17.12,
+        21.38
+      ],
+      "peak_seconds": 18.56,
+      "peak_changed_pixels": 118384,
+      "body_neutral_after": true
+    },
+    {
+      "action": "AngleReturn",
+      "timeline_seconds": [
+        21.55,
+        26.0
+      ],
+      "peak_seconds": 22.68,
+      "peak_changed_pixels": 25965,
+      "body_neutral_after": true
+    }
+  ]
+}

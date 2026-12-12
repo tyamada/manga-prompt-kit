@@ -1,0 +1,84 @@
+{
+  "baseline_commit": "06c8bc74394bb7546ee738a5748b1c2fade69693",
+  "fps": 24,
+  "frames": 631,
+  "shoe_roi": [
+    210,
+    855,
+    432,
+    940
+  ],
+  "changed_shoe_frames_before_after": [
+    0,
+    0
+  ],
+  "exact_initial_and_final_match": true,
+  "body_return_frames": {
+    "168": 7.0,
+    "267": 11.125,
+    "409": 17.0417,
+    "515": 21.4583,
+    "630": 26.25
+  },
+  "comparison": {
+    "wave_hand": {
+      "window_s": [
+        3.33,
+        6.8
+      ],
+      "roi": [
+        103,
+        75,
+        285,
+        543
+      ],
+      "frames_evaluated": 84,
+      "edge_change_mean_before_after": [
+        2622.4,
+        3160.3
+      ],
+      "edge_change_p90_before_after": [
+        3652.9,
+        4226.1
+      ],
+      "edge_change_max_before_after": [
+        4347,
+        4915
+      ],
+      "silhouette_change_max_before_after": [
+        2803,
+        3305
+      ]
+    },
+    "palm_wrist": {
+      "window_s": [
+        7.29,
+        11.04
+      ],
+      "roi": [
+        55,
+        198,
+        313,
+        570
+      ],
+      "frames_evaluated": 90,
+      "edge_change_mean_before_after": [
+        2553.6,
+        2645.3
+      ],
+      "edge_change_p90_before_after": [
+        3575.2,
+        3696.4
+      ],
+      "edge_change_max_before_after": [
+        4690,
+        4790
+      ],
+      "silhouette_change_max_before_after": [
+        2616,
+        2710
+      ]
+    }
+  },
+  "same_aac_audio_sha256": "a442312068e344fd7402765769997f86ea34f5260b970b3cbc97ebd8b074e6af"
+}

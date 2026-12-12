@@ -1,0 +1,19 @@
+{
+  "version": "1.35.10",
+  "platform": "Windows Steam",
+  "model": "sumire-independent-fullbody-v1",
+  "texture_count": 9,
+  "motion": "FullShowcase",
+  "samples": 248,
+  "distinct_art_states_wave_palm_bow_weight": [
+    20,
+    24,
+    18,
+    27
+  ],
+  "measured_angle": [
+    -25.0,
+    25.0
+  ],
+  "neutral_tail_samples": 12
+}
