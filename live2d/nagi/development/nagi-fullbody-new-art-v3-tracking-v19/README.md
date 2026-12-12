@@ -6,6 +6,8 @@
 - [1.25秒とその前後の拡大比較](preview/v18-v19-wave-sleeve-closeups.png)
 - [Cubism Coreの検証記録](preview/v19-verification.json) · [SDK 5.0ランタイム入口](runtime/nagi-fullbody-new-art-v3-tracking-v19.model3.json)
 
+[12月12日の制作振り返りと次回の依頼用プロンプト](../../docs/fullbody-production-review-2026-12-12.md)
+
 ## 音声付き紹介動画
 
 [凪v19の音声付き紹介（36.6秒）](preview/nagi-v19-introduction-ritsu.mp4)では、全身と上半身を同時に表示します。冒頭は制作履歴で採用された[ナレーションv2の台本](../voice-audition/narration-v2.txt)と[アクセント試聴版3の合成設定](../nagi-angle-xyz-v30/narration-v2-accent-preview-3-query.json)を使用しました。後半は[全身トラッキング版v17の紹介](../nagi-fullbody-temple-v17/#動作紹介動画)の台詞を引き継ぎ、左右の重心移動を加えています。
