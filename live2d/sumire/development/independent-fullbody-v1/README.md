@@ -4,6 +4,8 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
+[腕の輪郭と裾の高さの比較（音声付き）](preview/sumire-arm-hem-before-after-voiced.mp4) · [裾の高さの測定](verification/arm-hem-height.tsv)
+
 [おじぎの両手の外側の比較（音声付き）](preview/sumire-bow-hand-edge-before-after-voiced.mp4) · [15秒付近の拡大](verification/bow-hand-edge-before-after.jpg)
 
 [右袖と重心移動のスカートの比較（音声付き）](preview/sumire-sleeve-skirt-before-after-voiced.mp4) · [検証結果](verification/sleeve-skirt-results.json)
@@ -77,7 +79,21 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## おじぎで両手の外側に出る布片の修正
+## 手の動作中の腕の輪郭と、おじぎ・重心移動時の裾
+
+比較元は `f0f6eda`。手振り・掌返しの途中で、位置の離れた袖の輪郭を混ぜると袖が細くなり、手や袖の線が離れて見えた。肩・肘・手首を基準に、上腕袖と前腕袖を別々に移動させ、肘で重ねて接続するようにした。手と袖口は同じ手首座標を基準にした。決め姿勢の原画と手振りの手首キーは引き継いだ。
+
+おじぎでは腰帯を腰と連動させ、スカートの下端は正面の高さを保つように変形させた。重心移動では腰の横移動を残し、裾の近くで上下方向の変形を抑えた。
+
+比較映像の左は修正前、右は修正後。24 fpsの固定全身画角、雨晴はう（ノーマル）の同一AAC音声で比較した。再測定は両版を同じCore設定で描画し、`tools/audit_contours.py 修正前のフレームフォルダー 修正後のフレームフォルダー --arm-hem` を実行する。[音声付き比較](preview/sumire-arm-hem-before-after-voiced.mp4) · [拡大比較](verification/arm-hem-before-after.jpg)
+
+手振り・掌返しの腕画像59段階を単独で表示し、アルファ値96超で接続を調べた。1,000画素以上の別れた腕の領域が、修正前は手振りのキー19と25にあり、修正後は0段階だった。拡大では肘の折り目に短い切り替わりが残る。[腕の単独比較](verification/arm-hem-sleeve-parts.jpg)
+
+画面下方向を正とする裾のY座標は、待機時に画面左・中央・画面右の順で526・535・525 px。深い礼の15.458秒は514・524・513から526・532・524 pxになった。重心移動の20.250秒では左右が518・519から526・525 pxになった。隣接コマの輪郭線の最大変化量は手振りと掌返しで増えた箇所があり、袖の形が切り替わる瞬間には差が残る。[裾の高さ](verification/arm-hem-height.tsv) · [輪郭の測定](verification/arm-hem-results.json)
+
+両靴底の検査範囲は全631コマで一致し、最終コマは開始の正面と全画素で一致した。15秒前後で以前に修正した両手外側の布片は再検出されなかった。重心移動は111点でメッシュの反転なし。通しモーションの曲線は同一で、SDK 5.0 ZIPは参照ファイルを照合した。この版のVTube Studio実機再生は未確認。
+
+## おじぎで両手の外側に出る布片の修正（前回）
 
 比較元は `5bc7da2`。15秒付近では、手と袖口の切り出しに原画のスカートの縁が入り、前腕の背後にも元のひだが残っていた。手・袖口の切り出しを肌と袖の塗りに合わせ直し、腰の左右ではスカートの外形を専用レイヤーから表示するように調整した。重ね合わせのあとで、前腕の外側に離れて残る小さな布片も除いた。本来のスカートの輪郭と足の描画に使うパーツは引き継いだ。
 

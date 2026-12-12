@@ -11,7 +11,7 @@ from PIL import Image, ImageDraw
 MODEL = Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(MODEL))
 from separate_art import PARTS
-from contour_blend import BowLower, Guide, arm_between, body_marks, face_marks, over, separate_arm, split_hand
+from contour_blend import BowLower, Guide, arm_between, body_marks, clean_arm, face_marks, over, separate_arm, split_hand
 ART = MODEL/"art"
 REF = MODEL.parents[1]/"v03-full-body-draft/sumire-full-body-front-draft.png"
 W,H = 768,1152
@@ -322,9 +322,9 @@ def main():
                 spec=cel_gate(MOTION,current,0,maximum,.99)
                 tag=f"{action.capitalize()}{current:03d}"
                 if is_arm:
-                    sleeve=art
+                    sleeve=clean_arm(art)
                     if sub==0 and names[step] in ("wave-03","palm-03"):
-                        sleeve=separate_peak(art,names[step],tag,spec,offset[names[step]])
+                        sleeve=separate_peak(sleeve,names[step],tag,spec,offset[names[step]])
                     add(tag+"Arm",sleeve,530,spec)
                 elif action=="bow":
                     art=bow_lower.stitch(art,names[step],names[step+1],sub/span)

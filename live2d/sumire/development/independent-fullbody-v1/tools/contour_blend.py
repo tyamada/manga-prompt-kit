@@ -106,30 +106,60 @@ def split_hand(arm,marks,guide):
     skirt=(b-r>.038)&(r<.27)&(distance<reach)
     return arm*(~mask & ~skirt)[...,None],arm*mask[...,None]
 
-def rotate_hand(donor,marks,desired,guide):
-    wrist,palm=marks["wrist_R"],marks["palm_R"]
-    center,aim=desired
-    a=palm-wrist
-    b=aim-center
-    theta=np.arctan2(b[1],b[0])-np.arctan2(a[1],a[0])
-    cos,sin=np.cos(theta),np.sin(theta)
-    dx,dy=guide.x-center[0],guide.y-center[1]
-    return guide.warp(donor,wrist[0]+dx*cos+dy*sin,wrist[1]-dx*sin+dy*cos)
+def clean_arm(arm):
+    connected=np.uint8(arm[:,:,3]>.055)
+    n,labels,stats,_=cv2.connectedComponentsWithStats(connected,8)
+    main=1+stats[1:n,cv2.CC_STAT_AREA].argmax()
+    edge=cv2.dilate(np.uint8(labels==main),np.ones((5,5),np.uint8))
+    return arm*edge[...,None]
 
 def arm_between(guide,a,b,count,left,right):
-    sleeve_a,hand_a=split_hand(a,left,guide)
-    sleeve_b,hand_b=split_hand(b,right,guide)
-    for i,sleeve in enumerate(guide.between(sleeve_a,sleeve_b,count,left,right),1):
+    joints=("shoulder_R","elbow_R","wrist_R")
+    def directions(points):
+        arms=np.diff(points,axis=0)
+        return arms/np.linalg.norm(arms,axis=1)[:,None]
+    def pieces(image,marks,points):
+        sleeve,hand=split_hand(image,marks,guide)
+        up,fore=directions(points)
+        center=up+fore
+        center/=max(np.linalg.norm(center),.05)
+        dx,dy=guide.x-points[1,0],guide.y-points[1,1]
+        seam=dx*center[0]+dy*center[1]
+        upper=sleeve*np.clip((17-seam)/9,0,1)[...,None]
+        lower=sleeve*np.clip((17+seam)/9,0,1)[...,None]
+        elbow=sleeve*np.clip((28-np.hypot(dx,dy))/5,0,1)[...,None]
+        return upper,lower,elbow,hand,center
+    def place(image,origin,old_axis,new_origin,new_axis,stretch=1):
+        dx,dy=guide.x-new_origin[0],guide.y-new_origin[1]
+        along=(dx*new_axis[0]+dy*new_axis[1])*stretch
+        across=-dx*new_axis[1]+dy*new_axis[0]
+        return guide.warp(image,origin[0]+along*old_axis[0]-across*old_axis[1],
+                         origin[1]+along*old_axis[1]+across*old_axis[0])
+    lp,rp=(np.asarray([marks[k] for k in joints]) for marks in (left,right))
+    donors=(pieces(a,left,lp),pieces(b,right,rp))
+    va=left["palm_R"]-left["wrist_R"]
+    vb=right["palm_R"]-right["wrist_R"]
+    angle=np.arctan2(va[1],va[0])
+    turn=(np.arctan2(vb[1],vb[0])-angle+np.pi)%(2*np.pi)-np.pi
+    for i in range(1,count+1):
         t=i/(count+1)
-        wrist=left["wrist_R"]*(1-t)+right["wrist_R"]*t
-        va=left["palm_R"]-left["wrist_R"]
-        vb=right["palm_R"]-right["wrist_R"]
-        angle_a,angle_b=np.arctan2(va[1],va[0]),np.arctan2(vb[1],vb[0])
-        difference=(angle_b-angle_a+np.pi)%(2*np.pi)-np.pi
-        theta=angle_a+difference*t
-        palm=wrist+np.array([np.cos(theta),np.sin(theta)])*max(np.linalg.norm(va),np.linalg.norm(vb))
-        hand=rotate_hand(hand_a if t<.5 else hand_b,left if t<.5 else right,(wrist,palm),guide)
-        yield over(sleeve,hand)
+        index=0 if t<.5 else 1
+        sleeve,forearm,elbow,hand,old_center=donors[index]
+        source=(lp,rp)[index]
+        destination=lp*(1-t)+rp*t
+        old_axes=directions(source)
+        new_axes=directions(destination)
+        stretch=np.linalg.norm(np.diff(source,axis=0),axis=1)/np.linalg.norm(np.diff(destination,axis=0),axis=1)
+        upper=place(sleeve,source[0],old_axes[0],destination[0],new_axes[0],stretch[0])
+        lower=place(forearm,source[1],old_axes[1],destination[1],new_axes[1],stretch[1])
+        new_center=new_axes.sum(axis=0)
+        new_center/=max(np.linalg.norm(new_center),.05)
+        joint=place(elbow,source[1],old_center,destination[1],new_center)
+        theta=angle+turn*t
+        direction=np.array([np.cos(theta),np.sin(theta)])
+        v=(va,vb)[index]
+        fingers=place(hand,source[2],v/np.linalg.norm(v),destination[2],direction)
+        yield over(over(over(joint,upper),lower),fingers)
 
 def body_marks(images,landmarks,registers,ground):
     result={"neutral":{k:np.asarray(v,dtype=np.float32)*.75 for k,v in BASE_MARKS.items()}}
@@ -241,6 +271,7 @@ class BowLower:
         hem=np.where(navy,self.y,0).max(axis=0)
         skirt=(self.x>=247)&(self.x<=522)&(self.y>=487)&(self.y<=hem[None,:]+1)
         self.skirt=neutral*skirt[...,None]
+        self.hem=np.maximum(hem,595).astype(np.float32)[None,:]
         # Extend the registered thigh paint under the lifted skirt hem.
         thigh_y=np.maximum(self.y,646+(self.y-646)*.12)
         legs=guide.warp(neutral,self.x,thigh_y)
@@ -252,9 +283,12 @@ class BowLower:
         left,right=self.marks[start],self.marks[end]
         waist=left["waist"]*(1-t)+right["waist"]*t
         bow=(start!="neutral")*(1-t)+(end!="neutral")*t
-        skirt=guide.warp(self.skirt,
-                         384+(self.x-waist[0])/(1-.065*bow),
-                         487.5+(self.y-waist[1])/(1+.065*bow))
+        skirt_x=384+(self.x-waist[0])/(1-.065*bow)
+        hem=np.interp(skirt_x,np.arange(guide.w),self.hem[0]).astype(np.float32)
+        # The waistband follows the bow. Each column keeps its original
+        # hem height, so bending at the waist cannot pull the skirt upward.
+        skirt_y=487.5+(self.y-waist[1])*(hem-487.5)/(hem-waist[1])
+        skirt=guide.warp(self.skirt,skirt_x,skirt_y)
         fade=np.clip((1006-self.y)/176,0,1)
         side=np.clip((self.x-374)/20,0,1)
         knees=[]
@@ -339,6 +373,10 @@ class Guide:
         field,_,_=self.fields(start,end,0)
         x,y=coords[0].astype(np.float32),coords[1].astype(np.float32)
         offset=cv2.remap(field,x,y,cv2.INTER_LINEAR,borderMode=cv2.BORDER_REPLICATE)
+        # The skirt follows the waist laterally. Grade out the vertical
+        # displacement above the side hems and restore it below the skirt.
+        hem_hold=np.minimum(np.clip((y-548)/49,0,1),np.clip((733-y)/70,0,1))
+        offset[:,:,1]*=1-hem_hold*hem_hold*(3-2*hem_hold)
         return np.moveaxis(coords,0,-1)+offset
 
     def distance(self,alpha):

@@ -39,6 +39,12 @@ BOW_HAND_EDGE_SECTIONS=[
     ("outside_right_hand",14.55,15.84,(210,381,312,532)),
     ("outside_left_hand",14.55,15.84,(327,381,429,532)),
 ]
+ARM_HEM_SECTIONS=[
+    ("wave_arm",3.46,6.70,(115,82,300,519)),
+    ("palm_arm",7.40,10.94,(53,180,288,538)),
+    ("bow_hem",14.16,17.04,(195,412,447,558)),
+    ("weight_hem",17.16,21.38,(195,412,447,558)),
+]
 LEG_ROWS=(590,625,670,750,805)
 TITLES=[(0,3.32,"名乗り"),(3.32,7.28,"あいさつ  /  指先・袖"),(7.28,11.06,"説明  /  掌と袖口"),
         (11.06,17.12,"おじぎ  /  起き上がりの髪・袖"),(17.12,21.55,"重心移動  /  輪郭と接地"),
@@ -88,6 +94,21 @@ def bow_side_fragments(frame):
             if 3<=stats[i,cv2.CC_STAT_AREA]<=150 and 365<centers[i,1]<458
             and (195<centers[i,0]<246 or 400<centers[i,0]<450)]
 
+def skirt_hem(frame):
+    area=frame[416:552,190:448].astype(np.int16)
+    r,g,b=area.transpose(2,0,1)
+    navy=(r<108)&(b-r>10)&(b-g>8)
+    edges=np.where(navy,np.arange(416,552)[:,None],0).max(axis=0)
+    columns=np.flatnonzero(navy.sum(axis=0)>12)
+    assert len(columns)>70,columns
+    start,stop=columns[0],columns[-1]
+    samples=[]
+    for a,b in ((.10,.19),(.46,.54),(.81,.90)):
+        part=edges[round(start+a*(stop-start)):round(start+b*(stop-start))]
+        visible=part[part>0]
+        samples.append(int(np.median(visible)) if len(visible)>=4 else None)
+    return samples
+
 def audit(old,new,out,sections,stem,baseline_commit):
     files=[len(list(p.glob("frame-*.png"))) for p in (old,new)]
     assert files==[COUNT,COUNT],files
@@ -103,6 +124,7 @@ def audit(old,new,out,sections,stem,baseline_commit):
     body_returns={}
     leg_rows=[]
     fragments={}
+    hem_rows=[]
     audits_at=[7.00,11.12,17.04,21.46,26.25]
     for i in range(COUNT):
         pair=[read(p,i) for p in (old,new)]
@@ -124,6 +146,8 @@ def audit(old,new,out,sections,stem,baseline_commit):
             before_fragments,after_fragments=map(bow_side_fragments,pair)
             assert not after_fragments,(i,after_fragments)
             fragments[str(i)]={"time_s":round(t,4),"areas_before_after":[before_fragments,after_fragments]}
+        if stem=="arm-hem" and 338<=i<=515:
+            hem_rows.append((i,*map(skirt_hem,pair)))
         previous=pair
     rows=[]
     metrics={}
@@ -142,7 +166,7 @@ def audit(old,new,out,sections,stem,baseline_commit):
             rows.append((name,before[0],round(before[0]/FPS,4),before[1],after[1],before[2],after[2]))
         peak_before=max(stages[0],key=lambda row:row[1])[0]
         stills.append((name,peak_before,rect))
-        if stem in ("transition-round2","bow-contact","sleeve-skirt","bow-hand-edge"):
+        if stem in ("transition-round2","bow-contact","sleeve-skirt","bow-hand-edge","arm-hem"):
             peak_after=max(stages[1],key=lambda row:row[1])[0]
             if peak_before!=peak_after:
                 stills.append((name,peak_after,rect))
@@ -150,6 +174,9 @@ def audit(old,new,out,sections,stem,baseline_commit):
             stills.append((name,398,rect))
         if stem=="bow-hand-edge":
             stills.append((name,360,rect))
+        if stem=="arm-hem":
+            lookup={"wave_arm":96,"palm_arm":203,"bow_hem":371,"weight_hem":446}
+            stills.append((name,lookup[name],rect))
     report={
         "baseline_commit":baseline_commit,
         "fps":FPS,"frames":COUNT,"shoe_roi":[210,855,432,940],
@@ -157,6 +184,16 @@ def audit(old,new,out,sections,stem,baseline_commit):
         "body_return_frames":body_returns,"comparison":metrics}
     if fragments:
         report["detached_fragments"]=fragments
+    if hem_rows:
+        report["hem_samples"]={}
+        for i,a,b in hem_rows:
+            if i in (338,346,356,371,387,409,446,486,515):
+                report["hem_samples"][str(i)]={"time_s":round(i/FPS,4),"y_before_after":[a,b]}
+        with (out/"arm-hem-height.tsv").open("w",encoding="utf-8",newline="") as f:
+            writer=csv.writer(f,delimiter="\t",lineterminator="\n")
+            writer.writerow(("frame","time_s","old_screen_left","old_center","old_screen_right",
+                             "new_screen_left","new_center","new_screen_right"))
+            writer.writerows((i,round(i/FPS,4),*a,*b) for i,a,b in hem_rows)
     if leg_rows:
         leg_stats=[]
         for variant in (1,2):
@@ -238,9 +275,16 @@ if __name__=="__main__":
     revision.add_argument("--bow-contact",action="store_true",help="Measure the cuff, hem and planted legs in the bow")
     revision.add_argument("--sleeve-skirt",action="store_true",help="Compare the right sleeve and weight-shift skirt")
     revision.add_argument("--bow-hand-edge",action="store_true",help="Compare both cuff and skirt boundaries during the bow")
+    revision.add_argument("--arm-hem",action="store_true",help="Compare arm contours and skirt hem heights")
     args=parser.parse_args()
     before,after=args.before.resolve(),args.after.resolve()
-    if args.bow_hand_edge:
+    if args.arm_hem:
+        sections=ARM_HEM_SECTIONS
+        stem="arm-hem"
+        commit="f0f6eda716c75dd09945f2837e36a3049afe3b92"
+        prior="sumire-bow-hand-edge-before-after-voiced.mp4"
+        result="sumire-arm-hem-before-after-voiced.mp4"
+    elif args.bow_hand_edge:
         sections=BOW_HAND_EDGE_SECTIONS
         stem="bow-hand-edge"
         commit="5bc7da23df399860844bf411ccf6a3387e492cf5"
