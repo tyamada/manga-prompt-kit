@@ -4,7 +4,7 @@
 
 [編集用CMO3](source/sumire-independent-fullbody-v1.cmo3) · [VTube Studio用SDK 5.0 ZIP](sumire-independent-fullbody-v1-sdk50.zip) · [ランタイム入口](runtime/sumire-independent-fullbody-v1/sumire-independent-fullbody-v1.model3.json) · [v14との音声付き比較動画](preview/sumire-v14-independent-v1-voiced-comparison.mp4)
 
-[5.875秒と5.917秒のコマ送り比較](verification/wave-grip-balanced-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-balanced-close-detail.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
+[5.792〜5.917秒のコマ送り比較](verification/wave-grip-eased-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-eased-close-detail.jpg) · [手を緩めるコマ送り比較](verification/wave-grip-release-frames.jpg)
 
 [腕を下ろすときの握り込みの3画面比較](preview/sumire-wave-grip-original-before-after.mp4) · [原画・修正前・修正後の拡大](verification/wave-grip-original-before-after.jpg)
 
@@ -87,7 +87,15 @@ PythonにPillow、NumPy、OpenCVを入れ、FFmpegを利用できる状態で `p
 
 比較は `tools/RenderSumireCore.java` をCubism Core JNIとjson-simpleでビルドし、引数 `ランタイム ディレクトリ 631 motion3.json モデル名` の順で実行する。描画先は新規が `BUILD/new`、v14が `BUILD/old`。モーションはそれぞれ `full-showcase.motion3.json` と `BUILD/v14-comparison.motion3.json`。最後に `tools/audit_comparison.py BUILD` を実行する。
 
-## 握り込み始めの指先を再調整
+## 手を回し始める途中の指先
+
+比較元は `de7cc7c`。手の回転が始まる区間で、外側の指が曲がり始める間も中央の指の輪郭を少し長く表示するよう、開いた手と握った手が共有する境界を調整した。
+
+Cubism Coreの24 fps描画を固定画角で比較した。手首の位置と回転をそろえて1コマ前との輪郭差を測ると、5.792秒で701→687となり、増加前の686に近づいた。5.750秒は718→718、5.833秒は676→675、5.875秒は593→583、5.917秒は323→320。画面座標での差は5.792秒で2071→2069画素だった。[同じ画角のコマ送り](verification/wave-grip-eased-close-frames.jpg) · [指先と袖口の拡大](verification/wave-grip-eased-close-detail.jpg) · [フレーム別の測定](verification/wave-grip-eased-frames.tsv)
+
+手首の位置と回転は測定範囲で一致し、袖口との接続は手振り84コマと中間値327入力で確認した。手の素材同士の重複は0画素だった。6.250秒で原画の握り込みを使う姿勢と手を緩める区間は比較元と全画素で一致した。靴底は全631コマで比較元と一致し、最終コマは開始時の正面と一致した。SDK 5.0 ZIPの参照は照合済み。この修正のVTube Studio実機再生は未確認。[検証結果](verification/wave-grip-eased-check.json)
+
+## 握り込み始めの指先を再調整（前回）
 
 比較元は `0999849`。手を回し始める段階から、開いた手と握った手が共有する表示境界に傾きを付けた。手首の軌道と回転、袖口、モーションの入力曲線は引き継いだ。Cubism Coreの24 fps描画で手首の位置と回転をそろえ、1コマ前との輪郭差を比較した。
 
