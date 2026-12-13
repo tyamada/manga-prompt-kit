@@ -47,6 +47,8 @@
 
 - [v66](../nagi-fullbody-new-art-v3-tracking-v66/)では共通待機の画面左の袖脇で毛先の内側と袖のすき間を待機原画に合わせ、「お礼」の戻りから待機までのつながりを確認した。
 
+- [「左右の重心移動」v66の全区間比較](shift-v66/)で、接地と裾の高さ、袖口・指先・ひだの原画との差を記録した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
