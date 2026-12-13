@@ -57,7 +57,7 @@ def detail(frame,reference):
             "sleeve_interior_mean_abs_rgb":round(float(abs(art-sleeve).mean()),2)}
 
 
-def encode(old,new,output,versions,hand=False):
+def encode(old,new,output,versions,hand=False,detail_box=None):
     cmd = ["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s","1040x654",
            "-r",str(FPS),"-i","-","-c:v","libx264","-crf","18","-pix_fmt","yuv420p",
            "-movflags","+faststart",str(output)]
@@ -70,11 +70,11 @@ def encode(old,new,output,versions,hand=False):
             d = ImageDraw.Draw(board)
             for k,frames in enumerate((old,new)):
                 x = k*520
-                detail = "全身と右手" if hand else "全身とひじ下の髪"
+                detail = "全身と右腕" if detail_box else "全身と右手" if hand else "全身とひじ下の髪"
                 d.text((x+15,10),f"{versions[k]}　{detail}",font=font,fill="white")
                 art = Image.fromarray(frames[j])
                 board.paste(art.crop((56,34,553,933)).resize((298,539)),(x+9,42))
-                box=(136,139,294,362) if hand else (87,154,335,504)
+                box=detail_box or ((136,139,294,362) if hand else (87,154,335,504))
                 board.paste(art.crop(box).resize((198,279)),(x+312,159))
             d.text((16,610),f"あいさつ　{i/FPS:+.2f} 秒　Cubism Core　無音",font=font,fill="white")
             d.text((630,610),"瀬尾凪 / こまいろ日和　CC BY 4.0",font=font,fill="white")
