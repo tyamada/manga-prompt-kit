@@ -76,14 +76,14 @@ def box_crop(image, box, height):
     return image.crop(box).resize((width, height), Image.Resampling.LANCZOS)
 
 
-def sheet(items, box, height, cols, title, dest):
+def sheet(items, box, height, cols, title, dest, labels="原画 / v19 / 重ね合わせ"):
     font = lambda n: ImageFont.truetype("C:/Windows/Fonts/YuGothM.ttc", n)
     tile_width = round(height * (box[2] - box[0]) / (box[3] - box[1]))
     stride_x, stride_y = 3 * (tile_width + 7) + 8, height + 48
     page = Image.new("RGB", (stride_x * cols, stride_y * math.ceil(len(items) / cols) + 54), BG)
     pen = ImageDraw.Draw(page)
     pen.text((12, 8), title, fill="#182b3d", font=font(23))
-    pen.text((12, 36), "原画 / v19 / 重ね合わせ　瀬尾凪 / こまいろ日和　CC BY 4.0",
+    pen.text((12, 36), f"{labels}　瀬尾凪 / こまいろ日和　CC BY 4.0",
              fill="#182b3d", font=font(12))
     for i, (caption, pictures) in enumerate(items):
         x, y = 6 + (i % cols) * stride_x, 57 + i//cols * stride_y
