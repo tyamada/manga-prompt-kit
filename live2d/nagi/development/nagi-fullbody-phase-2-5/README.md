@@ -19,6 +19,8 @@
 
 - [v53](../nagi-fullbody-new-art-v3-tracking-v53/)では「お礼」の袖・胴・後ろ髪と太ももの横線を直し、裾の高さと靴底の接地をCubism Coreで全区間確認した。
 
+- [v54](../nagi-fullbody-new-art-v3-tracking-v54/)では「お礼」の0.433秒と0.800秒で画面右の肩と上腕袖を原画に合わせ、白い筋の再発と裾・靴底の位置を全区間で確認した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
