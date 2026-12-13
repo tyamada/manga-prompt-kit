@@ -63,6 +63,8 @@
 
 - [v73](../nagi-fullbody-new-art-v3-tracking-v73/)では0.500秒付近で背景に接する画面左の裾の明暗差をわずかに縮め、袖口・手・すき間と裾の高さ・接地を全区間で照合した。
 
+- [v74](../nagi-fullbody-new-art-v3-tracking-v74/)では0.500秒付近で背景に接する画面左の裾の色差を縮め、袖口・手・すき間と裾の高さ・接地を全区間で照合した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
