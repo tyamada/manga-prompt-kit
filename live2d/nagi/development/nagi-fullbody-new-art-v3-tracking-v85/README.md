@@ -9,6 +9,18 @@
 - [測定値と再現入力](preview/verification.json) · [ArtMeshの測定](preview/eye-geometry.json)
 - [SDK 5.0ランタイム入口](runtime/nagi-fullbody-new-art-v3-tracking-v85.model3.json)
 
+## v85のモーション動画
+
+ランタイムに登録された4つの動作と顔の左右往復を、Cubism Coreで固定画角の無音動画にした。各動画には全身と拡大を並べ、前後に0.4秒の待機を入れた。全5本の再生を確認し、各モーション自体の開始・終了姿勢が待機と画素単位で一致した。
+
+- [あいさつ](preview/motions/nagi-v85-wave.mp4)
+- [説明](preview/motions/nagi-v85-explain.mp4)
+- [お礼](preview/motions/nagi-v85-bow.mp4)
+- [左右の重心移動](preview/motions/nagi-v85-shift.mp4)
+- [顔の左右往復](preview/motions/nagi-v85-turncheck.mp4)
+- [再生と待機復帰の確認結果](preview/motions/verification.json)
+
+
 ## 修正内容
 
 原画に比べて細かった、眉より下の毛束を広げた。先端と眉の高さで補正がゼロになるようにし、縁の幅が徐々に変わるようにした。開眼・半目・閉眼を照合したマスクで、まぶたの描線を補正から外した。
@@ -27,5 +39,7 @@ Cubism Coreで顔角度X −8°・0°・＋8°を往復し、まばたき・視�
 4. `python source/package_v85.py <v84のruntime> <v85作業先> runtime` でVTube Studio用ZIPとランタイムを作る。
 5. `python source/verify_thinking.py <比較作業先> <描画クラスのフォルダー> <Cubismのapp> preview` で比較を再生成する。
 6. [v82のArtMesh検証コード](../nagi-fullbody-new-art-v3-tracking-v82/source/VerifyEyeGeometry.java)を使う。引数はv84とv85のMOC3、比較作業先の `thinking-v84.csv`、測定値の `timeline` 先頭行のキーを記載順にカンマでつないだ文字列。
+
+モーション動画は `python source/preview_motions.py <作業出力先> <描画クラスのフォルダー> <Cubismのapp>` で再生成する。
 
 瀬尾凪 / こまいろ日和 / [CC BY 4.0](../../LICENSE.md)
