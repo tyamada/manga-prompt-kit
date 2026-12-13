@@ -79,6 +79,8 @@
 
 - [v80](../nagi-fullbody-new-art-v3-tracking-v80/)では「少し考える」の100%で画面左の眉が前髪の間から見える長さを調整し、目と画面右の眉をv79と照合した。
 
+- [v81](../nagi-fullbody-new-art-v3-tracking-v81/)では「少し考える」100%で画面左の眉が前髪から見え始める位置を原画に合わせ、見える長さ、目と画面右の眉をv80と照合した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
