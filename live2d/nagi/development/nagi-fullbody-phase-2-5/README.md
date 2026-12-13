@@ -15,6 +15,8 @@
 
 - [v51](../nagi-fullbody-new-art-v3-tracking-v51/)では「説明」01・02・04の肩の髪、袖下の毛束、指先を原画に近づけ、Windows版VTube Studioで待機復帰まで確認した。
 
+- [「お礼」v52の固定画角比較](bow-v52/)で、開始から待機復帰までの161点を待機原画とお礼01〜04に照らし、上半身の横線・肩と袖の輪郭・閉眼の差を記録した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
