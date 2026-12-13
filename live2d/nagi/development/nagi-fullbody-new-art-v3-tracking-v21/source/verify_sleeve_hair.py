@@ -21,15 +21,16 @@ HAIR_ROWS = (350,355,360,365,370,375,380,385,390,395,400,405,410)
 INK = np.array([244,245,248],dtype="int16")
 
 
-def package(work):
-    previous.ROOT, previous.V12 = ROOT,V20
+def package(work, base, target):
+    previous.ROOT, previous.V12 = target,base
     before,after,_ = previous.package(work)
     for part in ("motions","expressions"):
         for path in (before/part).glob("*.json"):
             copyfile(path,after/part/path.name)
-    config = after/f"{ROOT.name}.vtube.json"
+    config = after/f"{target.name}.vtube.json"
     vts = read(config)
-    vts["Name"] = "瀬尾凪 全身原画v3 表情・追従 v21"
+    version = target.name.rsplit("-",1)[-1]
+    vts["Name"] = f"瀬尾凪 全身原画v3 表情・追従 {version}"
     vts["ParameterSettings"] = [p for p in vts["ParameterSettings"] if p["OutputLive2D"] != "ParamBreath"]
     previous.write(config,vts)
     return before,after
@@ -56,7 +57,7 @@ def detail(frame,reference):
             "sleeve_interior_mean_abs_rgb":round(float(abs(art-sleeve).mean()),2)}
 
 
-def encode(old,new,output):
+def encode(old,new,output,versions):
     cmd = ["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s","1040x654",
            "-r",str(FPS),"-i","-","-c:v","libx264","-crf","18","-pix_fmt","yuv420p",
            "-movflags","+faststart",str(output)]
@@ -69,7 +70,7 @@ def encode(old,new,output):
             d = ImageDraw.Draw(board)
             for k,frames in enumerate((old,new)):
                 x = k*520
-                d.text((x+15,10),f"v{20+k}　全身とひじ下の髪",font=font,fill="white")
+                d.text((x+15,10),f"{versions[k]}　全身とひじ下の髪",font=font,fill="white")
                 art = Image.fromarray(frames[j])
                 board.paste(art.crop((56,34,553,933)).resize((298,539)),(x+9,42))
                 board.paste(art.crop((87,154,335,504)).resize((198,279)),(x+312,159))
@@ -82,8 +83,9 @@ def encode(old,new,output):
 
 
 def main(args):
-    old,new = package(args.work)
-    out = ROOT/"preview"
+    old,new = package(args.work,args.base,args.target)
+    out = args.target/"preview"
+    old_version,new_version = (path.name.rsplit("-",1)[-1] for path in (args.base,args.target))
     out.mkdir(exist_ok=True)
     rows,spans = [],{}
     for motion in MOTIONS:
@@ -97,28 +99,37 @@ def main(args):
         spans[motion] = slice(start,len(rows))
     render = lambda runtime,name: previous.preview_runtime.render(
         runtime,rows,args.work,args.work,args.cubism,"sleeve-hair-"+name)
-    before,after = render(old,"v20"),render(new,"v21")
+    before,after = render(old,old_version),render(new,new_version)
     wave_old,wave_new = before[spans["wave"]],after[spans["wave"]]
     art,alpha = body_image("wave-03")
     reference = np.asarray(art)
+    reference_mask = exterior(alpha)
     comparisons,tiles = {},[]
     for i in (29,42,44,46,48,50,51,60):
         originals = (wave_old[i],wave_new[i])
-        a,b = [pair_measures(exterior(alpha),exterior(model_mask(frame)),REGIONS["performing_arm_side"])
-             for frame in originals]
+        masks = [exterior(model_mask(frame)) for frame in originals]
+        a,b = [pair_measures(reference_mask,mask,REGIONS["performing_arm_side"]) for mask in masks]
         comparisons[i] = {"seconds":i/FPS, "pose_id":rows[i]["ParamNagiTrackingFrame"],
-                          "v20":a, "v21":b,
+                          old_version:a, new_version:b,
                           "median_hand_xy":list(map(hand_center,originals)),
                           "rgb_max_difference":int(abs(originals[0].astype("int16")-originals[1]).max())}
         if i==46:
-            comparisons[i]["v20_detail"], comparisons[i]["v21_detail"] = [
-                detail(x,reference) for x in originals]
+            for version,frame,mask in zip((old_version,new_version),originals,masks,strict=True):
+                part = detail(frame,reference)
+                part["elbow_and_hair_root_boundary"] = pair_measures(reference_mask,mask,(185,326,258,363))
+                part["back_hair_tip_boundary"] = pair_measures(reference_mask,mask,(194,386,264,429))
+                comparisons[i][version+"_detail"] = part
         if i in (44,46,48,50):
             tiles.append((f"原画03と {i/FPS:.2f} 秒", (art,*map(Image.fromarray,originals))))
     peak = comparisons[46]
-    assert peak["v21_detail"]["hair_mean_abs_distance_px"] < peak["v20_detail"]["hair_mean_abs_distance_px"]
-    assert peak["v21_detail"]["sleeve_interior_mean_abs_rgb"] < peak["v20_detail"]["sleeve_interior_mean_abs_rgb"]
-    assert peak["v21"]["edge_mean_px"] < peak["v20"]["edge_mean_px"]
+    old_detail,new_detail = (peak[version+"_detail"] for version in (old_version,new_version))
+    assert new_detail["hair_mean_abs_distance_px"] < old_detail["hair_mean_abs_distance_px"]
+    if args.target == ROOT:
+        assert new_detail["sleeve_interior_mean_abs_rgb"] < old_detail["sleeve_interior_mean_abs_rgb"]
+    else:
+        for region in ("elbow_and_hair_root_boundary","back_hair_tip_boundary"):
+            assert new_detail[region]["edge_mean_px"] < old_detail[region]["edge_mean_px"]
+    assert peak[new_version]["edge_mean_px"] < peak[old_version]["edge_mean_px"]
     assert peak["median_hand_xy"][0] == peak["median_hand_xy"][1]
     assert all(comparisons[i]["rgb_max_difference"]<=1 for i in (29,60))
     assert np.array_equal(wave_new[0],wave_new[-1])
@@ -127,7 +138,10 @@ def main(args):
         delta = np.any(abs(a.astype("int16")-b)>1,axis=2)
         if delta.any():
             changed.append(i)
-        delta[264:424,175:291] = False
+        if args.target == ROOT:
+            delta[264:424,175:291] = False
+        else:
+            delta[248:453,165:271] = False
         foreign_change += int(delta.sum())
     smoke = {}
     for k,span in spans.items():
@@ -138,17 +152,19 @@ def main(args):
                                              for a,b in zip(before[span],after[span],strict=True))}
     assert max(s["max_channel_delta"] for s in smoke.values()) <= 1
     sheet(tiles,CROP,265,2,"あいさつ03　ひじ下の髪と前腕袖",out/"wave-sleeve-hair-detail.jpg",
-          labels="原画 / v20 / v21")
-    encode(wave_old,wave_new,out/"wave-v20-v21.mp4")
+          labels=f"原画 / {old_version} / {new_version}")
+    encode(wave_old,wave_new,out/f"wave-{old_version}-{new_version}.mp4",(old_version,new_version))
     previous.write(out/"wave-verification.json",{"comparisons":comparisons,"hair_y_px":HAIR_ROWS,
         "reference_hair_left_edge_px":hair_edge(reference).tolist(),"checked_wave_frames":len(wave_new),
         "changed_frames_over_one_level":changed,"outside_estimated_roi_pixels_over_one_level":foreign_change,
         "other_motion_controls":smoke,"return_equals_idle":True})
-    previous.make_zip(new,args.work/f"{ROOT.name}-VTS.zip")
+    previous.make_zip(new,args.work/f"{args.target.name}-VTS.zip")
 
 
 if __name__=="__main__":
     p=argparse.ArgumentParser(description=__doc__)
     p.add_argument("work",type=Path)
     p.add_argument("cubism",type=Path)
+    p.add_argument("--base",type=Path,default=V20)
+    p.add_argument("--target",type=Path,default=ROOT)
     main(p.parse_args())
