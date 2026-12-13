@@ -73,6 +73,8 @@
 
 - [v77の正面表情・追従の確認](expressions-v77/)で6表情と半目・閉眼・視線・開口を照合し、「少し考える」の目元と眉など、原画との差を記録した。
 
+- [v78](../nagi-fullbody-new-art-v3-tracking-v78/)では「少し考える」のまぶたと眉を原画v2の50%・100%に合わせて調整し、正面・左右斜めでまばたき、視線、開口と同時に確認した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
