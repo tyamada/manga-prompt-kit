@@ -1,0 +1,627 @@
+{
+  "fps": 60,
+  "samples": 205,
+  "targets": {
+    "shift-01": {
+      "66": {
+        "iou_pct": 94.24,
+        "edge_mean_px": 2.95,
+        "edge_p95_px": 13.0,
+        "edge_max_px": 18.97,
+        "rgb_mae": 2.446,
+        "gap_width_mae_px": 0.212
+      },
+      "67": {
+        "iou_pct": 94.01,
+        "edge_mean_px": 3.04,
+        "edge_p95_px": 13.0,
+        "edge_max_px": 18.97,
+        "rgb_mae": 2.362,
+        "gap_width_mae_px": 0.206
+      }
+    },
+    "shift-02": {
+      "66": {
+        "iou_pct": 94.6,
+        "edge_mean_px": 1.72,
+        "edge_p95_px": 8.06,
+        "edge_max_px": 16.76,
+        "rgb_mae": 2.57,
+        "gap_width_mae_px": 0.223
+      },
+      "67": {
+        "iou_pct": 94.74,
+        "edge_mean_px": 1.68,
+        "edge_p95_px": 8.02,
+        "edge_max_px": 16.76,
+        "rgb_mae": 2.468,
+        "gap_width_mae_px": 0.17
+      }
+    }
+  },
+  "changes": [
+    {
+      "frame": 20,
+      "bounds_xyxy": [
+        216,
+        410,
+        253,
+        521
+      ]
+    },
+    {
+      "frame": 21,
+      "bounds_xyxy": [
+        216,
+        410,
+        253,
+        521
+      ]
+    },
+    {
+      "frame": 22,
+      "bounds_xyxy": [
+        213,
+        408,
+        254,
+        522
+      ]
+    },
+    {
+      "frame": 23,
+      "bounds_xyxy": [
+        213,
+        408,
+        254,
+        522
+      ]
+    },
+    {
+      "frame": 24,
+      "bounds_xyxy": [
+        213,
+        407,
+        255,
+        522
+      ]
+    },
+    {
+      "frame": 25,
+      "bounds_xyxy": [
+        213,
+        407,
+        255,
+        522
+      ]
+    },
+    {
+      "frame": 26,
+      "bounds_xyxy": [
+        213,
+        406,
+        256,
+        523
+      ]
+    },
+    {
+      "frame": 27,
+      "bounds_xyxy": [
+        213,
+        406,
+        256,
+        523
+      ]
+    },
+    {
+      "frame": 28,
+      "bounds_xyxy": [
+        214,
+        406,
+        255,
+        523
+      ]
+    },
+    {
+      "frame": 29,
+      "bounds_xyxy": [
+        214,
+        406,
+        255,
+        523
+      ]
+    },
+    {
+      "frame": 30,
+      "bounds_xyxy": [
+        214,
+        407,
+        256,
+        522
+      ]
+    },
+    {
+      "frame": 31,
+      "bounds_xyxy": [
+        214,
+        407,
+        256,
+        522
+      ]
+    },
+    {
+      "frame": 32,
+      "bounds_xyxy": [
+        213,
+        407,
+        256,
+        522
+      ]
+    },
+    {
+      "frame": 33,
+      "bounds_xyxy": [
+        213,
+        407,
+        256,
+        522
+      ]
+    },
+    {
+      "frame": 34,
+      "bounds_xyxy": [
+        213,
+        406,
+        254,
+        523
+      ]
+    },
+    {
+      "frame": 35,
+      "bounds_xyxy": [
+        213,
+        406,
+        254,
+        523
+      ]
+    },
+    {
+      "frame": 36,
+      "bounds_xyxy": [
+        213,
+        406,
+        252,
+        523
+      ]
+    },
+    {
+      "frame": 37,
+      "bounds_xyxy": [
+        213,
+        406,
+        252,
+        523
+      ]
+    },
+    {
+      "frame": 38,
+      "bounds_xyxy": [
+        215,
+        406,
+        251,
+        522
+      ]
+    },
+    {
+      "frame": 39,
+      "bounds_xyxy": [
+        215,
+        406,
+        251,
+        522
+      ]
+    },
+    {
+      "frame": 40,
+      "bounds_xyxy": [
+        215,
+        409,
+        248,
+        520
+      ]
+    },
+    {
+      "frame": 41,
+      "bounds_xyxy": [
+        215,
+        409,
+        248,
+        520
+      ]
+    },
+    {
+      "frame": 46,
+      "bounds_xyxy": [
+        371,
+        409,
+        405,
+        521
+      ]
+    },
+    {
+      "frame": 47,
+      "bounds_xyxy": [
+        371,
+        409,
+        405,
+        521
+      ]
+    },
+    {
+      "frame": 48,
+      "bounds_xyxy": [
+        368,
+        408,
+        409,
+        522
+      ]
+    },
+    {
+      "frame": 49,
+      "bounds_xyxy": [
+        368,
+        408,
+        409,
+        522
+      ]
+    },
+    {
+      "frame": 50,
+      "bounds_xyxy": [
+        365,
+        406,
+        408,
+        522
+      ]
+    },
+    {
+      "frame": 51,
+      "bounds_xyxy": [
+        365,
+        406,
+        408,
+        522
+      ]
+    },
+    {
+      "frame": 52,
+      "bounds_xyxy": [
+        363,
+        407,
+        408,
+        523
+      ]
+    },
+    {
+      "frame": 53,
+      "bounds_xyxy": [
+        363,
+        407,
+        408,
+        523
+      ]
+    },
+    {
+      "frame": 54,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 55,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 56,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 57,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 58,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 59,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 60,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 61,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 62,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 63,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 64,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 65,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 66,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 67,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 68,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 69,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 70,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 71,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 72,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 73,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 74,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 75,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 76,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 77,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 78,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 79,
+      "bounds_xyxy": [
+        361,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 80,
+      "bounds_xyxy": [
+        363,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 81,
+      "bounds_xyxy": [
+        363,
+        407,
+        407,
+        523
+      ]
+    },
+    {
+      "frame": 82,
+      "bounds_xyxy": [
+        365,
+        407,
+        408,
+        522
+      ]
+    },
+    {
+      "frame": 83,
+      "bounds_xyxy": [
+        365,
+        407,
+        408,
+        522
+      ]
+    },
+    {
+      "frame": 84,
+      "bounds_xyxy": [
+        367,
+        410,
+        409,
+        522
+      ]
+    },
+    {
+      "frame": 85,
+      "bounds_xyxy": [
+        367,
+        410,
+        409,
+        522
+      ]
+    },
+    {
+      "frame": 86,
+      "bounds_xyxy": [
+        374,
+        412,
+        409,
+        522
+      ]
+    },
+    {
+      "frame": 87,
+      "bounds_xyxy": [
+        374,
+        412,
+        409,
+        522
+      ]
+    }
+  ],
+  "max_sole_xy_delta_px": 0,
+  "max_hem_y_delta_px": 0,
+  "lower_body_max_changed_channels": 0,
+  "idle_return_frames": [
+    184,
+    184
+  ]
+}
