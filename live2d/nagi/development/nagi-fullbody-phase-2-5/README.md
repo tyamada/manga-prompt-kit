@@ -13,6 +13,8 @@
 
 - [v50](../nagi-fullbody-new-art-v3-tracking-v50/)では「説明」の1.20秒で肩に沿う後ろ髪を原画03に合わせ、Windows版VTube Studioで待機復帰まで確認した。
 
+- [v51](../nagi-fullbody-new-art-v3-tracking-v51/)では「説明」01・02・04の肩の髪、袖下の毛束、指先を原画に近づけ、Windows版VTube Studioで待機復帰まで確認した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
