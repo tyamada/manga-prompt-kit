@@ -51,6 +51,8 @@
 
 - [v67](../nagi-fullbody-new-art-v3-tracking-v67/)では「左右の重心移動」の0.500秒と0.933秒で袖から手とスカート脇にかけてのすき間を調整し、靴底の接地と裾を全区間で確認した。
 
+- [v68](../nagi-fullbody-new-art-v3-tracking-v68/)では「左右の重心移動」の0.500秒で画面左の袖口と手の輪郭を重心移動01に近づけ、0.933秒の画面右、裾の高さと靴底の接地を確認した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
