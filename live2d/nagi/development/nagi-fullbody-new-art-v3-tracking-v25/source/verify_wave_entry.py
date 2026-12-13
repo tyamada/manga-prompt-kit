@@ -56,7 +56,11 @@ def main(args):
            versions[0]:pair_measures(art_mask,exterior(model_mask(a[key])),AREA),
            versions[1]:pair_measures(art_mask,exterior(model_mask(b[key])),AREA)}
     peak=measurements["wave-04" if args.return_phase else "wave-01"]
-    assert peak[versions[1]]["edge_mean_px"]<peak[versions[0]]["edge_mean_px"]
+    peak_change = peak[versions[1]]["edge_mean_px"] - peak[versions[0]]["edge_mean_px"]
+    if args.allow_peak_delta_px is None:
+        assert peak_change < 0
+    else:
+        assert peak_change <= args.allow_peak_delta_px
     control_frames=(0,8,29,46,60,82) if args.return_phase else (0,29,46,49,60,82)
     start_and_return={i:int(abs(a[i].astype("int16")-b[i]).max()) for i in control_frames}
     assert max(start_and_return.values())<=1
@@ -130,4 +134,6 @@ if __name__=="__main__":
     parser.add_argument("--base",type=Path,default=V24)
     parser.add_argument("--target",type=Path,default=ROOT)
     parser.add_argument("--return-phase",action="store_true")
+    parser.add_argument("--allow-peak-delta-px", type=float,
+                        help="Maximum change in the whole-arm mean for localized edits.")
     main(parser.parse_args())
