@@ -1,0 +1,93 @@
+{
+  "outer_lock_center_x_px": {
+    "frames": [
+      53,
+      54,
+      55,
+      56
+    ],
+    "image_row": 389,
+    "v101": [
+      219.0,
+      216.5,
+      207.0,
+      205.0
+    ],
+    "v102": [
+      219.0,
+      213.0,
+      209.5,
+      205.0
+    ]
+  },
+  "return_gap_width_px": {
+    "frames": [
+      54,
+      55,
+      56
+    ],
+    "image_row": 389,
+    "v101": [
+      4,
+      7,
+      9
+    ],
+    "v102": [
+      3,
+      8,
+      9
+    ]
+  },
+  "return_hair_boundary_change_pixels": {
+    "frames": [
+      53,
+      54,
+      55,
+      56
+    ],
+    "v101": [
+      483,
+      619,
+      291
+    ],
+    "v102": [
+      600,
+      725,
+      486
+    ]
+  },
+  "fps": 30,
+  "rendered_frames": 106,
+  "key_1_77_s_identical": true,
+  "idle_restored": true,
+  "shoe_pixels_equal": true,
+  "motion_curves_identical": true,
+  "changed_frames": [
+    {
+      "frame": 54,
+      "time_s": 1.8,
+      "changed_pixels": 2217,
+      "bounds_xyxy": [
+        209,
+        367,
+        259,
+        441
+      ],
+      "hand_center_identical": true,
+      "wrist_identical": true
+    },
+    {
+      "frame": 55,
+      "time_s": 1.8333,
+      "changed_pixels": 2542,
+      "bounds_xyxy": [
+        203,
+        368,
+        258,
+        440
+      ],
+      "hand_center_identical": true,
+      "wrist_identical": true
+    }
+  ]
+}
