@@ -37,6 +37,8 @@
 
 - [v61](../nagi-fullbody-new-art-v3-tracking-v61/)では「お礼」の1.233秒で耳の見える横幅を原画「お礼03」に近づけ、耳の位置・両肩・目元・裾と足を確認した。
 
+- [v62](../nagi-fullbody-new-art-v3-tracking-v62/)では「お礼」の1.167秒と1.667秒のまぶたの線の重なりを解消し、閉眼と待機復帰を含む全区間をv61と照合した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
