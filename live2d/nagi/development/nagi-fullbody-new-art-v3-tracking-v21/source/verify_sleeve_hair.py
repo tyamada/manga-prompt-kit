@@ -57,7 +57,7 @@ def detail(frame,reference):
             "sleeve_interior_mean_abs_rgb":round(float(abs(art-sleeve).mean()),2)}
 
 
-def encode(old,new,output,versions):
+def encode(old,new,output,versions,hand=False):
     cmd = ["ffmpeg","-v","error","-y","-f","rawvideo","-pix_fmt","rgb24","-s","1040x654",
            "-r",str(FPS),"-i","-","-c:v","libx264","-crf","18","-pix_fmt","yuv420p",
            "-movflags","+faststart",str(output)]
@@ -70,10 +70,12 @@ def encode(old,new,output,versions):
             d = ImageDraw.Draw(board)
             for k,frames in enumerate((old,new)):
                 x = k*520
-                d.text((x+15,10),f"{versions[k]}　全身とひじ下の髪",font=font,fill="white")
+                detail = "全身と右手" if hand else "全身とひじ下の髪"
+                d.text((x+15,10),f"{versions[k]}　{detail}",font=font,fill="white")
                 art = Image.fromarray(frames[j])
                 board.paste(art.crop((56,34,553,933)).resize((298,539)),(x+9,42))
-                board.paste(art.crop((87,154,335,504)).resize((198,279)),(x+312,159))
+                box=(136,139,294,362) if hand else (87,154,335,504)
+                board.paste(art.crop(box).resize((198,279)),(x+312,159))
             d.text((16,610),f"あいさつ　{i/FPS:+.2f} 秒　Cubism Core　無音",font=font,fill="white")
             d.text((630,610),"瀬尾凪 / こまいろ日和　CC BY 4.0",font=font,fill="white")
             video.stdin.write(board.tobytes())
@@ -104,6 +106,7 @@ def main(args):
     art,alpha = body_image("wave-03")
     reference = np.asarray(art)
     reference_mask = exterior(alpha)
+    display_mask = exterior(model_mask(reference))
     comparisons,tiles = {},[]
     for i in (29,42,44,46,48,50,51,60):
         originals = (wave_old[i],wave_new[i])
@@ -113,6 +116,13 @@ def main(args):
                           old_version:a, new_version:b,
                           "median_hand_xy":list(map(hand_center,originals)),
                           "rgb_max_difference":int(abs(originals[0].astype("int16")-originals[1]).max())}
+        if args.fingers:
+            aligned = {version: {
+                "arm_side":pair_measures(display_mask,mask,REGIONS["performing_arm_side"]),
+                "fingers_and_palm":pair_measures(display_mask,mask,(175,156,248,238)),
+                "hair_separation":pair_measures(display_mask,mask,(220,352,250,433)),
+            } for version,mask in zip((old_version,new_version),masks,strict=True)}
+            comparisons[i]["same_rgb_threshold"] = aligned
         if i==46:
             for version,frame,mask in zip((old_version,new_version),originals,masks,strict=True):
                 part = detail(frame,reference)
@@ -129,19 +139,29 @@ def main(args):
             tiles.append((f"原画03と {i/FPS:.2f} 秒", (art,*map(Image.fromarray,originals))))
     peak = comparisons[46]
     old_detail,new_detail = (peak[version+"_detail"] for version in (old_version,new_version))
-    assert new_detail["hair_mean_abs_distance_px"] < old_detail["hair_mean_abs_distance_px"]
-    if args.tips:
-        assert new_detail["hair_max_abs_distance_px"] < old_detail["hair_max_abs_distance_px"]
-        for region in ("hair_separation","skirt_outer_edge"):
-            assert new_detail[region]["edge_mean_px"] < old_detail[region]["edge_mean_px"]
-        assert new_detail["elbow_and_hair_root_boundary"]["edge_max_px"] <= 5
-    elif args.target == ROOT:
-        assert new_detail["sleeve_interior_mean_abs_rgb"] < old_detail["sleeve_interior_mean_abs_rgb"]
+    if args.fingers:
+        base, revised = (peak["same_rgb_threshold"][v] for v in (old_version,new_version))
+        assert revised["fingers_and_palm"]["edge_max_px"] < base["fingers_and_palm"]["edge_max_px"]
+        assert revised["fingers_and_palm"]["edge_mean_px"] < base["fingers_and_palm"]["edge_mean_px"]
+        assert revised["hair_separation"] == base["hair_separation"]
+        wrist=(slice(239,251),slice(196,226))
+        wrist_old,wrist_new=(frames[46][wrist] for frames in (wave_old,wave_new))
+        peak["wrist_max_rgb_delta"] = int(abs(wrist_old.astype("int16")-wrist_new).max())
+        assert peak["wrist_max_rgb_delta"] <= 3
     else:
-        for region in ("elbow_and_hair_root_boundary","back_hair_tip_boundary"):
-            assert new_detail[region]["edge_mean_px"] < old_detail[region]["edge_mean_px"]
-    assert peak[new_version]["edge_mean_px"] < peak[old_version]["edge_mean_px"]
-    assert peak["median_hand_xy"][0] == peak["median_hand_xy"][1]
+        assert new_detail["hair_mean_abs_distance_px"] < old_detail["hair_mean_abs_distance_px"]
+        if args.tips:
+            assert new_detail["hair_max_abs_distance_px"] < old_detail["hair_max_abs_distance_px"]
+            for region in ("hair_separation","skirt_outer_edge"):
+                assert new_detail[region]["edge_mean_px"] < old_detail[region]["edge_mean_px"]
+            assert new_detail["elbow_and_hair_root_boundary"]["edge_max_px"] <= 5
+        elif args.target == ROOT:
+            assert new_detail["sleeve_interior_mean_abs_rgb"] < old_detail["sleeve_interior_mean_abs_rgb"]
+        else:
+            for region in ("elbow_and_hair_root_boundary","back_hair_tip_boundary"):
+                assert new_detail[region]["edge_mean_px"] < old_detail[region]["edge_mean_px"]
+        assert peak[new_version]["edge_mean_px"] < peak[old_version]["edge_mean_px"]
+        assert peak["median_hand_xy"][0] == peak["median_hand_xy"][1]
     assert all(comparisons[i]["rgb_max_difference"]<=1 for i in (29,60))
     assert np.array_equal(wave_new[0],wave_new[-1])
     changed,foreign_change = [],0
@@ -149,7 +169,9 @@ def main(args):
         delta = np.any(abs(a.astype("int16")-b)>1,axis=2)
         if delta.any():
             changed.append(i)
-        if args.tips:
+        if args.fingers:
+            delta[140:274,156:256] = False
+        elif args.tips:
             delta[345:538,209:278] = False
         elif args.target == ROOT:
             delta[264:424,175:291] = False
@@ -164,10 +186,15 @@ def main(args):
                     "max_channel_delta":max(int(abs(a.astype("int16")-b).max())
                                              for a,b in zip(before[span],after[span],strict=True))}
     assert max(s["max_channel_delta"] for s in smoke.values()) <= 1
-    crop=(182,258,309,540) if args.tips else CROP
-    sheet(tiles,crop,265,2,"あいさつ03　ひじ下の髪と衣装",out/"wave-sleeve-hair-detail.jpg",
+    if args.fingers:
+        title,crop = "あいさつ03　指先と袖口",(168,147,273,285)
+    else:
+        title,crop = "あいさつ03　ひじ下の髪と衣装",((182,258,309,540) if args.tips else CROP)
+    filename="wave-fingers-detail.jpg" if args.fingers else "wave-sleeve-hair-detail.jpg"
+    sheet(tiles,crop,265,2,title,out/filename,
           labels=f"原画 / {old_version} / {new_version}")
-    encode(wave_old,wave_new,out/f"wave-{old_version}-{new_version}.mp4",(old_version,new_version))
+    encode(wave_old,wave_new,out/f"wave-{old_version}-{new_version}.mp4",
+           (old_version,new_version),hand=args.fingers)
     previous.write(out/"wave-verification.json",{"comparisons":comparisons,"hair_y_px":HAIR_ROWS,
         "reference_hair_left_edge_px":hair_edge(reference).tolist(),"checked_wave_frames":len(wave_new),
         "changed_frames_over_one_level":changed,"outside_estimated_roi_pixels_over_one_level":foreign_change,
@@ -182,4 +209,5 @@ if __name__=="__main__":
     p.add_argument("--base",type=Path,default=V20)
     p.add_argument("--target",type=Path,default=ROOT)
     p.add_argument("--tips",action="store_true",help="Check the restored hair tips and skirt edge")
+    p.add_argument("--fingers",action="store_true",help="Compare the fingers under the same RGB threshold")
     main(p.parse_args())
