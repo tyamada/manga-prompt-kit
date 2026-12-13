@@ -7,6 +7,8 @@
 - 「あいさつ」の袖口は[v46](../nagi-fullbody-new-art-v3-tracking-v46/)で修正し、Windows版VTube Studioの通常表示・拡大表示で待機復帰まで確認した。
 - 「説明」は[v46の原画比較](explain-v46/)を基に、[v47](../nagi-fullbody-new-art-v3-tracking-v47/)で袖と後ろ髪にまたがる横線を修正した。
 
+- [v48](../nagi-fullbody-new-art-v3-tracking-v48/)では「説明」の1.20秒で右ひじの下の毛束の隙間を原画03に合わせ、Windows版VTube Studioで待機復帰まで比較した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
