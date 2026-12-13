@@ -25,6 +25,8 @@
 
 - [v56](../nagi-fullbody-new-art-v3-tracking-v56/)では「お礼03」に合わせて1.233秒で目を閉じ、起き上がりに合わせて開く動きを追加した。目元以外と裾・靴底の座標は全区間でv55と一致した。
 
+- [v57](../nagi-fullbody-new-art-v3-tracking-v57/)では「お礼」04の袖脇の後ろ髪と、待機に戻る途中の袖・後ろ髪の陰影を調整した。目元と裾・靴底を全区間で照合した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
