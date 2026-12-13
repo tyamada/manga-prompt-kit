@@ -1,0 +1,153 @@
+{
+  "fps": 30,
+  "original_frame": 53,
+  "finger_crop": [
+    134,
+    236,
+    200,
+    287
+  ],
+  "sleeve_crop": [
+    202,
+    312,
+    243,
+    349
+  ],
+  "gap_mask_diff_px": {
+    "v87": 39,
+    "v88": 28
+  },
+  "finger_mask_diff_px": {
+    "v87": 55,
+    "v88": 46
+  },
+  "sleeve_rgb_mae": {
+    "v87": 6.6834,
+    "v88": 5.2033
+  },
+  "finger_rgb_mae": {
+    "v87": 10.816,
+    "v88": 9.1071
+  },
+  "idle_restored": true,
+  "shoe_pixels_equal": true,
+  "changed_frames": [
+    {
+      "frame": 49,
+      "hand_skin_median_delta_px": 0.0,
+      "v87_wrist_xy": [
+        212.0,
+        282
+      ],
+      "v88_wrist_xy": [
+        212.0,
+        282
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 50,
+      "hand_skin_median_delta_px": 0.0,
+      "v87_wrist_xy": [
+        217.0,
+        293
+      ],
+      "v88_wrist_xy": [
+        217.0,
+        293
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 51,
+      "hand_skin_median_delta_px": 0.0,
+      "v87_wrist_xy": [
+        217.0,
+        300
+      ],
+      "v88_wrist_xy": [
+        217.0,
+        300
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 52,
+      "hand_skin_median_delta_px": 0.0,
+      "v87_wrist_xy": [
+        210.5,
+        301
+      ],
+      "v88_wrist_xy": [
+        210.5,
+        301
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 53,
+      "hand_skin_median_delta_px": 0.0,
+      "v87_wrist_xy": [
+        198.0,
+        302
+      ],
+      "v88_wrist_xy": [
+        198.0,
+        302
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 54,
+      "hand_skin_median_delta_px": 0.5,
+      "v87_wrist_xy": [
+        180.0,
+        302
+      ],
+      "v88_wrist_xy": [
+        180.0,
+        302
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 55,
+      "hand_skin_median_delta_px": 0.0,
+      "v87_wrist_xy": [
+        168.0,
+        302
+      ],
+      "v88_wrist_xy": [
+        168.0,
+        302
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 56,
+      "hand_skin_median_delta_px": 0.0,
+      "v87_wrist_xy": [
+        134.0,
+        305
+      ],
+      "v88_wrist_xy": [
+        134.0,
+        305
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 57,
+      "hand_skin_median_delta_px": 0.0,
+      "v87_wrist_xy": [
+        97.0,
+        322
+      ],
+      "v88_wrist_xy": [
+        97.0,
+        322
+      ],
+      "wrist_delta_px": 0.0
+    }
+  ]
+}
