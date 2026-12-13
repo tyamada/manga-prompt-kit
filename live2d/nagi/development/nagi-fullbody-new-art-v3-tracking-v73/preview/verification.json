@@ -1,0 +1,212 @@
+{
+  "fps": 60,
+  "samples": 205,
+  "hem_band_rgb_mae_0_to_255": {
+    "72": 0.845062,
+    "73": 0.844867
+  },
+  "background_facing_fringe_rgb_mae_0_to_255": {
+    "72": 2.795478,
+    "73": 2.738005
+  },
+  "comparison_region_xyxy": [
+    226,
+    515,
+    272,
+    548
+  ],
+  "changes": [
+    {
+      "frame": 22,
+      "bounds_xyxy": [
+        237,
+        530,
+        240,
+        535
+      ],
+      "pixels": 3
+    },
+    {
+      "frame": 23,
+      "bounds_xyxy": [
+        237,
+        530,
+        240,
+        535
+      ],
+      "pixels": 3
+    },
+    {
+      "frame": 24,
+      "bounds_xyxy": [
+        231,
+        531,
+        246,
+        539
+      ],
+      "pixels": 23
+    },
+    {
+      "frame": 25,
+      "bounds_xyxy": [
+        231,
+        531,
+        246,
+        539
+      ],
+      "pixels": 23
+    },
+    {
+      "frame": 26,
+      "bounds_xyxy": [
+        228,
+        527,
+        262,
+        541
+      ],
+      "pixels": 86
+    },
+    {
+      "frame": 27,
+      "bounds_xyxy": [
+        228,
+        527,
+        262,
+        541
+      ],
+      "pixels": 86
+    },
+    {
+      "frame": 28,
+      "bounds_xyxy": [
+        228,
+        527,
+        263,
+        541
+      ],
+      "pixels": 150
+    },
+    {
+      "frame": 29,
+      "bounds_xyxy": [
+        228,
+        527,
+        263,
+        541
+      ],
+      "pixels": 150
+    },
+    {
+      "frame": 30,
+      "bounds_xyxy": [
+        227,
+        524,
+        265,
+        542
+      ],
+      "pixels": 247
+    },
+    {
+      "frame": 31,
+      "bounds_xyxy": [
+        227,
+        524,
+        265,
+        542
+      ],
+      "pixels": 247
+    },
+    {
+      "frame": 32,
+      "bounds_xyxy": [
+        228,
+        527,
+        263,
+        541
+      ],
+      "pixels": 146
+    },
+    {
+      "frame": 33,
+      "bounds_xyxy": [
+        228,
+        527,
+        263,
+        541
+      ],
+      "pixels": 146
+    },
+    {
+      "frame": 34,
+      "bounds_xyxy": [
+        228,
+        527,
+        261,
+        541
+      ],
+      "pixels": 83
+    },
+    {
+      "frame": 35,
+      "bounds_xyxy": [
+        228,
+        527,
+        261,
+        541
+      ],
+      "pixels": 83
+    },
+    {
+      "frame": 36,
+      "bounds_xyxy": [
+        229,
+        529,
+        243,
+        538
+      ],
+      "pixels": 21
+    },
+    {
+      "frame": 37,
+      "bounds_xyxy": [
+        229,
+        529,
+        243,
+        538
+      ],
+      "pixels": 21
+    },
+    {
+      "frame": 38,
+      "bounds_xyxy": [
+        232,
+        532,
+        234,
+        533
+      ],
+      "pixels": 2
+    },
+    {
+      "frame": 39,
+      "bounds_xyxy": [
+        232,
+        532,
+        234,
+        533
+      ],
+      "pixels": 2
+    }
+  ],
+  "max_sole_xy_delta_px": 0,
+  "max_hem_y_delta_px": 0,
+  "max_central_hem_y_delta_px": 0,
+  "idle_return_frames": [
+    184,
+    184
+  ],
+  "poses_shift_02_to_04_unchanged": [
+    true,
+    true,
+    true
+  ]
+}
