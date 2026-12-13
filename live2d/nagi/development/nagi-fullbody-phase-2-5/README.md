@@ -21,6 +21,8 @@
 
 - [v54](../nagi-fullbody-new-art-v3-tracking-v54/)では「お礼」の0.433秒と0.800秒で画面右の肩と上腕袖を原画に合わせ、白い筋の再発と裾・靴底の位置を全区間で確認した。
 
+- [v55](../nagi-fullbody-new-art-v3-tracking-v55/)では「お礼」の1.033秒と1.733秒付近の襟・肩・前髪の重なった描線を整え、前版で修正した肩と上腕袖、下半身、横線の測定範囲を確認した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)

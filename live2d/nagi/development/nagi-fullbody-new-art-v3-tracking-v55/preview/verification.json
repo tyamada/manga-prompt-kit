@@ -1,0 +1,44 @@
+{
+  "fps": 60,
+  "samples": 161,
+  "reference_frames": [
+    {
+      "frame": 62,
+      "reference": [
+        2,
+        3
+      ]
+    },
+    {
+      "frame": 104,
+      "reference": [
+        3,
+        4
+      ]
+    }
+  ],
+  "max_hem_y_delta_px": 0,
+  "max_sole_xy_delta_px": 0.0,
+  "stripe_counts_match_all_frames": true,
+  "pixels_match_below_y331_in_all_frames": true,
+  "idle_return_frame_v55": 140,
+  "unchanged_pixel_samples": {
+    "0": true,
+    "26": true,
+    "48": true,
+    "74": true,
+    "116": true,
+    "140": true,
+    "160": true
+  },
+  "changed_frame_runs": [
+    [
+      54,
+      73
+    ],
+    [
+      96,
+      115
+    ]
+  ]
+}
