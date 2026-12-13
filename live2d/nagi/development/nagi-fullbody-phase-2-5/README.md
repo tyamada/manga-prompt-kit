@@ -33,6 +33,8 @@
 
 - [v59](../nagi-fullbody-new-art-v3-tracking-v59/)では「お礼」の0.433秒と0.800秒で画面左の肩と上腕袖を原画に合わせ、右側の肩、目元、裾と足の描画を全区間で照合した。
 
+- [v60](../nagi-fullbody-new-art-v3-tracking-v60/)では「お礼」で耳の上に残る肌色の小片を消し、1.233秒で耳を原画「お礼03」の高さに合わせた。両肩・目元・裾と足の保持も全区間で確認した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
