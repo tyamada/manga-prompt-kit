@@ -1,0 +1,109 @@
+{
+  "fps": 30,
+  "original_frame": 53,
+  "finger_crop": [
+    134,
+    236,
+    200,
+    287
+  ],
+  "sleeve_crop": [
+    202,
+    312,
+    243,
+    349
+  ],
+  "thumb_mask_diff_px": {
+    "v96": 21,
+    "v97": 21
+  },
+  "gap_mask_diff_px": {
+    "v96": 11,
+    "v97": 11
+  },
+  "fold_rgb_mae": {
+    "v96": 2.6984,
+    "v97": 2.5216
+  },
+  "cuff_seam_rgb_mae": {
+    "v96": 9.1381,
+    "v97": 9.1381
+  },
+  "cuff_outer_edge_mean_error_px": {
+    "v96": 0.125,
+    "v97": 0.125
+  },
+  "lower_sleeve_shadow_rgb_mae": {
+    "v96": 8.1326,
+    "v97": 4.3252
+  },
+  "source_alpha_preserved": true,
+  "finger_mask_diff_px": {
+    "v96": 28,
+    "v97": 28
+  },
+  "sleeve_rgb_mae": {
+    "v96": 2.6838,
+    "v97": 2.6803
+  },
+  "finger_rgb_mae": {
+    "v96": 5.9043,
+    "v97": 5.9043
+  },
+  "idle_restored": true,
+  "shoe_pixels_equal": true,
+  "changed_frames": [
+    {
+      "frame": 52,
+      "hand_skin_median_delta_px": 0.0,
+      "v96_wrist_xy": [
+        210.5,
+        301
+      ],
+      "v97_wrist_xy": [
+        210.5,
+        301
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 53,
+      "hand_skin_median_delta_px": 0.0,
+      "v96_wrist_xy": [
+        198.0,
+        302
+      ],
+      "v97_wrist_xy": [
+        198.0,
+        302
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 54,
+      "hand_skin_median_delta_px": 0.0,
+      "v96_wrist_xy": [
+        180.0,
+        302
+      ],
+      "v97_wrist_xy": [
+        180.0,
+        302
+      ],
+      "wrist_delta_px": 0.0
+    },
+    {
+      "frame": 55,
+      "hand_skin_median_delta_px": 0.0,
+      "v96_wrist_xy": [
+        168.0,
+        302
+      ],
+      "v97_wrist_xy": [
+        168.0,
+        302
+      ],
+      "wrist_delta_px": 0.0
+    }
+  ]
+}
