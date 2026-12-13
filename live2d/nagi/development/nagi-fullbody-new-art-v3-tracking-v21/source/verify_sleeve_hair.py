@@ -118,13 +118,24 @@ def main(args):
                 part = detail(frame,reference)
                 part["elbow_and_hair_root_boundary"] = pair_measures(reference_mask,mask,(185,326,258,363))
                 part["back_hair_tip_boundary"] = pair_measures(reference_mask,mask,(194,386,264,429))
+                if args.tips:
+                    for region,box in {
+                        "hair_separation":(220,352,250,433),
+                        "skirt_outer_edge":(226,437,256,500),
+                    }.items():
+                        part[region]=pair_measures(reference_mask,mask,box)
                 comparisons[i][version+"_detail"] = part
         if i in (44,46,48,50):
             tiles.append((f"原画03と {i/FPS:.2f} 秒", (art,*map(Image.fromarray,originals))))
     peak = comparisons[46]
     old_detail,new_detail = (peak[version+"_detail"] for version in (old_version,new_version))
     assert new_detail["hair_mean_abs_distance_px"] < old_detail["hair_mean_abs_distance_px"]
-    if args.target == ROOT:
+    if args.tips:
+        assert new_detail["hair_max_abs_distance_px"] < old_detail["hair_max_abs_distance_px"]
+        for region in ("hair_separation","skirt_outer_edge"):
+            assert new_detail[region]["edge_mean_px"] < old_detail[region]["edge_mean_px"]
+        assert new_detail["elbow_and_hair_root_boundary"]["edge_max_px"] <= 5
+    elif args.target == ROOT:
         assert new_detail["sleeve_interior_mean_abs_rgb"] < old_detail["sleeve_interior_mean_abs_rgb"]
     else:
         for region in ("elbow_and_hair_root_boundary","back_hair_tip_boundary"):
@@ -138,7 +149,9 @@ def main(args):
         delta = np.any(abs(a.astype("int16")-b)>1,axis=2)
         if delta.any():
             changed.append(i)
-        if args.target == ROOT:
+        if args.tips:
+            delta[345:538,209:278] = False
+        elif args.target == ROOT:
             delta[264:424,175:291] = False
         else:
             delta[248:453,165:271] = False
@@ -151,7 +164,8 @@ def main(args):
                     "max_channel_delta":max(int(abs(a.astype("int16")-b).max())
                                              for a,b in zip(before[span],after[span],strict=True))}
     assert max(s["max_channel_delta"] for s in smoke.values()) <= 1
-    sheet(tiles,CROP,265,2,"あいさつ03　ひじ下の髪と前腕袖",out/"wave-sleeve-hair-detail.jpg",
+    crop=(182,258,309,540) if args.tips else CROP
+    sheet(tiles,crop,265,2,"あいさつ03　ひじ下の髪と衣装",out/"wave-sleeve-hair-detail.jpg",
           labels=f"原画 / {old_version} / {new_version}")
     encode(wave_old,wave_new,out/f"wave-{old_version}-{new_version}.mp4",(old_version,new_version))
     previous.write(out/"wave-verification.json",{"comparisons":comparisons,"hair_y_px":HAIR_ROWS,
@@ -167,4 +181,5 @@ if __name__=="__main__":
     p.add_argument("cubism",type=Path)
     p.add_argument("--base",type=Path,default=V20)
     p.add_argument("--target",type=Path,default=ROOT)
+    p.add_argument("--tips",action="store_true",help="Check the restored hair tips and skirt edge")
     main(p.parse_args())
