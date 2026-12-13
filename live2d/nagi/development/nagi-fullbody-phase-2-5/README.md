@@ -57,6 +57,8 @@
 
 - [v70](../nagi-fullbody-new-art-v3-tracking-v70/)では0.500秒付近に残る画面左の裾の色差をさらに縮め、袖口・手とスカート脇のすき間、足の接地・裾の高さを全区間で確認した。
 
+- [v71](../nagi-fullbody-new-art-v3-tracking-v71/)では0.500秒付近の画面左の裾に残る色差をひだの縁と布から脚に移る境界で整え、袖口・手・すき間と裾の高さ・接地を全区間で照合した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
