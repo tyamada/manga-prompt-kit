@@ -1,0 +1,129 @@
+{
+  "core": {
+    "48": {
+      "idle_start_and_return_peak_rgb": [
+        24.03,
+        24.03
+      ],
+      "active_peak_rgb_range": [
+        -3.0,
+        3.25
+      ],
+      "right_arm_pose_03": {
+        "iou_pct": 94.31,
+        "edge_mean_px": 1.07,
+        "edge_p95_px": 4.47,
+        "edge_max_px": 5.83
+      },
+      "hair_gap_pose_03": {
+        "iou_pct": 89.4,
+        "edge_mean_px": 0.5,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.41
+      },
+      "foot_xy_drift_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "start_and_return_match": true
+    },
+    "49": {
+      "idle_start_and_return_peak_rgb": [
+        -0.09,
+        -0.09
+      ],
+      "active_peak_rgb_range": [
+        -3.0,
+        3.25
+      ],
+      "right_arm_pose_03": {
+        "iou_pct": 94.31,
+        "edge_mean_px": 1.07,
+        "edge_p95_px": 4.47,
+        "edge_max_px": 5.83
+      },
+      "hair_gap_pose_03": {
+        "iou_pct": 89.4,
+        "edge_mean_px": 0.5,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.41
+      },
+      "foot_xy_drift_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "start_and_return_match": true
+    },
+    "pose_03_hair_gap_max_channel_delta": 0,
+    "pose_03_whole_frame_max_channel_delta": 0
+  },
+  "vtube_studio": {
+    "v48": {
+      "active_capture_frames": [
+        394,
+        461
+      ],
+      "trim_start": 377,
+      "sole_positions": [
+        [
+          401,
+          1456
+        ],
+        [
+          497,
+          1456
+        ]
+      ],
+      "max_sole_drift": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "v49": {
+      "active_capture_frames": [
+        427,
+        496
+      ],
+      "trim_start": 410,
+      "sole_positions": [
+        [
+          401,
+          1456
+        ],
+        [
+          497,
+          1456
+        ]
+      ],
+      "max_sole_drift": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "capture_fps": 30
+  }
+}

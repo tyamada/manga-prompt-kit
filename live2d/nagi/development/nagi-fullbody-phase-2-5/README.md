@@ -9,6 +9,8 @@
 
 - [v48](../nagi-fullbody-new-art-v3-tracking-v48/)では「説明」の1.20秒で右ひじの下の毛束の隙間を原画03に合わせ、Windows版VTube Studioで待機復帰まで比較した。
 
+- [v49](../nagi-fullbody-new-art-v3-tracking-v49/)では共通待機の右袖と後ろ髪の横線を修正し、「説明」の開始前から待機に戻るまで同じ画角で検証した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
