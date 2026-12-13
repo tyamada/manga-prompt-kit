@@ -1,0 +1,47 @@
+{
+  "frame": 51,
+  "seconds": 1.7,
+  "canvas_px": [
+    640,
+    960
+  ],
+  "note": "Visible wrist center and visually marked low center of the bent sleeve. The angle is from vertical, so this describes the projected forearm.",
+  "poses": [
+    {
+      "name": "原画04",
+      "wrist_px": [
+        216,
+        306
+      ],
+      "elbow_px": [
+        235,
+        366
+      ],
+      "degrees_from_vertical": 17.6
+    },
+    {
+      "name": "v25",
+      "wrist_px": [
+        180,
+        266
+      ],
+      "elbow_px": [
+        226,
+        347
+      ],
+      "degrees_from_vertical": 29.6
+    },
+    {
+      "name": "v26",
+      "wrist_px": [
+        219,
+        301
+      ],
+      "elbow_px": [
+        237,
+        364
+      ],
+      "degrees_from_vertical": 15.9
+    }
+  ]
+}
