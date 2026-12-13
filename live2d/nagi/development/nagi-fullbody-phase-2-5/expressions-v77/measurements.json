@@ -1,0 +1,2370 @@
+{
+  "baseline": "v19",
+  "version": "v77",
+  "fps": 30,
+  "canvas": [
+    640,
+    960
+  ],
+  "face_regions": {
+    "brows_and_eyes": [
+      270,
+      111,
+      375,
+      160
+    ],
+    "nose_and_mouth": [
+      294,
+      152,
+      347,
+      188
+    ],
+    "whole_face": [
+      266,
+      103,
+      382,
+      194
+    ]
+  },
+  "static": [
+    {
+      "name": "neutral",
+      "label": "通常顔",
+      "values": {},
+      "registered_rgb_mae": {
+        "brows_and_eyes": 21.264,
+        "nose_and_mouth": 8.177,
+        "whole_face": 16.07
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "thinking-50",
+      "label": "少し考える 50%",
+      "values": {
+        "ParamBrowLY": -0.19,
+        "ParamBrowRY": 0.28,
+        "ParamEyeBallY": -0.275,
+        "ParamMouthForm": -0.08,
+        "ParamNagiThoughtLip": 0.5
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 38.125,
+        "nose_and_mouth": 12.542,
+        "whole_face": 28.764
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "thinking-100",
+      "label": "少し考える 100%",
+      "values": {
+        "ParamBrowLY": -0.38,
+        "ParamBrowRY": 0.56,
+        "ParamEyeBallY": -0.55,
+        "ParamMouthForm": -0.16,
+        "ParamNagiThoughtLip": 1
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 39.719,
+        "nose_and_mouth": 12.569,
+        "whole_face": 31.106
+      },
+      "face_rgb_mae_v19_v77": 0.00047,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 24
+    },
+    {
+      "name": "surprise-50",
+      "label": "静かに驚く 50%",
+      "values": {
+        "ParamBrowLY": 0.34,
+        "ParamBrowRY": 0.315,
+        "ParamMouthOpenY": 0.1,
+        "ParamMouthForm": -0.12,
+        "ParamNagiSurprise": 0.5
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 36.29,
+        "nose_and_mouth": 11.316,
+        "whole_face": 26.188
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "surprise-100",
+      "label": "静かに驚く 100%",
+      "values": {
+        "ParamBrowLY": 0.68,
+        "ParamBrowRY": 0.63,
+        "ParamMouthOpenY": 0.2,
+        "ParamMouthForm": -0.24,
+        "ParamNagiSurprise": 1
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 29.12,
+        "nose_and_mouth": 11.292,
+        "whole_face": 21.425
+      },
+      "face_rgb_mae_v19_v77": 0.00047,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 24
+    },
+    {
+      "name": "relieved-50",
+      "label": "安心して笑う 50%",
+      "values": {
+        "ParamBrowLY": 0.075,
+        "ParamBrowRY": 0.065,
+        "ParamEyeLSmile": 0.34,
+        "ParamEyeRSmile": 0.34,
+        "ParamMouthSmile": 0.385
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 22.277,
+        "nose_and_mouth": 9.68,
+        "whole_face": 17.084
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "relieved-100",
+      "label": "安心して笑う 100%",
+      "values": {
+        "ParamBrowLY": 0.15,
+        "ParamBrowRY": 0.13,
+        "ParamEyeLSmile": 0.68,
+        "ParamEyeRSmile": 0.68,
+        "ParamMouthSmile": 0.77
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 25.812,
+        "nose_and_mouth": 9.576,
+        "whole_face": 19.268
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "relieved-speaking",
+      "label": "安心して発話",
+      "values": {
+        "ParamBrowLY": 0.15,
+        "ParamBrowRY": 0.13,
+        "ParamEyeLSmile": 0.68,
+        "ParamEyeRSmile": 0.68,
+        "ParamMouthSmile": 0.77,
+        "ParamMouthOpenY": 0.48,
+        "ParamMouthForm": 0.18
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 26.473,
+        "nose_and_mouth": 12.456,
+        "whole_face": 20.439
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "mouth-000",
+      "label": "開口 0.00",
+      "values": {
+        "ParamMouthOpenY": 0.0,
+        "ParamMouthSmile": 0.6
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 26.892,
+        "nose_and_mouth": 12.391,
+        "whole_face": 20.44
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "mouth-018",
+      "label": "開口 0.18",
+      "values": {
+        "ParamMouthOpenY": 0.18,
+        "ParamMouthSmile": 0.6
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 25.955,
+        "nose_and_mouth": 14.33,
+        "whole_face": 20.392
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "mouth-042",
+      "label": "開口 0.42",
+      "values": {
+        "ParamMouthOpenY": 0.42,
+        "ParamMouthSmile": 0.6
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 27.737,
+        "nose_and_mouth": 14.614,
+        "whole_face": 21.5
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "mouth-070",
+      "label": "開口 0.70",
+      "values": {
+        "ParamMouthOpenY": 0.7,
+        "ParamMouthSmile": 0.6
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 25.725,
+        "nose_and_mouth": 14.441,
+        "whole_face": 20.206
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "mouth-100",
+      "label": "開口 1.00",
+      "values": {
+        "ParamMouthOpenY": 1.0,
+        "ParamMouthSmile": 0.6
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 24.062,
+        "nose_and_mouth": 16.546,
+        "whole_face": 19.47
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "blink-half",
+      "label": "半目",
+      "values": {
+        "ParamEyeLOpen": 0.5,
+        "ParamEyeROpen": 0.5
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 24.567,
+        "nose_and_mouth": 8.767,
+        "whole_face": 18.214
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "blink-both",
+      "label": "両目閉じ",
+      "values": {
+        "ParamEyeLOpen": 0,
+        "ParamEyeROpen": 0
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 22.554,
+        "nose_and_mouth": 8.465,
+        "whole_face": 16.871
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "blink-left",
+      "label": "左目閉じ",
+      "values": {
+        "ParamEyeLOpen": 0
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 23.799,
+        "nose_and_mouth": 10.031,
+        "whole_face": 17.816
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "blink-right",
+      "label": "右目閉じ",
+      "values": {
+        "ParamEyeROpen": 0
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 23.595,
+        "nose_and_mouth": 7.593,
+        "whole_face": 15.987
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "gaze-left",
+      "label": "画面左へ視線",
+      "values": {
+        "ParamEyeBallX": -1
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 27.424,
+        "nose_and_mouth": 10.173,
+        "whole_face": 19.504
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "gaze-right",
+      "label": "画面右へ視線",
+      "values": {
+        "ParamEyeBallX": 1
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 27.886,
+        "nose_and_mouth": 10.959,
+        "whole_face": 20.162
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "gaze-up",
+      "label": "上へ視線",
+      "values": {
+        "ParamEyeBallY": -1
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 29.947,
+        "nose_and_mouth": 10.537,
+        "whole_face": 20.993
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": "gaze-down",
+      "label": "下へ視線",
+      "values": {
+        "ParamEyeBallY": 1
+      },
+      "registered_rgb_mae": {
+        "brows_and_eyes": 25.151,
+        "nose_and_mouth": 10.27,
+        "whole_face": 18.506
+      },
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": null,
+      "label": "微笑む 50%",
+      "values": {
+        "ParamMouthSmile": 0.45,
+        "ParamEyeLSmile": 0.235,
+        "ParamEyeRSmile": 0.235,
+        "ParamBrowLY": 0.055,
+        "ParamBrowRY": 0.055
+      },
+      "registered_rgb_mae": null,
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": null,
+      "label": "微笑む 100%",
+      "values": {
+        "ParamMouthSmile": 0.9,
+        "ParamEyeLSmile": 0.47,
+        "ParamEyeRSmile": 0.47,
+        "ParamBrowLY": 0.11,
+        "ParamBrowRY": 0.11
+      },
+      "registered_rgb_mae": null,
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": null,
+      "label": "少し困る 50%",
+      "values": {
+        "ParamNagiThoughtLip": 0.28,
+        "ParamBrowLY": 0.315,
+        "ParamBrowRY": 0.135,
+        "ParamEyeBallY": 0.1
+      },
+      "registered_rgb_mae": null,
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    },
+    {
+      "name": null,
+      "label": "少し困る 100%",
+      "values": {
+        "ParamNagiThoughtLip": 0.56,
+        "ParamBrowLY": 0.63,
+        "ParamBrowRY": 0.27,
+        "ParamEyeBallY": 0.2
+      },
+      "registered_rgb_mae": null,
+      "face_rgb_mae_v19_v77": 0.000484,
+      "face_crop_identical_to_v19": false,
+      "face_crop_max_rgb_level_delta": 1,
+      "face_crop_changed_pixels": 25
+    }
+  ],
+  "transitions": [
+    {
+      "expression": "通常顔",
+      "frames": 91,
+      "start_end_face_rgb_mae": 0.0,
+      "control_samples": [
+        {
+          "frame": 0,
+          "label": "開始",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 12,
+          "label": "表情50%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 24,
+          "label": "表情100%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 31,
+          "label": "半目・小さく開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.5,
+            "ParamEyeROpen": 0.5,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 37,
+          "label": "両目閉眼・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": 0.15,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 44,
+          "label": "左目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": -0.12,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 52,
+          "label": "右目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.7,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 58,
+          "label": "縦視線・最大開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.75,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 1.0,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 65,
+          "label": "逆方向の縦視線・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.75,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": -0.15,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 72,
+          "label": "閉口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 82,
+          "label": "通常顔へ復帰",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 90,
+          "label": "終了",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0,
+            "ParamBrowRY": 0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        }
+      ]
+    },
+    {
+      "expression": "少し考える",
+      "frames": 91,
+      "start_end_face_rgb_mae": 0.0,
+      "control_samples": [
+        {
+          "frame": 0,
+          "label": "開始",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": -0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.0
+          }
+        },
+        {
+          "frame": 12,
+          "label": "表情50%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.275,
+            "ParamBrowLY": -0.19,
+            "ParamBrowRY": 0.28,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": -0.08,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.5
+          }
+        },
+        {
+          "frame": 24,
+          "label": "表情100%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.55,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": -0.16,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 1.0
+          }
+        },
+        {
+          "frame": 31,
+          "label": "半目・小さく開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.5,
+            "ParamEyeROpen": 0.5,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 1.0
+          }
+        },
+        {
+          "frame": 37,
+          "label": "両目閉眼・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": 0.15,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 1.0
+          }
+        },
+        {
+          "frame": 44,
+          "label": "左目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": -0.12,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 1.0
+          }
+        },
+        {
+          "frame": 52,
+          "label": "右目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.7,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 1.0
+          }
+        },
+        {
+          "frame": 58,
+          "label": "縦視線・最大開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.75,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 1.0,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 1.0
+          }
+        },
+        {
+          "frame": 65,
+          "label": "逆方向の縦視線・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.75,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": -0.15,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 1.0
+          }
+        },
+        {
+          "frame": 72,
+          "label": "閉口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 1.0
+          }
+        },
+        {
+          "frame": 82,
+          "label": "通常顔へ復帰",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": -0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.0
+          }
+        },
+        {
+          "frame": 90,
+          "label": "終了",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": -0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.0
+          }
+        }
+      ]
+    },
+    {
+      "expression": "静かに驚く",
+      "frames": 91,
+      "start_end_face_rgb_mae": 0.0,
+      "control_samples": [
+        {
+          "frame": 0,
+          "label": "開始",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 12,
+          "label": "表情50%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.34,
+            "ParamBrowRY": 0.315,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.1,
+            "ParamMouthForm": -0.12,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0.5,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 24,
+          "label": "表情100%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.63,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.2,
+            "ParamMouthForm": -0.24,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 1.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 31,
+          "label": "半目・小さく開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.5,
+            "ParamEyeROpen": 0.5,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.63,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 1.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 37,
+          "label": "両目閉眼・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.63,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": 0.15,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 1.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 44,
+          "label": "左目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.63,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": -0.12,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 1.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 52,
+          "label": "右目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.63,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.7,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 1.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 58,
+          "label": "縦視線・最大開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.75,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.63,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 1.0,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 1.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 65,
+          "label": "逆方向の縦視線・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.75,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.63,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": -0.15,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 1.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 72,
+          "label": "閉口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.68,
+            "ParamBrowRY": 0.63,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 1.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 82,
+          "label": "通常顔へ復帰",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0.0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 90,
+          "label": "終了",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0.0,
+            "ParamNagiThoughtLip": 0
+          }
+        }
+      ]
+    },
+    {
+      "expression": "安心して笑う",
+      "frames": 91,
+      "start_end_face_rgb_mae": 0.0,
+      "control_samples": [
+        {
+          "frame": 0,
+          "label": "開始",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0.0,
+            "ParamEyeRSmile": 0.0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 12,
+          "label": "表情50%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.075,
+            "ParamBrowRY": 0.065,
+            "ParamEyeLSmile": 0.34,
+            "ParamEyeRSmile": 0.34,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.385,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 24,
+          "label": "表情100%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 31,
+          "label": "半目・小さく開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.5,
+            "ParamEyeROpen": 0.5,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 37,
+          "label": "両目閉眼・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": 0.15,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 44,
+          "label": "左目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": -0.12,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 52,
+          "label": "右目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.7,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 58,
+          "label": "縦視線・最大開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.75,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 1.0,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 65,
+          "label": "逆方向の縦視線・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.75,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": -0.15,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 72,
+          "label": "閉口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 82,
+          "label": "通常顔へ復帰",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0.0,
+            "ParamEyeRSmile": 0.0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 90,
+          "label": "終了",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0.0,
+            "ParamEyeRSmile": 0.0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        }
+      ]
+    },
+    {
+      "expression": "微笑む",
+      "frames": 91,
+      "start_end_face_rgb_mae": 0.0,
+      "control_samples": [
+        {
+          "frame": 0,
+          "label": "開始",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0.0,
+            "ParamEyeRSmile": 0.0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 12,
+          "label": "表情50%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.055,
+            "ParamBrowRY": 0.055,
+            "ParamEyeLSmile": 0.235,
+            "ParamEyeRSmile": 0.235,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.45,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 24,
+          "label": "表情100%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 31,
+          "label": "半目・小さく開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.5,
+            "ParamEyeROpen": 0.5,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 37,
+          "label": "両目閉眼・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": 0.15,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 44,
+          "label": "左目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": -0.12,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 52,
+          "label": "右目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.7,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 58,
+          "label": "縦視線・最大開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.75,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 1.0,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 65,
+          "label": "逆方向の縦視線・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.75,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": -0.15,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 72,
+          "label": "閉口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 82,
+          "label": "通常顔へ復帰",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0.0,
+            "ParamEyeRSmile": 0.0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        },
+        {
+          "frame": 90,
+          "label": "終了",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0.0,
+            "ParamEyeRSmile": 0.0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0.0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0
+          }
+        }
+      ]
+    },
+    {
+      "expression": "少し困る",
+      "frames": 91,
+      "start_end_face_rgb_mae": 0.0,
+      "control_samples": [
+        {
+          "frame": 0,
+          "label": "開始",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.0
+          }
+        },
+        {
+          "frame": 12,
+          "label": "表情50%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.1,
+            "ParamBrowLY": 0.315,
+            "ParamBrowRY": 0.135,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.28
+          }
+        },
+        {
+          "frame": 24,
+          "label": "表情100%",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.2,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.56
+          }
+        },
+        {
+          "frame": 31,
+          "label": "半目・小さく開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.5,
+            "ParamEyeROpen": 0.5,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.56
+          }
+        },
+        {
+          "frame": 37,
+          "label": "両目閉眼・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": 0.15,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.56
+          }
+        },
+        {
+          "frame": 44,
+          "label": "左目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 0.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.18,
+            "ParamMouthForm": -0.12,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.56
+          }
+        },
+        {
+          "frame": 52,
+          "label": "右目閉眼・横視線",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 0.0,
+            "ParamEyeBallX": 0.75,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.7,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.56
+          }
+        },
+        {
+          "frame": 58,
+          "label": "縦視線・最大開口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.75,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 1.0,
+            "ParamMouthForm": 0.18,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.56
+          }
+        },
+        {
+          "frame": 65,
+          "label": "逆方向の縦視線・発話",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.75,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.42,
+            "ParamMouthForm": -0.15,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.56
+          }
+        },
+        {
+          "frame": 72,
+          "label": "閉口",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.56
+          }
+        },
+        {
+          "frame": 82,
+          "label": "通常顔へ復帰",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.0
+          }
+        },
+        {
+          "frame": 90,
+          "label": "終了",
+          "values": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0,
+            "ParamAngleY": 0,
+            "ParamAngleZ": 0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.0,
+            "ParamBrowLY": 0.0,
+            "ParamBrowRY": 0.0,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0.0,
+            "ParamMouthSmile": 0,
+            "ParamNagiSurprise": 0,
+            "ParamNagiThoughtLip": 0.0
+          }
+        }
+      ]
+    }
+  ],
+  "closed_eye_gaze_checks": [
+    {
+      "expression": "通常顔",
+      "frame": 37,
+      "closed": [
+        "right_eye_screen_left",
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "通常顔",
+      "frame": 44,
+      "closed": [
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 8.461,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "通常顔",
+      "frame": 52,
+      "closed": [
+        "right_eye_screen_left"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 7.21
+      }
+    },
+    {
+      "expression": "少し考える",
+      "frame": 37,
+      "closed": [
+        "right_eye_screen_left",
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "少し考える",
+      "frame": 44,
+      "closed": [
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 8.461,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "少し考える",
+      "frame": 52,
+      "closed": [
+        "right_eye_screen_left"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 7.21
+      }
+    },
+    {
+      "expression": "静かに驚く",
+      "frame": 37,
+      "closed": [
+        "right_eye_screen_left",
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "静かに驚く",
+      "frame": 44,
+      "closed": [
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 10.201,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "静かに驚く",
+      "frame": 52,
+      "closed": [
+        "right_eye_screen_left"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 8.82
+      }
+    },
+    {
+      "expression": "安心して笑う",
+      "frame": 37,
+      "closed": [
+        "right_eye_screen_left",
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "安心して笑う",
+      "frame": 44,
+      "closed": [
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 8.329,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "安心して笑う",
+      "frame": 52,
+      "closed": [
+        "right_eye_screen_left"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 7.193
+      }
+    },
+    {
+      "expression": "微笑む",
+      "frame": 37,
+      "closed": [
+        "right_eye_screen_left",
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "微笑む",
+      "frame": 44,
+      "closed": [
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 8.35,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "微笑む",
+      "frame": 52,
+      "closed": [
+        "right_eye_screen_left"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 7.145
+      }
+    },
+    {
+      "expression": "少し困る",
+      "frame": 37,
+      "closed": [
+        "right_eye_screen_left",
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "少し困る",
+      "frame": 44,
+      "closed": [
+        "left_eye_screen_right"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 8.461,
+        "left_eye_screen_right": 0.0
+      }
+    },
+    {
+      "expression": "少し困る",
+      "frame": 52,
+      "closed": [
+        "right_eye_screen_left"
+      ],
+      "eye_rgb_mae": {
+        "right_eye_screen_left": 0.0,
+        "left_eye_screen_right": 7.21
+      }
+    }
+  ]
+}

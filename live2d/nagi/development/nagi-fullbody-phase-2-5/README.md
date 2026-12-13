@@ -71,6 +71,8 @@
 
 - [v77](../nagi-fullbody-new-art-v3-tracking-v77/)では0.500秒付近の画面左の縁と裾全幅の色を原画に近づけ、袖口・手・すき間と裾の高さ・接地を全区間で照合した。
 
+- [v77の正面表情・追従の確認](expressions-v77/)で6表情と半目・閉眼・視線・開口を照合し、「少し考える」の目元と眉など、原画との差を記録した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
