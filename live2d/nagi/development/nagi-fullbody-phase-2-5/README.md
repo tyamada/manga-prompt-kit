@@ -45,6 +45,8 @@
 
 - [v65](../nagi-fullbody-new-art-v3-tracking-v65/)では「お礼」の2.133〜2.167秒で胸元の毛束とブラウスの陰影の重なりを整え、両肩・目元・後ろ髪と裾・足の描画を全区間で照合した。
 
+- [v66](../nagi-fullbody-new-art-v3-tracking-v66/)では共通待機の画面左の袖脇で毛先の内側と袖のすき間を待機原画に合わせ、「お礼」の戻りから待機までのつながりを確認した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
