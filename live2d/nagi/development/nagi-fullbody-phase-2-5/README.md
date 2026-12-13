@@ -23,6 +23,8 @@
 
 - [v55](../nagi-fullbody-new-art-v3-tracking-v55/)では「お礼」の1.033秒と1.733秒付近の襟・肩・前髪の重なった描線を整え、前版で修正した肩と上腕袖、下半身、横線の測定範囲を確認した。
 
+- [v56](../nagi-fullbody-new-art-v3-tracking-v56/)では「お礼03」に合わせて1.233秒で目を閉じ、起き上がりに合わせて開く動きを追加した。目元以外と裾・靴底の座標は全区間でv55と一致した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
