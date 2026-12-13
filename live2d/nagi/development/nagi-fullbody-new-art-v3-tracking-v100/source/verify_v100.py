@@ -1,0 +1,106 @@
+"""Render and verify the hair edge correction without changing the wave path."""
+import argparse
+import json
+from pathlib import Path
+import sys
+
+import numpy as np
+from PIL import Image, ImageDraw
+
+from prepare_v100 import ROOT, OLD, ART
+
+sys.path.insert(0, str(OLD/"source"))
+from verify_v99 import prior
+
+DETAIL = (184,333,262,432)
+RETURN_FRAMES = (54,55,56)
+
+
+def compare_return(before, after, output):
+    height, width = 260, 205
+    page = Image.new("RGB", (3*(width+12)+16, 2*(height+34)+75), prior.BACKGROUND)
+    pen = ImageDraw.Draw(page)
+    pen.text((12,8),"瀬尾凪「あいさつ」 戻りの後ろ髪", fill=prior.INK, font=prior.font(24))
+    for column, frame in enumerate(RETURN_FRAMES):
+        x = 12+column*(width+12)
+        for row, (version, pictures) in enumerate((("v99",before),("v100",after))):
+            y = 49+row*(height+34)
+            pen.text((x,y),f"{frame/prior.FPS:.2f}秒  {version}", fill=prior.INK, font=prior.font(17))
+            picture = Image.fromarray(pictures[prior.HOLD+frame])
+            page.paste(prior.box_crop(picture,DETAIL,height),(x,y+25))
+    pen.text((12,page.height-24),"瀬尾凪 / こまいろ日和 / CC BY 4.0", fill=prior.INK, font=prior.font(14))
+    page.save(output,quality=96,subsampling=0)
+
+
+def verify(base, work, classes, cubism):
+    output = ROOT/"preview"
+    output.mkdir(parents=True,exist_ok=True)
+    motions = ROOT/"runtime/motions"
+    for path in sorted(motions.glob("*.json")):
+        if path.read_bytes() != (OLD/"runtime/motions"/path.name).read_bytes():
+            raise ValueError(f"Motion changed: {path.name}")
+    motion = prior.read(motions/"wave.motion3.json")
+    count = round(motion["Meta"]["Duration"]*prior.FPS)+1
+    assert count == prior.FRAME_COUNT
+    sample = prior.previous.preview_runtime.sample
+
+    def row(**parameters):
+        return prior.previous.row(**({"ParamNagiBowEyeClose":0}|parameters))
+
+    rows = [row() for _ in range(prior.HOLD)]
+    rows.extend(row(**{curve["Id"]:sample(curve,min(i/prior.FPS,motion["Meta"]["Duration"]))
+                       for curve in motion["Curves"]}) for i in range(count))
+    rows.extend(row() for _ in range(prior.HOLD))
+    before = np.memmap(base/"v99-wave.rgb",mode="r",dtype=np.uint8).reshape(-1,prior.HEIGHT,prior.WIDTH,3)
+    after = prior.previous.preview_runtime.render(ROOT/"runtime",rows,work,classes,cubism,"v100-wave")
+    changes = []
+    for i,(old,new) in enumerate(zip(before,after,strict=True)):
+        y,x = np.where(np.any(old!=new,axis=2))
+        if not x.size:
+            continue
+        if x.min()<199 or x.max()>231 or y.min()<365 or y.max()>416:
+            raise ValueError(f"A pixel outside the hair detail changed in frame {i-prior.HOLD}")
+        _,center_before,wrist_before = prior.hand(old)
+        _,center_after,wrist_after = prior.hand(new)
+        changes.append({"frame":i-prior.HOLD,"time_s":round((i-prior.HOLD)/prior.FPS,4),
+                        "changed_pixels":int(x.size),
+                        "bounds_xyxy":[int(x.min()),int(y.min()),int(x.max()+1),int(y.max()+1)],
+                        "hand_center_identical":bool(np.array_equal(center_before,center_after)),
+                        "wrist_identical":bool(np.array_equal(wrist_before,wrist_after))})
+    peak = prior.HOLD+prior.TARGET
+    key_identical = bool(np.array_equal(before[peak],after[peak]))
+    idle_restored = all(np.array_equal(before[0],after[i]) for i in (0,prior.HOLD,-prior.HOLD-1,-1))
+    feet_match = bool(np.array_equal(before[:,820:],after[:,820:]))
+    if [change["frame"] for change in changes] != [55] or not (key_identical and idle_restored and feet_match):
+        raise ValueError(f"Unexpected affected frames or changes to the key pose: {changes}")
+    if not all(c["hand_center_identical"] and c["wrist_identical"] for c in changes):
+        raise ValueError(f"Hand path changed: {changes}")
+    report = {"fps":prior.FPS,"rendered_frames":len(rows),"key_1_77_s_identical":key_identical,
+              "idle_restored":idle_restored,"shoe_pixels_equal":feet_match,"motion_curves_identical":True,
+              "changed_frames":changes}
+    (output/"verification.json").write_text(json.dumps(report,indent=2)+"\n",encoding="utf-8")
+
+    art = np.asarray(Image.open(work/ART).convert("RGB"))
+    panel = Image.new("RGB", (3*266+16,420), prior.BACKGROUND)
+    pen = ImageDraw.Draw(panel)
+    pen.text((12,8),"瀬尾凪「あいさつ」1.77秒　ひじの外縁と後ろ髪", fill=prior.INK, font=prior.font(23))
+    reference, old_key, new_key = map(Image.fromarray,(art,before[peak],after[peak]))
+    panels = (("位置合わせした原画",reference),("原画 × v99",Image.blend(reference,old_key,.5)),
+              ("原画 × v100",Image.blend(reference,new_key,.5)))
+    for i,(label,picture) in enumerate(panels):
+        x=12+266*i
+        pen.text((x,45),label,fill=prior.INK,font=prior.font(17))
+        panel.paste(prior.box_crop(picture,(172,304,272,448),320),(x,71))
+    pen.text((12,399),"瀬尾凪 / こまいろ日和 / CC BY 4.0",fill=prior.INK,font=prior.font(14))
+    panel.save(output/"wave-177-overlays.jpg",quality=95,subsampling=0)
+    compare_return(before,after,output/"wave-return-hair.jpg")
+    prior.playback(output/"v99-v100-wave.mp4",before,after,"あいさつ",prior.DETAILS["wave"],
+                   versions=("v99 修正前","v100 修正後"))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("base","work","classes","cubism"):
+        parser.add_argument(name,type=Path)
+    args = parser.parse_args()
+    verify(args.base,args.work,args.classes,args.cubism)
