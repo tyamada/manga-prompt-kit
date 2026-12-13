@@ -1,0 +1,599 @@
+{
+  "method": "Connected oral-color region in a fixed crop, measured at original capture frame times.",
+  "expressionFadeSeconds": 0.13,
+  "switchWindowSec": [
+    17.16,
+    17.36
+  ],
+  "runs": [
+    {
+      "model": "expression-bridge-middle-trial",
+      "switchRequestSec": 17.08737587503856,
+      "switchConfirmationSec": 17.119467916025314,
+      "switchMaxWidthStepPx": 2,
+      "largestWidthStepPx": 2,
+      "largestWidthStepSec": [
+        17.148333,
+        17.165
+      ],
+      "widthsAtLargestStepPx": [
+        17,
+        19
+      ],
+      "largestHeightStepPx": 8,
+      "frameCount": 26,
+      "transitionSamples": [
+        {
+          "time": 17.00252039555926,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.22813501954078674,
+            "ParamMouthOpenY": 0.8409672379493713,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.18000000715255737,
+            "ParamExprBrowR": 1.0,
+            "ParamExprEyeNarrowL": -0.18000000715255737,
+            "ParamExprBrowL": 1.0,
+            "ParamExprMouthOpen": 0.7799999713897705,
+            "ParamExprSurpriseBlend": 1.0,
+            "ParamRigPointArtwork": 1.3120574951171875
+          }
+        },
+        {
+          "time": 17.02878693700768,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.21987301111221313,
+            "ParamMouthOpenY": 0.9300000071525574,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.18000000715255737,
+            "ParamExprBrowR": 1.0,
+            "ParamExprEyeNarrowL": -0.18000000715255737,
+            "ParamExprBrowL": 1.0,
+            "ParamExprMouthOpen": 0.7799999713897705,
+            "ParamExprSurpriseBlend": 1.0,
+            "ParamRigPointArtwork": 1.3436013460159302
+          }
+        },
+        {
+          "time": 17.05238135403488,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.2156810611486435,
+            "ParamMouthOpenY": 0.9300000071525574,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.18000000715255737,
+            "ParamExprBrowR": 1.0,
+            "ParamExprEyeNarrowL": -0.18000000715255737,
+            "ParamExprBrowL": 1.0,
+            "ParamExprMouthOpen": 0.7799999713897705,
+            "ParamExprSurpriseBlend": 1.0,
+            "ParamRigPointArtwork": 1.359192132949829
+          }
+        },
+        {
+          "time": 17.12829906202387,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.193602055311203,
+            "ParamMouthOpenY": 0.021180778741836548,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.11176007241010666,
+            "ParamExprBrowR": 0.5837364196777344,
+            "ParamExprEyeNarrowL": -0.11176007241010666,
+            "ParamExprBrowL": 0.8430481553077698,
+            "ParamExprMouthOpen": 0.4865683317184448,
+            "ParamExprSurpriseBlend": 0.3339024782180786,
+            "ParamRigPointArtwork": 1.4381462335586548
+          }
+        },
+        {
+          "time": 17.161855145532172,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.18458351492881775,
+            "ParamMouthOpenY": 0.7321264743804932,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.4695402383804321
+          }
+        },
+        {
+          "time": 17.184915791032836,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.1799992322921753,
+            "ParamMouthOpenY": 0.8174394369125366,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.4854639768600464
+          }
+        },
+        {
+          "time": 17.20246685401071,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.17546921968460083,
+            "ParamMouthOpenY": 0.639681875705719,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.501198649406433
+          }
+        },
+        {
+          "time": 17.22827933303779,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.16640077531337738,
+            "ParamMouthOpenY": 3.5822391510009766e-05,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.5327659845352173
+          }
+        },
+        {
+          "time": 17.26176279154606,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.15745651721954346,
+            "ParamMouthOpenY": 0.0,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.564284086227417
+          }
+        },
+        {
+          "time": 17.294920895481482,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.1486705094575882,
+            "ParamMouthOpenY": 0.0,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.5958081483840942
+          }
+        },
+        {
+          "time": 17.328393874515314,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.1403079777956009,
+            "ParamMouthOpenY": 0.6463028192520142,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.626647710800171
+          }
+        },
+        {
+          "time": 17.36242439551279,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.1318543404340744,
+            "ParamMouthOpenY": 0.6393457651138306,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.6589057445526123
+          }
+        },
+        {
+          "time": 17.39493706205394,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.12396816164255142,
+            "ParamMouthOpenY": 0.552341103553772,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.6904689073562622
+          }
+        },
+        {
+          "time": 17.42829856206663,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.1165175586938858,
+            "ParamMouthOpenY": 0.8577383756637573,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.7219672203063965
+          }
+        },
+        {
+          "time": 17.452067020582035,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.11296912282705307,
+            "ParamMouthOpenY": 0.8136404752731323,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.7377731800079346
+          }
+        }
+      ]
+    },
+    {
+      "model": "expression-bridge-middle",
+      "switchRequestSec": 17.10154662496643,
+      "switchConfirmationSec": 17.13487291696947,
+      "switchMaxWidthStepPx": 2,
+      "largestWidthStepPx": 3,
+      "largestWidthStepSec": [
+        17.07,
+        17.086667
+      ],
+      "widthsAtLargestStepPx": [
+        18,
+        15
+      ],
+      "largestHeightStepPx": 7,
+      "frameCount": 27,
+      "transitionSamples": [
+        {
+          "time": 17.01776350045111,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.23593907058238983,
+            "ParamMouthOpenY": 0.5176318287849426,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.18000000715255737,
+            "ParamExprBrowR": 1.0,
+            "ParamExprEyeNarrowL": -0.18000000715255737,
+            "ParamExprBrowL": 1.0,
+            "ParamExprMouthOpen": 0.7799999713897705,
+            "ParamExprSurpriseBlend": 1.0,
+            "ParamRigPointArtwork": 1.2808294296264648
+          }
+        },
+        {
+          "time": 17.04281464597443,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.22828184068202972,
+            "ParamMouthOpenY": 0.8368031978607178,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.18000000715255737,
+            "ParamExprBrowR": 1.0,
+            "ParamExprEyeNarrowL": -0.18000000715255737,
+            "ParamExprBrowL": 1.0,
+            "ParamExprMouthOpen": 0.7799999713897705,
+            "ParamExprSurpriseBlend": 1.0,
+            "ParamRigPointArtwork": 1.311478614807129
+          }
+        },
+        {
+          "time": 17.066867291985545,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.22419047355651855,
+            "ParamMouthOpenY": 0.9271493554115295,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.18000000715255737,
+            "ParamExprBrowR": 1.0,
+            "ParamExprEyeNarrowL": -0.18000000715255737,
+            "ParamExprBrowL": 1.0,
+            "ParamExprMouthOpen": 0.7799999713897705,
+            "ParamExprSurpriseBlend": 1.0,
+            "ParamRigPointArtwork": 1.3272656202316284
+          }
+        },
+        {
+          "time": 17.1431432919926,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.20244650542736053,
+            "ParamMouthOpenY": 0.4315629005432129,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.11327987164258957,
+            "ParamExprBrowR": 0.5930644869804382,
+            "ParamExprEyeNarrowL": -0.11327987164258957,
+            "ParamExprBrowL": 0.8462009429931641,
+            "ParamExprMouthOpen": 0.4930998682975769,
+            "ParamExprSurpriseBlend": 0.33318832516670227,
+            "ParamRigPointArtwork": 1.406981348991394
+          }
+        },
+        {
+          "time": 17.176182334020268,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.193495512008667,
+            "ParamMouthOpenY": 0.031399037688970566,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.4385179281234741
+          }
+        },
+        {
+          "time": 17.210294937423896,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.18443596363067627,
+            "ParamMouthOpenY": 0.7365967631340027,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.470052719116211
+          }
+        },
+        {
+          "time": 17.243384062952828,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.17535386979579926,
+            "ParamMouthOpenY": 0.6292482018470764,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.5015993118286133
+          }
+        },
+        {
+          "time": 17.276392270985525,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.1662958264350891,
+            "ParamMouthOpenY": 0.0,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.5331345796585083
+          }
+        },
+        {
+          "time": 17.310273916984443,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.15734896063804626,
+            "ParamMouthOpenY": 0.0,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.5646675825119019
+          }
+        },
+        {
+          "time": 17.343548416974954,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.14856098592281342,
+            "ParamMouthOpenY": 0.011702558025717735,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.5962082147598267
+          }
+        },
+        {
+          "time": 17.376119000429753,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.1400146782398224,
+            "ParamMouthOpenY": 0.6519591808319092,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.627744436264038
+          }
+        },
+        {
+          "time": 17.410303479467984,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.13176153600215912,
+            "ParamMouthOpenY": 0.6383110284805298,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.6592720746994019
+          }
+        },
+        {
+          "time": 17.4434036044986,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.1241031065583229,
+            "ParamMouthOpenY": 0.5535721182823181,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.6899216175079346
+          }
+        },
+        {
+          "time": 17.476832062995527,
+          "values": {
+            "ParamAngleX": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamMouthForm": 0.11643140763044357,
+            "ParamMouthOpenY": 0.856958270072937,
+            "ParamRigArtPose": 0.0,
+            "ParamExprEyeNarrowR": -0.07999999821186066,
+            "ParamExprBrowR": 0.38999998569488525,
+            "ParamExprEyeNarrowL": -0.07999999821186066,
+            "ParamExprBrowL": 0.7699999809265137,
+            "ParamExprMouthOpen": 0.3499999940395355,
+            "ParamExprSurpriseBlend": 0.0,
+            "ParamRigPointArtwork": 1.722349762916565
+          }
+        }
+      ]
+    }
+  ]
+}

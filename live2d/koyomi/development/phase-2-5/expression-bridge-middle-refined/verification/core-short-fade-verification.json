@@ -1,0 +1,227 @@
+{
+  "stableExpressionChecks": 240,
+  "sameTexturesMotionsAndExpressions": true,
+  "preservedSurpriseAndBlink": true,
+  "transitions": [
+    {
+      "mouthOpen": 0,
+      "before": [
+        {
+          "blend": 1.0,
+          "mouthWidthPx": 21,
+          "mouthHeightPx": 28,
+          "paintOpacity": 1.0
+        },
+        {
+          "blend": 0.6666666666666666,
+          "mouthWidthPx": 24,
+          "mouthHeightPx": 25,
+          "paintOpacity": 0.6666666865348816
+        },
+        {
+          "blend": 0.3333333333333333,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 18,
+          "paintOpacity": 0.3333333134651184
+        },
+        {
+          "blend": 0.0,
+          "mouthWidthPx": 27,
+          "mouthHeightPx": 12,
+          "paintOpacity": 0.0
+        }
+      ],
+      "after": [
+        {
+          "blend": 1.0,
+          "mouthWidthPx": 21,
+          "mouthHeightPx": 28,
+          "paintOpacity": 1.0
+        },
+        {
+          "blend": 0.6666666666666666,
+          "mouthWidthPx": 24,
+          "mouthHeightPx": 25,
+          "paintOpacity": 0.6666666865348816
+        },
+        {
+          "blend": 0.3333333333333333,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 18,
+          "paintOpacity": 0.3333333134651184
+        },
+        {
+          "blend": 0.0,
+          "mouthWidthPx": 27,
+          "mouthHeightPx": 12,
+          "paintOpacity": 0.0
+        }
+      ]
+    },
+    {
+      "mouthOpen": 0.2,
+      "before": [
+        {
+          "blend": 1.0,
+          "mouthWidthPx": 21,
+          "mouthHeightPx": 30,
+          "paintOpacity": 1.0
+        },
+        {
+          "blend": 0.6666666666666666,
+          "mouthWidthPx": 24,
+          "mouthHeightPx": 28,
+          "paintOpacity": 0.6666666269302368
+        },
+        {
+          "blend": 0.3333333333333333,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 21,
+          "paintOpacity": 0.3333333134651184
+        },
+        {
+          "blend": 0.0,
+          "mouthWidthPx": 27,
+          "mouthHeightPx": 15,
+          "paintOpacity": 0.0
+        }
+      ],
+      "after": [
+        {
+          "blend": 1.0,
+          "mouthWidthPx": 21,
+          "mouthHeightPx": 30,
+          "paintOpacity": 1.0
+        },
+        {
+          "blend": 0.6666666666666666,
+          "mouthWidthPx": 24,
+          "mouthHeightPx": 28,
+          "paintOpacity": 0.6666666269302368
+        },
+        {
+          "blend": 0.3333333333333333,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 21,
+          "paintOpacity": 0.3333333134651184
+        },
+        {
+          "blend": 0.0,
+          "mouthWidthPx": 27,
+          "mouthHeightPx": 15,
+          "paintOpacity": 0.0
+        }
+      ]
+    },
+    {
+      "mouthOpen": 0.5,
+      "before": [
+        {
+          "blend": 1.0,
+          "mouthWidthPx": 21,
+          "mouthHeightPx": 34,
+          "paintOpacity": 1.0
+        },
+        {
+          "blend": 0.6666666666666666,
+          "mouthWidthPx": 24,
+          "mouthHeightPx": 30,
+          "paintOpacity": 0.6666666865348816
+        },
+        {
+          "blend": 0.3333333333333333,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 24,
+          "paintOpacity": 0.3333333134651184
+        },
+        {
+          "blend": 0.0,
+          "mouthWidthPx": 26,
+          "mouthHeightPx": 19,
+          "paintOpacity": 0.0
+        }
+      ],
+      "after": [
+        {
+          "blend": 1.0,
+          "mouthWidthPx": 21,
+          "mouthHeightPx": 34,
+          "paintOpacity": 1.0
+        },
+        {
+          "blend": 0.6666666666666666,
+          "mouthWidthPx": 24,
+          "mouthHeightPx": 30,
+          "paintOpacity": 0.6666666865348816
+        },
+        {
+          "blend": 0.3333333333333333,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 24,
+          "paintOpacity": 0.3333333134651184
+        },
+        {
+          "blend": 0.0,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 19,
+          "paintOpacity": 0.0
+        }
+      ]
+    },
+    {
+      "mouthOpen": 0.93,
+      "before": [
+        {
+          "blend": 1.0,
+          "mouthWidthPx": 21,
+          "mouthHeightPx": 36,
+          "paintOpacity": 1.0
+        },
+        {
+          "blend": 0.6666666666666666,
+          "mouthWidthPx": 24,
+          "mouthHeightPx": 34,
+          "paintOpacity": 0.6666666865348816
+        },
+        {
+          "blend": 0.3333333333333333,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 27,
+          "paintOpacity": 0.3333333432674408
+        },
+        {
+          "blend": 0.0,
+          "mouthWidthPx": 27,
+          "mouthHeightPx": 24,
+          "paintOpacity": 0.0
+        }
+      ],
+      "after": [
+        {
+          "blend": 1.0,
+          "mouthWidthPx": 21,
+          "mouthHeightPx": 36,
+          "paintOpacity": 1.0
+        },
+        {
+          "blend": 0.6666666666666666,
+          "mouthWidthPx": 24,
+          "mouthHeightPx": 34,
+          "paintOpacity": 0.6666666865348816
+        },
+        {
+          "blend": 0.3333333333333333,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 27,
+          "paintOpacity": 0.3333333432674408
+        },
+        {
+          "blend": 0.0,
+          "mouthWidthPx": 25,
+          "mouthHeightPx": 24,
+          "paintOpacity": 0.0
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "sameCameraAsPrevious": true,
+  "runs": [
+    {
+      "model": "expression-bridge-middle-trial",
+      "frameCaptureTimeSec": [
+        4.986875791021157,
+        16.390760333002547,
+        18.535
+      ],
+      "restMouthProfile": {
+        "widthPx": 18,
+        "heightPx": 23,
+        "verticalBoundsPx": [
+          14,
+          36
+        ],
+        "maximumRowWidthPx": 18,
+        "sampleHeightFractions": [
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.93
+        ],
+        "normalizedWidths": [
+          0.9444,
+          0.9833,
+          0.8611,
+          0.7,
+          0.5089
+        ]
+      },
+      "voicedApiSample": {
+        "time": 16.345760333002545,
+        "values": {
+          "ParamAngleX": 0.0,
+          "ParamEyeLOpen": 1.0,
+          "ParamEyeROpen": 1.0,
+          "ParamEyeBallX": 0.0,
+          "ParamMouthForm": 0.25274133682250977,
+          "ParamMouthOpenY": 0.9300000071525574,
+          "ParamRigArtPose": 0.0,
+          "ParamExprEyeNarrowR": -0.18000000715255737,
+          "ParamExprBrowR": 1.0,
+          "ParamExprEyeNarrowL": -0.18000000715255737,
+          "ParamExprBrowL": 1.0,
+          "ParamExprMouthOpen": 0.7799999713897705,
+          "ParamExprSurpriseBlend": 1.0,
+          "ParamRigPointArtwork": 0.6970075368881226
+        }
+      },
+      "blinkApiSample": {
+        "time": 18.479345874511637,
+        "values": {
+          "ParamAngleX": 0.0,
+          "ParamEyeLOpen": 0.0,
+          "ParamEyeROpen": 0.0,
+          "ParamEyeBallX": 0.0,
+          "ParamMouthForm": 0.17887139320373535,
+          "ParamMouthOpenY": 0.0,
+          "ParamRigArtPose": 0.0,
+          "ParamExprEyeNarrowR": -0.07999999821186066,
+          "ParamExprBrowR": 0.38999998569488525,
+          "ParamExprEyeNarrowL": -0.07999999821186066,
+          "ParamExprBrowL": 0.7699999809265137,
+          "ParamExprMouthOpen": 0.3499999940395355,
+          "ParamExprSurpriseBlend": 0.0,
+          "ParamRigPointArtwork": 0.0
+        }
+      }
+    },
+    {
+      "model": "expression-bridge-middle",
+      "frameCaptureTimeSec": [
+        5.0192742919665765,
+        16.338294854520356,
+        18.572
+      ],
+      "restMouthProfile": {
+        "widthPx": 18,
+        "heightPx": 22,
+        "verticalBoundsPx": [
+          16,
+          37
+        ],
+        "maximumRowWidthPx": 18,
+        "sampleHeightFractions": [
+          0.55,
+          0.65,
+          0.75,
+          0.85,
+          0.93
+        ],
+        "normalizedWidths": [
+          0.9444,
+          0.9806,
+          0.9028,
+          0.7861,
+          0.6372
+        ]
+      },
+      "voicedApiSample": {
+        "time": 16.293294854520354,
+        "values": {
+          "ParamAngleX": 0.0,
+          "ParamEyeLOpen": 1.0,
+          "ParamEyeROpen": 1.0,
+          "ParamEyeBallX": 0.0,
+          "ParamMouthForm": 0.2338823527097702,
+          "ParamMouthOpenY": 0.9300000071525574,
+          "ParamRigArtPose": 0.0,
+          "ParamExprEyeNarrowR": -0.18000000715255737,
+          "ParamExprBrowR": 1.0,
+          "ParamExprEyeNarrowL": -0.18000000715255737,
+          "ParamExprBrowL": 1.0,
+          "ParamExprMouthOpen": 0.7799999713897705,
+          "ParamExprSurpriseBlend": 1.0,
+          "ParamRigPointArtwork": 0.6025835275650024
+        }
+      },
+      "blinkApiSample": {
+        "time": 18.526804250490386,
+        "values": {
+          "ParamAngleX": 0.0,
+          "ParamEyeLOpen": 0.0,
+          "ParamEyeROpen": 0.0,
+          "ParamEyeBallX": 0.0,
+          "ParamMouthForm": 0.1788630336523056,
+          "ParamMouthOpenY": 0.0,
+          "ParamRigArtPose": 0.0,
+          "ParamExprEyeNarrowR": -0.07999999821186066,
+          "ParamExprBrowR": 0.38999998569488525,
+          "ParamExprEyeNarrowL": -0.07999999821186066,
+          "ParamExprBrowL": 0.7699999809265137,
+          "ParamExprMouthOpen": 0.3499999940395355,
+          "ParamExprSurpriseBlend": 0.0,
+          "ParamRigPointArtwork": 0.0
+        }
+      }
+    }
+  ]
+}

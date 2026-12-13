@@ -1,0 +1,236 @@
+{
+  "appVersion": "1.35.10",
+  "camera": {
+    "timeInSeconds": 0,
+    "valuesAreRelativeToModel": false,
+    "positionX": 0,
+    "positionY": -0.63,
+    "rotation": 0,
+    "size": -82
+  },
+  "sourceAudio": "raw after recording",
+  "voiceCredit": "VOICEVOX:春日部つむぎ",
+  "packetsVerified": 1145,
+  "audioWasShifted": false,
+  "videoSha256": "9f23e381154aa5a1846d2cdf932cf717da27a7a07c6dbfd5169766f1d4d6bad9",
+  "runs": [
+    {
+      "model": "expression-bridge-middle-trial",
+      "events": [
+        {
+          "time": 1.0548932500532828,
+          "requestSec": 1.0035161660052836,
+          "active": "01_normal.exp3.json"
+        },
+        {
+          "time": 2.7037641250062734,
+          "requestSec": 2.6715325410477817,
+          "active": "02_happy.exp3.json"
+        },
+        {
+          "time": 4.336875791021157,
+          "requestSec": 4.303682000027038,
+          "active": "03_surprised.exp3.json"
+        },
+        {
+          "time": 6.020244000013918,
+          "requestSec": 5.986225625034422,
+          "active": "04_idea.exp3.json"
+        },
+        {
+          "time": 7.653893458016682,
+          "requestSec": 7.619970083003864,
+          "active": "05_try.exp3.json"
+        },
+        {
+          "time": 9.30410012503853,
+          "requestSec": 9.270338333037216,
+          "active": "06_noticed.exp3.json"
+        },
+        {
+          "time": 10.937122250034008,
+          "requestSec": 10.920099000039045,
+          "active": null
+        },
+        {
+          "time": 12.837279583036434,
+          "requestSec": 12.819469291018322,
+          "active": "01_normal.exp3.json"
+        },
+        {
+          "time": 14.321182708023116,
+          "requestSec": 14.287362208007835,
+          "active": "02_happy.exp3.json"
+        },
+        {
+          "time": 15.770109875011258,
+          "requestSec": 15.737055625009816,
+          "active": "03_surprised.exp3.json"
+        },
+        {
+          "time": 17.119467916025314,
+          "requestSec": 17.08737587503856,
+          "active": "04_idea.exp3.json"
+        },
+        {
+          "time": 18.653876166034024,
+          "requestSec": 18.62070091604255,
+          "active": "05_try.exp3.json"
+        },
+        {
+          "time": 20.103808416053653,
+          "requestSec": 20.07066887500696,
+          "active": "06_noticed.exp3.json"
+        },
+        {
+          "time": 22.519903125008568,
+          "requestSec": 22.504344500019215,
+          "active": null
+        }
+      ],
+      "samples": 815,
+      "apiMotionStartSec": 12.878955992767644,
+      "voice": [
+        {
+          "sourceSec": [
+            0.25,
+            1.8
+          ],
+          "nativeStartSec": 12.915125333333334,
+          "correlation": 0.987540920519038,
+          "voiceMinusApiMotionMs": 36.17
+        },
+        {
+          "sourceSec": [
+            3.4,
+            4.8
+          ],
+          "nativeStartSec": 12.915125333333334,
+          "correlation": 0.9534239958076429,
+          "voiceMinusApiMotionMs": 36.17
+        },
+        {
+          "sourceSec": [
+            6,
+            7.5
+          ],
+          "nativeStartSec": 12.915042,
+          "correlation": 0.9771732658760353,
+          "voiceMinusApiMotionMs": 36.09
+        }
+      ],
+      "minimumLeftEye": 0.0,
+      "minimumRightEye": 0.0,
+      "maximumMouthOpen": 0.9300000071525574
+    },
+    {
+      "model": "expression-bridge-middle",
+      "events": [
+        {
+          "time": 1.0516098749940284,
+          "requestSec": 1.0190660839434713,
+          "active": "01_normal.exp3.json"
+        },
+        {
+          "time": 2.718480583978817,
+          "requestSec": 2.6859937499975786,
+          "active": "02_happy.exp3.json"
+        },
+        {
+          "time": 4.369274291966576,
+          "requestSec": 4.336134124954697,
+          "active": "03_surprised.exp3.json"
+        },
+        {
+          "time": 6.002387166954577,
+          "requestSec": 5.9694213749608025,
+          "active": "04_idea.exp3.json"
+        },
+        {
+          "time": 7.650986208987888,
+          "requestSec": 7.618601999944076,
+          "active": "05_try.exp3.json"
+        },
+        {
+          "time": 9.30190916697029,
+          "requestSec": 9.268631708982866,
+          "active": "06_noticed.exp3.json"
+        },
+        {
+          "time": 10.935122374969069,
+          "requestSec": 10.918347416969482,
+          "active": null
+        },
+        {
+          "time": 12.851674416975584,
+          "requestSec": 12.817971291951835,
+          "active": "01_normal.exp3.json"
+        },
+        {
+          "time": 14.301914124982432,
+          "requestSec": 14.268506374966819,
+          "active": "02_happy.exp3.json"
+        },
+        {
+          "time": 15.751625291944947,
+          "requestSec": 15.718059374950826,
+          "active": "03_surprised.exp3.json"
+        },
+        {
+          "time": 17.13487291696947,
+          "requestSec": 17.10154662496643,
+          "active": "04_idea.exp3.json"
+        },
+        {
+          "time": 18.651921249984298,
+          "requestSec": 18.61854424997,
+          "active": "05_try.exp3.json"
+        },
+        {
+          "time": 20.1020130419638,
+          "requestSec": 20.069061249960214,
+          "active": "06_noticed.exp3.json"
+        },
+        {
+          "time": 22.55301008396782,
+          "requestSec": 22.535266916966066,
+          "active": null
+        }
+      ],
+      "samples": 774,
+      "apiMotionStartSec": 12.926533524266736,
+      "voice": [
+        {
+          "sourceSec": [
+            0.25,
+            1.8
+          ],
+          "nativeStartSec": 12.959583666666667,
+          "correlation": 0.9757252363468653,
+          "voiceMinusApiMotionMs": 33.05
+        },
+        {
+          "sourceSec": [
+            3.4,
+            4.8
+          ],
+          "nativeStartSec": 12.959583666666667,
+          "correlation": 0.9995554689131932,
+          "voiceMinusApiMotionMs": 33.05
+        },
+        {
+          "sourceSec": [
+            6,
+            7.5
+          ],
+          "nativeStartSec": 12.959583666666667,
+          "correlation": 0.9835416784428439,
+          "voiceMinusApiMotionMs": 33.05
+        }
+      ],
+      "minimumLeftEye": 0.0,
+      "minimumRightEye": 0.0,
+      "maximumMouthOpen": 0.9300000071525574
+    }
+  ]
+}
