@@ -25,6 +25,6 @@
 
 ## 再生成
 
-Python 3、NumPy、OpenCV、Pillow、FFmpeg、Cubismの `app`、[描画クラス](../../nagi-fullbody-new-art-v3-tracking-v19/#再生成)を用意する。フェーズ2.5フォルダーで `python source/compare_bow.py <作業先> <描画クラスのフォルダー> <Cubismのapp> bow-v52` を実行する。
+Python 3、NumPy、OpenCV、Pillow、FFmpeg、Cubismの `app`、[描画クラス](../../nagi-fullbody-new-art-v3-tracking-v19/#再生成)を用意する。フェーズ2.5フォルダーで `python source/compare_bow_art.py <作業先> <描画クラスのフォルダー> <Cubismのapp> bow-v52` を実行する。
 
 瀬尾凪 / こまいろ日和 / [CC BY 4.0](../../../LICENSE.md)

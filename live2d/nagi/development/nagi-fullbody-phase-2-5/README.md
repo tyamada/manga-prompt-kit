@@ -17,6 +17,8 @@
 
 - [「お礼」v52の固定画角比較](bow-v52/)で、開始から待機復帰までの161点を待機原画とお礼01〜04に照らし、上半身の横線・肩と袖の輪郭・閉眼の差を記録した。
 
+- [v53](../nagi-fullbody-new-art-v3-tracking-v53/)では「お礼」の袖・胴・後ろ髪と太ももの横線を直し、裾の高さと靴底の接地をCubism Coreで全区間確認した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
