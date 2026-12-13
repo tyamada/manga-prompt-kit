@@ -75,6 +75,8 @@
 
 - [v78](../nagi-fullbody-new-art-v3-tracking-v78/)では「少し考える」のまぶたと眉を原画v2の50%・100%に合わせて調整し、正面・左右斜めでまばたき、視線、開口と同時に確認した。
 
+- [v79](../nagi-fullbody-new-art-v3-tracking-v79/)では「少し考える」の100%で眉の線と前髪の重なりを整え、正面と左右斜めで目の変形をv78と照合した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
