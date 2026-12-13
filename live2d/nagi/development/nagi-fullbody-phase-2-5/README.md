@@ -55,6 +55,8 @@
 
 - [v69](../nagi-fullbody-new-art-v3-tracking-v69/)では「左右の重心移動」の0.500秒前後で画面左の裾の縁の色を重心移動01に合わせ、袖口・手・すき間と裾の高さ・接地を全区間で照合した。
 
+- [v70](../nagi-fullbody-new-art-v3-tracking-v70/)では0.500秒付近に残る画面左の裾の色差をさらに縮め、袖口・手とスカート脇のすき間、足の接地・裾の高さを全区間で確認した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
