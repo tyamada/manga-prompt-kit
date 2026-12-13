@@ -27,6 +27,8 @@
 
 - [v57](../nagi-fullbody-new-art-v3-tracking-v57/)では「お礼」04の袖脇の後ろ髪と、待機に戻る途中の袖・後ろ髪の陰影を調整した。目元と裾・靴底を全区間で照合した。
 
+- [v58](../nagi-fullbody-new-art-v3-tracking-v58/)では「お礼」03の画面右の袖脇にある後ろ髪の縁と隙間を整え、閉眼と待機復帰を含む全区間を同じ画角で比較した。
+
 ## 固定画角の比較
 
 - 全身原画の17姿勢と全355フレームの確認 · [あいさつ](baseline/wave.jpg) · [説明](baseline/explain.jpg) · [お礼](baseline/bow.jpg) · [左右の重心移動](baseline/shift.jpg)
