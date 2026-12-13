@@ -19,6 +19,7 @@
 - [左右の重心移動](preview/motions/nagi-v85-shift.mp4)
 - [顔の左右往復](preview/motions/nagi-v85-turncheck.mp4)
 - [再生と待機復帰の確認結果](preview/motions/verification.json)
+- [指定14時点の新規原画と参照コマの比較](motion-art/README.md)
 
 
 ## 修正内容

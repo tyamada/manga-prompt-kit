@@ -1,0 +1,131 @@
+{
+  "fps": 30,
+  "frames": [
+    {
+      "key": "wave",
+      "title": "あいさつ",
+      "time_label": "1.20",
+      "frame": 36,
+      "motion_time": 1.2,
+      "angle_x": 0.0,
+      "illustration": "art/wave-120.png"
+    },
+    {
+      "key": "wave",
+      "title": "あいさつ",
+      "time_label": "1.77",
+      "frame": 53,
+      "motion_time": 1.766667,
+      "angle_x": 0.0,
+      "illustration": "art/wave-177.png"
+    },
+    {
+      "key": "explain",
+      "title": "説明",
+      "time_label": "0.77",
+      "frame": 23,
+      "motion_time": 0.766667,
+      "angle_x": 0.0,
+      "illustration": "art/explain-077.png"
+    },
+    {
+      "key": "explain",
+      "title": "説明",
+      "time_label": "1.20",
+      "frame": 36,
+      "motion_time": 1.2,
+      "angle_x": 0.0,
+      "illustration": "art/explain-120.png"
+    },
+    {
+      "key": "bow",
+      "title": "お礼",
+      "time_label": "0.30",
+      "frame": 9,
+      "motion_time": 0.3,
+      "angle_x": 0.0,
+      "illustration": "art/bow-030.png"
+    },
+    {
+      "key": "bow",
+      "title": "お礼",
+      "time_label": "1.67",
+      "frame": 50,
+      "motion_time": 1.666667,
+      "angle_x": 0.0,
+      "illustration": "art/bow-167.png"
+    },
+    {
+      "key": "bow",
+      "title": "お礼",
+      "time_label": "2.17",
+      "frame": 65,
+      "motion_time": 2.166667,
+      "angle_x": 0.0,
+      "illustration": "art/bow-217.png"
+    },
+    {
+      "key": "shift",
+      "title": "左右の重心移動",
+      "time_label": "0.57",
+      "frame": 17,
+      "motion_time": 0.566667,
+      "angle_x": 0.0,
+      "illustration": "art/shift-057.png"
+    },
+    {
+      "key": "shift",
+      "title": "左右の重心移動",
+      "time_label": "1.23",
+      "frame": 37,
+      "motion_time": 1.233333,
+      "angle_x": 0.0,
+      "illustration": "art/shift-123.png"
+    },
+    {
+      "key": "shift",
+      "title": "左右の重心移動",
+      "time_label": "2.47",
+      "frame": 74,
+      "motion_time": 2.466667,
+      "angle_x": 0.0,
+      "illustration": "art/shift-247.png"
+    },
+    {
+      "key": "turncheck",
+      "title": "顔の左右往復",
+      "time_label": "0.57",
+      "frame": 17,
+      "motion_time": 0.566667,
+      "angle_x": -12.605,
+      "illustration": "art/turncheck-057.png"
+    },
+    {
+      "key": "turncheck",
+      "title": "顔の左右往復",
+      "time_label": "1.07",
+      "frame": 32,
+      "motion_time": 1.066667,
+      "angle_x": -11.755,
+      "illustration": "art/turncheck-107.png"
+    },
+    {
+      "key": "turncheck",
+      "title": "顔の左右往復",
+      "time_label": "2.13",
+      "frame": 64,
+      "motion_time": 2.133333,
+      "angle_x": 11.755,
+      "illustration": "art/turncheck-213.png"
+    },
+    {
+      "key": "turncheck",
+      "title": "顔の左右往復",
+      "time_label": "2.67",
+      "frame": 80,
+      "motion_time": 2.666667,
+      "angle_x": 11.755,
+      "illustration": "art/turncheck-267.png"
+    }
+  ]
+}
