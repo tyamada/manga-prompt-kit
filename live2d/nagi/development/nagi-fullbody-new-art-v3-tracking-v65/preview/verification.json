@@ -1,0 +1,46 @@
+{
+  "fps": 60,
+  "samples": 161,
+  "comparison_frames": [
+    128,
+    130
+  ],
+  "unchanged_pixel_samples": {
+    "0": true,
+    "26": true,
+    "48": true,
+    "62": true,
+    "70": true,
+    "74": true,
+    "100": true,
+    "104": true,
+    "116": true,
+    "122": true,
+    "140": true,
+    "160": true
+  },
+  "silhouette_matches": true,
+  "changed_pixel_bounds": [
+    253,
+    272,
+    392,
+    371
+  ],
+  "stripe_max_counts_before_after": {
+    "334": [
+      21,
+      21
+    ],
+    "605": [
+      2,
+      2
+    ]
+  },
+  "max_hem_y_delta_px": 0,
+  "max_sole_xy_delta_px": 0.0,
+  "idle_return_frame_v65": 140,
+  "changed_frame_range": [
+    124,
+    137
+  ]
+}
