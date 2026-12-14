@@ -109,6 +109,7 @@
 - [v107のVTube Studio実機確認](../nagi-fullbody-new-art-v3-tracking-v107/#vtube-studioでの再生)では、スクリーンボタンで通常表示・上半身拡大の通し再生を収録し、戻りの毛束とハイライトを確認した。
 - [v108](../nagi-fullbody-new-art-v3-tracking-v108/)では、VTube Studioに保存する表示倍率を0.78に調整した。起動直後に全身が収まり、モデル一覧からの切り替え直後はアプリの既定表示に戻ることを記録した。
 - [v109](../nagi-fullbody-new-art-v3-tracking-v109/)では、モデル切り替え後に中央の全身画角へ戻す「全身表示」をスクリーンボタン5に追加した。VTube Studioでボタン5の復帰とボタン1の「あいさつ」を確認した。
+- [v109のボタン2〜4実機確認](../nagi-fullbody-new-art-v3-tracking-v109/gesture-check/v109-vts-gestures.mp4)では、「説明」「お礼」「左右の重心移動」の再生と待機復帰を確認した。カメラ入力なしでは「説明」と「左右の重心移動」の途中に両目が閉じる場面があり、[目元比較](../nagi-fullbody-new-art-v3-tracking-v109/gesture-check/v109-vts-gesture-eyes.jpg)を保存した。
 
 ## 固定画角の比較
 
