@@ -21,6 +21,12 @@ Windows版VTube Studioでカメラ・マイク入力を使わず、スクリー�
 
 「お礼」では頭を下げたときに閉眼し、待機復帰で開眼した。Cubism Core 5.3の全5動作と待機を含む573コマで、修正前後の差は各コマ最大2画素・RGB最大1階調で、目周辺に収まった。テクスチャとモーションはバイト単位で一致した。実カメラのまばたき入力は未検証。
 
+### 実カメラ検証前の確認
+
+VTube Studioの設定では、左目の入力 `EyeOpenLeft` が `ParamEyeLOpen`、右目の入力 `EyeOpenRight` が `ParamEyeROpen` に割り当てられている。「説明」の開始から待機復帰までの85コマをCubism Coreで描画し、両目を開いた状態と左右それぞれの閉眼を照合した。全コマで差分は指定した側の目元に収まり、ひじ下の毛先を含む範囲は画素単位で一致した。実カメラによる検出とVTube Studio上の片目追従は、カメラ前で操作できるときに確認する。
+
+[片目ずつ閉じた比較画像](vts-check/core-mapped-blink-precheck.jpg) · [測定記録](vts-check/core-mapped-blink-precheck.json)
+
 ## 再生成
 
 1. [v111の再生成手順](../nagi-fullbody-new-art-v3-tracking-v111/#再生成)で作業先を用意し、`python source/prepare_v112.py <v111作業先> <v112作業先>` を実行する。
