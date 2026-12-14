@@ -1,0 +1,26 @@
+{
+  "app": "VTube Studio for Windows 1.35.10",
+  "model": "Nagi v109",
+  "startup_scale": 0.78,
+  "screen_button_5": "MoveModel, center and scale 0.78",
+  "model_picker_then_button_5": "passed",
+  "capture_shape_px": [
+    600,
+    910
+  ],
+  "bounds_before_xyxy": [
+    146,
+    0,
+    429,
+    910
+  ],
+  "bounds_after_xyxy": [
+    171,
+    71,
+    398,
+    841
+  ],
+  "screen_button_1_wave_and_return": "passed",
+  "wave_capture_frames": 156,
+  "physical_camera_and_mic_tested": false
+}
