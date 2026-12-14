@@ -1,0 +1,58 @@
+{
+  "capture_px": [
+    680,
+    820
+  ],
+  "playback_fps": 30,
+  "nominal_probe_s": [
+    0.9,
+    0.9667,
+    1.1667,
+    1.7,
+    1.8,
+    1.9
+  ],
+  "alignment": "Core arm pose and recording timestamps (approximate)",
+  "takes": {
+    "v110": {
+      "frames": 149,
+      "capture_motion_zero_s": 2.1917,
+      "idle_dark_bounds_xyxy": [
+        231,
+        33,
+        458,
+        803
+      ],
+      "arm_pose_peak_delta": 1346,
+      "arm_pose_after_return_delta": 25,
+      "pose_matches_capture_s": {
+        "27": 3.1,
+        "29": 3.1667,
+        "35": 3.3667,
+        "51": 3.9333,
+        "54": 4.0,
+        "57": 4.1
+      }
+    },
+    "v111": {
+      "frames": 149,
+      "capture_motion_zero_s": 2.1917,
+      "idle_dark_bounds_xyxy": [
+        231,
+        33,
+        458,
+        803
+      ],
+      "arm_pose_peak_delta": 1340,
+      "arm_pose_after_return_delta": 23,
+      "pose_matches_capture_s": {
+        "27": 3.1,
+        "29": 3.1667,
+        "35": 3.3667,
+        "51": 3.9,
+        "54": 4.0,
+        "57": 4.1
+      }
+    }
+  }
+}

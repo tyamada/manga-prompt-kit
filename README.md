@@ -251,7 +251,7 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 **最新の全身トラッキング版 v17** · [モデル詳細](live2d/nagi/development/nagi-fullbody-temple-v17/README.md) · [配布ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [音声付き紹介動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction) · [YouTubeで視聴](https://www.youtube.com/watch?v=HYbDvDUssds)
 
-**全身原画v3 フェーズ2.5 v111（開発版）** · [後ろ髪の修正記録](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v111/README.md) · [「説明」通し比較動画（無音）](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v111/preview/v110-v111-explain.mp4)
+**全身原画v3 フェーズ2.5 v111（開発版）** · [後ろ髪の修正記録](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v111/README.md) · [「説明」のVTube Studio実機比較（無音）](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v111/vts-check/v110-v111-vts-explain.mp4)
 
 **新規全身原画 v1（開発版）** · [原画・PSD・確認記録](live2d/nagi/development/nagi-fullbody-new-art-v1/) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v1/artifacts/nagi-fullbody-new-art-v1-vts-sdk50.zip) · [波音リツ音声付き比較動画](live2d/nagi/development/nagi-fullbody-new-art-v1/preview/v17-v1-motion-comparison.mp4)
 
