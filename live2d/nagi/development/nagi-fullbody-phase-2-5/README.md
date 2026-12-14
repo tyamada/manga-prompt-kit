@@ -4,6 +4,8 @@
 
 ## 進捗
 
+- [v112](../nagi-fullbody-new-art-v3-tracking-v112/)で、VTube Studioの再生中に全身絵が顔パーツを覆う描画順を修正した。カメラ入力なしの「説明」を待機復帰まで実機収録し、ひじ下の毛先と「お礼」の閉眼も確認した。
+
 - [v111のVTube Studio実機確認](../nagi-fullbody-new-art-v3-tracking-v111/#vtube-studio実機確認)で「説明」を同じ全身画角で待機に戻るまで再生し、0.90秒付近と戻し途中の後ろ髪を確認した。
 
 - [v111](../nagi-fullbody-new-art-v3-tracking-v111/)では「説明」の0.90〜1.17秒と1.70〜1.90秒で、ひじ下の後ろ髪に出る短い突起を整えた。コマ送りと通し比較を保存した。
