@@ -9,6 +9,8 @@
 - [ボタン2〜4の動き始め・途中・待機への復帰](gesture-check/v109-vts-gestures.jpg)
 - [動作中のVTube StudioとCubism Coreの目元比較](gesture-check/v109-vts-gesture-eyes.jpg)
 
+[全5動作の原画との重ね合わせと測定結果](art-comparison/)
+
 ## 割り当て
 
 | スクリーンボタン | 動作 |

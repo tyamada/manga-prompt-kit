@@ -4,6 +4,8 @@
 
 ## 進捗
 
+- [v109の全モーション原画照合](../nagi-fullbody-new-art-v3-tracking-v109/art-comparison/)で、全身4動作と顔の左右往復を固定画角で確認した。時刻指定の14枚と、待機・全身原画v3・顔向き原画v2を重ね、残る差を記録した。
+
 - 「あいさつ」の袖口は[v46](../nagi-fullbody-new-art-v3-tracking-v46/)で修正し、Windows版VTube Studioの通常表示・拡大表示で待機復帰まで確認した。
 - 「説明」は[v46の原画比較](explain-v46/)を基に、[v47](../nagi-fullbody-new-art-v3-tracking-v47/)で袖と後ろ髪にまたがる横線を修正した。
 
