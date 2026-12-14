@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 289,
-  "unique_bytes": 4314635535,
+  "pdf_count": 306,
+  "unique_bytes": 4526167724,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -8000,13 +8000,506 @@
       "published_on": "2026-12-13",
       "release_tag": "manga-pdf-20261213-ep17-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_tw.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 18 / Der leise Großputz",
+      "filename": "tameshibu_episode18_de.pdf",
+      "pages": 8,
+      "bytes": 11667177,
+      "sha256": "c98436aaf67a2e385fe697ac01fd2551ffc5fa6418c80fd70e2a9636fcb55d2b",
+      "language_key": "de",
+      "sample_id": "ep18_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_de.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_de.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 18 / The Quiet Cleanup",
+      "filename": "tameshibu_episode18_en.pdf",
+      "pages": 8,
+      "bytes": 11619208,
+      "sha256": "87476d307b5cb0aee5ce2d50a7bc74d23e9bedf06c4a0f83862a683ce335b703",
+      "language_key": "en",
+      "sample_id": "ep18_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_en.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_en.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 18 / Limpieza general en silencio",
+      "filename": "tameshibu_episode18_es.pdf",
+      "pages": 8,
+      "bytes": 11663311,
+      "sha256": "785f4f8eaac85f1aba21bb2e2ae64c8db914417bb46a109816d9e85023737e26",
+      "language_key": "es",
+      "sample_id": "ep18_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 18 / Limpieza general en silencio",
+      "filename": "tameshibu_episode18_es_419.pdf",
+      "pages": 8,
+      "bytes": 11644568,
+      "sha256": "bf02a482a4fa7d5e9bcd82349c3d701a2b21cc22ec181eaf694fc7f227150732",
+      "language_key": "es_419",
+      "sample_id": "ep18_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es_419.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 18 / Grand ménage en silence",
+      "filename": "tameshibu_episode18_fr.pdf",
+      "pages": 8,
+      "bytes": 11677554,
+      "sha256": "1c1b72db8604abf8f418d47510459dc144ff7fcad741f7cc8cc54f5453ca7c4e",
+      "language_key": "fr",
+      "sample_id": "ep18_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_fr.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 18 / Bersih-Bersih Tanpa Ribut",
+      "filename": "tameshibu_episode18_id.pdf",
+      "pages": 8,
+      "bytes": 11672160,
+      "sha256": "b27c94f870923265fa18e245a313bb5fad0f1937b411efda23e99cf90f95b6da",
+      "language_key": "id",
+      "sample_id": "ep18_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_id.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_id.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 18 / Grandi pulizie in silenzio",
+      "filename": "tameshibu_episode18_it.pdf",
+      "pages": 8,
+      "bytes": 11664190,
+      "sha256": "7428ac505048130385a8c3e9cc72f6421b6d5b9b886f569481aeb91d0f5dbf8e",
+      "language_key": "it",
+      "sample_id": "ep18_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_it.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_it.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "ja-JP",
+      "title": "ためし部 第１８話　しずかな大そうじ",
+      "filename": "tameshibu_episode18_ja.pdf",
+      "pages": 8,
+      "bytes": 11719979,
+      "sha256": "288846bd88e49174b1c9a958388b35fcf16272dfe8e954f77af61af1f4ebb8b0",
+      "language_key": "ja",
+      "sample_id": "ep18_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ja.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제18화 / 조용한 대청소",
+      "filename": "tameshibu_episode18_ko.pdf",
+      "pages": 8,
+      "bytes": 11357399,
+      "sha256": "6fe851bff08994414342ddbf1a41c58fecdd8a98f26d02ec87e7592c89ce6ecd",
+      "language_key": "ko",
+      "sample_id": "ep18_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ko.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग १८ / आवाज नगरी सरसफाइ",
+      "filename": "tameshibu_episode18_ne.pdf",
+      "pages": 8,
+      "bytes": 15356465,
+      "sha256": "fe82d5e062cc94ca5b4c282046532a35a6fbef9a462528799c94692ffc8f0529",
+      "language_key": "ne",
+      "sample_id": "ep18_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ne.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 18 / Faxina em silêncio",
+      "filename": "tameshibu_episode18_pt.pdf",
+      "pages": 8,
+      "bytes": 11649191,
+      "sha256": "6e111b7aa635f64407af0311717d7f7051a9965cce3ce1a598eaf9a92e863ee8",
+      "language_key": "pt",
+      "sample_id": "ep18_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 18 / Limpeza geral em silêncio",
+      "filename": "tameshibu_episode18_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 11667793,
+      "sha256": "314e19134559d729fdba50dcc285b440e0a18aef74898ccd0de9d9a1803ebe2d",
+      "language_key": "pt_pt",
+      "sample_id": "ep18_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt_pt.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 18 / Tahimik na Paglilinis",
+      "filename": "tameshibu_episode18_tl.pdf",
+      "pages": 8,
+      "bytes": 11728888,
+      "sha256": "a44664595ded7d60beb1d102839924a57f1c8d34acbdfe1998e1f2d3a247ad8d",
+      "language_key": "fil",
+      "sample_id": "ep18_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_tl.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 18 / Buổi tổng vệ sinh yên ắng",
+      "filename": "tameshibu_episode18_vi.pdf",
+      "pages": 8,
+      "bytes": 14924720,
+      "sha256": "ebabc0f9ad2df880a94c977f4322d5c3137a2b1d0593430531f6713500949ff9",
+      "language_key": "vi",
+      "sample_id": "ep18_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_vi.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第18话 / 安静的大扫除",
+      "filename": "tameshibu_episode18_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 11499135,
+      "sha256": "9141a7aaa03ccb820e724b545abf25451badd4d2752e0fe6fbedb6425bd81126",
+      "language_key": "zh_cn",
+      "sample_id": "ep18_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_cn.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第18話 / 靜悄悄的大掃除",
+      "filename": "tameshibu_episode18_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 15001462,
+      "sha256": "841cf7bc9a3700a83868c97eaedad90c6b232642d022f00d69dcd6cbf44d472e",
+      "language_key": "zh_hk",
+      "sample_id": "ep18_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_hk.pdf"
+    },
+    {
+      "episode": 18,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第18話 / 安靜的大掃除",
+      "filename": "tameshibu_episode18_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 15018989,
+      "sha256": "162007d98dba177e26066a371ad4293afaa50adb06a22db2d7d9b4cf85bc27ad",
+      "language_key": "zh_tw",
+      "sample_id": "ep18_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode18_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode18_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-14 初版",
+      "published_on": "2026-12-14",
+      "release_tag": "manga-pdf-20261214-ep18-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
-  "updated_on": "2026-12-13",
-  "latest_release_tag": "manga-pdf-20261213-ep17-v1",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "updated_on": "2026-12-14",
+  "latest_release_tag": "manga-pdf-20261214-ep18-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -8084,6 +8577,10 @@
     },
     {
       "tag": "manga-pdf-20261213-ep17-v1",
+      "pdf_count": 17
+    },
+    {
+      "tag": "manga-pdf-20261214-ep18-v1",
       "pdf_count": 17
     }
   ],

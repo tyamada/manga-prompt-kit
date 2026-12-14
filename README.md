@@ -8,11 +8,17 @@
 
 ### サンプルPDFをダウンロード
 
-『ためし部』第1〜17話を、各話17言語・地域版、計289冊のPDFで配布しています。
+『ためし部』第1〜18話を、各話17言語・地域版、計306冊のPDFで配布しています。
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
+
+### 2026年12月14日 第18話「しずかな大そうじ」公開
+
+12月後半、冬休み前の放課後。大そうじで椅子を引くと、部室に大きな音が響きます。ためし部の4人は、いつもの片づけを少し静かにする方法を試します。 初版は全17言語・地域版です。
+
+[第18話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261214-ep18-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261214-ep18-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261214-ep18-v1)
 
 ### 2026年12月13日 第17話「窓にもうひと部屋」公開
 
