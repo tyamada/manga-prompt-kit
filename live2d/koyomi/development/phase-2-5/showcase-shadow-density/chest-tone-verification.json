@@ -1,0 +1,123 @@
+{
+  "motion": "gestures-showcase",
+  "peakTimeSec": 4.35,
+  "chestLumaAbsoluteErrorBeforeAfter": [
+    7.289692205128204,
+    6.815783230769231
+  ],
+  "boundaryAverageVerticalErrorPxBeforeAfter": [
+    0.75,
+    0.625
+  ],
+  "boundaryOffsetsPxBeforeAfter": [
+    [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0,
+      1,
+      -2
+    ],
+    [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0,
+      1,
+      -2
+    ]
+  ],
+  "lowerExitAverageErrorPxBeforeAfter": [
+    1.0,
+    1.0
+  ],
+  "shadowInteriorSwatches": [
+    {
+      "region": [
+        471,
+        553,
+        492,
+        573
+      ],
+      "referenceBeforeAfterLuma": [
+        108.32419999999999,
+        110.1786,
+        108.2875
+      ]
+    },
+    {
+      "region": [
+        530,
+        554,
+        550,
+        577
+      ],
+      "referenceBeforeAfterLuma": [
+        104.89379999999998,
+        106.5336,
+        104.75340000000001
+      ]
+    },
+    {
+      "region": [
+        473,
+        620,
+        491,
+        637
+      ],
+      "referenceBeforeAfterLuma": [
+        105.964,
+        106.966,
+        106.319
+      ]
+    },
+    {
+      "region": [
+        527,
+        619,
+        548,
+        636
+      ],
+      "referenceBeforeAfterLuma": [
+        105.1786,
+        105.6812,
+        105.5408
+      ]
+    }
+  ],
+  "shadowInteriorMedianAbsoluteBias": [
+    1.2497000000000078,
+    0.2235749999999932
+  ],
+  "changedPixelBounds": [
+    462,
+    550,
+    561,
+    641
+  ],
+  "protectedMaxMeshDeltaPx": 0,
+  "maxOpacityDelta": 0,
+  "unchangedFrames": [
+    {
+      "motion": "gesture-thanks",
+      "sec": 0.96
+    },
+    {
+      "motion": "introduction",
+      "sec": 4.2
+    },
+    {
+      "motion": "gestures-showcase",
+      "sec": 2.15
+    },
+    {
+      "motion": "gestures-showcase",
+      "sec": 6.95
+    }
+  ],
+  "samples": 1147
+}

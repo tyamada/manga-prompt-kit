@@ -1,0 +1,414 @@
+{
+  "sameCrop": [
+    208,
+    29,
+    314,
+    526
+  ],
+  "wholeTakesJoined": true,
+  "syncCorrectionApplied": false,
+  "takes": [
+    {
+      "variant": "before",
+      "recordingMetrics": {
+        "take": "take-1",
+        "leadBeforeAudioMs": 88.0,
+        "triggeredByAPI": true,
+        "hotkeyToScheduledAudioMs": null,
+        "suppressedDuplicateEvents": 0,
+        "endPose": {
+          "ParamAngleZ": [
+            0.0,
+            0.0
+          ],
+          "ParamBodyAngleZ": [
+            0.0,
+            0.0
+          ],
+          "ParamBreath": [
+            0.0,
+            0.0
+          ],
+          "ParamEyeBallY": [
+            0,
+            0.0
+          ],
+          "ParamEyeLOpen": [
+            1.0,
+            1.0
+          ],
+          "ParamEyeROpen": [
+            1.0,
+            1.0
+          ],
+          "ParamHandShapeR": [
+            0.0,
+            0.0
+          ],
+          "ParamIntroMouthWidth": [
+            1.0,
+            1.0
+          ],
+          "ParamKoyomiBowSleeveCel": [
+            0,
+            0.0
+          ],
+          "ParamKoyomiShowcaseBowArt": [
+            0,
+            0.0
+          ],
+          "ParamMouthForm": [
+            0.0,
+            0.0
+          ],
+          "ParamMouthOpenY": [
+            0.0,
+            0.0
+          ],
+          "ParamRigBowHand": [
+            0,
+            0.0
+          ],
+          "ParamRigBowHead": [
+            0,
+            0.0
+          ],
+          "ParamRigBowTorso": [
+            0,
+            0.0
+          ],
+          "ParamRigElbowL": [
+            0.0,
+            0.0
+          ],
+          "ParamRigElbowR": [
+            0,
+            0.0
+          ],
+          "ParamRigFistArtwork": [
+            0.0,
+            0.0
+          ],
+          "ParamRigIdleWeightShift": [
+            0.0,
+            0.0
+          ],
+          "ParamRigPalmTurnR": [
+            0,
+            0.0
+          ],
+          "ParamRigPointArtwork": [
+            0.0,
+            0.0
+          ],
+          "ParamRigPointFoldR": [
+            0.0,
+            0.0
+          ],
+          "ParamRigPresentArt": [
+            0,
+            0.0
+          ],
+          "ParamRigShoulderL": [
+            0,
+            0.0
+          ],
+          "ParamRigShoulderR": [
+            0,
+            0.0
+          ],
+          "ParamRigWaveDepth": [
+            0,
+            0.0
+          ],
+          "ParamRigWaveElbowReachR": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWaveFrontR": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWaveHandSizeR": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWaveOpen": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWaveReturnArtwork": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWeightShift": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWristL": [
+            0,
+            0.0
+          ],
+          "ParamRigWristR": [
+            0,
+            0.0
+          ]
+        },
+        "captureVideoFrames": 1194,
+        "captureAudioSamples": 908460,
+        "captureAppendFailures": 0,
+        "medianInputIntervalMs": 16.67,
+        "medianOutputFrameIntervalMs": 16.67,
+        "windows": [
+          {
+            "voiceWindowSec": [
+              0.25,
+              1.8
+            ],
+            "voiceOnTimelineSec": 0.607682,
+            "voiceWaveformCorrelation": 0.9855,
+            "mouthMinusVoiceMs": -2.0,
+            "mouthClockSec": 0.60568,
+            "correlation": 0.982,
+            "screenFrames": 90
+          },
+          {
+            "voiceWindowSec": [
+              3.4,
+              4.8
+            ],
+            "voiceOnTimelineSec": 0.607682,
+            "voiceWaveformCorrelation": 0.9992,
+            "mouthMinusVoiceMs": -5.0,
+            "mouthClockSec": 0.60268,
+            "correlation": 0.9793,
+            "screenFrames": 81
+          },
+          {
+            "voiceWindowSec": [
+              6,
+              7.5
+            ],
+            "voiceOnTimelineSec": 0.607682,
+            "voiceWaveformCorrelation": 0.9989,
+            "mouthMinusVoiceMs": -3.0,
+            "mouthClockSec": 0.60468,
+            "correlation": 0.9844,
+            "screenFrames": 86
+          }
+        ]
+      },
+      "unchangedVideoPTS": 1194,
+      "unchangedAudioPackets": 890,
+      "motionFrameTimesSec": [
+        13.354,
+        13.9957,
+        14.8323,
+        15.5423
+      ],
+      "comparisonVideoStartSec": 0.013333,
+      "maxMuxRoundingMs": 0.375
+    },
+    {
+      "variant": "after",
+      "recordingMetrics": {
+        "take": "take-1",
+        "leadBeforeAudioMs": 88.0,
+        "triggeredByAPI": true,
+        "hotkeyToScheduledAudioMs": null,
+        "suppressedDuplicateEvents": 0,
+        "endPose": {
+          "ParamAngleZ": [
+            0.0,
+            0.0
+          ],
+          "ParamBodyAngleZ": [
+            0.0,
+            0.0
+          ],
+          "ParamBreath": [
+            0.0,
+            0.0
+          ],
+          "ParamEyeBallY": [
+            0,
+            0.0
+          ],
+          "ParamEyeLOpen": [
+            1.0,
+            1.0
+          ],
+          "ParamEyeROpen": [
+            1.0,
+            1.0
+          ],
+          "ParamHandShapeR": [
+            0.0,
+            0.0
+          ],
+          "ParamIntroMouthWidth": [
+            1.0,
+            1.0
+          ],
+          "ParamKoyomiBowSleeveCel": [
+            0,
+            0.0
+          ],
+          "ParamKoyomiShowcaseBowArt": [
+            0,
+            0.0
+          ],
+          "ParamMouthForm": [
+            0.0,
+            0.0
+          ],
+          "ParamMouthOpenY": [
+            0.0,
+            0.0
+          ],
+          "ParamRigBowHand": [
+            0,
+            0.0
+          ],
+          "ParamRigBowHead": [
+            0,
+            0.0
+          ],
+          "ParamRigBowTorso": [
+            0,
+            0.0
+          ],
+          "ParamRigElbowL": [
+            0.0,
+            0.0
+          ],
+          "ParamRigElbowR": [
+            0,
+            0.0
+          ],
+          "ParamRigFistArtwork": [
+            0.0,
+            0.0
+          ],
+          "ParamRigIdleWeightShift": [
+            0.0,
+            0.0
+          ],
+          "ParamRigPalmTurnR": [
+            0,
+            0.0
+          ],
+          "ParamRigPointArtwork": [
+            0.0,
+            0.0
+          ],
+          "ParamRigPointFoldR": [
+            0.0,
+            0.0
+          ],
+          "ParamRigPresentArt": [
+            0,
+            0.0
+          ],
+          "ParamRigShoulderL": [
+            0,
+            0.0
+          ],
+          "ParamRigShoulderR": [
+            0,
+            0.0
+          ],
+          "ParamRigWaveDepth": [
+            0,
+            0.0
+          ],
+          "ParamRigWaveElbowReachR": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWaveFrontR": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWaveHandSizeR": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWaveOpen": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWaveReturnArtwork": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWeightShift": [
+            0.0,
+            0.0
+          ],
+          "ParamRigWristL": [
+            0,
+            0.0
+          ],
+          "ParamRigWristR": [
+            0,
+            0.0
+          ]
+        },
+        "captureVideoFrames": 1194,
+        "captureAudioSamples": 912870,
+        "captureAppendFailures": 0,
+        "medianInputIntervalMs": 16.67,
+        "medianOutputFrameIntervalMs": 16.67,
+        "windows": [
+          {
+            "voiceWindowSec": [
+              0.25,
+              1.8
+            ],
+            "voiceOnTimelineSec": 0.608863,
+            "voiceWaveformCorrelation": 0.9995,
+            "mouthMinusVoiceMs": -1.0,
+            "mouthClockSec": 0.60786,
+            "correlation": 0.9471,
+            "screenFrames": 89
+          },
+          {
+            "voiceWindowSec": [
+              3.4,
+              4.8
+            ],
+            "voiceOnTimelineSec": 0.608863,
+            "voiceWaveformCorrelation": 0.9996,
+            "mouthMinusVoiceMs": -7.0,
+            "mouthClockSec": 0.60186,
+            "correlation": 0.982,
+            "screenFrames": 81
+          },
+          {
+            "voiceWindowSec": [
+              6,
+              7.5
+            ],
+            "voiceOnTimelineSec": 0.608863,
+            "voiceWaveformCorrelation": 0.9995,
+            "mouthMinusVoiceMs": -1.0,
+            "mouthClockSec": 0.60786,
+            "correlation": 0.9866,
+            "screenFrames": 86
+          }
+        ]
+      },
+      "unchangedVideoPTS": 1194,
+      "unchangedAudioPackets": 894,
+      "motionFrameTimesSec": [
+        13.3495,
+        13.9961,
+        14.8261,
+        15.5395
+      ],
+      "comparisonVideoStartSec": 20.73,
+      "maxMuxRoundingMs": 0.374
+    }
+  ]
+}

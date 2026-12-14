@@ -1,0 +1,3110 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の回転 Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "髪揺れ　横"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "髪揺れ　後"
+		},
+		{
+			"Id": "ParamRigArtVisible",
+			"GroupId": "",
+			"Name": "全身原画の表示"
+		},
+		{
+			"Id": "ParamRigArtPose",
+			"GroupId": "",
+			"Name": "全身原画の補間姿勢"
+		},
+		{
+			"Id": "ParamRigArtCel",
+			"GroupId": "",
+			"Name": "表示する原画"
+		},
+		{
+			"Id": "ParamRigWeightShift",
+			"GroupId": "",
+			"Name": "重心移動"
+		},
+		{
+			"Id": "ParamRigIdleWeightShift",
+			"GroupId": "",
+			"Name": "待機の重心移動"
+		},
+		{
+			"Id": "ParamRigIdleClothes",
+			"GroupId": "",
+			"Name": "重心移動の衣装と手"
+		},
+		{
+			"Id": "ParamRigBowTorso",
+			"GroupId": "",
+			"Name": "上体のおじぎ"
+		},
+		{
+			"Id": "ParamRigBowHead",
+			"GroupId": "",
+			"Name": "おじぎの頭"
+		},
+		{
+			"Id": "ParamRigWaveDepth",
+			"GroupId": "",
+			"Name": "右前腕の奥行き"
+		},
+		{
+			"Id": "ParamRigWaveElbowReachR",
+			"GroupId": "",
+			"Name": "手振りのひじ位置補正"
+		},
+		{
+			"Id": "ParamRigPointFoldR",
+			"GroupId": "",
+			"Name": "右ひじの曲げ補助"
+		},
+		{
+			"Id": "ParamRigShoulderR",
+			"GroupId": "",
+			"Name": "Shoulder R"
+		},
+		{
+			"Id": "ParamRigElbowR",
+			"GroupId": "",
+			"Name": "Elbow R"
+		},
+		{
+			"Id": "ParamRigWristR",
+			"GroupId": "",
+			"Name": "Wrist R"
+		},
+		{
+			"Id": "ParamExprEyeNarrowR",
+			"GroupId": "",
+			"Name": "表情で目を細める量 R"
+		},
+		{
+			"Id": "ParamExprBrowR",
+			"GroupId": "",
+			"Name": "表情の眉 R"
+		},
+		{
+			"Id": "ParamRigShoulderL",
+			"GroupId": "",
+			"Name": "Shoulder L"
+		},
+		{
+			"Id": "ParamRigElbowL",
+			"GroupId": "",
+			"Name": "Elbow L"
+		},
+		{
+			"Id": "ParamRigWristL",
+			"GroupId": "",
+			"Name": "Wrist L"
+		},
+		{
+			"Id": "ParamExprEyeNarrowL",
+			"GroupId": "",
+			"Name": "表情で目を細める量 L"
+		},
+		{
+			"Id": "ParamExprBrowL",
+			"GroupId": "",
+			"Name": "表情の眉 L"
+		},
+		{
+			"Id": "ParamRigBowHand",
+			"GroupId": "",
+			"Name": "おじぎの手の返し"
+		},
+		{
+			"Id": "ParamRigPresentArt",
+			"GroupId": "",
+			"Name": "説明の右手と袖口"
+		},
+		{
+			"Id": "ParamExprMouthOpen",
+			"GroupId": "",
+			"Name": "表情の開口"
+		},
+		{
+			"Id": "ParamExprSurpriseBlend",
+			"GroupId": "",
+			"Name": "驚きの丸口の切り替え"
+		},
+		{
+			"Id": "ParamHandShapeR",
+			"GroupId": "",
+			"Name": "右手の形"
+		},
+		{
+			"Id": "ParamRigPalmTurnR",
+			"GroupId": "",
+			"Name": "右手のひら返し"
+		},
+		{
+			"Id": "ParamRigWaveOpen",
+			"GroupId": "",
+			"Name": "手振りで指を開く"
+		},
+		{
+			"Id": "ParamRigWaveFrontR",
+			"GroupId": "",
+			"Name": "手振りの腕を胸の前に表示"
+		},
+		{
+			"Id": "ParamRigWaveHandSizeR",
+			"GroupId": "",
+			"Name": "手振りの手の大きさ"
+		},
+		{
+			"Id": "ParamRigWaveReturnArtwork",
+			"GroupId": "",
+			"Name": "手振りを下ろした手と袖口"
+		},
+		{
+			"Id": "ParamRigPointArtwork",
+			"GroupId": "",
+			"Name": "指差しの原画ポーズ"
+		},
+		{
+			"Id": "ParamRigFistArtwork",
+			"GroupId": "",
+			"Name": "ガッツポーズの原画"
+		},
+		{
+			"Id": "ParamRigBowGaze",
+			"GroupId": "",
+			"Name": "おじぎの視線"
+		},
+		{
+			"Id": "ParamIntroMouthWidth",
+			"GroupId": "",
+			"Name": "自己紹介の口幅"
+		},
+		{
+			"Id": "ParamKoyomiBowSleeveCel",
+			"GroupId": "",
+			"Name": "おじぎの原画袖"
+		},
+		{
+			"Id": "ParamKoyomiShowcaseBowArt",
+			"GroupId": "",
+			"Name": "説明・お礼のおじぎ原画補正"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "PartRough",
+			"Name": "ラフ"
+		},
+		{
+			"Id": "PartFace",
+			"Name": "顔"
+		},
+		{
+			"Id": "PartEye",
+			"Name": "目"
+		},
+		{
+			"Id": "PartEyeBall",
+			"Name": "目玉"
+		},
+		{
+			"Id": "PartBrow",
+			"Name": "まゆ毛"
+		},
+		{
+			"Id": "PartMouth",
+			"Name": "口"
+		},
+		{
+			"Id": "PartNose",
+			"Name": "鼻"
+		},
+		{
+			"Id": "PartEar",
+			"Name": "耳"
+		},
+		{
+			"Id": "PartHairFront",
+			"Name": "前髪"
+		},
+		{
+			"Id": "PartHairSide",
+			"Name": "横髪"
+		},
+		{
+			"Id": "PartHairBack",
+			"Name": "後ろ髪"
+		},
+		{
+			"Id": "PartNeck",
+			"Name": "首"
+		},
+		{
+			"Id": "PartBody",
+			"Name": "体"
+		},
+		{
+			"Id": "PartBackground",
+			"Name": "背景"
+		},
+		{
+			"Id": "PartSketch",
+			"Name": "[ 下絵 ]"
+		}
+	],
+	"ArtMeshes": [
+		{
+			"Id": "Legs",
+			"Name": "Legs"
+		},
+		{
+			"Id": "Neck",
+			"Name": "Neck"
+		},
+		{
+			"Id": "ShoulderUnderR",
+			"Name": "ShoulderUnderR"
+		},
+		{
+			"Id": "ShoulderUnderL",
+			"Name": "ShoulderUnderL"
+		},
+		{
+			"Id": "HandR",
+			"Name": "HandR"
+		},
+		{
+			"Id": "HandRFist",
+			"Name": "HandRFist"
+		},
+		{
+			"Id": "HandRPoint",
+			"Name": "HandRPoint"
+		},
+		{
+			"Id": "HandRWave",
+			"Name": "HandRWave"
+		},
+		{
+			"Id": "HandRPalmUp",
+			"Name": "HandRPalmUp"
+		},
+		{
+			"Id": "HandL",
+			"Name": "HandL"
+		},
+		{
+			"Id": "ElbowUnderR",
+			"Name": "ElbowUnderR"
+		},
+		{
+			"Id": "ElbowUnderL",
+			"Name": "ElbowUnderL"
+		},
+		{
+			"Id": "UpperSleeveR",
+			"Name": "UpperSleeveR"
+		},
+		{
+			"Id": "UpperSleeveL",
+			"Name": "UpperSleeveL"
+		},
+		{
+			"Id": "ForeSleeveR",
+			"Name": "ForeSleeveR"
+		},
+		{
+			"Id": "ForeSleeveL",
+			"Name": "ForeSleeveL"
+		},
+		{
+			"Id": "CuffR",
+			"Name": "CuffR"
+		},
+		{
+			"Id": "CuffL",
+			"Name": "CuffL"
+		},
+		{
+			"Id": "Torso",
+			"Name": "Torso"
+		},
+		{
+			"Id": "Skirt",
+			"Name": "Skirt"
+		},
+		{
+			"Id": "FaceAndHair",
+			"Name": "FaceAndHair"
+		},
+		{
+			"Id": "CheekOverlay",
+			"Name": "CheekOverlay"
+		},
+		{
+			"Id": "BrowR",
+			"Name": "BrowR"
+		},
+		{
+			"Id": "BrowL",
+			"Name": "BrowL"
+		},
+		{
+			"Id": "EyeR",
+			"Name": "EyeR"
+		},
+		{
+			"Id": "EyeDownR",
+			"Name": "EyeDownR"
+		},
+		{
+			"Id": "EyeL",
+			"Name": "EyeL"
+		},
+		{
+			"Id": "EyeDownL",
+			"Name": "EyeDownL"
+		},
+		{
+			"Id": "BlinkR",
+			"Name": "BlinkR"
+		},
+		{
+			"Id": "BlinkL",
+			"Name": "BlinkL"
+		},
+		{
+			"Id": "MouthClosed",
+			"Name": "MouthClosed"
+		},
+		{
+			"Id": "MouthOpen",
+			"Name": "MouthOpen"
+		},
+		{
+			"Id": "MouthInteriorColor",
+			"Name": "MouthInteriorColor"
+		},
+		{
+			"Id": "HandRWaveBridge1",
+			"Name": "HandRWaveBridge1"
+		},
+		{
+			"Id": "HandRWaveBridge2",
+			"Name": "HandRWaveBridge2"
+		},
+		{
+			"Id": "HandRWaveBridge3",
+			"Name": "HandRWaveBridge3"
+		},
+		{
+			"Id": "HandRPalmBridge1",
+			"Name": "HandRPalmBridge1"
+		},
+		{
+			"Id": "HandRPalmBridge2",
+			"Name": "HandRPalmBridge2"
+		},
+		{
+			"Id": "Art01",
+			"Name": "Art01"
+		},
+		{
+			"Id": "Art02",
+			"Name": "Art02"
+		},
+		{
+			"Id": "Art03",
+			"Name": "Art03"
+		},
+		{
+			"Id": "Art04",
+			"Name": "Art04"
+		},
+		{
+			"Id": "Art05",
+			"Name": "Art05"
+		},
+		{
+			"Id": "Art06",
+			"Name": "Art06"
+		},
+		{
+			"Id": "Art07",
+			"Name": "Art07"
+		},
+		{
+			"Id": "Art08",
+			"Name": "Art08"
+		},
+		{
+			"Id": "Art09",
+			"Name": "Art09"
+		},
+		{
+			"Id": "Art10",
+			"Name": "Art10"
+		},
+		{
+			"Id": "Art11",
+			"Name": "Art11"
+		},
+		{
+			"Id": "Art12",
+			"Name": "Art12"
+		},
+		{
+			"Id": "Art13",
+			"Name": "Art13"
+		},
+		{
+			"Id": "Art14",
+			"Name": "Art14"
+		},
+		{
+			"Id": "Art15",
+			"Name": "Art15"
+		},
+		{
+			"Id": "Art16",
+			"Name": "Art16"
+		},
+		{
+			"Id": "Art17",
+			"Name": "Art17"
+		},
+		{
+			"Id": "Art18",
+			"Name": "Art18"
+		},
+		{
+			"Id": "Art19",
+			"Name": "Art19"
+		},
+		{
+			"Id": "Art20",
+			"Name": "Art20"
+		},
+		{
+			"Id": "Art21",
+			"Name": "Art21"
+		},
+		{
+			"Id": "Art22",
+			"Name": "Art22"
+		},
+		{
+			"Id": "Art23",
+			"Name": "Art23"
+		},
+		{
+			"Id": "Art24",
+			"Name": "Art24"
+		},
+		{
+			"Id": "Art25",
+			"Name": "Art25"
+		},
+		{
+			"Id": "Art26",
+			"Name": "Art26"
+		},
+		{
+			"Id": "Art27",
+			"Name": "Art27"
+		},
+		{
+			"Id": "Art28",
+			"Name": "Art28"
+		},
+		{
+			"Id": "Art29",
+			"Name": "Art29"
+		},
+		{
+			"Id": "Art30",
+			"Name": "Art30"
+		},
+		{
+			"Id": "Art31",
+			"Name": "Art31"
+		},
+		{
+			"Id": "Art32",
+			"Name": "Art32"
+		},
+		{
+			"Id": "Art33",
+			"Name": "Art33"
+		},
+		{
+			"Id": "Art34",
+			"Name": "Art34"
+		},
+		{
+			"Id": "Art35",
+			"Name": "Art35"
+		},
+		{
+			"Id": "Art36",
+			"Name": "Art36"
+		},
+		{
+			"Id": "Art37",
+			"Name": "Art37"
+		},
+		{
+			"Id": "Art38",
+			"Name": "Art38"
+		},
+		{
+			"Id": "Art39",
+			"Name": "Art39"
+		},
+		{
+			"Id": "Art40",
+			"Name": "Art40"
+		},
+		{
+			"Id": "Art41",
+			"Name": "Art41"
+		},
+		{
+			"Id": "Art42",
+			"Name": "Art42"
+		},
+		{
+			"Id": "Art43",
+			"Name": "Art43"
+		},
+		{
+			"Id": "Art44",
+			"Name": "Art44"
+		},
+		{
+			"Id": "Art45",
+			"Name": "Art45"
+		},
+		{
+			"Id": "Art46",
+			"Name": "Art46"
+		},
+		{
+			"Id": "Art47",
+			"Name": "Art47"
+		},
+		{
+			"Id": "Art48",
+			"Name": "Art48"
+		},
+		{
+			"Id": "Art49",
+			"Name": "Art49"
+		},
+		{
+			"Id": "Art50",
+			"Name": "Art50"
+		},
+		{
+			"Id": "Art51",
+			"Name": "Art51"
+		},
+		{
+			"Id": "Art52",
+			"Name": "Art52"
+		},
+		{
+			"Id": "Art53",
+			"Name": "Art53"
+		},
+		{
+			"Id": "Art54",
+			"Name": "Art54"
+		},
+		{
+			"Id": "Art55",
+			"Name": "Art55"
+		},
+		{
+			"Id": "Art56",
+			"Name": "Art56"
+		},
+		{
+			"Id": "FaceBrowR",
+			"Name": "FaceBrowR"
+		},
+		{
+			"Id": "FaceBrowL",
+			"Name": "FaceBrowL"
+		},
+		{
+			"Id": "FaceEyeR",
+			"Name": "FaceEyeR"
+		},
+		{
+			"Id": "FaceEyeL",
+			"Name": "FaceEyeL"
+		},
+		{
+			"Id": "FaceBlinkR",
+			"Name": "FaceBlinkR"
+		},
+		{
+			"Id": "FaceBlinkL",
+			"Name": "FaceBlinkL"
+		},
+		{
+			"Id": "FaceMouthOpen",
+			"Name": "FaceMouthOpen"
+		},
+		{
+			"Id": "FaceMouthInteriorColor",
+			"Name": "FaceMouthInteriorColor"
+		},
+		{
+			"Id": "HandRWaveFront",
+			"Name": "HandRWaveFront"
+		},
+		{
+			"Id": "FrontForeSleeveR",
+			"Name": "FrontForeSleeveR"
+		},
+		{
+			"Id": "FrontCuffR",
+			"Name": "FrontCuffR"
+		},
+		{
+			"Id": "HandRWaveFrontBridge1",
+			"Name": "HandRWaveFrontBridge1"
+		},
+		{
+			"Id": "HandRWaveFrontBridge2",
+			"Name": "HandRWaveFrontBridge2"
+		},
+		{
+			"Id": "HandRWaveFrontBridge3",
+			"Name": "HandRWaveFrontBridge3"
+		},
+		{
+			"Id": "HandBowR",
+			"Name": "HandBowR"
+		},
+		{
+			"Id": "HandBowL",
+			"Name": "HandBowL"
+		},
+		{
+			"Id": "HandBowBridgeR01",
+			"Name": "HandBowBridgeR01"
+		},
+		{
+			"Id": "HandBowBridgeR02",
+			"Name": "HandBowBridgeR02"
+		},
+		{
+			"Id": "HandBowBridgeR03",
+			"Name": "HandBowBridgeR03"
+		},
+		{
+			"Id": "HandBowBridgeR04",
+			"Name": "HandBowBridgeR04"
+		},
+		{
+			"Id": "HandBowBridgeR05",
+			"Name": "HandBowBridgeR05"
+		},
+		{
+			"Id": "HandBowBridgeR06",
+			"Name": "HandBowBridgeR06"
+		},
+		{
+			"Id": "HandBowBridgeR07",
+			"Name": "HandBowBridgeR07"
+		},
+		{
+			"Id": "HandBowBridgeR08",
+			"Name": "HandBowBridgeR08"
+		},
+		{
+			"Id": "HandBowBridgeR09",
+			"Name": "HandBowBridgeR09"
+		},
+		{
+			"Id": "HandBowBridgeR10",
+			"Name": "HandBowBridgeR10"
+		},
+		{
+			"Id": "HandBowBridgeR11",
+			"Name": "HandBowBridgeR11"
+		},
+		{
+			"Id": "HandBowBridgeR12",
+			"Name": "HandBowBridgeR12"
+		},
+		{
+			"Id": "HandBowBridgeR13",
+			"Name": "HandBowBridgeR13"
+		},
+		{
+			"Id": "HandBowBridgeR14",
+			"Name": "HandBowBridgeR14"
+		},
+		{
+			"Id": "HandBowBridgeR15",
+			"Name": "HandBowBridgeR15"
+		},
+		{
+			"Id": "HandBowBridgeR16",
+			"Name": "HandBowBridgeR16"
+		},
+		{
+			"Id": "HandBowBridgeR17",
+			"Name": "HandBowBridgeR17"
+		},
+		{
+			"Id": "HandBowBridgeR18",
+			"Name": "HandBowBridgeR18"
+		},
+		{
+			"Id": "HandBowBridgeL01",
+			"Name": "HandBowBridgeL01"
+		},
+		{
+			"Id": "HandBowBridgeL02",
+			"Name": "HandBowBridgeL02"
+		},
+		{
+			"Id": "HandBowBridgeL03",
+			"Name": "HandBowBridgeL03"
+		},
+		{
+			"Id": "HandBowBridgeL04",
+			"Name": "HandBowBridgeL04"
+		},
+		{
+			"Id": "HandBowBridgeL05",
+			"Name": "HandBowBridgeL05"
+		},
+		{
+			"Id": "HandBowBridgeL06",
+			"Name": "HandBowBridgeL06"
+		},
+		{
+			"Id": "HandBowBridgeL07",
+			"Name": "HandBowBridgeL07"
+		},
+		{
+			"Id": "HandBowBridgeL08",
+			"Name": "HandBowBridgeL08"
+		},
+		{
+			"Id": "HandBowBridgeL09",
+			"Name": "HandBowBridgeL09"
+		},
+		{
+			"Id": "HandBowBridgeL10",
+			"Name": "HandBowBridgeL10"
+		},
+		{
+			"Id": "HandBowBridgeL11",
+			"Name": "HandBowBridgeL11"
+		},
+		{
+			"Id": "HandBowBridgeL12",
+			"Name": "HandBowBridgeL12"
+		},
+		{
+			"Id": "HandBowBridgeL13",
+			"Name": "HandBowBridgeL13"
+		},
+		{
+			"Id": "HandBowBridgeL14",
+			"Name": "HandBowBridgeL14"
+		},
+		{
+			"Id": "HandBowBridgeL15",
+			"Name": "HandBowBridgeL15"
+		},
+		{
+			"Id": "HandBowBridgeL16",
+			"Name": "HandBowBridgeL16"
+		},
+		{
+			"Id": "HandBowBridgeL17",
+			"Name": "HandBowBridgeL17"
+		},
+		{
+			"Id": "HandBowBridgeL18",
+			"Name": "HandBowBridgeL18"
+		},
+		{
+			"Id": "PresentArt00",
+			"Name": "PresentArt00"
+		},
+		{
+			"Id": "PresentArt01",
+			"Name": "PresentArt01"
+		},
+		{
+			"Id": "PresentArt02",
+			"Name": "PresentArt02"
+		},
+		{
+			"Id": "PresentArt03",
+			"Name": "PresentArt03"
+		},
+		{
+			"Id": "PresentArt04",
+			"Name": "PresentArt04"
+		},
+		{
+			"Id": "PresentArt05",
+			"Name": "PresentArt05"
+		},
+		{
+			"Id": "PresentArt06",
+			"Name": "PresentArt06"
+		},
+		{
+			"Id": "PresentArt07",
+			"Name": "PresentArt07"
+		},
+		{
+			"Id": "PresentArt08",
+			"Name": "PresentArt08"
+		},
+		{
+			"Id": "PresentArt09",
+			"Name": "PresentArt09"
+		},
+		{
+			"Id": "PresentArt10",
+			"Name": "PresentArt10"
+		},
+		{
+			"Id": "PresentArt11",
+			"Name": "PresentArt11"
+		},
+		{
+			"Id": "PresentArt12",
+			"Name": "PresentArt12"
+		},
+		{
+			"Id": "PresentArt13",
+			"Name": "PresentArt13"
+		},
+		{
+			"Id": "PresentArt14",
+			"Name": "PresentArt14"
+		},
+		{
+			"Id": "PresentArt15",
+			"Name": "PresentArt15"
+		},
+		{
+			"Id": "PresentArt16",
+			"Name": "PresentArt16"
+		},
+		{
+			"Id": "PresentArt17",
+			"Name": "PresentArt17"
+		},
+		{
+			"Id": "PresentArt18",
+			"Name": "PresentArt18"
+		},
+		{
+			"Id": "PresentArt19",
+			"Name": "PresentArt19"
+		},
+		{
+			"Id": "PresentArt20",
+			"Name": "PresentArt20"
+		},
+		{
+			"Id": "PresentArt21",
+			"Name": "PresentArt21"
+		},
+		{
+			"Id": "PresentArt22",
+			"Name": "PresentArt22"
+		},
+		{
+			"Id": "PresentArt23",
+			"Name": "PresentArt23"
+		},
+		{
+			"Id": "PresentArt24",
+			"Name": "PresentArt24"
+		},
+		{
+			"Id": "PresentArt25",
+			"Name": "PresentArt25"
+		},
+		{
+			"Id": "PresentArt26",
+			"Name": "PresentArt26"
+		},
+		{
+			"Id": "PresentArt27",
+			"Name": "PresentArt27"
+		},
+		{
+			"Id": "PresentArt28",
+			"Name": "PresentArt28"
+		},
+		{
+			"Id": "PresentArt29",
+			"Name": "PresentArt29"
+		},
+		{
+			"Id": "PresentArt30",
+			"Name": "PresentArt30"
+		},
+		{
+			"Id": "PresentArt31",
+			"Name": "PresentArt31"
+		},
+		{
+			"Id": "PresentArt32",
+			"Name": "PresentArt32"
+		},
+		{
+			"Id": "PresentArt33",
+			"Name": "PresentArt33"
+		},
+		{
+			"Id": "PresentArt34",
+			"Name": "PresentArt34"
+		},
+		{
+			"Id": "PresentArt35",
+			"Name": "PresentArt35"
+		},
+		{
+			"Id": "PresentArt36",
+			"Name": "PresentArt36"
+		},
+		{
+			"Id": "PresentArt37",
+			"Name": "PresentArt37"
+		},
+		{
+			"Id": "PresentArt38",
+			"Name": "PresentArt38"
+		},
+		{
+			"Id": "PresentArt39",
+			"Name": "PresentArt39"
+		},
+		{
+			"Id": "PresentArt40",
+			"Name": "PresentArt40"
+		},
+		{
+			"Id": "PresentArt41",
+			"Name": "PresentArt41"
+		},
+		{
+			"Id": "PresentArt42",
+			"Name": "PresentArt42"
+		},
+		{
+			"Id": "PresentArt43",
+			"Name": "PresentArt43"
+		},
+		{
+			"Id": "WaveReturnArt00",
+			"Name": "WaveReturnArt00"
+		},
+		{
+			"Id": "WaveReturnArt01",
+			"Name": "WaveReturnArt01"
+		},
+		{
+			"Id": "WaveReturnArt02",
+			"Name": "WaveReturnArt02"
+		},
+		{
+			"Id": "WaveReturnArt03",
+			"Name": "WaveReturnArt03"
+		},
+		{
+			"Id": "WaveReturnArt04",
+			"Name": "WaveReturnArt04"
+		},
+		{
+			"Id": "WaveReturnArt05",
+			"Name": "WaveReturnArt05"
+		},
+		{
+			"Id": "WaveReturnArt06",
+			"Name": "WaveReturnArt06"
+		},
+		{
+			"Id": "WaveReturnArt07",
+			"Name": "WaveReturnArt07"
+		},
+		{
+			"Id": "WaveReturnArt08",
+			"Name": "WaveReturnArt08"
+		},
+		{
+			"Id": "WaveReturnArt09",
+			"Name": "WaveReturnArt09"
+		},
+		{
+			"Id": "WaveReturnArt10",
+			"Name": "WaveReturnArt10"
+		},
+		{
+			"Id": "WaveReturnArt11",
+			"Name": "WaveReturnArt11"
+		},
+		{
+			"Id": "WaveReturnArt12",
+			"Name": "WaveReturnArt12"
+		},
+		{
+			"Id": "WaveReturnArt13",
+			"Name": "WaveReturnArt13"
+		},
+		{
+			"Id": "WaveReturnArt14",
+			"Name": "WaveReturnArt14"
+		},
+		{
+			"Id": "WaveReturnArt15",
+			"Name": "WaveReturnArt15"
+		},
+		{
+			"Id": "WaveReturnArt16",
+			"Name": "WaveReturnArt16"
+		},
+		{
+			"Id": "WaveReturnArt17",
+			"Name": "WaveReturnArt17"
+		},
+		{
+			"Id": "WaveReturnArt18",
+			"Name": "WaveReturnArt18"
+		},
+		{
+			"Id": "WaveReturnArt19",
+			"Name": "WaveReturnArt19"
+		},
+		{
+			"Id": "WaveReturnArt20",
+			"Name": "WaveReturnArt20"
+		},
+		{
+			"Id": "WaveReturnArt21",
+			"Name": "WaveReturnArt21"
+		},
+		{
+			"Id": "PointArmArt00",
+			"Name": "PointArmArt00"
+		},
+		{
+			"Id": "PointArmArt01",
+			"Name": "PointArmArt01"
+		},
+		{
+			"Id": "PointArmArt02",
+			"Name": "PointArmArt02"
+		},
+		{
+			"Id": "PointArmArt03",
+			"Name": "PointArmArt03"
+		},
+		{
+			"Id": "PointArmArt04",
+			"Name": "PointArmArt04"
+		},
+		{
+			"Id": "PointArmArt05",
+			"Name": "PointArmArt05"
+		},
+		{
+			"Id": "PointArmArt06",
+			"Name": "PointArmArt06"
+		},
+		{
+			"Id": "PointArmArt07",
+			"Name": "PointArmArt07"
+		},
+		{
+			"Id": "PointArmArt08",
+			"Name": "PointArmArt08"
+		},
+		{
+			"Id": "PointArmArt09",
+			"Name": "PointArmArt09"
+		},
+		{
+			"Id": "PointArmArt10",
+			"Name": "PointArmArt10"
+		},
+		{
+			"Id": "PointArmArt11",
+			"Name": "PointArmArt11"
+		},
+		{
+			"Id": "PointArmArt12",
+			"Name": "PointArmArt12"
+		},
+		{
+			"Id": "PointArmArt13",
+			"Name": "PointArmArt13"
+		},
+		{
+			"Id": "PointArmArt14",
+			"Name": "PointArmArt14"
+		},
+		{
+			"Id": "PointArmArt15",
+			"Name": "PointArmArt15"
+		},
+		{
+			"Id": "PointArmArt16",
+			"Name": "PointArmArt16"
+		},
+		{
+			"Id": "PointArmArt17",
+			"Name": "PointArmArt17"
+		},
+		{
+			"Id": "PointArmArt18",
+			"Name": "PointArmArt18"
+		},
+		{
+			"Id": "PointArmArt19",
+			"Name": "PointArmArt19"
+		},
+		{
+			"Id": "PointArmArt20",
+			"Name": "PointArmArt20"
+		},
+		{
+			"Id": "PointArmArt21",
+			"Name": "PointArmArt21"
+		},
+		{
+			"Id": "PointArmArt22",
+			"Name": "PointArmArt22"
+		},
+		{
+			"Id": "PointArmArt23",
+			"Name": "PointArmArt23"
+		},
+		{
+			"Id": "PointArmArt24",
+			"Name": "PointArmArt24"
+		},
+		{
+			"Id": "PointArmArt25",
+			"Name": "PointArmArt25"
+		},
+		{
+			"Id": "PointArmArt26",
+			"Name": "PointArmArt26"
+		},
+		{
+			"Id": "PointArmArt27",
+			"Name": "PointArmArt27"
+		},
+		{
+			"Id": "PointArmArt28",
+			"Name": "PointArmArt28"
+		},
+		{
+			"Id": "PointArmArt29",
+			"Name": "PointArmArt29"
+		},
+		{
+			"Id": "PointArmArt30",
+			"Name": "PointArmArt30"
+		},
+		{
+			"Id": "PointArmArt31",
+			"Name": "PointArmArt31"
+		},
+		{
+			"Id": "PointArmArt32",
+			"Name": "PointArmArt32"
+		},
+		{
+			"Id": "PointArmArt33",
+			"Name": "PointArmArt33"
+		},
+		{
+			"Id": "PointArmArt34",
+			"Name": "PointArmArt34"
+		},
+		{
+			"Id": "PointArmArt35",
+			"Name": "PointArmArt35"
+		},
+		{
+			"Id": "PointArmArt36",
+			"Name": "PointArmArt36"
+		},
+		{
+			"Id": "PointArmArt37",
+			"Name": "PointArmArt37"
+		},
+		{
+			"Id": "PointArmArt38",
+			"Name": "PointArmArt38"
+		},
+		{
+			"Id": "PointArmArt39",
+			"Name": "PointArmArt39"
+		},
+		{
+			"Id": "PointArmArt40",
+			"Name": "PointArmArt40"
+		},
+		{
+			"Id": "PointArmArt41",
+			"Name": "PointArmArt41"
+		},
+		{
+			"Id": "PointArmArt42",
+			"Name": "PointArmArt42"
+		},
+		{
+			"Id": "PointArmArt43",
+			"Name": "PointArmArt43"
+		},
+		{
+			"Id": "PointArmArt44",
+			"Name": "PointArmArt44"
+		},
+		{
+			"Id": "PointArmArt45",
+			"Name": "PointArmArt45"
+		},
+		{
+			"Id": "PointArmArt46",
+			"Name": "PointArmArt46"
+		},
+		{
+			"Id": "PointArmArt47",
+			"Name": "PointArmArt47"
+		},
+		{
+			"Id": "PointArmArt48",
+			"Name": "PointArmArt48"
+		},
+		{
+			"Id": "PointArmArt49",
+			"Name": "PointArmArt49"
+		},
+		{
+			"Id": "PointArmArt50",
+			"Name": "PointArmArt50"
+		},
+		{
+			"Id": "PointArmArt51",
+			"Name": "PointArmArt51"
+		},
+		{
+			"Id": "PointArmArt52",
+			"Name": "PointArmArt52"
+		},
+		{
+			"Id": "PointArmArt53",
+			"Name": "PointArmArt53"
+		},
+		{
+			"Id": "PointArmArt54",
+			"Name": "PointArmArt54"
+		},
+		{
+			"Id": "PointArmArt55",
+			"Name": "PointArmArt55"
+		},
+		{
+			"Id": "PointArmArt56",
+			"Name": "PointArmArt56"
+		},
+		{
+			"Id": "PointArmArt57",
+			"Name": "PointArmArt57"
+		},
+		{
+			"Id": "PointArmArt58",
+			"Name": "PointArmArt58"
+		},
+		{
+			"Id": "PointArmArt59",
+			"Name": "PointArmArt59"
+		},
+		{
+			"Id": "PointArmArt60",
+			"Name": "PointArmArt60"
+		},
+		{
+			"Id": "PointArmArt61",
+			"Name": "PointArmArt61"
+		},
+		{
+			"Id": "PointArmArt62",
+			"Name": "PointArmArt62"
+		},
+		{
+			"Id": "PointArmArt63",
+			"Name": "PointArmArt63"
+		},
+		{
+			"Id": "PointArmArt64",
+			"Name": "PointArmArt64"
+		},
+		{
+			"Id": "PointArmArt65",
+			"Name": "PointArmArt65"
+		},
+		{
+			"Id": "PointArmArt66",
+			"Name": "PointArmArt66"
+		},
+		{
+			"Id": "PointArmArt67",
+			"Name": "PointArmArt67"
+		},
+		{
+			"Id": "PointArmArt68",
+			"Name": "PointArmArt68"
+		},
+		{
+			"Id": "PointArmArt69",
+			"Name": "PointArmArt69"
+		},
+		{
+			"Id": "PointArmArt70",
+			"Name": "PointArmArt70"
+		},
+		{
+			"Id": "PointArmArt71",
+			"Name": "PointArmArt71"
+		},
+		{
+			"Id": "PointArmArt72",
+			"Name": "PointArmArt72"
+		},
+		{
+			"Id": "PointArmArt73",
+			"Name": "PointArmArt73"
+		},
+		{
+			"Id": "PointArmArt74",
+			"Name": "PointArmArt74"
+		},
+		{
+			"Id": "PointArmArt75",
+			"Name": "PointArmArt75"
+		},
+		{
+			"Id": "PointArmArt76",
+			"Name": "PointArmArt76"
+		},
+		{
+			"Id": "PointArmArt77",
+			"Name": "PointArmArt77"
+		},
+		{
+			"Id": "PointArmArt78",
+			"Name": "PointArmArt78"
+		},
+		{
+			"Id": "PointArmArt79",
+			"Name": "PointArmArt79"
+		},
+		{
+			"Id": "PointArmArt80",
+			"Name": "PointArmArt80"
+		},
+		{
+			"Id": "PointArmArt81",
+			"Name": "PointArmArt81"
+		},
+		{
+			"Id": "PointArmArt82",
+			"Name": "PointArmArt82"
+		},
+		{
+			"Id": "PointArmArt83",
+			"Name": "PointArmArt83"
+		},
+		{
+			"Id": "PointArmArt84",
+			"Name": "PointArmArt84"
+		},
+		{
+			"Id": "PointArmArt85",
+			"Name": "PointArmArt85"
+		},
+		{
+			"Id": "PointArmArt86",
+			"Name": "PointArmArt86"
+		},
+		{
+			"Id": "PointArmArt87",
+			"Name": "PointArmArt87"
+		},
+		{
+			"Id": "PointArmArt88",
+			"Name": "PointArmArt88"
+		},
+		{
+			"Id": "PointArmArt89",
+			"Name": "PointArmArt89"
+		},
+		{
+			"Id": "PointArmArt90",
+			"Name": "PointArmArt90"
+		},
+		{
+			"Id": "PointArmArt91",
+			"Name": "PointArmArt91"
+		},
+		{
+			"Id": "PointArmArt92",
+			"Name": "PointArmArt92"
+		},
+		{
+			"Id": "PointArmArt93",
+			"Name": "PointArmArt93"
+		},
+		{
+			"Id": "PointArmArt94",
+			"Name": "PointArmArt94"
+		},
+		{
+			"Id": "PointArmArt95",
+			"Name": "PointArmArt95"
+		},
+		{
+			"Id": "PointArmArt96",
+			"Name": "PointArmArt96"
+		},
+		{
+			"Id": "PointArmArt97",
+			"Name": "PointArmArt97"
+		},
+		{
+			"Id": "PointArmArt98",
+			"Name": "PointArmArt98"
+		},
+		{
+			"Id": "PointArmArt99",
+			"Name": "PointArmArt99"
+		},
+		{
+			"Id": "PointArmArt100",
+			"Name": "PointArmArt100"
+		},
+		{
+			"Id": "PointArmArt101",
+			"Name": "PointArmArt101"
+		},
+		{
+			"Id": "PointArmArt102",
+			"Name": "PointArmArt102"
+		},
+		{
+			"Id": "PointArmArt103",
+			"Name": "PointArmArt103"
+		},
+		{
+			"Id": "PointArmArt104",
+			"Name": "PointArmArt104"
+		},
+		{
+			"Id": "PointArmArt105",
+			"Name": "PointArmArt105"
+		},
+		{
+			"Id": "PointArmArt106",
+			"Name": "PointArmArt106"
+		},
+		{
+			"Id": "PointArmArt107",
+			"Name": "PointArmArt107"
+		},
+		{
+			"Id": "PointArmArt108",
+			"Name": "PointArmArt108"
+		},
+		{
+			"Id": "PointArmArt109",
+			"Name": "PointArmArt109"
+		},
+		{
+			"Id": "PointArmArt110",
+			"Name": "PointArmArt110"
+		},
+		{
+			"Id": "PointArmArt111",
+			"Name": "PointArmArt111"
+		},
+		{
+			"Id": "PointArmArt112",
+			"Name": "PointArmArt112"
+		},
+		{
+			"Id": "PointArmArt113",
+			"Name": "PointArmArt113"
+		},
+		{
+			"Id": "PointArmArt114",
+			"Name": "PointArmArt114"
+		},
+		{
+			"Id": "PointArmArt115",
+			"Name": "PointArmArt115"
+		},
+		{
+			"Id": "PointArmArt116",
+			"Name": "PointArmArt116"
+		},
+		{
+			"Id": "PointArmArt117",
+			"Name": "PointArmArt117"
+		},
+		{
+			"Id": "PointArmArt118",
+			"Name": "PointArmArt118"
+		},
+		{
+			"Id": "PointArmArt119",
+			"Name": "PointArmArt119"
+		},
+		{
+			"Id": "PointArmArt120",
+			"Name": "PointArmArt120"
+		},
+		{
+			"Id": "PointArmArt121",
+			"Name": "PointArmArt121"
+		},
+		{
+			"Id": "PointArmArt122",
+			"Name": "PointArmArt122"
+		},
+		{
+			"Id": "PointArmArt123",
+			"Name": "PointArmArt123"
+		},
+		{
+			"Id": "PointArmArt124",
+			"Name": "PointArmArt124"
+		},
+		{
+			"Id": "PointArmArt125",
+			"Name": "PointArmArt125"
+		},
+		{
+			"Id": "PointArmArt126",
+			"Name": "PointArmArt126"
+		},
+		{
+			"Id": "PointArmArt127",
+			"Name": "PointArmArt127"
+		},
+		{
+			"Id": "PointArmArt128",
+			"Name": "PointArmArt128"
+		},
+		{
+			"Id": "PointArmArt129",
+			"Name": "PointArmArt129"
+		},
+		{
+			"Id": "PointArmArt130",
+			"Name": "PointArmArt130"
+		},
+		{
+			"Id": "PointArmArt131",
+			"Name": "PointArmArt131"
+		},
+		{
+			"Id": "PointArmArt132",
+			"Name": "PointArmArt132"
+		},
+		{
+			"Id": "PointArmArt133",
+			"Name": "PointArmArt133"
+		},
+		{
+			"Id": "PointArmArt134",
+			"Name": "PointArmArt134"
+		},
+		{
+			"Id": "PointArmArt135",
+			"Name": "PointArmArt135"
+		},
+		{
+			"Id": "PointArmArt136",
+			"Name": "PointArmArt136"
+		},
+		{
+			"Id": "PointArmArt137",
+			"Name": "PointArmArt137"
+		},
+		{
+			"Id": "PointArmArt138",
+			"Name": "PointArmArt138"
+		},
+		{
+			"Id": "FistArmArt00",
+			"Name": "FistArmArt00"
+		},
+		{
+			"Id": "FistArmArt01",
+			"Name": "FistArmArt01"
+		},
+		{
+			"Id": "FistArmArt02",
+			"Name": "FistArmArt02"
+		},
+		{
+			"Id": "FistArmArt03",
+			"Name": "FistArmArt03"
+		},
+		{
+			"Id": "FistArmArt04",
+			"Name": "FistArmArt04"
+		},
+		{
+			"Id": "FistArmArt05",
+			"Name": "FistArmArt05"
+		},
+		{
+			"Id": "FistArmArt06",
+			"Name": "FistArmArt06"
+		},
+		{
+			"Id": "FistArmArt07",
+			"Name": "FistArmArt07"
+		},
+		{
+			"Id": "FistArmArt08",
+			"Name": "FistArmArt08"
+		},
+		{
+			"Id": "FistArmArt09",
+			"Name": "FistArmArt09"
+		},
+		{
+			"Id": "FistArmArt10",
+			"Name": "FistArmArt10"
+		},
+		{
+			"Id": "FistArmArt11",
+			"Name": "FistArmArt11"
+		},
+		{
+			"Id": "FistArmArt12",
+			"Name": "FistArmArt12"
+		},
+		{
+			"Id": "FistArmArt13",
+			"Name": "FistArmArt13"
+		},
+		{
+			"Id": "FistArmArt14",
+			"Name": "FistArmArt14"
+		},
+		{
+			"Id": "FistArmArt15",
+			"Name": "FistArmArt15"
+		},
+		{
+			"Id": "FistArmArt16",
+			"Name": "FistArmArt16"
+		},
+		{
+			"Id": "FistArmArt17",
+			"Name": "FistArmArt17"
+		},
+		{
+			"Id": "FistArmArt18",
+			"Name": "FistArmArt18"
+		},
+		{
+			"Id": "FistArmArt19",
+			"Name": "FistArmArt19"
+		},
+		{
+			"Id": "FistArmArt20",
+			"Name": "FistArmArt20"
+		},
+		{
+			"Id": "FistArmArt21",
+			"Name": "FistArmArt21"
+		},
+		{
+			"Id": "FistArmArt22",
+			"Name": "FistArmArt22"
+		},
+		{
+			"Id": "FistArmArt23",
+			"Name": "FistArmArt23"
+		},
+		{
+			"Id": "FistArmArt24",
+			"Name": "FistArmArt24"
+		},
+		{
+			"Id": "FistArmArt25",
+			"Name": "FistArmArt25"
+		},
+		{
+			"Id": "FistArmArt26",
+			"Name": "FistArmArt26"
+		},
+		{
+			"Id": "FistArmArt27",
+			"Name": "FistArmArt27"
+		},
+		{
+			"Id": "FistArmArt28",
+			"Name": "FistArmArt28"
+		},
+		{
+			"Id": "FistArmArt29",
+			"Name": "FistArmArt29"
+		},
+		{
+			"Id": "FistArmArt30",
+			"Name": "FistArmArt30"
+		},
+		{
+			"Id": "FistArmArt31",
+			"Name": "FistArmArt31"
+		},
+		{
+			"Id": "FistArmArt32",
+			"Name": "FistArmArt32"
+		},
+		{
+			"Id": "FistArmArt33",
+			"Name": "FistArmArt33"
+		},
+		{
+			"Id": "FistArmArt34",
+			"Name": "FistArmArt34"
+		},
+		{
+			"Id": "FistArmArt35",
+			"Name": "FistArmArt35"
+		},
+		{
+			"Id": "FistArmArt36",
+			"Name": "FistArmArt36"
+		},
+		{
+			"Id": "FistArmArt37",
+			"Name": "FistArmArt37"
+		},
+		{
+			"Id": "FistArmArt38",
+			"Name": "FistArmArt38"
+		},
+		{
+			"Id": "FistArmArt39",
+			"Name": "FistArmArt39"
+		},
+		{
+			"Id": "FistArmArt40",
+			"Name": "FistArmArt40"
+		},
+		{
+			"Id": "FistArmArt41",
+			"Name": "FistArmArt41"
+		},
+		{
+			"Id": "FistArmArt42",
+			"Name": "FistArmArt42"
+		},
+		{
+			"Id": "FistArmArt43",
+			"Name": "FistArmArt43"
+		},
+		{
+			"Id": "FistArmArt44",
+			"Name": "FistArmArt44"
+		},
+		{
+			"Id": "FistArmArt45",
+			"Name": "FistArmArt45"
+		},
+		{
+			"Id": "FistArmArt46",
+			"Name": "FistArmArt46"
+		},
+		{
+			"Id": "FistArmArt47",
+			"Name": "FistArmArt47"
+		},
+		{
+			"Id": "FistArmArt48",
+			"Name": "FistArmArt48"
+		},
+		{
+			"Id": "FistArmArt49",
+			"Name": "FistArmArt49"
+		},
+		{
+			"Id": "FistArmArt50",
+			"Name": "FistArmArt50"
+		},
+		{
+			"Id": "FistArmArt51",
+			"Name": "FistArmArt51"
+		},
+		{
+			"Id": "FistArmArt52",
+			"Name": "FistArmArt52"
+		},
+		{
+			"Id": "FistArmArt53",
+			"Name": "FistArmArt53"
+		},
+		{
+			"Id": "FistArmArt54",
+			"Name": "FistArmArt54"
+		},
+		{
+			"Id": "FistArmArt55",
+			"Name": "FistArmArt55"
+		},
+		{
+			"Id": "FistArmArt56",
+			"Name": "FistArmArt56"
+		},
+		{
+			"Id": "FistArmArt57",
+			"Name": "FistArmArt57"
+		},
+		{
+			"Id": "FistArmArt58",
+			"Name": "FistArmArt58"
+		},
+		{
+			"Id": "FistArmArt59",
+			"Name": "FistArmArt59"
+		},
+		{
+			"Id": "FistArmArt60",
+			"Name": "FistArmArt60"
+		},
+		{
+			"Id": "FistArmArt61",
+			"Name": "FistArmArt61"
+		},
+		{
+			"Id": "FistArmArt62",
+			"Name": "FistArmArt62"
+		},
+		{
+			"Id": "FistArmArt63",
+			"Name": "FistArmArt63"
+		},
+		{
+			"Id": "FistArmArt64",
+			"Name": "FistArmArt64"
+		},
+		{
+			"Id": "FistArmArt65",
+			"Name": "FistArmArt65"
+		},
+		{
+			"Id": "FistArmArt66",
+			"Name": "FistArmArt66"
+		},
+		{
+			"Id": "FistArmArt67",
+			"Name": "FistArmArt67"
+		},
+		{
+			"Id": "FistArmArt68",
+			"Name": "FistArmArt68"
+		},
+		{
+			"Id": "FistArmArt69",
+			"Name": "FistArmArt69"
+		},
+		{
+			"Id": "FistArmArt70",
+			"Name": "FistArmArt70"
+		},
+		{
+			"Id": "FistArmArt71",
+			"Name": "FistArmArt71"
+		},
+		{
+			"Id": "FistArmArt72",
+			"Name": "FistArmArt72"
+		},
+		{
+			"Id": "FistArmArt73",
+			"Name": "FistArmArt73"
+		},
+		{
+			"Id": "FistArmArt74",
+			"Name": "FistArmArt74"
+		},
+		{
+			"Id": "FistArmArt75",
+			"Name": "FistArmArt75"
+		},
+		{
+			"Id": "FistArmArt76",
+			"Name": "FistArmArt76"
+		},
+		{
+			"Id": "FistArmArt77",
+			"Name": "FistArmArt77"
+		},
+		{
+			"Id": "FistArmArt78",
+			"Name": "FistArmArt78"
+		},
+		{
+			"Id": "FistArmArt79",
+			"Name": "FistArmArt79"
+		},
+		{
+			"Id": "FistArmArt80",
+			"Name": "FistArmArt80"
+		},
+		{
+			"Id": "FistArmArt81",
+			"Name": "FistArmArt81"
+		},
+		{
+			"Id": "FistArmArt82",
+			"Name": "FistArmArt82"
+		},
+		{
+			"Id": "FistArmArt83",
+			"Name": "FistArmArt83"
+		},
+		{
+			"Id": "FistArmArt84",
+			"Name": "FistArmArt84"
+		},
+		{
+			"Id": "FistArmArt85",
+			"Name": "FistArmArt85"
+		},
+		{
+			"Id": "FistArmArt86",
+			"Name": "FistArmArt86"
+		},
+		{
+			"Id": "FistArmArt87",
+			"Name": "FistArmArt87"
+		},
+		{
+			"Id": "FistArmArt88",
+			"Name": "FistArmArt88"
+		},
+		{
+			"Id": "FistArmArt89",
+			"Name": "FistArmArt89"
+		},
+		{
+			"Id": "FistArmArt90",
+			"Name": "FistArmArt90"
+		},
+		{
+			"Id": "FistArmArt91",
+			"Name": "FistArmArt91"
+		},
+		{
+			"Id": "FistArmArt92",
+			"Name": "FistArmArt92"
+		},
+		{
+			"Id": "FistArmArt93",
+			"Name": "FistArmArt93"
+		},
+		{
+			"Id": "FistArmArt94",
+			"Name": "FistArmArt94"
+		},
+		{
+			"Id": "FistArmArt95",
+			"Name": "FistArmArt95"
+		},
+		{
+			"Id": "FistArmArt96",
+			"Name": "FistArmArt96"
+		},
+		{
+			"Id": "FistArmArt97",
+			"Name": "FistArmArt97"
+		},
+		{
+			"Id": "FistArmArt98",
+			"Name": "FistArmArt98"
+		},
+		{
+			"Id": "FistArmArt99",
+			"Name": "FistArmArt99"
+		},
+		{
+			"Id": "FistArmArt100",
+			"Name": "FistArmArt100"
+		},
+		{
+			"Id": "FistArmArt101",
+			"Name": "FistArmArt101"
+		},
+		{
+			"Id": "FistArmArt102",
+			"Name": "FistArmArt102"
+		},
+		{
+			"Id": "FistArmArt103",
+			"Name": "FistArmArt103"
+		},
+		{
+			"Id": "FistArmArt104",
+			"Name": "FistArmArt104"
+		},
+		{
+			"Id": "FistArmArt105",
+			"Name": "FistArmArt105"
+		},
+		{
+			"Id": "FistArmArt106",
+			"Name": "FistArmArt106"
+		},
+		{
+			"Id": "FistArmArt107",
+			"Name": "FistArmArt107"
+		},
+		{
+			"Id": "FistArmArt108",
+			"Name": "FistArmArt108"
+		},
+		{
+			"Id": "FistArmArt109",
+			"Name": "FistArmArt109"
+		},
+		{
+			"Id": "FistArmArt110",
+			"Name": "FistArmArt110"
+		},
+		{
+			"Id": "FistArmArt111",
+			"Name": "FistArmArt111"
+		},
+		{
+			"Id": "FistArmArt112",
+			"Name": "FistArmArt112"
+		},
+		{
+			"Id": "FistArmArt113",
+			"Name": "FistArmArt113"
+		},
+		{
+			"Id": "FistArmArt114",
+			"Name": "FistArmArt114"
+		},
+		{
+			"Id": "FistArmArt115",
+			"Name": "FistArmArt115"
+		},
+		{
+			"Id": "FistArmArt116",
+			"Name": "FistArmArt116"
+		},
+		{
+			"Id": "FistArmArt117",
+			"Name": "FistArmArt117"
+		},
+		{
+			"Id": "FistArmArt118",
+			"Name": "FistArmArt118"
+		},
+		{
+			"Id": "FistArmArt119",
+			"Name": "FistArmArt119"
+		},
+		{
+			"Id": "FistArmArt120",
+			"Name": "FistArmArt120"
+		},
+		{
+			"Id": "FistArmArt121",
+			"Name": "FistArmArt121"
+		},
+		{
+			"Id": "FistArmArt122",
+			"Name": "FistArmArt122"
+		},
+		{
+			"Id": "FistArmArt123",
+			"Name": "FistArmArt123"
+		},
+		{
+			"Id": "FistArmArt124",
+			"Name": "FistArmArt124"
+		},
+		{
+			"Id": "FistArmArt125",
+			"Name": "FistArmArt125"
+		},
+		{
+			"Id": "FistArmArt126",
+			"Name": "FistArmArt126"
+		},
+		{
+			"Id": "FistArmArt127",
+			"Name": "FistArmArt127"
+		},
+		{
+			"Id": "FistArmArt128",
+			"Name": "FistArmArt128"
+		},
+		{
+			"Id": "FistArmArt129",
+			"Name": "FistArmArt129"
+		},
+		{
+			"Id": "FistArmArt130",
+			"Name": "FistArmArt130"
+		},
+		{
+			"Id": "FistArmArt131",
+			"Name": "FistArmArt131"
+		},
+		{
+			"Id": "FistArmArt132",
+			"Name": "FistArmArt132"
+		},
+		{
+			"Id": "FistArmArt133",
+			"Name": "FistArmArt133"
+		},
+		{
+			"Id": "FistArmArt134",
+			"Name": "FistArmArt134"
+		},
+		{
+			"Id": "FistArmArt135",
+			"Name": "FistArmArt135"
+		},
+		{
+			"Id": "FistArmArt136",
+			"Name": "FistArmArt136"
+		},
+		{
+			"Id": "FistArmArt137",
+			"Name": "FistArmArt137"
+		},
+		{
+			"Id": "FistArmArt138",
+			"Name": "FistArmArt138"
+		},
+		{
+			"Id": "FistArmArt139",
+			"Name": "FistArmArt139"
+		},
+		{
+			"Id": "FistArmArt140",
+			"Name": "FistArmArt140"
+		},
+		{
+			"Id": "FistArmArt141",
+			"Name": "FistArmArt141"
+		},
+		{
+			"Id": "FistArmArt142",
+			"Name": "FistArmArt142"
+		},
+		{
+			"Id": "FistArmArt143",
+			"Name": "FistArmArt143"
+		},
+		{
+			"Id": "FistArmArt144",
+			"Name": "FistArmArt144"
+		},
+		{
+			"Id": "FistArmArt145",
+			"Name": "FistArmArt145"
+		},
+		{
+			"Id": "FistArmArt146",
+			"Name": "FistArmArt146"
+		},
+		{
+			"Id": "FistArmArt147",
+			"Name": "FistArmArt147"
+		},
+		{
+			"Id": "FistArmArt148",
+			"Name": "FistArmArt148"
+		},
+		{
+			"Id": "FistArmArt149",
+			"Name": "FistArmArt149"
+		},
+		{
+			"Id": "IdleClothes000",
+			"Name": "IdleClothes000"
+		},
+		{
+			"Id": "IdleClothes001",
+			"Name": "IdleClothes001"
+		},
+		{
+			"Id": "IdleClothes002",
+			"Name": "IdleClothes002"
+		},
+		{
+			"Id": "IdleClothes003",
+			"Name": "IdleClothes003"
+		},
+		{
+			"Id": "IdleClothes004",
+			"Name": "IdleClothes004"
+		},
+		{
+			"Id": "IdleClothes005",
+			"Name": "IdleClothes005"
+		},
+		{
+			"Id": "IdleClothes006",
+			"Name": "IdleClothes006"
+		},
+		{
+			"Id": "IdleClothes007",
+			"Name": "IdleClothes007"
+		},
+		{
+			"Id": "IdleClothes008",
+			"Name": "IdleClothes008"
+		},
+		{
+			"Id": "IdleClothes009",
+			"Name": "IdleClothes009"
+		},
+		{
+			"Id": "IdleClothes010",
+			"Name": "IdleClothes010"
+		},
+		{
+			"Id": "IdleClothes011",
+			"Name": "IdleClothes011"
+		},
+		{
+			"Id": "IdleClothes012",
+			"Name": "IdleClothes012"
+		},
+		{
+			"Id": "IdleClothes013",
+			"Name": "IdleClothes013"
+		},
+		{
+			"Id": "IdleClothes014",
+			"Name": "IdleClothes014"
+		},
+		{
+			"Id": "IdleClothes015",
+			"Name": "IdleClothes015"
+		},
+		{
+			"Id": "IdleClothes016",
+			"Name": "IdleClothes016"
+		},
+		{
+			"Id": "IdleClothes017",
+			"Name": "IdleClothes017"
+		},
+		{
+			"Id": "IdleClothes018",
+			"Name": "IdleClothes018"
+		},
+		{
+			"Id": "IdleClothes019",
+			"Name": "IdleClothes019"
+		},
+		{
+			"Id": "IdleClothes020",
+			"Name": "IdleClothes020"
+		},
+		{
+			"Id": "IdleClothes021",
+			"Name": "IdleClothes021"
+		},
+		{
+			"Id": "IdleClothes022",
+			"Name": "IdleClothes022"
+		},
+		{
+			"Id": "IdleClothes023",
+			"Name": "IdleClothes023"
+		},
+		{
+			"Id": "IdleClothes024",
+			"Name": "IdleClothes024"
+		},
+		{
+			"Id": "IdleClothes025",
+			"Name": "IdleClothes025"
+		},
+		{
+			"Id": "IdleClothes026",
+			"Name": "IdleClothes026"
+		},
+		{
+			"Id": "IdleClothes027",
+			"Name": "IdleClothes027"
+		},
+		{
+			"Id": "IdleClothes028",
+			"Name": "IdleClothes028"
+		},
+		{
+			"Id": "IdleClothes029",
+			"Name": "IdleClothes029"
+		},
+		{
+			"Id": "IdleClothes030",
+			"Name": "IdleClothes030"
+		},
+		{
+			"Id": "IdleClothes031",
+			"Name": "IdleClothes031"
+		},
+		{
+			"Id": "IdleClothes032",
+			"Name": "IdleClothes032"
+		},
+		{
+			"Id": "IdleClothes033",
+			"Name": "IdleClothes033"
+		},
+		{
+			"Id": "IdleClothes034",
+			"Name": "IdleClothes034"
+		},
+		{
+			"Id": "IdleClothes035",
+			"Name": "IdleClothes035"
+		},
+		{
+			"Id": "IdleClothes036",
+			"Name": "IdleClothes036"
+		},
+		{
+			"Id": "IdleClothes037",
+			"Name": "IdleClothes037"
+		},
+		{
+			"Id": "IdleClothes038",
+			"Name": "IdleClothes038"
+		},
+		{
+			"Id": "IdleClothes039",
+			"Name": "IdleClothes039"
+		},
+		{
+			"Id": "IdleClothes040",
+			"Name": "IdleClothes040"
+		},
+		{
+			"Id": "IdleClothes041",
+			"Name": "IdleClothes041"
+		},
+		{
+			"Id": "IdleClothes042",
+			"Name": "IdleClothes042"
+		},
+		{
+			"Id": "IdleClothes043",
+			"Name": "IdleClothes043"
+		},
+		{
+			"Id": "IdleClothes044",
+			"Name": "IdleClothes044"
+		},
+		{
+			"Id": "IdleClothes045",
+			"Name": "IdleClothes045"
+		},
+		{
+			"Id": "IdleClothes046",
+			"Name": "IdleClothes046"
+		},
+		{
+			"Id": "IdleClothes047",
+			"Name": "IdleClothes047"
+		},
+		{
+			"Id": "IdleClothes048",
+			"Name": "IdleClothes048"
+		},
+		{
+			"Id": "IdleClothes049",
+			"Name": "IdleClothes049"
+		},
+		{
+			"Id": "IdleClothes050",
+			"Name": "IdleClothes050"
+		},
+		{
+			"Id": "IdleClothes051",
+			"Name": "IdleClothes051"
+		},
+		{
+			"Id": "IdleClothes052",
+			"Name": "IdleClothes052"
+		},
+		{
+			"Id": "IdleClothes053",
+			"Name": "IdleClothes053"
+		},
+		{
+			"Id": "IdleClothes054",
+			"Name": "IdleClothes054"
+		},
+		{
+			"Id": "IdleClothes055",
+			"Name": "IdleClothes055"
+		},
+		{
+			"Id": "IdleClothes056",
+			"Name": "IdleClothes056"
+		},
+		{
+			"Id": "IdleClothes057",
+			"Name": "IdleClothes057"
+		},
+		{
+			"Id": "IdleClothes058",
+			"Name": "IdleClothes058"
+		},
+		{
+			"Id": "IdleClothes059",
+			"Name": "IdleClothes059"
+		},
+		{
+			"Id": "IdleClothes060",
+			"Name": "IdleClothes060"
+		},
+		{
+			"Id": "IdleClothes061",
+			"Name": "IdleClothes061"
+		},
+		{
+			"Id": "IdleClothes062",
+			"Name": "IdleClothes062"
+		},
+		{
+			"Id": "IdleClothes063",
+			"Name": "IdleClothes063"
+		},
+		{
+			"Id": "IdleClothes064",
+			"Name": "IdleClothes064"
+		},
+		{
+			"Id": "IdleClothes065",
+			"Name": "IdleClothes065"
+		},
+		{
+			"Id": "IdleClothes066",
+			"Name": "IdleClothes066"
+		},
+		{
+			"Id": "IdleClothes067",
+			"Name": "IdleClothes067"
+		},
+		{
+			"Id": "IdleClothes068",
+			"Name": "IdleClothes068"
+		},
+		{
+			"Id": "IdleClothes069",
+			"Name": "IdleClothes069"
+		},
+		{
+			"Id": "IdleClothes070",
+			"Name": "IdleClothes070"
+		},
+		{
+			"Id": "IdleClothes071",
+			"Name": "IdleClothes071"
+		},
+		{
+			"Id": "IdleClothes072",
+			"Name": "IdleClothes072"
+		},
+		{
+			"Id": "IdleClothes073",
+			"Name": "IdleClothes073"
+		},
+		{
+			"Id": "IdleClothes074",
+			"Name": "IdleClothes074"
+		},
+		{
+			"Id": "IdleClothes075",
+			"Name": "IdleClothes075"
+		},
+		{
+			"Id": "IdleClothes076",
+			"Name": "IdleClothes076"
+		},
+		{
+			"Id": "IdleClothes077",
+			"Name": "IdleClothes077"
+		},
+		{
+			"Id": "IdleClothes078",
+			"Name": "IdleClothes078"
+		},
+		{
+			"Id": "IdleClothes079",
+			"Name": "IdleClothes079"
+		},
+		{
+			"Id": "IdleClothes080",
+			"Name": "IdleClothes080"
+		},
+		{
+			"Id": "IdleClothes081",
+			"Name": "IdleClothes081"
+		},
+		{
+			"Id": "IdleClothes082",
+			"Name": "IdleClothes082"
+		},
+		{
+			"Id": "IdleClothes083",
+			"Name": "IdleClothes083"
+		},
+		{
+			"Id": "IdleClothes084",
+			"Name": "IdleClothes084"
+		},
+		{
+			"Id": "IdleClothes085",
+			"Name": "IdleClothes085"
+		},
+		{
+			"Id": "IdleClothes086",
+			"Name": "IdleClothes086"
+		},
+		{
+			"Id": "IdleClothes087",
+			"Name": "IdleClothes087"
+		},
+		{
+			"Id": "IdleClothes088",
+			"Name": "IdleClothes088"
+		},
+		{
+			"Id": "IdleClothes089",
+			"Name": "IdleClothes089"
+		},
+		{
+			"Id": "IdleClothes090",
+			"Name": "IdleClothes090"
+		},
+		{
+			"Id": "IdleClothes091",
+			"Name": "IdleClothes091"
+		},
+		{
+			"Id": "WardrobeLegs",
+			"Name": "WardrobeLegs"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt001",
+			"Name": "KoyomiBowSleeveArt001"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt002",
+			"Name": "KoyomiBowSleeveArt002"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt003",
+			"Name": "KoyomiBowSleeveArt003"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt004",
+			"Name": "KoyomiBowSleeveArt004"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt005",
+			"Name": "KoyomiBowSleeveArt005"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt006",
+			"Name": "KoyomiBowSleeveArt006"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt007",
+			"Name": "KoyomiBowSleeveArt007"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt008",
+			"Name": "KoyomiBowSleeveArt008"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt009",
+			"Name": "KoyomiBowSleeveArt009"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt010",
+			"Name": "KoyomiBowSleeveArt010"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt011",
+			"Name": "KoyomiBowSleeveArt011"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt012",
+			"Name": "KoyomiBowSleeveArt012"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt013",
+			"Name": "KoyomiBowSleeveArt013"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt014",
+			"Name": "KoyomiBowSleeveArt014"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt015",
+			"Name": "KoyomiBowSleeveArt015"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt016",
+			"Name": "KoyomiBowSleeveArt016"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt017",
+			"Name": "KoyomiBowSleeveArt017"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt018",
+			"Name": "KoyomiBowSleeveArt018"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt019",
+			"Name": "KoyomiBowSleeveArt019"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt020",
+			"Name": "KoyomiBowSleeveArt020"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt021",
+			"Name": "KoyomiBowSleeveArt021"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt022",
+			"Name": "KoyomiBowSleeveArt022"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt023",
+			"Name": "KoyomiBowSleeveArt023"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt024",
+			"Name": "KoyomiBowSleeveArt024"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt025",
+			"Name": "KoyomiBowSleeveArt025"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt026",
+			"Name": "KoyomiBowSleeveArt026"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt027",
+			"Name": "KoyomiBowSleeveArt027"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt028",
+			"Name": "KoyomiBowSleeveArt028"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt029",
+			"Name": "KoyomiBowSleeveArt029"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt030",
+			"Name": "KoyomiBowSleeveArt030"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt031",
+			"Name": "KoyomiBowSleeveArt031"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt032",
+			"Name": "KoyomiBowSleeveArt032"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt033",
+			"Name": "KoyomiBowSleeveArt033"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt034",
+			"Name": "KoyomiBowSleeveArt034"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt035",
+			"Name": "KoyomiBowSleeveArt035"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt036",
+			"Name": "KoyomiBowSleeveArt036"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt037",
+			"Name": "KoyomiBowSleeveArt037"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt038",
+			"Name": "KoyomiBowSleeveArt038"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt039",
+			"Name": "KoyomiBowSleeveArt039"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt040",
+			"Name": "KoyomiBowSleeveArt040"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt041",
+			"Name": "KoyomiBowSleeveArt041"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt042",
+			"Name": "KoyomiBowSleeveArt042"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt043",
+			"Name": "KoyomiBowSleeveArt043"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt044",
+			"Name": "KoyomiBowSleeveArt044"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt045",
+			"Name": "KoyomiBowSleeveArt045"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt046",
+			"Name": "KoyomiBowSleeveArt046"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt047",
+			"Name": "KoyomiBowSleeveArt047"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt048",
+			"Name": "KoyomiBowSleeveArt048"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt049",
+			"Name": "KoyomiBowSleeveArt049"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt050",
+			"Name": "KoyomiBowSleeveArt050"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt051",
+			"Name": "KoyomiBowSleeveArt051"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt052",
+			"Name": "KoyomiBowSleeveArt052"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt053",
+			"Name": "KoyomiBowSleeveArt053"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt054",
+			"Name": "KoyomiBowSleeveArt054"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt055",
+			"Name": "KoyomiBowSleeveArt055"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt056",
+			"Name": "KoyomiBowSleeveArt056"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt057",
+			"Name": "KoyomiBowSleeveArt057"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt058",
+			"Name": "KoyomiBowSleeveArt058"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt059",
+			"Name": "KoyomiBowSleeveArt059"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt060",
+			"Name": "KoyomiBowSleeveArt060"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt061",
+			"Name": "KoyomiBowSleeveArt061"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt062",
+			"Name": "KoyomiBowSleeveArt062"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt063",
+			"Name": "KoyomiBowSleeveArt063"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt064",
+			"Name": "KoyomiBowSleeveArt064"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt065",
+			"Name": "KoyomiBowSleeveArt065"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt066",
+			"Name": "KoyomiBowSleeveArt066"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt067",
+			"Name": "KoyomiBowSleeveArt067"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt068",
+			"Name": "KoyomiBowSleeveArt068"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt069",
+			"Name": "KoyomiBowSleeveArt069"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt070",
+			"Name": "KoyomiBowSleeveArt070"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt071",
+			"Name": "KoyomiBowSleeveArt071"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt072",
+			"Name": "KoyomiBowSleeveArt072"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt073",
+			"Name": "KoyomiBowSleeveArt073"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt074",
+			"Name": "KoyomiBowSleeveArt074"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt075",
+			"Name": "KoyomiBowSleeveArt075"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt076",
+			"Name": "KoyomiBowSleeveArt076"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt077",
+			"Name": "KoyomiBowSleeveArt077"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt078",
+			"Name": "KoyomiBowSleeveArt078"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt079",
+			"Name": "KoyomiBowSleeveArt079"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt080",
+			"Name": "KoyomiBowSleeveArt080"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt081",
+			"Name": "KoyomiBowSleeveArt081"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt082",
+			"Name": "KoyomiBowSleeveArt082"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt083",
+			"Name": "KoyomiBowSleeveArt083"
+		},
+		{
+			"Id": "KoyomiBowSleeveArt084",
+			"Name": "KoyomiBowSleeveArt084"
+		},
+		{
+			"Id": "KoyomiBowChestShadow",
+			"Name": "おじぎの胸元のセル影"
+		},
+		{
+			"Id": "KoyomiShowcaseChestShadow",
+			"Name": "おじぎの胸元のセル影"
+		}
+	]
+}
