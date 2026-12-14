@@ -1,0 +1,135 @@
+{
+  "fps": 30,
+  "frames_with_idle": 109,
+  "idle_pixel_match": true,
+  "foot_region_max_rgb_delta": 0,
+  "changes": [
+    {
+      "frame": 20,
+      "time_s": 0.6667,
+      "pixels": 1471,
+      "bounds": [
+        191,
+        355,
+        238,
+        414
+      ]
+    },
+    {
+      "frame": 21,
+      "time_s": 0.7,
+      "pixels": 1677,
+      "bounds": [
+        192,
+        351,
+        239,
+        416
+      ]
+    },
+    {
+      "frame": 22,
+      "time_s": 0.7333,
+      "pixels": 1892,
+      "bounds": [
+        193,
+        351,
+        240,
+        418
+      ]
+    },
+    {
+      "frame": 23,
+      "time_s": 0.7667,
+      "pixels": 2862,
+      "bounds": [
+        165,
+        337,
+        241,
+        420
+      ]
+    },
+    {
+      "frame": 24,
+      "time_s": 0.8,
+      "pixels": 2018,
+      "bounds": [
+        195,
+        351,
+        242,
+        419
+      ]
+    },
+    {
+      "frame": 25,
+      "time_s": 0.8333,
+      "pixels": 1879,
+      "bounds": [
+        196,
+        351,
+        243,
+        419
+      ]
+    },
+    {
+      "frame": 26,
+      "time_s": 0.8667,
+      "pixels": 1923,
+      "bounds": [
+        195,
+        352,
+        242,
+        419
+      ]
+    }
+  ],
+  "rgb_mae_to_art_v109_v110": {
+    "fingertips": [
+      11.21,
+      7.25
+    ],
+    "hair_below_elbow": [
+      27.71,
+      9.5
+    ]
+  },
+  "measurement_boxes": {
+    "fingertips": [
+      155,
+      338,
+      201,
+      374
+    ],
+    "hair_below_elbow": [
+      193,
+      363,
+      240,
+      427
+    ]
+  },
+  "motion_regression": {
+    "wave": {
+      "frames": 82,
+      "pixel_identical": true
+    },
+    "explain": {
+      "frames": 85,
+      "pixel_identical": false
+    },
+    "bow": {
+      "frames": 81,
+      "pixel_identical": true
+    },
+    "shift": {
+      "frames": 103,
+      "pixel_identical": true
+    },
+    "turncheck": {
+      "frames": 97,
+      "pixel_identical": true
+    },
+    "angles": {
+      "frames": 5,
+      "pixel_identical": true
+    }
+  }
+}

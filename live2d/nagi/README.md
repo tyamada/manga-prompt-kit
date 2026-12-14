@@ -524,6 +524,10 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 - 正面の自然な立ち姿。両腕は胴から少し離し、両手は空。頭頂から靴底まで収録。
 - 背景・文字・床の影・装飾なし。人物の通常の陰影は残しています。
 
+## 全身原画v3 フェーズ2.5
+
+[v110の開発記録](development/nagi-fullbody-new-art-v3-tracking-v110/)に、「説明」の0.77秒付近の指先とひじ下の毛先の修正、原画との重ね合わせ、通し比較動画を掲載しました。[フェーズ2.5の制作履歴](development/nagi-fullbody-phase-2-5/)
+
 ## フォルダー
 
 | フォルダー | 内容 |
