@@ -1,0 +1,45 @@
+{
+  "core_sample_rate": 60,
+  "core_sample_count": 163,
+  "reference_elbow": [
+    220,
+    346
+  ],
+  "reference_wrist": [
+    206.304158,
+    267.380649
+  ],
+  "v4_at_1_00_seconds": [
+    [
+      220.42,
+      346.2
+    ],
+    [
+      206.69,
+      267.63
+    ]
+  ],
+  "v4_at_1_07_seconds": [
+    [
+      220.42,
+      346.2
+    ],
+    [
+      206.69,
+      267.63
+    ]
+  ],
+  "first_last_forearm_px": [
+    139.06,
+    139.06
+  ],
+  "minimum_forearm_px": 79.76,
+  "maximum_shortening_per_frame_px": 2.47,
+  "maximum_lengthening_per_frame_px": 2.12,
+  "shortening_max_time_seconds": 0.717,
+  "lengthening_max_time_seconds": 1.867,
+  "same_minimum_plateau": [
+    1,
+    1.5
+  ]
+}

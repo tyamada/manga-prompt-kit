@@ -1,0 +1,327 @@
+{
+  "measurements": {
+    "-16": {
+      "rows": {
+        "194": {
+          "left": 305,
+          "right": 342,
+          "width": 37,
+          "center": 323.5
+        },
+        "200": {
+          "left": 306,
+          "right": 342,
+          "width": 36,
+          "center": 324.0
+        },
+        "204": {
+          "left": 305,
+          "right": 342,
+          "width": 37,
+          "center": 323.5
+        },
+        "208": {
+          "left": 308,
+          "right": 338,
+          "width": 30,
+          "center": 323.0
+        },
+        "212": {
+          "left": 312,
+          "right": 335,
+          "width": 23,
+          "center": 323.5
+        },
+        "216": {
+          "left": 314,
+          "right": 331,
+          "width": 17,
+          "center": 322.5
+        },
+        "220": {
+          "left": 316,
+          "right": 328,
+          "width": 12,
+          "center": 322.0
+        }
+      },
+      "collar_skin_end_y": 231
+    },
+    "-8": {
+      "rows": {
+        "194": {
+          "left": 307,
+          "right": 339,
+          "width": 32,
+          "center": 323.0
+        },
+        "200": {
+          "left": 307,
+          "right": 339,
+          "width": 32,
+          "center": 323.0
+        },
+        "204": {
+          "left": 309,
+          "right": 337,
+          "width": 28,
+          "center": 323.0
+        },
+        "208": {
+          "left": 312,
+          "right": 334,
+          "width": 22,
+          "center": 323.0
+        },
+        "212": {
+          "left": 314,
+          "right": 331,
+          "width": 17,
+          "center": 322.5
+        },
+        "216": {
+          "left": 317,
+          "right": 328,
+          "width": 11,
+          "center": 322.5
+        },
+        "220": {
+          "left": 320,
+          "right": 325,
+          "width": 5,
+          "center": 322.5
+        }
+      },
+      "collar_skin_end_y": 228
+    },
+    "0": {
+      "rows": {
+        "194": {
+          "left": 307,
+          "right": 338,
+          "width": 31,
+          "center": 322.5
+        },
+        "200": {
+          "left": 307,
+          "right": 338,
+          "width": 31,
+          "center": 322.5
+        },
+        "204": {
+          "left": 309,
+          "right": 337,
+          "width": 28,
+          "center": 323.0
+        },
+        "208": {
+          "left": 311,
+          "right": 334,
+          "width": 23,
+          "center": 322.5
+        },
+        "212": {
+          "left": 315,
+          "right": 331,
+          "width": 16,
+          "center": 323.0
+        },
+        "216": {
+          "left": 318,
+          "right": 328,
+          "width": 10,
+          "center": 323.0
+        },
+        "220": {
+          "left": 321,
+          "right": 325,
+          "width": 4,
+          "center": 323.0
+        }
+      },
+      "collar_skin_end_y": 226
+    },
+    "8": {
+      "rows": {
+        "194": {
+          "left": 306,
+          "right": 338,
+          "width": 32,
+          "center": 322.0
+        },
+        "200": {
+          "left": 306,
+          "right": 338,
+          "width": 32,
+          "center": 322.0
+        },
+        "204": {
+          "left": 308,
+          "right": 338,
+          "width": 30,
+          "center": 323.0
+        },
+        "208": {
+          "left": 311,
+          "right": 335,
+          "width": 24,
+          "center": 323.0
+        },
+        "212": {
+          "left": 314,
+          "right": 332,
+          "width": 18,
+          "center": 323.0
+        },
+        "216": {
+          "left": 317,
+          "right": 329,
+          "width": 12,
+          "center": 323.0
+        },
+        "220": {
+          "left": 321,
+          "right": 326,
+          "width": 5,
+          "center": 323.5
+        }
+      },
+      "collar_skin_end_y": 227
+    },
+    "16": {
+      "rows": {
+        "194": {
+          "left": 301,
+          "right": 339,
+          "width": 38,
+          "center": 320.0
+        },
+        "200": {
+          "left": 301,
+          "right": 339,
+          "width": 38,
+          "center": 320.0
+        },
+        "204": {
+          "left": 304,
+          "right": 339,
+          "width": 35,
+          "center": 321.5
+        },
+        "208": {
+          "left": 307,
+          "right": 338,
+          "width": 31,
+          "center": 322.5
+        },
+        "212": {
+          "left": 313,
+          "right": 335,
+          "width": 22,
+          "center": 324.0
+        },
+        "216": {
+          "left": 318,
+          "right": 331,
+          "width": 13,
+          "center": 324.5
+        },
+        "220": {
+          "left": 320,
+          "right": 328,
+          "width": 8,
+          "center": 324.0
+        }
+      },
+      "collar_skin_end_y": 230
+    }
+  },
+  "angles_with_neck_measurement_changes": [],
+  "collar_color_and_gradient_errors": {
+    "-16": {
+      "common_cloth_pixels": 973,
+      "rgb_mae_v17": 20.682,
+      "rgb_mae_v18": 0.85,
+      "gradient_mae_v17": 27.948,
+      "gradient_mae_v18": 9.343
+    },
+    "-8": {
+      "common_cloth_pixels": 1109,
+      "rgb_mae_v17": 19.399,
+      "rgb_mae_v18": 0.841,
+      "gradient_mae_v17": 25.423,
+      "gradient_mae_v18": 6.875
+    },
+    "0": {
+      "common_cloth_pixels": 1137,
+      "rgb_mae_v17": 18.309,
+      "rgb_mae_v18": 0.855,
+      "gradient_mae_v17": 20.151,
+      "gradient_mae_v18": 5.884
+    },
+    "8": {
+      "common_cloth_pixels": 1105,
+      "rgb_mae_v17": 19.407,
+      "rgb_mae_v18": 1.687,
+      "gradient_mae_v17": 24.999,
+      "gradient_mae_v18": 10.343
+    },
+    "16": {
+      "common_cloth_pixels": 988,
+      "rgb_mae_v17": 21.038,
+      "rgb_mae_v18": 0.913,
+      "gradient_mae_v17": 29.958,
+      "gradient_mae_v18": 9.518
+    }
+  },
+  "views": 71,
+  "modified_view_count": 71,
+  "center_interruptions": [],
+  "mid_angle_peak_rgb_change_per_0_125_degree": {
+    "-12": {
+      "v17": 0.452,
+      "v18": 1.364
+    },
+    "-4": {
+      "v17": 0.139,
+      "v18": 1.434
+    },
+    "4": {
+      "v17": 0.11,
+      "v18": 1.361
+    },
+    "12": {
+      "v17": 0.305,
+      "v18": 1.327
+    }
+  },
+  "app": "Cubism Core",
+  "normal_return_by_expression": {
+    "通常顔": [
+      true,
+      true
+    ],
+    "少し考える": [
+      true,
+      true
+    ],
+    "静かに驚く": [
+      true,
+      true
+    ],
+    "安心して笑う": [
+      true,
+      true
+    ],
+    "微笑む": [
+      true,
+      true
+    ],
+    "少し困る": [
+      true,
+      true
+    ]
+  },
+  "video_frame_count": 289,
+  "mac_vtube_studio": "not tested"
+}

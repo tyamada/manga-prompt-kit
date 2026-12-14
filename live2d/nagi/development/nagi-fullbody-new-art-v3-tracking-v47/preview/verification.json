@@ -1,0 +1,53 @@
+{
+  "frames": 170,
+  "pixel_identical_other_motion_frames": 73,
+  "max_channel_delta_in_other_motions": 1,
+  "max_channel_delta_at_start_and_finish": [
+    1,
+    1
+  ],
+  "total_other_motion_frames": 269,
+  "identical_start_and_finish_to_v46": false,
+  "section_peak_rgb_above_neighbor_average": [
+    {
+      "time": 0.467,
+      "v46": 23.77,
+      "v47": 0.16
+    },
+    {
+      "time": 0.7,
+      "v46": 19.3,
+      "v47": -0.14
+    },
+    {
+      "time": 0.767,
+      "v46": 17.88,
+      "v47": -0.64
+    },
+    {
+      "time": 0.833,
+      "v46": 22.02,
+      "v47": -0.18
+    },
+    {
+      "time": 1.0,
+      "v46": 17.19,
+      "v47": -0.59
+    },
+    {
+      "time": 1.2,
+      "v46": 13.55,
+      "v47": -2.71
+    },
+    {
+      "time": 1.867,
+      "v46": 18.13,
+      "v47": -1.11
+    },
+    {
+      "time": 2.1,
+      "v46": 21.46,
+      "v47": 0.79
+    }
+  ]
+}

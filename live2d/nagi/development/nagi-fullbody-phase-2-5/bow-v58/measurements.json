@@ -1,0 +1,449 @@
+{
+  "version": 58,
+  "base_commit": "a1f0657",
+  "canvas": [
+    640,
+    960
+  ],
+  "sampling_fps": 60,
+  "samples": 161,
+  "poses": [
+    {
+      "reference": "待機",
+      "frame": 0,
+      "seconds": 0.0,
+      "full_outline": {
+        "iou_pct": 98.08,
+        "edge_mean_px": 0.83,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 35.51
+      },
+      "screen_left_shoulder": {
+        "iou_pct": 98.78,
+        "edge_mean_px": 0.43,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.0
+      },
+      "screen_right_shoulder": {
+        "iou_pct": 98.44,
+        "edge_mean_px": 0.44,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.0
+      },
+      "screen_left_hair": {
+        "iou_pct": 99.94,
+        "edge_mean_px": 0.47,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.0
+      },
+      "screen_right_hair": {
+        "iou_pct": null,
+        "edge_mean_px": null,
+        "edge_p95_px": null,
+        "edge_max_px": null
+      },
+      "hem": {
+        "iou_pct": 98.35,
+        "edge_mean_px": 0.56,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.41
+      },
+      "outer_edge_maxima": {
+        "reference": {
+          "xy": [
+            245,
+            421
+          ],
+          "distance_px": 35.51
+        },
+        "model": {
+          "xy": [
+            383,
+            132
+          ],
+          "distance_px": 2.0
+        }
+      }
+    },
+    {
+      "reference": "お礼01",
+      "frame": 26,
+      "seconds": 0.433,
+      "full_outline": {
+        "iou_pct": 95.7,
+        "edge_mean_px": 1.56,
+        "edge_p95_px": 6.08,
+        "edge_max_px": 12.0
+      },
+      "screen_left_shoulder": {
+        "iou_pct": 73.53,
+        "edge_mean_px": 9.52,
+        "edge_p95_px": 12.0,
+        "edge_max_px": 12.0
+      },
+      "screen_right_shoulder": {
+        "iou_pct": 97.85,
+        "edge_mean_px": 0.48,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 2.0
+      },
+      "screen_left_hair": {
+        "iou_pct": 94.0,
+        "edge_mean_px": 1.17,
+        "edge_p95_px": 4.0,
+        "edge_max_px": 7.0
+      },
+      "screen_right_hair": {
+        "iou_pct": 90.79,
+        "edge_mean_px": 1.09,
+        "edge_p95_px": 3.0,
+        "edge_max_px": 8.0
+      },
+      "hem": {
+        "iou_pct": 98.03,
+        "edge_mean_px": 0.63,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.41
+      },
+      "outer_edge_maxima": {
+        "reference": {
+          "xy": [
+            242,
+            250
+          ],
+          "distance_px": 12.0
+        },
+        "model": {
+          "xy": [
+            230,
+            245
+          ],
+          "distance_px": 12.0
+        }
+      }
+    },
+    {
+      "reference": "お礼02",
+      "frame": 48,
+      "seconds": 0.8,
+      "full_outline": {
+        "iou_pct": 97.03,
+        "edge_mean_px": 1.02,
+        "edge_p95_px": 3.0,
+        "edge_max_px": 9.0
+      },
+      "screen_left_shoulder": {
+        "iou_pct": 79.48,
+        "edge_mean_px": 6.53,
+        "edge_p95_px": 9.0,
+        "edge_max_px": 9.0
+      },
+      "screen_right_shoulder": {
+        "iou_pct": 97.28,
+        "edge_mean_px": 0.64,
+        "edge_p95_px": 1.41,
+        "edge_max_px": 2.0
+      },
+      "screen_left_hair": {
+        "iou_pct": 91.98,
+        "edge_mean_px": 1.05,
+        "edge_p95_px": 2.87,
+        "edge_max_px": 8.25
+      },
+      "screen_right_hair": {
+        "iou_pct": 89.36,
+        "edge_mean_px": 0.99,
+        "edge_p95_px": 2.0,
+        "edge_max_px": 8.06
+      },
+      "hem": {
+        "iou_pct": 98.15,
+        "edge_mean_px": 0.67,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.41
+      },
+      "outer_edge_maxima": {
+        "reference": {
+          "xy": [
+            241,
+            250
+          ],
+          "distance_px": 9.0
+        },
+        "model": {
+          "xy": [
+            232,
+            245
+          ],
+          "distance_px": 9.0
+        }
+      }
+    },
+    {
+      "reference": "お礼03",
+      "frame": 74,
+      "seconds": 1.233,
+      "full_outline": {
+        "iou_pct": 97.96,
+        "edge_mean_px": 0.61,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 6.32
+      },
+      "screen_left_shoulder": {
+        "iou_pct": 97.61,
+        "edge_mean_px": 0.53,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.0
+      },
+      "screen_right_shoulder": {
+        "iou_pct": 97.05,
+        "edge_mean_px": 0.67,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.0
+      },
+      "screen_left_hair": {
+        "iou_pct": 88.3,
+        "edge_mean_px": 0.81,
+        "edge_p95_px": 1.41,
+        "edge_max_px": 6.32
+      },
+      "screen_right_hair": {
+        "iou_pct": 92.94,
+        "edge_mean_px": 0.31,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 2.24
+      },
+      "hem": {
+        "iou_pct": 98.6,
+        "edge_mean_px": 0.55,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.41
+      },
+      "outer_edge_maxima": {
+        "reference": {
+          "xy": [
+            228,
+            330
+          ],
+          "distance_px": 6.32
+        },
+        "model": {
+          "xy": [
+            305,
+            862
+          ],
+          "distance_px": 4.0
+        }
+      }
+    },
+    {
+      "reference": "お礼04",
+      "frame": 116,
+      "seconds": 1.933,
+      "full_outline": {
+        "iou_pct": 97.3,
+        "edge_mean_px": 0.85,
+        "edge_p95_px": 3.0,
+        "edge_max_px": 8.0
+      },
+      "screen_left_shoulder": {
+        "iou_pct": 87.5,
+        "edge_mean_px": 3.5,
+        "edge_p95_px": 5.0,
+        "edge_max_px": 5.83
+      },
+      "screen_right_shoulder": {
+        "iou_pct": 83.38,
+        "edge_mean_px": 4.83,
+        "edge_p95_px": 7.26,
+        "edge_max_px": 8.0
+      },
+      "screen_left_hair": {
+        "iou_pct": 95.84,
+        "edge_mean_px": 0.2,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 2.24
+      },
+      "screen_right_hair": {
+        "iou_pct": 86.89,
+        "edge_mean_px": 0.73,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 7.0
+      },
+      "hem": {
+        "iou_pct": 98.4,
+        "edge_mean_px": 0.63,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.41
+      },
+      "outer_edge_maxima": {
+        "reference": {
+          "xy": [
+            403,
+            261
+          ],
+          "distance_px": 8.0
+        },
+        "model": {
+          "xy": [
+            411,
+            257
+          ],
+          "distance_px": 8.0
+        }
+      }
+    },
+    {
+      "reference": "待機",
+      "frame": 160,
+      "seconds": 2.667,
+      "full_outline": {
+        "iou_pct": 98.08,
+        "edge_mean_px": 0.83,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 35.51
+      },
+      "screen_left_shoulder": {
+        "iou_pct": 98.78,
+        "edge_mean_px": 0.43,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.0
+      },
+      "screen_right_shoulder": {
+        "iou_pct": 98.44,
+        "edge_mean_px": 0.44,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.0
+      },
+      "screen_left_hair": {
+        "iou_pct": 99.94,
+        "edge_mean_px": 0.47,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.0
+      },
+      "screen_right_hair": {
+        "iou_pct": null,
+        "edge_mean_px": null,
+        "edge_p95_px": null,
+        "edge_max_px": null
+      },
+      "hem": {
+        "iou_pct": 98.35,
+        "edge_mean_px": 0.56,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.41
+      },
+      "outer_edge_maxima": {
+        "reference": {
+          "xy": [
+            245,
+            421
+          ],
+          "distance_px": 35.51
+        },
+        "model": {
+          "xy": [
+            383,
+            132
+          ],
+          "distance_px": 2.0
+        }
+      }
+    }
+  ],
+  "sole_max_xy_drift_px": [
+    [
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0
+    ]
+  ],
+  "idle_return_frame": 140,
+  "maximum_bright_stripe_counts": {
+    "334": 21,
+    "605": 2
+  },
+  "transition_probes": [
+    {
+      "frame": 56,
+      "references": [
+        "お礼02",
+        "お礼03"
+      ],
+      "crop": [
+        251,
+        140,
+        392,
+        230
+      ]
+    },
+    {
+      "frame": 70,
+      "references": [
+        "お礼02",
+        "お礼03"
+      ],
+      "crop": [
+        254,
+        171,
+        391,
+        264
+      ]
+    },
+    {
+      "frame": 100,
+      "references": [
+        "お礼03",
+        "お礼04"
+      ],
+      "crop": [
+        251,
+        155,
+        392,
+        272
+      ]
+    },
+    {
+      "frame": 112,
+      "references": [
+        "お礼03",
+        "お礼04"
+      ],
+      "crop": [
+        251,
+        147,
+        392,
+        267
+      ]
+    },
+    {
+      "frame": 128,
+      "references": [
+        "お礼04",
+        "待機"
+      ],
+      "crop": [
+        223,
+        225,
+        429,
+        391
+      ]
+    },
+    {
+      "frame": 130,
+      "references": [
+        "お礼04",
+        "待機"
+      ],
+      "crop": [
+        224,
+        207,
+        429,
+        386
+      ]
+    }
+  ]
+}

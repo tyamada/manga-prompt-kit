@@ -1,0 +1,53 @@
+{
+  "fps": 60,
+  "samples": 161,
+  "bow04_hair_roi": [
+    212,
+    347,
+    252,
+    419
+  ],
+  "bow04_hair_metrics": {
+    "56": {
+      "iou_pct": 85.3,
+      "edge_mean_px": 1.46,
+      "edge_p95_px": 8.56,
+      "edge_max_px": 20.25
+    },
+    "57": {
+      "iou_pct": 95.09,
+      "edge_mean_px": 0.9,
+      "edge_p95_px": 8.66,
+      "edge_max_px": 20.25
+    }
+  },
+  "eye_crop_matches_all_frames": true,
+  "unchanged_pixel_samples": {
+    "0": true,
+    "26": true,
+    "48": true,
+    "62": true,
+    "74": true,
+    "104": true,
+    "140": true,
+    "160": true
+  },
+  "stripe_max_counts_before_after": {
+    "334": [
+      18,
+      21
+    ],
+    "605": [
+      2,
+      2
+    ]
+  },
+  "pixels_match_below_y465": true,
+  "max_hem_y_delta_px": 0,
+  "max_sole_xy_delta_px": 0.0,
+  "idle_return_frame_v57": 140,
+  "changed_frame_range": [
+    112,
+    139
+  ]
+}

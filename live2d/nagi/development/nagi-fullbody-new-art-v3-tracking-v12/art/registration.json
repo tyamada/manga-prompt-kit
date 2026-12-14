@@ -1,0 +1,212 @@
+{
+  "coordinate_canvas": [
+    640,
+    960
+  ],
+  "image_crop_xyxy": [
+    207,
+    39,
+    438,
+    269
+  ],
+  "method": "Fix the bow knot, then align the base of the collar V with a local vertical blend.",
+  "expression_method": "Transfer the frontal expression artwork to the eyes, brows and mouth; protect the direction's hair from the patch.",
+  "expressions": [
+    "neutral",
+    "thinking-100",
+    "surprise-100",
+    "relieved-100"
+  ],
+  "directions": [
+    {
+      "angle_x": -16,
+      "source_stem": "minus16",
+      "knot_shift_xy": [
+        1.0,
+        -1.0
+      ],
+      "collar_shift_xy": [
+        0.0,
+        1.0
+      ],
+      "registered_landmarks": [
+        [
+          276.0,
+          138.0
+        ],
+        [
+          310.0,
+          138.0
+        ],
+        [
+          280.0,
+          154.0
+        ],
+        [
+          291.9999999999771,
+          170.0000000000458
+        ],
+        [
+          322.00778206173976,
+          226.98443587652048
+        ],
+        [
+          322.73294816477363,
+          239.53410367045268
+        ]
+      ]
+    },
+    {
+      "angle_x": -8,
+      "source_stem": "minus08",
+      "knot_shift_xy": [
+        1.0,
+        -1.0
+      ],
+      "collar_shift_xy": [
+        0.0,
+        1.0
+      ],
+      "registered_landmarks": [
+        [
+          295.0,
+          137.0
+        ],
+        [
+          334.0,
+          137.0
+        ],
+        [
+          311.0,
+          154.0
+        ],
+        [
+          316.9999999999905,
+          169.00000000001893
+        ],
+        [
+          322.00778206173976,
+          226.98443587652048
+        ],
+        [
+          322.73294816477363,
+          239.53410367045268
+        ]
+      ]
+    },
+    {
+      "angle_x": 0,
+      "source_stem": "zero",
+      "knot_shift_xy": [
+        0.0,
+        0.0
+      ],
+      "collar_shift_xy": [
+        0.0,
+        0.0
+      ],
+      "registered_landmarks": [
+        [
+          302.0,
+          138.0
+        ],
+        [
+          344.0,
+          138.0
+        ],
+        [
+          322.0,
+          155.0
+        ],
+        [
+          323.0,
+          170.0
+        ],
+        [
+          322.0,
+          227.0
+        ],
+        [
+          323.0,
+          239.0
+        ]
+      ]
+    },
+    {
+      "angle_x": 8,
+      "source_stem": "plus08",
+      "knot_shift_xy": [
+        2.0,
+        0.0
+      ],
+      "collar_shift_xy": [
+        2.0,
+        1.0
+      ],
+      "registered_landmarks": [
+        [
+          307.0,
+          138.0
+        ],
+        [
+          349.0,
+          138.0
+        ],
+        [
+          332.0,
+          155.0
+        ],
+        [
+          329.0,
+          170.00000000000946
+        ],
+        [
+          322.0,
+          226.99221793826024
+        ],
+        [
+          323.0,
+          239.32465246735836
+        ]
+      ]
+    },
+    {
+      "angle_x": 16,
+      "source_stem": "plus16",
+      "knot_shift_xy": [
+        -1.0,
+        -1.0
+      ],
+      "collar_shift_xy": [
+        -2.0,
+        -1.0
+      ],
+      "registered_landmarks": [
+        [
+          336.0,
+          137.0
+        ],
+        [
+          369.0,
+          138.0
+        ],
+        [
+          363.0,
+          154.0
+        ],
+        [
+          354.9999999999905,
+          169.0
+        ],
+        [
+          322.00778206173976,
+          227.0
+        ],
+        [
+          322.73294816477363,
+          239.0
+        ]
+      ]
+    }
+  ]
+}

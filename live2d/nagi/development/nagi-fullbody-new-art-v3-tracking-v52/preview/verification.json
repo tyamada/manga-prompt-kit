@@ -1,0 +1,227 @@
+{
+  "core": {
+    "primary_time_sec": 0.8333333333333334,
+    "pose_02": {
+      "51": {
+        "arm_roi": {
+          "iou_pct": 97.34,
+          "edge_mean_px": 0.53,
+          "edge_p95_px": 1.0,
+          "edge_max_px": 5.39
+        },
+        "hair_tip_roi": {
+          "iou_pct": 60.76,
+          "edge_mean_px": 0.62,
+          "edge_p95_px": 2.65,
+          "edge_max_px": 5.39
+        }
+      },
+      "52": {
+        "arm_roi": {
+          "iou_pct": 97.43,
+          "edge_mean_px": 0.51,
+          "edge_p95_px": 1.0,
+          "edge_max_px": 4.12
+        },
+        "hair_tip_roi": {
+          "iou_pct": 69.7,
+          "edge_mean_px": 0.37,
+          "edge_p95_px": 1.0,
+          "edge_max_px": 2.24
+        }
+      }
+    },
+    "pose_01_03_04_pixel_identical": [
+      true,
+      true,
+      true
+    ],
+    "idle_pixel_identical_to_v51": true,
+    "seam_pixels_equal_for_all_samples": true,
+    "changed_frames": [
+      {
+        "frame": 44,
+        "xyxy": [
+          232,
+          402,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 45,
+        "xyxy": [
+          232,
+          402,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 46,
+        "xyxy": [
+          231,
+          401,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 47,
+        "xyxy": [
+          231,
+          401,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 48,
+        "xyxy": [
+          231,
+          401,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 49,
+        "xyxy": [
+          231,
+          401,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 50,
+        "xyxy": [
+          233,
+          401,
+          241,
+          414
+        ]
+      },
+      {
+        "frame": 51,
+        "xyxy": [
+          233,
+          401,
+          241,
+          414
+        ]
+      },
+      {
+        "frame": 52,
+        "xyxy": [
+          231,
+          401,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 53,
+        "xyxy": [
+          231,
+          401,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 54,
+        "xyxy": [
+          231,
+          401,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 55,
+        "xyxy": [
+          231,
+          401,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 56,
+        "xyxy": [
+          232,
+          402,
+          246,
+          419
+        ]
+      },
+      {
+        "frame": 57,
+        "xyxy": [
+          232,
+          402,
+          246,
+          419
+        ]
+      }
+    ]
+  },
+  "vtube_studio": {
+    "v51": {
+      "active_capture_frames": [
+        431,
+        501
+      ],
+      "trim_start": 414,
+      "sole_positions": [
+        [
+          401,
+          1456
+        ],
+        [
+          497,
+          1456
+        ]
+      ],
+      "max_sole_drift": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "v52": {
+      "active_capture_frames": [
+        103,
+        173
+      ],
+      "trim_start": 86,
+      "sole_positions": [
+        [
+          401,
+          1456
+        ],
+        [
+          497,
+          1456
+        ]
+      ],
+      "max_sole_drift": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    "capture_fps": 30
+  }
+}

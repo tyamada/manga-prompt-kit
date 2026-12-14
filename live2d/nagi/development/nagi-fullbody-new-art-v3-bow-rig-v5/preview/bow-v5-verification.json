@@ -1,0 +1,85 @@
+{
+  "core_samples_at_60_fps": 161,
+  "motion_matches_v4": true,
+  "below_local_edits_matches_v4": true,
+  "hem_matches_v4_all_frames": true,
+  "hem_y_range": [
+    542,
+    546
+  ],
+  "terminal_matches_idle": true,
+  "changed_samples": [
+    {
+      "time": 0.9,
+      "pixel_count": 10513
+    },
+    {
+      "time": 0.917,
+      "pixel_count": 10513
+    },
+    {
+      "time": 0.933,
+      "pixel_count": 12409
+    },
+    {
+      "time": 0.95,
+      "pixel_count": 12409
+    },
+    {
+      "time": 0.967,
+      "pixel_count": 13144
+    },
+    {
+      "time": 0.983,
+      "pixel_count": 13144
+    },
+    {
+      "time": 1.0,
+      "pixel_count": 13629
+    },
+    {
+      "time": 1.017,
+      "pixel_count": 13629
+    },
+    {
+      "time": 1.033,
+      "pixel_count": 13977
+    },
+    {
+      "time": 1.05,
+      "pixel_count": 13977
+    },
+    {
+      "time": 1.067,
+      "pixel_count": 13430
+    },
+    {
+      "time": 1.083,
+      "pixel_count": 13430
+    },
+    {
+      "time": 1.1,
+      "pixel_count": 12920
+    },
+    {
+      "time": 1.117,
+      "pixel_count": 12920
+    },
+    {
+      "time": 1.133,
+      "pixel_count": 12255
+    },
+    {
+      "time": 1.15,
+      "pixel_count": 12255
+    },
+    {
+      "time": 1.167,
+      "pixel_count": 10340
+    },
+    {
+      "time": 1.183,
+      "pixel_count": 10340
+    }
+  ]
+}

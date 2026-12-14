@@ -1,0 +1,23 @@
+{
+  "archive_sha256": "42394051f87e7841d35418cbea28825c7a46882189efda95dfb75123a9154230",
+  "members": 1196,
+  "fullbody_originals": 17,
+  "layered_psd": 17,
+  "build_inputs": 1062,
+  "runtime": {
+    "name": "瀬尾凪 全身原画v3 表情・追従 v18",
+    "model_id": "7772189eae4d5c2f840f2f00d9c59388",
+    "files": 33
+  },
+  "cmo3_sha256": "36f46b4b1df3286b5f3847d4a3da37fb8d8b8d61667161c1c69ebb30e88d1524",
+  "internal_sha256_entries_verified": 1195,
+  "moc_version_checked_via_core": 5,
+  "live2d_parameter_count": 17,
+  "rebuild": {
+    "platform": "Windows",
+    "cmo3_rebuilt": true,
+    "moc3_byte_identical": true,
+    "identical_textures": 18,
+    "core_ownership_conditions": 2434
+  }
+}

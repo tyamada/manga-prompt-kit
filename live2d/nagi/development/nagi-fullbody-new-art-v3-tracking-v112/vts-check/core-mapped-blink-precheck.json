@@ -1,0 +1,42 @@
+{
+  "scope": "Cubism Core rendering with manually specified parameters, no camera input",
+  "gesture": "explain",
+  "frames_per_trial": 85,
+  "input_range": [
+    0,
+    1
+  ],
+  "trials": {
+    "both_open": [
+      1,
+      1
+    ],
+    "left_closed": [
+      0,
+      1
+    ],
+    "right_closed": [
+      1,
+      0
+    ]
+  },
+  "trial_differences_xyxy": {
+    "left_eye": [
+      332,
+      133,
+      358,
+      144
+    ],
+    "right_eye": [
+      289,
+      131,
+      314,
+      144
+    ]
+  },
+  "hair_band_y_range": [
+    360,
+    430
+  ],
+  "hair_band_identical_throughout": true
+}

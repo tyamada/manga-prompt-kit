@@ -1,0 +1,35 @@
+{
+  "core_samples": 163,
+  "core_sample_rate_fps": 60,
+  "elbow_and_wrist_attached_mesh_vertices_identical_to_v5": true,
+  "existing_motion_values_identical_to_v5": true,
+  "raised_outline_time_seconds": 1.0,
+  "raised_silhouette_intersection_over_union_percent": {
+    "cuff": {
+      "v5": 65.45,
+      "v6": 74.68
+    },
+    "fore": {
+      "v5": 75.24,
+      "v6": 78.89
+    },
+    "sleeve": {
+      "v5": 83.77,
+      "v6": 91.56
+    }
+  },
+  "raise_start_outer_edge_mean_error_px_after_elbow_wrist_alignment": {
+    "0.300s": {
+      "v5": 3.22,
+      "v6": 0.56
+    },
+    "0.400s": {
+      "v5": 3.33,
+      "v6": 0.56
+    },
+    "0.467s": {
+      "v5": 3.38,
+      "v6": 0.62
+    }
+  }
+}

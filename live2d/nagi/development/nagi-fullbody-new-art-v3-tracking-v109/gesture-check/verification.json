@@ -1,0 +1,89 @@
+{
+  "app": "VTube Studio for Windows 1.35.10",
+  "model": "Nagi v109",
+  "framing": "same physical capture area after screen button 5 at scale 0.78",
+  "audio": false,
+  "physical_camera_and_mic_tested": false,
+  "gestures": [
+    {
+      "motion": "説明",
+      "button": 2,
+      "capture_frames": 236,
+      "runtime_duration_s": 2.8,
+      "motion_detected_frame_range": [
+        46,
+        115
+      ],
+      "trim_source_s": [
+        1.133,
+        4.617
+      ],
+      "body_mask_peak_diff_pixels": 12565,
+      "body_mask_median_end_diff_pixels": 886,
+      "return_to_wait": "verified visually and with foreground-mask comparison"
+    },
+    {
+      "motion": "お礼",
+      "button": 3,
+      "capture_frames": 240,
+      "runtime_duration_s": 2.6666666666666665,
+      "motion_detected_frame_range": [
+        46,
+        110
+      ],
+      "trim_source_s": [
+        1.133,
+        4.417
+      ],
+      "body_mask_peak_diff_pixels": 38615,
+      "body_mask_median_end_diff_pixels": 2057,
+      "return_to_wait": "verified visually and with foreground-mask comparison"
+    },
+    {
+      "motion": "左右の重心移動",
+      "button": 4,
+      "capture_frames": 209,
+      "runtime_duration_s": 3.4,
+      "motion_detected_frame_range": [
+        43,
+        116
+      ],
+      "trim_source_s": [
+        1.2,
+        5.183
+      ],
+      "body_mask_peak_diff_pixels": 37266,
+      "body_mask_median_end_diff_pixels": 2000,
+      "return_to_wait": "verified visually and with foreground-mask comparison"
+    }
+  ],
+  "eye_comparison": {
+    "vtube_studio_no_camera": "eyes visibly closed in sampled frames of explain and weight shift; open at idle",
+    "cubism_core_eye_open_inputs": {
+      "ParamEyeLOpen": 1,
+      "ParamEyeROpen": 1
+    },
+    "representative_captures": [
+      {
+        "motion": "explain",
+        "vtube_capture_frame": 78,
+        "cubism_core_time_s": 1.2,
+        "core_eyes": "open"
+      },
+      {
+        "motion": "bow",
+        "vtube_capture_frame": 80,
+        "cubism_core_time_s": 1.23,
+        "core_eyes": "closed by ParamNagiBowEyeClose"
+      },
+      {
+        "motion": "shift",
+        "vtube_capture_frame": 67,
+        "cubism_core_time_s": 0.93,
+        "core_eyes": "open"
+      }
+    ],
+    "vtube_studio_parameter_values_recorded": false,
+    "cause_confirmed": false
+  }
+}

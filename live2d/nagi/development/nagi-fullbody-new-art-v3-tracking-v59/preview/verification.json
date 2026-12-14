@@ -1,0 +1,60 @@
+{
+  "fps": 60,
+  "samples": 161,
+  "shoulder_roi": [
+    225,
+    221,
+    270,
+    300
+  ],
+  "comparisons": [
+    {
+      "frame": 26,
+      "time_sec": 0.43333333333333335,
+      "art": "bow-01",
+      "metrics": {
+        "58": {
+          "iou_pct": 73.53,
+          "edge_mean_px": 9.52,
+          "edge_p95_px": 12.0,
+          "edge_max_px": 12.0
+        },
+        "59": {
+          "iou_pct": 97.61,
+          "edge_mean_px": 0.57,
+          "edge_p95_px": 1.0,
+          "edge_max_px": 2.0
+        }
+      }
+    },
+    {
+      "frame": 48,
+      "time_sec": 0.8,
+      "art": "bow-02",
+      "metrics": {
+        "58": {
+          "iou_pct": 79.48,
+          "edge_mean_px": 6.53,
+          "edge_p95_px": 9.0,
+          "edge_max_px": 9.0
+        },
+        "59": {
+          "iou_pct": 98.32,
+          "edge_mean_px": 0.4,
+          "edge_p95_px": 1.0,
+          "edge_max_px": 2.0
+        }
+      }
+    }
+  ],
+  "right_shoulder_and_eye_pixels_match": true,
+  "pixels_match_below_y331": true,
+  "stripe_counts_match": true,
+  "max_hem_y_delta_px": 0,
+  "max_sole_xy_delta_px": 0.0,
+  "idle_return_frame_v59": 140,
+  "changed_frame_range": [
+    14,
+    65
+  ]
+}

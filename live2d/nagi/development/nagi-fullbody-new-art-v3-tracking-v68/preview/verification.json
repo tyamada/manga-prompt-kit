@@ -1,0 +1,248 @@
+{
+  "fps": 60,
+  "samples": 205,
+  "shift_01": {
+    "67": {
+      "full_sleeve_hand": {
+        "iou_pct": 97.95,
+        "edge_mean_px": 0.29,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 13.42
+      },
+      "cuff_and_hand": {
+        "iou_pct": 96.46,
+        "edge_mean_px": 0.21,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 3.0
+      },
+      "rgb_mae": 1.987,
+      "gap_width_mae_px": 0.206
+    },
+    "68": {
+      "full_sleeve_hand": {
+        "iou_pct": 99.26,
+        "edge_mean_px": 0.06,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 2.0
+      },
+      "cuff_and_hand": {
+        "iou_pct": 98.66,
+        "edge_mean_px": 0.06,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 2.0
+      },
+      "rgb_mae": 0.949,
+      "gap_width_mae_px": 0.094
+    }
+  },
+  "changes": [
+    {
+      "frame": 20,
+      "bounds_xyxy": [
+        192,
+        399,
+        253,
+        558
+      ]
+    },
+    {
+      "frame": 21,
+      "bounds_xyxy": [
+        192,
+        399,
+        253,
+        558
+      ]
+    },
+    {
+      "frame": 22,
+      "bounds_xyxy": [
+        192,
+        398,
+        258,
+        558
+      ]
+    },
+    {
+      "frame": 23,
+      "bounds_xyxy": [
+        192,
+        398,
+        258,
+        558
+      ]
+    },
+    {
+      "frame": 24,
+      "bounds_xyxy": [
+        192,
+        397,
+        262,
+        557
+      ]
+    },
+    {
+      "frame": 25,
+      "bounds_xyxy": [
+        192,
+        397,
+        262,
+        557
+      ]
+    },
+    {
+      "frame": 26,
+      "bounds_xyxy": [
+        192,
+        397,
+        263,
+        557
+      ]
+    },
+    {
+      "frame": 27,
+      "bounds_xyxy": [
+        192,
+        397,
+        263,
+        557
+      ]
+    },
+    {
+      "frame": 28,
+      "bounds_xyxy": [
+        192,
+        397,
+        263,
+        557
+      ]
+    },
+    {
+      "frame": 29,
+      "bounds_xyxy": [
+        192,
+        397,
+        263,
+        557
+      ]
+    },
+    {
+      "frame": 30,
+      "bounds_xyxy": [
+        193,
+        397,
+        263,
+        558
+      ]
+    },
+    {
+      "frame": 31,
+      "bounds_xyxy": [
+        193,
+        397,
+        263,
+        558
+      ]
+    },
+    {
+      "frame": 32,
+      "bounds_xyxy": [
+        192,
+        397,
+        262,
+        556
+      ]
+    },
+    {
+      "frame": 33,
+      "bounds_xyxy": [
+        192,
+        397,
+        262,
+        556
+      ]
+    },
+    {
+      "frame": 34,
+      "bounds_xyxy": [
+        192,
+        398,
+        262,
+        556
+      ]
+    },
+    {
+      "frame": 35,
+      "bounds_xyxy": [
+        192,
+        398,
+        262,
+        556
+      ]
+    },
+    {
+      "frame": 36,
+      "bounds_xyxy": [
+        192,
+        398,
+        258,
+        556
+      ]
+    },
+    {
+      "frame": 37,
+      "bounds_xyxy": [
+        192,
+        398,
+        258,
+        556
+      ]
+    },
+    {
+      "frame": 38,
+      "bounds_xyxy": [
+        192,
+        399,
+        255,
+        556
+      ]
+    },
+    {
+      "frame": 39,
+      "bounds_xyxy": [
+        192,
+        399,
+        255,
+        556
+      ]
+    },
+    {
+      "frame": 40,
+      "bounds_xyxy": [
+        192,
+        401,
+        250,
+        555
+      ]
+    },
+    {
+      "frame": 41,
+      "bounds_xyxy": [
+        192,
+        401,
+        250,
+        555
+      ]
+    }
+  ],
+  "max_sole_xy_delta_px": 0,
+  "max_hem_y_delta_px": 0,
+  "skirt_hem_and_legs_max_changed_channels": 0,
+  "hem_edge_max_channel_delta": 1,
+  "right_half_max_changed_channels": 0,
+  "pose_02_entire_frame_identical": true,
+  "idle_return_frames": [
+    184,
+    184
+  ]
+}

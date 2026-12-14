@@ -1,0 +1,84 @@
+{
+  "fps": 60,
+  "samples": 161,
+  "key_frame": 74,
+  "ear_test_boxes": [
+    [
+      266,
+      193,
+      284,
+      245
+    ],
+    [
+      360,
+      193,
+      379,
+      245
+    ]
+  ],
+  "bow03_ears": {
+    "art": [
+      {
+        "area": 61,
+        "center_xy": [
+          275.26,
+          214.54
+        ]
+      },
+      {
+        "area": 53,
+        "center_xy": [
+          367.92,
+          213.21
+        ]
+      }
+    ],
+    "v60": [
+      {
+        "area": 83,
+        "center_xy": [
+          275.84,
+          214.19
+        ]
+      },
+      {
+        "area": 77,
+        "center_xy": [
+          367.71,
+          214.05
+        ]
+      }
+    ],
+    "v61": [
+      {
+        "area": 60,
+        "center_xy": [
+          275.83,
+          214.08
+        ]
+      },
+      {
+        "area": 52,
+        "center_xy": [
+          367.65,
+          213.94
+        ]
+      }
+    ]
+  },
+  "ear_position_delta_from_v60_px": [
+    0.11,
+    0.13
+  ],
+  "eye_pixels_match_all_frames": true,
+  "outer_shoulder_pixels_match_all_frames": true,
+  "pixels_match_below_y258": true,
+  "stripe_counts_match_all_frames": true,
+  "max_hem_y_delta_px": 0,
+  "max_sole_xy_delta_px": 0.0,
+  "idle_return_frame_v61": 140,
+  "changed_frame_range": [
+    60,
+    107
+  ]
+}

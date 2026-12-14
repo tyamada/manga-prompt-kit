@@ -1,0 +1,462 @@
+[
+  {
+    "angle_x": -16,
+    "far_ear": "screen_left",
+    "contour": {
+      "left_cheek": {
+        "art_xy": [
+          275,
+          165
+        ],
+        "v2_xy": [
+          284,
+          165
+        ],
+        "dx_px": 9,
+        "dy_px": 0
+      },
+      "right_cheek": {
+        "art_xy": [
+          330,
+          165
+        ],
+        "v2_xy": [
+          346,
+          165
+        ],
+        "dx_px": 16,
+        "dy_px": 0
+      },
+      "left_jaw": {
+        "art_xy": [
+          280,
+          175
+        ],
+        "v2_xy": [
+          292,
+          175
+        ],
+        "dx_px": 12,
+        "dy_px": 0
+      },
+      "right_jaw": {
+        "art_xy": [
+          326,
+          175
+        ],
+        "v2_xy": [
+          336,
+          175
+        ],
+        "dx_px": 10,
+        "dy_px": 0
+      },
+      "chin": {
+        "art_xy": [
+          297,
+          190
+        ],
+        "v2_xy": [
+          314,
+          190
+        ],
+        "dx_px": 17,
+        "dy_px": 0
+      }
+    },
+    "ears": {
+      "art": {
+        "screen_left": {
+          "visible_px2": 4,
+          "width_px": 2,
+          "height_px": 3
+        },
+        "screen_right": {
+          "visible_px2": 423,
+          "width_px": 23,
+          "height_px": 31
+        }
+      },
+      "v2": {
+        "screen_left": {
+          "visible_px2": 70,
+          "width_px": 6,
+          "height_px": 21
+        },
+        "screen_right": {
+          "visible_px2": 97,
+          "width_px": 8,
+          "height_px": 21
+        }
+      }
+    }
+  },
+  {
+    "angle_x": -8,
+    "far_ear": "screen_left",
+    "contour": {
+      "left_cheek": {
+        "art_xy": [
+          287,
+          165
+        ],
+        "v2_xy": [
+          290,
+          165
+        ],
+        "dx_px": 3,
+        "dy_px": 0
+      },
+      "right_cheek": {
+        "art_xy": [
+          347,
+          165
+        ],
+        "v2_xy": [
+          351,
+          165
+        ],
+        "dx_px": 4,
+        "dy_px": 0
+      },
+      "left_jaw": {
+        "art_xy": [
+          296,
+          175
+        ],
+        "v2_xy": [
+          299,
+          175
+        ],
+        "dx_px": 3,
+        "dy_px": 0
+      },
+      "right_jaw": {
+        "art_xy": [
+          337,
+          175
+        ],
+        "v2_xy": [
+          342,
+          175
+        ],
+        "dx_px": 5,
+        "dy_px": 0
+      },
+      "chin": {
+        "art_xy": [
+          316,
+          189
+        ],
+        "v2_xy": [
+          322,
+          190
+        ],
+        "dx_px": 6,
+        "dy_px": 1
+      }
+    },
+    "ears": {
+      "art": {
+        "screen_left": {
+          "visible_px2": 20,
+          "width_px": 3,
+          "height_px": 16
+        },
+        "screen_right": {
+          "visible_px2": 188,
+          "width_px": 12,
+          "height_px": 26
+        }
+      },
+      "v2": {
+        "screen_left": {
+          "visible_px2": 81,
+          "width_px": 7,
+          "height_px": 21
+        },
+        "screen_right": {
+          "visible_px2": 90,
+          "width_px": 7,
+          "height_px": 21
+        }
+      }
+    }
+  },
+  {
+    "angle_x": 0,
+    "far_ear": null,
+    "contour": {
+      "left_cheek": {
+        "art_xy": [
+          293,
+          165
+        ],
+        "v2_xy": [
+          292,
+          165
+        ],
+        "dx_px": -1,
+        "dy_px": 0
+      },
+      "right_cheek": {
+        "art_xy": [
+          352,
+          165
+        ],
+        "v2_xy": [
+          352,
+          165
+        ],
+        "dx_px": 0,
+        "dy_px": 0
+      },
+      "left_jaw": {
+        "art_xy": [
+          302,
+          175
+        ],
+        "v2_xy": [
+          301,
+          175
+        ],
+        "dx_px": -1,
+        "dy_px": 0
+      },
+      "right_jaw": {
+        "art_xy": [
+          343,
+          175
+        ],
+        "v2_xy": [
+          343,
+          175
+        ],
+        "dx_px": 0,
+        "dy_px": 0
+      },
+      "chin": {
+        "art_xy": [
+          322,
+          189
+        ],
+        "v2_xy": [
+          322,
+          190
+        ],
+        "dx_px": 0,
+        "dy_px": 1
+      }
+    },
+    "ears": {
+      "art": {
+        "screen_left": {
+          "visible_px2": 61,
+          "width_px": 6,
+          "height_px": 20
+        },
+        "screen_right": {
+          "visible_px2": 64,
+          "width_px": 6,
+          "height_px": 21
+        }
+      },
+      "v2": {
+        "screen_left": {
+          "visible_px2": 87,
+          "width_px": 7,
+          "height_px": 21
+        },
+        "screen_right": {
+          "visible_px2": 77,
+          "width_px": 6,
+          "height_px": 20
+        }
+      }
+    }
+  },
+  {
+    "angle_x": 8,
+    "far_ear": "screen_right",
+    "contour": {
+      "left_cheek": {
+        "art_xy": [
+          293,
+          165
+        ],
+        "v2_xy": [
+          292,
+          165
+        ],
+        "dx_px": -1,
+        "dy_px": 0
+      },
+      "right_cheek": {
+        "art_xy": [
+          352,
+          165
+        ],
+        "v2_xy": [
+          353,
+          165
+        ],
+        "dx_px": 1,
+        "dy_px": 0
+      },
+      "left_jaw": {
+        "art_xy": [
+          303,
+          175
+        ],
+        "v2_xy": [
+          301,
+          175
+        ],
+        "dx_px": -2,
+        "dy_px": 0
+      },
+      "right_jaw": {
+        "art_xy": [
+          343,
+          175
+        ],
+        "v2_xy": [
+          344,
+          175
+        ],
+        "dx_px": 1,
+        "dy_px": 0
+      },
+      "chin": {
+        "art_xy": [
+          325,
+          189
+        ],
+        "v2_xy": [
+          324,
+          190
+        ],
+        "dx_px": -1,
+        "dy_px": 1
+      }
+    },
+    "ears": {
+      "art": {
+        "screen_left": {
+          "visible_px2": 151,
+          "width_px": 12,
+          "height_px": 23
+        },
+        "screen_right": {
+          "visible_px2": 25,
+          "width_px": 4,
+          "height_px": 14
+        }
+      },
+      "v2": {
+        "screen_left": {
+          "visible_px2": 89,
+          "width_px": 7,
+          "height_px": 21
+        },
+        "screen_right": {
+          "visible_px2": 78,
+          "width_px": 6,
+          "height_px": 20
+        }
+      }
+    }
+  },
+  {
+    "angle_x": 16,
+    "far_ear": "screen_right",
+    "contour": {
+      "left_cheek": {
+        "art_xy": [
+          311,
+          165
+        ],
+        "v2_xy": [
+          300,
+          165
+        ],
+        "dx_px": -11,
+        "dy_px": 0
+      },
+      "right_cheek": {
+        "art_xy": [
+          370,
+          165
+        ],
+        "v2_xy": [
+          361,
+          165
+        ],
+        "dx_px": -9,
+        "dy_px": 0
+      },
+      "left_jaw": {
+        "art_xy": [
+          318,
+          175
+        ],
+        "v2_xy": [
+          310,
+          175
+        ],
+        "dx_px": -8,
+        "dy_px": 0
+      },
+      "right_jaw": {
+        "art_xy": [
+          364,
+          175
+        ],
+        "v2_xy": [
+          353,
+          175
+        ],
+        "dx_px": -11,
+        "dy_px": 0
+      },
+      "chin": {
+        "art_xy": [
+          353,
+          190
+        ],
+        "v2_xy": [
+          335,
+          190
+        ],
+        "dx_px": -18,
+        "dy_px": 0
+      }
+    },
+    "ears": {
+      "art": {
+        "screen_left": {
+          "visible_px2": 327,
+          "width_px": 20,
+          "height_px": 24
+        },
+        "screen_right": {
+          "visible_px2": 0,
+          "width_px": 0,
+          "height_px": 0
+        }
+      },
+      "v2": {
+        "screen_left": {
+          "visible_px2": 98,
+          "width_px": 8,
+          "height_px": 20
+        },
+        "screen_right": {
+          "visible_px2": 66,
+          "width_px": 6,
+          "height_px": 20
+        }
+      }
+    }
+  }
+]

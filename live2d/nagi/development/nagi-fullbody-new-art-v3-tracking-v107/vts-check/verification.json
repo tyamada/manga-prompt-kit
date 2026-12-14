@@ -1,0 +1,24 @@
+{
+  "app": "VTube Studio for Windows",
+  "app_version": "1.35.10",
+  "model": "Nagi v107",
+  "trigger": "Screen button 1 for wave.motion3.json",
+  "audio": false,
+  "physical_inputs_tested": false,
+  "motion_start_capture_frame": {
+    "normal": 47,
+    "zoom": 40
+  },
+  "estimated_camera_scale": {
+    "normal": 0.991,
+    "zoom": 1.36
+  },
+  "normal_closeup_capture_frames": [
+    101,
+    102,
+    103
+  ],
+  "time_alignment": "Video frames matched to the Cubism Core render by arm pose; no API telemetry.",
+  "full_motion_visible": true,
+  "output_frames": 106
+}

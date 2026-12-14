@@ -1,0 +1,277 @@
+{
+  "frames": 205,
+  "fps": 60,
+  "shoe_min_xy": [
+    [
+      289.0,
+      920.0
+    ],
+    [
+      350.0,
+      920.0
+    ]
+  ],
+  "shoe_max_xy": [
+    [
+      289.0,
+      920.0
+    ],
+    [
+      350.5,
+      920.0
+    ]
+  ],
+  "center_interval_seconds": [
+    1.2666666666666666,
+    2.2666666666666666
+  ],
+  "center_shoe_min_xy": [
+    [
+      289.0,
+      920.0
+    ],
+    [
+      350.0,
+      920.0
+    ]
+  ],
+  "center_shoe_max_xy": [
+    [
+      289.0,
+      920.0
+    ],
+    [
+      350.5,
+      920.0
+    ]
+  ],
+  "idle_matches_from_3_10": true,
+  "hem_skin_samples": [
+    {
+      "time": 1.9666666666666666,
+      "local_skin_top": {
+        "x": 312,
+        "y": 541
+      }
+    },
+    {
+      "time": 2.0,
+      "local_skin_top": {
+        "x": 313,
+        "y": 542
+      }
+    },
+    {
+      "time": 2.033333333333333,
+      "local_skin_top": {
+        "x": 316,
+        "y": 534
+      }
+    },
+    {
+      "time": 2.066666666666667,
+      "local_skin_top": {
+        "x": 317,
+        "y": 537
+      }
+    },
+    {
+      "time": 2.1,
+      "local_skin_top": {
+        "x": 318,
+        "y": 540
+      }
+    },
+    {
+      "time": 2.1333333333333333,
+      "local_skin_top": {
+        "x": 320,
+        "y": 540
+      }
+    },
+    {
+      "time": 2.1666666666666665,
+      "local_skin_top": {
+        "x": 321,
+        "y": 541
+      }
+    },
+    {
+      "time": 2.2,
+      "local_skin_top": {
+        "x": 322,
+        "y": 542
+      }
+    },
+    {
+      "time": 2.2333333333333334,
+      "local_skin_top": {
+        "x": 322,
+        "y": 542
+      }
+    },
+    {
+      "time": 2.2666666666666666,
+      "local_skin_top": {
+        "x": 322,
+        "y": 542
+      }
+    }
+  ],
+  "reference_local_skin_top": {
+    "shift_03": {
+      "x": 308,
+      "y": 542
+    },
+    "shift_04": {
+      "x": 322,
+      "y": 542
+    }
+  },
+  "cases": [
+    {
+      "time": 1.5,
+      "reference_drawings": [
+        "shift-02",
+        "shift-03"
+      ],
+      "hem_y": 542,
+      "hem_center_x": 312.5,
+      "hem_width": 182.0,
+      "ribbon_xy": [
+        315.0,
+        241.0
+      ],
+      "shoes_xy": [
+        [
+          289.0,
+          920
+        ],
+        [
+          350.5,
+          920
+        ]
+      ]
+    },
+    {
+      "time": 1.6,
+      "reference_drawings": [
+        "shift-02",
+        "shift-03"
+      ],
+      "hem_y": 542,
+      "hem_center_x": 316.5,
+      "hem_width": 184.0,
+      "ribbon_xy": [
+        319.0,
+        241.0
+      ],
+      "shoes_xy": [
+        [
+          289.0,
+          920
+        ],
+        [
+          350.5,
+          920
+        ]
+      ]
+    },
+    {
+      "time": 1.7666666666666666,
+      "reference_drawings": [
+        "shift-03",
+        "shift-03"
+      ],
+      "hem_y": 542,
+      "hem_center_x": 320.5,
+      "hem_width": 184.0,
+      "ribbon_xy": [
+        323.0,
+        241.0
+      ],
+      "shoes_xy": [
+        [
+          289.0,
+          920
+        ],
+        [
+          350.0,
+          920
+        ]
+      ]
+    },
+    {
+      "time": 2.033333333333333,
+      "reference_drawings": [
+        "shift-03",
+        "shift-04"
+      ],
+      "hem_y": 542,
+      "hem_center_x": 328.0,
+      "hem_width": 183.0,
+      "ribbon_xy": [
+        330.0,
+        241.0
+      ],
+      "shoes_xy": [
+        [
+          289.0,
+          920
+        ],
+        [
+          350.5,
+          920
+        ]
+      ]
+    },
+    {
+      "time": 2.066666666666667,
+      "reference_drawings": [
+        "shift-03",
+        "shift-04"
+      ],
+      "hem_y": 542,
+      "hem_center_x": 329.5,
+      "hem_width": 182.0,
+      "ribbon_xy": [
+        332.0,
+        241.0
+      ],
+      "shoes_xy": [
+        [
+          289.0,
+          920
+        ],
+        [
+          350.5,
+          920
+        ]
+      ]
+    },
+    {
+      "time": 2.1,
+      "reference_drawings": [
+        "shift-03",
+        "shift-04"
+      ],
+      "hem_y": 543,
+      "hem_center_x": 331.0,
+      "hem_width": 183.0,
+      "ribbon_xy": [
+        333.0,
+        241.0
+      ],
+      "shoes_xy": [
+        [
+          289.0,
+          920
+        ],
+        [
+          350.5,
+          920
+        ]
+      ]
+    }
+  ]
+}

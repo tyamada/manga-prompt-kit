@@ -1,0 +1,292 @@
+{
+  "canvas": [
+    640,
+    1024
+  ],
+  "sole_y_px": 982,
+  "idle_shoes_x_px": [
+    286.5,
+    352.5
+  ],
+  "idle": {
+    "scale": 0.616,
+    "offset": [
+      5.069999999999993,
+      42.60000000000002
+    ]
+  },
+  "poses": {
+    "wave-01": {
+      "scale": 0.95,
+      "offset": [
+        114.80000000000001,
+        33.90000000000009
+      ],
+      "source_top_px": 19,
+      "source_sole_px": 998,
+      "source_shoes_x_px": [
+        180.5,
+        251.5
+      ],
+      "aligned_shoes_x_px": [
+        286.5,
+        352.5
+      ]
+    },
+    "wave-02": {
+      "scale": 0.95,
+      "offset": [
+        -240.73749999999995,
+        33.90000000000009
+      ],
+      "source_top_px": 19,
+      "source_sole_px": 998,
+      "source_shoes_x_px": [
+        555.0,
+        625.5
+      ],
+      "aligned_shoes_x_px": [
+        286.5,
+        352.5
+      ]
+    },
+    "wave-03": {
+      "scale": 0.95,
+      "offset": [
+        -596.0374999999999,
+        33.90000000000009
+      ],
+      "source_top_px": 19,
+      "source_sole_px": 998,
+      "source_shoes_x_px": [
+        929.5,
+        999.0
+      ],
+      "aligned_shoes_x_px": [
+        286.5,
+        352.5
+      ]
+    },
+    "wave-04": {
+      "scale": 0.95,
+      "offset": [
+        -953.7124999999999,
+        33.90000000000009
+      ],
+      "source_top_px": 19,
+      "source_sole_px": 998,
+      "source_shoes_x_px": [
+        1305.5,
+        1376.0
+      ],
+      "aligned_shoes_x_px": [
+        286.5,
+        352.5
+      ]
+    },
+    "explain-01": {
+      "scale": 0.95,
+      "offset": [
+        104.82500000000002,
+        33.90000000000009
+      ],
+      "source_top_px": 18,
+      "source_sole_px": 998,
+      "source_shoes_x_px": [
+        196.5,
+        256.5
+      ],
+      "aligned_shoes_x_px": [
+        287.0,
+        351.5
+      ]
+    },
+    "explain-02": {
+      "scale": 0.95,
+      "offset": [
+        -250.94999999999993,
+        33.90000000000009
+      ],
+      "source_top_px": 17,
+      "source_sole_px": 998,
+      "source_shoes_x_px": [
+        570.5,
+        631.5
+      ],
+      "aligned_shoes_x_px": [
+        287.0,
+        352.0
+      ]
+    },
+    "explain-03": {
+      "scale": 0.95,
+      "offset": [
+        -608.15,
+        33.90000000000009
+      ],
+      "source_top_px": 17,
+      "source_sole_px": 998,
+      "source_shoes_x_px": [
+        946.5,
+        1007.5
+      ],
+      "aligned_shoes_x_px": [
+        287.0,
+        352.0
+      ]
+    },
+    "explain-04": {
+      "scale": 0.95,
+      "offset": [
+        -965.5874999999999,
+        33.90000000000009
+      ],
+      "source_top_px": 17,
+      "source_sole_px": 998,
+      "source_shoes_x_px": [
+        1323.0,
+        1383.5
+      ],
+      "aligned_shoes_x_px": [
+        287.5,
+        352.0
+      ]
+    },
+    "bow-01": {
+      "scale": 0.938,
+      "offset": [
+        117.1575,
+        39.31000000000006
+      ],
+      "source_top_px": 19,
+      "source_sole_px": 1005,
+      "source_shoes_x_px": [
+        189.0,
+        243.5
+      ],
+      "aligned_shoes_x_px": [
+        288.0,
+        350.5
+      ]
+    },
+    "bow-02": {
+      "scale": 0.938,
+      "offset": [
+        -229.19899999999996,
+        39.31000000000006
+      ],
+      "source_top_px": 39,
+      "source_sole_px": 1005,
+      "source_shoes_x_px": [
+        558.5,
+        612.5
+      ],
+      "aligned_shoes_x_px": [
+        287.0,
+        350.5
+      ]
+    },
+    "bow-03": {
+      "scale": 0.938,
+      "offset": [
+        -572.507,
+        39.31000000000006
+      ],
+      "source_top_px": 84,
+      "source_sole_px": 1005,
+      "source_shoes_x_px": [
+        924.5,
+        978.5
+      ],
+      "aligned_shoes_x_px": [
+        287.0,
+        350.5
+      ]
+    },
+    "bow-04": {
+      "scale": 0.938,
+      "offset": [
+        -915.8149999999998,
+        39.31000000000006
+      ],
+      "source_top_px": 60,
+      "source_sole_px": 1005,
+      "source_shoes_x_px": [
+        1290.5,
+        1344.5
+      ],
+      "aligned_shoes_x_px": [
+        287.0,
+        350.5
+      ]
+    },
+    "shift-01": {
+      "scale": 0.961,
+      "offset": [
+        116.268,
+        30.610000000000014
+      ],
+      "source_top_px": 20,
+      "source_sole_px": 990,
+      "source_shoes_x_px": [
+        178.0,
+        246.0
+      ],
+      "aligned_shoes_x_px": [
+        287.0,
+        352.5
+      ]
+    },
+    "shift-02": {
+      "scale": 0.961,
+      "offset": [
+        -244.58749999999998,
+        29.649
+      ],
+      "source_top_px": 20,
+      "source_sole_px": 991,
+      "source_shoes_x_px": [
+        552.5,
+        622.5
+      ],
+      "aligned_shoes_x_px": [
+        286.5,
+        352.5
+      ]
+    },
+    "shift-03": {
+      "scale": 0.961,
+      "offset": [
+        -583.8204999999999,
+        29.649
+      ],
+      "source_top_px": 20,
+      "source_sole_px": 991,
+      "source_shoes_x_px": [
+        906.5,
+        974.5
+      ],
+      "aligned_shoes_x_px": [
+        286.5,
+        352.5
+      ]
+    },
+    "shift-04": {
+      "scale": 0.961,
+      "offset": [
+        -934.105,
+        29.649
+      ],
+      "source_top_px": 21,
+      "source_sole_px": 991,
+      "source_shoes_x_px": [
+        1269.5,
+        1340.5
+      ],
+      "aligned_shoes_x_px": [
+        286.5,
+        352.5
+      ]
+    }
+  }
+}

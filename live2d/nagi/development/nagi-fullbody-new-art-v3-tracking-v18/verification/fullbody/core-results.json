@@ -1,0 +1,839 @@
+{
+  "app": "Cubism Core",
+  "fps": 24,
+  "camera_input": "simulated inputs, fixed view at 640 x 960",
+  "mac_vtube_studio": "not tested",
+  "physical_camera": "not tested",
+  "physical_microphone": "not tested",
+  "comparison_baselines": [
+    "nagi-fullbody-temple-v17",
+    "nagi-fullbody-new-art-v3-tracking-v17"
+  ],
+  "public_shift": "no shift motion; show idle with shared face input",
+  "motion_results": [
+    {
+      "motion": "wave",
+      "label": "あいさつ",
+      "expression": "安心して笑う",
+      "frame": 0,
+      "count": 93,
+      "new_duration": 2.7,
+      "public_duration": 2.7,
+      "checkpoints": [
+        0,
+        17,
+        41,
+        77,
+        85
+      ],
+      "foot_contact": {
+        "screen_left": {
+          "xy_at_idle": [
+            289.5,
+            920.0
+          ],
+          "max_x_delta_px": 0.5,
+          "max_y_delta_px": 0.0
+        },
+        "screen_right": {
+          "xy_at_idle": [
+            349.0,
+            920.0
+          ],
+          "max_x_delta_px": 0.0,
+          "max_y_delta_px": 0.0
+        }
+      },
+      "expression_checkpoints": [
+        {
+          "frame": 0,
+          "time_after_trigger_sec": -0.5,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 456,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0.0,
+            "ParamAngleY": 0.0,
+            "ParamAngleZ": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 17,
+          "time_after_trigger_sec": 0.2083,
+          "pose_input_core": 2,
+          "expression_effect_pixels": 455,
+          "left_xy": [
+            289.0,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 2,
+            "ParamAngleX": 0.10204143353117238,
+            "ParamAngleY": 0.04296481411838838,
+            "ParamAngleZ": 0.024895578740885976,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.006981782294238111,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.026061645578570682,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 41,
+          "time_after_trigger_sec": 1.2083,
+          "pose_input_core": 32,
+          "expression_effect_pixels": 385,
+          "left_xy": [
+            289.0,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 32,
+            "ParamAngleX": 1.1970650078443539,
+            "ParamAngleY": 0.5040273717239385,
+            "ParamAngleZ": 1.7277916089671694,
+            "ParamEyeLOpen": 0.8732837927143932,
+            "ParamEyeROpen": 0.6456801027334016,
+            "ParamEyeBallX": 0.08190444790514,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 0.0745257580427656,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 77,
+          "time_after_trigger_sec": 2.7083,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 456,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": -1.3958737731683482e-47,
+            "ParamAngleY": -5.877363255445678e-48,
+            "ParamAngleZ": 3.306016831188193e-48,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -9.550715290099225e-49,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 6.513814696312048e-33,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 85,
+          "time_after_trigger_sec": 3.0417,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 456,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": -1.3958737731683482e-47,
+            "ParamAngleY": -5.877363255445678e-48,
+            "ParamAngleZ": 3.306016831188193e-48,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -9.550715290099225e-49,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.15,
+            "ParamBrowRY": 0.13,
+            "ParamEyeLSmile": 0.68,
+            "ParamEyeRSmile": 0.68,
+            "ParamMouthOpenY": 6.513814696312048e-33,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.77,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        }
+      ],
+      "max_foreground_outline_difference_from_v17_px": 372,
+      "max_difference_below_y260_from_v17_px": 0,
+      "max_difference_outside_collar_roi_from_v17_px": 0,
+      "start_equals_first_post_frame": true,
+      "start_equals_final_frame": true
+    },
+    {
+      "motion": "explain",
+      "label": "説明",
+      "expression": "少し考える",
+      "frame": 93,
+      "count": 96,
+      "new_duration": 2.8,
+      "public_duration": 2.2,
+      "checkpoints": [
+        0,
+        17,
+        42,
+        80,
+        88
+      ],
+      "foot_contact": {
+        "screen_left": {
+          "xy_at_idle": [
+            289.5,
+            920.0
+          ],
+          "max_x_delta_px": 0.0,
+          "max_y_delta_px": 0.0
+        },
+        "screen_right": {
+          "xy_at_idle": [
+            349.0,
+            920.0
+          ],
+          "max_x_delta_px": 0.0,
+          "max_y_delta_px": 0.0
+        }
+      },
+      "expression_checkpoints": [
+        {
+          "frame": 0,
+          "time_after_trigger_sec": -0.5,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 343,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0.0,
+            "ParamAngleY": 0.0,
+            "ParamAngleZ": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": -0.55,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": -0.16,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 1,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 17,
+          "time_after_trigger_sec": 0.2083,
+          "pose_input_core": 74,
+          "expression_effect_pixels": 341,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 74,
+            "ParamAngleX": 0.09187656324156099,
+            "ParamAngleY": 0.038684868733288844,
+            "ParamAngleZ": 0.02236855689495147,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.006286291169159436,
+            "ParamEyeBallY": -0.55,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.02426678976351155,
+            "ParamMouthForm": -0.16,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 1,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 42,
+          "time_after_trigger_sec": 1.25,
+          "pose_input_core": 104,
+          "expression_effect_pixels": 305,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 104,
+            "ParamAngleX": 1.2198455294806148,
+            "ParamAngleY": 0.5136191703076273,
+            "ParamAngleZ": 1.7247764148585576,
+            "ParamEyeLOpen": 0.86453366041504,
+            "ParamEyeROpen": 0.6301390522854611,
+            "ParamEyeBallX": 0.08346311517498943,
+            "ParamEyeBallY": -0.55,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.002035649717329811,
+            "ParamMouthForm": -0.16,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 1,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 80,
+          "time_after_trigger_sec": 2.8333,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 343,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": -1.3958737731683482e-47,
+            "ParamAngleY": -5.877363255445678e-48,
+            "ParamAngleZ": 3.306016831188193e-48,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -9.550715290099225e-49,
+            "ParamEyeBallY": -0.55,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 2.9370955342351635e-37,
+            "ParamMouthForm": -0.16,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 1,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 88,
+          "time_after_trigger_sec": 3.1667,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 343,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": -1.3958737731683482e-47,
+            "ParamAngleY": -5.877363255445678e-48,
+            "ParamAngleZ": 3.306016831188193e-48,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -9.550715290099225e-49,
+            "ParamEyeBallY": -0.55,
+            "ParamBrowLY": -0.38,
+            "ParamBrowRY": 0.56,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 2.9370955342351635e-37,
+            "ParamMouthForm": -0.16,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 1,
+            "ParamNagiSurprise": 0
+          }
+        }
+      ],
+      "max_foreground_outline_difference_from_v17_px": 372,
+      "max_difference_below_y260_from_v17_px": 0,
+      "max_difference_outside_collar_roi_from_v17_px": 0,
+      "start_equals_first_post_frame": true,
+      "start_equals_final_frame": true
+    },
+    {
+      "motion": "bow",
+      "label": "お礼",
+      "expression": "微笑む",
+      "frame": 189,
+      "count": 92,
+      "new_duration": 2.6666666666666665,
+      "public_duration": 2.1,
+      "checkpoints": [
+        0,
+        17,
+        41,
+        76,
+        84
+      ],
+      "foot_contact": {
+        "screen_left": {
+          "xy_at_idle": [
+            289.5,
+            920.0
+          ],
+          "max_x_delta_px": 0.5,
+          "max_y_delta_px": 0.0
+        },
+        "screen_right": {
+          "xy_at_idle": [
+            349.0,
+            920.0
+          ],
+          "max_x_delta_px": 0.0,
+          "max_y_delta_px": 0.0
+        }
+      },
+      "expression_checkpoints": [
+        {
+          "frame": 0,
+          "time_after_trigger_sec": -0.5,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 433,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0.0,
+            "ParamAngleY": 0.0,
+            "ParamAngleZ": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 17,
+          "time_after_trigger_sec": 0.2083,
+          "pose_input_core": 131,
+          "expression_effect_pixels": 446,
+          "left_xy": [
+            290.0,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 131,
+            "ParamAngleX": 0.10575766828197761,
+            "ParamAngleY": 0.044529544539780044,
+            "ParamAngleZ": 0.025821713188247983,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0072360509877142576,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.02670404504343397,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 41,
+          "time_after_trigger_sec": 1.2083,
+          "pose_input_core": 161,
+          "expression_effect_pixels": 367,
+          "left_xy": [
+            290.0,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 161,
+            "ParamAngleX": 1.0793326081521006,
+            "ParamAngleY": 0.4544558350114109,
+            "ParamAngleZ": 1.7421834703580041,
+            "ParamEyeLOpen": 0.9115500672893021,
+            "ParamEyeROpen": 0.720861929584161,
+            "ParamEyeBallX": 0.07384907318935427,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 0.07493903352098093,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 76,
+          "time_after_trigger_sec": 2.6667,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 433,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": -1.3958737731683482e-47,
+            "ParamAngleY": -5.877363255445678e-48,
+            "ParamAngleZ": 3.306016831188193e-48,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -9.550715290099225e-49,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 8.673880110183459e-33,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 84,
+          "time_after_trigger_sec": 3.0,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 433,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": -1.3958737731683482e-47,
+            "ParamAngleY": -5.877363255445678e-48,
+            "ParamAngleZ": 3.306016831188193e-48,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -9.550715290099225e-49,
+            "ParamEyeBallY": 0,
+            "ParamBrowLY": 0.11,
+            "ParamBrowRY": 0.11,
+            "ParamEyeLSmile": 0.47,
+            "ParamEyeRSmile": 0.47,
+            "ParamMouthOpenY": 8.673880110183459e-33,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0.9,
+            "ParamNagiThoughtLip": 0,
+            "ParamNagiSurprise": 0
+          }
+        }
+      ],
+      "max_foreground_outline_difference_from_v17_px": 372,
+      "max_difference_below_y260_from_v17_px": 0,
+      "max_difference_outside_collar_roi_from_v17_px": 0,
+      "start_equals_first_post_frame": true,
+      "start_equals_final_frame": true
+    },
+    {
+      "motion": "shift",
+      "label": "左右の重心移動",
+      "expression": "少し困る",
+      "frame": 281,
+      "count": 110,
+      "new_duration": 3.4,
+      "public_duration": 0,
+      "checkpoints": [
+        0,
+        17,
+        49,
+        94,
+        102
+      ],
+      "foot_contact": {
+        "screen_left": {
+          "xy_at_idle": [
+            289.5,
+            920.0
+          ],
+          "max_x_delta_px": 0.0,
+          "max_y_delta_px": 0.0
+        },
+        "screen_right": {
+          "xy_at_idle": [
+            349.0,
+            920.0
+          ],
+          "max_x_delta_px": 0.0,
+          "max_y_delta_px": 0.0
+        }
+      },
+      "expression_checkpoints": [
+        {
+          "frame": 0,
+          "time_after_trigger_sec": -0.5,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 336,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": 0.0,
+            "ParamAngleY": 0.0,
+            "ParamAngleZ": 0.0,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0,
+            "ParamEyeBallY": 0.2,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.0,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 0.56,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 17,
+          "time_after_trigger_sec": 0.2083,
+          "pose_input_core": 188,
+          "expression_effect_pixels": 353,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 188,
+            "ParamAngleX": 0.05223352580974363,
+            "ParamAngleY": 0.02199306349883943,
+            "ParamAngleZ": 0.01260390358868364,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": 0.0035738728185614067,
+            "ParamEyeBallY": 0.2,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.016554792116903135,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 0.56,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 49,
+          "time_after_trigger_sec": 1.5417,
+          "pose_input_core": 218,
+          "expression_effect_pixels": 309,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 218,
+            "ParamAngleX": 1.072786590267396,
+            "ParamAngleY": 0.45169961695469313,
+            "ParamAngleZ": 1.7429273657182016,
+            "ParamEyeLOpen": 0.9133608899866994,
+            "ParamEyeROpen": 0.7247584543496444,
+            "ParamEyeBallX": 0.07340118775513763,
+            "ParamEyeBallY": 0.2,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 0.011156850308945388,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 0.56,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 94,
+          "time_after_trigger_sec": 3.4167,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 336,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": -1.3958737731683482e-47,
+            "ParamAngleY": -5.877363255445678e-48,
+            "ParamAngleZ": 3.306016831188193e-48,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -9.550715290099225e-49,
+            "ParamEyeBallY": 0.2,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 4.2607530766787165e-34,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 0.56,
+            "ParamNagiSurprise": 0
+          }
+        },
+        {
+          "frame": 102,
+          "time_after_trigger_sec": 3.75,
+          "pose_input_core": 0,
+          "expression_effect_pixels": 336,
+          "left_xy": [
+            289.5,
+            920
+          ],
+          "right_xy": [
+            349.0,
+            920
+          ],
+          "input": {
+            "ParamNagiTrackingFrame": 0,
+            "ParamAngleX": -1.3958737731683482e-47,
+            "ParamAngleY": -5.877363255445678e-48,
+            "ParamAngleZ": 3.306016831188193e-48,
+            "ParamEyeLOpen": 1.0,
+            "ParamEyeROpen": 1.0,
+            "ParamEyeBallX": -9.550715290099225e-49,
+            "ParamEyeBallY": 0.2,
+            "ParamBrowLY": 0.63,
+            "ParamBrowRY": 0.27,
+            "ParamEyeLSmile": 0,
+            "ParamEyeRSmile": 0,
+            "ParamMouthOpenY": 4.2607530766787165e-34,
+            "ParamMouthForm": 0,
+            "ParamMouthSmile": 0,
+            "ParamNagiThoughtLip": 0.56,
+            "ParamNagiSurprise": 0
+          }
+        }
+      ],
+      "max_foreground_outline_difference_from_v17_px": 372,
+      "max_difference_below_y260_from_v17_px": 0,
+      "max_difference_outside_collar_roi_from_v17_px": 0,
+      "start_equals_first_post_frame": true,
+      "start_equals_final_frame": true
+    }
+  ]
+}

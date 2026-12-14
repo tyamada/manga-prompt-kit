@@ -1,0 +1,295 @@
+{
+  "fps": 30,
+  "hand_and_wrist_px": [
+    {
+      "frame": 47,
+      "v27_hand_xy": [
+        210.0,
+        221.0
+      ],
+      "v28_hand_xy": [
+        210.0,
+        221.0
+      ],
+      "v27_wrist_xy": [
+        210.0,
+        259
+      ],
+      "v28_wrist_xy": [
+        210.0,
+        259
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 48,
+      "v27_hand_xy": [
+        209.0,
+        232.0
+      ],
+      "v28_hand_xy": [
+        209.0,
+        232.0
+      ],
+      "v27_wrist_xy": [
+        210.0,
+        269
+      ],
+      "v28_wrist_xy": [
+        210.0,
+        269
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 49,
+      "v27_hand_xy": [
+        208.0,
+        247.0
+      ],
+      "v28_hand_xy": [
+        208.0,
+        247.0
+      ],
+      "v27_wrist_xy": [
+        212.0,
+        282
+      ],
+      "v28_wrist_xy": [
+        212.0,
+        282
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 50,
+      "v27_hand_xy": [
+        208.0,
+        261.0
+      ],
+      "v28_hand_xy": [
+        208.0,
+        261.0
+      ],
+      "v27_wrist_xy": [
+        218.0,
+        293
+      ],
+      "v28_wrist_xy": [
+        218.0,
+        293
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 51,
+      "v27_hand_xy": [
+        205.0,
+        271.0
+      ],
+      "v28_hand_xy": [
+        205.0,
+        271.0
+      ],
+      "v27_wrist_xy": [
+        219.0,
+        301
+      ],
+      "v28_wrist_xy": [
+        219.0,
+        301
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 52,
+      "v27_hand_xy": [
+        194.0,
+        274.0
+      ],
+      "v28_hand_xy": [
+        194.0,
+        274.0
+      ],
+      "v27_wrist_xy": [
+        212.0,
+        301
+      ],
+      "v28_wrist_xy": [
+        212.0,
+        301
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 53,
+      "v27_hand_xy": [
+        179.0,
+        277.0
+      ],
+      "v28_hand_xy": [
+        179.0,
+        277.0
+      ],
+      "v27_wrist_xy": [
+        198.0,
+        302
+      ],
+      "v28_wrist_xy": [
+        198.0,
+        302
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 54,
+      "v27_hand_xy": [
+        163.0,
+        280.0
+      ],
+      "v28_hand_xy": [
+        163.0,
+        280.0
+      ],
+      "v27_wrist_xy": [
+        179.5,
+        302
+      ],
+      "v28_wrist_xy": [
+        179.5,
+        302
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 55,
+      "v27_hand_xy": [
+        150.0,
+        281.0
+      ],
+      "v28_hand_xy": [
+        150.0,
+        281.0
+      ],
+      "v27_wrist_xy": [
+        165.0,
+        302
+      ],
+      "v28_wrist_xy": [
+        165.0,
+        302
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 56,
+      "v27_hand_xy": [
+        132.0,
+        287.0
+      ],
+      "v28_hand_xy": [
+        132.0,
+        287.0
+      ],
+      "v27_wrist_xy": [
+        136.0,
+        306
+      ],
+      "v28_wrist_xy": [
+        136.0,
+        306
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 57,
+      "v27_hand_xy": [
+        114.0,
+        301.0
+      ],
+      "v28_hand_xy": [
+        114.0,
+        301.0
+      ],
+      "v27_wrist_xy": [
+        97.0,
+        322
+      ],
+      "v28_wrist_xy": [
+        97.0,
+        322
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 58,
+      "v27_hand_xy": [
+        99.0,
+        325.0
+      ],
+      "v28_hand_xy": [
+        99.0,
+        325.0
+      ],
+      "v27_wrist_xy": [
+        79.0,
+        349
+      ],
+      "v28_wrist_xy": [
+        79.0,
+        349
+      ],
+      "hand_mask_iou_pct": 100.0
+    },
+    {
+      "frame": 59,
+      "v27_hand_xy": [
+        90.0,
+        350.0
+      ],
+      "v28_hand_xy": [
+        90.0,
+        350.0
+      ],
+      "v27_wrist_xy": [
+        75.0,
+        380
+      ],
+      "v28_wrist_xy": [
+        75.0,
+        380
+      ],
+      "hand_mask_iou_pct": 100.0
+    }
+  ],
+  "shoulder_roi_xyxy": [
+    237,
+    223,
+    268,
+    285
+  ],
+  "frame_51_shoulder": {
+    "v27": {
+      "iou_pct": 39.68,
+      "edge_mean_px": 15.34,
+      "edge_p95_px": 18.32,
+      "edge_max_px": 20.25
+    },
+    "v28": {
+      "iou_pct": 94.41,
+      "edge_mean_px": 2.01,
+      "edge_p95_px": 5.0,
+      "edge_max_px": 5.83
+    }
+  },
+  "fold_roi_xyxy": [
+    205,
+    316,
+    235,
+    340
+  ],
+  "frame_53_fold_edge_pixels": {
+    "v27": 154,
+    "v28": 117
+  }
+}

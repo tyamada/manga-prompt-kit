@@ -1,0 +1,52 @@
+{
+  "Version": 3,
+  "Meta": {
+    "Duration": 3.2,
+    "Fps": 30,
+    "Loop": false,
+    "AreBeziersRestricted": false,
+    "CurveCount": 1,
+    "TotalSegmentCount": 4,
+    "TotalPointCount": 13,
+    "UserDataCount": 0,
+    "TotalUserDataSize": 0
+  },
+  "Curves": [
+    {
+      "Target": "Parameter",
+      "Id": "ParamAngleX",
+      "Segments": [
+        0,
+        0,
+        1,
+        0.25,
+        0,
+        0.55,
+        -16,
+        0.8,
+        -16,
+        1,
+        1.05,
+        -16,
+        1.35,
+        0,
+        1.6,
+        0,
+        1,
+        1.8500000000000003,
+        0,
+        2.1500000000000004,
+        16,
+        2.4000000000000004,
+        16,
+        1,
+        2.6500000000000004,
+        16,
+        2.95,
+        0,
+        3.2,
+        0
+      ]
+    }
+  ]
+}

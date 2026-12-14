@@ -1,0 +1,24 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "nagi-fullbody-new-art-v3-bow-rig-v4.moc3",
+    "Textures": [
+      "texture_0.png",
+      "texture_1.png",
+      "texture_2.png",
+      "texture_3.png",
+      "texture_4.png"
+    ],
+    "Motions": {
+      "Bow": [
+        {
+          "File": "bow.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [],
+  "HitAreas": []
+}

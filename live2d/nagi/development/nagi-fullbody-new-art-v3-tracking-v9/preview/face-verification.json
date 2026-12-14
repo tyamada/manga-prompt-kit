@@ -1,0 +1,439 @@
+{
+  "directions": [
+    {
+      "angle_x": -16,
+      "cheek_jaw_delta_x_px": [
+        0.02,
+        2.42,
+        0.14,
+        1.55
+      ],
+      "outer_hair_edges_by_y": {
+        "art": {
+          "80": [
+            260,
+            370
+          ],
+          "115": [
+            247,
+            377
+          ],
+          "150": [
+            249,
+            382
+          ]
+        },
+        "v8": {
+          "80": [
+            262,
+            362
+          ],
+          "115": [
+            250,
+            370
+          ],
+          "150": [
+            247,
+            376
+          ]
+        },
+        "v9": {
+          "80": [
+            260,
+            366
+          ],
+          "115": [
+            249,
+            376
+          ],
+          "150": [
+            248,
+            381
+          ]
+        }
+      },
+      "outer_hair_abs_error_sum_px": {
+        "v8": 28,
+        "v9": 9
+      },
+      "cheek_jaw_chin_sample_max_rgb_delta": [
+        72,
+        193,
+        43,
+        173,
+        9
+      ]
+    },
+    {
+      "angle_x": -8,
+      "cheek_jaw_delta_x_px": [
+        0.93,
+        0.8,
+        0.63,
+        0.3
+      ],
+      "outer_hair_edges_by_y": {
+        "art": {
+          "80": [
+            271,
+            371
+          ],
+          "115": [
+            254,
+            380
+          ],
+          "150": [
+            255,
+            383
+          ]
+        },
+        "v8": {
+          "80": [
+            264,
+            367
+          ],
+          "115": [
+            253,
+            378
+          ],
+          "150": [
+            250,
+            384
+          ]
+        },
+        "v9": {
+          "80": [
+            268,
+            369
+          ],
+          "115": [
+            256,
+            381
+          ],
+          "150": [
+            253,
+            385
+          ]
+        }
+      },
+      "outer_hair_abs_error_sum_px": {
+        "v8": 20,
+        "v9": 12
+      },
+      "cheek_jaw_chin_sample_max_rgb_delta": [
+        146,
+        135,
+        83,
+        40,
+        3
+      ]
+    },
+    {
+      "angle_x": 0,
+      "cheek_jaw_delta_x_px": [
+        0.24,
+        -0.89,
+        0.25,
+        -0.51
+      ],
+      "outer_hair_edges_by_y": {
+        "art": {
+          "80": [
+            267,
+            367
+          ],
+          "115": [
+            257,
+            380
+          ],
+          "150": [
+            255,
+            385
+          ]
+        },
+        "v8": {
+          "80": [
+            268,
+            371
+          ],
+          "115": [
+            257,
+            382
+          ],
+          "150": [
+            253,
+            386
+          ]
+        },
+        "v9": {
+          "80": [
+            267,
+            369
+          ],
+          "115": [
+            257,
+            380
+          ],
+          "150": [
+            254,
+            385
+          ]
+        }
+      },
+      "outer_hair_abs_error_sum_px": {
+        "v8": 10,
+        "v9": 3
+      },
+      "cheek_jaw_chin_sample_max_rgb_delta": [
+        50,
+        167,
+        34,
+        68,
+        3
+      ]
+    },
+    {
+      "angle_x": 8,
+      "cheek_jaw_delta_x_px": [
+        -0.72,
+        -1.77,
+        -0.39,
+        -1.0
+      ],
+      "outer_hair_edges_by_y": {
+        "art": {
+          "80": [
+            262,
+            365
+          ],
+          "115": [
+            252,
+            380
+          ],
+          "150": [
+            250,
+            382
+          ]
+        },
+        "v8": {
+          "80": [
+            268,
+            371
+          ],
+          "115": [
+            256,
+            383
+          ],
+          "150": [
+            253,
+            386
+          ]
+        },
+        "v9": {
+          "80": [
+            264,
+            369
+          ],
+          "115": [
+            253,
+            379
+          ],
+          "150": [
+            250,
+            383
+          ]
+        }
+      },
+      "outer_hair_abs_error_sum_px": {
+        "v8": 26,
+        "v9": 9
+      },
+      "cheek_jaw_chin_sample_max_rgb_delta": [
+        109,
+        218,
+        46,
+        130,
+        14
+      ]
+    },
+    {
+      "angle_x": 16,
+      "cheek_jaw_delta_x_px": [
+        -0.94,
+        -0.17,
+        -0.76,
+        -0.32
+      ],
+      "outer_hair_edges_by_y": {
+        "art": {
+          "80": [
+            265,
+            376
+          ],
+          "115": [
+            255,
+            389
+          ],
+          "150": [
+            253,
+            389
+          ]
+        },
+        "v8": {
+          "80": [
+            274,
+            375
+          ],
+          "115": [
+            263,
+            389
+          ],
+          "150": [
+            258,
+            393
+          ]
+        },
+        "v9": {
+          "80": [
+            268,
+            375
+          ],
+          "115": [
+            258,
+            389
+          ],
+          "150": [
+            255,
+            393
+          ]
+        }
+      },
+      "outer_hair_abs_error_sum_px": {
+        "v8": 27,
+        "v9": 13
+      },
+      "cheek_jaw_chin_sample_max_rgb_delta": [
+        100,
+        40,
+        80,
+        60,
+        23
+      ]
+    }
+  ],
+  "eyes_isolated": [
+    {
+      "angle_x": -16,
+      "eyes_closed_half_open": [
+        {
+          "pixels": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "pixels": 113,
+          "width": 46,
+          "height": 5
+        },
+        {
+          "pixels": 224,
+          "width": 46,
+          "height": 9
+        }
+      ]
+    },
+    {
+      "angle_x": -8,
+      "eyes_closed_half_open": [
+        {
+          "pixels": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "pixels": 138,
+          "width": 56,
+          "height": 5
+        },
+        {
+          "pixels": 271,
+          "width": 57,
+          "height": 9
+        }
+      ]
+    },
+    {
+      "angle_x": 0,
+      "eyes_closed_half_open": [
+        {
+          "pixels": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "pixels": 165,
+          "width": 63,
+          "height": 5
+        },
+        {
+          "pixels": 324,
+          "width": 64,
+          "height": 10
+        }
+      ]
+    },
+    {
+      "angle_x": 8,
+      "eyes_closed_half_open": [
+        {
+          "pixels": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "pixels": 136,
+          "width": 61,
+          "height": 5
+        },
+        {
+          "pixels": 271,
+          "width": 62,
+          "height": 10
+        }
+      ]
+    },
+    {
+      "angle_x": 16,
+      "eyes_closed_half_open": [
+        {
+          "pixels": 0,
+          "width": 0,
+          "height": 0
+        },
+        {
+          "pixels": 112,
+          "width": 43,
+          "height": 5
+        },
+        {
+          "pixels": 220,
+          "width": 44,
+          "height": 10
+        }
+      ]
+    }
+  ],
+  "front_surprise_mouth": {
+    "v8": {
+      "pixels": 40,
+      "width": 13,
+      "height": 4
+    },
+    "v9": {
+      "pixels": 56,
+      "width": 8,
+      "height": 10
+    }
+  },
+  "outline_method": "Skin-to-ink crossings at cheeks/jaw, plus RGB samples around all five landmarks."
+}

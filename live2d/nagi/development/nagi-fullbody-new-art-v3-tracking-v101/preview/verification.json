@@ -1,0 +1,72 @@
+{
+  "return_gap_width_px": {
+    "frames": [
+      54,
+      55,
+      56
+    ],
+    "image_row": 389,
+    "v100": [
+      0,
+      11,
+      9
+    ],
+    "v101": [
+      4,
+      7,
+      9
+    ]
+  },
+  "return_hair_boundary_change_pixels": {
+    "frames": [
+      53,
+      54,
+      55,
+      56
+    ],
+    "v100": [
+      116,
+      348,
+      235
+    ],
+    "v101": [
+      483,
+      619,
+      291
+    ]
+  },
+  "fps": 30,
+  "rendered_frames": 106,
+  "key_1_77_s_identical": true,
+  "idle_restored": true,
+  "shoe_pixels_equal": true,
+  "motion_curves_identical": true,
+  "changed_frames": [
+    {
+      "frame": 54,
+      "time_s": 1.8,
+      "changed_pixels": 993,
+      "bounds_xyxy": [
+        212,
+        374,
+        248,
+        429
+      ],
+      "hand_center_identical": true,
+      "wrist_identical": true
+    },
+    {
+      "frame": 55,
+      "time_s": 1.8333,
+      "changed_pixels": 454,
+      "bounds_xyxy": [
+        210,
+        371,
+        232,
+        415
+      ],
+      "hand_center_identical": true,
+      "wrist_identical": true
+    }
+  ]
+}

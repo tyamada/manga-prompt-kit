@@ -1,0 +1,71 @@
+{
+  "fps": 60,
+  "samples": 161,
+  "key_frame": 116,
+  "left_roi": [
+    225,
+    241,
+    270,
+    278
+  ],
+  "right_roi": [
+    374,
+    241,
+    434,
+    278
+  ],
+  "bow04_shoulder_metrics": {
+    "63": {
+      "screen_left": {
+        "iou_pct": 85.42,
+        "edge_mean_px": 4.53,
+        "edge_p95_px": 5.1,
+        "edge_max_px": 5.83
+      },
+      "screen_right": {
+        "iou_pct": 80.58,
+        "edge_mean_px": 6.23,
+        "edge_p95_px": 7.62,
+        "edge_max_px": 8.0
+      }
+    },
+    "64": {
+      "screen_left": {
+        "iou_pct": 99.27,
+        "edge_mean_px": 0.18,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 1.0
+      },
+      "screen_right": {
+        "iou_pct": 97.6,
+        "edge_mean_px": 0.61,
+        "edge_p95_px": 1.0,
+        "edge_max_px": 2.0
+      }
+    }
+  },
+  "face_and_ear_pixels_match": true,
+  "hair_and_lower_pixels_match_below_y300": true,
+  "stripe_counts_match_all_frames": true,
+  "unchanged_pixel_samples": {
+    "0": true,
+    "26": true,
+    "48": true,
+    "62": true,
+    "70": true,
+    "74": true,
+    "100": true,
+    "104": true,
+    "128": true,
+    "136": true,
+    "140": true,
+    "160": true
+  },
+  "max_hem_y_delta_px": 0,
+  "max_sole_xy_delta_px": 0.0,
+  "idle_return_frame_v64": 140,
+  "changed_frame_range": [
+    108,
+    125
+  ]
+}

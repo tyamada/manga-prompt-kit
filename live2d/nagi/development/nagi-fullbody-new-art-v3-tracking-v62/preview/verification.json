@@ -1,0 +1,50 @@
+{
+  "fps": 60,
+  "samples": 161,
+  "comparison_frames": [
+    70,
+    100
+  ],
+  "drawn_lid_pixels": {
+    "61": {
+      "open_lid_pixels": [
+        20,
+        42
+      ],
+      "closed_lid_pixels": [
+        111,
+        124
+      ]
+    },
+    "62": {
+      "open_lid_pixels": [
+        0,
+        0
+      ],
+      "closed_lid_pixels": [
+        124,
+        126
+      ]
+    }
+  },
+  "ears_and_shoulders_pixels_match": true,
+  "stripe_counts_match_All_frames": true,
+  "unchanged_pixel_samples": {
+    "0": true,
+    "26": true,
+    "48": true,
+    "56": true,
+    "74": true,
+    "94": true,
+    "116": true,
+    "140": true,
+    "160": true
+  },
+  "max_hem_y_delta_px": 0,
+  "max_sole_xy_delta_px": 0.0,
+  "idle_return_frame_v62": 140,
+  "changed_frame_range": [
+    57,
+    115
+  ]
+}

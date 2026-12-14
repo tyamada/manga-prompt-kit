@@ -1,0 +1,36 @@
+{
+  "fps": 30,
+  "rendered_frames": 106,
+  "key_1_77_s_identical": true,
+  "idle_restored": true,
+  "shoe_pixels_equal": true,
+  "motion_curves_identical": true,
+  "changed_frames": [
+    {
+      "frame": 55,
+      "time_s": 1.8333,
+      "changed_pixels": 374,
+      "bounds_xyxy": [
+        204,
+        365,
+        230,
+        413
+      ],
+      "hand_center_identical": true,
+      "wrist_identical": true
+    },
+    {
+      "frame": 56,
+      "time_s": 1.8667,
+      "changed_pixels": 256,
+      "bounds_xyxy": [
+        202,
+        377,
+        222,
+        408
+      ],
+      "hand_center_identical": true,
+      "wrist_identical": true
+    }
+  ]
+}

@@ -1,0 +1,265 @@
+{
+  "comparison_rgb_threshold_both_images": 19,
+  "arms_at_keys": {
+    "wave-01": {
+      "frame": 8,
+      "seconds": 0.26666666666666666,
+      "v31": {
+        "iou_pct": 89.7,
+        "edge_mean_px": 3.07,
+        "edge_p95_px": 7.07,
+        "edge_max_px": 12.37
+      },
+      "v32": {
+        "iou_pct": 89.7,
+        "edge_mean_px": 3.07,
+        "edge_p95_px": 7.07,
+        "edge_max_px": 12.37
+      }
+    },
+    "wave-02": {
+      "frame": 29,
+      "seconds": 0.9666666666666667,
+      "v31": {
+        "iou_pct": 96.85,
+        "edge_mean_px": 1.28,
+        "edge_p95_px": 5.0,
+        "edge_max_px": 6.08
+      },
+      "v32": {
+        "iou_pct": 96.85,
+        "edge_mean_px": 1.28,
+        "edge_p95_px": 5.0,
+        "edge_max_px": 6.08
+      }
+    },
+    "wave-03": {
+      "frame": 46,
+      "seconds": 1.5333333333333334,
+      "v31": {
+        "iou_pct": 97.4,
+        "edge_mean_px": 0.56,
+        "edge_p95_px": 2.83,
+        "edge_max_px": 5.1
+      },
+      "v32": {
+        "iou_pct": 97.4,
+        "edge_mean_px": 0.56,
+        "edge_p95_px": 2.83,
+        "edge_max_px": 5.1
+      }
+    },
+    "wave-04": {
+      "frame": 51,
+      "seconds": 1.7,
+      "v31": {
+        "iou_pct": 90.54,
+        "edge_mean_px": 2.08,
+        "edge_p95_px": 7.0,
+        "edge_max_px": 17.2
+      },
+      "v32": {
+        "iou_pct": 90.54,
+        "edge_mean_px": 2.08,
+        "edge_p95_px": 7.0,
+        "edge_max_px": 17.2
+      }
+    }
+  },
+  "changed_frames_over_one_level": [
+    48,
+    49,
+    50,
+    51,
+    52,
+    53,
+    54
+  ],
+  "max_rgb_delta_at_controls": {
+    "0": 0,
+    "8": 0,
+    "29": 0,
+    "46": 0,
+    "60": 0,
+    "82": 0
+  },
+  "other_motion_controls": {
+    "explain": {
+      "frames": 86,
+      "max_channel_delta": 0
+    },
+    "bow": {
+      "frames": 82,
+      "max_channel_delta": 0
+    },
+    "shift": {
+      "frames": 104,
+      "max_channel_delta": 0
+    }
+  },
+  "checked_wave_frames": 83,
+  "return_equals_idle": true,
+  "return_hand_center_and_wrist_px": {
+    "reference": {
+      "center": [
+        208.0,
+        270.0
+      ],
+      "wrist": [
+        216.0,
+        306
+      ]
+    },
+    "v31": {
+      "center": [
+        205.0,
+        269.0
+      ],
+      "wrist": [
+        219.0,
+        301
+      ]
+    },
+    "v32": {
+      "center": [
+        205.0,
+        269.0
+      ],
+      "wrist": [
+        219.0,
+        301
+      ]
+    }
+  },
+  "return_start_frame": 46,
+  "return_hand_centers_px": {
+    "v31": [
+      [
+        211.0,
+        218.0
+      ],
+      [
+        210.0,
+        221.0
+      ],
+      [
+        209.0,
+        232.0
+      ],
+      [
+        208.0,
+        246.0
+      ],
+      [
+        210.0,
+        259.0
+      ],
+      [
+        205.0,
+        269.0
+      ],
+      [
+        193.0,
+        273.0
+      ],
+      [
+        178.0,
+        277.0
+      ],
+      [
+        162.0,
+        279.0
+      ],
+      [
+        150.0,
+        281.0
+      ],
+      [
+        132.0,
+        287.0
+      ],
+      [
+        114.0,
+        301.0
+      ],
+      [
+        99.0,
+        325.0
+      ],
+      [
+        90.0,
+        350.0
+      ],
+      [
+        86.0,
+        378.0
+      ]
+    ],
+    "v32": [
+      [
+        211.0,
+        218.0
+      ],
+      [
+        210.0,
+        221.0
+      ],
+      [
+        209.0,
+        232.0
+      ],
+      [
+        208.0,
+        246.0
+      ],
+      [
+        210.0,
+        259.0
+      ],
+      [
+        205.0,
+        269.0
+      ],
+      [
+        193.0,
+        273.0
+      ],
+      [
+        178.0,
+        277.0
+      ],
+      [
+        162.0,
+        279.0
+      ],
+      [
+        150.0,
+        281.0
+      ],
+      [
+        132.0,
+        287.0
+      ],
+      [
+        114.0,
+        301.0
+      ],
+      [
+        99.0,
+        325.0
+      ],
+      [
+        90.0,
+        350.0
+      ],
+      [
+        86.0,
+        378.0
+      ]
+    ]
+  },
+  "return_max_hand_step_px": {
+    "v31": 28.3,
+    "v32": 28.3
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "v111": {
+    "motion_zero_s_approx": 2.1917,
+    "framing_xyxy": [
+      231,
+      33,
+      458,
+      803
+    ],
+    "arm_pose_peak_delta": 1340,
+    "arm_pose_after_return_delta": 23,
+    "capture_time_s": {
+      "27": 3.1,
+      "29": 3.1667,
+      "35": 3.3667,
+      "51": 3.9,
+      "54": 4.0,
+      "57": 4.1
+    }
+  },
+  "v112": {
+    "motion_zero_s_approx": 2.1917,
+    "framing_xyxy": [
+      231,
+      33,
+      458,
+      803
+    ],
+    "arm_pose_peak_delta": 1343,
+    "arm_pose_after_return_delta": 23,
+    "capture_time_s": {
+      "27": 3.1,
+      "29": 3.1667,
+      "35": 3.3333,
+      "51": 3.9,
+      "54": 4.0333,
+      "57": 4.1
+    }
+  },
+  "conditions": {
+    "tracking": "off",
+    "input_capture": "none",
+    "gesture_button": 2,
+    "whole_body_button": 5,
+    "sound": "none"
+  },
+  "recorded_param_ranges": {
+    "ParamEyeLOpen": [
+      1,
+      1
+    ],
+    "ParamEyeROpen": [
+      1,
+      1
+    ],
+    "ParamNagiBowEyeClose": [
+      0,
+      0
+    ]
+  },
+  "vs_cubism_core_5_0_draw_order_at_frame_95": {
+    "v111": {
+      "body": 1069,
+      "right_sclera": 24,
+      "lip": 10
+    },
+    "v112": {
+      "body": 1049,
+      "right_sclera": 1051,
+      "lip": 1062
+    }
+  },
+  "core_5_3_pixel_regression": {
+    "wave": {
+      "frames": 11,
+      "max_pixels": 2,
+      "max_rgb": 1,
+      "bounds": [
+        337,
+        129,
+        357,
+        144
+      ]
+    },
+    "explain": {
+      "frames": 41,
+      "max_pixels": 2,
+      "max_rgb": 1,
+      "bounds": [
+        323,
+        128,
+        349,
+        153
+      ]
+    },
+    "bow": {
+      "frames": 1,
+      "max_pixels": 2,
+      "max_rgb": 1,
+      "bounds": [
+        321,
+        216,
+        323,
+        217
+      ]
+    },
+    "shift": {
+      "frames": 1,
+      "max_pixels": 1,
+      "max_rgb": 1,
+      "bounds": [
+        316,
+        163,
+        317,
+        164
+      ]
+    },
+    "turncheck": {
+      "frames": 0
+    }
+  },
+  "other_gesture_check": {
+    "bow": "both eyes deliberately close near the lowest pose and reopen on return",
+    "reference_frames_capture_s": [
+      1.5,
+      3.4,
+      5.2
+    ]
+  }
+}

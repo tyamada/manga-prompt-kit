@@ -1,0 +1,61 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "nagi-fullbody-new-art-v1.moc3",
+    "Textures": [
+      "nagi-fullbody-new-art-v1.2048/atlas_00.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_01.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_02.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_03.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_04.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_05.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_06.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_07.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_08.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_09.png",
+      "nagi-fullbody-new-art-v1.2048/atlas_10.png"
+    ],
+    "DisplayInfo": "nagi-fullbody-new-art-v1.cdi3.json",
+    "Motions": {
+      "Gestures": [
+        {
+          "File": "wave.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "explain.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "bow.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        },
+        {
+          "File": "shift.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}

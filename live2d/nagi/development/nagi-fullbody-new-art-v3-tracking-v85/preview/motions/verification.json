@@ -1,0 +1,46 @@
+{
+  "fps": 30,
+  "idle_frames_before_and_after": 12,
+  "motions": [
+    {
+      "name": "あいさつ",
+      "file": "nagi-v85-wave.mp4",
+      "motion_seconds": 2.7,
+      "video_frames": 106,
+      "starts_at_idle": true,
+      "motion_ends_at_idle": true
+    },
+    {
+      "name": "説明",
+      "file": "nagi-v85-explain.mp4",
+      "motion_seconds": 2.8,
+      "video_frames": 109,
+      "starts_at_idle": true,
+      "motion_ends_at_idle": true
+    },
+    {
+      "name": "お礼",
+      "file": "nagi-v85-bow.mp4",
+      "motion_seconds": 2.667,
+      "video_frames": 105,
+      "starts_at_idle": true,
+      "motion_ends_at_idle": true
+    },
+    {
+      "name": "左右の重心移動",
+      "file": "nagi-v85-shift.mp4",
+      "motion_seconds": 3.4,
+      "video_frames": 127,
+      "starts_at_idle": true,
+      "motion_ends_at_idle": true
+    },
+    {
+      "name": "左右往復 確認",
+      "file": "nagi-v85-turncheck.mp4",
+      "motion_seconds": 3.2,
+      "video_frames": 121,
+      "starts_at_idle": true,
+      "motion_ends_at_idle": true
+    }
+  ]
+}

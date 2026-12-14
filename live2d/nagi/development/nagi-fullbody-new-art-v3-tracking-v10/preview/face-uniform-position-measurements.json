@@ -1,0 +1,635 @@
+{
+  "camera_px": [
+    640,
+    960
+  ],
+  "registration": "Existing crown and chin height, horizontal bow anchor from the face-turn audit.",
+  "measurement": "Visual pixel readings for the eye/nose/mouth/collar/knot and shoulder outlines; skin mask for neck at y200, teal color mask for visible ribbon width in the shared crop.",
+  "directions": [
+    {
+      "angle_x": -16,
+      "points": {
+        "eye_screen_left": {
+          "art": [
+            275,
+            139
+          ],
+          "v10": [
+            277,
+            141
+          ],
+          "delta_xy_px": [
+            2,
+            2
+          ]
+        },
+        "eye_screen_right": {
+          "art": [
+            309,
+            139
+          ],
+          "v10": [
+            309,
+            142
+          ],
+          "delta_xy_px": [
+            0,
+            3
+          ]
+        },
+        "nose": {
+          "art": [
+            279,
+            155
+          ],
+          "v10": [
+            277,
+            156
+          ],
+          "delta_xy_px": [
+            -2,
+            1
+          ]
+        },
+        "mouth": {
+          "art": [
+            291,
+            171
+          ],
+          "v10": [
+            295,
+            172
+          ],
+          "delta_xy_px": [
+            4,
+            1
+          ]
+        },
+        "collar_v": {
+          "art": [
+            322,
+            226
+          ],
+          "v10": [
+            308,
+            224
+          ],
+          "delta_xy_px": [
+            -14,
+            -2
+          ]
+        },
+        "ribbon_knot": {
+          "art": [
+            322,
+            240
+          ],
+          "v10": [
+            310,
+            235
+          ],
+          "delta_xy_px": [
+            -12,
+            -5
+          ]
+        }
+      },
+      "neck_y200": {
+        "art": [
+          304,
+          341
+        ],
+        "v10": [
+          285,
+          319
+        ]
+      },
+      "neck_center_delta_x_px": -20.5,
+      "shoulders_y235": {
+        "art": [
+          231,
+          409
+        ],
+        "v10": [
+          234,
+          402
+        ]
+      },
+      "shoulders_width_delta_px": -10,
+      "ribbon_y224_to269": {
+        "art": {
+          "left_x": 287,
+          "right_x": 356,
+          "width_px": 70,
+          "visible_pixels": 2012
+        },
+        "v10": {
+          "left_x": 278,
+          "right_x": 350,
+          "width_px": 73,
+          "visible_pixels": 1977
+        }
+      }
+    },
+    {
+      "angle_x": -8,
+      "points": {
+        "eye_screen_left": {
+          "art": [
+            294,
+            138
+          ],
+          "v10": [
+            292,
+            141
+          ],
+          "delta_xy_px": [
+            -2,
+            3
+          ]
+        },
+        "eye_screen_right": {
+          "art": [
+            333,
+            138
+          ],
+          "v10": [
+            334,
+            142
+          ],
+          "delta_xy_px": [
+            1,
+            4
+          ]
+        },
+        "nose": {
+          "art": [
+            310,
+            155
+          ],
+          "v10": [
+            314,
+            155
+          ],
+          "delta_xy_px": [
+            4,
+            0
+          ]
+        },
+        "mouth": {
+          "art": [
+            316,
+            170
+          ],
+          "v10": [
+            320,
+            172
+          ],
+          "delta_xy_px": [
+            4,
+            2
+          ]
+        },
+        "collar_v": {
+          "art": [
+            322,
+            226
+          ],
+          "v10": [
+            319,
+            224
+          ],
+          "delta_xy_px": [
+            -3,
+            -2
+          ]
+        },
+        "ribbon_knot": {
+          "art": [
+            322,
+            240
+          ],
+          "v10": [
+            320,
+            235
+          ],
+          "delta_xy_px": [
+            -2,
+            -5
+          ]
+        }
+      },
+      "neck_y200": {
+        "art": [
+          306,
+          338
+        ],
+        "v10": [
+          302,
+          333
+        ]
+      },
+      "neck_center_delta_x_px": -4.5,
+      "shoulders_y235": {
+        "art": [
+          231,
+          410
+        ],
+        "v10": [
+          235,
+          404
+        ]
+      },
+      "shoulders_width_delta_px": -10,
+      "ribbon_y224_to269": {
+        "art": {
+          "left_x": 289,
+          "right_x": 354,
+          "width_px": 66,
+          "visible_pixels": 1992
+        },
+        "v10": {
+          "left_x": 288,
+          "right_x": 353,
+          "width_px": 66,
+          "visible_pixels": 1813
+        }
+      }
+    },
+    {
+      "angle_x": 0,
+      "points": {
+        "eye_screen_left": {
+          "art": [
+            302,
+            138
+          ],
+          "v10": [
+            301,
+            141
+          ],
+          "delta_xy_px": [
+            -1,
+            3
+          ]
+        },
+        "eye_screen_right": {
+          "art": [
+            344,
+            138
+          ],
+          "v10": [
+            342,
+            141
+          ],
+          "delta_xy_px": [
+            -2,
+            3
+          ]
+        },
+        "nose": {
+          "art": [
+            322,
+            155
+          ],
+          "v10": [
+            325,
+            155
+          ],
+          "delta_xy_px": [
+            3,
+            0
+          ]
+        },
+        "mouth": {
+          "art": [
+            323,
+            170
+          ],
+          "v10": [
+            324,
+            171
+          ],
+          "delta_xy_px": [
+            1,
+            1
+          ]
+        },
+        "collar_v": {
+          "art": [
+            322,
+            227
+          ],
+          "v10": [
+            323,
+            224
+          ],
+          "delta_xy_px": [
+            1,
+            -3
+          ]
+        },
+        "ribbon_knot": {
+          "art": [
+            323,
+            239
+          ],
+          "v10": [
+            323,
+            235
+          ],
+          "delta_xy_px": [
+            0,
+            -4
+          ]
+        }
+      },
+      "neck_y200": {
+        "art": [
+          307,
+          338
+        ],
+        "v10": [
+          307,
+          337
+        ]
+      },
+      "neck_center_delta_x_px": -0.5,
+      "shoulders_y235": {
+        "art": [
+          231,
+          411
+        ],
+        "v10": [
+          236,
+          404
+        ]
+      },
+      "shoulders_width_delta_px": -12,
+      "ribbon_y224_to269": {
+        "art": {
+          "left_x": 291,
+          "right_x": 356,
+          "width_px": 66,
+          "visible_pixels": 1995
+        },
+        "v10": {
+          "left_x": 292,
+          "right_x": 354,
+          "width_px": 63,
+          "visible_pixels": 1763
+        }
+      }
+    },
+    {
+      "angle_x": 8,
+      "points": {
+        "eye_screen_left": {
+          "art": [
+            305,
+            138
+          ],
+          "v10": [
+            304,
+            141
+          ],
+          "delta_xy_px": [
+            -1,
+            3
+          ]
+        },
+        "eye_screen_right": {
+          "art": [
+            347,
+            138
+          ],
+          "v10": [
+            345,
+            141
+          ],
+          "delta_xy_px": [
+            -2,
+            3
+          ]
+        },
+        "nose": {
+          "art": [
+            330,
+            155
+          ],
+          "v10": [
+            333,
+            155
+          ],
+          "delta_xy_px": [
+            3,
+            0
+          ]
+        },
+        "mouth": {
+          "art": [
+            327,
+            170
+          ],
+          "v10": [
+            331,
+            171
+          ],
+          "delta_xy_px": [
+            4,
+            1
+          ]
+        },
+        "collar_v": {
+          "art": [
+            320,
+            226
+          ],
+          "v10": [
+            324,
+            224
+          ],
+          "delta_xy_px": [
+            4,
+            -2
+          ]
+        },
+        "ribbon_knot": {
+          "art": [
+            321,
+            239
+          ],
+          "v10": [
+            324,
+            235
+          ],
+          "delta_xy_px": [
+            3,
+            -4
+          ]
+        }
+      },
+      "neck_y200": {
+        "art": [
+          304,
+          336
+        ],
+        "v10": [
+          309,
+          338
+        ]
+      },
+      "neck_center_delta_x_px": 3.5,
+      "shoulders_y235": {
+        "art": [
+          226,
+          410
+        ],
+        "v10": [
+          236,
+          403
+        ]
+      },
+      "shoulders_width_delta_px": -17,
+      "ribbon_y224_to269": {
+        "art": {
+          "left_x": 288,
+          "right_x": 354,
+          "width_px": 67,
+          "visible_pixels": 2022
+        },
+        "v10": {
+          "left_x": 293,
+          "right_x": 353,
+          "width_px": 61,
+          "visible_pixels": 1707
+        }
+      }
+    },
+    {
+      "angle_x": 16,
+      "points": {
+        "eye_screen_left": {
+          "art": [
+            337,
+            138
+          ],
+          "v10": [
+            336,
+            141
+          ],
+          "delta_xy_px": [
+            -1,
+            3
+          ]
+        },
+        "eye_screen_right": {
+          "art": [
+            370,
+            139
+          ],
+          "v10": [
+            370,
+            141
+          ],
+          "delta_xy_px": [
+            0,
+            2
+          ]
+        },
+        "nose": {
+          "art": [
+            364,
+            155
+          ],
+          "v10": [
+            369,
+            155
+          ],
+          "delta_xy_px": [
+            5,
+            0
+          ]
+        },
+        "mouth": {
+          "art": [
+            356,
+            170
+          ],
+          "v10": [
+            359,
+            171
+          ],
+          "delta_xy_px": [
+            3,
+            1
+          ]
+        },
+        "collar_v": {
+          "art": [
+            324,
+            228
+          ],
+          "v10": [
+            342,
+            225
+          ],
+          "delta_xy_px": [
+            18,
+            -3
+          ]
+        },
+        "ribbon_knot": {
+          "art": [
+            324,
+            240
+          ],
+          "v10": [
+            347,
+            235
+          ],
+          "delta_xy_px": [
+            23,
+            -5
+          ]
+        }
+      },
+      "neck_y200": {
+        "art": [
+          302,
+          340
+        ],
+        "v10": [
+          333,
+          359
+        ]
+      },
+      "neck_center_delta_x_px": 25.0,
+      "shoulders_y235": {
+        "art": [
+          231,
+          408
+        ],
+        "v10": [
+          238,
+          406
+        ]
+      },
+      "shoulders_width_delta_px": -9,
+      "ribbon_y224_to269": {
+        "art": {
+          "left_x": 291,
+          "right_x": 360,
+          "width_px": 70,
+          "visible_pixels": 2018
+        },
+        "v10": {
+          "left_x": 304,
+          "right_x": 359,
+          "width_px": 56,
+          "visible_pixels": 1479
+        }
+      }
+    }
+  ]
+}

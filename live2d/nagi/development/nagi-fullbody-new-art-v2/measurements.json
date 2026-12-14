@@ -1,0 +1,517 @@
+{
+  "reference": "採用冬服全身画 2026-11-18",
+  "reference_skirt_over_head_to_sole": 0.20249,
+  "target_length_px": 189,
+  "poses": {
+    "bow-01": {
+      "head_to_sole_px": 925,
+      "v1": {
+        "head": 57,
+        "sole": 982,
+        "waist": 383,
+        "hem": 659,
+        "length": 276,
+        "feet": [
+          288.0,
+          350.0
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 383,
+        "hem": 582,
+        "length": 199
+      },
+      "v2": {
+        "head": 57,
+        "sole": 982,
+        "waist": 383,
+        "hem": 572,
+        "length": 189,
+        "feet": [
+          288.0,
+          349.5
+        ]
+      }
+    },
+    "bow-02": {
+      "head_to_sole_px": 905,
+      "v1": {
+        "head": 77,
+        "sole": 982,
+        "waist": 389,
+        "hem": 663,
+        "length": 274,
+        "feet": [
+          287.0,
+          350.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 389,
+        "hem": 580,
+        "length": 191
+      },
+      "v2": {
+        "head": 77,
+        "sole": 982,
+        "waist": 389,
+        "hem": 578,
+        "length": 189,
+        "feet": [
+          287.0,
+          350.5
+        ]
+      }
+    },
+    "bow-03": {
+      "head_to_sole_px": 864,
+      "v1": {
+        "head": 118,
+        "sole": 982,
+        "waist": 395,
+        "hem": 664,
+        "length": 269,
+        "feet": [
+          287.0,
+          350.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 395,
+        "hem": 583,
+        "length": 188
+      },
+      "v2": {
+        "head": 118,
+        "sole": 982,
+        "waist": 395,
+        "hem": 584,
+        "length": 189,
+        "feet": [
+          287.0,
+          350.5
+        ]
+      }
+    },
+    "bow-04": {
+      "head_to_sole_px": 886,
+      "v1": {
+        "head": 96,
+        "sole": 982,
+        "waist": 394,
+        "hem": 662,
+        "length": 268,
+        "feet": [
+          287.0,
+          350.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 394,
+        "hem": 579,
+        "length": 185
+      },
+      "v2": {
+        "head": 96,
+        "sole": 982,
+        "waist": 394,
+        "hem": 583,
+        "length": 189,
+        "feet": [
+          287.0,
+          350.5
+        ]
+      }
+    },
+    "explain-01": {
+      "head_to_sole_px": 931,
+      "v1": {
+        "head": 51,
+        "sole": 982,
+        "waist": 366,
+        "hem": 648,
+        "length": 282,
+        "feet": [
+          287.0,
+          351.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 367,
+        "hem": 544,
+        "length": 177
+      },
+      "v2": {
+        "head": 51,
+        "sole": 982,
+        "waist": 366,
+        "hem": 555,
+        "length": 189,
+        "feet": [
+          287.0,
+          352.0
+        ]
+      }
+    },
+    "explain-02": {
+      "head_to_sole_px": 932,
+      "v1": {
+        "head": 50,
+        "sole": 982,
+        "waist": 366,
+        "hem": 648,
+        "length": 282,
+        "feet": [
+          287.0,
+          352.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 366,
+        "hem": 551,
+        "length": 185
+      },
+      "v2": {
+        "head": 50,
+        "sole": 982,
+        "waist": 366,
+        "hem": 555,
+        "length": 189,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      }
+    },
+    "explain-03": {
+      "head_to_sole_px": 931,
+      "v1": {
+        "head": 51,
+        "sole": 982,
+        "waist": 366,
+        "hem": 648,
+        "length": 282,
+        "feet": [
+          287.0,
+          352.0
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 366,
+        "hem": 552,
+        "length": 186
+      },
+      "v2": {
+        "head": 51,
+        "sole": 982,
+        "waist": 366,
+        "hem": 555,
+        "length": 189,
+        "feet": [
+          287.0,
+          352.0
+        ]
+      }
+    },
+    "explain-04": {
+      "head_to_sole_px": 931,
+      "v1": {
+        "head": 51,
+        "sole": 982,
+        "waist": 366,
+        "hem": 648,
+        "length": 282,
+        "feet": [
+          287.5,
+          352.0
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 367,
+        "hem": 544,
+        "length": 177
+      },
+      "v2": {
+        "head": 51,
+        "sole": 982,
+        "waist": 366,
+        "hem": 555,
+        "length": 189,
+        "feet": [
+          287.5,
+          352.5
+        ]
+      }
+    },
+    "idle": {
+      "head_to_sole_px": 931,
+      "v1": {
+        "head": 51,
+        "sole": 982,
+        "waist": 389,
+        "hem": 678,
+        "length": 289,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 389,
+        "hem": 568,
+        "length": 179
+      },
+      "v2": {
+        "head": 51,
+        "sole": 982,
+        "waist": 389,
+        "hem": 578,
+        "length": 189,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      }
+    },
+    "shift-01": {
+      "head_to_sole_px": 932,
+      "v1": {
+        "head": 50,
+        "sole": 982,
+        "waist": 377,
+        "hem": 658,
+        "length": 281,
+        "feet": [
+          287.0,
+          352.0
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 379,
+        "hem": 559,
+        "length": 180
+      },
+      "v2": {
+        "head": 50,
+        "sole": 982,
+        "waist": 377,
+        "hem": 566,
+        "length": 189,
+        "feet": [
+          287.0,
+          352.0
+        ]
+      }
+    },
+    "shift-02": {
+      "head_to_sole_px": 933,
+      "v1": {
+        "head": 49,
+        "sole": 982,
+        "waist": 378,
+        "hem": 656,
+        "length": 278,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 381,
+        "hem": 562,
+        "length": 181
+      },
+      "v2": {
+        "head": 49,
+        "sole": 982,
+        "waist": 378,
+        "hem": 567,
+        "length": 189,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      }
+    },
+    "shift-03": {
+      "head_to_sole_px": 933,
+      "v1": {
+        "head": 49,
+        "sole": 982,
+        "waist": 376,
+        "hem": 658,
+        "length": 282,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 376,
+        "hem": 553,
+        "length": 177
+      },
+      "v2": {
+        "head": 49,
+        "sole": 982,
+        "waist": 376,
+        "hem": 565,
+        "length": 189,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      }
+    },
+    "shift-04": {
+      "head_to_sole_px": 932,
+      "v1": {
+        "head": 50,
+        "sole": 982,
+        "waist": 377,
+        "hem": 659,
+        "length": 282,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 378,
+        "hem": 555,
+        "length": 177
+      },
+      "v2": {
+        "head": 50,
+        "sole": 982,
+        "waist": 377,
+        "hem": 566,
+        "length": 189,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      }
+    },
+    "wave-01": {
+      "head_to_sole_px": 930,
+      "v1": {
+        "head": 52,
+        "sole": 982,
+        "waist": 374,
+        "hem": 659,
+        "length": 285,
+        "feet": [
+          286.0,
+          352.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 374,
+        "hem": 561,
+        "length": 187
+      },
+      "v2": {
+        "head": 52,
+        "sole": 982,
+        "waist": 374,
+        "hem": 563,
+        "length": 189,
+        "feet": [
+          286.0,
+          352.5
+        ]
+      }
+    },
+    "wave-02": {
+      "head_to_sole_px": 930,
+      "v1": {
+        "head": 52,
+        "sole": 982,
+        "waist": 374,
+        "hem": 659,
+        "length": 285,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 377,
+        "hem": 551,
+        "length": 174
+      },
+      "v2": {
+        "head": 52,
+        "sole": 982,
+        "waist": 374,
+        "hem": 563,
+        "length": 189,
+        "feet": [
+          287.0,
+          352.5
+        ]
+      }
+    },
+    "wave-03": {
+      "head_to_sole_px": 930,
+      "v1": {
+        "head": 52,
+        "sole": 982,
+        "waist": 374,
+        "hem": 660,
+        "length": 286,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 375,
+        "hem": 560,
+        "length": 185
+      },
+      "v2": {
+        "head": 52,
+        "sole": 982,
+        "waist": 374,
+        "hem": 563,
+        "length": 189,
+        "feet": [
+          286.0,
+          352.0
+        ]
+      }
+    },
+    "wave-04": {
+      "head_to_sole_px": 930,
+      "v1": {
+        "head": 52,
+        "sole": 982,
+        "waist": 374,
+        "hem": 659,
+        "length": 285,
+        "feet": [
+          286.5,
+          352.5
+        ]
+      },
+      "generated_after_registration": {
+        "waist": 374,
+        "hem": 557,
+        "length": 183
+      },
+      "v2": {
+        "head": 52,
+        "sole": 982,
+        "waist": 374,
+        "hem": 563,
+        "length": 189,
+        "feet": [
+          286.0,
+          352.5
+        ]
+      }
+    }
+  }
+}

@@ -155,6 +155,10 @@ APIで顔・視線・口などの入力を送りながら、3種類の手の演�
 
 [VTube Studio APIでの追従確認](development/nagi-angle-xyz-v46/#vtube-studio-apiでの追従確認)では、単独再生と再生中の切り替えで顔・視線・口の入力への反応を検証しました。
 
+## 新規全身原画 v1（開発版）
+
+待機と4動作を新たに描き起こしました。[原画・PSD・確認記録](development/nagi-fullbody-new-art-v1/) · [VTube Studio用ZIP](development/nagi-fullbody-new-art-v1/artifacts/nagi-fullbody-new-art-v1-vts-sdk50.zip) · [v17との音声付き比較](development/nagi-fullbody-new-art-v1/preview/v17-v1-motion-comparison.mp4)
+
 ## 全身トラッキング v17
 
 - **全身トラッキング版**　カメラの顔と口の動きを使う設定です。[VTube Studio用ZIP](development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [編集データ・こめかみと耳の比較](development/nagi-fullbody-temple-v17/)
@@ -521,6 +525,13 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 - 2026-11-18採用の冬の室内制服：白長袖ブラウス、ティールのリボン、紺プリーツスカート・ハイソックス、茶ローファー。
 - 正面の自然な立ち姿。両腕は胴から少し離し、両手は空。頭頂から靴底まで収録。
 - 背景・文字・床の影・装飾なし。人物の通常の陰影は残しています。
+
+## 全身原画v3 フェーズ2.5
+
+[v112の開発記録](development/nagi-fullbody-new-art-v3-tracking-v112/)に、VTube Studioで「説明」の目元が隠れる原因と、v111との実機比較を掲載しました。
+カメラを切った状態で左右の目を片方ずつ開閉した結果は、[GitHub Pagesの通し比較](https://tyamada.github.io/manga-prompt-kit/#nagi-v112-explain-blinks)で確認できます。
+
+[v111の開発記録](development/nagi-fullbody-new-art-v3-tracking-v111/)に、「説明」の差し出し途中と戻し途中でひじ下の後ろ髪の縁を整えた結果と、[VTube Studio実機の通し比較](development/nagi-fullbody-new-art-v3-tracking-v111/vts-check/v110-v111-vts-explain.mp4)を掲載しました。[v110の原画比較](development/nagi-fullbody-new-art-v3-tracking-v110/) · [フェーズ2.5の制作履歴](development/nagi-fullbody-phase-2-5/)
 
 ## フォルダー
 

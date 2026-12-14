@@ -1,0 +1,11 @@
+{
+  "frames": 82,
+  "render_fps": 30,
+  "curve_fps": 60,
+  "identical_start_and_end": true,
+  "identical_lower_legs": true,
+  "leftmost_foreground_px": 39,
+  "rightmost_foreground_px": 449,
+  "right_arm": "NagiV3Body -> NagiV3ShoulderR -> NagiV3ElbowR -> NagiV3WristR",
+  "left_arm": "NagiV3Body -> NagiV3ShoulderL -> NagiV3ElbowL -> NagiV3WristL"
+}
