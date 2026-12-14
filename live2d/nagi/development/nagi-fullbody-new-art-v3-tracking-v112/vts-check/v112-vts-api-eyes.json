@@ -1,0 +1,112 @@
+{
+  "app": "VTube Studio 1.35.10",
+  "model": "v112",
+  "camera": "off",
+  "trials": {
+    "both_open": {
+      "motion_samples": 83,
+      "ranges": {
+        "ParamEyeLOpen": [
+          0.9999996423721313,
+          0.9999996423721313
+        ],
+        "ParamEyeROpen": [
+          0.9999996423721313,
+          0.9999996423721313
+        ],
+        "ParamNagiTrackingFrame": [
+          0.0,
+          129.0
+        ]
+      }
+    },
+    "left": {
+      "motion_samples": 82,
+      "ranges": {
+        "ParamEyeLOpen": [
+          4.005986653510263e-10,
+          0.00047861135681159794
+        ],
+        "ParamEyeROpen": [
+          0.9999996423721313,
+          0.9999996423721313
+        ],
+        "ParamNagiTrackingFrame": [
+          0.0,
+          129.0
+        ]
+      }
+    },
+    "right": {
+      "motion_samples": 82,
+      "ranges": {
+        "ParamEyeLOpen": [
+          0.9995213747024536,
+          0.9999996423721313
+        ],
+        "ParamEyeROpen": [
+          4.005986653510263e-10,
+          0.00047861135681159794
+        ],
+        "ParamNagiTrackingFrame": [
+          0.0,
+          129.0
+        ]
+      }
+    }
+  },
+  "hair_spots": [
+    {
+      "seconds": 0.9,
+      "trial": "left",
+      "video_frames": [
+        74,
+        211
+      ],
+      "max_channel_difference": 17,
+      "mean_channel_difference": 0.21471016250303177
+    },
+    {
+      "seconds": 0.9,
+      "trial": "right",
+      "video_frames": [
+        74,
+        349
+      ],
+      "max_channel_difference": 17,
+      "mean_channel_difference": 0.16634327754871048
+    },
+    {
+      "seconds": 1.83,
+      "trial": "left",
+      "video_frames": [
+        102,
+        239
+      ],
+      "max_channel_difference": 16,
+      "mean_channel_difference": 0.11957312636429784
+    },
+    {
+      "seconds": 1.83,
+      "trial": "right",
+      "video_frames": [
+        102,
+        377
+      ],
+      "max_channel_difference": 16,
+      "mean_channel_difference": 0.22948500282965478
+    }
+  ],
+  "hair_full_motion": {
+    "left": {
+      "frames": 85,
+      "mean_channel_difference": 0.17988947701321617,
+      "max_frame_mean_channel_difference": 0.261601584606678
+    },
+    "right": {
+      "frames": 85,
+      "mean_channel_difference": 1.010089502694117,
+      "max_frame_mean_channel_difference": 9.269342711617755
+    }
+  }
+}
