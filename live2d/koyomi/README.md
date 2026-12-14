@@ -2,6 +2,10 @@
 
 [Live2D制作依頼の原文と画像生成指示（Qiita「マンガ制作」第12回の参照資料）](handoff-prompts.md)
 
+**おじぎの影の濃さを調整した開発版（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](development/phase-2-5/showcase-shadow-density/runtime/koyomi-phase25-shadow-density/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-showcase-shadow-density) · [導入手順と検証結果](development/phase-2-5/showcase-shadow-density/README.md)
+
+「説明・お礼の通し」の胸元の影を採用原画に近づけました。動画の20.73秒から修正後、35.29秒付近が最も深いおじぎです。モデルと映像には権利を有する範囲でCC BY 4.0を適用し、音声の **VOICEVOX:春日部つむぎ（採用音声I）** は適用範囲外です。
+
 **全身原画修正版 v24（開発版）** · [音声付き紹介動画（YouTube、15.7秒）](https://www.youtube.com/watch?v=9oYV-6olwFk) · [編集データ・VTube Studio用モデル・検証結果](development/art-revision-v24/README.md)
 
 紹介動画の映像部分には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。**VOICEVOX:春日部つむぎ（採用音声I）** の合成音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) に従います。
