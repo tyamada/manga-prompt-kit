@@ -1,0 +1,165 @@
+{
+  "scan_rows": [
+    245,
+    250,
+    255,
+    260,
+    265
+  ],
+  "edits": [
+    {
+      "frame": 63,
+      "motion_s": 1.6,
+      "selector": 44,
+      "sprite": "WaveJoined19_044",
+      "estimated_left_shift_px": [
+        0.5,
+        1.0,
+        1.0,
+        0.5,
+        0.5
+      ],
+      "changed_texels": 1120
+    },
+    {
+      "frame": 64,
+      "motion_s": 1.633,
+      "selector": 45,
+      "sprite": "WaveJoined19_045",
+      "estimated_left_shift_px": [
+        2.0,
+        3.5,
+        3.5,
+        4.0,
+        2.5
+      ],
+      "changed_texels": 1485
+    },
+    {
+      "frame": 65,
+      "motion_s": 1.667,
+      "selector": 46,
+      "sprite": "WaveJoined19_046",
+      "estimated_left_shift_px": [
+        2.0,
+        3.0,
+        4.0,
+        5.0,
+        4.0
+      ],
+      "changed_texels": 1399
+    },
+    {
+      "frame": 66,
+      "motion_s": 1.7,
+      "selector": 47,
+      "sprite": "WaveJoined19_047",
+      "estimated_left_shift_px": [
+        0.0,
+        2.76,
+        3.68,
+        4.6,
+        4.6
+      ],
+      "changed_texels": 1315
+    },
+    {
+      "frame": 67,
+      "motion_s": 1.733,
+      "selector": 48,
+      "sprite": "WaveJoined19_048",
+      "estimated_left_shift_px": [
+        0.154,
+        2.606,
+        3.834,
+        5.366,
+        5.52
+      ],
+      "changed_texels": 1455
+    },
+    {
+      "frame": 68,
+      "motion_s": 1.767,
+      "selector": 49,
+      "sprite": "WaveJoined19_049",
+      "estimated_left_shift_px": [
+        2.146,
+        3.374,
+        5.826,
+        7.054,
+        7.36
+      ],
+      "changed_texels": 1589
+    },
+    {
+      "frame": 69,
+      "motion_s": 1.8,
+      "selector": 50,
+      "sprite": "WaveJoined19_050",
+      "estimated_left_shift_px": [
+        3.22,
+        4.14,
+        5.98,
+        7.82,
+        8.28
+      ],
+      "changed_texels": 1616
+    },
+    {
+      "frame": 70,
+      "motion_s": 1.833,
+      "selector": 51,
+      "sprite": "WaveJoined19_051",
+      "estimated_left_shift_px": [
+        4.294,
+        3.986,
+        6.134,
+        6.746,
+        7.36
+      ],
+      "changed_texels": 1655
+    },
+    {
+      "frame": 71,
+      "motion_s": 1.867,
+      "selector": 52,
+      "sprite": "WaveJoined19_052",
+      "estimated_left_shift_px": [
+        1.686,
+        1.074,
+        2.606,
+        2.914,
+        3.68
+      ],
+      "changed_texels": 1540
+    },
+    {
+      "frame": 72,
+      "motion_s": 1.9,
+      "selector": 53,
+      "sprite": "WaveJoined19_053",
+      "estimated_left_shift_px": [
+        -0.92,
+        -2.76,
+        0.0,
+        -0.92,
+        -0.92
+      ],
+      "changed_texels": 1247
+    },
+    {
+      "frame": 73,
+      "motion_s": 1.933,
+      "selector": 54,
+      "sprite": "WaveJoined19_054",
+      "estimated_left_shift_px": [
+        0.0,
+        0.0,
+        -0.5,
+        -1.0,
+        -1.0
+      ],
+      "changed_texels": 922
+    }
+  ]
+}

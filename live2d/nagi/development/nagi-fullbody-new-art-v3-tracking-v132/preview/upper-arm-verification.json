@@ -1,0 +1,20 @@
+{
+  "mean_abs_px": [
+    4.171,
+    0.333
+  ],
+  "max_abs_px": [
+    9.0,
+    1.0
+  ],
+  "maximum_consecutive_motion_y260_px": [
+    4.0,
+    1.0
+  ],
+  "motion_frames": 7,
+  "differences_outside_upper_arm": {
+    "ankles_and_below_identical": true,
+    "below_y295_in_greeting_identical": true,
+    "other_motion_frames_identical": true
+  }
+}
