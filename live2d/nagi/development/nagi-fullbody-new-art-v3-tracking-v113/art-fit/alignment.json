@@ -1,0 +1,1832 @@
+{
+  "canvas_px": [
+    640,
+    960
+  ],
+  "idle_anchors": {
+    "top": 48,
+    "bottom": 920,
+    "feet": [
+      {
+        "x": 289.0,
+        "y": 920
+      },
+      {
+        "x": 350.0,
+        "y": 920
+      }
+    ],
+    "foot_center": 319.5,
+    "height": 872
+  },
+  "keys": {
+    "wave-f008": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 77,
+        "bottom": 1523,
+        "feet": [
+          {
+            "x": 445.0,
+            "y": 1523
+          },
+          {
+            "x": 547.5,
+            "y": 1523
+          }
+        ],
+        "foot_center": 496.0,
+        "height": 1446
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6030429,
+      "xy_offset": [
+        20.391,
+        1.566
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "sleeve": {
+          "xy": [
+            153,
+            190
+          ],
+          "size": [
+            138,
+            234
+          ],
+          "covered_pixels": 9683
+        },
+        "hair": {
+          "xy": [
+            203,
+            206
+          ],
+          "size": [
+            99,
+            246
+          ],
+          "covered_pixels": 8998
+        }
+      },
+      "baseline_frame": 8,
+      "cels": [
+        "WaveJoined19_001",
+        "WaveJoined19_002",
+        "WaveJoined19_003",
+        "WaveJoined19_004",
+        "WaveJoined19_005",
+        "WaveJoined19_006",
+        "WaveJoined19_007",
+        "WaveJoined19_008",
+        "WaveJoined19_009"
+      ]
+    },
+    "wave-f036": {
+      "input_px": [
+        889,
+        1768
+      ],
+      "input_anchors": {
+        "top": 69,
+        "bottom": 1721,
+        "feet": [
+          {
+            "x": 384.0,
+            "y": 1721
+          },
+          {
+            "x": 503.0,
+            "y": 1721
+          }
+        ],
+        "foot_center": 443.5,
+        "height": 1652
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.527845,
+      "xy_offset": [
+        85.401,
+        11.579
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "sleeve": {
+          "xy": [
+            89,
+            189
+          ],
+          "size": [
+            189,
+            213
+          ],
+          "covered_pixels": 6388
+        },
+        "hand": {
+          "xy": [
+            85,
+            330
+          ],
+          "size": [
+            111,
+            115
+          ],
+          "covered_pixels": 1077
+        },
+        "hair": {
+          "xy": [
+            181,
+            242
+          ],
+          "size": [
+            109,
+            219
+          ],
+          "covered_pixels": 10216
+        }
+      },
+      "baseline_frame": 36,
+      "cels": [
+        "WaveJoined19_027",
+        "WaveJoined19_028",
+        "WaveJoined19_029",
+        "WaveJoined19_030",
+        "WaveJoined19_031",
+        "WaveJoined19_032",
+        "WaveJoined19_033",
+        "WaveJoined19_034",
+        "WaveJoined19_035",
+        "WaveJoined19_036",
+        "WaveJoined19_037"
+      ]
+    },
+    "wave-f053": {
+      "input_px": [
+        889,
+        1768
+      ],
+      "input_anchors": {
+        "top": 70,
+        "bottom": 1723,
+        "feet": [
+          {
+            "x": 386.0,
+            "y": 1723
+          },
+          {
+            "x": 502.5,
+            "y": 1723
+          }
+        ],
+        "foot_center": 444.0,
+        "height": 1653
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.5275257,
+      "xy_offset": [
+        85.279,
+        11.073
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "sleeve": {
+          "xy": [
+            148,
+            190
+          ],
+          "size": [
+            144,
+            199
+          ],
+          "covered_pixels": 7490
+        },
+        "hand": {
+          "xy": [
+            118,
+            193
+          ],
+          "size": [
+            89,
+            117
+          ],
+          "covered_pixels": 1887
+        },
+        "hair": {
+          "xy": [
+            202,
+            232
+          ],
+          "size": [
+            94,
+            221
+          ],
+          "covered_pixels": 8922
+        }
+      },
+      "baseline_frame": 53,
+      "cels": [
+        "WaveJoined19_044",
+        "WaveJoined19_045",
+        "WaveJoined19_046",
+        "WaveJoined19_047",
+        "WaveJoined19_048",
+        "WaveJoined19_049",
+        "WaveJoined19_050",
+        "WaveJoined19_051",
+        "WaveJoined19_052",
+        "WaveJoined19_053",
+        "WaveJoined19_054"
+      ]
+    },
+    "explain-f025": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 77,
+        "bottom": 1521,
+        "feet": [
+          {
+            "x": 444.0,
+            "y": 1521
+          },
+          {
+            "x": 547.0,
+            "y": 1521
+          }
+        ],
+        "foot_center": 495.5,
+        "height": 1444
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6038781,
+      "xy_offset": [
+        20.278,
+        1.501
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "sleeve": {
+          "xy": [
+            146,
+            192
+          ],
+          "size": [
+            142,
+            209
+          ],
+          "covered_pixels": 6816
+        },
+        "hand": {
+          "xy": [
+            118,
+            254
+          ],
+          "size": [
+            87,
+            107
+          ],
+          "covered_pixels": 1259
+        },
+        "hair": {
+          "xy": [
+            176,
+            250
+          ],
+          "size": [
+            110,
+            216
+          ],
+          "covered_pixels": 7818
+        }
+      },
+      "baseline_frame": 107,
+      "cels": [
+        "ExplainJoined47_088",
+        "ExplainJoined47_089",
+        "ExplainJoined47_090",
+        "ExplainJoined47_091",
+        "ExplainJoined47_092",
+        "ExplainJoined47_093",
+        "ExplainJoined47_094",
+        "ExplainJoined47_095",
+        "ExplainJoined47_096",
+        "ExplainJoined47_097",
+        "ExplainJoined47_098"
+      ]
+    },
+    "bow-f037": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 183,
+        "bottom": 1522,
+        "feet": [
+          {
+            "x": 445.0,
+            "y": 1521
+          },
+          {
+            "x": 546.5,
+            "y": 1522
+          }
+        ],
+        "foot_center": 495.5,
+        "height": 1339
+      },
+      "registered_anchors": {
+        "top": 111,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 809
+      },
+      "scale": 0.6041822,
+      "xy_offset": [
+        20.128,
+        0.435
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 63,
+      "parts": {
+        "sleeve": {
+          "xy": [
+            191,
+            165
+          ],
+          "size": [
+            261,
+            268
+          ],
+          "covered_pixels": 18690
+        },
+        "hair": {
+          "xy": [
+            187,
+            146
+          ],
+          "size": [
+            264,
+            311
+          ],
+          "covered_pixels": 29129
+        },
+        "collar": {
+          "xy": [
+            271,
+            203
+          ],
+          "size": [
+            108,
+            126
+          ],
+          "covered_pixels": 6070
+        },
+        "ear": {
+          "xy": [
+            262,
+            116
+          ],
+          "size": [
+            118,
+            78
+          ],
+          "covered_pixels": 57
+        }
+      },
+      "baseline_frame": 204,
+      "cels": [
+        "BowJoined53_157",
+        "BowJoined53_158",
+        "BowJoined53_159",
+        "BowJoined53_160",
+        "BowJoined53_161",
+        "BowJoined53_162",
+        "BowJoined53_163",
+        "BowJoined53_164",
+        "BowJoined53_165",
+        "BowJoined53_166",
+        "BowJoined53_167"
+      ]
+    },
+    "bow-f050": {
+      "input_px": [
+        889,
+        1768
+      ],
+      "input_anchors": {
+        "top": 164,
+        "bottom": 1723,
+        "feet": [
+          {
+            "x": 386.5,
+            "y": 1723
+          },
+          {
+            "x": 504.0,
+            "y": 1723
+          }
+        ],
+        "foot_center": 445.0,
+        "height": 1559
+      },
+      "registered_anchors": {
+        "top": 105,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 815
+      },
+      "scale": 0.522771,
+      "xy_offset": [
+        86.867,
+        19.266
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 57,
+      "parts": {
+        "sleeve": {
+          "xy": [
+            191,
+            165
+          ],
+          "size": [
+            261,
+            268
+          ],
+          "covered_pixels": 15564
+        },
+        "hair": {
+          "xy": [
+            187,
+            143
+          ],
+          "size": [
+            264,
+            315
+          ],
+          "covered_pixels": 28325
+        },
+        "collar": {
+          "xy": [
+            269,
+            191
+          ],
+          "size": [
+            117,
+            130
+          ],
+          "covered_pixels": 5837
+        }
+      },
+      "baseline_frame": 217,
+      "cels": [
+        "BowJoined53_161",
+        "BowJoined53_162",
+        "BowJoined53_163",
+        "BowJoined53_164",
+        "BowJoined53_165",
+        "BowJoined53_166",
+        "BowJoined53_167",
+        "BowJoined53_168",
+        "BowJoined53_169",
+        "BowJoined53_170",
+        "BowJoined53_171"
+      ]
+    },
+    "shift-f017": {
+      "input_px": [
+        889,
+        1768
+      ],
+      "input_anchors": {
+        "top": 68,
+        "bottom": 1722,
+        "feet": [
+          {
+            "x": 386.0,
+            "y": 1722
+          },
+          {
+            "x": 504.0,
+            "y": 1722
+          }
+        ],
+        "foot_center": 445.0,
+        "height": 1654
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.5272068,
+      "xy_offset": [
+        84.893,
+        12.15
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "cuff-left": {
+          "xy": [
+            178,
+            385
+          ],
+          "size": [
+            80,
+            117
+          ],
+          "covered_pixels": 1644
+        },
+        "cuff-right": {
+          "xy": [
+            380,
+            383
+          ],
+          "size": [
+            78,
+            119
+          ],
+          "covered_pixels": 1339
+        },
+        "hand-left": {
+          "xy": [
+            166,
+            420
+          ],
+          "size": [
+            80,
+            118
+          ],
+          "covered_pixels": 1201
+        },
+        "hand-right": {
+          "xy": [
+            387,
+            422
+          ],
+          "size": [
+            82,
+            116
+          ],
+          "covered_pixels": 1201
+        }
+      },
+      "baseline_frame": 265,
+      "cels": [
+        "Body0511",
+        "Body0512",
+        "Body0515",
+        "Body0516",
+        "Body0519",
+        "Body0520",
+        "Body0523",
+        "Body0524",
+        "Body0527",
+        "Body0528",
+        "Body0531",
+        "Body0532",
+        "Body0535",
+        "Body0536",
+        "Body0539",
+        "Body0540",
+        "Body0543",
+        "Body0544",
+        "Body0547",
+        "Body0548",
+        "Body0551",
+        "Body0552"
+      ]
+    },
+    "shift-f037": {
+      "input_px": [
+        889,
+        1768
+      ],
+      "input_anchors": {
+        "top": 68,
+        "bottom": 1724,
+        "feet": [
+          {
+            "x": 386.5,
+            "y": 1724
+          },
+          {
+            "x": 503.0,
+            "y": 1724
+          }
+        ],
+        "foot_center": 444.5,
+        "height": 1656
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.52657,
+      "xy_offset": [
+        85.44,
+        12.193
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "cuff-left": {
+          "xy": [
+            164,
+            389
+          ],
+          "size": [
+            91,
+            112
+          ],
+          "covered_pixels": 1620
+        },
+        "cuff-right": {
+          "xy": [
+            378,
+            382
+          ],
+          "size": [
+            88,
+            126
+          ],
+          "covered_pixels": 1476
+        },
+        "hand-left": {
+          "xy": [
+            151,
+            419
+          ],
+          "size": [
+            90,
+            122
+          ],
+          "covered_pixels": 1300
+        },
+        "hand-right": {
+          "xy": [
+            384,
+            422
+          ],
+          "size": [
+            89,
+            116
+          ],
+          "covered_pixels": 1148
+        }
+      },
+      "baseline_frame": 285,
+      "cels": [
+        "Body0555",
+        "Body0556",
+        "Body0559",
+        "Body0560",
+        "Body0563",
+        "Body0564",
+        "Body0567",
+        "Body0568",
+        "Body0571",
+        "Body0572",
+        "Body0575",
+        "Body0576",
+        "Body0579",
+        "Body0580",
+        "Body0583",
+        "Body0584",
+        "Body0587",
+        "Body0588",
+        "Body0591",
+        "Body0592",
+        "Body0595",
+        "Body0596"
+      ]
+    },
+    "turn-f017": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 70,
+        "bottom": 1540,
+        "feet": [
+          {
+            "x": 445.5,
+            "y": 1540
+          },
+          {
+            "x": 547.5,
+            "y": 1540
+          }
+        ],
+        "foot_center": 496.5,
+        "height": 1470
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.5931973,
+      "xy_offset": [
+        24.978,
+        6.476
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "cheek-neck": {
+          "xy": [
+            259,
+            121
+          ],
+          "size": [
+            125,
+            95
+          ],
+          "covered_pixels": 4423
+        },
+        "fringe": {
+          "xy": [
+            245,
+            53
+          ],
+          "size": [
+            157,
+            90
+          ],
+          "covered_pixels": 9722
+        },
+        "rear-hair": {
+          "xy": [
+            220,
+            89
+          ],
+          "size": [
+            212,
+            156
+          ],
+          "covered_pixels": 14937
+        },
+        "collar": {
+          "xy": [
+            271,
+            171
+          ],
+          "size": [
+            109,
+            76
+          ],
+          "covered_pixels": 1803
+        }
+      },
+      "baseline_frame": 368,
+      "model_x": -11.855002,
+      "cels": [
+        "TurnHead005.png",
+        "TurnFringe005.png",
+        "TurnHead006.png",
+        "TurnFringe006.png",
+        "TurnHead007.png",
+        "TurnFringe007.png",
+        "TurnHead008.png",
+        "TurnFringe008.png",
+        "TurnHead009.png",
+        "TurnFringe009.png",
+        "TurnHead010.png",
+        "TurnFringe010.png",
+        "TurnHead011.png",
+        "TurnFringe011.png",
+        "TurnHead012.png",
+        "TurnFringe012.png",
+        "TurnHead013.png",
+        "TurnFringe013.png",
+        "TurnHead014.png",
+        "TurnFringe014.png",
+        "TurnHead015.png",
+        "TurnFringe015.png",
+        "TurnHead016.png",
+        "TurnFringe016.png",
+        "TurnHead017.png",
+        "TurnFringe017.png",
+        "TurnHead018.png",
+        "TurnFringe018.png",
+        "TurnHead019.png",
+        "TurnFringe019.png",
+        "TurnHead020.png",
+        "TurnFringe020.png",
+        "TurnHead021.png",
+        "TurnFringe021.png",
+        "TurnHead022.png",
+        "TurnFringe022.png",
+        "TurnHead023.png",
+        "TurnFringe023.png",
+        "TurnHead024.png",
+        "TurnFringe024.png",
+        "TurnHead025.png",
+        "TurnFringe025.png",
+        "TurnHead026.png",
+        "TurnFringe026.png",
+        "TurnHead027.png",
+        "TurnFringe027.png",
+        "TurnHead028.png",
+        "TurnFringe028.png"
+      ]
+    },
+    "turn-f064": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 74,
+        "bottom": 1524,
+        "feet": [
+          {
+            "x": 445.0,
+            "y": 1523
+          },
+          {
+            "x": 546.5,
+            "y": 1524
+          }
+        ],
+        "foot_center": 496.0,
+        "height": 1450
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6013793,
+      "xy_offset": [
+        21.216,
+        3.498
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "cheek-neck": {
+          "xy": [
+            259,
+            121
+          ],
+          "size": [
+            125,
+            95
+          ],
+          "covered_pixels": 3928
+        },
+        "fringe": {
+          "xy": [
+            245,
+            53
+          ],
+          "size": [
+            157,
+            90
+          ],
+          "covered_pixels": 9577
+        },
+        "rear-hair": {
+          "xy": [
+            220,
+            89
+          ],
+          "size": [
+            212,
+            156
+          ],
+          "covered_pixels": 14643
+        },
+        "collar": {
+          "xy": [
+            271,
+            171
+          ],
+          "size": [
+            109,
+            76
+          ],
+          "covered_pixels": 2299
+        }
+      },
+      "baseline_frame": 415,
+      "model_x": 11.004803,
+      "cels": [
+        "TurnHead096.png",
+        "TurnFringe096.png",
+        "TurnHead097.png",
+        "TurnFringe097.png",
+        "TurnHead098.png",
+        "TurnFringe098.png",
+        "TurnHead099.png",
+        "TurnFringe099.png",
+        "TurnHead100.png",
+        "TurnFringe100.png",
+        "TurnHead101.png",
+        "TurnFringe101.png",
+        "TurnHead102.png",
+        "TurnFringe102.png",
+        "TurnHead103.png",
+        "TurnFringe103.png",
+        "TurnHead104.png",
+        "TurnFringe104.png",
+        "TurnHead105.png",
+        "TurnFringe105.png",
+        "TurnHead106.png",
+        "TurnFringe106.png",
+        "TurnHead107.png",
+        "TurnFringe107.png",
+        "TurnHead108.png",
+        "TurnFringe108.png",
+        "TurnHead109.png",
+        "TurnFringe109.png",
+        "TurnHead110.png",
+        "TurnFringe110.png",
+        "TurnHead111.png",
+        "TurnFringe111.png",
+        "TurnHead112.png",
+        "TurnFringe112.png",
+        "TurnHead113.png",
+        "TurnFringe113.png",
+        "TurnHead114.png",
+        "TurnFringe114.png",
+        "TurnHead115.png",
+        "TurnFringe115.png",
+        "TurnHead116.png",
+        "TurnFringe116.png",
+        "TurnHead117.png",
+        "TurnFringe117.png",
+        "TurnHead118.png",
+        "TurnFringe118.png",
+        "TurnHead119.png",
+        "TurnFringe119.png",
+        "TurnHead120.png",
+        "TurnFringe120.png"
+      ]
+    },
+    "angle-minus12": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 62,
+        "bottom": 1523,
+        "feet": [
+          {
+            "x": 444.5,
+            "y": 1523
+          },
+          {
+            "x": 547.0,
+            "y": 1523
+          }
+        ],
+        "foot_center": 495.5,
+        "height": 1461
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.5968515,
+      "xy_offset": [
+        23.76,
+        10.995
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "cheek-neck": {
+          "xy": [
+            259,
+            121
+          ],
+          "size": [
+            125,
+            95
+          ],
+          "covered_pixels": 4188
+        },
+        "fringe": {
+          "xy": [
+            245,
+            53
+          ],
+          "size": [
+            157,
+            90
+          ],
+          "covered_pixels": 9460
+        },
+        "rear-hair": {
+          "xy": [
+            220,
+            89
+          ],
+          "size": [
+            212,
+            156
+          ],
+          "covered_pixels": 14386
+        },
+        "collar": {
+          "xy": [
+            271,
+            171
+          ],
+          "size": [
+            109,
+            76
+          ],
+          "covered_pixels": 1790
+        }
+      },
+      "baseline_frame": 1606,
+      "model_x": -12.0,
+      "cels": [
+        "TurnHead004.png",
+        "TurnFringe004.png",
+        "TurnHead005.png",
+        "TurnFringe005.png",
+        "TurnHead006.png",
+        "TurnFringe006.png",
+        "TurnHead007.png",
+        "TurnFringe007.png",
+        "TurnHead008.png",
+        "TurnFringe008.png",
+        "TurnHead009.png",
+        "TurnFringe009.png",
+        "TurnHead010.png",
+        "TurnFringe010.png",
+        "TurnHead011.png",
+        "TurnFringe011.png",
+        "TurnHead012.png",
+        "TurnFringe012.png",
+        "TurnHead013.png",
+        "TurnFringe013.png",
+        "TurnHead014.png",
+        "TurnFringe014.png",
+        "TurnHead015.png",
+        "TurnFringe015.png",
+        "TurnHead016.png",
+        "TurnFringe016.png",
+        "TurnHead017.png",
+        "TurnFringe017.png",
+        "TurnHead018.png",
+        "TurnFringe018.png",
+        "TurnHead019.png",
+        "TurnFringe019.png",
+        "TurnHead020.png",
+        "TurnFringe020.png",
+        "TurnHead021.png",
+        "TurnFringe021.png",
+        "TurnHead022.png",
+        "TurnFringe022.png",
+        "TurnHead023.png",
+        "TurnFringe023.png",
+        "TurnHead024.png",
+        "TurnFringe024.png",
+        "TurnHead025.png",
+        "TurnFringe025.png",
+        "TurnHead026.png",
+        "TurnFringe026.png",
+        "TurnHead027.png",
+        "TurnFringe027.png",
+        "TurnHead028.png",
+        "TurnFringe028.png"
+      ]
+    },
+    "angle-plus12": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 66,
+        "bottom": 1523,
+        "feet": [
+          {
+            "x": 444.0,
+            "y": 1523
+          },
+          {
+            "x": 547.5,
+            "y": 1523
+          }
+        ],
+        "foot_center": 495.5,
+        "height": 1457
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.59849,
+      "xy_offset": [
+        22.948,
+        8.5
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "cheek-neck": {
+          "xy": [
+            259,
+            121
+          ],
+          "size": [
+            125,
+            95
+          ],
+          "covered_pixels": 4397
+        },
+        "fringe": {
+          "xy": [
+            245,
+            53
+          ],
+          "size": [
+            157,
+            90
+          ],
+          "covered_pixels": 10252
+        },
+        "rear-hair": {
+          "xy": [
+            220,
+            89
+          ],
+          "size": [
+            212,
+            156
+          ],
+          "covered_pixels": 15251
+        },
+        "collar": {
+          "xy": [
+            271,
+            171
+          ],
+          "size": [
+            109,
+            76
+          ],
+          "covered_pixels": 1746
+        }
+      },
+      "baseline_frame": 1609,
+      "model_x": 12.0,
+      "cels": [
+        "TurnHead100.png",
+        "TurnFringe100.png",
+        "TurnHead101.png",
+        "TurnFringe101.png",
+        "TurnHead102.png",
+        "TurnFringe102.png",
+        "TurnHead103.png",
+        "TurnFringe103.png",
+        "TurnHead104.png",
+        "TurnFringe104.png",
+        "TurnHead105.png",
+        "TurnFringe105.png",
+        "TurnHead106.png",
+        "TurnFringe106.png",
+        "TurnHead107.png",
+        "TurnFringe107.png",
+        "TurnHead108.png",
+        "TurnFringe108.png",
+        "TurnHead109.png",
+        "TurnFringe109.png",
+        "TurnHead110.png",
+        "TurnFringe110.png",
+        "TurnHead111.png",
+        "TurnFringe111.png",
+        "TurnHead112.png",
+        "TurnFringe112.png",
+        "TurnHead113.png",
+        "TurnFringe113.png",
+        "TurnHead114.png",
+        "TurnFringe114.png",
+        "TurnHead115.png",
+        "TurnFringe115.png",
+        "TurnHead116.png",
+        "TurnFringe116.png",
+        "TurnHead117.png",
+        "TurnFringe117.png",
+        "TurnHead118.png",
+        "TurnFringe118.png",
+        "TurnHead119.png",
+        "TurnFringe119.png",
+        "TurnHead120.png",
+        "TurnFringe120.png",
+        "TurnHead121.png",
+        "TurnFringe121.png",
+        "TurnHead122.png",
+        "TurnFringe122.png",
+        "TurnHead123.png",
+        "TurnFringe123.png",
+        "TurnHead124.png",
+        "TurnFringe124.png"
+      ]
+    },
+    "thinking-100": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 79,
+        "bottom": 1522,
+        "feet": [
+          {
+            "x": 443.5,
+            "y": 1522
+          },
+          {
+            "x": 547.0,
+            "y": 1522
+          }
+        ],
+        "foot_center": 495.0,
+        "height": 1443
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6042966,
+      "xy_offset": [
+        20.373,
+        0.261
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "brows": {
+          "xy": [
+            270,
+            103
+          ],
+          "size": [
+            104,
+            37
+          ],
+          "covered_pixels": 2836
+        },
+        "eyes": {
+          "xy": [
+            267,
+            119
+          ],
+          "size": [
+            109,
+            43
+          ],
+          "covered_pixels": 4590
+        },
+        "mouth": {
+          "xy": [
+            297,
+            155
+          ],
+          "size": [
+            53,
+            39
+          ],
+          "covered_pixels": 2066
+        }
+      },
+      "baseline_frame": 455
+    },
+    "surprise-50": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 79,
+        "bottom": 1522,
+        "feet": [
+          {
+            "x": 445.0,
+            "y": 1522
+          },
+          {
+            "x": 546.5,
+            "y": 1522
+          }
+        ],
+        "foot_center": 496.0,
+        "height": 1443
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6042966,
+      "xy_offset": [
+        19.769,
+        0.261
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "brows": {
+          "xy": [
+            270,
+            103
+          ],
+          "size": [
+            104,
+            37
+          ],
+          "covered_pixels": 2739
+        },
+        "eyes": {
+          "xy": [
+            267,
+            119
+          ],
+          "size": [
+            109,
+            43
+          ],
+          "covered_pixels": 4584
+        },
+        "mouth": {
+          "xy": [
+            297,
+            155
+          ],
+          "size": [
+            53,
+            39
+          ],
+          "covered_pixels": 2062
+        }
+      },
+      "baseline_frame": 456
+    },
+    "mouth-100": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 80,
+        "bottom": 1522,
+        "feet": [
+          {
+            "x": 444.0,
+            "y": 1522
+          },
+          {
+            "x": 546.0,
+            "y": 1522
+          }
+        ],
+        "foot_center": 495.0,
+        "height": 1442
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6047157,
+      "xy_offset": [
+        20.166,
+        -0.377
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "brows": {
+          "xy": [
+            270,
+            103
+          ],
+          "size": [
+            104,
+            37
+          ],
+          "covered_pixels": 2821
+        },
+        "eyes": {
+          "xy": [
+            267,
+            119
+          ],
+          "size": [
+            109,
+            43
+          ],
+          "covered_pixels": 4581
+        },
+        "mouth": {
+          "xy": [
+            297,
+            155
+          ],
+          "size": [
+            53,
+            39
+          ],
+          "covered_pixels": 2063
+        }
+      },
+      "baseline_frame": 465
+    },
+    "blink-both": {
+      "input_px": [
+        992,
+        1586
+      ],
+      "input_anchors": {
+        "top": 78,
+        "bottom": 1522,
+        "feet": [
+          {
+            "x": 444.0,
+            "y": 1522
+          },
+          {
+            "x": 547.0,
+            "y": 1522
+          }
+        ],
+        "foot_center": 495.5,
+        "height": 1444
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6038781,
+      "xy_offset": [
+        20.278,
+        0.898
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "parts": {
+        "brows": {
+          "xy": [
+            270,
+            103
+          ],
+          "size": [
+            104,
+            37
+          ],
+          "covered_pixels": 2790
+        },
+        "eyes": {
+          "xy": [
+            267,
+            119
+          ],
+          "size": [
+            109,
+            43
+          ],
+          "covered_pixels": 4673
+        },
+        "mouth": {
+          "xy": [
+            297,
+            155
+          ],
+          "size": [
+            53,
+            39
+          ],
+          "covered_pixels": 2058
+        }
+      },
+      "baseline_frame": 467
+    }
+  }
+}

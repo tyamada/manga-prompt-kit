@@ -1,0 +1,153 @@
+{
+  "render": "Cubism Core 5.3",
+  "fps": 30,
+  "shots": {
+    "wave": {
+      "frames": 82,
+      "starts_ends_identical": true,
+      "max_foot_xy_delta_px": [
+        [
+          0.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0
+        ]
+      ],
+      "shoe_height_range_px": [
+        1.0,
+        1.0
+      ],
+      "shoe_pixels_equal_to_v112": true
+    },
+    "explain": {
+      "frames": 85,
+      "starts_ends_identical": true,
+      "max_foot_xy_delta_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "shoe_height_range_px": [
+        0.0,
+        0.0
+      ],
+      "shoe_pixels_equal_to_v112": true
+    },
+    "bow": {
+      "frames": 81,
+      "starts_ends_identical": true,
+      "max_foot_xy_delta_px": [
+        [
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "shoe_height_range_px": [
+        0.0,
+        0.0
+      ],
+      "shoe_pixels_equal_to_v112": true
+    },
+    "shift": {
+      "frames": 103,
+      "starts_ends_identical": true,
+      "max_foot_xy_delta_px": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "shoe_height_range_px": [
+        0.0,
+        0.0
+      ],
+      "shoe_pixels_equal_to_v112": true
+    },
+    "turncheck": {
+      "frames": 97,
+      "starts_ends_identical": true,
+      "shoe_pixels_equal_to_v112": true
+    }
+  },
+  "registration": {
+    "wave-f008": {
+      "v112": 37.663,
+      "v113": 31.829
+    },
+    "wave-f036": {
+      "v112": 22.726,
+      "v113": 19.948
+    },
+    "wave-f053": {
+      "v112": 30.839,
+      "v113": 27.111
+    },
+    "explain-f025": {
+      "v112": 26.041,
+      "v113": 19.496
+    },
+    "bow-f037": {
+      "v112": 11.768,
+      "v113": 10.534
+    },
+    "bow-f050": {
+      "v112": 26.11,
+      "v113": 19.998
+    },
+    "shift-f017": {
+      "v112": 24.806,
+      "v113": 18.834
+    },
+    "shift-f037": {
+      "v112": 39.048,
+      "v113": 36.591
+    },
+    "turn-f017": {
+      "v112": 42.003,
+      "v113": 37.968
+    },
+    "turn-f064": {
+      "v112": 37.312,
+      "v113": 34.948
+    },
+    "thinking-100": {
+      "v112": 23.964,
+      "v113": 22.487
+    },
+    "surprise-50": {
+      "v112": 23.643,
+      "v113": 23.553
+    },
+    "mouth-100": {
+      "v112": 20.671,
+      "v113": 20.589
+    },
+    "blink-both": {
+      "v112": 27.028,
+      "v113": 27.147
+    },
+    "angle-minus12": {
+      "v112": 43.759,
+      "v113": 39.779
+    },
+    "angle-plus12": {
+      "v112": 50.553,
+      "v113": 47.31
+    }
+  }
+}

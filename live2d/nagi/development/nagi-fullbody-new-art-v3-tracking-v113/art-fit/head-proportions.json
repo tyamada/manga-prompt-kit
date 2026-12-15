@@ -1,0 +1,129 @@
+{
+  "canvas_px": [
+    640,
+    960
+  ],
+  "method": "Chin picked visually from registered pixels using a 5 px grid. Crown and soles measured from the silhouette. The 2D head count is not calculated for bows due to perspective.",
+  "chin_precision_px_approx": 3,
+  "poses": {
+    "idle": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 189,
+      "sole_y_px": 920,
+      "head_height_px_approx": 141,
+      "visible_height_over_head": 6.18
+    },
+    "wave-f008": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 183,
+      "sole_y_px": 920,
+      "head_height_px_approx": 135,
+      "visible_height_over_head": 6.46
+    },
+    "wave-f036": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 188,
+      "sole_y_px": 920,
+      "head_height_px_approx": 140,
+      "visible_height_over_head": 6.23
+    },
+    "wave-f053": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 189,
+      "sole_y_px": 920,
+      "head_height_px_approx": 141,
+      "visible_height_over_head": 6.18
+    },
+    "explain-f025": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 185,
+      "sole_y_px": 920,
+      "head_height_px_approx": 137,
+      "visible_height_over_head": 6.36
+    },
+    "bow-f037": {
+      "crown_y_px": 111,
+      "chin_y_px_approx": 258,
+      "sole_y_px": 920,
+      "head_height_px_approx": 147,
+      "visible_height_over_head": null
+    },
+    "bow-f050": {
+      "crown_y_px": 105,
+      "chin_y_px_approx": 244,
+      "sole_y_px": 920,
+      "head_height_px_approx": 139,
+      "visible_height_over_head": null
+    },
+    "shift-f017": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 188,
+      "sole_y_px": 920,
+      "head_height_px_approx": 140,
+      "visible_height_over_head": 6.23
+    },
+    "shift-f037": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 187,
+      "sole_y_px": 920,
+      "head_height_px_approx": 139,
+      "visible_height_over_head": 6.27
+    },
+    "turn-f017": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 195,
+      "sole_y_px": 920,
+      "head_height_px_approx": 147,
+      "visible_height_over_head": 5.93
+    },
+    "turn-f064": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 191,
+      "sole_y_px": 920,
+      "head_height_px_approx": 143,
+      "visible_height_over_head": 6.1
+    },
+    "angle-minus12": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 195,
+      "sole_y_px": 920,
+      "head_height_px_approx": 147,
+      "visible_height_over_head": 5.93
+    },
+    "angle-plus12": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 200,
+      "sole_y_px": 920,
+      "head_height_px_approx": 152,
+      "visible_height_over_head": 5.74
+    },
+    "thinking-100": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 189,
+      "sole_y_px": 920,
+      "head_height_px_approx": 141,
+      "visible_height_over_head": 6.18
+    },
+    "surprise-50": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 189,
+      "sole_y_px": 920,
+      "head_height_px_approx": 141,
+      "visible_height_over_head": 6.18
+    },
+    "mouth-100": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 191,
+      "sole_y_px": 920,
+      "head_height_px_approx": 143,
+      "visible_height_over_head": 6.1
+    },
+    "blink-both": {
+      "crown_y_px": 48,
+      "chin_y_px_approx": 192,
+      "sole_y_px": 920,
+      "head_height_px_approx": 144,
+      "visible_height_over_head": 6.06
+    }
+  }
+}

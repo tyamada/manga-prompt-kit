@@ -526,6 +526,8 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v113の開発記録](development/nagi-fullbody-new-art-v3-tracking-v113/)に、新規全身原画16枚との位置合わせと、姿勢ごとの切り出し、原画・v112・v113の同じ画角の比較動画を掲載しました。
+
 [v112の開発記録](development/nagi-fullbody-new-art-v3-tracking-v112/)に、VTube Studioで「説明」の目元が隠れる原因と、v111との実機比較を掲載しました。
 
 [v111の開発記録](development/nagi-fullbody-new-art-v3-tracking-v111/)に、「説明」の差し出し途中と戻し途中でひじ下の後ろ髪の縁を整えた結果と、[VTube Studio実機の通し比較](development/nagi-fullbody-new-art-v3-tracking-v111/vts-check/v110-v111-vts-explain.mp4)を掲載しました。[v110の原画比較](development/nagi-fullbody-new-art-v3-tracking-v110/) · [フェーズ2.5の制作履歴](development/nagi-fullbody-phase-2-5/)
