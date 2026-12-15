@@ -1,0 +1,35 @@
+{
+  "elbow_mean_y_difference_px": [
+    4.643,
+    0.263
+  ],
+  "elbow_max_y_difference_px": [
+    8.33,
+    0.67
+  ],
+  "elbow_max_consecutive_y_px": [
+    5.0,
+    1.0
+  ],
+  "wrist_y_difference_at_1700_px": [
+    -9.4,
+    -0.3
+  ],
+  "wrist_y_at_1900_px": [
+    311.5,
+    311.4
+  ],
+  "wrist_y_at_1900_reference_px": 311.7,
+  "shoulder_x_max_change_px": 0.0,
+  "pale_pixels_at_1867_and_1900": [
+    [
+      22,
+      0
+    ],
+    [
+      28,
+      0
+    ]
+  ],
+  "shoulder_region_identical": false
+}

@@ -1,0 +1,179 @@
+{
+  "edits": [
+    {
+      "frame": 64,
+      "time_s": 1.633,
+      "sprite": "WaveJoined19_045",
+      "wrist_elbow_displacement_px": [
+        [
+          0,
+          1
+        ],
+        0
+      ],
+      "hair_gap": null,
+      "changed_texels": 4217
+    },
+    {
+      "frame": 65,
+      "time_s": 1.667,
+      "sprite": "WaveJoined19_046",
+      "wrist_elbow_displacement_px": [
+        [
+          1.5,
+          5.5
+        ],
+        0.8
+      ],
+      "hair_gap": null,
+      "changed_texels": 8042
+    },
+    {
+      "frame": 66,
+      "time_s": 1.7,
+      "sprite": "WaveJoined19_047",
+      "wrist_elbow_displacement_px": [
+        [
+          3,
+          9
+        ],
+        0
+      ],
+      "hair_gap": null,
+      "changed_texels": 5016
+    },
+    {
+      "frame": 67,
+      "time_s": 1.733,
+      "sprite": "WaveJoined19_048",
+      "wrist_elbow_displacement_px": [
+        [
+          1.8,
+          6.7
+        ],
+        3.7
+      ],
+      "hair_gap": null,
+      "changed_texels": 9628
+    },
+    {
+      "frame": 68,
+      "time_s": 1.767,
+      "sprite": "WaveJoined19_049",
+      "wrist_elbow_displacement_px": [
+        [
+          0.5,
+          7.5
+        ],
+        6.5
+      ],
+      "hair_gap": null,
+      "changed_texels": 10016
+    },
+    {
+      "frame": 69,
+      "time_s": 1.8,
+      "sprite": "WaveJoined19_050",
+      "wrist_elbow_displacement_px": [
+        [
+          0,
+          10.8
+        ],
+        7.4
+      ],
+      "hair_gap": null,
+      "changed_texels": 10306
+    },
+    {
+      "frame": 70,
+      "time_s": 1.833,
+      "sprite": "WaveJoined19_051",
+      "wrist_elbow_displacement_px": [
+        [
+          0,
+          9.8
+        ],
+        8
+      ],
+      "hair_gap": null,
+      "changed_texels": 10663
+    },
+    {
+      "frame": 71,
+      "time_s": 1.867,
+      "sprite": "WaveJoined19_052",
+      "wrist_elbow_displacement_px": [
+        [
+          0,
+          8.3
+        ],
+        4.8
+      ],
+      "hair_gap": [
+        235.6,
+        334.7,
+        4,
+        10
+      ],
+      "changed_texels": 10172
+    },
+    {
+      "frame": 72,
+      "time_s": 1.9,
+      "sprite": "WaveJoined19_053",
+      "wrist_elbow_displacement_px": [
+        [
+          0,
+          0.2
+        ],
+        1
+      ],
+      "hair_gap": [
+        232.0,
+        334.0,
+        4,
+        11
+      ],
+      "changed_texels": 6371
+    },
+    {
+      "frame": 73,
+      "time_s": 1.933,
+      "sprite": "WaveJoined19_054",
+      "wrist_elbow_displacement_px": null,
+      "hair_gap": [
+        229.0,
+        334.2,
+        4,
+        13
+      ],
+      "changed_texels": 143
+    },
+    {
+      "frame": 74,
+      "time_s": 1.967,
+      "sprite": "WaveJoined19_055",
+      "wrist_elbow_displacement_px": null,
+      "hair_gap": [
+        227.3,
+        335.0,
+        4,
+        16
+      ],
+      "changed_texels": 129
+    },
+    {
+      "frame": 75,
+      "time_s": 2.0,
+      "sprite": "WaveJoined19_056",
+      "wrist_elbow_displacement_px": null,
+      "hair_gap": [
+        226.7,
+        336.4,
+        3,
+        14
+      ],
+      "changed_texels": 94
+    }
+  ]
+}
