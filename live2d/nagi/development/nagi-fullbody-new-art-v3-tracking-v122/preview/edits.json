@@ -1,0 +1,103 @@
+{
+  "reference": "nagi-fullbody-new-art-v3-tracking-v115/art-fit/registered/f066.png",
+  "reference_translation_px": [
+    0,
+    0
+  ],
+  "cuff_seam_path": [
+    [
+      207,
+      312
+    ],
+    [
+      213,
+      321
+    ],
+    [
+      220,
+      326
+    ],
+    [
+      229,
+      324
+    ],
+    [
+      235,
+      320
+    ],
+    [
+      239,
+      312
+    ]
+  ],
+  "outer_elbow_path": [
+    [
+      215,
+      337
+    ],
+    [
+      218,
+      347
+    ],
+    [
+      224,
+      356
+    ],
+    [
+      230,
+      362
+    ],
+    [
+      239,
+      367
+    ],
+    [
+      246,
+      364
+    ],
+    [
+      254,
+      357
+    ],
+    [
+      261,
+      346
+    ],
+    [
+      265,
+      336
+    ]
+  ],
+  "changed_cels": [
+    {
+      "frame": 63,
+      "motion_s": 1.6,
+      "selector": 44
+    },
+    {
+      "frame": 64,
+      "motion_s": 1.6333333333333333,
+      "selector": 45
+    },
+    {
+      "frame": 65,
+      "motion_s": 1.6666666666666667,
+      "selector": 46
+    },
+    {
+      "frame": 66,
+      "motion_s": 1.7,
+      "selector": 47
+    },
+    {
+      "frame": 67,
+      "motion_s": 1.7333333333333334,
+      "selector": 48
+    },
+    {
+      "frame": 68,
+      "motion_s": 1.7666666666666666,
+      "selector": 49
+    }
+  ]
+}

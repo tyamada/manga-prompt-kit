@@ -1,0 +1,173 @@
+{
+  "reference_frames": {
+    "23": "nagi-fullbody-new-art-v3-tracking-v113/art-fit/registered/wave-f008.png",
+    "66": "nagi-fullbody-new-art-v3-tracking-v115/art-fit/registered/f066.png",
+    "68": "nagi-fullbody-new-art-v3-tracking-v113/art-fit/registered/wave-f053.png"
+  },
+  "early_boundary_alignment": [
+    [
+      [
+        229,
+        286
+      ],
+      [
+        213,
+        332
+      ],
+      [
+        237,
+        355
+      ]
+    ],
+    [
+      [
+        229,
+        286
+      ],
+      [
+        215,
+        332
+      ],
+      [
+        238,
+        355
+      ]
+    ]
+  ],
+  "forearm_alignment": {
+    "66": [
+      [
+        [
+          211,
+          303
+        ],
+        [
+          232,
+          296
+        ],
+        [
+          240,
+          366
+        ]
+      ],
+      [
+        [
+          209,
+          296
+        ],
+        [
+          229,
+          290
+        ],
+        [
+          241,
+          361
+        ]
+      ]
+    ],
+    "68": [
+      [
+        [
+          198,
+          300
+        ],
+        [
+          220,
+          302
+        ],
+        [
+          242,
+          365
+        ]
+      ],
+      [
+        [
+          198,
+          300
+        ],
+        [
+          221,
+          303
+        ],
+        [
+          242,
+          362
+        ]
+      ]
+    ]
+  },
+  "changed_cels": [
+    {
+      "frame": 20,
+      "selector": 1
+    },
+    {
+      "frame": 21,
+      "selector": 2
+    },
+    {
+      "frame": 22,
+      "selector": 3
+    },
+    {
+      "frame": 23,
+      "selector": 4
+    },
+    {
+      "frame": 24,
+      "selector": 5
+    },
+    {
+      "frame": 25,
+      "selector": 6
+    },
+    {
+      "frame": 26,
+      "selector": 7
+    },
+    {
+      "frame": 27,
+      "selector": 8
+    },
+    {
+      "frame": 63,
+      "selector": 44
+    },
+    {
+      "frame": 64,
+      "selector": 45
+    },
+    {
+      "frame": 65,
+      "selector": 46
+    },
+    {
+      "frame": 66,
+      "selector": 47
+    },
+    {
+      "frame": 67,
+      "selector": 48
+    },
+    {
+      "frame": 68,
+      "selector": 49
+    },
+    {
+      "frame": 69,
+      "selector": 50
+    },
+    {
+      "frame": 70,
+      "selector": 51
+    },
+    {
+      "frame": 71,
+      "selector": 52
+    },
+    {
+      "frame": 72,
+      "selector": 53
+    }
+  ]
+}

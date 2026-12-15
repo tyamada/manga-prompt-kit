@@ -1,0 +1,323 @@
+{
+  "hand_pixels": [
+    {
+      "f": 64,
+      "hand_skin_pixels_changed": 1662
+    },
+    {
+      "f": 65,
+      "hand_skin_pixels_changed": 1670
+    },
+    {
+      "f": 66,
+      "hand_skin_pixels_changed": 1647
+    },
+    {
+      "f": 67,
+      "hand_skin_pixels_changed": 1704
+    },
+    {
+      "f": 68,
+      "hand_skin_pixels_changed": 1923
+    },
+    {
+      "f": 69,
+      "hand_skin_pixels_changed": 1960
+    },
+    {
+      "f": 70,
+      "hand_skin_pixels_changed": 2023
+    },
+    {
+      "f": 71,
+      "hand_skin_pixels_changed": 1908
+    },
+    {
+      "f": 72,
+      "hand_skin_pixels_changed": 1108
+    },
+    {
+      "f": 73,
+      "hand_skin_pixels_changed": 0
+    },
+    {
+      "f": 74,
+      "hand_skin_pixels_changed": 0
+    },
+    {
+      "f": 75,
+      "hand_skin_pixels_changed": 0
+    }
+  ],
+  "early_boundary": {
+    "f": 23,
+    "box": [
+      237,
+      290,
+      271,
+      350
+    ],
+    "edge_distance_px": [
+      1.52,
+      1.52
+    ]
+  },
+  "wrist_contact": [
+    {
+      "f": 66,
+      "box": [
+        207,
+        295,
+        220,
+        303
+      ],
+      "max_rgb_diff": 83
+    },
+    {
+      "f": 68,
+      "box": [
+        191,
+        296,
+        205,
+        304
+      ],
+      "max_rgb_diff": 94
+    }
+  ],
+  "changed_frames": [
+    64,
+    65,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74,
+    75
+  ],
+  "frames": 567,
+  "preview_frames": 105,
+  "fps": 30,
+  "motion_inputs_identical": true,
+  "feet_identical": true,
+  "before_motion_identical": true,
+  "after_greeting_identical": true,
+  "motion_adjacent_rgb_difference": [
+    {
+      "p95": 7.271,
+      "max": 8.321,
+      "max_motion_s": 1.433
+    },
+    {
+      "p95": 7.19,
+      "max": 8.321,
+      "max_motion_s": 1.433
+    }
+  ],
+  "parts": [
+    {
+      "f": 66,
+      "motion_s": 1.7,
+      "target_crop": [
+        163,
+        221,
+        234,
+        292
+      ],
+      "reference_translated_to_wrist": true,
+      "edge_distance_px": [
+        1.012,
+        2.02
+      ]
+    },
+    {
+      "f": 68,
+      "motion_s": 1.7666666666666666,
+      "target_crop": [
+        137,
+        235,
+        207,
+        291
+      ],
+      "reference_translated_to_wrist": false,
+      "edge_distance_px": [
+        0.368,
+        1.697
+      ]
+    }
+  ],
+  "sleeve": [
+    {
+      "f": 66,
+      "edge_distance_px": [
+        0.474,
+        0.488
+      ]
+    },
+    {
+      "f": 68,
+      "edge_distance_px": [
+        0.839,
+        1.018
+      ]
+    }
+  ],
+  "audio": {
+    "starts_at_s": 0,
+    "preview_length_s": 3.5,
+    "lag_samples": [
+      0,
+      0,
+      0
+    ]
+  },
+  "absolute_canvas_forearm": {
+    "cuff": {
+      "box": [
+        200,
+        310,
+        252,
+        337
+      ],
+      "edge_distance_px": [
+        0.459,
+        0.646
+      ],
+      "forearm_cloth_overlap_pct": [
+        82.93,
+        81.7
+      ]
+    },
+    "elbow": {
+      "box": [
+        214,
+        338,
+        262,
+        373
+      ],
+      "edge_distance_px": [
+        0.17,
+        0.17
+      ],
+      "forearm_cloth_overlap_pct": [
+        88.45,
+        88.45
+      ]
+    },
+    "whole_forearm": {
+      "box": [
+        205,
+        312,
+        263,
+        372
+      ],
+      "edge_distance_px": [
+        0.334,
+        0.392
+      ],
+      "forearm_cloth_overlap_pct": [
+        85.23,
+        85.13
+      ]
+    }
+  },
+  "tonal_detail": {
+    "seam_segments": [
+      {
+        "x": [
+          209,
+          215
+        ],
+        "contrast_8bit": [
+          45.645,
+          46.653,
+          7.413
+        ],
+        "mae_8bit": [
+          11.932,
+          43.346
+        ]
+      },
+      {
+        "x": [
+          215,
+          221
+        ],
+        "contrast_8bit": [
+          25.795,
+          27.328,
+          18.535
+        ],
+        "mae_8bit": [
+          2.598,
+          14.846
+        ]
+      },
+      {
+        "x": [
+          221,
+          227
+        ],
+        "contrast_8bit": [
+          47.94,
+          47.785,
+          43.01
+        ],
+        "mae_8bit": [
+          0.196,
+          4.979
+        ]
+      },
+      {
+        "x": [
+          227,
+          233
+        ],
+        "contrast_8bit": [
+          40.09,
+          39.893,
+          37.083
+        ],
+        "mae_8bit": [
+          7.288,
+          10.412
+        ]
+      },
+      {
+        "x": [
+          233,
+          239
+        ],
+        "contrast_8bit": [
+          47.222,
+          47.192,
+          28.458
+        ],
+        "mae_8bit": [
+          0.298,
+          22.543
+        ]
+      }
+    ],
+    "seam_sample_pixels": 84,
+    "seam_contrast_8bit": [
+      40.541,
+      41.179,
+      21.977
+    ],
+    "seam_contrast_error_8bit": [
+      6.156,
+      24.001
+    ],
+    "elbow_luma_error_8bit": [
+      9.213,
+      9.213
+    ]
+  },
+  "outer_sleeve_unchanged": false,
+  "elbow_027_unchanged": true,
+  "elbow_rise_range_unchanged": true
+}

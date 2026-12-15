@@ -1,0 +1,151 @@
+{
+  "source_model": "v112",
+  "source_audit": "e566430e",
+  "artwork_version": 1,
+  "artwork": [
+    {
+      "id": "wave-f008",
+      "category": "動作",
+      "label": "あいさつ 0.27秒",
+      "pose": "F008",
+      "focus": "腕の上げ始め。上腕袖と後ろ髪の境。",
+      "file": "art/wave-f008.png",
+      "reference": "../nagi-fullbody-new-art-v3/art/wave-01.png"
+    },
+    {
+      "id": "wave-f036",
+      "category": "動作",
+      "label": "あいさつ 1.20秒",
+      "pose": "F036",
+      "focus": "前腕袖の折れと、ひじ下の毛先。",
+      "file": "art/wave-f036.png",
+      "reference": "../nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/wave-120.png"
+    },
+    {
+      "id": "wave-f053",
+      "category": "動作",
+      "label": "あいさつ 1.77秒",
+      "pose": "F053",
+      "focus": "手を振って戻すときのひじの外縁と後ろ髪。",
+      "file": "art/wave-f053.png",
+      "reference": "../nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/wave-177.png"
+    },
+    {
+      "id": "explain-f025",
+      "category": "動作",
+      "label": "説明 0.83秒",
+      "pose": "F025",
+      "focus": "手のひらを返す途中の指先とひじ下の毛束。",
+      "file": "art/explain-f025.png",
+      "reference": "../nagi-fullbody-new-art-v3/art/explain-02.png"
+    },
+    {
+      "id": "bow-f037",
+      "category": "動作",
+      "label": "お礼 1.23秒",
+      "pose": "F037",
+      "focus": "深いおじぎ。閉眼と耳、両肩、後ろ髪。",
+      "file": "art/bow-f037.png",
+      "reference": "../nagi-fullbody-new-art-v3/art/bow-03.png"
+    },
+    {
+      "id": "bow-f050",
+      "category": "動作",
+      "label": "お礼 1.67秒",
+      "pose": "F050",
+      "focus": "起き上がり始め。後ろ髪と胸元の陰影。",
+      "file": "art/bow-f050.png",
+      "reference": "../nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-167.png"
+    },
+    {
+      "id": "shift-f017",
+      "category": "動作",
+      "label": "重心移動 0.57秒",
+      "pose": "F017",
+      "focus": "袖口・指先とスカートの間隔、両足の接地。",
+      "file": "art/shift-f017.png",
+      "reference": "../nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-057.png"
+    },
+    {
+      "id": "shift-f037",
+      "category": "動作",
+      "label": "重心移動 1.23秒",
+      "pose": "F037",
+      "focus": "中央へ移る途中の袖口・指先とスカート脇。",
+      "file": "art/shift-f037.png",
+      "reference": "../nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-123.png"
+    },
+    {
+      "id": "thinking-100",
+      "category": "表情",
+      "label": "少し考える 100%",
+      "pose": "100%",
+      "focus": "前髪の間に見える眉、左右の目の開き。",
+      "file": "art/thinking-100.png",
+      "reference": "../nagi-fullbody-new-art-v3-expression-art-v2/art/thinking-100.png"
+    },
+    {
+      "id": "surprise-50",
+      "category": "表情",
+      "label": "静かに驚く 50%",
+      "pose": "50%",
+      "focus": "軽い見開き、眉の高さ、小さく開いた口。",
+      "file": "art/surprise-50.png",
+      "reference": "../nagi-fullbody-new-art-v3-expression-art-v2/art/surprise-50.png"
+    },
+    {
+      "id": "mouth-100",
+      "category": "表情",
+      "label": "最大開口",
+      "pose": "開口 1.00",
+      "focus": "口の縦幅、上唇と口角。",
+      "file": "art/mouth-100.png",
+      "reference": "../nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png"
+    },
+    {
+      "id": "blink-both",
+      "category": "表情",
+      "label": "両目閉眼",
+      "pose": "左右 0.00",
+      "focus": "まつ毛の曲線と閉じ目の目尻。",
+      "file": "art/blink-both.png",
+      "reference": "../nagi-fullbody-new-art-v3-expression-art-v2/art/blink-both.png"
+    },
+    {
+      "id": "turn-f017",
+      "category": "顔の向き",
+      "label": "顔の左右往復 0.57秒",
+      "pose": "F017",
+      "focus": "画面左へ振る途中の前髪・目・頬。",
+      "file": "art/turn-f017.png",
+      "reference": "../nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-057.png"
+    },
+    {
+      "id": "turn-f064",
+      "category": "顔の向き",
+      "label": "顔の左右往復 2.13秒",
+      "pose": "F064",
+      "focus": "画面右へ深く振ったときの前髪、奥側の目と顎。",
+      "file": "art/turn-f064.png",
+      "reference": "../nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-213.png"
+    },
+    {
+      "id": "angle-minus12",
+      "category": "顔の向き",
+      "label": "顔の角度X −12°",
+      "pose": "−12°",
+      "focus": "耳から頬・顎、首へのつながり。",
+      "file": "art/angle-minus12.png",
+      "reference": "../nagi-fullbody-new-art-v3-tracking-v13/art/painted/minus12.png"
+    },
+    {
+      "id": "angle-plus12",
+      "category": "顔の向き",
+      "label": "顔の角度X ＋12°",
+      "pose": "＋12°",
+      "focus": "頬・横髪、首から襟とリボンのつながり。",
+      "file": "art/angle-plus12.png",
+      "reference": "../nagi-fullbody-new-art-v3-tracking-v13/art/painted/plus12.png"
+    }
+  ]
+}

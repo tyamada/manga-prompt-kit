@@ -280,6 +280,46 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 **最新の全身トラッキング版 v17** · [モデル詳細](live2d/nagi/development/nagi-fullbody-temple-v17/README.md) · [配布ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [音声付き紹介動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction) · [YouTubeで視聴](https://www.youtube.com/watch?v=HYbDvDUssds)
 
+**全身原画v3 フェーズ2.5 v134（開発版）** · [ひじ内側の毛束の原画比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v134/preview/elbow-hair-comparison.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v134/preview/v133-v134-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v134/nagi-fullbody-new-art-v3-tracking-v134-VTS.zip) · [GitHub Pagesで比較画像と動画を見る](https://tyamada.github.io/manga-prompt-kit/#nagi-phase-2-5-v134)
+
+**全身原画v3 フェーズ2.5 v133（開発版）** · [ひじ・手首の原画比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v133/preview/joint-comparison.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v133/preview/v132-v133-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v133/nagi-fullbody-new-art-v3-tracking-v133-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v132（開発版）** · [上腕袖の原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v132/preview/upper-arm-comparison.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v132/preview/v131-v132-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v132/nagi-fullbody-new-art-v3-tracking-v132-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v131（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v131/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v131/preview/v130-v131-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v131/nagi-fullbody-new-art-v3-tracking-v131-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v130（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v130/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v130/preview/v129-v130-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v130/nagi-fullbody-new-art-v3-tracking-v130-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v129（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v129/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v129/preview/v128-v129-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v129/nagi-fullbody-new-art-v3-tracking-v129-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v128（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v128/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v128/preview/v127-v128-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v128/nagi-fullbody-new-art-v3-tracking-v128-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v127（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v127/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v127/preview/v126-v127-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v127/nagi-fullbody-new-art-v3-tracking-v127-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v126（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v126/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v126/preview/v125-v126-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v126/nagi-fullbody-new-art-v3-tracking-v126-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v125（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v125/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v125/preview/v124-v125-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v125/nagi-fullbody-new-art-v3-tracking-v125-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v124（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v124/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v124/preview/v123-v124-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v124/nagi-fullbody-new-art-v3-tracking-v124-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v123（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v123/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v123/preview/v122-v123-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v123/nagi-fullbody-new-art-v3-tracking-v123-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v122（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v122/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v122/preview/v121-v122-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v122/nagi-fullbody-new-art-v3-tracking-v122-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v121（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v121/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v121/preview/v120-v121-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v121/nagi-fullbody-new-art-v3-tracking-v121-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v120（開発版）** · [あいさつの全身原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v120/preview/full-body-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v120/preview/v119-v120-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v120/nagi-fullbody-new-art-v3-tracking-v120-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v119（開発版）** · [あいさつの原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v119/preview/art-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v119/preview/v118-v119-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v119/nagi-fullbody-new-art-v3-tracking-v119-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v118（開発版）** · [あいさつの原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v118/preview/art-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v118/preview/v117-v118-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v118/nagi-fullbody-new-art-v3-tracking-v118-VTS.zip) · [あいさつ全82コマの比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v118/wave-audit/README.md)
+
+**全身原画v3 フェーズ2.5 v117（開発版）** · [あいさつの原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v117/preview/art-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v117/preview/v116-v117-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v117/nagi-fullbody-new-art-v3-tracking-v117-VTS.zip)
+
+**全身原画v3 フェーズ2.5 v116（開発版）** · [左向きの原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v116/preview/left-turn-overlay.jpg) · [波音リツ音声付き比較動画](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v116/preview/v115-v116-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v116/nagi-fullbody-new-art-v3-tracking-v116-VTS.zip) · [各モーション・顔向きの原画比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v116/art-audit/)
+
+**全身原画v3 フェーズ2.5 v115（開発版）** · [41枚の原画とモデルの比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v115/art-fit/) · [波音リツ音声付き比較動画](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v115/preview/v114-v115-continuity-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v115/nagi-fullbody-new-art-v3-tracking-v115-VTS.zip)
+
 **全身原画v3 フェーズ2.5 v112（開発版）** · [目元の表示修正と原因](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v112/README.md) · [「説明」のVTube Studio実機比較（無音）](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v112/vts-check/v111-v112-camera-off-explain.mp4) · [「説明」の左右独立まばたき比較（GitHub Pages）](https://tyamada.github.io/manga-prompt-kit/#nagi-v112-explain-blinks)
 
 **新規全身原画 v1（開発版）** · [原画・PSD・確認記録](live2d/nagi/development/nagi-fullbody-new-art-v1/) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v1/artifacts/nagi-fullbody-new-art-v1-vts-sdk50.zip) · [波音リツ音声付き比較動画](live2d/nagi/development/nagi-fullbody-new-art-v1/preview/v17-v1-motion-comparison.mp4)

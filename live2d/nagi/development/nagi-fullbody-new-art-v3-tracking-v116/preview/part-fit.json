@@ -1,0 +1,327 @@
+{
+  "reference_frames": {
+    "406": {
+      "yaw": -4.41,
+      "regions": {
+        "outer_hair": {
+          "box": [
+            252,
+            91,
+            282,
+            156
+          ],
+          "target_shift_px": [
+            -1,
+            0
+          ],
+          "original_contour_cost": 88.613,
+          "best_contour_cost": 68.986
+        },
+        "fringe_tip": {
+          "box": [
+            290,
+            126,
+            322,
+            156
+          ],
+          "target_shift_px": [
+            -2,
+            -1
+          ],
+          "original_contour_cost": 114.683,
+          "best_contour_cost": 111.131
+        },
+        "temple_strand": {
+          "box": [
+            332,
+            131,
+            360,
+            173
+          ],
+          "target_shift_px": [
+            -4,
+            1
+          ],
+          "original_contour_cost": 114.248,
+          "best_contour_cost": 98.666
+        },
+        "ear": {
+          "box": [
+            352,
+            124,
+            382,
+            164
+          ],
+          "target_shift_px": [
+            -2,
+            1
+          ],
+          "original_contour_cost": 100.365,
+          "best_contour_cost": 91.181
+        },
+        "cheek_jaw": {
+          "box": [
+            286,
+            157,
+            346,
+            192
+          ],
+          "target_shift_px": [
+            -1,
+            -1
+          ],
+          "original_contour_cost": 73.122,
+          "best_contour_cost": 63.019
+        }
+      }
+    },
+    "432": {
+      "yaw": -9.18,
+      "regions": {
+        "outer_hair": {
+          "box": [
+            243,
+            91,
+            273,
+            156
+          ],
+          "target_shift_px": [
+            0,
+            1
+          ],
+          "original_contour_cost": 54.645,
+          "best_contour_cost": 52.887
+        },
+        "fringe_tip": {
+          "box": [
+            281,
+            126,
+            313,
+            156
+          ],
+          "target_shift_px": [
+            -1,
+            2
+          ],
+          "original_contour_cost": 103.558,
+          "best_contour_cost": 83.882
+        },
+        "temple_strand": {
+          "box": [
+            323,
+            131,
+            351,
+            173
+          ],
+          "target_shift_px": [
+            0,
+            1
+          ],
+          "original_contour_cost": 81.227,
+          "best_contour_cost": 72.307
+        },
+        "ear": {
+          "box": [
+            343,
+            124,
+            373,
+            164
+          ],
+          "target_shift_px": [
+            0,
+            2
+          ],
+          "original_contour_cost": 86.582,
+          "best_contour_cost": 64.888
+        },
+        "cheek_jaw": {
+          "box": [
+            277,
+            157,
+            337,
+            192
+          ],
+          "target_shift_px": [
+            -1,
+            1
+          ],
+          "original_contour_cost": 56.561,
+          "best_contour_cost": 41.824
+        }
+      }
+    },
+    "415": {
+      "yaw": -11.77,
+      "regions": {
+        "outer_hair": {
+          "box": [
+            239,
+            91,
+            269,
+            156
+          ],
+          "target_shift_px": [
+            0,
+            0
+          ],
+          "original_contour_cost": 56.837,
+          "best_contour_cost": 56.837
+        },
+        "fringe_tip": {
+          "box": [
+            277,
+            126,
+            309,
+            156
+          ],
+          "target_shift_px": [
+            -1,
+            1
+          ],
+          "original_contour_cost": 92.562,
+          "best_contour_cost": 76.27
+        },
+        "temple_strand": {
+          "box": [
+            319,
+            131,
+            347,
+            173
+          ],
+          "target_shift_px": [
+            -1,
+            1
+          ],
+          "original_contour_cost": 81.229,
+          "best_contour_cost": 73.78
+        },
+        "ear": {
+          "box": [
+            339,
+            124,
+            369,
+            164
+          ],
+          "target_shift_px": [
+            0,
+            1
+          ],
+          "original_contour_cost": 66.989,
+          "best_contour_cost": 63.381
+        },
+        "cheek_jaw": {
+          "box": [
+            273,
+            157,
+            333,
+            192
+          ],
+          "target_shift_px": [
+            0,
+            1
+          ],
+          "original_contour_cost": 50.289,
+          "best_contour_cost": 40.906
+        }
+      }
+    },
+    "423": {
+      "yaw": -14.57,
+      "regions": {
+        "outer_hair": {
+          "box": [
+            235,
+            91,
+            265,
+            156
+          ],
+          "target_shift_px": [
+            0,
+            0
+          ],
+          "original_contour_cost": 51.733,
+          "best_contour_cost": 51.733
+        },
+        "fringe_tip": {
+          "box": [
+            273,
+            126,
+            305,
+            156
+          ],
+          "target_shift_px": [
+            0,
+            1
+          ],
+          "original_contour_cost": 94.07,
+          "best_contour_cost": 80.667
+        },
+        "temple_strand": {
+          "box": [
+            315,
+            131,
+            343,
+            173
+          ],
+          "target_shift_px": [
+            0,
+            1
+          ],
+          "original_contour_cost": 71.449,
+          "best_contour_cost": 62.484
+        },
+        "ear": {
+          "box": [
+            335,
+            124,
+            365,
+            164
+          ],
+          "target_shift_px": [
+            0,
+            1
+          ],
+          "original_contour_cost": 79.918,
+          "best_contour_cost": 60.054
+        },
+        "cheek_jaw": {
+          "box": [
+            269,
+            157,
+            329,
+            192
+          ],
+          "target_shift_px": [
+            0,
+            1
+          ],
+          "original_contour_cost": 47.599,
+          "best_contour_cost": 27.726
+        }
+      }
+    }
+  },
+  "changed_cels": 112,
+  "eye_placement_px_at_yaw": {
+    "-16": [
+      -0.6,
+      0.5,
+      -0.2,
+      0.8
+    ],
+    "-12": [
+      -0.25,
+      0.35,
+      -0.25,
+      0.55
+    ],
+    "-8": [
+      0,
+      0.15,
+      0,
+      0.3
+    ]
+  },
+  "yaw_taper_starts_at": -2,
+  "pose_keys_unchanged": true
+}

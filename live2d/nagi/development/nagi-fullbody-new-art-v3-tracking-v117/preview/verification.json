@@ -1,0 +1,93 @@
+{
+  "frames": 567,
+  "preview_frames": 105,
+  "fps": 30,
+  "motion_inputs_identical": true,
+  "feet_identical": true,
+  "before_motion_identical": true,
+  "after_greeting_identical": true,
+  "motion_adjacent_rgb_difference": [
+    {
+      "p95": 7.433,
+      "max": 8.321,
+      "max_motion_s": 1.433
+    },
+    {
+      "p95": 7.442,
+      "max": 8.321,
+      "max_motion_s": 1.433
+    }
+  ],
+  "parts": [
+    {
+      "f": 23,
+      "motion_s": 0.26666666666666666,
+      "target_crop": [
+        189,
+        272,
+        235,
+        367
+      ],
+      "reference_translated_to_wrist": false,
+      "edge_distance_px": [
+        2.986,
+        2.575
+      ]
+    },
+    {
+      "f": 66,
+      "motion_s": 1.7,
+      "target_crop": [
+        163,
+        221,
+        234,
+        292
+      ],
+      "reference_translated_to_wrist": true,
+      "edge_distance_px": [
+        1.557,
+        1.378
+      ]
+    },
+    {
+      "f": 68,
+      "motion_s": 1.7666666666666666,
+      "target_crop": [
+        137,
+        235,
+        207,
+        291
+      ],
+      "reference_translated_to_wrist": false,
+      "edge_distance_px": [
+        0.603,
+        0.567
+      ]
+    }
+  ],
+  "sleeve": [
+    {
+      "f": 66,
+      "edge_distance_px": [
+        1.047,
+        1.015
+      ]
+    },
+    {
+      "f": 68,
+      "edge_distance_px": [
+        0.977,
+        0.837
+      ]
+    }
+  ],
+  "audio": {
+    "starts_at_s": 0,
+    "preview_length_s": 3.5,
+    "lag_samples": [
+      0,
+      0,
+      0
+    ]
+  }
+}

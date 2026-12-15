@@ -1,0 +1,407 @@
+{
+  "frames": 567,
+  "fps": 30,
+  "motion_inputs_identical": true,
+  "unchanged_before_turn": true,
+  "unchanged_after_return": true,
+  "feet_pixels_identical": true,
+  "idle_at_end": true,
+  "left_turn_frame_delta": [
+    {
+      "p95": 6.898,
+      "max": 7.78,
+      "max_at_s": 13.733
+    },
+    {
+      "p95": 6.924,
+      "max": 7.699,
+      "max_at_s": 13.733
+    }
+  ],
+  "part_comparisons": [
+    {
+      "frame": 398,
+      "yaw": 0,
+      "edge_distance_px": [
+        0.845,
+        0.845
+      ],
+      "parts": {
+        "outer_hair": {
+          "edge_distance_px": [
+            0.829,
+            0.829
+          ],
+          "directional_contour_cost": [
+            60.262,
+            60.262
+          ]
+        },
+        "fringe_tip": {
+          "edge_distance_px": [
+            0.976,
+            0.976
+          ],
+          "directional_contour_cost": [
+            121.447,
+            121.447
+          ]
+        },
+        "temple_strand": {
+          "edge_distance_px": [
+            0.779,
+            0.779
+          ],
+          "directional_contour_cost": [
+            98.137,
+            98.137
+          ]
+        },
+        "ear": {
+          "edge_distance_px": [
+            0.802,
+            0.802
+          ],
+          "directional_contour_cost": [
+            74.384,
+            74.384
+          ]
+        },
+        "cheek_jaw": {
+          "edge_distance_px": [
+            0.865,
+            0.865
+          ],
+          "directional_contour_cost": [
+            73.852,
+            73.852
+          ]
+        }
+      }
+    },
+    {
+      "frame": 406,
+      "yaw": -4.411,
+      "edge_distance_px": [
+        1.681,
+        1.57
+      ],
+      "parts": {
+        "outer_hair": {
+          "edge_distance_px": [
+            1.522,
+            1.456
+          ],
+          "directional_contour_cost": [
+            88.613,
+            76.921
+          ]
+        },
+        "fringe_tip": {
+          "edge_distance_px": [
+            1.276,
+            1.264
+          ],
+          "directional_contour_cost": [
+            114.683,
+            114.104
+          ]
+        },
+        "temple_strand": {
+          "edge_distance_px": [
+            1.715,
+            1.107
+          ],
+          "directional_contour_cost": [
+            114.248,
+            99.472
+          ]
+        },
+        "ear": {
+          "edge_distance_px": [
+            1.504,
+            1.391
+          ],
+          "directional_contour_cost": [
+            100.365,
+            90.827
+          ]
+        },
+        "cheek_jaw": {
+          "edge_distance_px": [
+            2.597,
+            2.494
+          ],
+          "directional_contour_cost": [
+            73.122,
+            63.157
+          ]
+        }
+      }
+    },
+    {
+      "frame": 415,
+      "yaw": -11.771,
+      "edge_distance_px": [
+        0.921,
+        0.821
+      ],
+      "parts": {
+        "outer_hair": {
+          "edge_distance_px": [
+            0.934,
+            0.932
+          ],
+          "directional_contour_cost": [
+            56.837,
+            56.837
+          ]
+        },
+        "fringe_tip": {
+          "edge_distance_px": [
+            0.767,
+            0.651
+          ],
+          "directional_contour_cost": [
+            92.562,
+            84.152
+          ]
+        },
+        "temple_strand": {
+          "edge_distance_px": [
+            0.751,
+            0.595
+          ],
+          "directional_contour_cost": [
+            81.229,
+            68.759
+          ]
+        },
+        "ear": {
+          "edge_distance_px": [
+            0.711,
+            0.733
+          ],
+          "directional_contour_cost": [
+            66.989,
+            53.491
+          ]
+        },
+        "cheek_jaw": {
+          "edge_distance_px": [
+            1.398,
+            1.014
+          ],
+          "directional_contour_cost": [
+            50.289,
+            37.386
+          ]
+        }
+      }
+    },
+    {
+      "frame": 423,
+      "yaw": -14.567,
+      "edge_distance_px": [
+        0.845,
+        0.706
+      ],
+      "parts": {
+        "outer_hair": {
+          "edge_distance_px": [
+            0.603,
+            0.603
+          ],
+          "directional_contour_cost": [
+            51.733,
+            51.733
+          ]
+        },
+        "fringe_tip": {
+          "edge_distance_px": [
+            0.974,
+            0.839
+          ],
+          "directional_contour_cost": [
+            94.07,
+            86.535
+          ]
+        },
+        "temple_strand": {
+          "edge_distance_px": [
+            0.58,
+            0.505
+          ],
+          "directional_contour_cost": [
+            71.449,
+            62.61
+          ]
+        },
+        "ear": {
+          "edge_distance_px": [
+            0.711,
+            0.524
+          ],
+          "directional_contour_cost": [
+            79.918,
+            59.818
+          ]
+        },
+        "cheek_jaw": {
+          "edge_distance_px": [
+            1.288,
+            1.031
+          ],
+          "directional_contour_cost": [
+            47.599,
+            27.789
+          ]
+        }
+      }
+    },
+    {
+      "frame": 432,
+      "yaw": -9.18,
+      "edge_distance_px": [
+        1.012,
+        0.856
+      ],
+      "parts": {
+        "outer_hair": {
+          "edge_distance_px": [
+            0.882,
+            0.869
+          ],
+          "directional_contour_cost": [
+            54.645,
+            53.945
+          ]
+        },
+        "fringe_tip": {
+          "edge_distance_px": [
+            0.849,
+            0.678
+          ],
+          "directional_contour_cost": [
+            103.558,
+            95.37
+          ]
+        },
+        "temple_strand": {
+          "edge_distance_px": [
+            0.913,
+            0.82
+          ],
+          "directional_contour_cost": [
+            81.227,
+            74.151
+          ]
+        },
+        "ear": {
+          "edge_distance_px": [
+            0.914,
+            0.632
+          ],
+          "directional_contour_cost": [
+            86.582,
+            65.389
+          ]
+        },
+        "cheek_jaw": {
+          "edge_distance_px": [
+            1.449,
+            1.224
+          ],
+          "directional_contour_cost": [
+            56.561,
+            40.528
+          ]
+        }
+      }
+    },
+    {
+      "frame": 445,
+      "yaw": -0.345,
+      "edge_distance_px": [
+        1.172,
+        1.172
+      ],
+      "parts": {
+        "outer_hair": {
+          "edge_distance_px": [
+            0.987,
+            0.987
+          ],
+          "directional_contour_cost": [
+            58.185,
+            58.185
+          ]
+        },
+        "fringe_tip": {
+          "edge_distance_px": [
+            1.801,
+            1.801
+          ],
+          "directional_contour_cost": [
+            110.561,
+            110.561
+          ]
+        },
+        "temple_strand": {
+          "edge_distance_px": [
+            1.021,
+            1.021
+          ],
+          "directional_contour_cost": [
+            85.459,
+            85.459
+          ]
+        },
+        "ear": {
+          "edge_distance_px": [
+            0.822,
+            0.822
+          ],
+          "directional_contour_cost": [
+            65.476,
+            65.476
+          ]
+        },
+        "cheek_jaw": {
+          "edge_distance_px": [
+            1.568,
+            1.568
+          ],
+          "directional_contour_cost": [
+            77.864,
+            77.864
+          ]
+        }
+      }
+    }
+  ],
+  "audio": {
+    "wav_sha256": "e851b8724a97b63c49514ae5a2de012e80428922cd33e252ca9cb8fd1b6f6c55",
+    "sample_rate": 24000,
+    "audio_start_s": 0,
+    "visual_time_origin_s": 0,
+    "tempo_or_sync_edit": false,
+    "check": [
+      {
+        "start_s": 1,
+        "lag_samples": 0,
+        "correlation": 0.99997
+      },
+      {
+        "start_s": 5,
+        "lag_samples": 0,
+        "correlation": 0.999962
+      },
+      {
+        "start_s": 10,
+        "lag_samples": 0,
+        "correlation": 0.999964
+      }
+    ]
+  }
+}

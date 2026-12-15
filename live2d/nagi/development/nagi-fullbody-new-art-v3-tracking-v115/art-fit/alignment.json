@@ -1,0 +1,5065 @@
+{
+  "canvas": [
+    640,
+    960
+  ],
+  "idle": {
+    "top": 48,
+    "bottom": 920,
+    "feet": [
+      {
+        "x": 289.0,
+        "y": 920
+      },
+      {
+        "x": 350.5,
+        "y": 920
+      }
+    ],
+    "foot_center": 319.5,
+    "height": 872
+  },
+  "idle_head_proxy_px": 107.0,
+  "changed_textures": 405,
+  "groups": {
+    "02-03": [
+      60,
+      66,
+      72,
+      78,
+      84,
+      90
+    ],
+    "03-09": [
+      90,
+      99,
+      105,
+      114,
+      123,
+      132,
+      141,
+      150,
+      159,
+      168,
+      177,
+      180,
+      189,
+      198,
+      207,
+      216,
+      220,
+      228,
+      235,
+      242,
+      248,
+      255,
+      263,
+      270
+    ],
+    "face": [
+      398,
+      406,
+      415,
+      423,
+      432,
+      445,
+      455,
+      462,
+      470,
+      479,
+      487,
+      494
+    ]
+  },
+  "poses": [
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1473
+          },
+          {
+            "x": 561.0,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1397
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6241947,
+      "xy_offset": [
+        -0.088,
+        0.561
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        -0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 60,
+      "seconds": 2.0,
+      "motion": "wave",
+      "yaw": 0,
+      "head_proxy_px": 107.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3863
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1942
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1674
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 945
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 9759
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 1982
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 23918
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1472
+          },
+          {
+            "x": 561.0,
+            "y": 1472
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.004,
+        0.527
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 66,
+      "seconds": 2.2,
+      "motion": "wave",
+      "yaw": 0,
+      "head_proxy_px": 106.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3858
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1941
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1687
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 964
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 9867
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 1496
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 23554
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1397
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6241947,
+      "xy_offset": [
+        -0.088,
+        0.561
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        -0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 72,
+      "seconds": 2.4,
+      "motion": "wave",
+      "yaw": 0,
+      "head_proxy_px": 105.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3844
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1920
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1670
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 970
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 12803
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 2076
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 26959
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 77,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 463.0,
+            "y": 1473
+          },
+          {
+            "x": 562.0,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.5,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.629,
+        -0.097
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 78,
+      "seconds": 2.6,
+      "motion": "wave",
+      "yaw": 0,
+      "head_proxy_px": 103.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3823
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1862
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1606
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 984
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 14506
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 1008
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 27493
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 75,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1473
+          },
+          {
+            "x": 562.0,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.5,
+        "height": 1398
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6237482,
+      "xy_offset": [
+        -0.171,
+        1.219
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -1.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 84,
+      "seconds": 2.8,
+      "motion": "wave",
+      "yaw": 0,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3877
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1961
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1664
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 967
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 13664
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 983
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 28570
+        }
+      },
+      "texture_targets": 16
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 75,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 461.5,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1398
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 919
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6237482,
+      "xy_offset": [
+        0.453,
+        1.219
+      ],
+      "sole_delta_px": [
+        -1,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 90,
+      "seconds": 3.0,
+      "motion": "wave",
+      "yaw": 0,
+      "head_proxy_px": 103.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3866
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1850
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1591
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 974
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 12902
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 127
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 27982
+        }
+      },
+      "texture_targets": 10
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 75,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1397
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6241947,
+      "xy_offset": [
+        -0.088,
+        1.185
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        -0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 99,
+      "seconds": 3.3,
+      "motion": "wave",
+      "yaw": 0,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3766
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1889
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1612
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 965
+        }
+      },
+      "texture_targets": 0
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 77,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1473
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.004,
+        -0.097
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 105,
+      "seconds": 3.5,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3713
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1770
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1569
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 981
+        }
+      },
+      "texture_targets": 0
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1472
+          },
+          {
+            "x": 561.0,
+            "y": 1473
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1397
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6241947,
+      "xy_offset": [
+        0.224,
+        0.561
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 114,
+      "seconds": 3.8,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3866
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1905
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1642
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 958
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 13370
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 1301
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 27875
+        }
+      },
+      "texture_targets": 13
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1397
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6241947,
+      "xy_offset": [
+        -0.088,
+        0.561
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        -0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 123,
+      "seconds": 4.1,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3854
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1932
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1626
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 969
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 11676
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 1618
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 26767
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 77,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1473
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.317,
+        -0.097
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        -0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 132,
+      "seconds": 4.4,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3840
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1909
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1534
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 993
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 10511
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 1556
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 25646
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 562.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.5,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.0,
+            "y": 920
+          },
+          {
+            "x": 351.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.629,
+        0.527
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -1.0,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 141,
+      "seconds": 4.7,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3873
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1907
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1637
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 963
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 10337
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 1895
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 24499
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1397
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 919
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 320.0,
+        "height": 872
+      },
+      "scale": 0.6241947,
+      "xy_offset": [
+        -0.088,
+        0.561
+      ],
+      "sole_delta_px": [
+        -1,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 150,
+      "seconds": 5.0,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3844
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1876
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1646
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 989
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 10197
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 1960
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 24235
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 77,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1472
+          },
+          {
+            "x": 561.0,
+            "y": 1472
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1395
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6250896,
+      "xy_offset": [
+        -0.233,
+        -0.132
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 159,
+      "seconds": 5.3,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3805
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1902
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1655
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 988
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 12544
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 197
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 27694
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.317,
+        0.527
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        -0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 168,
+      "seconds": 5.6,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3842
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1910
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1645
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 965
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 11414
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 2178
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 25252
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 562.0,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 351.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 320.0,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.317,
+        0.527
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 177,
+      "seconds": 5.9,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3864
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1850
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1634
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 935
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 13070
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 631
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 27964
+        }
+      },
+      "texture_targets": 12
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 461.5,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.0,
+            "y": 920
+          },
+          {
+            "x": 351.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.004,
+        0.527
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -1.0,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 180,
+      "seconds": 6.0,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 105.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3833
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1811
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1601
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 946
+        },
+        "sleeve": {
+          "box": [
+            77,
+            175,
+            307,
+            440
+          ],
+          "solid_px": 12993
+        },
+        "hand": {
+          "box": [
+            65,
+            148,
+            225,
+            496
+          ],
+          "solid_px": 144
+        },
+        "sleeve-hair": {
+          "box": [
+            163,
+            180,
+            318,
+            466
+          ],
+          "solid_px": 28109
+        }
+      },
+      "texture_targets": 9
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 561.0,
+            "y": 1472
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.004,
+        0.527
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 189,
+      "seconds": 6.3,
+      "motion": "explain",
+      "yaw": 0,
+      "head_proxy_px": 107.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3797
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1911
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1673
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 977
+        }
+      },
+      "texture_targets": 0
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 461.5,
+            "y": 1473
+          },
+          {
+            "x": 561.0,
+            "y": 1473
+          }
+        ],
+        "foot_center": 511.0,
+        "height": 1397
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6241947,
+      "xy_offset": [
+        0.537,
+        0.561
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 198,
+      "seconds": 6.6,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 105.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3754
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1819
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1611
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 965
+        }
+      },
+      "texture_targets": 0
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 96,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 466.0,
+            "y": 1473
+          },
+          {
+            "x": 557.0,
+            "y": 1473
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1377
+      },
+      "registered_anchors": {
+        "top": 51,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 290.5,
+            "y": 920
+          },
+          {
+            "x": 348.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 869
+      },
+      "scale": 0.6310821,
+      "xy_offset": [
+        -3.298,
+        -9.584
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        1.5,
+        -2.0
+      ],
+      "crown_delta_px": 3,
+      "frame": 207,
+      "seconds": 6.9,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 112.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            94,
+            389,
+            130
+          ],
+          "solid_px": 4155
+        },
+        "eye-left": {
+          "box": [
+            248,
+            113,
+            320,
+            155
+          ],
+          "solid_px": 2295
+        },
+        "eye-right": {
+          "box": [
+            319,
+            113,
+            394,
+            155
+          ],
+          "solid_px": 1927
+        },
+        "mouth": {
+          "box": [
+            281,
+            148,
+            363,
+            186
+          ],
+          "solid_px": 871
+        },
+        "sleeve-left": {
+          "box": [
+            163,
+            184,
+            302,
+            464
+          ],
+          "solid_px": 12450
+        },
+        "sleeve-right": {
+          "box": [
+            347,
+            185,
+            474,
+            464
+          ],
+          "solid_px": 11106
+        },
+        "hair": {
+          "box": [
+            174,
+            130,
+            470,
+            469
+          ],
+          "solid_px": 34753
+        },
+        "collar": {
+          "box": [
+            255,
+            172,
+            399,
+            326
+          ],
+          "solid_px": 14091
+        }
+      },
+      "texture_targets": 13
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 97,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1375
+      },
+      "registered_anchors": {
+        "top": 61,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 351.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 320.0,
+        "height": 859
+      },
+      "scale": 0.6247273,
+      "xy_offset": [
+        -0.048,
+        0.401
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 13,
+      "frame": 216,
+      "seconds": 7.2,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 106.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            101,
+            389,
+            137
+          ],
+          "solid_px": 3962
+        },
+        "eye-left": {
+          "box": [
+            248,
+            120,
+            320,
+            162
+          ],
+          "solid_px": 2071
+        },
+        "eye-right": {
+          "box": [
+            319,
+            120,
+            394,
+            162
+          ],
+          "solid_px": 1749
+        },
+        "mouth": {
+          "box": [
+            281,
+            155,
+            363,
+            193
+          ],
+          "solid_px": 936
+        },
+        "sleeve-left": {
+          "box": [
+            163,
+            184,
+            302,
+            464
+          ],
+          "solid_px": 10887
+        },
+        "sleeve-right": {
+          "box": [
+            347,
+            185,
+            474,
+            464
+          ],
+          "solid_px": 9600
+        },
+        "hair": {
+          "box": [
+            174,
+            130,
+            470,
+            469
+          ],
+          "solid_px": 27871
+        },
+        "collar": {
+          "box": [
+            255,
+            172,
+            399,
+            326
+          ],
+          "solid_px": 13247
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 112,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1473
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1361
+      },
+      "registered_anchors": {
+        "top": 70,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.0,
+        "height": 850
+      },
+      "scale": 0.6245408,
+      "xy_offset": [
+        -0.265,
+        0.051
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        -0.5
+      ],
+      "crown_delta_px": 22,
+      "frame": 220,
+      "seconds": 7.333333333333333,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 107.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            108,
+            389,
+            144
+          ],
+          "solid_px": 4113
+        },
+        "eye-left": {
+          "box": [
+            248,
+            127,
+            320,
+            169
+          ],
+          "solid_px": 2303
+        },
+        "eye-right": {
+          "box": [
+            319,
+            127,
+            394,
+            169
+          ],
+          "solid_px": 1978
+        },
+        "mouth": {
+          "box": [
+            281,
+            162,
+            363,
+            200
+          ],
+          "solid_px": 979
+        },
+        "sleeve-left": {
+          "box": [
+            163,
+            184,
+            302,
+            464
+          ],
+          "solid_px": 10400
+        },
+        "sleeve-right": {
+          "box": [
+            347,
+            185,
+            474,
+            464
+          ],
+          "solid_px": 9470
+        },
+        "hair": {
+          "box": [
+            174,
+            130,
+            470,
+            469
+          ],
+          "solid_px": 28286
+        },
+        "collar": {
+          "box": [
+            255,
+            172,
+            399,
+            326
+          ],
+          "solid_px": 12433
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 144,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1472
+          },
+          {
+            "x": 562.0,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1328
+      },
+      "registered_anchors": {
+        "top": 89,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 831
+      },
+      "scale": 0.625753,
+      "xy_offset": [
+        -0.886,
+        -1.108
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 41,
+      "frame": 228,
+      "seconds": 7.6,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 114.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            122,
+            389,
+            158
+          ],
+          "solid_px": 4289
+        },
+        "eye-left": {
+          "box": [
+            248,
+            141,
+            320,
+            183
+          ],
+          "solid_px": 2670
+        },
+        "eye-right": {
+          "box": [
+            319,
+            141,
+            394,
+            183
+          ],
+          "solid_px": 2517
+        },
+        "mouth": {
+          "box": [
+            281,
+            176,
+            363,
+            214
+          ],
+          "solid_px": 1629
+        },
+        "sleeve-left": {
+          "box": [
+            163,
+            184,
+            302,
+            464
+          ],
+          "solid_px": 10323
+        },
+        "sleeve-right": {
+          "box": [
+            347,
+            185,
+            474,
+            464
+          ],
+          "solid_px": 9150
+        },
+        "hair": {
+          "box": [
+            174,
+            130,
+            470,
+            469
+          ],
+          "solid_px": 31268
+        },
+        "collar": {
+          "box": [
+            255,
+            172,
+            399,
+            326
+          ],
+          "solid_px": 11177
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 176,
+        "bottom": 1474,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1474
+          },
+          {
+            "x": 561.5,
+            "y": 1474
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1298
+      },
+      "registered_anchors": {
+        "top": 111,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 351.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 809
+      },
+      "scale": 0.6232666,
+      "xy_offset": [
+        0.699,
+        1.305
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 63,
+      "frame": 235,
+      "seconds": 7.833333333333333,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 113.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            137,
+            389,
+            173
+          ],
+          "solid_px": 4019
+        },
+        "eye-left": {
+          "box": [
+            248,
+            156,
+            320,
+            198
+          ],
+          "solid_px": 2608
+        },
+        "eye-right": {
+          "box": [
+            319,
+            156,
+            394,
+            198
+          ],
+          "solid_px": 2522
+        },
+        "mouth": {
+          "box": [
+            281,
+            191,
+            363,
+            229
+          ],
+          "solid_px": 2178
+        },
+        "sleeve-left": {
+          "box": [
+            163,
+            184,
+            302,
+            464
+          ],
+          "solid_px": 9079
+        },
+        "sleeve-right": {
+          "box": [
+            347,
+            185,
+            474,
+            464
+          ],
+          "solid_px": 8172
+        },
+        "hair": {
+          "box": [
+            174,
+            130,
+            470,
+            469
+          ],
+          "solid_px": 32848
+        },
+        "collar": {
+          "box": [
+            255,
+            172,
+            399,
+            326
+          ],
+          "solid_px": 9843
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 175,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1473
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1298
+      },
+      "registered_anchors": {
+        "top": 111,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 809
+      },
+      "scale": 0.6232666,
+      "xy_offset": [
+        0.388,
+        1.928
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        -0.5
+      ],
+      "crown_delta_px": 63,
+      "frame": 242,
+      "seconds": 8.066666666666666,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 112.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            137,
+            389,
+            173
+          ],
+          "solid_px": 3958
+        },
+        "eye-left": {
+          "box": [
+            248,
+            156,
+            320,
+            198
+          ],
+          "solid_px": 2599
+        },
+        "eye-right": {
+          "box": [
+            319,
+            156,
+            394,
+            198
+          ],
+          "solid_px": 2491
+        },
+        "mouth": {
+          "box": [
+            281,
+            191,
+            363,
+            229
+          ],
+          "solid_px": 2192
+        },
+        "sleeve-left": {
+          "box": [
+            163,
+            184,
+            302,
+            464
+          ],
+          "solid_px": 9465
+        },
+        "sleeve-right": {
+          "box": [
+            347,
+            185,
+            474,
+            464
+          ],
+          "solid_px": 8469
+        },
+        "hair": {
+          "box": [
+            174,
+            130,
+            470,
+            469
+          ],
+          "solid_px": 32219
+        },
+        "collar": {
+          "box": [
+            255,
+            172,
+            399,
+            326
+          ],
+          "solid_px": 10039
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 166,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 461.0,
+            "y": 1472
+          },
+          {
+            "x": 562.0,
+            "y": 1473
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1307
+      },
+      "registered_anchors": {
+        "top": 105,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.0,
+            "y": 920
+          },
+          {
+            "x": 351.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 815
+      },
+      "scale": 0.6235654,
+      "xy_offset": [
+        0.546,
+        1.488
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -1.0,
+        0.5
+      ],
+      "crown_delta_px": 57,
+      "frame": 248,
+      "seconds": 8.266666666666667,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 110.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            133,
+            389,
+            169
+          ],
+          "solid_px": 3977
+        },
+        "eye-left": {
+          "box": [
+            248,
+            152,
+            320,
+            194
+          ],
+          "solid_px": 2598
+        },
+        "eye-right": {
+          "box": [
+            319,
+            152,
+            394,
+            194
+          ],
+          "solid_px": 2323
+        },
+        "mouth": {
+          "box": [
+            281,
+            187,
+            363,
+            225
+          ],
+          "solid_px": 1850
+        },
+        "sleeve-left": {
+          "box": [
+            163,
+            184,
+            302,
+            464
+          ],
+          "solid_px": 9424
+        },
+        "sleeve-right": {
+          "box": [
+            347,
+            185,
+            474,
+            464
+          ],
+          "solid_px": 8193
+        },
+        "hair": {
+          "box": [
+            174,
+            130,
+            470,
+            469
+          ],
+          "solid_px": 31954
+        },
+        "collar": {
+          "box": [
+            255,
+            172,
+            399,
+            326
+          ],
+          "solid_px": 9469
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 141,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1331
+      },
+      "registered_anchors": {
+        "top": 90,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 830
+      },
+      "scale": 0.6235913,
+      "xy_offset": [
+        0.221,
+        2.074
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 42,
+      "frame": 255,
+      "seconds": 8.5,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 109.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            122,
+            389,
+            158
+          ],
+          "solid_px": 3951
+        },
+        "eye-left": {
+          "box": [
+            248,
+            141,
+            320,
+            183
+          ],
+          "solid_px": 2277
+        },
+        "eye-right": {
+          "box": [
+            319,
+            141,
+            394,
+            183
+          ],
+          "solid_px": 1980
+        },
+        "mouth": {
+          "box": [
+            281,
+            176,
+            363,
+            214
+          ],
+          "solid_px": 1122
+        },
+        "sleeve-left": {
+          "box": [
+            163,
+            184,
+            302,
+            464
+          ],
+          "solid_px": 9601
+        },
+        "sleeve-right": {
+          "box": [
+            347,
+            185,
+            474,
+            464
+          ],
+          "solid_px": 8570
+        },
+        "hair": {
+          "box": [
+            174,
+            130,
+            470,
+            469
+          ],
+          "solid_px": 29576
+        },
+        "collar": {
+          "box": [
+            255,
+            172,
+            399,
+            326
+          ],
+          "solid_px": 10517
+        }
+      },
+      "texture_targets": 17
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 75,
+        "bottom": 1474,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1474
+          },
+          {
+            "x": 561.5,
+            "y": 1474
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1399
+      },
+      "registered_anchors": {
+        "top": 66,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 854
+      },
+      "scale": 0.610436,
+      "xy_offset": [
+        7.262,
+        20.217
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        -0.5
+      ],
+      "crown_delta_px": 18,
+      "frame": 263,
+      "seconds": 8.766666666666667,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 105.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            105,
+            389,
+            141
+          ],
+          "solid_px": 3878
+        },
+        "eye-left": {
+          "box": [
+            248,
+            124,
+            320,
+            166
+          ],
+          "solid_px": 2038
+        },
+        "eye-right": {
+          "box": [
+            319,
+            124,
+            394,
+            166
+          ],
+          "solid_px": 1775
+        },
+        "mouth": {
+          "box": [
+            281,
+            159,
+            363,
+            197
+          ],
+          "solid_px": 939
+        },
+        "sleeve-left": {
+          "box": [
+            163,
+            184,
+            302,
+            464
+          ],
+          "solid_px": 11260
+        },
+        "sleeve-right": {
+          "box": [
+            347,
+            185,
+            474,
+            464
+          ],
+          "solid_px": 9850
+        },
+        "hair": {
+          "box": [
+            174,
+            130,
+            470,
+            469
+          ],
+          "solid_px": 31084
+        },
+        "collar": {
+          "box": [
+            255,
+            172,
+            399,
+            326
+          ],
+          "solid_px": 11196
+        }
+      },
+      "texture_targets": 13
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1472
+          },
+          {
+            "x": 561.0,
+            "y": 1472
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.004,
+        0.527
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 270,
+      "seconds": 9.0,
+      "motion": "bow",
+      "yaw": 0,
+      "head_proxy_px": 106.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3771
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1881
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1600
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 958
+        }
+      },
+      "texture_targets": 0
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 74,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1473
+          },
+          {
+            "x": 561.0,
+            "y": 1473
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1399
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6233024,
+      "xy_offset": [
+        0.681,
+        1.876
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 398,
+      "seconds": 13.266666666666667,
+      "motion": "face",
+      "yaw": 0,
+      "head_proxy_px": 106.5,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3831
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1907
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1659
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 960
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 8560
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14496
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 3840
+        }
+      },
+      "texture_targets": 60
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 77,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 561.0,
+            "y": 1472
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1395
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6250896,
+      "xy_offset": [
+        -0.233,
+        -0.132
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 406,
+      "seconds": 13.533333333333333,
+      "motion": "face",
+      "yaw": -4.411,
+      "head_proxy_px": 105.0,
+      "parts": {
+        "brows": {
+          "box": [
+            247,
+            92,
+            385,
+            128
+          ],
+          "solid_px": 3978
+        },
+        "eye-left": {
+          "box": [
+            244,
+            111,
+            316,
+            153
+          ],
+          "solid_px": 1783
+        },
+        "eye-right": {
+          "box": [
+            315,
+            111,
+            390,
+            153
+          ],
+          "solid_px": 1753
+        },
+        "mouth": {
+          "box": [
+            277,
+            146,
+            359,
+            184
+          ],
+          "solid_px": 878
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 8856
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14527
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 4057
+        }
+      },
+      "texture_targets": 62
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 562.0,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.5,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.629,
+        0.527
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 415,
+      "seconds": 13.833333333333334,
+      "motion": "face",
+      "yaw": -11.771,
+      "head_proxy_px": 101.0,
+      "parts": {
+        "brows": {
+          "box": [
+            240,
+            92,
+            378,
+            128
+          ],
+          "solid_px": 4014
+        },
+        "eye-left": {
+          "box": [
+            237,
+            111,
+            309,
+            153
+          ],
+          "solid_px": 1750
+        },
+        "eye-right": {
+          "box": [
+            308,
+            111,
+            383,
+            153
+          ],
+          "solid_px": 1930
+        },
+        "mouth": {
+          "box": [
+            270,
+            146,
+            352,
+            184
+          ],
+          "solid_px": 906
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 9078
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14713
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 3966
+        }
+      },
+      "texture_targets": 68
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 74,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 461.5,
+            "y": 1473
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1399
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.0,
+            "y": 920
+          },
+          {
+            "x": 351.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6233024,
+      "xy_offset": [
+        0.681,
+        1.876
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -1.0,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 423,
+      "seconds": 14.1,
+      "motion": "face",
+      "yaw": -14.567,
+      "head_proxy_px": 103.0,
+      "parts": {
+        "brows": {
+          "box": [
+            237,
+            92,
+            375,
+            128
+          ],
+          "solid_px": 3879
+        },
+        "eye-left": {
+          "box": [
+            234,
+            111,
+            306,
+            153
+          ],
+          "solid_px": 1611
+        },
+        "eye-right": {
+          "box": [
+            305,
+            111,
+            380,
+            153
+          ],
+          "solid_px": 1889
+        },
+        "mouth": {
+          "box": [
+            267,
+            146,
+            349,
+            184
+          ],
+          "solid_px": 789
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 8998
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14324
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 4253
+        }
+      },
+      "texture_targets": 46
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 75,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 460.0,
+            "y": 1473
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 510.5,
+        "height": 1398
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.0,
+            "y": 920
+          },
+          {
+            "x": 351.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6237482,
+      "xy_offset": [
+        1.077,
+        1.219
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -1.0,
+        1.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 432,
+      "seconds": 14.4,
+      "motion": "face",
+      "yaw": -9.18,
+      "head_proxy_px": 104.5,
+      "parts": {
+        "brows": {
+          "box": [
+            242,
+            92,
+            380,
+            128
+          ],
+          "solid_px": 3866
+        },
+        "eye-left": {
+          "box": [
+            239,
+            111,
+            311,
+            153
+          ],
+          "solid_px": 1674
+        },
+        "eye-right": {
+          "box": [
+            310,
+            111,
+            385,
+            153
+          ],
+          "solid_px": 1777
+        },
+        "mouth": {
+          "box": [
+            272,
+            146,
+            354,
+            184
+          ],
+          "solid_px": 979
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 8662
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14193
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 3929
+        }
+      },
+      "texture_targets": 68
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 74,
+        "bottom": 1473,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1473
+          },
+          {
+            "x": 561.5,
+            "y": 1473
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1399
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6233024,
+      "xy_offset": [
+        0.369,
+        1.876
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 445,
+      "seconds": 14.833333333333334,
+      "motion": "face",
+      "yaw": -0.345,
+      "head_proxy_px": 104.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3843
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1837
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1565
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 995
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 8461
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14256
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 4138
+        }
+      },
+      "texture_targets": 62
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 77,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 463.5,
+            "y": 1472
+          },
+          {
+            "x": 562.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 513.0,
+        "height": 1395
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6250896,
+      "xy_offset": [
+        -1.171,
+        -0.132
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        -0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 455,
+      "seconds": 15.166666666666666,
+      "motion": "face",
+      "yaw": 5.283,
+      "head_proxy_px": 105.0,
+      "parts": {
+        "brows": {
+          "box": [
+            256,
+            92,
+            394,
+            128
+          ],
+          "solid_px": 3650
+        },
+        "eye-left": {
+          "box": [
+            253,
+            111,
+            325,
+            153
+          ],
+          "solid_px": 2079
+        },
+        "eye-right": {
+          "box": [
+            324,
+            111,
+            399,
+            153
+          ],
+          "solid_px": 1236
+        },
+        "mouth": {
+          "box": [
+            286,
+            146,
+            368,
+            184
+          ],
+          "solid_px": 1022
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 8613
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14294
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 3842
+        }
+      },
+      "texture_targets": 66
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 75,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.0,
+            "y": 1472
+          },
+          {
+            "x": 562.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1397
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 351.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6241947,
+      "xy_offset": [
+        -0.088,
+        1.185
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 462,
+      "seconds": 15.4,
+      "motion": "face",
+      "yaw": 11.193,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            262,
+            92,
+            400,
+            128
+          ],
+          "solid_px": 3974
+        },
+        "eye-left": {
+          "box": [
+            259,
+            111,
+            331,
+            153
+          ],
+          "solid_px": 2179
+        },
+        "eye-right": {
+          "box": [
+            330,
+            111,
+            405,
+            153
+          ],
+          "solid_px": 1327
+        },
+        "mouth": {
+          "box": [
+            292,
+            146,
+            374,
+            184
+          ],
+          "solid_px": 994
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 9268
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14966
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 3740
+        }
+      },
+      "texture_targets": 68
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 74,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 463.0,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.5,
+        "height": 1398
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 288.5,
+            "y": 920
+          },
+          {
+            "x": 350.0,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6237482,
+      "xy_offset": [
+        -0.171,
+        1.843
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        -0.5,
+        -0.5
+      ],
+      "crown_delta_px": 0,
+      "frame": 470,
+      "seconds": 15.666666666666666,
+      "motion": "face",
+      "yaw": 15.104,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            265,
+            92,
+            403,
+            128
+          ],
+          "solid_px": 3891
+        },
+        "eye-left": {
+          "box": [
+            262,
+            111,
+            334,
+            153
+          ],
+          "solid_px": 2223
+        },
+        "eye-right": {
+          "box": [
+            333,
+            111,
+            408,
+            153
+          ],
+          "solid_px": 1174
+        },
+        "mouth": {
+          "box": [
+            295,
+            146,
+            377,
+            184
+          ],
+          "solid_px": 800
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 9397
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14736
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 4157
+        }
+      },
+      "texture_targets": 42
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 76,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 463.0,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.0,
+        "height": 1396
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6246418,
+      "xy_offset": [
+        -0.317,
+        0.527
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 479,
+      "seconds": 15.966666666666667,
+      "motion": "face",
+      "yaw": 10.673,
+      "head_proxy_px": 104.5,
+      "parts": {
+        "brows": {
+          "box": [
+            261,
+            92,
+            399,
+            128
+          ],
+          "solid_px": 3875
+        },
+        "eye-left": {
+          "box": [
+            258,
+            111,
+            330,
+            153
+          ],
+          "solid_px": 2064
+        },
+        "eye-right": {
+          "box": [
+            329,
+            111,
+            404,
+            153
+          ],
+          "solid_px": 1280
+        },
+        "mouth": {
+          "box": [
+            291,
+            146,
+            373,
+            184
+          ],
+          "solid_px": 968
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 9205
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14921
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 3893
+        }
+      },
+      "texture_targets": 68
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 77,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 462.5,
+            "y": 1472
+          },
+          {
+            "x": 561.5,
+            "y": 1472
+          }
+        ],
+        "foot_center": 511.5,
+        "height": 1395
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6250896,
+      "xy_offset": [
+        -0.233,
+        -0.132
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 487,
+      "seconds": 16.233333333333334,
+      "motion": "face",
+      "yaw": 3.758,
+      "head_proxy_px": 105.5,
+      "parts": {
+        "brows": {
+          "box": [
+            255,
+            92,
+            393,
+            128
+          ],
+          "solid_px": 3775
+        },
+        "eye-left": {
+          "box": [
+            252,
+            111,
+            324,
+            153
+          ],
+          "solid_px": 1990
+        },
+        "eye-right": {
+          "box": [
+            323,
+            111,
+            398,
+            153
+          ],
+          "solid_px": 1350
+        },
+        "mouth": {
+          "box": [
+            285,
+            146,
+            367,
+            184
+          ],
+          "solid_px": 1015
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 8494
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14242
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 3875
+        }
+      },
+      "texture_targets": 56
+    },
+    {
+      "input_px": [
+        1024,
+        1536
+      ],
+      "input_anchors": {
+        "top": 72,
+        "bottom": 1472,
+        "feet": [
+          {
+            "x": 463.5,
+            "y": 1472
+          },
+          {
+            "x": 562.0,
+            "y": 1472
+          }
+        ],
+        "foot_center": 512.5,
+        "height": 1400
+      },
+      "registered_anchors": {
+        "top": 48,
+        "bottom": 920,
+        "feet": [
+          {
+            "x": 289.0,
+            "y": 920
+          },
+          {
+            "x": 350.5,
+            "y": 920
+          }
+        ],
+        "foot_center": 319.5,
+        "height": 872
+      },
+      "scale": 0.6228571,
+      "xy_offset": [
+        0.286,
+        3.154
+      ],
+      "sole_delta_px": [
+        0,
+        0
+      ],
+      "foot_x_delta_px": [
+        0.0,
+        0.0
+      ],
+      "crown_delta_px": 0,
+      "frame": 494,
+      "seconds": 16.466666666666665,
+      "motion": "face",
+      "yaw": 0,
+      "head_proxy_px": 103.0,
+      "parts": {
+        "brows": {
+          "box": [
+            251,
+            92,
+            389,
+            128
+          ],
+          "solid_px": 3824
+        },
+        "eye-left": {
+          "box": [
+            248,
+            111,
+            320,
+            153
+          ],
+          "solid_px": 1812
+        },
+        "eye-right": {
+          "box": [
+            319,
+            111,
+            394,
+            153
+          ],
+          "solid_px": 1519
+        },
+        "mouth": {
+          "box": [
+            281,
+            146,
+            363,
+            184
+          ],
+          "solid_px": 939
+        },
+        "fringe": {
+          "box": [
+            221,
+            47,
+            420,
+            145
+          ],
+          "solid_px": 8534
+        },
+        "rear-hair": {
+          "box": [
+            204,
+            59,
+            442,
+            218
+          ],
+          "solid_px": 14352
+        },
+        "cheek-ear": {
+          "box": [
+            239,
+            94,
+            405,
+            193
+          ],
+          "solid_px": 4260
+        }
+      },
+      "texture_targets": 60
+    }
+  ]
+}

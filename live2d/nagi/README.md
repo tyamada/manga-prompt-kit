@@ -528,6 +528,54 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v134の開発記録](development/nagi-fullbody-new-art-v3-tracking-v134/)に、あいさつの戻りでひじ内側に見える毛束の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v134/preview/elbow-hair-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v134/preview/v133-v134-wave-ritsu.mp4)を掲載しました。 · [GitHub Pagesで比較画像と動画を見る](https://tyamada.github.io/manga-prompt-kit/#nagi-phase-2-5-v134)
+
+[v133の開発記録](development/nagi-fullbody-new-art-v3-tracking-v133/)に、あいさつ1.700〜1.900秒のひじと手首の[全7コマの原画比較](development/nagi-fullbody-new-art-v3-tracking-v133/preview/joint-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v133/preview/v132-v133-wave-ritsu.mp4)を掲載しました。
+
+[v132の開発記録](development/nagi-fullbody-new-art-v3-tracking-v132/)に、あいさつ1.700〜1.900秒の上腕袖の[全7コマの原画比較](development/nagi-fullbody-new-art-v3-tracking-v132/preview/upper-arm-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v132/preview/v131-v132-wave-ritsu.mp4)を掲載しました。
+
+[v131の開発記録](development/nagi-fullbody-new-art-v3-tracking-v131/)に、あいさつ1.70秒で残っていた縫い目の中ほどの[画素比較](development/nagi-fullbody-new-art-v3-tracking-v131/preview/seam-pixels.png)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v131/preview/v130-v131-wave-ritsu.mp4)を掲載しました。
+
+[v130の開発記録](development/nagi-fullbody-new-art-v3-tracking-v130/)に、あいさつ1.70秒で残っていた縫い目の中ほどの[画素比較](development/nagi-fullbody-new-art-v3-tracking-v130/preview/seam-pixels.png)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v130/preview/v129-v130-wave-ritsu.mp4)を掲載しました。
+
+[v129の開発記録](development/nagi-fullbody-new-art-v3-tracking-v129/)に、あいさつ1.70秒で残っていた縫い目の中ほどの[画素比較](development/nagi-fullbody-new-art-v3-tracking-v129/preview/seam-pixels.png)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v129/preview/v128-v129-wave-ritsu.mp4)を掲載しました。
+
+[v128の開発記録](development/nagi-fullbody-new-art-v3-tracking-v128/)に、あいさつ1.70秒で残っていた縫い目の中ほどの[画素比較](development/nagi-fullbody-new-art-v3-tracking-v128/preview/seam-pixels.png)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v128/preview/v127-v128-wave-ritsu.mp4)を掲載しました。
+
+[v127の開発記録](development/nagi-fullbody-new-art-v3-tracking-v127/)に、あいさつ1.70秒で残っていた縫い目の右側の[画素比較](development/nagi-fullbody-new-art-v3-tracking-v127/preview/seam-pixels.png)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v127/preview/v126-v127-wave-ritsu.mp4)を掲載しました。
+
+[v126の開発記録](development/nagi-fullbody-new-art-v3-tracking-v126/)に、あいさつ1.70秒の袖口で画面右側の明暗差を整えた[原画比較](development/nagi-fullbody-new-art-v3-tracking-v126/preview/cuff-elbow-detail.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v126/preview/v125-v126-wave-ritsu.mp4)を掲載しました。
+
+[v125の開発記録](development/nagi-fullbody-new-art-v3-tracking-v125/)に、あいさつ1.70秒の袖口の縫い目の画面右側を整えた[原画比較](development/nagi-fullbody-new-art-v3-tracking-v125/preview/cuff-elbow-detail.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v125/preview/v124-v125-wave-ritsu.mp4)を掲載しました。
+
+[v124の開発記録](development/nagi-fullbody-new-art-v3-tracking-v124/)に、あいさつ1.70秒の袖口の縫い目の濃淡を調整した[原画との比較](development/nagi-fullbody-new-art-v3-tracking-v124/preview/cuff-elbow-detail.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v124/preview/v123-v124-wave-ritsu.mp4)を掲載しました。
+
+[v123の開発記録](development/nagi-fullbody-new-art-v3-tracking-v123/)に、あいさつ1.70秒の袖口の縫い目を調整した[原画比較](development/nagi-fullbody-new-art-v3-tracking-v123/preview/cuff-elbow-detail.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v123/preview/v122-v123-wave-ritsu.mp4)を掲載しました。
+
+[v122の開発記録](development/nagi-fullbody-new-art-v3-tracking-v122/)に、あいさつ1.70秒の縫い目の濃さとひじ側の袖外縁を調整した[原画との比較](development/nagi-fullbody-new-art-v3-tracking-v122/preview/cuff-elbow-detail.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v122/preview/v121-v122-wave-ritsu.mp4)を掲載しました。
+
+[v121の開発記録](development/nagi-fullbody-new-art-v3-tracking-v121/)に、あいさつ1.70秒の袖口の縫い目とひじ側の輪郭を整えた[全身原画の重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v121/preview/full-body-overlay.jpg)と[音声付き比較](development/nagi-fullbody-new-art-v3-tracking-v121/preview/v120-v121-wave-ritsu.mp4)を掲載しました。
+
+[v120の開発記録](development/nagi-fullbody-new-art-v3-tracking-v120/)に、あいさつ1.70秒で袖口からひじまでを調整した[全身原画の重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v120/preview/full-body-overlay.jpg)と[音声付き比較](development/nagi-fullbody-new-art-v3-tracking-v120/preview/v119-v120-wave-ritsu.mp4)を掲載しました。
+
+[v119の開発記録](development/nagi-fullbody-new-art-v3-tracking-v119/)に、あいさつ0.27秒のひじ脇と1.70秒の前腕袖の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v119/preview/art-overlay.jpg)と[音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v119/preview/v118-v119-wave-ritsu.mp4)を掲載しました。
+
+[v118のあいさつ全82コマの比較](development/nagi-fullbody-new-art-v3-tracking-v118/wave-audit/)に、原画との重ね合わせと前後コマの確認を掲載しました。
+
+[v118の開発記録](development/nagi-fullbody-new-art-v3-tracking-v118/)に、あいさつ1.70〜1.77秒の指の開きと前腕袖のしわの[原画比較](development/nagi-fullbody-new-art-v3-tracking-v118/preview/art-overlay.jpg)と[音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v118/preview/v117-v118-wave-ritsu.mp4)を掲載しました。
+
+[v117の開発記録](development/nagi-fullbody-new-art-v3-tracking-v117/)に、あいさつのひじ脇の毛先・指先・前腕袖の修正、[波音リツ音声付き比較](development/nagi-fullbody-new-art-v3-tracking-v117/preview/v116-v117-wave-ritsu.mp4)を掲載しました。
+
+[v116の各モーション・顔向きの原画比較](development/nagi-fullbody-new-art-v3-tracking-v116/art-audit/)では、4動作と顔の左右往復を同じ画角で照合しています。
+
+[v116の開発記録](development/nagi-fullbody-new-art-v3-tracking-v116/)に、左へ向く途中から正面復帰までの前髪・こめかみ・耳と顎の修正、[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v116/preview/left-turn-overlay.jpg)と[音声付き比較](development/nagi-fullbody-new-art-v3-tracking-v116/preview/v115-v116-ritsu.mp4)を掲載しました。
+
+[v115の開発記録](development/nagi-fullbody-new-art-v3-tracking-v115/)に、41枚の途中原画、待機・モデルとの重ね合わせ、パーツの切り出し、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v115/preview/v114-v115-continuity-ritsu.mp4)を掲載しました。
+
+[v114の開発記録](development/nagi-fullbody-new-art-v3-tracking-v114/)に、16姿勢の前後を調整した通しモーション、波音リツの音声付き同画角比較、VTube Studioでの再生確認を掲載しました。
+
+[v113の開発記録](development/nagi-fullbody-new-art-v3-tracking-v113/)に、新規全身原画16枚との位置合わせと、姿勢ごとの切り出し、原画・v112・v113の同じ画角の比較動画を掲載しました。
+
 [v112の開発記録](development/nagi-fullbody-new-art-v3-tracking-v112/)に、VTube Studioで「説明」の目元が隠れる原因と、v111との実機比較を掲載しました。
 カメラを切った状態で左右の目を片方ずつ開閉した結果は、[GitHub Pagesの通し比較](https://tyamada.github.io/manga-prompt-kit/#nagi-v112-explain-blinks)で確認できます。
 

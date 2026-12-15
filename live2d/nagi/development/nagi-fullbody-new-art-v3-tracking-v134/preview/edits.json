@@ -1,0 +1,95 @@
+{
+  "reference": "nagi-fullbody-new-art-v3-tracking-v115/art-fit/registered/f072.png",
+  "edits": [
+    {
+      "frame": 71,
+      "time_s": 1.867,
+      "sprite": "WaveJoined19_052",
+      "changed_texels": 232,
+      "curve_x_px": [
+        237,
+        235.5,
+        236,
+        236.5,
+        236,
+        235,
+        234
+      ]
+    },
+    {
+      "frame": 72,
+      "time_s": 1.9,
+      "sprite": "WaveJoined19_053",
+      "changed_texels": 241,
+      "curve_x_px": [
+        234,
+        233,
+        230,
+        229,
+        230,
+        231,
+        232
+      ]
+    },
+    {
+      "frame": 73,
+      "time_s": 1.933,
+      "sprite": "WaveJoined19_054",
+      "changed_texels": 197,
+      "curve_x_px": [
+        232,
+        232,
+        231,
+        230,
+        229,
+        227,
+        227
+      ]
+    },
+    {
+      "frame": 74,
+      "time_s": 1.967,
+      "sprite": "WaveJoined19_055",
+      "changed_texels": 171,
+      "curve_x_px": [
+        229,
+        229.5,
+        229,
+        229,
+        228,
+        228,
+        226
+      ]
+    },
+    {
+      "frame": 75,
+      "time_s": 2.0,
+      "sprite": "WaveJoined19_056",
+      "changed_texels": 157,
+      "curve_x_px": [
+        227,
+        228,
+        227,
+        227.5,
+        227,
+        226.5,
+        226
+      ]
+    },
+    {
+      "frame": 76,
+      "time_s": 2.033,
+      "sprite": "WaveJoined19_057",
+      "changed_texels": 137,
+      "curve_x_px": [
+        227,
+        227,
+        227,
+        226,
+        226,
+        226,
+        227
+      ]
+    }
+  ]
+}
