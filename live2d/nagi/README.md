@@ -526,6 +526,8 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v137の開発記録](development/nagi-fullbody-new-art-v3-tracking-v137/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v137/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v137/preview/v136-v137-wave-ritsu.mp4)を掲載しました。
+
 [v136の開発記録](development/nagi-fullbody-new-art-v3-tracking-v136/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v136/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v136/preview/v135-v136-wave-ritsu.mp4)を掲載しました。
 
 [v135の開発記録](development/nagi-fullbody-new-art-v3-tracking-v135/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v135/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v135/preview/v134-v135-wave-ritsu.mp4)を掲載しました。
