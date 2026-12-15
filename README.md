@@ -251,6 +251,8 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 **最新の全身トラッキング版 v17** · [モデル詳細](live2d/nagi/development/nagi-fullbody-temple-v17/README.md) · [配布ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [音声付き紹介動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction) · [YouTubeで視聴](https://www.youtube.com/watch?v=HYbDvDUssds)
 
+**全身原画v3 フェーズ2.5 v139（開発版）** · [ひじ内側の袖地の原画比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v139/preview/elbow-fabric-comparison.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v139/preview/v138-v139-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v139/nagi-fullbody-new-art-v3-tracking-v139-VTS.zip)
+
 **全身原画v3 フェーズ2.5 v138（開発版）** · [ひじ内側の袖地の原画比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v138/preview/elbow-fabric-comparison.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v138/preview/v137-v138-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v138/nagi-fullbody-new-art-v3-tracking-v138-VTS.zip)
 
 **全身原画v3 フェーズ2.5 v137（開発版）** · [ひじ内側の袖地の原画比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v137/preview/elbow-fabric-comparison.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v137/preview/v136-v137-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v137/nagi-fullbody-new-art-v3-tracking-v137-VTS.zip)
