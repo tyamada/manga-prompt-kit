@@ -1,0 +1,47 @@
+{
+  "Type": "Live2D Expression",
+  "FadeInTime": 0.15,
+  "FadeOutTime": 0.15,
+  "Parameters": [
+    {
+      "Id": "ParamExprBrowL",
+      "Value": 1,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamExprBrowR",
+      "Value": 1,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamCheek",
+      "Value": 0.22,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamExprEyeNarrowL",
+      "Value": -0.18,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamExprEyeNarrowR",
+      "Value": -0.18,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamExprMouthOpen",
+      "Value": 0.78,
+      "Blend": "Overwrite"
+    },
+    {
+      "Id": "ParamMouthForm",
+      "Value": -0.9,
+      "Blend": "Add"
+    },
+    {
+      "Id": "ParamExprSurpriseBlend",
+      "Value": 1,
+      "Blend": "Overwrite"
+    }
+  ]
+}

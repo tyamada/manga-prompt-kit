@@ -1,0 +1,152 @@
+{
+  "sameCrop": [
+    208,
+    29,
+    314,
+    526
+  ],
+  "camera": {
+    "timeInSeconds": 0,
+    "valuesAreRelativeToModel": false,
+    "positionX": 0.1,
+    "positionY": 0.25,
+    "rotation": 0,
+    "size": -94
+  },
+  "wholeTakesJoined": true,
+  "syncCorrectionApplied": false,
+  "takes": [
+    {
+      "variant": "before",
+      "recordingMetrics": {
+        "take": "take-1",
+        "leadBeforeAudioMs": 88.0,
+        "captureVideoFrames": 626,
+        "captureAudioSamples": 476280,
+        "captureAppendFailures": 0,
+        "medianInputIntervalMs": 16.67,
+        "medianOutputFrameIntervalMs": 16.67,
+        "windows": [
+          {
+            "voiceWindowSec": [
+              0.25,
+              1.8
+            ],
+            "voiceOnTimelineSec": 0.607201,
+            "voiceWaveformCorrelation": 0.9933,
+            "mouthMinusVoiceMs": 9.0,
+            "mouthClockSec": 0.6162,
+            "correlation": 0.9769,
+            "screenFrames": 89
+          },
+          {
+            "voiceWindowSec": [
+              3.4,
+              4.8
+            ],
+            "voiceOnTimelineSec": 0.607201,
+            "voiceWaveformCorrelation": 0.9952,
+            "mouthMinusVoiceMs": 3.0,
+            "mouthClockSec": 0.6102,
+            "correlation": 0.9824,
+            "screenFrames": 81
+          },
+          {
+            "voiceWindowSec": [
+              6,
+              7.5
+            ],
+            "voiceOnTimelineSec": 0.607201,
+            "voiceWaveformCorrelation": 0.9939,
+            "mouthMinusVoiceMs": -1.0,
+            "mouthClockSec": 0.6062,
+            "correlation": 0.9852,
+            "screenFrames": 86
+          }
+        ]
+      },
+      "unchangedVideoPTS": 626,
+      "unchangedAudioPackets": 468,
+      "motionFrameTimesSec": [
+        4.4395,
+        4.4561,
+        4.4728,
+        4.4895,
+        4.5078,
+        4.5245,
+        4.5411,
+        4.5411,
+        4.5595,
+        4.5761
+      ],
+      "comparisonVideoStartSec": 0.003333,
+      "maxMuxRoundingMs": 0.477
+    },
+    {
+      "variant": "after",
+      "recordingMetrics": {
+        "take": "take-1",
+        "leadBeforeAudioMs": 88.0,
+        "captureVideoFrames": 626,
+        "captureAudioSamples": 476280,
+        "captureAppendFailures": 0,
+        "medianInputIntervalMs": 16.67,
+        "medianOutputFrameIntervalMs": 16.67,
+        "windows": [
+          {
+            "voiceWindowSec": [
+              0.25,
+              1.8
+            ],
+            "voiceOnTimelineSec": 0.599671,
+            "voiceWaveformCorrelation": 0.9944,
+            "mouthMinusVoiceMs": -9.0,
+            "mouthClockSec": 0.59067,
+            "correlation": 0.9832,
+            "screenFrames": 89
+          },
+          {
+            "voiceWindowSec": [
+              3.4,
+              4.8
+            ],
+            "voiceOnTimelineSec": 0.599671,
+            "voiceWaveformCorrelation": 0.996,
+            "mouthMinusVoiceMs": -1.0,
+            "mouthClockSec": 0.59867,
+            "correlation": 0.9711,
+            "screenFrames": 80
+          },
+          {
+            "voiceWindowSec": [
+              6,
+              7.5
+            ],
+            "voiceOnTimelineSec": 0.599671,
+            "voiceWaveformCorrelation": 0.9949,
+            "mouthMinusVoiceMs": 3.0,
+            "mouthClockSec": 0.60267,
+            "correlation": 0.974,
+            "screenFrames": 86
+          }
+        ]
+      },
+      "unchangedVideoPTS": 626,
+      "unchangedAudioPackets": 468,
+      "motionFrameTimesSec": [
+        4.437,
+        4.4553,
+        4.472,
+        4.4887,
+        4.5053,
+        4.5237,
+        4.5403,
+        4.5587,
+        4.5753,
+        4.5753
+      ],
+      "comparisonVideoStartSec": 10.873333,
+      "maxMuxRoundingMs": 0.601
+    }
+  ]
+}

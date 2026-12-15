@@ -1,0 +1,470 @@
+{
+  "fps": 60,
+  "rasterSize": [
+    1024,
+    1536
+  ],
+  "before": [
+    {
+      "frame": 266,
+      "timeSec": 4.433333333333334,
+      "active": [
+        [
+          "KoyomiPointRise188Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 413.5499762018087,
+      "handCenterY": 438.0544978581628,
+      "handAxisDeg": null,
+      "handWidthPx": 71.0,
+      "handLengthPx": 81.0,
+      "handSkinPixels": 4202,
+      "connectionPct": 100.0
+    },
+    {
+      "frame": 267,
+      "timeSec": 4.45,
+      "active": [
+        [
+          "KoyomiPointRise189Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 413.7200929152149,
+      "handCenterY": 452.92497096399535,
+      "handAxisDeg": null,
+      "handWidthPx": 74.0,
+      "handLengthPx": 81.0,
+      "handSkinPixels": 4305,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 14.871
+    },
+    {
+      "frame": 268,
+      "timeSec": 4.466666666666667,
+      "active": [
+        [
+          "KoyomiPointRise246Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 414.0464521627956,
+      "handCenterY": 468.92840400596634,
+      "handAxisDeg": 157.30728607949436,
+      "handWidthPx": 78.4010238647461,
+      "handLengthPx": 91.66773223876953,
+      "handSkinPixels": 4693,
+      "connectionPct": 99.893,
+      "handCenterStepPx": 16.007
+    },
+    {
+      "frame": 269,
+      "timeSec": 4.483333333333333,
+      "active": [
+        [
+          "KoyomiPointRise247Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 4,
+      "handCenterX": 416.6817803660566,
+      "handCenterY": 486.2227537437604,
+      "handAxisDeg": 14.281424994827574,
+      "handWidthPx": 75.0,
+      "handLengthPx": 94.0,
+      "handSkinPixels": 4808,
+      "connectionPct": 99.938,
+      "handCenterStepPx": 17.494
+    },
+    {
+      "frame": 270,
+      "timeSec": 4.5,
+      "active": [
+        [
+          "KoyomiPointRise248Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 7,
+      "handCenterX": 418.33654805453943,
+      "handCenterY": 501.91270369138675,
+      "handAxisDeg": 22.55744721807751,
+      "handWidthPx": 79.40007781982422,
+      "handLengthPx": 104.3775863647461,
+      "handSkinPixels": 6014,
+      "connectionPct": 99.95,
+      "handCenterStepPx": 15.777
+    },
+    {
+      "frame": 271,
+      "timeSec": 4.516666666666667,
+      "active": [
+        [
+          "KoyomiPointRise249Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 422.88881706528764,
+      "handCenterY": 517.2073367808662,
+      "handAxisDeg": 28.79217110941056,
+      "handWidthPx": 79.32261657714844,
+      "handLengthPx": 111.17160034179688,
+      "handSkinPixels": 6188,
+      "connectionPct": 99.952,
+      "handCenterStepPx": 15.958
+    },
+    {
+      "frame": 272,
+      "timeSec": 4.533333333333333,
+      "active": [
+        [
+          "KoyomiPointRise250Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 431.49246687239065,
+      "handCenterY": 531.4040660736975,
+      "handAxisDeg": 39.96466858725493,
+      "handWidthPx": 72.52437591552734,
+      "handLengthPx": 114.53511047363281,
+      "handSkinPixels": 5509,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 16.6
+    },
+    {
+      "frame": 273,
+      "timeSec": 4.55,
+      "active": [
+        [
+          "KoyomiPointRise251Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 433.23397968605724,
+      "handCenterY": 546.7512465373961,
+      "handAxisDeg": 40.4218570177474,
+      "handWidthPx": 73.07038879394531,
+      "handLengthPx": 114.09331512451172,
+      "handSkinPixels": 5415,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.446
+    },
+    {
+      "frame": 274,
+      "timeSec": 4.566666666666666,
+      "active": [
+        [
+          "KoyomiPointRise252Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 432.12913356733793,
+      "handCenterY": 562.1886199889155,
+      "handAxisDeg": 40.44501302274961,
+      "handWidthPx": 73.5999984741211,
+      "handLengthPx": 114.5999984741211,
+      "handSkinPixels": 5413,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.477
+    },
+    {
+      "frame": 275,
+      "timeSec": 4.583333333333333,
+      "active": [
+        [
+          "KoyomiPointRise253Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 429.0272911672506,
+      "handCenterY": 577.5441637470035,
+      "handAxisDeg": 40.46555876518022,
+      "handWidthPx": 73.24064636230469,
+      "handLengthPx": 114.64112091064453,
+      "handSkinPixels": 5423,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.666
+    },
+    {
+      "frame": 276,
+      "timeSec": 4.6,
+      "active": [
+        [
+          "KoyomiPointRise198Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 425.2593617413761,
+      "handCenterY": 592.6450839328537,
+      "handAxisDeg": 40.46717889654039,
+      "handWidthPx": 73.17909240722656,
+      "handLengthPx": 114.17078399658203,
+      "handSkinPixels": 5421,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.564
+    },
+    {
+      "frame": 277,
+      "timeSec": 4.616666666666666,
+      "active": [
+        [
+          "KoyomiPointRise199Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 421.23697820465463,
+      "handCenterY": 607.6667898042112,
+      "handAxisDeg": 40.466118308546754,
+      "handWidthPx": 73.17909240722656,
+      "handLengthPx": 114.17078399658203,
+      "handSkinPixels": 5414,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.551
+    }
+  ],
+  "after": [
+    {
+      "frame": 266,
+      "timeSec": 4.433333333333334,
+      "active": [
+        [
+          "KoyomiPointRise188Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 413.5499762018087,
+      "handCenterY": 438.0544978581628,
+      "handAxisDeg": null,
+      "handWidthPx": 71.0,
+      "handLengthPx": 81.0,
+      "handSkinPixels": 4202,
+      "connectionPct": 100.0
+    },
+    {
+      "frame": 267,
+      "timeSec": 4.45,
+      "active": [
+        [
+          "KoyomiPointRise189Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 413.7200929152149,
+      "handCenterY": 452.92497096399535,
+      "handAxisDeg": null,
+      "handWidthPx": 74.0,
+      "handLengthPx": 81.0,
+      "handSkinPixels": 4305,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 14.871
+    },
+    {
+      "frame": 268,
+      "timeSec": 4.466666666666667,
+      "active": [
+        [
+          "KoyomiPointRise246Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 414.0464521627956,
+      "handCenterY": 468.92840400596634,
+      "handAxisDeg": 157.30728607949436,
+      "handWidthPx": 78.4010238647461,
+      "handLengthPx": 91.66773223876953,
+      "handSkinPixels": 4693,
+      "connectionPct": 99.893,
+      "handCenterStepPx": 16.007
+    },
+    {
+      "frame": 269,
+      "timeSec": 4.483333333333333,
+      "active": [
+        [
+          "KoyomiPointRise254Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 4,
+      "handCenterX": 416.717900850446,
+      "handCenterY": 486.2671644886953,
+      "handAxisDeg": 14.338177216214007,
+      "handWidthPx": 75.0,
+      "handLengthPx": 94.0,
+      "handSkinPixels": 4821,
+      "connectionPct": 99.938,
+      "handCenterStepPx": 17.543,
+      "armSilhouetteIoU": 1.0
+    },
+    {
+      "frame": 270,
+      "timeSec": 4.5,
+      "active": [
+        [
+          "KoyomiPointRise255Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 7,
+      "handCenterX": 418.0804713804714,
+      "handCenterY": 502.03804713804715,
+      "handAxisDeg": 23.494079445378045,
+      "handWidthPx": 79.40007781982422,
+      "handLengthPx": 104.3775863647461,
+      "handSkinPixels": 5940,
+      "connectionPct": 99.949,
+      "handCenterStepPx": 15.83,
+      "armSilhouetteIoU": 1.0
+    },
+    {
+      "frame": 271,
+      "timeSec": 4.516666666666667,
+      "active": [
+        [
+          "KoyomiPointRise256Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 422.8852300242131,
+      "handCenterY": 517.3451170298629,
+      "handAxisDeg": 29.245478373693746,
+      "handWidthPx": 79.32261657714844,
+      "handLengthPx": 111.17160034179688,
+      "handSkinPixels": 6195,
+      "connectionPct": 99.952,
+      "handCenterStepPx": 16.043,
+      "armSilhouetteIoU": 1.0
+    },
+    {
+      "frame": 272,
+      "timeSec": 4.533333333333333,
+      "active": [
+        [
+          "KoyomiPointRise257Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 431.9676564156946,
+      "handCenterY": 531.8886532343585,
+      "handAxisDeg": 40.218678323009755,
+      "handWidthPx": 72.52437591552734,
+      "handLengthPx": 114.53511047363281,
+      "handSkinPixels": 5658,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 17.147,
+      "armSilhouetteIoU": 1.0
+    },
+    {
+      "frame": 273,
+      "timeSec": 4.55,
+      "active": [
+        [
+          "KoyomiPointRise258Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 433.46180429247,
+      "handCenterY": 546.9461622408148,
+      "handAxisDeg": 40.43578412594894,
+      "handWidthPx": 73.07038879394531,
+      "handLengthPx": 114.09331512451172,
+      "handSkinPixels": 5498,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.131,
+      "armSilhouetteIoU": 1.0
+    },
+    {
+      "frame": 274,
+      "timeSec": 4.566666666666666,
+      "active": [
+        [
+          "KoyomiPointRise252Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 432.12913356733793,
+      "handCenterY": 562.1886199889155,
+      "handAxisDeg": 40.44501302274961,
+      "handWidthPx": 73.5999984741211,
+      "handLengthPx": 114.5999984741211,
+      "handSkinPixels": 5413,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.301
+    },
+    {
+      "frame": 275,
+      "timeSec": 4.583333333333333,
+      "active": [
+        [
+          "KoyomiPointRise253Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 429.0272911672506,
+      "handCenterY": 577.5441637470035,
+      "handAxisDeg": 40.46555876518022,
+      "handWidthPx": 73.24064636230469,
+      "handLengthPx": 114.64112091064453,
+      "handSkinPixels": 5423,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.666
+    },
+    {
+      "frame": 276,
+      "timeSec": 4.6,
+      "active": [
+        [
+          "KoyomiPointRise198Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 425.2593617413761,
+      "handCenterY": 592.6450839328537,
+      "handAxisDeg": 40.46717889654039,
+      "handWidthPx": 73.17909240722656,
+      "handLengthPx": 114.17078399658203,
+      "handSkinPixels": 5421,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.564
+    },
+    {
+      "frame": 277,
+      "timeSec": 4.616666666666666,
+      "active": [
+        [
+          "KoyomiPointRise199Arm",
+          1.0
+        ]
+      ],
+      "cuffHolePx": 0,
+      "handCenterX": 421.23697820465463,
+      "handCenterY": 607.6667898042112,
+      "handAxisDeg": 40.466118308546754,
+      "handWidthPx": 73.17909240722656,
+      "handLengthPx": 114.17078399658203,
+      "handSkinPixels": 5414,
+      "connectionPct": 100.0,
+      "handCenterStepPx": 15.551
+    }
+  ]
+}
