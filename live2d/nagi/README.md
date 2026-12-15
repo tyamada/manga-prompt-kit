@@ -526,6 +526,8 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v116の開発記録](development/nagi-fullbody-new-art-v3-tracking-v116/)に、左へ向く途中から正面復帰までの前髪・こめかみ・耳と顎の修正、[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v116/preview/left-turn-overlay.jpg)と[音声付き比較](development/nagi-fullbody-new-art-v3-tracking-v116/preview/v115-v116-ritsu.mp4)を掲載しました。
+
 [v115の開発記録](development/nagi-fullbody-new-art-v3-tracking-v115/)に、41枚の途中原画、待機・モデルとの重ね合わせ、パーツの切り出し、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v115/preview/v114-v115-continuity-ritsu.mp4)を掲載しました。
 
 [v114の開発記録](development/nagi-fullbody-new-art-v3-tracking-v114/)に、16姿勢の前後を調整した通しモーション、波音リツの音声付き同画角比較、VTube Studioでの再生確認を掲載しました。
