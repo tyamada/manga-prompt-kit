@@ -1,0 +1,102 @@
+{
+  "settings": [
+    2.04,
+    2.53,
+    2.245,
+    0.23
+  ],
+  "affectedTracks": [
+    "ParamRigShoulderR",
+    "ParamRigElbowR",
+    "ParamRigWristR",
+    "ParamRigPalmTurnR",
+    "ParamRigPresentArt",
+    "ParamRigWaveDepth"
+  ],
+  "roiSourcePx": [
+    200,
+    380,
+    480,
+    915
+  ],
+  "units": "local showcase seconds",
+  "priorVideoOrigin": 33.596682,
+  "before": {
+    "peakWide": [
+      0.06241699867197875,
+      2.2583333333333333,
+      2.275
+    ],
+    "peakFocus": [
+      0.06241699867197875,
+      2.2583333333333333,
+      2.275
+    ],
+    "p95Wide": 0.06187403546227933,
+    "comparisons": 96
+  },
+  "after": {
+    "peakWide": [
+      0.05448997384481256,
+      2.341666666666667,
+      2.3583333333333334
+    ],
+    "peakFocus": [
+      0.05443548387096774,
+      2.2,
+      2.216666666666667
+    ],
+    "p95Wide": 0.05275636943840619,
+    "comparisons": 96
+  },
+  "focusLocalSec": [
+    2.17,
+    2.35
+  ],
+  "unchangedHandoffAfterSec": 2.53,
+  "visibleArtworkDuringResetProduction": [
+    [
+      3.102,
+      3.1025,
+      3.103,
+      3.1035,
+      3.104,
+      3.1045,
+      3.105,
+      3.1055,
+      3.106,
+      3.1065,
+      3.107
+    ],
+    []
+  ],
+  "visibleArtworkDuringResetReview": [
+    [
+      3.1035,
+      3.104,
+      3.1045,
+      3.105,
+      3.1055,
+      3.106,
+      3.1065,
+      3.107,
+      3.1075,
+      3.108,
+      3.1085,
+      3.109,
+      3.1095,
+      3.11,
+      3.1105,
+      3.111,
+      3.1115,
+      3.112,
+      3.1125,
+      3.113,
+      3.1135,
+      3.114
+    ],
+    []
+  ],
+  "unchangedRigTexturesAllOtherMotionFiles": true,
+  "unchangedMouthAndBlinkCurves": true
+}

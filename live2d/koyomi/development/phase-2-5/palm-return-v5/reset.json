@@ -1,0 +1,14 @@
+{
+  "production": {
+    "holdLocalSec": 3.1,
+    "directResetLocalSec": 3.10833333,
+    "retainedInvisibleSelector": 2.7,
+    "removedLinearSegments": 0
+  },
+  "review": {
+    "holdLocalSec": 3.0999999999999996,
+    "directResetLocalSec": 3.10833333,
+    "retainedInvisibleSelector": 2.7,
+    "removedLinearSegments": 1
+  }
+}
