@@ -251,6 +251,8 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 **最新の全身トラッキング版 v17** · [モデル詳細](live2d/nagi/development/nagi-fullbody-temple-v17/README.md) · [配布ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [音声付き紹介動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction) · [YouTubeで視聴](https://www.youtube.com/watch?v=HYbDvDUssds)
 
+**全身原画v3 フェーズ2.5 v118（開発版）** · [あいさつの原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v118/preview/art-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v118/preview/v117-v118-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v118/nagi-fullbody-new-art-v3-tracking-v118-VTS.zip)
+
 **全身原画v3 フェーズ2.5 v117（開発版）** · [あいさつの原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v117/preview/art-overlay.jpg) · [波音リツ音声付き比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v117/preview/v116-v117-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v117/nagi-fullbody-new-art-v3-tracking-v117-VTS.zip)
 
 **全身原画v3 フェーズ2.5 v116（開発版）** · [左向きの原画重ね合わせ](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v116/preview/left-turn-overlay.jpg) · [波音リツ音声付き比較動画](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v116/preview/v115-v116-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v116/nagi-fullbody-new-art-v3-tracking-v116-VTS.zip) · [各モーション・顔向きの原画比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v116/art-audit/)

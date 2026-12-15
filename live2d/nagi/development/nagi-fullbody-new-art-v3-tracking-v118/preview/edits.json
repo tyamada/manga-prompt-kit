@@ -1,0 +1,128 @@
+{
+  "reference_frames": {
+    "66": "nagi-fullbody-new-art-v3-tracking-v115/art-fit/registered/f066.png",
+    "68": "nagi-fullbody-new-art-v3-tracking-v113/art-fit/registered/wave-f053.png"
+  },
+  "wrist_alignment_px": {
+    "66": [
+      -2,
+      -10
+    ],
+    "68": [
+      0,
+      0
+    ]
+  },
+  "wrist_mask_cutoff_y": {
+    "66": 294,
+    "68": 295
+  },
+  "sleeve_alignment": {
+    "66": [
+      [
+        [
+          214,
+          303
+        ],
+        [
+          232,
+          297
+        ],
+        [
+          240,
+          361
+        ]
+      ],
+      [
+        [
+          212,
+          294
+        ],
+        [
+          229,
+          292
+        ],
+        [
+          241,
+          360
+        ]
+      ]
+    ],
+    "68": [
+      [
+        [
+          198,
+          300
+        ],
+        [
+          220,
+          302
+        ],
+        [
+          243,
+          359
+        ]
+      ],
+      [
+        [
+          199,
+          300
+        ],
+        [
+          221,
+          304
+        ],
+        [
+          241,
+          361
+        ]
+      ]
+    ]
+  },
+  "changed_cels": [
+    {
+      "frame": 63,
+      "selector": 44
+    },
+    {
+      "frame": 64,
+      "selector": 45
+    },
+    {
+      "frame": 65,
+      "selector": 46
+    },
+    {
+      "frame": 66,
+      "selector": 47
+    },
+    {
+      "frame": 67,
+      "selector": 48
+    },
+    {
+      "frame": 68,
+      "selector": 49
+    },
+    {
+      "frame": 69,
+      "selector": 50
+    },
+    {
+      "frame": 70,
+      "selector": 51
+    },
+    {
+      "frame": 71,
+      "selector": 52
+    },
+    {
+      "frame": 72,
+      "selector": 53
+    },
+    {
+      "frame": 73,
+      "selector": 54
+    }
+  ]
+}
