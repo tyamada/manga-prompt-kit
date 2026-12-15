@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "evidence": "user_report",
   "direct_pixiv_page_verified": false,
   "note": "投稿完了報告と提供URLによる確認。サイト制限を迂回しない。予約日時を公開完了の根拠にしない。",
@@ -1262,6 +1262,36 @@
       "width": 800,
       "height": 2400,
       "scheduled_for": "2026-12-14T18:00:00+09:00"
+    },
+    {
+      "series": "ためし部",
+      "production_document": null,
+      "evidence": "user_report",
+      "direct_page_verified": false,
+      "reported_on": "2026-12-15",
+      "recorded_on": "2026-12-15",
+      "source_chat": "pixivマンガ投稿",
+      "actual_publication_time": null,
+      "x_announcement": "unconfirmed",
+      "x_url": null,
+      "x_evidence": null,
+      "x_verified_at": null,
+      "x_announced_at": null,
+      "github_image_release": "not_created",
+      "work_id": "tameshibu-ep03-12",
+      "episode": 3,
+      "strip": 12,
+      "title": "第3話「出張、ためし部！」第12回「帰りの荷物」",
+      "filename": "ep03_12_strip.jpg",
+      "source_filename": "第12回_帰りの荷物.jpg",
+      "version": "枠合わせ修正版_v2",
+      "adopted_on": "2026-11-28",
+      "pixiv_url": "https://www.pixiv.net/artworks/153269064",
+      "sha256": "ea46d6e863b8bfdd74149784d1c4b381ef4cabb51494d4abbdec7b73b03039b5",
+      "bytes": 752250,
+      "width": 800,
+      "height": 2400,
+      "scheduled_for": "2026-12-15T18:00:00+09:00"
     }
   ],
   "reconciliation": {
@@ -1285,8 +1315,8 @@
     }
   ],
   "latest_reconciliation": {
-    "date": "2026-12-14",
-    "current_adopted_works": 52,
+    "date": "2026-12-15",
+    "current_adopted_works": 53,
     "confirmed_x_announcements": 40,
     "excluded": "第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
     "source_chat": "pixivマンガ投稿",
