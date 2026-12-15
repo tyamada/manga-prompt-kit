@@ -1,0 +1,2825 @@
+{
+  "model": "v116",
+  "model_commit": "eaf95be",
+  "fps": 30,
+  "camera": [
+    640,
+    960
+  ],
+  "motions": {
+    "wave": {
+      "range": [
+        15,
+        96
+      ],
+      "samples": [
+        {
+          "frame": 15,
+          "motion_s": 0.0,
+          "continuity_s": 0.5,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\idle.png",
+          "label": "待機原画",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 0.309,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 95.57
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 0.115,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 97.52
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.078,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 97.71
+            }
+          }
+        },
+        {
+          "frame": 23,
+          "motion_s": 0.267,
+          "continuity_s": 0.767,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v113\\art-fit\\registered\\wave-f008.png",
+          "label": "姿勢指定原画16枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 1.907,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 65.29
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 2.442,
+              "edge_p95_px": 8.062,
+              "silhouette_iou_pct": 61.41
+            },
+            "袖口・手": {
+              "edge_mean_px": 2.507,
+              "edge_p95_px": 7.616,
+              "silhouette_iou_pct": 43.98
+            }
+          }
+        },
+        {
+          "frame": 23,
+          "motion_s": 0.267,
+          "continuity_s": 0.767,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\wave-01.png",
+          "label": "全身原画v3 01",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 1.979,
+              "edge_p95_px": 5.02,
+              "silhouette_iou_pct": 91.87
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 2.497,
+              "edge_p95_px": 8.0,
+              "silhouette_iou_pct": 91.69
+            },
+            "袖口・手": {
+              "edge_mean_px": 2.597,
+              "edge_p95_px": 7.81,
+              "silhouette_iou_pct": 81.69
+            }
+          }
+        },
+        {
+          "frame": 44,
+          "motion_s": 0.967,
+          "continuity_s": 1.467,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\wave-02.png",
+          "label": "全身原画v3 02",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 1.496,
+              "edge_p95_px": 4.123,
+              "silhouette_iou_pct": 91.09
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 0.994,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 93.31
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.362,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 91.24
+            }
+          }
+        },
+        {
+          "frame": 51,
+          "motion_s": 1.2,
+          "continuity_s": 1.7,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v113\\art-fit\\registered\\wave-f036.png",
+          "label": "姿勢指定原画16枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 1.157,
+              "edge_p95_px": 4.243,
+              "silhouette_iou_pct": 78.62
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 1.177,
+              "edge_p95_px": 4.243,
+              "silhouette_iou_pct": 78.17
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.033,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 73.75
+            }
+          }
+        },
+        {
+          "frame": 51,
+          "motion_s": 1.2,
+          "continuity_s": 1.7,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\wave-120.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 0.829,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 96.11
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 0.915,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 94.98
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.835,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 91.89
+            }
+          }
+        },
+        {
+          "frame": 60,
+          "motion_s": 1.5,
+          "continuity_s": 2.0,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f060.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 0.81,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 56.65
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 0.909,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 58.74
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.843,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 59.75
+            }
+          }
+        },
+        {
+          "frame": 61,
+          "motion_s": 1.533,
+          "continuity_s": 2.033,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\wave-03.png",
+          "label": "全身原画v3 03",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 1.466,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 86.23
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 1.472,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 86.17
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.944,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 81.99
+            }
+          }
+        },
+        {
+          "frame": 66,
+          "motion_s": 1.7,
+          "continuity_s": 2.2,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f066.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 1.248,
+              "edge_p95_px": 4.123,
+              "silhouette_iou_pct": 51.79
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 1.42,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 57.29
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.715,
+              "edge_p95_px": 5.831,
+              "silhouette_iou_pct": 51.86
+            }
+          }
+        },
+        {
+          "frame": 66,
+          "motion_s": 1.7,
+          "continuity_s": 2.2,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\wave-04.png",
+          "label": "全身原画v3 04",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 1.821,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 85.93
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 1.648,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 85.63
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.625,
+              "edge_p95_px": 5.385,
+              "silhouette_iou_pct": 72.98
+            }
+          }
+        },
+        {
+          "frame": 68,
+          "motion_s": 1.767,
+          "continuity_s": 2.267,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v113\\art-fit\\registered\\wave-f053.png",
+          "label": "姿勢指定原画16枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 1.37,
+              "edge_p95_px": 4.472,
+              "silhouette_iou_pct": 80.48
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 1.227,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 83.47
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.068,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 76.65
+            }
+          }
+        },
+        {
+          "frame": 68,
+          "motion_s": 1.767,
+          "continuity_s": 2.267,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\wave-177.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 1.274,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 87.84
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 1.243,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 89.19
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.092,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 81.89
+            }
+          }
+        },
+        {
+          "frame": 72,
+          "motion_s": 1.9,
+          "continuity_s": 2.4,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f072.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 0.644,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 86.61
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 0.748,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 84.78
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.601,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 81.8
+            }
+          }
+        },
+        {
+          "frame": 78,
+          "motion_s": 2.1,
+          "continuity_s": 2.6,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f078.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 0.508,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 83.29
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 0.556,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 82.41
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.532,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 80.41
+            }
+          }
+        },
+        {
+          "frame": 84,
+          "motion_s": 2.3,
+          "continuity_s": 2.8,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f084.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 0.48,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 96.17
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 0.468,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 96.25
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.455,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 95.04
+            }
+          }
+        },
+        {
+          "frame": 90,
+          "motion_s": 2.5,
+          "continuity_s": 3.0,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f090.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "肩・上腕": {
+              "edge_mean_px": 0.41,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 60.12
+            },
+            "ひじ・髪": {
+              "edge_mean_px": 0.435,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 56.61
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.472,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 40.54
+            }
+          }
+        }
+      ],
+      "foot_range_px": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "largest_changes": [
+        {
+          "frame": 74,
+          "motion_s": 1.967,
+          "delta": 6.923
+        },
+        {
+          "frame": 72,
+          "motion_s": 1.9,
+          "delta": 6.68
+        },
+        {
+          "frame": 73,
+          "motion_s": 1.933,
+          "delta": 6.667
+        },
+        {
+          "frame": 71,
+          "motion_s": 1.867,
+          "delta": 6.65
+        }
+      ]
+    },
+    "explain": {
+      "range": [
+        105,
+        189
+      ],
+      "samples": [
+        {
+          "frame": 105,
+          "motion_s": 0.0,
+          "continuity_s": 3.5,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f105.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.419,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 77.81
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.466,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 74.21
+            }
+          }
+        },
+        {
+          "frame": 105,
+          "motion_s": 0.0,
+          "continuity_s": 3.5,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\idle.png",
+          "label": "待機原画",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.129,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 97.47
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.077,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 97.46
+            }
+          }
+        },
+        {
+          "frame": 114,
+          "motion_s": 0.3,
+          "continuity_s": 3.8,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f114.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.679,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 89.09
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.768,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 82.35
+            }
+          }
+        },
+        {
+          "frame": 119,
+          "motion_s": 0.467,
+          "continuity_s": 3.967,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\explain-01.png",
+          "label": "全身原画v3 01",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.701,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 79.18
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.597,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 76.98
+            }
+          }
+        },
+        {
+          "frame": 123,
+          "motion_s": 0.6,
+          "continuity_s": 4.1,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f123.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.73,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 85.46
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.823,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 76.37
+            }
+          }
+        },
+        {
+          "frame": 128,
+          "motion_s": 0.767,
+          "continuity_s": 4.267,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\explain-077.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.872,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 88.16
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.997,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 83.46
+            }
+          }
+        },
+        {
+          "frame": 130,
+          "motion_s": 0.833,
+          "continuity_s": 4.333,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v113\\art-fit\\registered\\explain-f025.png",
+          "label": "姿勢指定原画16枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 1.015,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 77.42
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.089,
+              "edge_p95_px": 3.428,
+              "silhouette_iou_pct": 70.5
+            }
+          }
+        },
+        {
+          "frame": 130,
+          "motion_s": 0.833,
+          "continuity_s": 4.333,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\explain-02.png",
+          "label": "全身原画v3 02",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 1.46,
+              "edge_p95_px": 5.099,
+              "silhouette_iou_pct": 78.3
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.992,
+              "edge_p95_px": 9.849,
+              "silhouette_iou_pct": 62.54
+            }
+          }
+        },
+        {
+          "frame": 132,
+          "motion_s": 0.9,
+          "continuity_s": 4.4,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f132.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.647,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 83.69
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.803,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 78.56
+            }
+          }
+        },
+        {
+          "frame": 141,
+          "motion_s": 1.2,
+          "continuity_s": 4.7,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f141.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.718,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 71.36
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.552,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 82.39
+            }
+          }
+        },
+        {
+          "frame": 141,
+          "motion_s": 1.2,
+          "continuity_s": 4.7,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\explain-120.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.876,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 91.22
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.623,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 87.19
+            }
+          }
+        },
+        {
+          "frame": 141,
+          "motion_s": 1.2,
+          "continuity_s": 4.7,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\explain-03.png",
+          "label": "全身原画v3 03",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 1.016,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 87.17
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.862,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 81.84
+            }
+          }
+        },
+        {
+          "frame": 150,
+          "motion_s": 1.5,
+          "continuity_s": 5.0,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f150.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.755,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 80.32
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.567,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 83.13
+            }
+          }
+        },
+        {
+          "frame": 159,
+          "motion_s": 1.8,
+          "continuity_s": 5.3,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f159.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 3.39,
+              "edge_p95_px": 20.0,
+              "silhouette_iou_pct": 58.42
+            },
+            "袖口・手": {
+              "edge_mean_px": 8.575,
+              "edge_p95_px": 37.054,
+              "silhouette_iou_pct": 38.08
+            }
+          }
+        },
+        {
+          "frame": 168,
+          "motion_s": 2.1,
+          "continuity_s": 5.6,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f168.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.375,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 90.23
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.349,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 89.17
+            }
+          }
+        },
+        {
+          "frame": 168,
+          "motion_s": 2.1,
+          "continuity_s": 5.6,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\explain-04.png",
+          "label": "全身原画v3 04",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.684,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 90.64
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.556,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 88.68
+            }
+          }
+        },
+        {
+          "frame": 177,
+          "motion_s": 2.4,
+          "continuity_s": 5.9,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f177.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.648,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 56.7
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.789,
+              "edge_p95_px": 2.846,
+              "silhouette_iou_pct": 43.76
+            }
+          }
+        },
+        {
+          "frame": 180,
+          "motion_s": 2.5,
+          "continuity_s": 6.0,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f180.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.591,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 55.7
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.596,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 36.89
+            }
+          }
+        },
+        {
+          "frame": 189,
+          "motion_s": 2.8,
+          "continuity_s": 6.3,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f189.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "袖・髪": {
+              "edge_mean_px": 0.579,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 85.29
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.581,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 79.94
+            }
+          }
+        }
+      ],
+      "foot_range_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "largest_changes": [
+        {
+          "frame": 168,
+          "motion_s": 2.1,
+          "delta": 5.701
+        },
+        {
+          "frame": 181,
+          "motion_s": 2.533,
+          "delta": 5.601
+        },
+        {
+          "frame": 156,
+          "motion_s": 1.7,
+          "delta": 5.3
+        },
+        {
+          "frame": 130,
+          "motion_s": 0.833,
+          "delta": 5.27
+        }
+      ]
+    },
+    "bow": {
+      "range": [
+        198,
+        278
+      ],
+      "samples": [
+        {
+          "frame": 198,
+          "motion_s": 0.0,
+          "continuity_s": 6.6,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f198.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.586,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 66.44
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.56,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 68.07
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.568,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 65.54
+            },
+            "裾": {
+              "edge_mean_px": 0.485,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 89.62
+            }
+          }
+        },
+        {
+          "frame": 198,
+          "motion_s": 0.0,
+          "continuity_s": 6.6,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\idle.png",
+          "label": "待機原画",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.354,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 96.02
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.371,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 95.18
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.12,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 98.35
+            },
+            "裾": {
+              "edge_mean_px": 0.078,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 99.21
+            }
+          }
+        },
+        {
+          "frame": 207,
+          "motion_s": 0.3,
+          "continuity_s": 6.9,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f207.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 2.048,
+              "edge_p95_px": 7.0,
+              "silhouette_iou_pct": 92.01
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.342,
+              "edge_p95_px": 4.243,
+              "silhouette_iou_pct": 97.59
+            },
+            "袖口・手": {
+              "edge_mean_px": 4.268,
+              "edge_p95_px": 21.213,
+              "silhouette_iou_pct": 94.03
+            },
+            "裾": {
+              "edge_mean_px": 3.886,
+              "edge_p95_px": 19.925,
+              "silhouette_iou_pct": 96.59
+            }
+          }
+        },
+        {
+          "frame": 207,
+          "motion_s": 0.3,
+          "continuity_s": 6.9,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\bow-030.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 1.574,
+              "edge_p95_px": 5.385,
+              "silhouette_iou_pct": 95.66
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.154,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 97.47
+            },
+            "袖口・手": {
+              "edge_mean_px": 4.033,
+              "edge_p95_px": 20.0,
+              "silhouette_iou_pct": 95.76
+            },
+            "裾": {
+              "edge_mean_px": 3.304,
+              "edge_p95_px": 22.804,
+              "silhouette_iou_pct": 96.39
+            }
+          }
+        },
+        {
+          "frame": 211,
+          "motion_s": 0.433,
+          "continuity_s": 7.033,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\bow-01.png",
+          "label": "全身原画v3 01",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 1.337,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 93.39
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.416,
+              "edge_p95_px": 4.123,
+              "silhouette_iou_pct": 95.9
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.001,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 95.91
+            },
+            "裾": {
+              "edge_mean_px": 0.231,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 99.31
+            }
+          }
+        },
+        {
+          "frame": 216,
+          "motion_s": 0.6,
+          "continuity_s": 7.2,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f216.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.945,
+              "edge_p95_px": 3.162,
+              "silhouette_iou_pct": 65.78
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.837,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 62.24
+            },
+            "袖口・手": {
+              "edge_mean_px": 2.713,
+              "edge_p95_px": 14.906,
+              "silhouette_iou_pct": 62.52
+            },
+            "裾": {
+              "edge_mean_px": 5.161,
+              "edge_p95_px": 32.994,
+              "silhouette_iou_pct": 91.52
+            }
+          }
+        },
+        {
+          "frame": 220,
+          "motion_s": 0.733,
+          "continuity_s": 7.333,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f220.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.608,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 76.1
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.585,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 74.97
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.667,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 69.75
+            },
+            "裾": {
+              "edge_mean_px": 0.537,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 93.82
+            }
+          }
+        },
+        {
+          "frame": 222,
+          "motion_s": 0.8,
+          "continuity_s": 7.4,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\bow-02.png",
+          "label": "全身原画v3 02",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.86,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 94.61
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.099,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 95.08
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.501,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 95.41
+            },
+            "裾": {
+              "edge_mean_px": 0.186,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 98.89
+            }
+          }
+        },
+        {
+          "frame": 228,
+          "motion_s": 1.0,
+          "continuity_s": 7.6,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f228.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.802,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 76.92
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.726,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 75.9
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.238,
+              "edge_p95_px": 4.243,
+              "silhouette_iou_pct": 69.77
+            },
+            "裾": {
+              "edge_mean_px": 1.831,
+              "edge_p95_px": 8.0,
+              "silhouette_iou_pct": 91.66
+            }
+          }
+        },
+        {
+          "frame": 235,
+          "motion_s": 1.233,
+          "continuity_s": 7.833,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f235.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.743,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 80.09
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.616,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 80.73
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.056,
+              "edge_p95_px": 4.123,
+              "silhouette_iou_pct": 71.76
+            },
+            "裾": {
+              "edge_mean_px": 0.901,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 92.95
+            }
+          }
+        },
+        {
+          "frame": 235,
+          "motion_s": 1.233,
+          "continuity_s": 7.833,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v113\\art-fit\\registered\\bow-f037.png",
+          "label": "姿勢指定原画16枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.946,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 94.33
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.761,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 95.88
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.385,
+              "edge_p95_px": 5.385,
+              "silhouette_iou_pct": 93.41
+            },
+            "裾": {
+              "edge_mean_px": 0.605,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 97.7
+            }
+          }
+        },
+        {
+          "frame": 235,
+          "motion_s": 1.233,
+          "continuity_s": 7.833,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\bow-03.png",
+          "label": "全身原画v3 03",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.985,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 94.95
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.78,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 96.42
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.428,
+              "edge_p95_px": 4.243,
+              "silhouette_iou_pct": 92.92
+            },
+            "裾": {
+              "edge_mean_px": 0.392,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 98.22
+            }
+          }
+        },
+        {
+          "frame": 242,
+          "motion_s": 1.467,
+          "continuity_s": 8.067,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f242.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.721,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 78.5
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.633,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 79.62
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.973,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 69.44
+            },
+            "裾": {
+              "edge_mean_px": 0.814,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 91.69
+            }
+          }
+        },
+        {
+          "frame": 248,
+          "motion_s": 1.667,
+          "continuity_s": 8.267,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f248.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 1.345,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 78.34
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.346,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 77.94
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.45,
+              "edge_p95_px": 5.385,
+              "silhouette_iou_pct": 70.09
+            },
+            "裾": {
+              "edge_mean_px": 1.246,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 90.94
+            }
+          }
+        },
+        {
+          "frame": 248,
+          "motion_s": 1.667,
+          "continuity_s": 8.267,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v113\\art-fit\\registered\\bow-f050.png",
+          "label": "姿勢指定原画16枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 1.644,
+              "edge_p95_px": 5.385,
+              "silhouette_iou_pct": 80.73
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.719,
+              "edge_p95_px": 5.831,
+              "silhouette_iou_pct": 80.75
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.774,
+              "edge_p95_px": 6.325,
+              "silhouette_iou_pct": 73.1
+            },
+            "裾": {
+              "edge_mean_px": 1.357,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 91.71
+            }
+          }
+        },
+        {
+          "frame": 248,
+          "motion_s": 1.667,
+          "continuity_s": 8.267,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\bow-167.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 1.54,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 91.56
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.428,
+              "edge_p95_px": 4.472,
+              "silhouette_iou_pct": 93.56
+            },
+            "袖口・手": {
+              "edge_mean_px": 1.99,
+              "edge_p95_px": 7.0,
+              "silhouette_iou_pct": 84.59
+            },
+            "裾": {
+              "edge_mean_px": 0.755,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 95.56
+            }
+          }
+        },
+        {
+          "frame": 255,
+          "motion_s": 1.9,
+          "continuity_s": 8.5,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f255.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.71,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 77.65
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.692,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 76.1
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.644,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 68.82
+            },
+            "裾": {
+              "edge_mean_px": 0.635,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 91.69
+            }
+          }
+        },
+        {
+          "frame": 256,
+          "motion_s": 1.933,
+          "continuity_s": 8.533,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\bow-04.png",
+          "label": "全身原画v3 04",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.949,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 94.21
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.038,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 94.9
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.885,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 93.83
+            },
+            "裾": {
+              "edge_mean_px": 0.26,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 98.63
+            }
+          }
+        },
+        {
+          "frame": 263,
+          "motion_s": 2.167,
+          "continuity_s": 8.767,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f263.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 1.25,
+              "edge_p95_px": 4.243,
+              "silhouette_iou_pct": 92.52
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.036,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 94.91
+            },
+            "袖口・手": {
+              "edge_mean_px": 2.266,
+              "edge_p95_px": 7.071,
+              "silhouette_iou_pct": 92.35
+            },
+            "裾": {
+              "edge_mean_px": 3.937,
+              "edge_p95_px": 15.133,
+              "silhouette_iou_pct": 91.35
+            }
+          }
+        },
+        {
+          "frame": 263,
+          "motion_s": 2.167,
+          "continuity_s": 8.767,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\bow-217.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 1.142,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 98.21
+            },
+            "襟・リボン": {
+              "edge_mean_px": 1.152,
+              "edge_p95_px": 3.162,
+              "silhouette_iou_pct": 98.99
+            },
+            "袖口・手": {
+              "edge_mean_px": 2.241,
+              "edge_p95_px": 13.0,
+              "silhouette_iou_pct": 98.11
+            },
+            "裾": {
+              "edge_mean_px": 2.666,
+              "edge_p95_px": 17.263,
+              "silhouette_iou_pct": 98.47
+            }
+          }
+        },
+        {
+          "frame": 270,
+          "motion_s": 2.4,
+          "continuity_s": 9.0,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f270.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪・肩": {
+              "edge_mean_px": 0.64,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 63.48
+            },
+            "襟・リボン": {
+              "edge_mean_px": 0.698,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 64.21
+            },
+            "袖口・手": {
+              "edge_mean_px": 0.524,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 63.66
+            },
+            "裾": {
+              "edge_mean_px": 0.419,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 89.69
+            }
+          }
+        }
+      ],
+      "foot_range_px": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "largest_changes": [
+        {
+          "frame": 263,
+          "motion_s": 2.167,
+          "delta": 13.411
+        },
+        {
+          "frame": 262,
+          "motion_s": 2.133,
+          "delta": 13.015
+        },
+        {
+          "frame": 207,
+          "motion_s": 0.3,
+          "delta": 12.185
+        },
+        {
+          "frame": 261,
+          "motion_s": 2.1,
+          "delta": 12.007
+        }
+      ]
+    },
+    "shift": {
+      "range": [
+        287,
+        389
+      ],
+      "samples": [
+        {
+          "frame": 287,
+          "motion_s": 0.0,
+          "continuity_s": 9.567,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\idle.png",
+          "label": "待機原画",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 0.113,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 98.31
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 0.105,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 98.5
+            },
+            "ひだと裾": {
+              "edge_mean_px": 0.101,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 99.21
+            },
+            "靴": {
+              "edge_mean_px": 0.104,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 99.47
+            }
+          }
+        },
+        {
+          "frame": 302,
+          "motion_s": 0.5,
+          "continuity_s": 10.067,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\shift-01.png",
+          "label": "全身原画v3 01",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 0.446,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 85.59
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 0.725,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 83.81
+            },
+            "ひだと裾": {
+              "edge_mean_px": 0.457,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 92.3
+            },
+            "靴": {
+              "edge_mean_px": 0.136,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 99.51
+            }
+          }
+        },
+        {
+          "frame": 304,
+          "motion_s": 0.567,
+          "continuity_s": 10.133,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v113\\art-fit\\registered\\shift-f017.png",
+          "label": "姿勢指定原画16枚",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 0.891,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 74.7
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 1.434,
+              "edge_p95_px": 6.0,
+              "silhouette_iou_pct": 79.14
+            },
+            "ひだと裾": {
+              "edge_mean_px": 1.324,
+              "edge_p95_px": 4.472,
+              "silhouette_iou_pct": 90.02
+            },
+            "靴": {
+              "edge_mean_px": 0.775,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 97.68
+            }
+          }
+        },
+        {
+          "frame": 304,
+          "motion_s": 0.567,
+          "continuity_s": 10.133,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\shift-057.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 0.555,
+              "edge_p95_px": 1.414,
+              "silhouette_iou_pct": 78.44
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 0.692,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 83.52
+            },
+            "ひだと裾": {
+              "edge_mean_px": 0.636,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 91.02
+            },
+            "靴": {
+              "edge_mean_px": 0.62,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 98.53
+            }
+          }
+        },
+        {
+          "frame": 315,
+          "motion_s": 0.933,
+          "continuity_s": 10.5,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\shift-02.png",
+          "label": "全身原画v3 02",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 1.183,
+              "edge_p95_px": 4.123,
+              "silhouette_iou_pct": 87.55
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 0.967,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 85.57
+            },
+            "ひだと裾": {
+              "edge_mean_px": 0.929,
+              "edge_p95_px": 3.162,
+              "silhouette_iou_pct": 92.94
+            },
+            "靴": {
+              "edge_mean_px": 0.122,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 99.48
+            }
+          }
+        },
+        {
+          "frame": 324,
+          "motion_s": 1.233,
+          "continuity_s": 10.8,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v113\\art-fit\\registered\\shift-f037.png",
+          "label": "姿勢指定原画16枚",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 2.29,
+              "edge_p95_px": 6.708,
+              "silhouette_iou_pct": 63.36
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 1.799,
+              "edge_p95_px": 6.0,
+              "silhouette_iou_pct": 51.46
+            },
+            "ひだと裾": {
+              "edge_mean_px": 1.672,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 79.63
+            },
+            "靴": {
+              "edge_mean_px": 0.691,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 98.21
+            }
+          }
+        },
+        {
+          "frame": 324,
+          "motion_s": 1.233,
+          "continuity_s": 10.8,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\shift-123.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 1.073,
+              "edge_p95_px": 3.606,
+              "silhouette_iou_pct": 83.88
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 0.962,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 83.36
+            },
+            "ひだと裾": {
+              "edge_mean_px": 0.916,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 91.54
+            },
+            "靴": {
+              "edge_mean_px": 0.607,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 98.56
+            }
+          }
+        },
+        {
+          "frame": 340,
+          "motion_s": 1.767,
+          "continuity_s": 11.333,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\shift-03.png",
+          "label": "全身原画v3 03",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 0.124,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 96.91
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 0.099,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 97.48
+            },
+            "ひだと裾": {
+              "edge_mean_px": 0.104,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 98.63
+            },
+            "靴": {
+              "edge_mean_px": 0.134,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 99.49
+            }
+          }
+        },
+        {
+          "frame": 355,
+          "motion_s": 2.267,
+          "continuity_s": 11.833,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3\\art\\shift-04.png",
+          "label": "全身原画v3 04",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 0.326,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 92.54
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 0.344,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 96.4
+            },
+            "ひだと裾": {
+              "edge_mean_px": 0.364,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 97.58
+            },
+            "靴": {
+              "edge_mean_px": 0.143,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 99.5
+            }
+          }
+        },
+        {
+          "frame": 361,
+          "motion_s": 2.467,
+          "continuity_s": 12.033,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v85\\motion-art\\art\\shift-247.png",
+          "label": "時刻指定原画14枚",
+          "metrics": {
+            "画面左の袖と手": {
+              "edge_mean_px": 0.337,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 86.67
+            },
+            "画面右の袖と手": {
+              "edge_mean_px": 0.352,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 92.28
+            },
+            "ひだと裾": {
+              "edge_mean_px": 0.37,
+              "edge_p95_px": 1.0,
+              "silhouette_iou_pct": 95.48
+            },
+            "靴": {
+              "edge_mean_px": 0.81,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 97.21
+            }
+          }
+        }
+      ],
+      "foot_range_px": [
+        [
+          0.5,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "largest_changes": [
+        {
+          "frame": 372,
+          "motion_s": 2.833,
+          "delta": 8.552
+        },
+        {
+          "frame": 333,
+          "motion_s": 1.533,
+          "delta": 8.33
+        },
+        {
+          "frame": 348,
+          "motion_s": 2.033,
+          "delta": 8.187
+        },
+        {
+          "frame": 334,
+          "motion_s": 1.567,
+          "delta": 7.783
+        }
+      ]
+    },
+    "turn": {
+      "range": [
+        398,
+        494
+      ],
+      "samples": [
+        {
+          "frame": 398,
+          "motion_s": 0.0,
+          "continuity_s": 13.267,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f398.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 0.9,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 97.53
+            },
+            "前髪・眉": {
+              "edge_mean_px": 1.013,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 98.01
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 0.752,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 96.5
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 0.742,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 89.48
+            }
+          }
+        },
+        {
+          "frame": 406,
+          "motion_s": 0.267,
+          "continuity_s": 13.533,
+          "angle_x": -4.411,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f406.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.573,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 96.99
+            },
+            "前髪・眉": {
+              "edge_mean_px": 1.678,
+              "edge_p95_px": 5.099,
+              "silhouette_iou_pct": 97.2
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 1.537,
+              "edge_p95_px": 4.243,
+              "silhouette_iou_pct": 95.29
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 0.995,
+              "edge_p95_px": 3.606,
+              "silhouette_iou_pct": 90.22
+            }
+          }
+        },
+        {
+          "frame": 415,
+          "motion_s": 0.567,
+          "continuity_s": 13.833,
+          "angle_x": -11.771,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f415.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.547,
+              "edge_p95_px": 7.011,
+              "silhouette_iou_pct": 97.64
+            },
+            "前髪・眉": {
+              "edge_mean_px": 1.122,
+              "edge_p95_px": 4.123,
+              "silhouette_iou_pct": 98.42
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 1.055,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 96.87
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 0.951,
+              "edge_p95_px": 3.606,
+              "silhouette_iou_pct": 94.79
+            }
+          }
+        },
+        {
+          "frame": 423,
+          "motion_s": 0.833,
+          "continuity_s": 14.1,
+          "angle_x": -14.567,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f423.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.073,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 97.9
+            },
+            "前髪・眉": {
+              "edge_mean_px": 0.982,
+              "edge_p95_px": 4.123,
+              "silhouette_iou_pct": 98.65
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 0.842,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 97.88
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 0.786,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 89.81
+            }
+          }
+        },
+        {
+          "frame": 432,
+          "motion_s": 1.133,
+          "continuity_s": 14.4,
+          "angle_x": -9.18,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f432.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.304,
+              "edge_p95_px": 5.385,
+              "silhouette_iou_pct": 97.6
+            },
+            "前髪・眉": {
+              "edge_mean_px": 0.779,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 97.65
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 0.816,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 97.2
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 0.935,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 91.77
+            }
+          }
+        },
+        {
+          "frame": 445,
+          "motion_s": 1.567,
+          "continuity_s": 14.833,
+          "angle_x": -0.345,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f445.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.184,
+              "edge_p95_px": 3.606,
+              "silhouette_iou_pct": 98.31
+            },
+            "前髪・眉": {
+              "edge_mean_px": 1.388,
+              "edge_p95_px": 4.472,
+              "silhouette_iou_pct": 99.38
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 1.063,
+              "edge_p95_px": 3.162,
+              "silhouette_iou_pct": 98.89
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 0.957,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 92.36
+            }
+          }
+        },
+        {
+          "frame": 455,
+          "motion_s": 1.9,
+          "continuity_s": 15.167,
+          "angle_x": 5.283,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f455.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.764,
+              "edge_p95_px": 6.708,
+              "silhouette_iou_pct": 94.13
+            },
+            "前髪・眉": {
+              "edge_mean_px": 1.67,
+              "edge_p95_px": 6.083,
+              "silhouette_iou_pct": 95.68
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 1.407,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 92.86
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 1.257,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 86.86
+            }
+          }
+        },
+        {
+          "frame": 462,
+          "motion_s": 2.133,
+          "continuity_s": 15.4,
+          "angle_x": 11.193,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f462.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.831,
+              "edge_p95_px": 8.062,
+              "silhouette_iou_pct": 96.82
+            },
+            "前髪・眉": {
+              "edge_mean_px": 1.431,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 97.66
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 1.195,
+              "edge_p95_px": 3.606,
+              "silhouette_iou_pct": 96.37
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 1.069,
+              "edge_p95_px": 3.229,
+              "silhouette_iou_pct": 93.38
+            }
+          }
+        },
+        {
+          "frame": 470,
+          "motion_s": 2.4,
+          "continuity_s": 15.667,
+          "angle_x": 15.104,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f470.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.125,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 97.32
+            },
+            "前髪・眉": {
+              "edge_mean_px": 0.861,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 98.37
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 0.97,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 96.82
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 0.938,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 91.16
+            }
+          }
+        },
+        {
+          "frame": 479,
+          "motion_s": 2.7,
+          "continuity_s": 15.967,
+          "angle_x": 10.673,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f479.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.747,
+              "edge_p95_px": 7.616,
+              "silhouette_iou_pct": 96.96
+            },
+            "前髪・眉": {
+              "edge_mean_px": 1.265,
+              "edge_p95_px": 5.0,
+              "silhouette_iou_pct": 98.24
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 1.18,
+              "edge_p95_px": 4.0,
+              "silhouette_iou_pct": 96.13
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 1.173,
+              "edge_p95_px": 3.162,
+              "silhouette_iou_pct": 87.43
+            }
+          }
+        },
+        {
+          "frame": 487,
+          "motion_s": 2.967,
+          "continuity_s": 16.233,
+          "angle_x": 3.758,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f487.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 0.822,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 98.14
+            },
+            "前髪・眉": {
+              "edge_mean_px": 0.829,
+              "edge_p95_px": 2.236,
+              "silhouette_iou_pct": 98.58
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 0.684,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 98.21
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 0.684,
+              "edge_p95_px": 2.0,
+              "silhouette_iou_pct": 94.94
+            }
+          }
+        },
+        {
+          "frame": 494,
+          "motion_s": 3.2,
+          "continuity_s": 16.467,
+          "angle_x": 0.0,
+          "reference": "nagi-fullbody-new-art-v3-tracking-v115\\art-fit\\registered\\f494.png",
+          "label": "途中原画41枚",
+          "metrics": {
+            "髪の外縁": {
+              "edge_mean_px": 1.184,
+              "edge_p95_px": 3.0,
+              "silhouette_iou_pct": 96.96
+            },
+            "前髪・眉": {
+              "edge_mean_px": 1.127,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 97.34
+            },
+            "目・頬・耳": {
+              "edge_mean_px": 1.128,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 96.91
+            },
+            "顎・首・襟": {
+              "edge_mean_px": 1.12,
+              "edge_p95_px": 2.828,
+              "silhouette_iou_pct": 88.25
+            }
+          }
+        }
+      ],
+      "foot_range_px": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "largest_changes": [
+        {
+          "frame": 482,
+          "motion_s": 2.8,
+          "delta": 6.35
+        },
+        {
+          "frame": 480,
+          "motion_s": 2.733,
+          "delta": 5.772
+        },
+        {
+          "frame": 412,
+          "motion_s": 0.467,
+          "delta": 5.229
+        },
+        {
+          "frame": 462,
+          "motion_s": 2.133,
+          "delta": 5.143
+        }
+      ]
+    }
+  },
+  "angles": [
+    {
+      "angle_x": -16,
+      "parts": {
+        "髪の外縁": {
+          "edge_mean_px": 0.453,
+          "edge_p95_px": 1.414,
+          "silhouette_iou_pct": 97.57
+        },
+        "前髪・眉": {
+          "edge_mean_px": 0.339,
+          "edge_p95_px": 1.414,
+          "silhouette_iou_pct": 98.51
+        },
+        "目・頬・耳": {
+          "edge_mean_px": 0.342,
+          "edge_p95_px": 1.414,
+          "silhouette_iou_pct": 96.73
+        },
+        "顎・首・襟": {
+          "edge_mean_px": 0.854,
+          "edge_p95_px": 3.606,
+          "silhouette_iou_pct": 91.74
+        }
+      }
+    },
+    {
+      "angle_x": -12,
+      "parts": {
+        "髪の外縁": {
+          "edge_mean_px": 1.23,
+          "edge_p95_px": 4.254,
+          "silhouette_iou_pct": 95.22
+        },
+        "前髪・眉": {
+          "edge_mean_px": 1.136,
+          "edge_p95_px": 4.0,
+          "silhouette_iou_pct": 97.85
+        },
+        "目・頬・耳": {
+          "edge_mean_px": 0.894,
+          "edge_p95_px": 3.162,
+          "silhouette_iou_pct": 94.58
+        },
+        "顎・首・襟": {
+          "edge_mean_px": 1.487,
+          "edge_p95_px": 5.0,
+          "silhouette_iou_pct": 93.67
+        }
+      }
+    },
+    {
+      "angle_x": -8,
+      "parts": {
+        "髪の外縁": {
+          "edge_mean_px": 0.625,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.89
+        },
+        "前髪・眉": {
+          "edge_mean_px": 0.43,
+          "edge_p95_px": 1.414,
+          "silhouette_iou_pct": 97.9
+        },
+        "目・頬・耳": {
+          "edge_mean_px": 0.563,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.13
+        },
+        "顎・首・襟": {
+          "edge_mean_px": 0.841,
+          "edge_p95_px": 2.828,
+          "silhouette_iou_pct": 90.92
+        }
+      }
+    },
+    {
+      "angle_x": -4,
+      "parts": {
+        "髪の外縁": {
+          "edge_mean_px": 0.874,
+          "edge_p95_px": 3.0,
+          "silhouette_iou_pct": 97.37
+        },
+        "前髪・眉": {
+          "edge_mean_px": 0.805,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 97.79
+        },
+        "目・頬・耳": {
+          "edge_mean_px": 0.848,
+          "edge_p95_px": 3.0,
+          "silhouette_iou_pct": 96.44
+        },
+        "顎・首・襟": {
+          "edge_mean_px": 1.126,
+          "edge_p95_px": 3.162,
+          "silhouette_iou_pct": 93.97
+        }
+      }
+    },
+    {
+      "angle_x": 0,
+      "parts": {
+        "髪の外縁": {
+          "edge_mean_px": 0.207,
+          "edge_p95_px": 1.0,
+          "silhouette_iou_pct": 98.5
+        },
+        "前髪・眉": {
+          "edge_mean_px": 0.206,
+          "edge_p95_px": 1.0,
+          "silhouette_iou_pct": 98.23
+        },
+        "目・頬・耳": {
+          "edge_mean_px": 0.218,
+          "edge_p95_px": 1.0,
+          "silhouette_iou_pct": 98.01
+        },
+        "顎・首・襟": {
+          "edge_mean_px": 0.464,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 90.98
+        }
+      }
+    },
+    {
+      "angle_x": 4,
+      "parts": {
+        "髪の外縁": {
+          "edge_mean_px": 0.596,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 97.63
+        },
+        "前髪・眉": {
+          "edge_mean_px": 0.501,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.57
+        },
+        "目・頬・耳": {
+          "edge_mean_px": 0.377,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.35
+        },
+        "顎・首・襟": {
+          "edge_mean_px": 1.037,
+          "edge_p95_px": 4.0,
+          "silhouette_iou_pct": 94.31
+        }
+      }
+    },
+    {
+      "angle_x": 8,
+      "parts": {
+        "髪の外縁": {
+          "edge_mean_px": 0.68,
+          "edge_p95_px": 3.0,
+          "silhouette_iou_pct": 97.64
+        },
+        "前髪・眉": {
+          "edge_mean_px": 0.514,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.95
+        },
+        "目・頬・耳": {
+          "edge_mean_px": 0.397,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.3
+        },
+        "顎・首・襟": {
+          "edge_mean_px": 0.76,
+          "edge_p95_px": 2.828,
+          "silhouette_iou_pct": 89.22
+        }
+      }
+    },
+    {
+      "angle_x": 12,
+      "parts": {
+        "髪の外縁": {
+          "edge_mean_px": 1.372,
+          "edge_p95_px": 5.831,
+          "silhouette_iou_pct": 96.1
+        },
+        "前髪・眉": {
+          "edge_mean_px": 0.986,
+          "edge_p95_px": 4.0,
+          "silhouette_iou_pct": 98.11
+        },
+        "目・頬・耳": {
+          "edge_mean_px": 0.8,
+          "edge_p95_px": 3.162,
+          "silhouette_iou_pct": 95.79
+        },
+        "顎・首・襟": {
+          "edge_mean_px": 1.516,
+          "edge_p95_px": 5.0,
+          "silhouette_iou_pct": 95.62
+        }
+      }
+    },
+    {
+      "angle_x": 16,
+      "parts": {
+        "髪の外縁": {
+          "edge_mean_px": 0.504,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.79
+        },
+        "前髪・眉": {
+          "edge_mean_px": 0.419,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 98.41
+        },
+        "目・頬・耳": {
+          "edge_mean_px": 0.311,
+          "edge_p95_px": 1.414,
+          "silhouette_iou_pct": 97.41
+        },
+        "顎・首・襟": {
+          "edge_mean_px": 0.991,
+          "edge_p95_px": 3.606,
+          "silhouette_iou_pct": 89.57
+        }
+      }
+    }
+  ],
+  "face_shapes": [
+    {
+      "label": "通常顔",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.678,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.57
+        },
+        "鼻・口": {
+          "edge_mean_px": 1.176,
+          "edge_p95_px": 9.25,
+          "silhouette_iou_pct": 98.32
+        }
+      }
+    },
+    {
+      "label": "少し考える 50%",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 1.197,
+          "edge_p95_px": 3.0,
+          "silhouette_iou_pct": 96.81
+        },
+        "鼻・口": {
+          "edge_mean_px": 1.268,
+          "edge_p95_px": 3.0,
+          "silhouette_iou_pct": 97.74
+        }
+      }
+    },
+    {
+      "label": "少し考える 100%",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 1.309,
+          "edge_p95_px": 3.162,
+          "silhouette_iou_pct": 96.04
+        },
+        "鼻・口": {
+          "edge_mean_px": 1.708,
+          "edge_p95_px": 5.0,
+          "silhouette_iou_pct": 98.01
+        }
+      }
+    },
+    {
+      "label": "静かに驚く 50%",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 1.063,
+          "edge_p95_px": 2.828,
+          "silhouette_iou_pct": 95.9
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.944,
+          "edge_p95_px": 2.828,
+          "silhouette_iou_pct": 97.88
+        }
+      }
+    },
+    {
+      "label": "静かに驚く 100%",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.993,
+          "edge_p95_px": 2.828,
+          "silhouette_iou_pct": 95.64
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.769,
+          "edge_p95_px": 2.828,
+          "silhouette_iou_pct": 97.87
+        }
+      }
+    },
+    {
+      "label": "安心して笑う 50%",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.815,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 96.64
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.648,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 97.67
+        }
+      }
+    },
+    {
+      "label": "安心して笑う 100%",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.912,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 96.63
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.733,
+          "edge_p95_px": 2.295,
+          "silhouette_iou_pct": 97.53
+        }
+      }
+    },
+    {
+      "label": "安心して発話",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.917,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 96.34
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.751,
+          "edge_p95_px": 2.212,
+          "silhouette_iou_pct": 97.53
+        }
+      }
+    },
+    {
+      "label": "開口 0.00",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.789,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 96.05
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.821,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 96.64
+        }
+      }
+    },
+    {
+      "label": "開口 0.18",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.837,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 96.4
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.872,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 96.78
+        }
+      }
+    },
+    {
+      "label": "開口 0.42",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.835,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 95.78
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.816,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 96.71
+        }
+      }
+    },
+    {
+      "label": "開口 0.70",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.772,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 96.07
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.727,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.11
+        }
+      }
+    },
+    {
+      "label": "開口 1.00",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.729,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 96.19
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.774,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 96.81
+        }
+      }
+    },
+    {
+      "label": "半目",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.952,
+          "edge_p95_px": 3.0,
+          "silhouette_iou_pct": 97.14
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.646,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 98.01
+        }
+      }
+    },
+    {
+      "label": "両目閉じ",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.935,
+          "edge_p95_px": 3.162,
+          "silhouette_iou_pct": 98.66
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.732,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 98.11
+        }
+      }
+    },
+    {
+      "label": "左目閉じ",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.843,
+          "edge_p95_px": 2.828,
+          "silhouette_iou_pct": 97.72
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.785,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.71
+        }
+      }
+    },
+    {
+      "label": "右目閉じ",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.806,
+          "edge_p95_px": 3.0,
+          "silhouette_iou_pct": 98.1
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.405,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 98.52
+        }
+      }
+    },
+    {
+      "label": "画面左へ視線",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.813,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.34
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.784,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.88
+        }
+      }
+    },
+    {
+      "label": "画面右へ視線",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.845,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.23
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.842,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 97.84
+        }
+      }
+    },
+    {
+      "label": "上へ視線",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.933,
+          "edge_p95_px": 2.236,
+          "silhouette_iou_pct": 95.08
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.8,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 97.84
+        }
+      }
+    },
+    {
+      "label": "下へ視線",
+      "parts": {
+        "眉・目": {
+          "edge_mean_px": 0.782,
+          "edge_p95_px": 2.0,
+          "silhouette_iou_pct": 96.96
+        },
+        "鼻・口": {
+          "edge_mean_px": 0.784,
+          "edge_p95_px": 2.059,
+          "silhouette_iou_pct": 98.01
+        }
+      }
+    }
+  ]
+}

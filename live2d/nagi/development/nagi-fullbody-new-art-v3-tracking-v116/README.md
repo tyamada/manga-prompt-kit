@@ -2,6 +2,8 @@
 
 [v115](../nagi-fullbody-new-art-v3-tracking-v115/)を保全し、14.10秒付近で左へ向いたときの前髪とこめかみ、耳・顎の輪郭を調整した開発版です。
 
+[各モーションと顔の動きの原画比較（動画・重ね合わせ）](art-audit/)
+
 [波音リツ音声付き通し比較（左 v115・右 v116）](preview/v115-v116-ritsu.mp4) · [6時点の原画との重ね合わせ](preview/left-turn-overlay.jpg) · [14.10秒の拡大比較](preview/v115-v116-14-10.jpg) · [SDK 5.0ランタイム](runtime/nagi-fullbody-new-art-v3-tracking-v116.model3.json) · [VTube Studio用ZIP](nagi-fullbody-new-art-v3-tracking-v116-VTS.zip)
 
 ## 原画との差
