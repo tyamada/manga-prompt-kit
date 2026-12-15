@@ -1,0 +1,89 @@
+{
+  "art_keys": {
+    "wave-f008": {
+      "motion": "wave",
+      "frame": 8,
+      "center_selector": 4,
+      "max_neighbor_selectors": 9,
+      "cels": 12
+    },
+    "wave-f036": {
+      "motion": "wave",
+      "frame": 36,
+      "center_selector": 32,
+      "max_neighbor_selectors": 9,
+      "cels": 17
+    },
+    "wave-f053": {
+      "motion": "wave",
+      "frame": 53,
+      "center_selector": 49,
+      "max_neighbor_selectors": 9,
+      "cels": 17
+    },
+    "explain-f025": {
+      "motion": "explain",
+      "frame": 25,
+      "center_selector": 93,
+      "max_neighbor_selectors": 7,
+      "cels": 15
+    },
+    "bow-f037": {
+      "motion": "bow",
+      "frame": 37,
+      "center_selector": 162,
+      "max_neighbor_selectors": 7,
+      "cels": 15
+    },
+    "bow-f050": {
+      "motion": "bow",
+      "frame": 50,
+      "center_selector": 166,
+      "max_neighbor_selectors": 7,
+      "cels": 15
+    },
+    "shift-f017": {
+      "motion": "shift",
+      "frame": 17,
+      "center_selector": 199,
+      "max_neighbor_selectors": 9,
+      "cels": 34
+    },
+    "shift-f037": {
+      "motion": "shift",
+      "frame": 37,
+      "center_selector": 210,
+      "max_neighbor_selectors": 9,
+      "cels": 34
+    },
+    "turn-f017": {
+      "motion": "turncheck",
+      "frame_or_angle": 17,
+      "center_angle": -11.855002,
+      "support_deg": 4.5,
+      "cels": 64
+    },
+    "turn-f064": {
+      "motion": "turncheck",
+      "frame_or_angle": 64,
+      "center_angle": 11.004803,
+      "support_deg": 4.5,
+      "cels": 62
+    },
+    "angle-minus12": {
+      "motion": "angles",
+      "frame_or_angle": -12,
+      "center_angle": -12.0,
+      "support_deg": 4.5,
+      "cels": 62
+    },
+    "angle-plus12": {
+      "motion": "angles",
+      "frame_or_angle": 12,
+      "center_angle": 12.0,
+      "support_deg": 4.5,
+      "cels": 62
+    }
+  },
+  "changed_cels": 270
+}

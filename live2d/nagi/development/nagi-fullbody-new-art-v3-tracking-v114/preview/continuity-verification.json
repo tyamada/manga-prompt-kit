@@ -1,0 +1,128 @@
+{
+  "fps": 30,
+  "frames": 567,
+  "motion_keys": {
+    "wave": {
+      "key_comparison_frames": [
+        23,
+        51,
+        68
+      ],
+      "start_s": 0.5,
+      "preview_until_s": 3.5
+    },
+    "explain": {
+      "key_comparison_frames": [
+        130
+      ],
+      "start_s": 3.5,
+      "preview_until_s": 6.6
+    },
+    "bow": {
+      "key_comparison_frames": [
+        235,
+        248
+      ],
+      "start_s": 6.6,
+      "preview_until_s": 9.567
+    },
+    "shift": {
+      "key_comparison_frames": [
+        304,
+        324
+      ],
+      "start_s": 9.567,
+      "preview_until_s": 13.267
+    },
+    "TurnCheck": {
+      "key_comparison_frames": [
+        415,
+        462
+      ],
+      "start_s": 13.267,
+      "preview_until_s": 16.467
+    }
+  },
+  "parts": {
+    "wave": {
+      "adjacent_rgb_delta_p95": [
+        8.92,
+        8.827
+      ],
+      "adjacent_rgb_delta_max": [
+        10.311,
+        10.204
+      ]
+    },
+    "explain": {
+      "adjacent_rgb_delta_p95": [
+        6.633,
+        6.633
+      ],
+      "adjacent_rgb_delta_max": [
+        6.888,
+        6.888
+      ]
+    },
+    "bow": {
+      "adjacent_rgb_delta_p95": [
+        15.952,
+        15.952
+      ],
+      "adjacent_rgb_delta_max": [
+        19.911,
+        19.911
+      ]
+    },
+    "shift": {
+      "adjacent_rgb_delta_p95": [
+        12.933,
+        12.925
+      ],
+      "adjacent_rgb_delta_max": [
+        13.905,
+        13.905
+      ]
+    },
+    "TurnCheck": {
+      "adjacent_rgb_delta_p95": [
+        8.786,
+        8.831
+      ],
+      "adjacent_rgb_delta_max": [
+        10.784,
+        10.328
+      ]
+    }
+  },
+  "feet_pixels_identical": true,
+  "return_to_idle_identical": {
+    "v113": true,
+    "v114": true
+  },
+  "same_mouth_curves": true,
+  "audio": {
+    "wav_sha256": "e851b8724a97b63c49514ae5a2de012e80428922cd33e252ca9cb8fd1b6f6c55",
+    "sample_rate": 24000,
+    "audio_start_s": 0,
+    "visual_time_origin_s": 0,
+    "tempo_or_sync_edit": false,
+    "check": [
+      {
+        "start_s": 1,
+        "lag_samples": 0,
+        "correlation": 0.99997
+      },
+      {
+        "start_s": 5,
+        "lag_samples": 0,
+        "correlation": 0.999962
+      },
+      {
+        "start_s": 10,
+        "lag_samples": 0,
+        "correlation": 0.999964
+      }
+    ]
+  }
+}
