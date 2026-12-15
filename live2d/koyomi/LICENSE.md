@@ -18,7 +18,7 @@ AI生成・補完部分を含みます。著作権が成立しない部分につ
 - `development/art-revision-v24/introduction/koyomi-v24-introduction-voice-i.mp4`（採用音声I）
 - `development/phase-2-5/expression-bridge-middle-refined/verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4`（採用音声I）
 - `development/phase-2-5/showcase-shadow-density/shadow-density-vts-comparison-voice-i.mp4`（採用音声I）。GitHub Pages掲載版 `docs/media/koyomi-shadow-density-vts-comparison.mp4` にも同じ利用条件が適用されます。
-- `development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4`（採用音声I）。[開発版の確認結果と利用条件](development/phase-2-5/point-intro-v23/README.md)
+- `development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4`（採用音声I）。[開発版の確認結果と利用条件](development/phase-2-5/point-intro-v23/README.md)。GitHub Pages掲載版 `docs/media/koyomi-point-intro-v23-vts-comparison-voice-i.mp4` にも同じ利用条件が適用されます。
 - `preview/showcase-30s.mp4`
 - `preview/showcase-l45-30s.mp4`
 - `preview/self-introduction.mp4`
