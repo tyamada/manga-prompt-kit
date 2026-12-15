@@ -14,6 +14,8 @@ Cubism Coreで567コマを比較した。描画差が出たのは「あいさつ
 
 比較動画は待機から待機復帰までの3.50秒。波音リツの採用音声を使用し、追加の同期補正は加えていない。VTube Studioでの再生は未確認。[全コマ比較、縫い目の明暗差、音声の同期](preview/verification.json)
 
+[1.700〜1.900秒の上腕袖の全コマ調査](upper-arm-audit/)
+
 ## 再生成
 
 1. [v130の再生成手順](../nagi-fullbody-new-art-v3-tracking-v130/#再生成)で編集用素材、ランタイム、`compare/continuity-v130.rgb` と対応するCSVを用意する。
