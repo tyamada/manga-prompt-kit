@@ -1,0 +1,90 @@
+{
+  "guide_y_px": [
+    327,
+    331,
+    335,
+    339,
+    343,
+    347
+  ],
+  "edits": [
+    {
+      "frame": 71,
+      "sprite": "WaveJoined19_052",
+      "center_x_px": [
+        237,
+        239,
+        240,
+        240,
+        239,
+        237
+      ],
+      "changed_texels": 26
+    },
+    {
+      "frame": 72,
+      "sprite": "WaveJoined19_053",
+      "center_x_px": [
+        234,
+        236,
+        237,
+        237,
+        234,
+        231
+      ],
+      "changed_texels": 32
+    },
+    {
+      "frame": 73,
+      "sprite": "WaveJoined19_054",
+      "center_x_px": [
+        232,
+        234,
+        235,
+        236,
+        233,
+        229
+      ],
+      "changed_texels": 25
+    },
+    {
+      "frame": 74,
+      "sprite": "WaveJoined19_055",
+      "center_x_px": [
+        231,
+        232,
+        233,
+        233,
+        233,
+        231
+      ],
+      "changed_texels": 12
+    },
+    {
+      "frame": 75,
+      "sprite": "WaveJoined19_056",
+      "center_x_px": [
+        229,
+        230,
+        231,
+        232,
+        232,
+        229
+      ],
+      "changed_texels": 11
+    },
+    {
+      "frame": 76,
+      "sprite": "WaveJoined19_057",
+      "center_x_px": [
+        228,
+        229,
+        229,
+        230,
+        229,
+        227
+      ],
+      "changed_texels": 8
+    }
+  ]
+}
