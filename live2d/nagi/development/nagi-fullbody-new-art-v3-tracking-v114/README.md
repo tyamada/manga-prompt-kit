@@ -4,6 +4,8 @@
 
 [波音リツの音声付き比較動画（左 v113、右 v114）](preview/v113-v114-continuity-ritsu.mp4) · [SDK 5.0ランタイム入口](runtime/nagi-fullbody-new-art-v3-tracking-v114.model3.json) · [原画の重ね合わせとパーツ](../nagi-fullbody-new-art-v3-tracking-v113/art-fit/)
 
+[2〜9秒と顔の左右往復の途中姿勢の全身原画41枚](../nagi-fullbody-new-art-v3-v114-intermediate-art-v1/)
+
 ## 通し再生
 
 | 動画時刻 | 内容 |
