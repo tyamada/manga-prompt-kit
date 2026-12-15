@@ -526,6 +526,8 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v125の開発記録](development/nagi-fullbody-new-art-v3-tracking-v125/)に、あいさつ1.70秒の袖口の縫い目の画面右側を整えた[原画比較](development/nagi-fullbody-new-art-v3-tracking-v125/preview/cuff-elbow-detail.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v125/preview/v124-v125-wave-ritsu.mp4)を掲載しました。
+
 [v124の開発記録](development/nagi-fullbody-new-art-v3-tracking-v124/)に、あいさつ1.70秒の袖口の縫い目の濃淡を調整した[原画との比較](development/nagi-fullbody-new-art-v3-tracking-v124/preview/cuff-elbow-detail.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v124/preview/v123-v124-wave-ritsu.mp4)を掲載しました。
 
 [v123の開発記録](development/nagi-fullbody-new-art-v3-tracking-v123/)に、あいさつ1.70秒の袖口の縫い目を調整した[原画比較](development/nagi-fullbody-new-art-v3-tracking-v123/preview/cuff-elbow-detail.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v123/preview/v122-v123-wave-ritsu.mp4)を掲載しました。
