@@ -1,0 +1,72 @@
+{
+  "reference": "nagi-fullbody-new-art-v3-tracking-v115/art-fit/registered/f066.png",
+  "reference_translation_px": [
+    0,
+    0
+  ],
+  "seam_path": [
+    [
+      207,
+      312
+    ],
+    [
+      213,
+      321
+    ],
+    [
+      220,
+      326
+    ],
+    [
+      229,
+      324
+    ],
+    [
+      235,
+      320
+    ],
+    [
+      239,
+      312
+    ]
+  ],
+  "calibration": {
+    "art_contrast": 40.9236,
+    "base_contrast": 33.2054,
+    "gain": 0.8421,
+    "sample_pixels": 83
+  },
+  "alpha_unchanged": true,
+  "changed_cels": [
+    {
+      "frame": 63,
+      "motion_s": 1.6,
+      "selector": 44
+    },
+    {
+      "frame": 64,
+      "motion_s": 1.6333333333333333,
+      "selector": 45
+    },
+    {
+      "frame": 65,
+      "motion_s": 1.6666666666666667,
+      "selector": 46
+    },
+    {
+      "frame": 66,
+      "motion_s": 1.7,
+      "selector": 47
+    },
+    {
+      "frame": 67,
+      "motion_s": 1.7333333333333334,
+      "selector": 48
+    },
+    {
+      "frame": 68,
+      "motion_s": 1.7666666666666666,
+      "selector": 49
+    }
+  ]
+}
