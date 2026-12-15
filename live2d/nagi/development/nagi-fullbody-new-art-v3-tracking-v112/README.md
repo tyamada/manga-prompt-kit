@@ -5,6 +5,7 @@
 - [VTube Studioの通し比較（左 v111・右 v112、無音）](vts-check/v111-v112-camera-off-explain.mp4)
 - [目元とひじ下の拡大比較](vts-check/eyes-and-hair.jpg) · [お礼の閉眼と開眼](vts-check/bow-eye-check.jpg)
 - [測定値と照合時刻](vts-check/verification.json)
+- [全モーション・表情・顔向きの原画比較動画](art-audit/)
 - [SDK 5.0 ランタイム入口](runtime/nagi-fullbody-new-art-v3-tracking-v112.model3.json)
 
 ## 原因
