@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 306,
-  "unique_bytes": 4526167724,
+  "pdf_count": 323,
+  "unique_bytes": 4711901197,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -8493,13 +8493,506 @@
       "published_on": "2026-12-14",
       "release_tag": "manga-pdf-20261214-ep18-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_tw.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 19 / Geht er rein, zählt’s",
+      "filename": "tameshibu_episode19_de.pdf",
+      "pages": 8,
+      "bytes": 10166988,
+      "sha256": "80f6c5c2113507c034648eb013cbcd8c2a28fdb9f0954ef54a0c07fe7272a38b",
+      "language_key": "de",
+      "sample_id": "ep19_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_de.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_de.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 19 / If It Goes In, It Counts",
+      "filename": "tameshibu_episode19_en.pdf",
+      "pages": 8,
+      "bytes": 10098419,
+      "sha256": "20580236144919e5bb844ba6c3fd2d58343a6720fb33345dc3c23420b3c17428",
+      "language_key": "en",
+      "sample_id": "ep19_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_en.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_en.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 19 / Si entra, suma uno",
+      "filename": "tameshibu_episode19_es.pdf",
+      "pages": 8,
+      "bytes": 10143910,
+      "sha256": "42b84022e4fd361a22da2a8d78b8adec9f4ee6c2e437200a0cd8cdf6f4ce813a",
+      "language_key": "es",
+      "sample_id": "ep19_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_es.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_es.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 19 / Si entra, cuenta",
+      "filename": "tameshibu_episode19_es_419.pdf",
+      "pages": 8,
+      "bytes": 10157849,
+      "sha256": "539b453b815c401a5dce6b0fc5f847b78fb593aa3911bf6e14a5e18393e13e96",
+      "language_key": "es_419",
+      "sample_id": "ep19_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_es_419.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 19 / Dedans, et de un !",
+      "filename": "tameshibu_episode19_fr.pdf",
+      "pages": 8,
+      "bytes": 10176117,
+      "sha256": "56757ea9a1ee01c4c5b1255ced8dbe8840a027734e97da10340f71bf050280d8",
+      "language_key": "fr",
+      "sample_id": "ep19_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_fr.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 19 / Masuk, Hitung Satu",
+      "filename": "tameshibu_episode19_id.pdf",
+      "pages": 8,
+      "bytes": 10184854,
+      "sha256": "73e0faee856e0ccc8886f56d88467e9f8ef0c4b7efbd8bc9be463f8b544a9370",
+      "language_key": "id",
+      "sample_id": "ep19_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_id.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_id.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 19 / Se entra, fa uno",
+      "filename": "tameshibu_episode19_it.pdf",
+      "pages": 8,
+      "bytes": 10129136,
+      "sha256": "f9cf8b40acd5da85db1b5e4fa54c929ad7dfbfecc22dac2fff2da3670ffb6833",
+      "language_key": "it",
+      "sample_id": "ep19_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_it.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_it.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "ja-JP",
+      "title": "ためし部 第１９話　入ったら、一回",
+      "filename": "tameshibu_episode19_ja.pdf",
+      "pages": 8,
+      "bytes": 10170453,
+      "sha256": "8c0086494e35bb3f48622bf398ca95b1b12591385f12d86f3e7f8054697276b6",
+      "language_key": "ja",
+      "sample_id": "ep19_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_ja.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제19화 / 들어가면 한 번",
+      "filename": "tameshibu_episode19_ko.pdf",
+      "pages": 8,
+      "bytes": 9861702,
+      "sha256": "3d2c463863eb5215543f93e2ef26506291fa14371e47729e905f71e1a55da496",
+      "language_key": "ko",
+      "sample_id": "ep19_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_ko.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग १९ / भित्र परे एक गनौँ",
+      "filename": "tameshibu_episode19_ne.pdf",
+      "pages": 8,
+      "bytes": 13761617,
+      "sha256": "41331101de4d127e5a64df705a04a218d20fff2740b1d1e8733675c060a39117",
+      "language_key": "ne",
+      "sample_id": "ep19_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_ne.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 19 / Se entrar, conta",
+      "filename": "tameshibu_episode19_pt.pdf",
+      "pages": 8,
+      "bytes": 10129560,
+      "sha256": "077a3315f50d4b1cfc72374cd326fd09e3505240b89f106542a00123ea300691",
+      "language_key": "pt",
+      "sample_id": "ep19_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_pt.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 19 / Se entrar, conta",
+      "filename": "tameshibu_episode19_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 10145047,
+      "sha256": "9f999a85d727e289dfb0bbc730952988cac39d10863076dace94f5594a25bf90",
+      "language_key": "pt_pt",
+      "sample_id": "ep19_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_pt_pt.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 19 / Pag Pumasok, Isa",
+      "filename": "tameshibu_episode19_tl.pdf",
+      "pages": 8,
+      "bytes": 10241742,
+      "sha256": "3c92b7e618b8560ab8c7bdc2ce0a9e40a2aa1322bece41d1de27db16e50f6034",
+      "language_key": "fil",
+      "sample_id": "ep19_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_tl.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 19 / Vào cốc, tính một",
+      "filename": "tameshibu_episode19_vi.pdf",
+      "pages": 8,
+      "bytes": 13427816,
+      "sha256": "80c471f8b37c0ebe24819423289439becf1b78fd533d33285ca8c0ee51bf8929",
+      "language_key": "vi",
+      "sample_id": "ep19_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_vi.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第19话 / 进了，算一次",
+      "filename": "tameshibu_episode19_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 9975597,
+      "sha256": "edaa701f3d5c78be88aac313b1dac71a87a5861827cc6f800a1f1800d2aad74b",
+      "language_key": "zh_cn",
+      "sample_id": "ep19_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_zh_cn.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第19話 / 入了，算一次",
+      "filename": "tameshibu_episode19_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 13474633,
+      "sha256": "6158604588a35eff2f34ad1e8d5c50372eeb4e2e75c90fece2a8e75cbe008a0b",
+      "language_key": "zh_hk",
+      "sample_id": "ep19_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_zh_hk.pdf"
+    },
+    {
+      "episode": 19,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第19話 / 進了，算一次",
+      "filename": "tameshibu_episode19_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 13488033,
+      "sha256": "8eaa07cee881934c11cd41e597ac5820f7bab099bd62fc5fe628e3901f5f46c0",
+      "language_key": "zh_tw",
+      "sample_id": "ep19_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode19_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode19_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-15 初版",
+      "published_on": "2026-12-15",
+      "release_tag": "manga-pdf-20261215-ep19-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261215-ep19-v1/tameshibu_episode19_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
-  "updated_on": "2026-12-14",
-  "latest_release_tag": "manga-pdf-20261214-ep18-v1",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月15日、第19話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "updated_on": "2026-12-15",
+  "latest_release_tag": "manga-pdf-20261215-ep19-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -8581,6 +9074,10 @@
     },
     {
       "tag": "manga-pdf-20261214-ep18-v1",
+      "pdf_count": 17
+    },
+    {
+      "tag": "manga-pdf-20261215-ep19-v1",
       "pdf_count": 17
     }
   ],

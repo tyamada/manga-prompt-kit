@@ -8,11 +8,17 @@
 
 ### サンプルPDFをダウンロード
 
-『ためし部』第1〜18話を、各話17言語・地域版、計306冊のPDFで配布しています。
+『ためし部』第1〜19話を、各話17言語・地域版、計323冊のPDFで配布しています。
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
+
+### 2026年12月15日 第19話「入ったら、一回」公開
+
+冬休み明けの部室で、ためし部の4人が紙コップけん玉を試します。玉が口を通ったら一回？ それとも、中で止まったら一回？ 初版は全17言語・地域版です。
+
+[第19話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261215-ep19-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261215-ep19-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261215-ep19-v1)
 
 ### 2026年12月14日 第18話「しずかな大そうじ」公開
 
