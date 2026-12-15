@@ -526,6 +526,8 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v117の開発記録](development/nagi-fullbody-new-art-v3-tracking-v117/)に、あいさつのひじ脇の毛先・指先・前腕袖の修正、[波音リツ音声付き比較](development/nagi-fullbody-new-art-v3-tracking-v117/preview/v116-v117-wave-ritsu.mp4)を掲載しました。
+
 [v116の各モーション・顔向きの原画比較](development/nagi-fullbody-new-art-v3-tracking-v116/art-audit/)では、4動作と顔の左右往復を同じ画角で照合しています。
 
 [v116の開発記録](development/nagi-fullbody-new-art-v3-tracking-v116/)に、左へ向く途中から正面復帰までの前髪・こめかみ・耳と顎の修正、[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v116/preview/left-turn-overlay.jpg)と[音声付き比較](development/nagi-fullbody-new-art-v3-tracking-v116/preview/v115-v116-ritsu.mp4)を掲載しました。

@@ -1,0 +1,236 @@
+{
+  "reference_frames": {
+    "23": "nagi-fullbody-new-art-v3-tracking-v113/art-fit/registered/wave-f008.png",
+    "66": "nagi-fullbody-new-art-v3-tracking-v115/art-fit/registered/f066.png",
+    "68": "nagi-fullbody-new-art-v3-tracking-v113/art-fit/registered/wave-f053.png"
+  },
+  "finger_points_model_to_art_with_wrist_aligned": {
+    "66": [
+      [
+        [
+          199,
+          227
+        ],
+        [
+          202,
+          228
+        ]
+      ],
+      [
+        [
+          185,
+          232
+        ],
+        [
+          187,
+          232
+        ]
+      ],
+      [
+        [
+          175,
+          242
+        ],
+        [
+          178,
+          243
+        ]
+      ],
+      [
+        [
+          172,
+          261
+        ],
+        [
+          176,
+          261
+        ]
+      ],
+      [
+        [
+          225,
+          252
+        ],
+        [
+          228,
+          248
+        ]
+      ]
+    ],
+    "68": [
+      [
+        [
+          156,
+          243
+        ],
+        [
+          156,
+          243
+        ]
+      ],
+      [
+        [
+          142,
+          253
+        ],
+        [
+          141,
+          252
+        ]
+      ],
+      [
+        [
+          143,
+          265
+        ],
+        [
+          142,
+          265
+        ]
+      ],
+      [
+        [
+          146,
+          283
+        ],
+        [
+          146,
+          283
+        ]
+      ],
+      [
+        [
+          192,
+          252
+        ],
+        [
+          191,
+          250
+        ]
+      ]
+    ]
+  },
+  "cels": [
+    {
+      "frame": 21,
+      "selector": 2,
+      "weights": {
+        "23": 0.20987654320987653
+      }
+    },
+    {
+      "frame": 22,
+      "selector": 3,
+      "weights": {
+        "23": 0.7901234567901235
+      }
+    },
+    {
+      "frame": 23,
+      "selector": 4,
+      "weights": {
+        "23": 1.0
+      }
+    },
+    {
+      "frame": 24,
+      "selector": 5,
+      "weights": {
+        "23": 0.896484375
+      }
+    },
+    {
+      "frame": 25,
+      "selector": 6,
+      "weights": {
+        "23": 0.5
+      }
+    },
+    {
+      "frame": 26,
+      "selector": 7,
+      "weights": {
+        "23": 0.103515625
+      }
+    },
+    {
+      "frame": 63,
+      "selector": 44,
+      "weights": {
+        "66": 0.103515625
+      }
+    },
+    {
+      "frame": 64,
+      "selector": 45,
+      "weights": {
+        "66": 0.5
+      }
+    },
+    {
+      "frame": 65,
+      "selector": 46,
+      "weights": {
+        "66": 0.896484375
+      }
+    },
+    {
+      "frame": 66,
+      "selector": 47,
+      "weights": {
+        "66": 1.0
+      }
+    },
+    {
+      "frame": 67,
+      "selector": 48,
+      "weights": {
+        "66": 0.5,
+        "68": 0.5
+      }
+    },
+    {
+      "frame": 68,
+      "selector": 49,
+      "weights": {
+        "68": 1.0
+      }
+    },
+    {
+      "frame": 69,
+      "selector": 50,
+      "weights": {
+        "68": 0.964506172839506
+      }
+    },
+    {
+      "frame": 70,
+      "selector": 51,
+      "weights": {
+        "68": 0.7901234567901235
+      }
+    },
+    {
+      "frame": 71,
+      "selector": 52,
+      "weights": {
+        "68": 0.5
+      }
+    },
+    {
+      "frame": 72,
+      "selector": 53,
+      "weights": {
+        "68": 0.20987654320987653
+      }
+    },
+    {
+      "frame": 73,
+      "selector": 54,
+      "weights": {
+        "68": 0.035493827160493825
+      }
+    }
+  ],
+  "changed_cels": 17
+}
