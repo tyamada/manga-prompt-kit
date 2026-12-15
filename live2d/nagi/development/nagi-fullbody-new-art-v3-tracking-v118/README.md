@@ -4,6 +4,8 @@
 
 [波音リツ音声付き比較（左 v117、右 v118）](preview/v117-v118-wave-ritsu.mp4) · [原画との重ね合わせ](preview/art-overlay.jpg) · [手首を揃えた1.70秒の比較](preview/wrist-aligned-f66.jpg) · [前後のコマ](preview/hand-transition.jpg) · [SDK 5.0ランタイム](runtime/nagi-fullbody-new-art-v3-tracking-v118.model3.json) · [VTube Studio用ZIP](nagi-fullbody-new-art-v3-tracking-v118-VTS.zip)
 
+[あいさつ全82コマの原画比較（動画・重ね合わせ・比較表）](wave-audit/)
+
 ## 原画との照合
 
 | 動作時刻 | 通し動画 | 対応原画と調整内容 |
