@@ -1,0 +1,55 @@
+"""Compare the sleeve as the arm returns to idle."""
+import argparse
+import json
+from pathlib import Path
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+
+def compare(before, after, reference, output):
+    frames = [
+        np.memmap(path / f"compare/continuity-v{version}.rgb", dtype=np.uint8, mode="r").reshape(-1, 960, 640, 3)
+        for path, version in ((before, 142), (after, 143))
+    ]
+    art = np.array(Image.open(reference).convert("RGB"))
+    crop = (240, 315, 276, 352)
+    panel = Image.new("RGB", (1208, 471), "#f3f5f8")
+    pen = ImageDraw.Draw(panel)
+    title = ImageFont.truetype("C:/Windows/Fonts/YuGothM.ttc", 24)
+    label = ImageFont.truetype("C:/Windows/Fonts/YuGothM.ttc", 15)
+    pen.text((14, 12), "瀬尾凪「あいさつ」　待機へ戻るときの袖地", font=title, fill="#142238")
+    pen.text((14, 49), "上段 v142　下段 v143　右端は2.500秒の原画", font=label, fill="#142238")
+    for i, frame in enumerate([87, 88, 89, 90, 91, 92, None]):
+        x = 14 + 170 * i
+        caption = "原画 F090" if frame is None else f"{(frame-15)/30:.3f}秒 F{frame:03d}"
+        pen.text((x, 81), caption, font=label, fill="#142238")
+        for j, seq in enumerate(frames):
+            crop_im = Image.fromarray(art if frame is None else seq[frame]).crop(crop)
+            panel.paste(crop_im.resize((158, 163), Image.Resampling.BICUBIC), (x, 105 + 175 * j))
+    pen.text((14, 449), "瀬尾凪 / こまいろ日和 / CC BY 4.0", font=label, fill="#142238")
+    panel.save(output / "return-sleeve-comparison.jpg", quality=96, subsampling=0)
+
+    def seam(image):
+        pixels = image[333:341, :, 0].astype(np.float32)
+        return round(float(np.maximum((pixels[:, 250] + pixels[:, 254]) / 2 - pixels[:, 252], 0).mean()), 3)
+
+    bounds = {}
+    for f in range(87, 93):
+        y, x = np.where(np.any(frames[0][f] != frames[1][f], axis=2))
+        if len(x):
+            bounds[f] = [int(x.min()), int(y.min()), int(x.max()), int(y.max())]
+    result = {
+        "f090_seam_depth_8bit": [seam(image) for image in (art, frames[0][90], frames[1][90])],
+        "changed_frame_bounds": bounds,
+        "f071_f072_identical": bool(np.array_equal(frames[0][71:73], frames[1][71:73])),
+    }
+    (output / "return-sleeve-verification.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    print(json.dumps(result))
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    for arg in ("before", "after", "reference", "output"):
+        parser.add_argument(arg, type=Path)
+    compare(**vars(parser.parse_args()))
