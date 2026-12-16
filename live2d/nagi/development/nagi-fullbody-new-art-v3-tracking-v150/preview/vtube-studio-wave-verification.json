@@ -1,0 +1,74 @@
+{
+  "capture": "VTube Studio window content",
+  "capture_size": [
+    800,
+    860
+  ],
+  "vTubeStudioVersion": "1.35.10",
+  "checks": [
+    {
+      "version": 149,
+      "framing": "normal",
+      "position": {
+        "positionX": 0.0,
+        "positionY": 0.0,
+        "rotation": 360.0,
+        "size": -80.4026870727539
+      },
+      "captured_frames": 115,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 72.0,
+      "end_tracking_frame": 0.0
+    },
+    {
+      "version": 149,
+      "framing": "zoom",
+      "position": {
+        "positionX": 0.11000001430511475,
+        "positionY": -0.309999942779541,
+        "rotation": 360.0,
+        "size": -57.402687072753906
+      },
+      "captured_frames": 114,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 72.0,
+      "end_tracking_frame": 0.0
+    },
+    {
+      "version": 150,
+      "framing": "normal",
+      "position": {
+        "positionX": 0.0,
+        "positionY": 0.0,
+        "rotation": 360.0,
+        "size": -80.4026870727539
+      },
+      "captured_frames": 116,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 72.0,
+      "end_tracking_frame": 0.0
+    },
+    {
+      "version": 150,
+      "framing": "zoom",
+      "position": {
+        "positionX": 0.11000001430511475,
+        "positionY": -0.309999942779541,
+        "rotation": 360.0,
+        "size": -57.402687072753906
+      },
+      "captured_frames": 115,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 72.0,
+      "end_tracking_frame": 0.0
+    }
+  ],
+  "motion": "wave.motion3.json",
+  "timing": "Time labels approximate seconds from the v149 hotkey. v150 is aligned to the visible arm motion with a constant offset per framing at 30 fps.",
+  "v150_alignment_offset_frames": {
+    "normal": 1,
+    "zoom": 2
+  },
+  "camera_input_tested": false,
+  "microphone_input_tested": false
+}
