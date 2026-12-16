@@ -526,6 +526,8 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v164の開発記録](development/nagi-fullbody-new-art-v3-tracking-v164/)に、「説明」の0.767秒付近で袖と毛先を整えた[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v164/preview/explain-0767-hair-sleeve-overlay.jpg)、[連続コマの比較](development/nagi-fullbody-new-art-v3-tracking-v164/preview/explain-hair-sleeve-transition.jpg)、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v164/preview/v163-v164-explain-wave-ritsu.mp4)を掲載しました。
+
 [v163の開発記録](development/nagi-fullbody-new-art-v3-tracking-v163/)に、「説明」の0.767秒・1.067秒の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v163/preview/explain-poses-overlay.jpg)、0.800〜0.833秒前後の[コマ比較](development/nagi-fullbody-new-art-v3-tracking-v163/preview/explain-bridge-0800-0833.jpg)、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v163/preview/v162-v163-explain-wave-ritsu.mp4)を掲載しました。
 
 [v162の開発記録](development/nagi-fullbody-new-art-v3-tracking-v162/)に、「説明」の新旧原画6枚の[待機原画との位置合わせ](development/nagi-fullbody-new-art-v3-tracking-v162/preview/explain-idle-joints-overlay.jpg)、[原画とモデルの重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v162/preview/explain-six-keys-overlay.jpg)、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v162/preview/v161-v162-explain-wave-ritsu.mp4)を掲載しました。

@@ -1,0 +1,31 @@
+{
+  "retouch_window": [
+    171,
+    304,
+    278,
+    435
+  ],
+  "guide_frame": 24,
+  "frames": [
+    {
+      "frame": 22,
+      "mesh": "ExplainJoined47_090",
+      "guide_offset_xy": [
+        0.0,
+        2.0
+      ],
+      "weight": 0.43,
+      "changed_texels": 5879
+    },
+    {
+      "frame": 23,
+      "mesh": "ExplainJoined47_091",
+      "guide_offset_xy": [
+        0.0,
+        0.0
+      ],
+      "weight": 0.91,
+      "changed_texels": 5892
+    }
+  ]
+}
