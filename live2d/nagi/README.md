@@ -526,7 +526,7 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
-[v166の開発記録](development/nagi-fullbody-new-art-v3-tracking-v166/)に、「説明」の動き出しと待機復帰の[肩・後ろ髪と待機原画の重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v166/preview/explain-shoulder-idle-overlay.jpg)と[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v166/preview/v165-v166-explain-wave-ritsu.mp4)を掲載しました。
+[v166の開発記録](development/nagi-fullbody-new-art-v3-tracking-v166/)に、「説明」の動き出しと待機復帰の[肩・後ろ髪と待機原画の重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v166/preview/explain-shoulder-idle-overlay.jpg)と[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v166/preview/v165-v166-explain-wave-ritsu.mp4)を掲載しました。 · [VTube Studioでの全身・肩の比較（無音）](development/nagi-fullbody-new-art-v3-tracking-v166/preview/v165-v166-vtube-studio-explain-shoulder.mp4)
 
 [v165の開発記録](development/nagi-fullbody-new-art-v3-tracking-v165/)に、「説明」0.767秒の袖口下を整えた[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v165/preview/explain-0767-cuff-fringe-overlay.jpg)、[連続コマの比較](development/nagi-fullbody-new-art-v3-tracking-v165/preview/explain-cuff-fringe-transition.jpg)、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v165/preview/v164-v165-explain-wave-ritsu.mp4)を掲載しました。 · [VTube Studioの通常・拡大比較（無音）](development/nagi-fullbody-new-art-v3-tracking-v165/preview/v164-v165-vtube-studio-explain.mp4)
 

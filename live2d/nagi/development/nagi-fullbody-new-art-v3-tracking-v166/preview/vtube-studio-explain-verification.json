@@ -1,0 +1,53 @@
+{
+  "app": "VTube Studio 1.35.10",
+  "motion": "explain.motion3.json",
+  "trigger": "on-screen hotkey 2",
+  "capture_fps": 60,
+  "capture_size": [
+    800,
+    900
+  ],
+  "matched_by": "first visible movement of the reaching arm; constant offset per clip",
+  "right_shoulder_region_capture_px": [
+    436,
+    221,
+    530,
+    286
+  ],
+  "right_shoulder_red_threshold": 210,
+  "camera_and_microphone_used": false,
+  "checks": {
+    "165": {
+      "capture_frames": 420,
+      "first_visible_motion_frame": 99,
+      "last_visible_motion_frame": 240,
+      "first_returned_idle_frame": 241,
+      "entry_edge_step_capture_px": 7,
+      "return_edge_step_capture_px": 7,
+      "peak_edge_step_at_entry_capture_px": 7,
+      "peak_edge_step_at_return_capture_px": 7,
+      "shoe_bbox_capture_px": [
+        350,
+        801,
+        448,
+        865
+      ]
+    },
+    "166": {
+      "capture_frames": 420,
+      "first_visible_motion_frame": 98,
+      "last_visible_motion_frame": 240,
+      "first_returned_idle_frame": 241,
+      "entry_edge_step_capture_px": 1,
+      "return_edge_step_capture_px": 1,
+      "peak_edge_step_at_entry_capture_px": 2,
+      "peak_edge_step_at_return_capture_px": 2,
+      "shoe_bbox_capture_px": [
+        350,
+        801,
+        448,
+        865
+      ]
+    }
+  }
+}
