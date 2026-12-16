@@ -28,3 +28,5 @@ v177作業素材と通しの非圧縮描画、JDK 17以降、Cubism 5.3、Python
 2. `python source/verify.py <v177作業先> <新規作業先> <Cubismのapp>`、PowerShellで `./source/compare.ps1 <v177作業先> <新規作業先>`、`python source/measure.py <v177作業先> <新規作業先>` の順に実行する。
 
 瀬尾凪 ／ こまいろ日和（Komairo Hiyori） ／ [CC BY 4.0](../../LICENSE.md)。生成AIを使用した原画を含む。
+
+[確認動画の全63コマと原画の比較記録](preview/mouth-audit/README.md) ／ [コマ別の比較ページ](preview/mouth-audit/index.html)
