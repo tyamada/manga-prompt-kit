@@ -28,3 +28,23 @@ v178の編集用素材と非圧縮描画、JDK 17以降、Cubism 5.3、Python、
 2. `python source/verify.py <v178作業先> <新規作業先> <Cubismのapp>`、PowerShellで `./source/compare.ps1 <v178作業先> <新規作業先>`、`python source/measure.py` の順に実行する。
 
 瀬尾凪 ／ こまいろ日和（Komairo Hiyori） ／ [CC BY 4.0](../../LICENSE.md)
+
+## 全6モーションの通し確認
+
+[音声付き動画（全身・拡大）](preview/continuity-v179-ritsu.mp4) ／ [検証記録](preview/continuity-check.json) ／ [動画の作成手順を実装したファイル](source/continuity.py)
+
+Cubism Coreで描画した全567コマを1600×960、30 fps、18.900秒で収録。左は全身、右は上半身で、顔の左右往復から顔を拡大。右下は通し時刻と0始まりのフレーム番号。各表示はモーションの開始時刻で切り替わる。
+
+| 開始秒 | 通しF | 表示 |
+|---:|---:|---|
+| 0.000 | 0 | 待機 |
+| 0.500 | 15 | 手を振る |
+| 3.500 | 105 | 説明 |
+| 6.600 | 198 | お礼 |
+| 9.567 | 287 | 左右の重心移動 |
+| 13.267 | 398 | 顔の左右往復 |
+| 16.800 | 504 | 口の開閉 |
+
+音声は **VOICEVOX:波音リツ**。[アクセント試聴版3の合成設定](../nagi-angle-xyz-v30/narration-v2-accent-preview-3-query.json)による採用音声を0秒から再生し、約13.003秒以降は無音。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[波音リツの音源利用規約](https://www.canon-voice.com/terms/)が適用される。
+
+再作成には `python source/continuity.py <通し描画のRGBファイル> <採用音声のWAV>` を使用。全コマを復号して描画と照合し、原音の1・5・10秒から各1秒間の波形を比較して時間差がいずれも0サンプルであることを確認した。モデルとZIPは変更していない。
