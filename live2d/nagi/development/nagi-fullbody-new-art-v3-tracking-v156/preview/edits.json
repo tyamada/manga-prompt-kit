@@ -1,0 +1,93 @@
+{
+  "reference": "explain-02.png",
+  "strokes": [
+    [
+      [
+        361,
+        366,
+        374,
+        382,
+        389,
+        396
+      ],
+      [
+        228.8,
+        229.7,
+        230.4,
+        230.6,
+        231.0,
+        231.8
+      ],
+      3.15,
+      0.6
+    ],
+    [
+      [
+        361,
+        366,
+        373,
+        379,
+        386
+      ],
+      [
+        244.6,
+        245.0,
+        244.0,
+        243.5,
+        244.1
+      ],
+      3.0,
+      1.47
+    ]
+  ],
+  "edits": [
+    {
+      "motion_frame": 22,
+      "sprite": "ExplainJoined47_090",
+      "amount": 0.08,
+      "changed_texels": 10
+    },
+    {
+      "motion_frame": 23,
+      "sprite": "ExplainJoined47_091",
+      "amount": 0.24,
+      "changed_texels": 123
+    },
+    {
+      "motion_frame": 24,
+      "sprite": "ExplainJoined47_092",
+      "amount": 0.55,
+      "changed_texels": 254
+    },
+    {
+      "motion_frame": 25,
+      "sprite": "ExplainJoined47_093",
+      "amount": 0.96,
+      "changed_texels": 280
+    },
+    {
+      "motion_frame": 26,
+      "sprite": "ExplainJoined47_094",
+      "amount": 0.72,
+      "changed_texels": 250
+    },
+    {
+      "motion_frame": 27,
+      "sprite": "ExplainJoined47_095",
+      "amount": 0.43,
+      "changed_texels": 40
+    },
+    {
+      "motion_frame": 28,
+      "sprite": "ExplainJoined47_096",
+      "amount": 0.21,
+      "changed_texels": 49
+    },
+    {
+      "motion_frame": 29,
+      "sprite": "ExplainJoined47_097",
+      "amount": 0.08,
+      "changed_texels": 7
+    }
+  ]
+}
