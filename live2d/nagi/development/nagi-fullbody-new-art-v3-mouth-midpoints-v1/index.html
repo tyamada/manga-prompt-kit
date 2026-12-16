@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 口の開閉・中間原画</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f7;color:#1e3652;font:15px/1.6 "Yu Gothic UI",sans-serif}main{margin:auto;max-width:1060px;padding:16px}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}h1{font-size:21px;margin:0 auto 0 0}output{font:bold 18px monospace}article{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px auto;max-width:114vh}figure{background:#f4f5f8;margin:0;overflow:hidden;border-radius:9px}figcaption{text-align:center;padding:6px;background:#254161;color:white}figure+figure figcaption{background:#106e71}video,img{display:block;width:100%;aspect-ratio:5/6;object-fit:contain}input{width:100%;accent-color:#106e71}button,select{border-radius:6px;border:1px solid #bdcddd;background:white;color:#1e3652;font:inherit;padding:5px 10px;cursor:pointer}button:hover{background:#d1e8ea}small{margin-left:auto}footer{margin-top:12px;font-size:13px}a{color:#106e71}
+</style>
+<main><header><h1>瀬尾凪　口の開閉</h1><output></output></header>
+<article><figure><figcaption>確認動画 v177</figcaption><video muted preload="auto" playsinline src="../nagi-fullbody-new-art-v3-tracking-v177/preview/mouth-v177.mp4"></video></figure><figure><figcaption id="title"></figcaption><img alt="選択した中間原画"></figure></article>
+<input aria-label="追加原画番号" type="range" min="0" max="11" value="0">
+<nav><button id="prev">← 前へ</button><select aria-label="原画を選択"></select><button id="next">次へ →</button><small>左右キーで原画を切り替え</small></nav>
+<footer><a href="overview.png">追加12枚の一覧</a>　胸上の透過原画と同時刻の動画を比較。単体の先頭は0秒、30 fps。<br>瀬尾凪 ／ こまいろ日和（Komairo Hiyori）　CC BY 4.0</footer></main>
+<script>
+const data=[[3, "art/mouth-0100.png", 0.010408, 1.0], [6, "art/mouth-0200.png", 0.06948, 1.0], [9, "art/mouth-0300.png", 0.19256, 0.790123], [11, "art/mouth-0367.png", 0.305172, 0.0], [13, "art/mouth-0433.png", 0.433263, 0.0], [15, "art/mouth-0500.png", 0.566737, 0.5], [20, "art/mouth-0667.png", 0.855298, 1.0], [23, "art/mouth-0767.png", 0.957221, 1.0], [26, "art/mouth-0867.png", 0.996735, 1.0], [38, "art/mouth-1267.png", 0.986455, 1.0], [40, "art/mouth-1333.png", 0.911383, 1.0], [51, "art/mouth-1700.png", 0.013545, 1.0]],el=s=>document.querySelector(s),video=el('video'),img=el('img'),pick=el('select'),bar=el('input');
+let i=0;
+data.forEach(([n],k)=>pick.add(new Option(String(k+1).padStart(2,'0')+'　'+(n/30).toFixed(3)+' 秒',k)));
+function seek(){if(video.readyState>=1)video.currentTime=(data[i][0]+0.25)/30}
+function show(k){
+ i=Math.max(0,Math.min(11,Number(k)||0));let [n,path]=data[i];
+ pick.value=bar.value=i;el('output').textContent='F'+String(n).padStart(2,'0')+'　'+(n/30).toFixed(3)+' 秒';
+ el('#title').textContent='中間原画 '+String(i+1).padStart(2,'0')+' / 12';img.src=path;seek()
+}
+video.onloadedmetadata=seek;pick.onchange=()=>show(pick.value);bar.oninput=()=>show(bar.value);
+el('#prev').onclick=()=>show(i-1);el('#next').onclick=()=>show(i+1);
+window.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();show(i+(e.key==='ArrowRight'?1:-1))}};
+show(0)
+</script></html>
