@@ -2,6 +2,12 @@
 
 [Live2D制作依頼の原文と画像生成指示（Qiita「マンガ制作」第12回の参照資料）](handoff-prompts.md)
 
+**自己紹介 開発版v50（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v50-video) · [6.017秒以降の検証結果](development/phase-2-5/point-intro-v50/README.md#6017秒以降の追加確認) · [実機のコマ送り画像](development/phase-2-5/point-intro-v50/native-skirt-tail.jpg)
+
+自己紹介の6.0秒付近でスカート脇に現れる袖の断片を修正しました。Mac版VTube Studioの録画202コマで、6.017秒以降から待機姿勢に戻るまで断片が再び現れないことを確認しました。比較動画のv50側では約17.31秒が修正箇所です。
+
+モデル・素材・検証資料・動画の映像部分には、権利を有する範囲で [CC BY 4.0](LICENSE.md) を適用します。動画の **VOICEVOX:春日部つむぎ（採用音声I）** の音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用されます。
+
 **指立てをほどく手の動き 開発版v23（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23) · [導入手順と検証結果](development/phase-2-5/point-intro-v23/README.md)
 
 自己紹介の4.50〜4.52秒で、指の内側の線を調整しました。v22とv23をMac版VTube Studioの同じ画角で比較できます。修正後の該当箇所は動画の約16秒です。
