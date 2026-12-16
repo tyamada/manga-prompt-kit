@@ -526,6 +526,8 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v154の開発記録](development/nagi-fullbody-new-art-v3-tracking-v154/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v154/preview/explain02-v153-v154-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v154/preview/v153-v154-explain-wave-ritsu.mp4)を掲載しました。
+
 [v153の開発記録](development/nagi-fullbody-new-art-v3-tracking-v153/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v153/preview/explain02-v152-v153-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v153/preview/v152-v153-explain-wave-ritsu.mp4)を掲載しました。
 
 [v152の開発記録](development/nagi-fullbody-new-art-v3-tracking-v152/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v152/preview/explain02-v151-v152-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v152/preview/v151-v152-explain-wave-ritsu.mp4)を掲載しました。
