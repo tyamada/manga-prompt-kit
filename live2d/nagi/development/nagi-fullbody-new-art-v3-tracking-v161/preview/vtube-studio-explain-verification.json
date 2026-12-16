@@ -1,0 +1,123 @@
+{
+  "capture": "VTube Studio window content",
+  "capture_size": [
+    800,
+    860
+  ],
+  "vTubeStudioVersion": "1.35.10",
+  "checks": [
+    {
+      "version": 160,
+      "framing": "normal",
+      "position": {
+        "positionX": 0.0,
+        "positionY": 0.0,
+        "rotation": 360.0,
+        "size": -80.4026870727539
+      },
+      "captured_frames": 212,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 129.0,
+      "end_tracking_frame": 0.0,
+      "f025_screen_match": {
+        "capture_frame": 82,
+        "seconds_after_api_trigger": 0.991076,
+        "silhouette_disagreement_fraction": 0.033117,
+        "time_offset_s": 0.157743,
+        "calibration_score": 0.985592,
+        "api_pose93_samples_s": [
+          0.894879,
+          0.911449
+        ]
+      },
+      "shoe_lower_x_min_x_max_y_max_px": [
+        353,
+        445,
+        842
+      ]
+    },
+    {
+      "version": 160,
+      "framing": "zoom",
+      "position": {
+        "positionX": 0.16999995708465576,
+        "positionY": -0.309999942779541,
+        "rotation": 360.0,
+        "size": -55.402687072753906
+      },
+      "captured_frames": 212,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 129.0,
+      "end_tracking_frame": 0.0,
+      "f025_screen_match": {
+        "capture_frame": 79,
+        "seconds_after_api_trigger": 0.941136,
+        "silhouette_disagreement_fraction": 0.022958,
+        "time_offset_s": 0.107803,
+        "calibration_score": 0.99484,
+        "api_pose93_samples_s": [
+          0.877608,
+          0.894254
+        ]
+      }
+    },
+    {
+      "version": 161,
+      "framing": "normal",
+      "position": {
+        "positionX": 0.0,
+        "positionY": 0.0,
+        "rotation": 360.0,
+        "size": -80.4026870727539
+      },
+      "captured_frames": 211,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 129.0,
+      "end_tracking_frame": 0.0,
+      "f025_screen_match": {
+        "capture_frame": 83,
+        "seconds_after_api_trigger": 1.006006,
+        "silhouette_disagreement_fraction": 0.033117,
+        "time_offset_s": 0.172673,
+        "calibration_score": 0.985593,
+        "api_pose93_samples_s": [
+          0.909951,
+          0.926702
+        ]
+      },
+      "shoe_lower_x_min_x_max_y_max_px": [
+        353,
+        445,
+        842
+      ]
+    },
+    {
+      "version": 161,
+      "framing": "zoom",
+      "position": {
+        "positionX": 0.16999995708465576,
+        "positionY": -0.309999942779541,
+        "rotation": 360.0,
+        "size": -55.402687072753906
+      },
+      "captured_frames": 212,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 129.0,
+      "end_tracking_frame": 0.0,
+      "f025_screen_match": {
+        "capture_frame": 80,
+        "seconds_after_api_trigger": 0.9565,
+        "silhouette_disagreement_fraction": 0.022901,
+        "time_offset_s": 0.123167,
+        "calibration_score": 0.994844,
+        "api_pose93_samples_s": [
+          0.894278,
+          0.911049
+        ]
+      }
+    }
+  ],
+  "motion": "explain.motion3.json",
+  "reference_motion_frame": 25,
+  "alignment": "Each screen recording is shifted by a constant time offset, chosen by closest arm silhouette to Cubism Core F025. Camera and microphone tracking were not tested."
+}
