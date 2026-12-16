@@ -1,0 +1,40 @@
+[
+  {
+    "frame": 360,
+    "timeSec": 6.0,
+    "cel": "FistArmArt42",
+    "texture": "texture_19.png",
+    "rect": [
+      1640,
+      8,
+      1792,
+      496
+    ],
+    "fragmentBoxInTile": [
+      80,
+      433,
+      31,
+      55
+    ],
+    "removedAlphaPixels": 930
+  },
+  {
+    "frame": 361,
+    "timeSec": 6.016666666666667,
+    "cel": "FistArmArt43",
+    "texture": "texture_19.png",
+    "rect": [
+      1802,
+      8,
+      1954,
+      579
+    ],
+    "fragmentBoxInTile": [
+      97,
+      515,
+      15,
+      56
+    ],
+    "removedAlphaPixels": 389
+  }
+]

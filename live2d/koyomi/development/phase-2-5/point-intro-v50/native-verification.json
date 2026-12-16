@@ -1,0 +1,161 @@
+{
+  "sameCrop": [
+    140,
+    0,
+    360,
+    800
+  ],
+  "camera": {
+    "timeInSeconds": 0,
+    "valuesAreRelativeToModel": false,
+    "positionX": 0,
+    "positionY": 0,
+    "rotation": 0,
+    "size": -89.8826
+  },
+  "cameraFit": {
+    "top": 37,
+    "bottom": 754,
+    "height": 800,
+    "width": 640,
+    "ratio": 0.89625,
+    "size": -89.8826,
+    "positionY": 0
+  },
+  "wholeTakesJoined": true,
+  "syncCorrectionApplied": false,
+  "takes": [
+    {
+      "variant": "before",
+      "recordingMetrics": {
+        "take": "take-1",
+        "leadBeforeAudioMs": 88.0,
+        "captureVideoFrames": 614,
+        "captureAudioSamples": 467460,
+        "captureAppendFailures": 0,
+        "medianInputIntervalMs": 16.67,
+        "medianOutputFrameIntervalMs": 16.67,
+        "windows": [
+          {
+            "voiceWindowSec": [
+              0.25,
+              1.8
+            ],
+            "voiceOnTimelineSec": 0.613207,
+            "voiceWaveformCorrelation": 0.9474,
+            "mouthMinusVoiceMs": -3.0,
+            "mouthClockSec": 0.61021,
+            "correlation": 0.9901,
+            "screenFrames": 89
+          },
+          {
+            "voiceWindowSec": [
+              3.4,
+              4.8
+            ],
+            "voiceOnTimelineSec": 0.613207,
+            "voiceWaveformCorrelation": 0.9627,
+            "mouthMinusVoiceMs": -6.0,
+            "mouthClockSec": 0.60721,
+            "correlation": 0.981,
+            "screenFrames": 80
+          },
+          {
+            "voiceWindowSec": [
+              6,
+              7.5
+            ],
+            "voiceOnTimelineSec": 0.613207,
+            "voiceWaveformCorrelation": 0.9527,
+            "mouthMinusVoiceMs": -8.0,
+            "mouthClockSec": 0.60521,
+            "correlation": 0.9859,
+            "screenFrames": 86
+          }
+        ]
+      },
+      "unchangedVideoPTS": 614,
+      "unchangedAudioPackets": 459,
+      "motionFrameTimesSec": [
+        5.9385,
+        5.9551,
+        5.9718,
+        5.9901,
+        6.0068,
+        6.0235,
+        6.0418,
+        6.0418,
+        6.0585,
+        6.0768
+      ],
+      "comparisonVideoStartSec": 0.0,
+      "maxMuxRoundingMs": 0.011
+    },
+    {
+      "variant": "after",
+      "recordingMetrics": {
+        "take": "take-1",
+        "leadBeforeAudioMs": 88.0,
+        "captureVideoFrames": 614,
+        "captureAudioSamples": 467460,
+        "captureAppendFailures": 0,
+        "medianInputIntervalMs": 16.67,
+        "medianOutputFrameIntervalMs": 16.67,
+        "windows": [
+          {
+            "voiceWindowSec": [
+              0.25,
+              1.8
+            ],
+            "voiceOnTimelineSec": 0.606524,
+            "voiceWaveformCorrelation": 0.9352,
+            "mouthMinusVoiceMs": -2.0,
+            "mouthClockSec": 0.60452,
+            "correlation": 0.9814,
+            "screenFrames": 88
+          },
+          {
+            "voiceWindowSec": [
+              3.4,
+              4.8
+            ],
+            "voiceOnTimelineSec": 0.606524,
+            "voiceWaveformCorrelation": 0.9539,
+            "mouthMinusVoiceMs": -4.0,
+            "mouthClockSec": 0.60252,
+            "correlation": 0.9876,
+            "screenFrames": 80
+          },
+          {
+            "voiceWindowSec": [
+              6,
+              7.5
+            ],
+            "voiceOnTimelineSec": 0.606524,
+            "voiceWaveformCorrelation": 0.9419,
+            "mouthMinusVoiceMs": -7.0,
+            "mouthClockSec": 0.59952,
+            "correlation": 0.9832,
+            "screenFrames": 86
+          }
+        ]
+      },
+      "unchangedVideoPTS": 614,
+      "unchangedAudioPackets": 459,
+      "motionFrameTimesSec": [
+        5.9351,
+        5.9518,
+        5.9701,
+        5.9868,
+        6.0035,
+        6.0201,
+        6.0385,
+        6.0551,
+        6.0735,
+        6.0901
+      ],
+      "comparisonVideoStartSec": 10.703333,
+      "maxMuxRoundingMs": 0.001
+    }
+  ]
+}
