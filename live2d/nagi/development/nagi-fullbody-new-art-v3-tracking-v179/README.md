@@ -48,3 +48,5 @@ Cubism Coreで描画した全567コマを1600×960、30 fps、18.900秒で収録
 音声は **VOICEVOX:波音リツ**。[アクセント試聴版3の合成設定](../nagi-angle-xyz-v30/narration-v2-accent-preview-3-query.json)による採用音声を0秒から再生し、約13.003秒以降は無音。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[波音リツの音源利用規約](https://www.canon-voice.com/terms/)が適用される。
 
 再作成には `python source/continuity.py <通し描画のRGBファイル> <採用音声のWAV>` を使用。全コマを復号して描画と照合し、原音の1・5・10秒から各1秒間の波形を比較して時間差がいずれも0サンプルであることを確認した。モデルとZIPは変更していない。
+
+[通し全567コマの比較所見](preview/continuity-audit/README.md) ／ [動画と原画のコマ別比較](preview/continuity-audit/index.html)
