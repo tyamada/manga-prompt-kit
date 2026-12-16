@@ -30,3 +30,5 @@ v179の編集用素材と通しRGB、JDK 17以降、Cubism 5.3、Python、NumPy�
 3. `python source/continuity.py <通しRGB> <採用音声WAV>` で全編を書き出す。
 
 瀬尾凪 ／ こまいろ日和 ／ [CC BY 4.0](../../LICENSE.md)。全編の音声は **VOICEVOX:波音リツ**。[アクセント試聴版3](../nagi-angle-xyz-v30/narration-v2-accent-preview-3-query.json)を0秒から使用し1・5・10秒から各1秒を照合。時間差は各0サンプル。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[波音リツの音源利用規約](https://www.canon-voice.com/terms/)が適用される。区間動画は無音。
+
+[顔の輪郭の再比較結果](preview/turn-audit/README.md) ／ [全97コマの原画比較ページ](preview/turn-audit/index.html)
