@@ -1,0 +1,369 @@
+{
+  "fps": 30,
+  "standalone_frames": 85,
+  "scenario_frames": 567,
+  "standalone_changed_bounds": {
+    "19": [
+      137,
+      320,
+      245,
+      438
+    ],
+    "20": [
+      133,
+      301,
+      241,
+      418
+    ],
+    "21": [
+      138,
+      292,
+      249,
+      400
+    ],
+    "22": [
+      141,
+      282,
+      258,
+      390
+    ],
+    "23": [
+      148,
+      276,
+      259,
+      391
+    ],
+    "24": [
+      155,
+      271,
+      275,
+      422
+    ],
+    "28": [
+      164,
+      278,
+      256,
+      366
+    ],
+    "29": [
+      158,
+      277,
+      257,
+      367
+    ],
+    "30": [
+      150,
+      278,
+      257,
+      370
+    ],
+    "31": [
+      142,
+      278,
+      256,
+      373
+    ],
+    "32": [
+      132,
+      276,
+      252,
+      374
+    ],
+    "33": [
+      132,
+      277,
+      255,
+      375
+    ],
+    "34": [
+      134,
+      280,
+      257,
+      376
+    ],
+    "35": [
+      137,
+      284,
+      258,
+      377
+    ]
+  },
+  "scenario_changed_bounds": {
+    "124": [
+      137,
+      320,
+      245,
+      438
+    ],
+    "125": [
+      133,
+      301,
+      241,
+      418
+    ],
+    "126": [
+      138,
+      292,
+      249,
+      400
+    ],
+    "127": [
+      141,
+      282,
+      258,
+      390
+    ],
+    "128": [
+      148,
+      276,
+      259,
+      391
+    ],
+    "129": [
+      155,
+      271,
+      275,
+      422
+    ],
+    "133": [
+      164,
+      278,
+      256,
+      366
+    ],
+    "134": [
+      158,
+      277,
+      257,
+      367
+    ],
+    "135": [
+      150,
+      278,
+      257,
+      370
+    ],
+    "136": [
+      142,
+      278,
+      256,
+      373
+    ],
+    "137": [
+      132,
+      276,
+      252,
+      374
+    ],
+    "138": [
+      132,
+      277,
+      255,
+      375
+    ],
+    "139": [
+      134,
+      280,
+      257,
+      376
+    ],
+    "140": [
+      137,
+      284,
+      258,
+      377
+    ]
+  },
+  "art_position_metrics": {
+    "23": {
+      "reference_hand_center_xy": [
+        158.37,
+        349.36
+      ],
+      "reference_wrist_estimate_xy": [
+        183.0,
+        348.5
+      ],
+      "before_after": [
+        {
+          "hand_center_error_px": 26.94,
+          "wrist_estimate_error_px": 21.48,
+          "hand_center_xy": [
+            185.16,
+            346.4
+          ],
+          "wrist_estimate_xy": [
+            204.0,
+            344.0
+          ],
+          "art_comparison": {
+            "iou_pct": 88.12,
+            "edge_mean_px": 6.4,
+            "edge_p95_px": 25.98,
+            "edge_max_px": 34.21,
+            "shared_area_rgb_mae": 23.43
+          }
+        },
+        {
+          "hand_center_error_px": 15.76,
+          "wrist_estimate_error_px": 10.05,
+          "hand_center_xy": [
+            174.13,
+            349.51
+          ],
+          "wrist_estimate_xy": [
+            193.0,
+            347.5
+          ],
+          "art_comparison": {
+            "iou_pct": 88.46,
+            "edge_mean_px": 5.2,
+            "edge_p95_px": 16.12,
+            "edge_max_px": 22.8,
+            "shared_area_rgb_mae": 23.88
+          }
+        }
+      ]
+    },
+    "25": {
+      "reference_hand_center_xy": [
+        187.69,
+        339.96
+      ],
+      "reference_wrist_estimate_xy": [
+        207.0,
+        340.0
+      ],
+      "before_after": [
+        {
+          "hand_center_error_px": 0.44,
+          "wrist_estimate_error_px": 0.0,
+          "hand_center_xy": [
+            187.28,
+            339.81
+          ],
+          "wrist_estimate_xy": [
+            207.0,
+            340.0
+          ],
+          "art_comparison": {
+            "iou_pct": 98.45,
+            "edge_mean_px": 0.55,
+            "edge_p95_px": 2.24,
+            "edge_max_px": 4.24,
+            "shared_area_rgb_mae": 13.5
+          }
+        },
+        {
+          "hand_center_error_px": 0.44,
+          "wrist_estimate_error_px": 0.0,
+          "hand_center_xy": [
+            187.28,
+            339.81
+          ],
+          "wrist_estimate_xy": [
+            207.0,
+            340.0
+          ],
+          "art_comparison": {
+            "iou_pct": 98.45,
+            "edge_mean_px": 0.55,
+            "edge_p95_px": 2.24,
+            "edge_max_px": 4.24,
+            "shared_area_rgb_mae": 13.5
+          }
+        }
+      ]
+    },
+    "32": {
+      "reference_hand_center_xy": [
+        161.5,
+        331.76
+      ],
+      "reference_wrist_estimate_xy": [
+        192.0,
+        333.0
+      ],
+      "before_after": [
+        {
+          "hand_center_error_px": 22.45,
+          "wrist_estimate_error_px": 15.0,
+          "hand_center_xy": [
+            180.89,
+            343.08
+          ],
+          "wrist_estimate_xy": [
+            204.0,
+            342.0
+          ],
+          "art_comparison": {
+            "iou_pct": 88.5,
+            "edge_mean_px": 5.58,
+            "edge_p95_px": 17.76,
+            "edge_max_px": 34.44,
+            "shared_area_rgb_mae": 23.64
+          }
+        },
+        {
+          "hand_center_error_px": 4.11,
+          "wrist_estimate_error_px": 4.24,
+          "hand_center_xy": [
+            165.52,
+            330.9
+          ],
+          "wrist_estimate_xy": [
+            189.0,
+            330.0
+          ],
+          "art_comparison": {
+            "iou_pct": 92.11,
+            "edge_mean_px": 3.6,
+            "edge_p95_px": 12.0,
+            "edge_max_px": 21.19,
+            "shared_area_rgb_mae": 24.9
+          }
+        }
+      ]
+    }
+  },
+  "transition_rgb_mae": {
+    "first_pair": [
+      21,
+      22
+    ],
+    "before": [
+      6.771,
+      7.26,
+      6.375,
+      8.289,
+      6.604,
+      3.094
+    ],
+    "after": [
+      7.365,
+      7.272,
+      9.643,
+      7.02,
+      6.604,
+      3.094
+    ]
+  },
+  "frame_25_identical": true,
+  "finger_roi": [
+    173,
+    350,
+    207,
+    372
+  ],
+  "feet_pixels_identical": true,
+  "idle_end_equals_start": true,
+  "motion_files_identical": true,
+  "audio_excerpt_start_s": 3.3,
+  "gesture_start_s": 3.5,
+  "video_sha256": "83caca77e00401eb7c2b13897b4b0e321aa3e50db780b2297e84ffa5e3fde248",
+  "comparison_video": {
+    "video_frames": 99,
+    "voice_excerpt_duration_s": 3.3,
+    "decoded_voice_correlation": 0.99995
+  }
+}

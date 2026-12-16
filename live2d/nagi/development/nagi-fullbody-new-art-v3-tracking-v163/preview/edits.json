@@ -1,0 +1,137 @@
+{
+  "window": [
+    105,
+    272,
+    282,
+    449
+  ],
+  "frames": [
+    {
+      "frame": 19,
+      "offset_xy": [
+        -2.5,
+        1.0
+      ],
+      "rotation_degrees": 0.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 20,
+      "offset_xy": [
+        -5.0,
+        2.0
+      ],
+      "rotation_degrees": 0.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 21,
+      "offset_xy": [
+        -7.5,
+        2.5
+      ],
+      "rotation_degrees": 0.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 22,
+      "offset_xy": [
+        -10.0,
+        3.0
+      ],
+      "rotation_degrees": 0.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 23,
+      "offset_xy": [
+        -11.0,
+        4.0
+      ],
+      "rotation_degrees": 2.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 24,
+      "offset_xy": [
+        -4.5,
+        2.0
+      ],
+      "rotation_degrees": 0.0,
+      "bridge_from_25": true
+    },
+    {
+      "frame": 28,
+      "offset_xy": [
+        -1.5,
+        -1.0
+      ],
+      "rotation_degrees": 2.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 29,
+      "offset_xy": [
+        -3.0,
+        -2.0
+      ],
+      "rotation_degrees": 4.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 30,
+      "offset_xy": [
+        -6.5,
+        -3.5
+      ],
+      "rotation_degrees": 6.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 31,
+      "offset_xy": [
+        -10.0,
+        -5.0
+      ],
+      "rotation_degrees": 8.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 32,
+      "offset_xy": [
+        -15.0,
+        -8.0
+      ],
+      "rotation_degrees": 10.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 33,
+      "offset_xy": [
+        -13.0,
+        -7.0
+      ],
+      "rotation_degrees": 8.0,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 34,
+      "offset_xy": [
+        -9.0,
+        -5.0
+      ],
+      "rotation_degrees": 5.5,
+      "bridge_from_25": false
+    },
+    {
+      "frame": 35,
+      "offset_xy": [
+        -5.0,
+        -3.0
+      ],
+      "rotation_degrees": 3.0,
+      "bridge_from_25": false
+    }
+  ],
+  "frame_25": "unchanged"
+}
