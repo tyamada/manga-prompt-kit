@@ -1,0 +1,145 @@
+{
+  "standalone_frames": 85,
+  "scenario_frames": 567,
+  "standalone_changed_bounds": {
+    "22": [
+      225,
+      360,
+      264,
+      417
+    ],
+    "23": [
+      225,
+      359,
+      265,
+      421
+    ],
+    "24": [
+      225,
+      359,
+      265,
+      415
+    ],
+    "25": [
+      225,
+      359,
+      266,
+      418
+    ],
+    "26": [
+      225,
+      359,
+      265,
+      414
+    ],
+    "27": [
+      225,
+      359,
+      265,
+      422
+    ],
+    "28": [
+      225,
+      359,
+      265,
+      419
+    ],
+    "29": [
+      225,
+      360,
+      264,
+      416
+    ]
+  },
+  "scenario_changed_bounds": {
+    "127": [
+      225,
+      360,
+      264,
+      417
+    ],
+    "128": [
+      225,
+      359,
+      265,
+      421
+    ],
+    "129": [
+      225,
+      359,
+      265,
+      415
+    ],
+    "130": [
+      225,
+      359,
+      266,
+      418
+    ],
+    "131": [
+      225,
+      359,
+      265,
+      414
+    ],
+    "132": [
+      225,
+      359,
+      265,
+      422
+    ],
+    "133": [
+      225,
+      359,
+      265,
+      419
+    ],
+    "134": [
+      225,
+      360,
+      264,
+      416
+    ]
+  },
+  "explain02_frame_25_metrics": {
+    "fingers": [
+      {
+        "iou_pct": 97.69,
+        "edge_mean_px": 0.5,
+        "edge_p95_px": 1.41,
+        "edge_max_px": 11.66,
+        "shared_area_rgb_mae": 13.84
+      },
+      {
+        "iou_pct": 97.69,
+        "edge_mean_px": 0.5,
+        "edge_p95_px": 1.41,
+        "edge_max_px": 11.66,
+        "shared_area_rgb_mae": 13.84
+      }
+    ],
+    "rear_hair": [
+      {
+        "iou_pct": 68.04,
+        "edge_mean_px": 2.88,
+        "edge_p95_px": 7.81,
+        "edge_max_px": 12.53,
+        "shared_area_rgb_mae": 37.99
+      },
+      {
+        "iou_pct": 68.04,
+        "edge_mean_px": 2.88,
+        "edge_p95_px": 7.81,
+        "edge_max_px": 12.53,
+        "shared_area_rgb_mae": 34.45
+      }
+    ]
+  },
+  "hair_adjacent_rgb_mae_peak": [
+    27.759,
+    27.456
+  ],
+  "motion_files_identical": true,
+  "audio_excerpt_start_s": 3.3,
+  "gesture_start_s": 3.5
+}

@@ -1,0 +1,68 @@
+{
+  "fps": 30,
+  "standalone_frames": 85,
+  "scenario_frames": 567,
+  "standalone_changed_bounds": {
+    "23": [
+      187,
+      376,
+      216,
+      385
+    ]
+  },
+  "scenario_changed_bounds": {
+    "128": [
+      187,
+      376,
+      216,
+      385
+    ]
+  },
+  "trace_roi": [
+    187,
+    377,
+    202,
+    387
+  ],
+  "trace_before_after": [
+    {
+      "mean": 5.647,
+      "peak": 34,
+      "pixels_over_5": 49
+    },
+    {
+      "mean": 0.007,
+      "peak": 1,
+      "pixels_over_5": 0
+    }
+  ],
+  "art_contact_before_after": [
+    {
+      "iou_pct": 92.72,
+      "edge_mean_px": 2.19,
+      "edge_p95_px": 7.81,
+      "edge_max_px": 14.32,
+      "shared_area_rgb_mae": 20.1
+    },
+    {
+      "iou_pct": 92.7,
+      "edge_mean_px": 2.19,
+      "edge_p95_px": 7.81,
+      "edge_max_px": 14.32,
+      "shared_area_rgb_mae": 20.08
+    }
+  ],
+  "frames_24_25_identical": true,
+  "arm_above_trace_identical": true,
+  "rear_hair_max_render_delta": 2,
+  "feet_pixels_identical": true,
+  "idle_end_equals_start": true,
+  "motion_files_identical": true,
+  "audio_excerpt_start_s": 3.3,
+  "gesture_start_s": 3.5,
+  "comparison_video": {
+    "video_frames": 99,
+    "voice_excerpt_duration_s": 3.3,
+    "decoded_voice_correlation": 0.99995
+  }
+}

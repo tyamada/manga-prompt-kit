@@ -1,0 +1,101 @@
+{
+  "reference": "explain-0833.png",
+  "edits": [
+    {
+      "motion_frame": 22,
+      "sprite": "ExplainJoined47_090",
+      "target_weight_and_xy": [
+        0.12,
+        -4.0,
+        6.2
+      ],
+      "left_margin_px": 12,
+      "finger_extension": true,
+      "changed_texels": 10311
+    },
+    {
+      "motion_frame": 23,
+      "sprite": "ExplainJoined47_091",
+      "target_weight_and_xy": [
+        0.29,
+        -2.8,
+        4.0
+      ],
+      "left_margin_px": 21,
+      "finger_extension": true,
+      "changed_texels": 10650
+    },
+    {
+      "motion_frame": 24,
+      "sprite": "ExplainJoined47_092",
+      "target_weight_and_xy": [
+        0.59,
+        -1.0,
+        1.6
+      ],
+      "left_margin_px": 27,
+      "finger_extension": true,
+      "changed_texels": 10419
+    },
+    {
+      "motion_frame": 25,
+      "sprite": "ExplainJoined47_093",
+      "target_weight_and_xy": [
+        0.94,
+        0.0,
+        0.0
+      ],
+      "left_margin_px": 29,
+      "finger_extension": true,
+      "changed_texels": 10601
+    },
+    {
+      "motion_frame": 26,
+      "sprite": "ExplainJoined47_094",
+      "target_weight_and_xy": [
+        0.71,
+        0.6,
+        -0.7
+      ],
+      "left_margin_px": 29,
+      "finger_extension": true,
+      "changed_texels": 10309
+    },
+    {
+      "motion_frame": 27,
+      "sprite": "ExplainJoined47_095",
+      "target_weight_and_xy": [
+        0.48,
+        -0.9,
+        -1.5
+      ],
+      "left_margin_px": 27,
+      "finger_extension": true,
+      "changed_texels": 10328
+    },
+    {
+      "motion_frame": 28,
+      "sprite": "ExplainJoined47_096",
+      "target_weight_and_xy": [
+        0.27,
+        -1.7,
+        -2.3
+      ],
+      "left_margin_px": 26,
+      "finger_extension": true,
+      "changed_texels": 10215
+    },
+    {
+      "motion_frame": 29,
+      "sprite": "ExplainJoined47_097",
+      "target_weight_and_xy": [
+        0.11,
+        -2.9,
+        -3.0
+      ],
+      "left_margin_px": 23,
+      "finger_extension": true,
+      "changed_texels": 9764
+    }
+  ]
+}

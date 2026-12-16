@@ -1,0 +1,46 @@
+{
+  "area_render_px": [
+    183,
+    209,
+    275,
+    411
+  ],
+  "edits": [
+    {
+      "pose": 73,
+      "sprite": "ExplainJoined47_073",
+      "idle_weight": 0.66,
+      "changed_texels": 10778
+    },
+    {
+      "pose": 74,
+      "sprite": "ExplainJoined47_074",
+      "idle_weight": 0.38,
+      "changed_texels": 10272
+    },
+    {
+      "pose": 75,
+      "sprite": "ExplainJoined47_075",
+      "idle_weight": 0.17,
+      "changed_texels": 9049
+    },
+    {
+      "pose": 127,
+      "sprite": "ExplainJoined47_127",
+      "idle_weight": 0.17,
+      "changed_texels": 7901
+    },
+    {
+      "pose": 128,
+      "sprite": "ExplainJoined47_128",
+      "idle_weight": 0.4,
+      "changed_texels": 9610
+    },
+    {
+      "pose": 129,
+      "sprite": "ExplainJoined47_129",
+      "idle_weight": 0.73,
+      "changed_texels": 10850
+    }
+  ]
+}

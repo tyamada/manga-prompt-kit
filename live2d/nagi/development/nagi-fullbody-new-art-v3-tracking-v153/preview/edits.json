@@ -1,0 +1,41 @@
+{
+  "artwork": "explain-02.png",
+  "edits": [
+    {
+      "motion_frame": 23,
+      "sprite": "ExplainJoined47_091",
+      "shade_weight": 0.16,
+      "changed_texels": 815
+    },
+    {
+      "motion_frame": 24,
+      "sprite": "ExplainJoined47_092",
+      "shade_weight": 0.42,
+      "changed_texels": 856
+    },
+    {
+      "motion_frame": 25,
+      "sprite": "ExplainJoined47_093",
+      "shade_weight": 0.68,
+      "changed_texels": 679
+    },
+    {
+      "motion_frame": 26,
+      "sprite": "ExplainJoined47_094",
+      "shade_weight": 0.51,
+      "changed_texels": 816
+    },
+    {
+      "motion_frame": 27,
+      "sprite": "ExplainJoined47_095",
+      "shade_weight": 0.28,
+      "changed_texels": 563
+    },
+    {
+      "motion_frame": 28,
+      "sprite": "ExplainJoined47_096",
+      "shade_weight": 0.14,
+      "changed_texels": 505
+    }
+  ]
+}

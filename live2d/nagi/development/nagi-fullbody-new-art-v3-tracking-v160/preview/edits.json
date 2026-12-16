@@ -1,0 +1,23 @@
+{
+  "reference": "explain-0833-registered.png",
+  "edits": [
+    {
+      "motion_frame": 24,
+      "sprite": "ExplainJoined47_092",
+      "strength": 0.45,
+      "changed_texels": 5
+    },
+    {
+      "motion_frame": 25,
+      "sprite": "ExplainJoined47_093",
+      "strength": 1.0,
+      "changed_texels": 5
+    },
+    {
+      "motion_frame": 26,
+      "sprite": "ExplainJoined47_094",
+      "strength": 0.53,
+      "changed_texels": 5
+    }
+  ]
+}

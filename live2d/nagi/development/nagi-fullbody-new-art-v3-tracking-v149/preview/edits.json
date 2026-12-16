@@ -1,0 +1,51 @@
+{
+  "guide_y_px": [
+    327,
+    330,
+    333,
+    337,
+    342,
+    345
+  ],
+  "edits": [
+    {
+      "frame": 86,
+      "sprite": "WaveJoined19_067",
+      "center_x_px": [
+        253,
+        252,
+        251.4,
+        251.4,
+        251.4,
+        251.2
+      ],
+      "changed_texels": 63
+    },
+    {
+      "frame": 87,
+      "sprite": "WaveJoined19_068",
+      "center_x_px": [
+        253,
+        252.5,
+        251.7,
+        251.6,
+        251.7,
+        251.9
+      ],
+      "changed_texels": 48
+    },
+    {
+      "frame": 88,
+      "sprite": "WaveJoined19_069",
+      "center_x_px": [
+        253,
+        253,
+        252.2,
+        252,
+        252,
+        252
+      ],
+      "changed_texels": 15
+    }
+  ]
+}

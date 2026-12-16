@@ -1,0 +1,88 @@
+{
+  "displacement_x_px": [
+    0,
+    9,
+    10,
+    7,
+    2,
+    0,
+    0
+  ],
+  "position_x_px": [
+    193,
+    207,
+    219,
+    233,
+    247,
+    263,
+    273
+  ],
+  "row_y_px": [
+    357,
+    363,
+    372,
+    386,
+    403,
+    415,
+    430
+  ],
+  "row_multiplier": [
+    0,
+    0.36,
+    0.86,
+    1.0,
+    1.0,
+    0.74,
+    0
+  ],
+  "edits": [
+    {
+      "motion_frame": 22,
+      "sprite": "ExplainJoined47_090",
+      "amount": 0.1,
+      "changed_texels": 3296
+    },
+    {
+      "motion_frame": 23,
+      "sprite": "ExplainJoined47_091",
+      "amount": 0.26,
+      "changed_texels": 3937
+    },
+    {
+      "motion_frame": 24,
+      "sprite": "ExplainJoined47_092",
+      "amount": 0.61,
+      "changed_texels": 3793
+    },
+    {
+      "motion_frame": 25,
+      "sprite": "ExplainJoined47_093",
+      "amount": 1.0,
+      "changed_texels": 3292
+    },
+    {
+      "motion_frame": 26,
+      "sprite": "ExplainJoined47_094",
+      "amount": 0.77,
+      "changed_texels": 3622
+    },
+    {
+      "motion_frame": 27,
+      "sprite": "ExplainJoined47_095",
+      "amount": 0.52,
+      "changed_texels": 3605
+    },
+    {
+      "motion_frame": 28,
+      "sprite": "ExplainJoined47_096",
+      "amount": 0.29,
+      "changed_texels": 3580
+    },
+    {
+      "motion_frame": 29,
+      "sprite": "ExplainJoined47_097",
+      "amount": 0.11,
+      "changed_texels": 2891
+    }
+  ]
+}

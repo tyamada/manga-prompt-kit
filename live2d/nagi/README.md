@@ -528,6 +528,70 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v165の開発記録](development/nagi-fullbody-new-art-v3-tracking-v165/)に、「説明」0.767秒の袖口下を整えた[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v165/preview/explain-0767-cuff-fringe-overlay.jpg)、[連続コマの比較](development/nagi-fullbody-new-art-v3-tracking-v165/preview/explain-cuff-fringe-transition.jpg)、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v165/preview/v164-v165-explain-wave-ritsu.mp4)を掲載しました。 · [VTube Studioの通常・拡大比較（無音）](development/nagi-fullbody-new-art-v3-tracking-v165/preview/v164-v165-vtube-studio-explain.mp4) · [GitHub Pagesで比較動画を見る](https://tyamada.github.io/manga-prompt-kit/#nagi-phase-2-5-v165)
+
+[v164の開発記録](development/nagi-fullbody-new-art-v3-tracking-v164/)に、「説明」の0.767秒付近で袖と毛先を整えた[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v164/preview/explain-0767-hair-sleeve-overlay.jpg)、[連続コマの比較](development/nagi-fullbody-new-art-v3-tracking-v164/preview/explain-hair-sleeve-transition.jpg)、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v164/preview/v163-v164-explain-wave-ritsu.mp4)を掲載しました。
+
+[v163の開発記録](development/nagi-fullbody-new-art-v3-tracking-v163/)に、「説明」の0.767秒・1.067秒の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v163/preview/explain-poses-overlay.jpg)、0.800〜0.833秒前後の[コマ比較](development/nagi-fullbody-new-art-v3-tracking-v163/preview/explain-bridge-0800-0833.jpg)、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v163/preview/v162-v163-explain-wave-ritsu.mp4)を掲載しました。
+
+[v162の開発記録](development/nagi-fullbody-new-art-v3-tracking-v162/)に、「説明」の新旧原画6枚の[待機原画との位置合わせ](development/nagi-fullbody-new-art-v3-tracking-v162/preview/explain-idle-joints-overlay.jpg)、[原画とモデルの重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v162/preview/explain-six-keys-overlay.jpg)、[波音リツ音声付き通し比較](development/nagi-fullbody-new-art-v3-tracking-v162/preview/v161-v162-explain-wave-ritsu.mp4)を掲載しました。
+
+[v161の開発記録](development/nagi-fullbody-new-art-v3-tracking-v161/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v161/preview/explain-0833-v160-v161-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v161/preview/v160-v161-explain-wave-ritsu.mp4)を掲載しました。 · [VTube Studio比較（無音）](development/nagi-fullbody-new-art-v3-tracking-v161/preview/v160-v161-vtube-studio-explain.mp4)
+
+[「説明」0.667〜1.233秒の全身原画5枚](development/nagi-fullbody-new-art-v3-tracking-v161/motion-art/README.md) · [全身と右腕の一覧](development/nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0667-1233.jpg)
+
+[v160の開発記録](development/nagi-fullbody-new-art-v3-tracking-v160/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v160/preview/explain-0833-v159-v160-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v160/preview/v159-v160-explain-wave-ritsu.mp4)を掲載しました。
+
+[v159の開発記録](development/nagi-fullbody-new-art-v3-tracking-v159/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v159/preview/explain-0833-v158-v159-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v159/preview/v158-v159-explain-wave-ritsu.mp4)を掲載しました。
+
+[v158の開発記録](development/nagi-fullbody-new-art-v3-tracking-v158/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v158/preview/explain-0833-v157-v158-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v158/preview/v157-v158-explain-wave-ritsu.mp4)を掲載しました。
+
+[v157の開発記録](development/nagi-fullbody-new-art-v3-tracking-v157/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v157/preview/explain-0833-v156-v157-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v157/preview/v156-v157-explain-wave-ritsu.mp4)を掲載しました。
+
+[v156の開発記録](development/nagi-fullbody-new-art-v3-tracking-v156/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v156/preview/explain02-v155-v156-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v156/preview/v155-v156-explain-wave-ritsu.mp4)を掲載しました。
+
+[v155の開発記録](development/nagi-fullbody-new-art-v3-tracking-v155/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v155/preview/explain02-v154-v155-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v155/preview/v154-v155-explain-wave-ritsu.mp4)を掲載しました。
+
+[v154の開発記録](development/nagi-fullbody-new-art-v3-tracking-v154/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v154/preview/explain02-v153-v154-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v154/preview/v153-v154-explain-wave-ritsu.mp4)を掲載しました。
+
+[v153の開発記録](development/nagi-fullbody-new-art-v3-tracking-v153/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v153/preview/explain02-v152-v153-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v153/preview/v152-v153-explain-wave-ritsu.mp4)を掲載しました。
+
+[v152の開発記録](development/nagi-fullbody-new-art-v3-tracking-v152/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v152/preview/explain02-v151-v152-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v152/preview/v151-v152-explain-wave-ritsu.mp4)を掲載しました。
+
+[v151の開発記録](development/nagi-fullbody-new-art-v3-tracking-v151/)に、「説明」の動き出しと待機復帰の[拡大比較](development/nagi-fullbody-new-art-v3-tracking-v151/preview/explain-transition-v150-v151.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v151/preview/v150-v151-explain-wave-ritsu.mp4)を掲載しました。
+
+[v150の開発記録](development/nagi-fullbody-new-art-v3-tracking-v150/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v150/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v150/preview/v149-v150-wave-ritsu.mp4)を掲載しました。 · [VTube Studio比較（無音）](development/nagi-fullbody-new-art-v3-tracking-v150/preview/v149-v150-vtube-studio-wave.mp4) · [「説明」の原画比較](development/nagi-fullbody-new-art-v3-tracking-v150/explain-audit/)
+
+[v149の開発記録](development/nagi-fullbody-new-art-v3-tracking-v149/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v149/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v149/preview/v148-v149-wave-ritsu.mp4)を掲載しました。
+
+[v148の開発記録](development/nagi-fullbody-new-art-v3-tracking-v148/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v148/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v148/preview/v147-v148-wave-ritsu.mp4)を掲載しました。
+
+[v147の開発記録](development/nagi-fullbody-new-art-v3-tracking-v147/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v147/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v147/preview/v146-v147-wave-ritsu.mp4)を掲載しました。
+
+[v146の開発記録](development/nagi-fullbody-new-art-v3-tracking-v146/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v146/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v146/preview/v145-v146-wave-ritsu.mp4)を掲載しました。
+
+[v145の開発記録](development/nagi-fullbody-new-art-v3-tracking-v145/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v145/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v145/preview/v144-v145-wave-ritsu.mp4)を掲載しました。
+
+[v144の開発記録](development/nagi-fullbody-new-art-v3-tracking-v144/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v144/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v144/preview/v143-v144-wave-ritsu.mp4)を掲載しました。
+
+[v143の開発記録](development/nagi-fullbody-new-art-v3-tracking-v143/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v143/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v143/preview/v142-v143-wave-ritsu.mp4)を掲載しました。
+
+[v142の開発記録](development/nagi-fullbody-new-art-v3-tracking-v142/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v142/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v142/preview/v141-v142-wave-ritsu.mp4)を掲載しました。
+
+[v141の開発記録](development/nagi-fullbody-new-art-v3-tracking-v141/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v141/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v141/preview/v140-v141-wave-ritsu.mp4)を掲載しました。
+
+[v140の開発記録](development/nagi-fullbody-new-art-v3-tracking-v140/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v140/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v140/preview/v139-v140-wave-ritsu.mp4)を掲載しました。
+
+[v139の開発記録](development/nagi-fullbody-new-art-v3-tracking-v139/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v139/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v139/preview/v138-v139-wave-ritsu.mp4)を掲載しました。
+
+[v138の開発記録](development/nagi-fullbody-new-art-v3-tracking-v138/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v138/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v138/preview/v137-v138-wave-ritsu.mp4)を掲載しました。
+
+[v137の開発記録](development/nagi-fullbody-new-art-v3-tracking-v137/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v137/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v137/preview/v136-v137-wave-ritsu.mp4)を掲載しました。
+
+[v136の開発記録](development/nagi-fullbody-new-art-v3-tracking-v136/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v136/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v136/preview/v135-v136-wave-ritsu.mp4)を掲載しました。
+
+[v135の開発記録](development/nagi-fullbody-new-art-v3-tracking-v135/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v135/preview/elbow-fabric-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v135/preview/v134-v135-wave-ritsu.mp4)を掲載しました。
+
 [v134の開発記録](development/nagi-fullbody-new-art-v3-tracking-v134/)に、あいさつの戻りでひじ内側に見える毛束の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v134/preview/elbow-hair-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v134/preview/v133-v134-wave-ritsu.mp4)を掲載しました。 · [GitHub Pagesで比較画像と動画を見る](https://tyamada.github.io/manga-prompt-kit/#nagi-phase-2-5-v134)
 
 [v133の開発記録](development/nagi-fullbody-new-art-v3-tracking-v133/)に、あいさつ1.700〜1.900秒のひじと手首の[全7コマの原画比較](development/nagi-fullbody-new-art-v3-tracking-v133/preview/joint-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v133/preview/v132-v133-wave-ritsu.mp4)を掲載しました。

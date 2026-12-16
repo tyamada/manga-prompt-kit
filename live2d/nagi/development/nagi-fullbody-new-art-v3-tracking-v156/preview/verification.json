@@ -1,0 +1,171 @@
+{
+  "standalone_frames": 85,
+  "scenario_frames": 567,
+  "standalone_changed_bounds": {
+    "22": [
+      230,
+      377,
+      231,
+      385
+    ],
+    "23": [
+      225,
+      364,
+      245,
+      394
+    ],
+    "24": [
+      226,
+      363,
+      247,
+      393
+    ],
+    "25": [
+      227,
+      362,
+      247,
+      395
+    ],
+    "26": [
+      227,
+      362,
+      248,
+      390
+    ],
+    "27": [
+      240,
+      363,
+      246,
+      381
+    ],
+    "28": [
+      230,
+      367,
+      245,
+      388
+    ],
+    "29": [
+      229,
+      368,
+      230,
+      372
+    ]
+  },
+  "scenario_changed_bounds": {
+    "127": [
+      230,
+      377,
+      231,
+      385
+    ],
+    "128": [
+      225,
+      364,
+      245,
+      394
+    ],
+    "129": [
+      226,
+      363,
+      247,
+      393
+    ],
+    "130": [
+      227,
+      362,
+      247,
+      395
+    ],
+    "131": [
+      227,
+      362,
+      248,
+      390
+    ],
+    "132": [
+      240,
+      363,
+      246,
+      381
+    ],
+    "133": [
+      230,
+      367,
+      245,
+      388
+    ],
+    "134": [
+      229,
+      368,
+      230,
+      372
+    ]
+  },
+  "explain02_frame_25_metrics": {
+    "fingers": [
+      {
+        "iou_pct": 97.69,
+        "edge_mean_px": 0.5,
+        "edge_p95_px": 1.41,
+        "edge_max_px": 11.66,
+        "shared_area_rgb_mae": 13.84
+      },
+      {
+        "iou_pct": 97.69,
+        "edge_mean_px": 0.5,
+        "edge_p95_px": 1.41,
+        "edge_max_px": 11.66,
+        "shared_area_rgb_mae": 13.84
+      }
+    ],
+    "rear_hair": [
+      {
+        "iou_pct": 68.04,
+        "edge_mean_px": 2.88,
+        "edge_p95_px": 7.81,
+        "edge_max_px": 12.53,
+        "shared_area_rgb_mae": 34.45
+      },
+      {
+        "iou_pct": 68.04,
+        "edge_mean_px": 2.88,
+        "edge_p95_px": 7.81,
+        "edge_max_px": 12.53,
+        "shared_area_rgb_mae": 34.61
+      }
+    ]
+  },
+  "hair_adjacent_rgb_mae_peak": [
+    27.456,
+    27.45
+  ],
+  "stroke_equivalent_width": [
+    {
+      "row_range_inclusive": [
+        364,
+        374
+      ],
+      "x_center": 230.0,
+      "explain02_v155_v156_px": [
+        3.31,
+        2.814,
+        2.995
+      ]
+    },
+    {
+      "row_range_inclusive": [
+        367,
+        376
+      ],
+      "x_center": 244.5,
+      "explain02_v155_v156_px": [
+        1.981,
+        2.972,
+        2.885
+      ]
+    }
+  ],
+  "motion_files_identical": true,
+  "audio_excerpt_start_s": 3.3,
+  "gesture_start_s": 3.5
+}

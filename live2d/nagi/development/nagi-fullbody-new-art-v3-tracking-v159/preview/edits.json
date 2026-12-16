@@ -1,0 +1,49 @@
+{
+  "reference": "explain-0833-registered.png",
+  "edits": [
+    {
+      "motion_frame": 24,
+      "sprite": "ExplainJoined47_092",
+      "trace_box_px": [
+        196.0,
+        362.0,
+        209.0,
+        374.0
+      ],
+      "changed_texels": 106
+    },
+    {
+      "motion_frame": 25,
+      "sprite": "ExplainJoined47_093",
+      "trace_box_px": [
+        190.0,
+        361.0,
+        201.0,
+        373.0
+      ],
+      "changed_texels": 26
+    },
+    {
+      "motion_frame": 26,
+      "sprite": "ExplainJoined47_094",
+      "trace_box_px": [
+        190.0,
+        360.0,
+        200.0,
+        373.0
+      ],
+      "changed_texels": 51
+    },
+    {
+      "motion_frame": 27,
+      "sprite": "ExplainJoined47_095",
+      "trace_box_px": [
+        190.0,
+        361.0,
+        202.0,
+        372.0
+      ],
+      "changed_texels": 76
+    }
+  ]
+}
