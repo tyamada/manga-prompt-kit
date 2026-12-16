@@ -1,0 +1,70 @@
+{
+  "canvas_px": [
+    640,
+    960
+  ],
+  "scale": 0.6038781163434903,
+  "translation_px": [
+    19.17451523545708,
+    1.501385041551245
+  ],
+  "idle": {
+    "crown_y": 48,
+    "sole_y": 920,
+    "feet_xy": [
+      [
+        289.0,
+        920
+      ],
+      [
+        349.0,
+        920
+      ]
+    ]
+  },
+  "registered": {
+    "crown_y": 48,
+    "sole_y": 919,
+    "feet_xy": [
+      [
+        289.0,
+        919
+      ],
+      [
+        348.0,
+        919
+      ]
+    ]
+  },
+  "right_arm_landmarks_render_px": {
+    "idle": {
+      "肩": [
+        247,
+        241
+      ],
+      "ひじ": [
+        231,
+        365
+      ],
+      "手首": [
+        210,
+        487
+      ]
+    },
+    "registered": {
+      "肩": [
+        264,
+        239
+      ],
+      "ひじ": [
+        250,
+        339
+      ],
+      "手首": [
+        211,
+        340
+      ]
+    }
+  },
+  "landmark_method": "Visual estimated joint centers; not measured from rig pivots."
+}
