@@ -35,3 +35,5 @@ v180の編集用素材と比較用RGB、JDK 17以降、Cubism 5.3、Python、Num
 3. `python source/continuity.py <新規作業先>/compare/continuity-v181.rgb <採用音声WAV>` で全編を書き出し、`python source/measure.py <v180作業先> <新規作業先>` で計測する。
 
 瀬尾凪 ／ こまいろ日和 ／ [CC BY 4.0](../../LICENSE.md)。全編の音声は **VOICEVOX:波音リツ**。[アクセント試聴版3](../nagi-angle-xyz-v30/narration-v2-accent-preview-3-query.json)を0秒から使用し1・5・10秒から各1秒を照合。時間差は各0サンプル。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[波音リツの音源利用規約](https://www.canon-voice.com/terms/)が適用される。区間動画は無音。
+
+[目と鼻の原画比較](preview/turn-audit/README.md)
