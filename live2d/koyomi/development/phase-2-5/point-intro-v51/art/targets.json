@@ -1,0 +1,344 @@
+[
+  {
+    "frame": 414,
+    "time": 6.9,
+    "name": "FistArmArt80",
+    "box": [
+      32,
+      131,
+      8,
+      6
+    ],
+    "pixels": 25,
+    "strong": 19,
+    "gap": 2.1968994140625,
+    "center": [
+      329,
+      455
+    ]
+  },
+  {
+    "frame": 415,
+    "time": 6.916666666666667,
+    "name": "FistArmArt81",
+    "box": [
+      32,
+      140,
+      6,
+      3
+    ],
+    "pixels": 13,
+    "strong": 12,
+    "gap": 2.0,
+    "center": [
+      327,
+      463
+    ]
+  },
+  {
+    "frame": 416,
+    "time": 6.933333333333334,
+    "name": "FistArmArt82",
+    "box": [
+      32,
+      148,
+      4,
+      2
+    ],
+    "pixels": 4,
+    "strong": 3,
+    "gap": 2.79998779296875,
+    "center": [
+      326,
+      470
+    ]
+  },
+  {
+    "frame": 427,
+    "time": 7.116666666666666,
+    "name": "FistArmArt91",
+    "box": [
+      22,
+      249,
+      8,
+      6
+    ],
+    "pixels": 33,
+    "strong": 24,
+    "gap": 2.1968994140625,
+    "center": [
+      334,
+      573
+    ]
+  },
+  {
+    "frame": 429,
+    "time": 7.15,
+    "name": "FistArmArt92",
+    "box": [
+      16,
+      256,
+      7,
+      5
+    ],
+    "pixels": 27,
+    "strong": 21,
+    "gap": 3.1968994140625,
+    "center": [
+      329,
+      580
+    ]
+  },
+  {
+    "frame": 430,
+    "time": 7.166666666666667,
+    "name": "FistArmArt93",
+    "box": [
+      13,
+      262,
+      8,
+      5
+    ],
+    "pixels": 23,
+    "strong": 18,
+    "gap": 4.1968994140625,
+    "center": [
+      324,
+      586
+    ]
+  },
+  {
+    "frame": 431,
+    "time": 7.183333333333334,
+    "name": "FistArmArt94",
+    "box": [
+      13,
+      267,
+      7,
+      5
+    ],
+    "pixels": 22,
+    "strong": 18,
+    "gap": 4.99688720703125,
+    "center": [
+      319,
+      591
+    ]
+  },
+  {
+    "frame": 432,
+    "time": 7.2,
+    "name": "FistArmArt95",
+    "box": [
+      11,
+      272,
+      6,
+      5
+    ],
+    "pixels": 19,
+    "strong": 17,
+    "gap": 5.393798828125,
+    "center": [
+      314,
+      596
+    ]
+  },
+  {
+    "frame": 434,
+    "time": 7.233333333333333,
+    "name": "FistArmArt96",
+    "box": [
+      8,
+      277,
+      6,
+      5
+    ],
+    "pixels": 19,
+    "strong": 19,
+    "gap": 6.393798828125,
+    "center": [
+      309,
+      601
+    ]
+  },
+  {
+    "frame": 435,
+    "time": 7.25,
+    "name": "FistArmArt97",
+    "box": [
+      5,
+      281,
+      7,
+      6
+    ],
+    "pixels": 20,
+    "strong": 16,
+    "gap": 7.0,
+    "center": [
+      305,
+      605
+    ]
+  },
+  {
+    "frame": 437,
+    "time": 7.283333333333333,
+    "name": "FistArmArt98",
+    "box": [
+      4,
+      286,
+      7,
+      5
+    ],
+    "pixels": 19,
+    "strong": 17,
+    "gap": 7.0,
+    "center": [
+      301,
+      610
+    ]
+  },
+  {
+    "frame": 438,
+    "time": 7.3,
+    "name": "FistArmArt99",
+    "box": [
+      3,
+      290,
+      6,
+      5
+    ],
+    "pixels": 18,
+    "strong": 18,
+    "gap": 7.1968994140625,
+    "center": [
+      298,
+      614
+    ]
+  },
+  {
+    "frame": 439,
+    "time": 7.316666666666666,
+    "name": "FistArmArt100",
+    "box": [
+      0,
+      293,
+      6,
+      6
+    ],
+    "pixels": 19,
+    "strong": 17,
+    "gap": 8.0,
+    "center": [
+      294,
+      617
+    ]
+  },
+  {
+    "frame": 441,
+    "time": 7.35,
+    "name": "FistArmArt101",
+    "box": [
+      0,
+      297,
+      5,
+      5
+    ],
+    "pixels": 21,
+    "strong": 19,
+    "gap": 8.1968994140625,
+    "center": [
+      291,
+      621
+    ]
+  },
+  {
+    "frame": 442,
+    "time": 7.366666666666666,
+    "name": "FistArmArt102",
+    "box": [
+      0,
+      300,
+      5,
+      6
+    ],
+    "pixels": 20,
+    "strong": 19,
+    "gap": 7.990692138671875,
+    "center": [
+      288,
+      624
+    ]
+  },
+  {
+    "frame": 443,
+    "time": 7.383333333333334,
+    "name": "FistArmArt103",
+    "box": [
+      0,
+      301,
+      5,
+      5
+    ],
+    "pixels": 19,
+    "strong": 18,
+    "gap": 8.78759765625,
+    "center": [
+      287,
+      624
+    ]
+  },
+  {
+    "frame": 444,
+    "time": 7.4,
+    "name": "FistArmArt104",
+    "box": [
+      0,
+      305,
+      5,
+      5
+    ],
+    "pixels": 15,
+    "strong": 15,
+    "gap": 8.78759765625,
+    "center": [
+      286,
+      628
+    ]
+  },
+  {
+    "frame": 445,
+    "time": 7.416666666666667,
+    "name": "FistArmArt105",
+    "box": [
+      0,
+      310,
+      3,
+      4
+    ],
+    "pixels": 11,
+    "strong": 6,
+    "gap": 9.39068603515625,
+    "center": [
+      286,
+      633
+    ]
+  },
+  {
+    "frame": 446,
+    "time": 7.433333333333334,
+    "name": "FistArmArt106",
+    "box": [
+      0,
+      315,
+      2,
+      3
+    ],
+    "pixels": 6,
+    "strong": 2,
+    "gap": 9.78759765625,
+    "center": [
+      284,
+      638
+    ]
+  }
+]

@@ -1,0 +1,318 @@
+{
+  "waveTargets": [
+    {
+      "art": "wave-2.80625.png",
+      "seconds": 0.185,
+      "distancePx": [
+        17.73,
+        10.15
+      ]
+    },
+    {
+      "art": "wave-3.01875.png",
+      "seconds": 0.255,
+      "distancePx": [
+        15.17,
+        7.8
+      ]
+    },
+    {
+      "art": "wave-3.23125.png",
+      "seconds": 0.325,
+      "distancePx": [
+        67.07,
+        61.43
+      ]
+    },
+    {
+      "art": "wave-3.44375.png",
+      "seconds": 0.395,
+      "distancePx": [
+        85.35,
+        73.94
+      ]
+    },
+    {
+      "art": "wave-3.68125.png",
+      "seconds": 0.495,
+      "distancePx": [
+        23.9,
+        9.97
+      ]
+    },
+    {
+      "art": "wave-3.94375.png",
+      "seconds": 0.625,
+      "distancePx": [
+        32.56,
+        18.84
+      ]
+    },
+    {
+      "art": "wave-4.20625.png",
+      "seconds": 0.755,
+      "distancePx": [
+        44.48,
+        29.92
+      ]
+    },
+    {
+      "art": "wave-4.46875.png",
+      "seconds": 0.885,
+      "distancePx": [
+        32.28,
+        20.59
+      ]
+    },
+    {
+      "art": "wave-4.81250.png",
+      "seconds": 1.04125,
+      "distancePx": [
+        27.75,
+        9.85
+      ]
+    },
+    {
+      "art": "wave-5.23750.png",
+      "seconds": 1.22375,
+      "distancePx": [
+        76.01,
+        52.46
+      ]
+    },
+    {
+      "art": "wave-5.66250.png",
+      "seconds": 1.40625,
+      "distancePx": [
+        55.4,
+        36.74
+      ]
+    },
+    {
+      "art": "wave-6.08750.png",
+      "seconds": 1.58875,
+      "distancePx": [
+        42.4,
+        22.61
+      ]
+    },
+    {
+      "art": "wave-6.42500.png",
+      "seconds": 1.73875,
+      "distancePx": [
+        29.39,
+        15.57
+      ]
+    },
+    {
+      "art": "wave-6.67500.png",
+      "seconds": 1.85625,
+      "distancePx": [
+        13.42,
+        4.28
+      ]
+    },
+    {
+      "art": "wave-6.92500.png",
+      "seconds": 1.97375,
+      "distancePx": [
+        11.8,
+        5.54
+      ]
+    },
+    {
+      "art": "wave-7.17500.png",
+      "seconds": 2.09125,
+      "distancePx": [
+        14.67,
+        8.0
+      ]
+    }
+  ],
+  "wavev53Playback": {
+    "120": {
+      "maxPx": 22.003,
+      "totalPx": 1264.09
+    },
+    "60": {
+      "maxPx": 37.983,
+      "totalPx": 1252.565
+    }
+  },
+  "wavev53": [
+    22.0,
+    1.4583
+  ],
+  "wavev54Playback": {
+    "120": {
+      "maxPx": 22.003,
+      "totalPx": 1326.597
+    },
+    "60": {
+      "maxPx": 37.72,
+      "totalPx": 1310.1
+    }
+  },
+  "wavev54": [
+    22.0,
+    1.4583
+  ],
+  "introductionTargets": [
+    {
+      "art": "wave-2.80625.png",
+      "seconds": 0.371768,
+      "distancePx": [
+        18.11,
+        10.5
+      ]
+    },
+    {
+      "art": "wave-3.01875.png",
+      "seconds": 0.444329,
+      "distancePx": [
+        15.01,
+        7.83
+      ]
+    },
+    {
+      "art": "wave-3.23125.png",
+      "seconds": 0.51689,
+      "distancePx": [
+        68.06,
+        62.4
+      ]
+    },
+    {
+      "art": "wave-3.44375.png",
+      "seconds": 0.589451,
+      "distancePx": [
+        86.73,
+        75.26
+      ]
+    },
+    {
+      "art": "wave-3.68125.png",
+      "seconds": 0.69311,
+      "distancePx": [
+        25.36,
+        11.26
+      ]
+    },
+    {
+      "art": "wave-3.94375.png",
+      "seconds": 0.827866,
+      "distancePx": [
+        34.33,
+        20.53
+      ]
+    },
+    {
+      "art": "wave-4.20625.png",
+      "seconds": 0.962622,
+      "distancePx": [
+        44.73,
+        30.04
+      ]
+    },
+    {
+      "art": "wave-4.46875.png",
+      "seconds": 1.097378,
+      "distancePx": [
+        34.17,
+        22.42
+      ]
+    },
+    {
+      "art": "wave-4.81250.png",
+      "seconds": 1.259345,
+      "distancePx": [
+        29.58,
+        11.6
+      ]
+    },
+    {
+      "art": "wave-5.23750.png",
+      "seconds": 1.448521,
+      "distancePx": [
+        77.58,
+        53.92
+      ]
+    },
+    {
+      "art": "wave-5.66250.png",
+      "seconds": 1.637698,
+      "distancePx": [
+        56.15,
+        37.53
+      ]
+    },
+    {
+      "art": "wave-6.08750.png",
+      "seconds": 1.826875,
+      "distancePx": [
+        41.58,
+        21.7
+      ]
+    },
+    {
+      "art": "wave-6.42500.png",
+      "seconds": 1.982363,
+      "distancePx": [
+        28.57,
+        14.69
+      ]
+    },
+    {
+      "art": "wave-6.67500.png",
+      "seconds": 2.104162,
+      "distancePx": [
+        14.17,
+        5.01
+      ]
+    },
+    {
+      "art": "wave-6.92500.png",
+      "seconds": 2.22596,
+      "distancePx": [
+        11.87,
+        5.62
+      ]
+    },
+    {
+      "art": "wave-7.17500.png",
+      "seconds": 2.347759,
+      "distancePx": [
+        15.25,
+        8.59
+      ]
+    }
+  ],
+  "introductionv53Playback": {
+    "120": {
+      "maxPx": 21.87,
+      "totalPx": 1268.949
+    },
+    "60": {
+      "maxPx": 34.874,
+      "totalPx": 1257.887
+    }
+  },
+  "introductionv53": [
+    22.09,
+    1.4583
+  ],
+  "introductionv54Playback": {
+    "120": {
+      "maxPx": 21.87,
+      "totalPx": 1331.196
+    },
+    "60": {
+      "maxPx": 34.674,
+      "totalPx": 1315.836
+    }
+  },
+  "introductionv54": [
+    22.09,
+    1.4583
+  ]
+}

@@ -1,0 +1,363 @@
+[
+  {
+    "frame": 414,
+    "timeSec": 6.9,
+    "cel": "FistArmArt80",
+    "texture": "texture_19.png",
+    "rect": [
+      8,
+      1426,
+      159,
+      1674
+    ],
+    "fragmentBoxInTile": [
+      32,
+      131,
+      8,
+      6
+    ],
+    "removedAlphaPixels": 25
+  },
+  {
+    "frame": 415,
+    "timeSec": 6.916666666666667,
+    "cel": "FistArmArt81",
+    "texture": "texture_19.png",
+    "rect": [
+      169,
+      1426,
+      320,
+      1673
+    ],
+    "fragmentBoxInTile": [
+      32,
+      140,
+      6,
+      3
+    ],
+    "removedAlphaPixels": 13
+  },
+  {
+    "frame": 416,
+    "timeSec": 6.933333333333334,
+    "cel": "FistArmArt82",
+    "texture": "texture_19.png",
+    "rect": [
+      330,
+      1426,
+      481,
+      1673
+    ],
+    "fragmentBoxInTile": [
+      32,
+      148,
+      4,
+      2
+    ],
+    "removedAlphaPixels": 4
+  },
+  {
+    "frame": 427,
+    "timeSec": 7.116666666666666,
+    "cel": "FistArmArt91",
+    "texture": "texture_19.png",
+    "rect": [
+      1751,
+      1426,
+      1889,
+      1701
+    ],
+    "fragmentBoxInTile": [
+      22,
+      249,
+      8,
+      6
+    ],
+    "removedAlphaPixels": 33
+  },
+  {
+    "frame": 429,
+    "timeSec": 7.15,
+    "cel": "FistArmArt92",
+    "texture": "texture_19.png",
+    "rect": [
+      1899,
+      1426,
+      2036,
+      1712
+    ],
+    "fragmentBoxInTile": [
+      16,
+      256,
+      7,
+      5
+    ],
+    "removedAlphaPixels": 27
+  },
+  {
+    "frame": 430,
+    "timeSec": 7.166666666666667,
+    "cel": "FistArmArt93",
+    "texture": "texture_19.png",
+    "rect": [
+      8,
+      1722,
+      148,
+      2018
+    ],
+    "fragmentBoxInTile": [
+      13,
+      262,
+      8,
+      5
+    ],
+    "removedAlphaPixels": 23
+  },
+  {
+    "frame": 431,
+    "timeSec": 7.183333333333334,
+    "cel": "FistArmArt94",
+    "texture": "texture_19.png",
+    "rect": [
+      158,
+      1722,
+      302,
+      2028
+    ],
+    "fragmentBoxInTile": [
+      13,
+      267,
+      7,
+      5
+    ],
+    "removedAlphaPixels": 22
+  },
+  {
+    "frame": 432,
+    "timeSec": 7.2,
+    "cel": "FistArmArt95",
+    "texture": "texture_19.png",
+    "rect": [
+      312,
+      1722,
+      459,
+      2037
+    ],
+    "fragmentBoxInTile": [
+      11,
+      272,
+      6,
+      5
+    ],
+    "removedAlphaPixels": 19
+  },
+  {
+    "frame": 434,
+    "timeSec": 7.233333333333333,
+    "cel": "FistArmArt96",
+    "texture": "texture_20.png",
+    "rect": [
+      8,
+      8,
+      157,
+      332
+    ],
+    "fragmentBoxInTile": [
+      8,
+      277,
+      6,
+      5
+    ],
+    "removedAlphaPixels": 19
+  },
+  {
+    "frame": 435,
+    "timeSec": 7.25,
+    "cel": "FistArmArt97",
+    "texture": "texture_20.png",
+    "rect": [
+      167,
+      8,
+      319,
+      341
+    ],
+    "fragmentBoxInTile": [
+      5,
+      281,
+      7,
+      6
+    ],
+    "removedAlphaPixels": 20
+  },
+  {
+    "frame": 437,
+    "timeSec": 7.283333333333333,
+    "cel": "FistArmArt98",
+    "texture": "texture_20.png",
+    "rect": [
+      329,
+      8,
+      484,
+      349
+    ],
+    "fragmentBoxInTile": [
+      4,
+      286,
+      7,
+      5
+    ],
+    "removedAlphaPixels": 19
+  },
+  {
+    "frame": 438,
+    "timeSec": 7.3,
+    "cel": "FistArmArt99",
+    "texture": "texture_20.png",
+    "rect": [
+      494,
+      8,
+      651,
+      357
+    ],
+    "fragmentBoxInTile": [
+      3,
+      290,
+      6,
+      5
+    ],
+    "removedAlphaPixels": 18
+  },
+  {
+    "frame": 439,
+    "timeSec": 7.316666666666666,
+    "cel": "FistArmArt100",
+    "texture": "texture_20.png",
+    "rect": [
+      661,
+      8,
+      820,
+      364
+    ],
+    "fragmentBoxInTile": [
+      0,
+      293,
+      6,
+      6
+    ],
+    "removedAlphaPixels": 19
+  },
+  {
+    "frame": 441,
+    "timeSec": 7.35,
+    "cel": "FistArmArt101",
+    "texture": "texture_20.png",
+    "rect": [
+      830,
+      8,
+      991,
+      371
+    ],
+    "fragmentBoxInTile": [
+      0,
+      297,
+      5,
+      5
+    ],
+    "removedAlphaPixels": 21
+  },
+  {
+    "frame": 442,
+    "timeSec": 7.366666666666666,
+    "cel": "FistArmArt102",
+    "texture": "texture_20.png",
+    "rect": [
+      1001,
+      8,
+      1166,
+      377
+    ],
+    "fragmentBoxInTile": [
+      0,
+      300,
+      5,
+      6
+    ],
+    "removedAlphaPixels": 20
+  },
+  {
+    "frame": 443,
+    "timeSec": 7.383333333333334,
+    "cel": "FistArmArt103",
+    "texture": "texture_20.png",
+    "rect": [
+      1176,
+      8,
+      1342,
+      379
+    ],
+    "fragmentBoxInTile": [
+      0,
+      301,
+      5,
+      5
+    ],
+    "removedAlphaPixels": 19
+  },
+  {
+    "frame": 444,
+    "timeSec": 7.4,
+    "cel": "FistArmArt104",
+    "texture": "texture_20.png",
+    "rect": [
+      1352,
+      8,
+      1518,
+      384
+    ],
+    "fragmentBoxInTile": [
+      0,
+      305,
+      5,
+      5
+    ],
+    "removedAlphaPixels": 15
+  },
+  {
+    "frame": 445,
+    "timeSec": 7.416666666666667,
+    "cel": "FistArmArt105",
+    "texture": "texture_20.png",
+    "rect": [
+      1528,
+      8,
+      1693,
+      391
+    ],
+    "fragmentBoxInTile": [
+      0,
+      310,
+      3,
+      4
+    ],
+    "removedAlphaPixels": 11
+  },
+  {
+    "frame": 446,
+    "timeSec": 7.433333333333334,
+    "cel": "FistArmArt106",
+    "texture": "texture_20.png",
+    "rect": [
+      1703,
+      8,
+      1869,
+      397
+    ],
+    "fragmentBoxInTile": [
+      0,
+      315,
+      2,
+      3
+    ],
+    "removedAlphaPixels": 6
+  }
+]

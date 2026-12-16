@@ -1,0 +1,150 @@
+{
+  "waveTargets": [
+    {
+      "art": "wave-2.9125.png",
+      "seconds": 0.22,
+      "distancePx": [
+        70.33,
+        38.24
+      ]
+    },
+    {
+      "art": "wave-3.3375.png",
+      "seconds": 0.36,
+      "distancePx": [
+        125.2,
+        92.86
+      ]
+    },
+    {
+      "art": "wave-3.8125.png",
+      "seconds": 0.56,
+      "distancePx": [
+        39.72,
+        14.13
+      ]
+    },
+    {
+      "art": "wave-4.3375.png",
+      "seconds": 0.82,
+      "distancePx": [
+        48.77,
+        26.95
+      ]
+    },
+    {
+      "art": "wave-5.0250.png",
+      "seconds": 1.1325,
+      "distancePx": [
+        100.12,
+        51.29
+      ]
+    },
+    {
+      "art": "wave-5.8750.png",
+      "seconds": 1.4975,
+      "distancePx": [
+        18.03,
+        10.31
+      ]
+    },
+    {
+      "art": "wave-6.5500.png",
+      "seconds": 1.7975,
+      "distancePx": [
+        80.14,
+        28.58
+      ]
+    },
+    {
+      "art": "wave-7.0500.png",
+      "seconds": 2.0325,
+      "distancePx": [
+        21.94,
+        5.95
+      ]
+    }
+  ],
+  "wavev52": [
+    22.0,
+    1.4583
+  ],
+  "wavev53": [
+    22.0,
+    1.4583
+  ],
+  "introductionTargets": [
+    {
+      "art": "wave-2.9125.png",
+      "seconds": 0.408049,
+      "distancePx": [
+        70.98,
+        38.72
+      ]
+    },
+    {
+      "art": "wave-3.3375.png",
+      "seconds": 0.553171,
+      "distancePx": [
+        126.39,
+        93.97
+      ]
+    },
+    {
+      "art": "wave-3.8125.png",
+      "seconds": 0.760488,
+      "distancePx": [
+        41.43,
+        15.69
+      ]
+    },
+    {
+      "art": "wave-4.3375.png",
+      "seconds": 1.03,
+      "distancePx": [
+        48.86,
+        26.85
+      ]
+    },
+    {
+      "art": "wave-5.0250.png",
+      "seconds": 1.353933,
+      "distancePx": [
+        101.75,
+        52.16
+      ]
+    },
+    {
+      "art": "wave-5.8750.png",
+      "seconds": 1.732287,
+      "distancePx": [
+        17.93,
+        10.24
+      ]
+    },
+    {
+      "art": "wave-6.5500.png",
+      "seconds": 2.043262,
+      "distancePx": [
+        79.49,
+        27.82
+      ]
+    },
+    {
+      "art": "wave-7.0500.png",
+      "seconds": 2.28686,
+      "distancePx": [
+        22.54,
+        6.57
+      ]
+    }
+  ],
+  "introductionv52": [
+    22.09,
+    1.4583
+  ],
+  "introductionv53": [
+    22.09,
+    1.4583
+  ]
+}
