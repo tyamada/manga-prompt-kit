@@ -526,6 +526,8 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 ## 全身原画v3 フェーズ2.5
 
+[v151の開発記録](development/nagi-fullbody-new-art-v3-tracking-v151/)に、「説明」の動き出しと待機復帰の[拡大比較](development/nagi-fullbody-new-art-v3-tracking-v151/preview/explain-transition-v150-v151.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v151/preview/v150-v151-explain-wave-ritsu.mp4)を掲載しました。
+
 [v150の開発記録](development/nagi-fullbody-new-art-v3-tracking-v150/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v150/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v150/preview/v149-v150-wave-ritsu.mp4)を掲載しました。 · [VTube Studio比較（無音）](development/nagi-fullbody-new-art-v3-tracking-v150/preview/v149-v150-vtube-studio-wave.mp4) · [「説明」の原画比較](development/nagi-fullbody-new-art-v3-tracking-v150/explain-audit/)
 
 [v149の開発記録](development/nagi-fullbody-new-art-v3-tracking-v149/)に、あいさつの戻りでひじ内側に残った袖地の境目の[原画比較](development/nagi-fullbody-new-art-v3-tracking-v149/preview/return-sleeve-comparison.jpg)と[音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v149/preview/v148-v149-wave-ritsu.mp4)を掲載しました。
