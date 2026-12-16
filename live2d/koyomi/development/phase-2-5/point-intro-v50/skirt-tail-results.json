@@ -1,0 +1,1697 @@
+{
+  "engine": {
+    "sampleHz": 240,
+    "sampleCount": 849,
+    "firstSec": 6.016666666666667,
+    "lastSec": 9.55,
+    "drawablesExamined": 112,
+    "lowestDetachedRightArmPixel": {
+      "worldY": 837.2770138616147,
+      "timeSec": 8.016666666666667,
+      "drawable": "FistArmArt135"
+    },
+    "lowestDetachedCoralPixel": {
+      "worldY": 637.8452246501697,
+      "timeSec": 7.429166666666666,
+      "drawable": "FistArmArt106"
+    },
+    "detachedCoralNearSkirt": []
+  },
+  "native": {
+    "cropPixels": [
+      220,
+      375,
+      405,
+      460
+    ],
+    "controlDetections": [
+      {
+        "timeSec": 5.990126,
+        "largestCoralRegionPx": 166
+      },
+      {
+        "timeSec": 6.006793,
+        "largestCoralRegionPx": 48
+      }
+    ],
+    "tailFrameCount": 202,
+    "tailFirstSec": 6.020143,
+    "tailLastSec": 9.533476,
+    "tailCandidates": [],
+    "tailMaxRegionPixels": 1,
+    "captureFrames": [
+      [
+        {
+          "timeSec": 5.955126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 5.971793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 5.990126,
+          "largestCoralRegionPx": 166
+        },
+        {
+          "timeSec": 6.006793,
+          "largestCoralRegionPx": 48
+        },
+        {
+          "timeSec": 6.02346,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.041793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.05846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.076793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.09346,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.111793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.12846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.145126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.16346,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.180126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.200126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.21846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.235126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.251793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.26846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.286793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.30346,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.320126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.336793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.355126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.371793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.38846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.4067929999999995,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.4234599999999995,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.441793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.460126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.475126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.49346,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 6.511793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.52846,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.545126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.56346,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.580126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.595126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.61846,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.635126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.65346,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.670126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.686793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.705126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.721793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.73846,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.756793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.77346,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.790126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.80846,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.825126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.84346,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.860126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.87846,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.895126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.91346,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.930126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.9467929999999996,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.9634599999999995,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.985126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.001793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.01846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.035126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.051793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.06846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.086793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.10346,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.120126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.13846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.1567929999999995,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.1734599999999995,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.190126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.20846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.225126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.241793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.260126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.27846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.295126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.31346,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.330126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.346793,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.36846,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.385126,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.4017930000000005,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.420126000000001,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.436793000000001,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.453460000000001,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.471793000000001,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.490125999999999,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.506792999999999,
+          "largestCoralRegionPx": 2
+        },
+        {
+          "timeSec": 7.523459999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.540126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.556793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.575126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.593459999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.610126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.62846,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.645126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.661793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.6801260000000005,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.695125999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.71346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.73346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.751793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.76846,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.786793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.80346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.820125999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.83846,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.853459999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.871792999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.8901259999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.9067929999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.9234599999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.941793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.95846,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.976793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.995126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.011793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.02846,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.045126000000002,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.063460000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.080126000000002,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.100126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.11846,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.135126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.151793000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.170126000000002,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.186793000000002,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.203460000000002,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.221793000000002,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.236793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.255126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.271793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.290126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.306793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.325126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.341793000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.360126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.37846,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.395126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.41346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.430126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.451793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.46846,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.485126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.50346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.520126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.536793000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.555126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.571793000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.590126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.606793000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.623460000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.641793000000002,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.658460000000002,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.676793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.69346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.710126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.72846,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.746793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.76346,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.785126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.801793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.820126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.836793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.855126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.870126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.88846,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.906793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.92346,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.940126000000001,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.956793000000001,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.973460000000001,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.990126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.008460000000001,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.02346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.041793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.060126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.076793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.095126,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.111793,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.12846,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.145126000000001,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.161793000000001,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.180126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.196793000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.213460000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.231793000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.25346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.270126000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.286793000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.303460000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.321793000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.336793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.355126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.373460000000001,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.390126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.408460000000002,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.425126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.44346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.461793,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.47846,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.495126,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.51346,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.530126000000001,
+          "largestCoralRegionPx": 0
+        }
+      ],
+      [
+        {
+          "timeSec": 5.951809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 5.970142999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 5.986809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.003476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.020143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.038475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.055142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.073475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.090142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.106809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.123476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.145143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.163475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.180142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.196809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.213476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.231809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.248476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.266808999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.283475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.3018089999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.3184759999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.336809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.353476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.370143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.388476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.406809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.423476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.440143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.4601429999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.478476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.495143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.513476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.531809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 6.548476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.565143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.581809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.598476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.615143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.633476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.650143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.666809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.685143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.703475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.720142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.7384759999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.7551429999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.773476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.790143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.806808999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.823475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.845142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.861809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.878476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.895143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.913475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.930142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.946809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.963476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.981809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 6.998476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.015143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.031809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.048476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.066809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.083476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.101808999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.118475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.135142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.151809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.1701429999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.186808999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.205143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.2218089999999995,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.240143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.256809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.273476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.293476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.313476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.330143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.348476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.365143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.381809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.3984760000000005,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.4151430000000005,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.433475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.451808999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.468475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.485142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.503475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.518476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 7.536809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.555142999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.571809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.588476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.606809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.623476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.646808999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.663475999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.681808999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.698475999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.715142999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.733476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.750143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.768476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.785143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.801809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.818476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.835143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.853476000000001,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.871808999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.888475999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.905142999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.923475999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.940142999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.958475999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.978476000000001,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 7.996808999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.013475999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.030142999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.048475999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.066809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.083476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.100143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.118476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.135143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.151809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.170143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.186809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.205143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.223476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.240143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.260143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.278476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.295143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.313476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.330143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.346809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.363476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.381809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.398476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.415143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.433475999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.450142999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.468475999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.485142999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.500143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.518476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.535143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 8.553476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.570143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.588476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.605143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.623476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.640143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.656808999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.678476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.695143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.713476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.730143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.748476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.765143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.783476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.800143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.818476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.835143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.853476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.871808999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.888475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.906808999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.923475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.941809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.961809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.978476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 8.996808999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.013475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.030142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.048475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.065142999999999,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.081809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.100143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.116809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.135143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.151809,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.168476,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.185143,
+          "largestCoralRegionPx": 1
+        },
+        {
+          "timeSec": 9.203476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.221809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.238476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.256809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.273476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.290143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.306809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.323476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.343475999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.360142999999999,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.378476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.395143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.413476,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.430143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.446809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.465143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.481809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.500143,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.516809,
+          "largestCoralRegionPx": 0
+        },
+        {
+          "timeSec": 9.533476,
+          "largestCoralRegionPx": 0
+        }
+      ]
+    ]
+  }
+}
