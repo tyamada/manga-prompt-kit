@@ -1,0 +1,320 @@
+{
+  "capture": "VTube Studio window content",
+  "capture_size": [
+    800,
+    860
+  ],
+  "vTubeStudioVersion": "1.35.10",
+  "checks": [
+    {
+      "version": 164,
+      "framing": "normal",
+      "position": {
+        "positionX": 0.0,
+        "positionY": 0.0,
+        "rotation": 360.0,
+        "size": -80.4026870727539
+      },
+      "captured_frames": 209,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 129.0,
+      "end_tracking_frame": 0.0,
+      "matching": {
+        "start_offset_s": 0.171486,
+        "registration_score": 0.985592,
+        "affine": [
+          0.872,
+          120.432,
+          32.576
+        ],
+        "poses": [
+          {
+            "motion_frame": 23,
+            "recorded_frame": 77,
+            "seconds_after_trigger": 0.938153,
+            "silhouette_disagreement": 0.058489,
+            "api_pose_times_s": [
+              0.841894,
+              0.858999
+            ]
+          },
+          {
+            "motion_frame": 24,
+            "recorded_frame": 79,
+            "seconds_after_trigger": 0.971413,
+            "silhouette_disagreement": 0.053365,
+            "api_pose_times_s": [
+              0.87565,
+              0.892111
+            ]
+          },
+          {
+            "motion_frame": 25,
+            "recorded_frame": 82,
+            "seconds_after_trigger": 1.02157,
+            "silhouette_disagreement": 0.032698,
+            "api_pose_times_s": [
+              0.908446,
+              0.925292
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": 164,
+      "framing": "zoom",
+      "position": {
+        "positionX": 0.16999995708465576,
+        "positionY": -0.309999942779541,
+        "rotation": 360.0,
+        "size": -55.402687072753906
+      },
+      "captured_frames": 210,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 129.0,
+      "end_tracking_frame": 0.0,
+      "matching": {
+        "start_offset_s": 0.106807,
+        "registration_score": 0.994849,
+        "affine": [
+          1.942,
+          -90.398,
+          -331.864
+        ],
+        "poses": [
+          {
+            "motion_frame": 23,
+            "recorded_frame": 74,
+            "seconds_after_trigger": 0.873474,
+            "silhouette_disagreement": 0.023619,
+            "api_pose_times_s": [
+              0.810946,
+              0.827551
+            ]
+          },
+          {
+            "motion_frame": 24,
+            "recorded_frame": 76,
+            "seconds_after_trigger": 0.906807,
+            "silhouette_disagreement": 0.021947,
+            "api_pose_times_s": [
+              0.84423,
+              0.860807
+            ]
+          },
+          {
+            "motion_frame": 25,
+            "recorded_frame": 78,
+            "seconds_after_trigger": 0.940078,
+            "silhouette_disagreement": 0.020053,
+            "api_pose_times_s": [
+              0.877583,
+              0.894139
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": 165,
+      "framing": "normal",
+      "position": {
+        "positionX": 0.0,
+        "positionY": 0.0,
+        "rotation": 360.0,
+        "size": -80.4026870727539
+      },
+      "captured_frames": 212,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 129.0,
+      "end_tracking_frame": 0.0,
+      "matching": {
+        "start_offset_s": 0.15848,
+        "registration_score": 0.985593,
+        "affine": [
+          0.872,
+          120.432,
+          32.576
+        ],
+        "poses": [
+          {
+            "motion_frame": 23,
+            "recorded_frame": 78,
+            "seconds_after_trigger": 0.925147,
+            "silhouette_disagreement": 0.057208,
+            "api_pose_times_s": [
+              0.844216,
+              0.860993
+            ]
+          },
+          {
+            "motion_frame": 24,
+            "recorded_frame": 80,
+            "seconds_after_trigger": 0.958367,
+            "silhouette_disagreement": 0.053365,
+            "api_pose_times_s": [
+              0.877692,
+              0.894435
+            ]
+          },
+          {
+            "motion_frame": 25,
+            "recorded_frame": 83,
+            "seconds_after_trigger": 1.008816,
+            "silhouette_disagreement": 0.032698,
+            "api_pose_times_s": [
+              0.910957,
+              0.927668
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "version": 165,
+      "framing": "zoom",
+      "position": {
+        "positionX": 0.16999995708465576,
+        "positionY": -0.309999942779541,
+        "rotation": 360.0,
+        "size": -55.402687072753906
+      },
+      "captured_frames": 212,
+      "min_tracking_frame": 0.0,
+      "max_tracking_frame": 129.0,
+      "end_tracking_frame": 0.0,
+      "matching": {
+        "start_offset_s": 0.12505,
+        "registration_score": 0.994846,
+        "affine": [
+          1.942,
+          -90.398,
+          -331.864
+        ],
+        "poses": [
+          {
+            "motion_frame": 23,
+            "recorded_frame": 76,
+            "seconds_after_trigger": 0.891792,
+            "silhouette_disagreement": 0.022727,
+            "api_pose_times_s": [
+              0.827654,
+              0.844383
+            ]
+          },
+          {
+            "motion_frame": 24,
+            "recorded_frame": 78,
+            "seconds_after_trigger": 0.92505,
+            "silhouette_disagreement": 0.021947,
+            "api_pose_times_s": [
+              0.860897,
+              0.87761
+            ]
+          },
+          {
+            "motion_frame": 25,
+            "recorded_frame": 80,
+            "seconds_after_trigger": 0.958296,
+            "silhouette_disagreement": 0.020053,
+            "api_pose_times_s": [
+              0.894331,
+              0.910892
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "motion": "explain.motion3.json",
+  "reference_motion_frames": [
+    23,
+    24,
+    25
+  ],
+  "alignment": "Screen captures aligned by ordered silhouette matches to the independent Cubism Core frames near the API samples. One constant offset per video.",
+  "normal_shoe_bounding_boxes": {
+    "164": [
+      [
+        353,
+        783,
+        445,
+        841
+      ]
+    ],
+    "165": [
+      [
+        353,
+        783,
+        445,
+        841
+      ]
+    ]
+  },
+  "matched_trace_samples": {
+    "normal": {
+      "registered_trace_roi": [
+        185,
+        374,
+        202,
+        387
+      ],
+      "capture_roi": [
+        282,
+        359,
+        297,
+        370
+      ],
+      "samples": [
+        {
+          "motion_frame": 23,
+          "peak_rgb_delta": 38,
+          "pixels_over_5": 38
+        },
+        {
+          "motion_frame": 24,
+          "peak_rgb_delta": 0,
+          "pixels_over_5": 0
+        },
+        {
+          "motion_frame": 25,
+          "peak_rgb_delta": 0,
+          "pixels_over_5": 0
+        }
+      ]
+    },
+    "zoom": {
+      "registered_trace_roi": [
+        185,
+        374,
+        202,
+        387
+      ],
+      "capture_roi": [
+        269,
+        394,
+        302,
+        420
+      ],
+      "samples": [
+        {
+          "motion_frame": 23,
+          "peak_rgb_delta": 41,
+          "pixels_over_5": 182
+        },
+        {
+          "motion_frame": 24,
+          "peak_rgb_delta": 2,
+          "pixels_over_5": 0
+        },
+        {
+          "motion_frame": 25,
+          "peak_rgb_delta": 1,
+          "pixels_over_5": 0
+        }
+      ]
+    }
+  },
+  "notes": "Capture pixel differences include the VTube Studio background and depend on pose matching. Camera and microphone input were not used."
+}
