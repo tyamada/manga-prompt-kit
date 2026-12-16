@@ -4,6 +4,8 @@
 
 [新規原画との重ね合わせ](preview/explain-0833-v160-v161-overlay.jpg) · [波音リツ音声付き通し比較（左 v160、右 v161）](preview/v160-v161-explain-wave-ritsu.mp4) · [SDK 5.0ランタイム](runtime/nagi-fullbody-new-art-v3-tracking-v161.model3.json) · [VTube Studio用ZIP](nagi-fullbody-new-art-v3-tracking-v161-VTS.zip)
 
+[「説明」0.667〜1.233秒の追加原画5枚](motion-art/) · [全身と右腕の一覧](motion-art/explain-0667-1233.jpg)
+
 ## 調整と検証
 
 「説明」0.833秒の1コマで、小指の輪郭の外側に色が出ていたテクスチャ画素5つの透明度を調整しました。新しい原画で背景になっている範囲を照合し、指先の内側とその前後のコマの素材は保っています。

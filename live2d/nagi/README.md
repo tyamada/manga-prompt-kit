@@ -528,6 +528,8 @@ Cubism Viewer (for OW) 5.3.05で `nagi-blink-lipsync-v1.model3.json` を開き�
 
 [v161の開発記録](development/nagi-fullbody-new-art-v3-tracking-v161/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v161/preview/explain-0833-v160-v161-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v161/preview/v160-v161-explain-wave-ritsu.mp4)を掲載しました。 · [VTube Studio比較（無音）](development/nagi-fullbody-new-art-v3-tracking-v161/preview/v160-v161-vtube-studio-explain.mp4)
 
+[「説明」0.667〜1.233秒の全身原画5枚](development/nagi-fullbody-new-art-v3-tracking-v161/motion-art/README.md) · [全身と右腕の一覧](development/nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0667-1233.jpg)
+
 [v160の開発記録](development/nagi-fullbody-new-art-v3-tracking-v160/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v160/preview/explain-0833-v159-v160-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v160/preview/v159-v160-explain-wave-ritsu.mp4)を掲載しました。
 
 [v159の開発記録](development/nagi-fullbody-new-art-v3-tracking-v159/)に、「説明」の0.833秒付近の[原画との重ね合わせ](development/nagi-fullbody-new-art-v3-tracking-v159/preview/explain-0833-v158-v159-overlay.jpg)と[波音リツ音声付き動画](development/nagi-fullbody-new-art-v3-tracking-v159/preview/v158-v159-explain-wave-ritsu.mp4)を掲載しました。
