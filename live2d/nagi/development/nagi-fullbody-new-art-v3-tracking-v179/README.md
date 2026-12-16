@@ -50,3 +50,5 @@ Cubism Coreで描画した全567コマを1600×960、30 fps、18.900秒で収録
 再作成には `python source/continuity.py <通し描画のRGBファイル> <採用音声のWAV>` を使用。全コマを復号して描画と照合し、原音の1・5・10秒から各1秒間の波形を比較して時間差がいずれも0サンプルであることを確認した。モデルとZIPは変更していない。
 
 [通し全567コマの比較所見](preview/continuity-audit/README.md) ／ [動画と原画のコマ別比較](preview/continuity-audit/index.html)
+
+[顔の左右往復・全97コマの輪郭と表情の照合](preview/turn-audit/README.md) ／ [頬・顎先の比較画面](preview/turn-audit/index.html)
