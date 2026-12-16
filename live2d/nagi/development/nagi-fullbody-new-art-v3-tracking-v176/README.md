@@ -26,3 +26,5 @@ v175作業素材、単体と通しの非圧縮描画（turn-v175.rgb、continuit
 2. `python source/verify.py <v175作業先> <新規作業先> <Cubismのapp>`、PowerShellで `./source/compare.ps1 <v175作業先> <新規作業先>`、`python source/check_art.py <v175作業先> <新規作業先>` の順に実行する。
 
 瀬尾凪 ／ こまいろ日和（Komairo Hiyori） ／ [CC BY 4.0](../../LICENSE.md)。生成AIを使用した原画を含む。
+
+[「顔の左右往復」の全97コマと原画の比較](preview/turn-audit/README.md)
