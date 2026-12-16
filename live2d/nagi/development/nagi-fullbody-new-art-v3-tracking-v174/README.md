@@ -23,3 +23,5 @@
 3. `python source/verify.py <v173作業先> <新規作業先> <Cubismのapp>`、PowerShellで `./source/compare.ps1 <v173作業先> <新規作業先>`、`python source/check_art.py <v173作業先> <新規作業先>` の順に実行する。
 
 瀬尾凪 ／ こまいろ日和（Komairo Hiyori） ／ [CC BY 4.0](../../LICENSE.md)。生成AIを使用した原画を含む。
+
+[左右の重心移動の全103コマと原画の比較](preview/shift-audit/README.md)
