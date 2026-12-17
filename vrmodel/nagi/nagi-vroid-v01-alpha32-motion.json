@@ -1,0 +1,270 @@
+{
+  "model": "nagi-vroid-v01-alpha32.vrm",
+  "sha256": "13dc2ec6906f895d68846d0c35f14487b4b55a4be23959e9e3f0726e144e582f",
+  "blender": "5.3.0",
+  "fps": 60,
+  "frames_per_case": 273,
+  "motion_source": "alpha31 baked poses with alpha32 hair mesh",
+  "cases": {
+    "left-negative16p5": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": -16.5,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    },
+    "left-negative22": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": -22.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    },
+    "left-neutral": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": 0.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    },
+    "left-positive16p5": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": 16.5,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    },
+    "left-positive22": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": 22.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    },
+    "right-negative16p5": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": -16.5,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    },
+    "right-negative22": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": -22.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    },
+    "right-neutral": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": 0.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    },
+    "right-positive16p5": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": 16.5,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    },
+    "right-positive22": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": 22.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      }
+    }
+  }
+}
