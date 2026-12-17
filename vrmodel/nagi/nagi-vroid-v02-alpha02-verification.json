@@ -1,0 +1,126 @@
+{
+  "blender": "5.3.0",
+  "pose": "arms lowered 74 degrees, neutral, no simulation",
+  "alpha01": {
+    "Locks.L": {
+      "bounds_mm": [
+        [
+          -1.66,
+          -168.57,
+          1262.66
+        ],
+        [
+          110.17,
+          29.22,
+          1671.48
+        ]
+      ],
+      "intersecting_triangle_pairs": {
+        "blouse": 0,
+        "skirt": 0,
+        "tie": 0
+      },
+      "lowest_half_mm_to_blouse_mm": 57.94
+    },
+    "Locks.R": {
+      "bounds_mm": [
+        [
+          -110.17,
+          -168.57,
+          1262.67
+        ],
+        [
+          1.66,
+          29.22,
+          1671.48
+        ]
+      ],
+      "intersecting_triangle_pairs": {
+        "blouse": 0,
+        "skirt": 0,
+        "tie": 0
+      },
+      "lowest_half_mm_to_blouse_mm": 57.94
+    },
+    "Back": {
+      "bounds_mm": [
+        [
+          -159.84,
+          -6.12,
+          1097.5
+        ],
+        [
+          159.84,
+          215.98,
+          1691.73
+        ]
+      ],
+      "intersecting_triangle_pairs": {
+        "blouse": 244,
+        "skirt": 0,
+        "tie": 0
+      }
+    }
+  },
+  "alpha02": {
+    "Locks.L": {
+      "bounds_mm": [
+        [
+          -1.66,
+          -125.33,
+          1151.79
+        ],
+        [
+          119.1,
+          28.97,
+          1671.48
+        ]
+      ],
+      "intersecting_triangle_pairs": {
+        "blouse": 0,
+        "skirt": 0,
+        "tie": 0
+      },
+      "lowest_half_mm_to_blouse_mm": 9.94
+    },
+    "Locks.R": {
+      "bounds_mm": [
+        [
+          -119.1,
+          -125.33,
+          1151.79
+        ],
+        [
+          1.66,
+          28.97,
+          1671.48
+        ]
+      ],
+      "intersecting_triangle_pairs": {
+        "blouse": 0,
+        "skirt": 0,
+        "tie": 0
+      },
+      "lowest_half_mm_to_blouse_mm": 9.94
+    },
+    "Back": {
+      "bounds_mm": [
+        [
+          -236.42,
+          -7.18,
+          914.89
+        ],
+        [
+          236.46,
+          219.74,
+          1691.34
+        ]
+      ],
+      "intersecting_triangle_pairs": {
+        "blouse": 0,
+        "skirt": 0,
+        "tie": 0
+      }
+    }
+  }
+}
