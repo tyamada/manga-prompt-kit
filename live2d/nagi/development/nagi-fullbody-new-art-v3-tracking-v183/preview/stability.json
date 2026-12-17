@@ -1,0 +1,22 @@
+{
+  "turn": {
+    "single_stroke_frames": 97,
+    "open_frames": 97,
+    "max_eye_y_delta": [
+      0.010000000000047748,
+      0.029999999999972715
+    ],
+    "jaw_pixels_identical": true,
+    "eyelid_ink_identical": true
+  },
+  "continuity": {
+    "single_stroke_frames": 97,
+    "open_frames": 84,
+    "max_eye_y_delta": [
+      0.020000000000038654,
+      0.010000000000047748
+    ],
+    "jaw_pixels_identical": true,
+    "eyelid_ink_identical": true
+  }
+}
