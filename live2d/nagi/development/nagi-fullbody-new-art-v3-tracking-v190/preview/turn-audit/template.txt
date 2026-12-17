@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 顔の左右往復・全97コマの原画比較</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f6;color:#1a2d48;font:14px/1.5 "Yu Gothic UI",sans-serif}main{max-width:1100px;margin:auto;padding:12px}header,nav,section{display:flex;gap:8px;align-items:center;flex-wrap:wrap}h1{font-size:20px;margin:0 auto 0 0}strong{font:600 20px monospace}button,select{font:inherit;font-weight:600;color:inherit;background:white;border:1px solid #bccadc;border-radius:6px;padding:5px 10px;cursor:pointer}button:hover,button.on{background:#125e69;color:white}input{width:100%;accent-color:#126c74;margin:9px 0}#cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:10px auto;max-width:min(100%,96vh)}figure{margin:0;text-align:center;background:#f4f5f9;border-radius:7px;overflow:hidden}figcaption{background:#334766;color:white;padding:6px;font-weight:600}figure:nth-child(2) figcaption{background:#126c74}canvas{width:100%;display:block}section{background:white;border-radius:8px;padding:8px 12px}#stats{font-variant-numeric:tabular-nums}footer{font-size:12px;color:#4b6179;margin-top:8px}small{color:#126c74;font-weight:bold}nav span{flex:1}#status{padding:3px 9px;background:#d6edea;border-radius:5px} @media(max-width:700px){body{font-size:12px}h1{font-size:16px}button{padding:4px}figcaption{min-height:48px}}
+</style>
+<main><header><h1>瀬尾凪　顔の左右往復 <small>v190　原画比較</small></h1><span id="status"></span><strong id="clock"></strong></header>
+<input type="range" id="seek" min="0" max="96" value="0" aria-label="動画フレーム">
+<nav><button id="prev">← 1コマ</button><button id="next">1コマ →</button><select id="jump" aria-label="原画時刻"></select><span></span><button id="all">胸上</button><button id="arm">目・眉</button><button id="shoulder">前髪</button><button id="leg" class="on">頬・顎・口</button><button id="face">顔</button></nav>
+<div id="cards"><figure><figcaption></figcaption><canvas></canvas></figure><figure><figcaption></figcaption><canvas></canvas></figure><figure><figcaption></figcaption><canvas></canvas></figure></div>
+<section><select id="choice" aria-label="比較原画"></select><button id="edges">輪郭線</button><button id="mix">重ねて表示</button><span id="stats"></span></section>
+<footer>中央は水色が動画、橙が選択原画の下顎。輪郭線ボタンで表示切替。左右キーで移動。数値は胸上表示で測った動画 − 原画の概算（右・下が正）。前後参照は動きの途中で生じる差を含みます。顎先Y以外は選択した原画との横差です。旧原画は表示サイズを調整。<br>瀬尾凪 ／ こまいろ日和（Komairo Hiyori）　CC BY 4.0　原画と確認動画を切り出し・整列して比較</footer></main>
+<script>
+const data=DATA_HERE,files=FILES_HERE,$=id=>document.getElementById(id),cache={},panels=[...document.querySelectorAll('canvas')],titles=[...document.querySelectorAll('figcaption')];
+let trace=true,n=0,mode='leg',blend=false,seq=0;
+const sec=i=>(i/30).toFixed(3)+' 秒',nameOf=r=>sec(r.n)+'　'+r.label.replace('shift-','');
+function load(p){return cache[p]??=new Promise((ok,bad)=>{let im=new Image();im.onload=()=>ok(im);im.onerror=bad;im.src=files[p]})}
+$('jump').add(new Option('原画の時刻へ',''));for(const a of data)if(a.mode==='同時刻')$('jump').add(new Option(sec(a.n)+'　F'+a.n,a.n))
+function go(f){
+ n=Math.max(0,Math.min(96,+f));$('seek').value=n;
+ const a=data[n];$('status').textContent=a.mode;$('clock').textContent='F'+String(n).padStart(2,'0')+'　'+sec(n)+'　通し F'+(398+n)+'　'+sec(n+398);
+ $('jump').value=a.mode==='同時刻'?n:'';$('choice').replaceChildren();
+ a.refs.forEach((r,i)=>$('choice').add(new Option(nameOf(r),i)));
+ $('choice').selectedIndex=a.refs.reduce((best,r,i)=>Math.abs(n-r.n)<Math.abs(n-a.refs[best].n)?i:best,0);
+ show()
+}
+async function show(){
+ const token=++seq,a=data[n],r=a.refs[+$('choice').value],v=r.val;
+ $('stats').textContent='顎先 X '+r.chin[0]+'　Y '+r.chin[1]+' ／ 頬（Y330）左 '+r.chin[4]+'　右 '+r.chin[5]+' ／ 頬下部（Y345）左 '+r.chin[6]+'　右 '+r.chin[7]+' px';
+ const pair=a.refs.length>1&&!blend;
+ const l=pair?a.refs.find(t=>t.n===a.refs[0].n&&(t===r||r.n!==t.n))||a.refs[0]:r;
+ const right=pair?(a.refs[0].n===a.refs.at(-1).n?a.refs.find(t=>t!==l):r.n===a.refs.at(-1).n?r:a.refs.at(-1)):r;
+ const [movie,orig,alt]=await Promise.all([load('video'),load(l.file),load(right.file)]);if(token!==seq)return;
+ titles[0].textContent=nameOf(l);titles[1].textContent='動画 v190　'+sec(n);titles[2].textContent=pair?nameOf(right):'重ね合わせ　原画 50%';
+ const [x,y,w,h]={all:[0,0,640,768],arm:[181,115,288,345.6],shoulder:[120,20,400,480],leg:[182,167,286,343.2],face:[140,56,360,432]}[mode];
+ panels.forEach((c,i)=>{c.width=540;c.height=648;let g=c.getContext('2d');g.scale(540/w,648/h);g.translate(-x,-y);g.fillStyle='#f4f5f9';g.fillRect(0,0,640,768);
+ if(i===1||i===2&&!pair)g.drawImage(movie,n%10*640,Math.floor(n/10)*768,640,768,0,0,640,768);
+ if(i===0)g.drawImage(orig,...l.geo);if(i===2){g.globalAlpha=pair?1:.5;g.drawImage(alt,...right.geo)}
+
+ if(trace&&i===1){
+  g.globalAlpha=1;g.lineWidth=1.3;
+  for(const [line,color] of [[r.edge,'#f98418'],[a.edge,'#00a4dc']]){
+   g.strokeStyle=color;g.beginPath();
+   for(let j=0;j<line.length-1;j++)if(line[j]>=324&&Math.abs(line[j]-line[j+1])<6){
+    g.moveTo(188+j,line[j]);g.lineTo(189+j,line[j+1])
+   }
+   g.stroke()
+  }
+ }
+ });document.body.dataset.ready=n
+}
+$('edges').classList.add('on');$('edges').onclick=()=>{trace=!trace;$('edges').classList.toggle('on',trace);show()};
+$('prev').onclick=()=>go(n-1);$('next').onclick=()=>go(n+1);$('seek').oninput=e=>go(e.target.value);$('jump').onchange=e=>{if(e.target.value!=='')go(e.target.value)};$('choice').onchange=show;
+$('mix').onclick=()=>{blend=!blend;$('mix').classList.toggle('on',blend);$('mix').textContent=blend?'並べて表示':'重ねて表示';show()};
+for(const id of ['all','arm','shoulder','leg','face'])$(id).onclick=()=>{$(mode).classList.remove('on');mode=id;$(id).classList.add('on');show()};
+window.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();go(n+(e.key==='ArrowLeft'?-1:1))}};
+go(Number(location.hash.slice(1)||0))
+</script></html>

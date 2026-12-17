@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 顔の左右往復・中間原画</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#edf1f7;color:#1e3652;font:15px/1.6 "Yu Gothic UI",sans-serif}main{margin:auto;max-width:1060px;padding:16px}header,nav{display:flex;align-items:center;gap:10px;flex-wrap:wrap}h1{font-size:21px;margin:0 auto 0 0}output{font:bold 18px monospace}article{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px auto;max-width:114vh}figure{background:#f4f5f8;margin:0;overflow:hidden;border-radius:9px}figcaption{text-align:center;padding:6px;background:#254161;color:white}figure+figure figcaption{background:#106e71}video,img{display:block;width:100%;aspect-ratio:5/6;object-fit:contain}input{width:100%;accent-color:#106e71}button,select{border-radius:6px;border:1px solid #bdcddd;background:white;color:#1e3652;font:inherit;padding:5px 10px;cursor:pointer}button:hover{background:#d1e8ea}small{margin-left:auto}footer{margin-top:12px;font-size:13px}a{color:#106e71}
+</style>
+<main><header><h1>瀬尾凪　顔の左右往復</h1><output></output></header>
+<article><figure><figcaption>確認動画 v175</figcaption><video muted preload="auto" playsinline src="../nagi-fullbody-new-art-v3-tracking-v175/preview/turn-v175.mp4"></video></figure><figure><figcaption id="title"></figcaption><img alt="選択した中間原画"></figure></article>
+<input aria-label="追加原画番号" type="range" min="0" max="28" value="0">
+<nav><button id="prev">← 前へ</button><select aria-label="原画を選択"></select><button id="next">次へ →</button><small>左右キーで原画を切り替え</small></nav>
+<footer><a href="overview.png">追加29枚の一覧</a>　胸上の透過原画と同時刻の動画を比較。単体の先頭は0秒、30 fps。<br>瀬尾凪 ／ こまいろ日和（Komairo Hiyori）　CC BY 4.0</footer></main>
+<script>
+const data=[[3, "art/turn-0100.png", -1.440977], [6, "art/turn-0200.png", -2.996963], [9, "art/turn-0300.png", -5.191084], [12, "art/turn-0400.png", -7.689584], [15, "art/turn-0500.png", -10.214882], [20, "art/turn-0667.png", -13.642008945885209], [23, "art/turn-0767.png", -14.592049980802905], [26, "art/turn-0867.png", -14.350599021663596], [29, "art/turn-0967.png", -12.97977405644309], [35, "art/turn-1167.png", -8.32931308505458], [38, "art/turn-1267.png", -5.809116082526486], [41, "art/turn-1367.png", -3.527641071966187], [44, "art/turn-1467.png", -1.69451105525959], [47, "art/turn-1567.png", -0.3447120409146925], [50, "art/turn-1667.png", 0.8601869581052105], [53, "art/turn-1767.png", 2.413580942333511], [56, "art/turn-1867.png", 4.4941879253495145], [59, "art/turn-1967.png", 6.949009915511516], [62, "art/turn-2067.png", 9.53146691407092], [67, "art/turn-2233.png", 13.354666057364593], [70, "art/turn-2333.png", 14.764289023646397], [72, "art/turn-2400.png", 15.103955], [75, "art/turn-2500.png", 14.59575], [78, "art/turn-2600.png", 13.000082], [83, "art/turn-2767.png", 8.91152608924669], [86, "art/turn-2867.png", 6.217788088841577], [88, "art/turn-2933.png", 4.530814922687019], [91, "art/turn-3033.png", 2.4184229460759137], [94, "art/turn-3133.png", 1.124087980422605]],el=s=>document.querySelector(s),video=el('video'),img=el('img'),pick=el('select'),bar=el('input');
+let i=0;
+data.forEach(([n],k)=>pick.add(new Option(String(k+1).padStart(2,'0')+'　'+(n/30).toFixed(3)+' 秒',k)));
+function seek(){if(video.readyState>=1)video.currentTime=(data[i][0]+0.25)/30}
+function show(k){
+ i=Math.max(0,Math.min(28,Number(k)||0));let [n,path]=data[i];
+ pick.value=bar.value=i;el('output').textContent='F'+String(n).padStart(2,'0')+'　'+(n/30).toFixed(3)+' 秒';
+ el('#title').textContent='中間原画 '+String(i+1).padStart(2,'0')+' / 29';img.src=path;seek()
+}
+video.onloadedmetadata=seek;pick.onchange=()=>show(pick.value);bar.oninput=()=>show(bar.value);
+el('#prev').onclick=()=>show(i-1);el('#next').onclick=()=>show(i+1);
+window.onkeydown=e=>{if(['ArrowRight','ArrowLeft'].includes(e.key)){e.preventDefault();show(i+(e.key==='ArrowRight'?1:-1))}};
+show(0)
+</script></html>

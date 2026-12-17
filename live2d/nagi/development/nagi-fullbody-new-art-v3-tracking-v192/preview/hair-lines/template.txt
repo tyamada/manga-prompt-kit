@@ -1,0 +1,39 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>凪 v192 ｜ 髪の輪郭と色の境界</title>
+<style>body{background:#101922;color:#e4efef;font:15px system-ui;margin:2%}h1{font-size:21px}a,b{color:#76ded4}button,select{font:inherit;background:#233648;color:white;border:1px solid #527081;border-radius:5px;padding:5px;margin:2px}input{width:98%;accent-color:#56ddc8}section{display:grid;grid-template-columns:repeat(4,1fr);gap:4px;text-align:center}canvas{width:100%;display:block;margin:4px 0}table{width:100%;max-width:1050px;text-align:right;border-collapse:collapse}td,th{padding:5px;border-bottom:1px solid #324854}tr:hover{background:#273748}td:first-child{text-align:left}</style>
+<h1>瀬尾凪　顔の左右往復　/　v192　髪の比較</h1>
+<a href="../hair-audit/index.html">外形の計測</a>　<a href="parts.csv">部位別の記録</a>　<a href="highlights.csv">光沢の移動</a>　<a href="fade.csv">横髪の明度</a>
+<p id="jump">注目コマ　</p>
+<button id="back">←</button><b id="time"></b><button id="forward">→</button>　<select id="art"></select><select id="crop"><option>全体</option><option>分け目・光沢・前髪</option><option>耳・頬・後ろ髪</option><option>胸元の横髪</option><option>袖と毛先</option></select>
+<input type="range" min="0" max="96" value="1" id="slider">
+<section id="panels"></section>
+<p><span style="color:#ffb9c9">桃＝外縁</span>　<b>緑＝影の境界</b>　<span style="color:#ffbc2a">橙＝光沢の境界</span>　水色＝その他の濃淡線。髪の推定範囲には服などの境界も含みます。</p>
+<p>左が選択原画、右が動画。境界は部位内の面積比（%）。前後の残差は動きを補正した明度差（0〜255）。</p>
+<table><thead><tr><th>部位</th><th>明度</th><th>影境界</th><th>光沢境界</th><th>その他の線</th><th>前から</th><th>次へ</th></tr></thead><tbody id="rows"></tbody></table>
+<script>
+const [names,framesData]=FRAME_DATA
+const el=id=>document.getElementById(id),s=el('slider'),a=el('art'),c=el('crop'),cache={},fmt=n=>n==null?'―':n.toFixed(1),label=n=>'F'+n+'　'+(n/30).toFixed(3)+'秒'
+function go(n){s.value=n;show(true)}
+for(const n of [0,1,2,3,15,23,33,50,53,55,63,64,72,80,81,82,83,94,95,96]){
+ let b=document.createElement('button');b.textContent=n;b.onclick=()=>go(n);el('jump').append(b)}
+function show(reset){
+ let n=+s.value,f=framesData[n]
+ if(reset){a.replaceChildren(...f.a.map((r,i)=>new Option(label(r[0])+' '+r[1],i)));a.value=f.a.findIndex(r=>Math.abs(r[0]-n)===Math.min(...f.a.map(t=>Math.abs(t[0]-n))))}
+ let r=f.a[+a.value],p=el('panels');p.replaceChildren();el('time').textContent=label(n)
+ let [x,y,w,h]=[[0,0,512,656],[90,4,332,190],[68,187,376,183],[120,361,272,221],[0,506,512,150]][c.selectedIndex]
+ for(let j of [-2,-1,0,1]){
+ let d=document.createElement('div');p.append(d)
+ if(j!==-2&&!framesData[n+j])continue
+ let id=j===-2?r[2]:framesData[n+j].im,k=Math.floor(id/12)
+ d.textContent=['原画','前','v192','次'][j+2]+' '+label(j===-2?r[0]:n+j)
+ if(!cache[k]){cache[k]=new Image();cache[k].src='view-'+k+'.webp'}
+ for(let m of [0,1]){
+ let cv=document.createElement('canvas');cv.width=w;cv.height=h;d.append(cv)
+ let draw=()=>cv.getContext('2d').drawImage(cache[k],id%3*1024+m*512+x,Math.floor(id%12/3)*656+y,w,h,0,0,w,h)
+ if(cache[k].complete)draw();else cache[k].addEventListener('load',draw,{once:true})
+ }}
+ el('rows').innerHTML=names.map((name,i)=>'<tr><td>'+[name,...[0,3,4,5].map(k=>fmt(r[3][i][k])+' ／ '+fmt(f.x[i][k])),fmt(f.flow[i][0]),fmt(framesData[n+1]?.flow[i][0])].join('</td><td>')+'</td></tr>').join('')
+}
+s.oninput=()=>show(true);c.onchange=a.onchange=()=>show(false);el('back').onclick=()=>go(+s.value-1);el('forward').onclick=()=>go(+s.value+1)
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();go(+s.value+(e.key==='ArrowLeft'?-1:1))}}
+show(true)
+</script></html>

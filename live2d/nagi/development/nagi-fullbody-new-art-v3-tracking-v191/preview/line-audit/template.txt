@@ -1,0 +1,59 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>瀬尾凪 v191 ｜ 目の線画</title>
+<style>
+*{box-sizing:border-box}body{background:#101826;color:#e5edf9;font:15px/1.55 system-ui;margin:0}main{margin:auto;max-width:1050px;padding:15px}h1{font-size:21px;margin:0}header,nav,.label{display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}button,select{padding:6px 12px;background:#293b56;color:white;border:1px solid #4e6581;border-radius:6px;cursor:pointer;font:inherit}button:hover{background:#086555}input[type=range],canvas{width:100%;display:block;accent-color:#54debf;margin:9px 0}canvas{border-radius:6px;background:#253148}strong,a,b{color:#81eed1}small{color:#bdcde6}section{background:#1e2b40;padding:10px;border-radius:7px}#pics{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:12px 0}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-size:14px}td,th{padding:4px 8px;border-bottom:1px solid #33465e}th:first-child,td:first-child{text-align:left}#scroll{overflow:auto}p{margin:8px 0}@media(max-width:700px){#pics{grid-template-columns:1fr}}
+</style><main><header><h1>瀬尾 凪　/　目の線画　v191</h1><strong id="time"></strong></header>
+<input type="range" min="0" max="96" value="67" aria-label="コマ">
+<nav><button id="back">← 前</button><button id="next">次 →</button><select aria-label="注目時刻"></select><label><input type="checkbox" id="dot"> 計測点</label><label><input type="checkbox" id="sharp"> ピクセル表示</label></nav>
+<div id="pics"></div>
+<small>上の橙と下の青は傾きの計測位置の目安。黄緑は可視幅の両端。通しはまばたき確認用で計測点なし。左右キーで移動。</small>
+<section><b id="match"></b><div id="scroll"><table><thead><tr><th>画面</th><th>横幅</th><th>弧長 80%</th><th>上角度</th><th>下角度</th><th>縦開き</th><th>内側厚</th><th>外側厚</th><th>末端厚</th></tr></thead><tbody></tbody></table></div>
+<small>単位は px と度。目尻上がりが正。厚みは暗い部分の縦幅で、虹彩や前髪との重なりを含む。細い先端は欠ける場合あり。</small></section>
+<p><b>幅の推移</b>　<span style="color:#79e6cc">単体動画</span>　<span style="color:#f7be71">原画とその間の補間</span>　<span style="color:#aebaff">まつ毛メッシュ</span></p>
+<canvas id="plot" width="1000" height="190"></canvas><div id="step"></div><p><a href="frames.csv">97コマの測定表</a>　<a href="pairs.csv">原画167組との差</a>　<a href="review.mp4">スロー動画</a></p></main>
+<script>
+const frames=FRAME_DATA
+const q=s=>document.querySelector(s),img=new Image(),slider=q('input'),jump=q('select')
+for(let n of [0,3,12,23,32,34,44,47,50,64,66,67,70,72,75,78,80,94,96])jump.add(new Option('F'+n+'　'+(n/30).toFixed(3)+'秒',n))
+function seek(n){slider.value=Math.min(96,Math.max(0,n));draw()}
+function draw(){
+ const n=+slider.value,r=frames[n],a=r.art,exact=a[0][0]===n,prev=frames[n-1]
+ q('#time').textContent='F'+n+' / 96　'+(n/30).toFixed(3)+' 秒　通し F'+(398+n)
+ q('#pics').replaceChildren()
+ function tile(title,id,mark=true){
+ const block=document.createElement('section'),cv=document.createElement('canvas')
+ block.textContent=title;block.append(cv);q('#pics').append(block)
+ cv.width=1152;cv.height=256;const ctx=cv.getContext('2d')
+ ctx.imageSmoothingEnabled=!q('#sharp').checked
+ ctx.drawImage(img,mark&&q('#dot').checked?288:0,id*64,288,64,0,0,1152,256)}
+ tile('単体　F'+n,r.im)
+ tile('通し　開眼量 '+r.o.toFixed(2),r.cont,false)
+ for(let [j,name,id] of a)tile('原画　F'+j+'　'+name,id)
+ if(a.length===1)tile('単体　'+(n?'前':'次')+'のコマ　F'+(n?n-1:1),frames[n?n-1:1].im)
+ q('#match').textContent=exact?'同時刻の原画との比較':'前後の原画との比較'
+ let rows=''
+ for(let s of [0,1]){
+ const row=(label,x)=>'<tr><td>'+('左右'[s])+'　'+label+'</td>'+x.slice(0,8).map(v=>'<td>'+v.toFixed(1)+'</td>').join('')+'</tr>'
+ rows+=row('<b>v191</b>',r.v[s])
+ for(let [j,name,id,x] of a)rows+=row('F'+j+' '+name,x[s])
+ }
+ q('tbody').innerHTML=rows
+ const ctx=q('#plot').getContext('2d')
+ ctx.clearRect(0,0,1000,190);ctx.font='16px system-ui'
+ for(let s of [0,1]){
+ const X=i=>38+s*500+4.6*i,Y=y=>170-2*y
+ ctx.fillStyle='#d1def9';ctx.fillText('画面'+'左右'[s],10+s*500,20)
+ for(let y of [20,40,60]){ctx.fillText(y,6+s*500,Y(y)+5);ctx.fillRect(X(0),Y(y),442,.4)}
+ for(let [color,read] of [['#aebaff',f=>f.w[s]],['#f7be71',f=>f.t[s][0]],['#79e6cc',f=>f.v[s][0]]]){
+ ctx.strokeStyle=color;ctx.beginPath();ctx.lineWidth=2;frames.forEach((f,i)=>ctx.lineTo(X(i),Y(read(f))));ctx.stroke()}
+ ctx.fillRect(X(n),20,1,140)
+ for(let i=0;i<=96;i+=24)ctx.fillText('F'+i,X(i)-14,182)
+ }
+ q('#step').textContent=prev?'前コマからの変化　'+[0,1].map(s=>'画面'+'左右'[s]+'　動画 '+(r.v[s][0]-prev.v[s][0]).toFixed(1)+' px　メッシュ '+(r.w[s]-prev.w[s]).toFixed(1)+' px').join('　／　'):'先頭コマ'
+ jump.value=n
+}
+slider.oninput=q('#sharp').onchange=q('#dot').onchange=draw
+jump.onchange=()=>seek(+jump.value)
+q('#back').onclick=()=>seek(+slider.value-1);q('#next').onclick=()=>seek(+slider.value+1)
+document.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek(+slider.value+(e.key==='ArrowLeft'?-1:1))}}
+img.onload=draw;img.src='eyes.webp'
+</script></html>

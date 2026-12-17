@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>凪 v188 と VR alpha45 ｜ 顔の左右往復</title>
+<style>
+body{background:#101a27;color:#ecf4f8;font:16px system-ui;width:min(96%,1440px);margin:2vh auto}
+header,nav{display:flex;gap:12px;align-items:center;flex-wrap:wrap}h1{font-size:1.25rem;margin:0 auto 0 0}
+button,a{color:#97efdc}button{border:1px solid #456474;background:#1a3044;font:inherit;padding:5px 12px;border-radius:6px;cursor:pointer}
+input{width:100%;accent-color:#75e7d1;margin:14px 0}canvas{display:block;width:100%;height:auto;margin:10px 0}output{font-variant-numeric:tabular-nums}
+</style>
+<header><h1>瀬尾凪　顔の左右往復　｜　v188 と VR alpha45</h1>
+<a href="review.mp4">1/4倍速</a><a href="../turn-alpha45.mp4">等速・印なし</a><a href="frames.csv">数値一覧</a></header>
+<canvas width="1440" height="744"></canvas>
+<nav><button id="prev">← 前</button><button id="next">次 →</button><output></output>
+<button data-f="0">正面</button><button data-f="24">左向き</button><button data-f="48">閉眼</button><button data-f="66">右頬</button><button data-f="72">右向き</button><button data-f="79">戻り</button><button data-f="94">待機直前</button></nav>
+<input type="range" min="0" max="96" value="0" aria-label="コマ">
+<p>左右キーでも移動できます。画面左右を基準に、横髪は各モデルの正面からの移動を比較しています。目幅は画像で追える上まぶたの線の幅で、髪に重なる部分は参考値です。</p>
+<script>
+const slider=document.querySelector('input'),canvas=document.querySelector('canvas'),g=canvas.getContext('2d'),cache=new Map()
+function show(){
+ const n=+slider.value, k=Math.floor(n/6)
+ if(!cache.has(k)){const img=new Image();cache.set(k,img);img.onload=show;img.src='sheet-'+k+'.webp'}
+ const img=cache.get(k)
+ if(!img.naturalWidth)return
+ g.drawImage(img,n%2*1440,Math.floor(n%6/2)*744,1440,744,0,0,1440,744)
+ document.querySelector('output').textContent='F'+n+' / 96　'+(n/30).toFixed(3)+' 秒'
+ if(cache.size>4)for(const j of cache.keys())if(Math.abs(j-k)>1)cache.delete(j)
+}
+function move(i){slider.value=+slider.value+i;show()}
+slider.oninput=show
+document.querySelector('#prev').onclick=()=>move(-1)
+document.querySelector('#next').onclick=()=>move(1)
+for(const b of document.querySelectorAll('[data-f]'))b.onclick=()=>{slider.value=b.dataset.f;show()}
+document.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}}
+show()
+</script></html>
