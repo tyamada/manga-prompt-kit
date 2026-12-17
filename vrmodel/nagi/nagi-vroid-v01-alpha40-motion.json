@@ -1,0 +1,534 @@
+{
+  "model": "nagi-vroid-v01-alpha40.vrm",
+  "sha256": "2ec1612b77f7ed429c7ea7b052725c55e09f96fe670a696db9676b1a159ce378",
+  "blender": "5.3.0",
+  "fps": 60,
+  "frames_per_case": 273,
+  "motion_source": "alpha31 baked poses with alpha40 hair and body meshes",
+  "cases": {
+    "left-negative16p5": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": -16.5,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 77.74516012439486,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358473777770996
+    },
+    "left-negative22": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": -22.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 77.74516012439486,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358473777770996
+    },
+    "left-neutral": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": 0.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 77.74516012439486,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358473777770996
+    },
+    "left-positive16p5": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": 16.5,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 77.74516012439486,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358473777770996
+    },
+    "left-positive22": {
+      "turn_degrees": 45.0,
+      "tilt_degrees": 22.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 77.74516012439486,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358473777770996
+    },
+    "right-negative16p5": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": -16.5,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 81.52642288959636,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358413696289062
+    },
+    "right-negative22": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": -22.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 81.52642288959636,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358413696289062
+    },
+    "right-neutral": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": 0.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 81.52642288959636,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358413696289062
+    },
+    "right-positive16p5": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": 16.5,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 81.52642288959636,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358413696289062
+    },
+    "right-positive22": {
+      "turn_degrees": -45.0,
+      "tilt_degrees": 22.0,
+      "contacts": {
+        "rear/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "rear/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/skirt": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "front/bow": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        },
+        "bow/blouse": {
+          "contact_frames": 0,
+          "peak_triangle_pairs": 0,
+          "hits": []
+        }
+      },
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 81.52642288959636,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 52.06201722224554,
+      "max_hit_center_forward_mm": 16.088363404075306,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 128,
+      "min_sole_world_z_mm": -11.358413696289062
+    }
+  },
+  "alpha39_neutral_reference": {
+    "left-neutral": {
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 77.74516012439486,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 44.76414993405342,
+      "max_hit_center_forward_mm": 16.056338946024578,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 152,
+      "min_sole_world_z_mm": -11.082653045654297
+    },
+    "right-neutral": {
+      "leg_contact_frames": 0,
+      "hem_max_p95_mm": 81.52642288959636,
+      "shoe_pair_frames": [],
+      "shoe_skin_count": 273,
+      "min_hit_center_height_mm": 44.76414993405342,
+      "max_hit_center_forward_mm": 16.056338946024578,
+      "lowest_frame": 138,
+      "peak_shoe_skin_pairs": 152,
+      "min_sole_world_z_mm": -11.082590103149414
+    }
+  }
+}
