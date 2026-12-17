@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 v188 ｜ 顔の左右往復</title>
+<style>
+body{background:#151e2b;color:#f9f5ec;font:16px system-ui;margin:2vh auto;width:min(96%,1284px)}
+h1{font-size:1.2rem}input{width:100%;accent-color:#89dfd2}button,a{color:#a8eee1}button{font:inherit;background:#263948;border:none;padding:.4em 1em;cursor:pointer}
+canvas{display:block;width:100%;height:auto;margin:1em auto}output{display:inline-block;min-width:16em;text-align:center;font-variant-numeric:tabular-nums}
+</style>
+<h1>瀬尾凪　顔の左右往復　｜　Live2D v188 と VR alpha45</h1>
+<button id="prev">← 前</button><output id="time"></output><button id="next">次 →</button>
+<input aria-label="コマ" type="range" id="frame" min="0" max="96" value="24">
+<canvas id="face" width="1284" height="528"></canvas>
+<canvas id="eyes" width="1812" height="152"></canvas>
+<p>左右キーで移動。下段は目の上縁と下縁の拡大。左右は画面基準。</p>
+<a href="../turn-alpha45.mp4">顔の等速比較</a>　<a href="../eyes-alpha45.mp4">目の拡大比較</a>　<a href="face.csv">顔の測定値</a>
+<script>
+const slider=document.querySelector('input'),cache=new Map()
+function paint(id,file,x,y){
+ const c=document.getElementById(id),g=c.getContext('2d')
+ if(!cache.has(file)){const img=new Image();img.onload=show;cache.set(file,img);img.src=file}
+ const img=cache.get(file)
+ g.clearRect(0,0,c.width,c.height)
+ if(!img.naturalWidth)return
+ if(id==='eyes'){g.drawImage(img,0,0,1812,44,0,0,1812,44);g.drawImage(img,0,44+108*y,1812,108,0,44,1812,108)}
+ else g.drawImage(img,x*1284,y*528,1284,528,0,0,1284,528)
+}
+function show(){
+ const n=+slider.value
+ document.querySelector('output').textContent='F'+n+'　'+(n/30).toFixed(3)+' 秒　通し '+((398+n)/30).toFixed(3)+' 秒'
+ paint('face','view-'+Math.floor(n/10)+'.webp',n%2,Math.floor(n%10/2))
+ paint('eyes','eyes-'+String(n-n%16).padStart(2,'0')+'.webp',0,n%16)
+}
+function move(i){slider.value=+slider.value+i;show()}
+slider.oninput=show
+document.querySelector('#prev').onclick=()=>move(-1)
+document.querySelector('#next').onclick=()=>move(1)
+document.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();move(e.key==='ArrowLeft'?-1:1)}}
+show()
+</script></html>
