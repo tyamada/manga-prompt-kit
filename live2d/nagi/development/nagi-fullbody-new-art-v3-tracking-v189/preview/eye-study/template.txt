@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 角度別の目の比較</title>
+<style>
+*{box-sizing:border-box}body{max-width:1120px;margin:24px auto;padding:0 14px;background:#112030;color:#eef6ff;font:16px/1.6 system-ui}
+header,nav{display:flex;flex-wrap:wrap;gap:10px;align-items:center}h1{font-size:21px;margin:0 auto 0 0}h2{font-size:18px;margin:14px 0 4px}
+a,button{color:#86e6cd}button,select{background:#1b3046;border:1px solid #45657f;padding:5px 10px;border-radius:5px;font:inherit;color:#e9f4ff}
+button{cursor:pointer}canvas,input{width:100%;display:block;accent-color:#7ce4d2}input{margin:12px 0}
+section{padding:14px;background:#182b3f;border-radius:10px;margin:16px 0}p{margin:8px 0;color:#c3d6e7}strong{color:#7de6ce}b{color:#ffb277}output{font-variant-numeric:tabular-nums}
+</style>
+<header><h1>瀬尾凪　顔向きと目の形　｜　v189</h1><a href="all.jpg">全34時刻</a><a href="points.png">測定位置</a><a href="keys.csv">9角度の寸法案</a></header>
+<section><h2>原画と単体版の実測</h2>
+<nav><button id="prev">←</button><select aria-label="原画を選択"></select><button id="next">→</button><button data-f="0">正面</button><button data-f="23">左向き</button><button data-f="72">右向き</button><button data-f="53">往路</button><button data-f="91">復路</button></nav>
+<canvas id="pair" width="1320" height="170"></canvas><output id="reading"></output>
+<p>幅 × 縦の開き（px）。画面左右の順。まばたきのない単体版を使用。前髪やまつ毛に重なる端は推定値です。</p></section>
+<section><h2>9角度を使った寸法の試算</h2><p><b>橙　最も近いパーツへ交換</b>　<strong>緑　前後の形を補間</strong>　｜　同じ9組の数値から計算。動画の実測ではありません。</p>
+<nav><select id="axis" aria-label="測定箇所"><option value="0">画面左の幅</option><option value="4">画面右の幅</option><option value="1">画面左の縦開き</option><option value="5">画面右の縦開き</option></select><button id="jump">F14 → 15 の境目</button><output id="now"></output></nav>
+<canvas id="graph" width="1080" height="270"></canvas>
+<input type="range" min="0" max="96" value="15" aria-label="区間フレーム">
+<output id="sizes"></output><p>横軸は区間フレーム。通しで閉眼する箇所も開眼時の形を仮定。顔向きはモデルの入力値です。</p></section>
+<script>
+const data=STUDY_DATA
+const q=s=>document.querySelector(s),sel=q('select'),slider=q('input'),art=new Image(),pair=q('#pair').getContext('2d')
+data.frames.forEach((n,i)=>sel.add(new Option('F'+n+'　入力 '+data.x[i].toFixed(2),i)))
+function photo(){
+ const i=+sel.value
+ if(!art.naturalWidth)return
+ pair.drawImage(art,0,0,1320,50,0,0,1320,50)
+ pair.drawImage(art,0,50+i*122,1320,118,0,50,1320,118)
+ q('#reading').textContent=data.observed[i].map((r,k)=>(k?'v189　':'原画　')+r.map(t=>t[0]+' × '+t[1]).join(' ／ ')).join('　　 ')
+}
+function choose(n){sel.value=data.frames.indexOf(n);slider.value=n;photo();draw()}
+sel.onchange=()=>choose(data.frames[+sel.value])
+q('#prev').onclick=()=>choose(data.frames[Math.max(0,+sel.value-1)])
+q('#next').onclick=()=>choose(data.frames[Math.min(33,+sel.value+1)])
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>choose(+b.dataset.f))
+art.onload=photo;art.src='all.jpg'
+function draw(){
+ const i=+slider.value,k=+q('#axis').value,g=q('#graph').getContext('2d')
+ const X=j=>56+j*10.3,Y=v=>k%4?226-(v-13)*26:226-(v-15)*4
+ g.clearRect(0,0,1080,270);g.font='16px system-ui'
+ function line(points,c,w){g.strokeStyle=c;g.lineWidth=w;g.beginPath();points.forEach(([x,y])=>g.lineTo(x,y));g.stroke()}
+ g.fillStyle='#c7d5e7'
+ for(const v of (k%4?[14,16,18,20]:[20,30,40,50,60])){line([[50,Y(v)],[1050,Y(v)]],'#38516b',1);g.fillText(v,14,Y(v)+6)}
+ for(let j=0;j<=96;j+=12)g.fillText(j,X(j)-6,252)
+ for(const [arr,c] of [[data.hard,'#ffb277'],[data.smooth,'#7de6ce']]){line(arr.map((r,j)=>[X(j),Y(r[k])]),c,3);g.fillStyle=c;g.fillRect(X(i)-5,Y(arr[i][k])-5,10,10)}
+ line([[X(i),12],[X(i),233]],'#fff',1)
+ q('#now').textContent='F'+i+'　'+(i/30).toFixed(3)+' 秒　入力 '+data.yaw[i].toFixed(2)
+ q('#sizes').textContent=[data.hard,data.smooth].map((a,t)=>(t?'補間　':'交換　')+a[i][k].toFixed(1)+' px　前コマとの差 '+Math.abs(a[i][k]-a[Math.max(i-1,0)][k]).toFixed(1)+' px').join('　　 ')
+}
+q('#axis').onchange=slider.oninput=draw
+q('#jump').onclick=()=>{slider.value=15;q('#axis').value=0;draw()}
+sel.value=data.frames.indexOf(12);draw()
+</script></html>
