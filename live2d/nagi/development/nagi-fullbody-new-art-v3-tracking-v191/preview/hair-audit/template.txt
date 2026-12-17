@@ -1,0 +1,68 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>瀬尾凪 v191 ｜ 髪の輪郭</title>
+<style>
+*{box-sizing:border-box}body{background:#101b29;color:#e5edf7;font:15px/1.5 system-ui;margin:0}main{max-width:1260px;margin:auto;padding:14px}h1{font-size:21px;margin:0}header,nav{display:flex;gap:9px;align-items:center;justify-content:space-between;flex-wrap:wrap}button,select{padding:6px 10px;background:#263953;color:white;border:1px solid #526781;border-radius:6px;cursor:pointer;font:inherit}button:hover{background:#116359}input[type=range],canvas{width:100%;display:block;accent-color:#58dfbb;margin:9px 0}canvas{background:#202f43;border-radius:6px}strong,a,b{color:#79e9d0}small{color:#c3d3e6}section{background:#1e2d41;padding:10px;border-radius:7px}#pics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:12px 0}table{width:100%;border-collapse:collapse;text-align:right;white-space:nowrap;font-size:14px}td,th{padding:4px 8px;border-bottom:1px solid #344761}th:first-child,td:first-child{text-align:left}#scroll{overflow:auto}p{margin:8px 0}@media(max-width:760px){#pics{grid-template-columns:1fr 1fr}section:last-child{grid-column:1/-1}}
+</style>
+<main><header><h1>瀬尾 凪　／　v191　髪の輪郭</h1><strong id="time"></strong></header>
+<input type="range" min="0" max="96" value="72" aria-label="コマ">
+<nav><button id="prev">← 前</button><button id="next">次 →</button><select id="jump" aria-label="注目時刻"></select><select id="roi" aria-label="部位"></select><select id="ref" aria-label="比較原画"></select><label><input type="checkbox" id="mark" checked> 輪郭</label></nav>
+<div id="pics"></div><small>左右キーで移動。重ね合わせは <b>水色が原画</b>、<span style="color:#ffab68">橙が動画</span>。前後に原画がある場合は選択欄で変更。測定は髪色の推定で、瞳・服・輪郭の一部も含む。単位は px。右・下が正。</small>
+<div id="scroll"><table><thead><tr><th>部位</th><th>選択原画</th><th>単体</th><th>差</th><th>動画の前コマ比</th></tr></thead><tbody></tbody></table></div>
+<p><a href="review.mp4">スロー動画</a>　<a href="frames.csv">97コマ</a>　<a href="pairs.csv">原画167組</a>　<a href="summary.csv">集計</a></p></main>
+<script>
+const [names,frames]=DATA_HERE
+const q=s=>document.querySelector(s),slider=q('input'),roi=q('#roi'),ref=q('#ref'),jump=q('#jump')
+const regions=[
+['髪全体',0,0,512,680,[0,13,14,7,8,19,29,23,33,25,35]],
+['頭頂・分け目',100,12,316,155,[0,43,44,45,1,2]],
+['前髪・こめかみ',84,90,350,167,[3,4,11,12,13,14]],
+['画面左の耳と頬',82,157,184,201,[3,5,15,17,7]],
+['画面右の耳と頬',261,157,184,201,[4,6,16,18,8]],
+['後ろ髪・肩',70,232,380,175,[7,8,39,40,41,42,9,10]],
+['左の横髪',113,318,144,300,[19,20,21,22,23,24,25,26,27,28]],
+['右の横髪',262,318,144,300,[29,30,31,32,33,34,35,36,37,38]],
+['毛先・袖の外',0,512,512,168,[25,26,27,28,35,36,37,38,46,47,48,49]]]
+regions.forEach((r,i)=>roi.add(new Option(r[0],i)))
+for(let n of [0,9,17,23,26,32,35,50,53,56,59,64,67,72,75,78,80,82,83,85,88,93,94,96])jump.add(new Option('F'+n+'　'+(n/30).toFixed(3)+'秒',n))
+let serial=0
+const cache={}
+function sheet(id,ext){
+ const url='sheet-'+Math.floor(id/20)+'.'+ext
+ return cache[url]??=new Promise((resolve,reject)=>{const a=new Image();a.onload=()=>resolve(a);a.onerror=reject;a.src=url})
+}
+function seek(n){
+ slider.value=Math.min(96,Math.max(0,n));const f=frames[+slider.value]
+ ref.replaceChildren()
+ f.a.forEach(([j,name],i)=>ref.add(new Option('原画 F'+j+'　'+name,i)))
+ ref.value=0
+ if(f.a.length>1&&Math.abs(f.a[0][0]-slider.value)>Math.abs(f.a[1][0]-slider.value))ref.value=1
+ draw()
+}
+const fmt=x=>x==null?'—':x.toFixed(1)
+async function draw(){
+ const run=++serial,n=+slider.value,f=frames[n],r=f.a[+ref.value],zone=regions[+roi.value],a=r[2],b=f.id
+ jump.value=n;q('#time').textContent='F'+n+'　'+(n/30).toFixed(3)+' 秒　通し F'+(398+n)
+ const [,x,y,w,h,list]=zone
+ q('tbody').innerHTML=list.map(i=>'<tr><td>'+names[i]+'</td><td>'+fmt(r[3][i])+'</td><td>'+fmt(f.x[i])+'</td><td>'+fmt(f.x[i]==null||r[3][i]==null?null:f.x[i]-r[3][i])+'</td><td>'+fmt(f.p[i])+'</td></tr>').join('')
+ const [one,two,m1,m2]=await Promise.all([sheet(a,'jpg'),sheet(b,'jpg'),sheet(a,'png'),sheet(b,'png')])
+ if(run!==serial)return
+ q('#pics').replaceChildren()
+ const paint=(g,t,id)=>g.drawImage(t,(id%4)*512+x,Math.floor(id%20/4)*680+y,w,h,0,0,2*w,2*h)
+ function panel(name,t,id){
+ const s=document.createElement('section'),cv=document.createElement('canvas')
+ s.textContent=name;cv.width=2*w;cv.height=2*h;s.append(cv);q('#pics').append(s)
+ const g=cv.getContext('2d');paint(g,t,id);return g}
+ panel('原画 F'+r[0]+'　'+r[1],one,a);panel('v191　F'+n,two,b)
+ const g=panel('重ね合わせ',two,b)
+ if(!q('#mark').checked){g.globalAlpha=.5;paint(g,one,a);return}
+ g.fillStyle='#071a2c80';g.fillRect(0,0,w*2,h*2)
+ for(let [mask,id,c] of [[m1,a,'#11efd8'],[m2,b,'#ff8925']]){
+ const cv=document.createElement('canvas');cv.width=2*w;cv.height=2*h;const ctx=cv.getContext('2d')
+ paint(ctx,mask,id);ctx.globalCompositeOperation='multiply';ctx.fillStyle=c;ctx.fillRect(0,0,2*w,2*h)
+ g.globalCompositeOperation='screen';g.drawImage(cv,0,0)}
+}
+q('#mark').onchange=ref.onchange=roi.onchange=draw
+slider.oninput=()=>seek(+slider.value);jump.onchange=()=>seek(+jump.value)
+q('#prev').onclick=()=>seek(+slider.value-1);q('#next').onclick=()=>seek(+slider.value+1)
+document.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();seek(+slider.value+(e.key==='ArrowLeft'?-1:1))}}
+seek(72)
+</script></html>
