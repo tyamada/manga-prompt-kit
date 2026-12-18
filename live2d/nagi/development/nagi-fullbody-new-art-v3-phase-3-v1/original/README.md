@@ -39,3 +39,5 @@ Windowsで [build.ps1](source/build.ps1) に -CubismApp（Cubism Editor 5.3のap
 瀬尾凪 ／ こまいろ日和・校内くらし試作部 ／ [CC BY 4.0](../../../LICENSE.md)。全身原画v3のデザインを基に新規作画、変形・動き付け、比較用に描画。
 
 [全身原画v3を直接分割した素材分け用PSDと検査結果](parts-v3/README.md)は次の組み込み用。上記の動画・ZIPは分割前のモデル。
+
+[原画79枚を保持した描き足し版PSD・比較結果](parts-v3-fill/README.md)には、下地41枚と切替用11枚を追加。モデルへの組み込み前の素材。
