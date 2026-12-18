@@ -146,6 +146,12 @@ public class Original {
             var pts=base.clone();float opacity=1;
             for(int t=0;t<pts.length;t+=2){
                 float x=pts[t],y=pts[t+1];
+                if(id.startsWith("Ribbon")||id.startsWith("Collar"))x+=3;
+                if(id.equals("TempleL"))x+=3;
+                if(id.equals("EarL"))x+=4;
+                if(id.startsWith("Leg"))x+=sign*1.45f*Math.exp(-Math.pow((y-665)/68,2));
+                if(id.equals("SideL"))x+=3;
+                if(id.equals("FringeL"))x+=2;
                 switch(style){
                     case "body","hair","ribbon"->{
                         x+=bodyX(v[0],y);y+=bodyY(v[1],v[2],y);
@@ -157,19 +163,22 @@ public class Original {
                     case "brow"->{y-=v[0]*4+v[1]*sign*(x-(320-23*sign))*.18f;}
                     case "closed"->{opacity=1-v[0];float u=(x-(320-sign*24))/16;y-=v[1]*4*(1-u*u);}
                     case "eye","iris","lid"->{
-                        if(style.equals("iris")){x+=v[1]*3;y-=v[2]*2;}
+                        if(style.equals("iris")){x+=v[1]*2.4f;y-=v[2]*1.25f;}
                         float close=1-v[0];y=150+(y-150)*(.08f+.92f*v[0]);
                         if(style.equals("lid")){y+=v[1]*close*1.6f;opacity=v[0];}
                         else opacity=Math.min(1,v[0]*2);
                     }
+                    case "light"->opacity=1-v[0];
                     case "mouth","inside"->{
-                        float edge=Math.min(1,Math.abs(x-321)/9);
-                        x=321+(x-321)*(1+.23f*v[1]);y=181+(y-181)*(.105f+.895f*v[0])-v[2]*edge*3;
+                        float edge=Math.min(1,Math.abs(x-322)/9);
+                        x=322+(x-322)*(1+.23f*v[1]);y=181+(y-181)*(.10f+.90f*v[0])-v[2]*edge*3;
                         if(style.equals("inside"))opacity=v[0];
                     }
                     case "rest"->opacity=(1-v[0])*(1-v[1]);
                     case "palm"->opacity=v[0];
                 }
+                if(style.matches("eye|iris|lid|closed|brow"))x+=2.6f;
+                if(style.equals("mouth")||style.equals("inside"))x+=.7f;
                 if(target.equals("Face")){x=(x-160)/320;y/=480;}
                 else if(parent!=null){x-=parent.x;y-=parent.y;}
                 pts[t]=x;pts[t+1]=y;

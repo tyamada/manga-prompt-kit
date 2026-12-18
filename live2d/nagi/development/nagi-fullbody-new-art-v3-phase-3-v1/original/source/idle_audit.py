@@ -102,3 +102,46 @@ with (out/'landmarks.csv').open('w',newline='',encoding='utf8') as f:
     for index,im in zip(['art']+['frame_'+str(i) for i in samples],[a,*frames]):
         for k,(x0,x1,y0,y1,cx,cy) in stats(im,{'frame_33':-1,'frame_66':-3,'frame_99':-1}.get(index,0)).items():
             writer.writerow([index,k,x0,x1,y0,y1,round(cx,2),round(cy,2),x1-x0+1,y1-y0+1])
+
+# Baseline is the original Phase 3 rig, retrieved only for comparison.
+prev=work/'before'
+prev.mkdir(exist_ok=True)
+def baseline(f):
+    return sp.check_output(['git','show','2a9921e1:./'+f],cwd=root)
+for f in [refs['Moc'],*refs['Textures']]:
+    (prev/f).write_bytes(baseline('runtime/'+f))
+oldcmd=cmd.copy()
+oldcmd[5]=prev/refs['Moc']
+oldcmd[6]=','.join(str(prev/t) for t in refs['Textures'])
+before=np.frombuffer(sp.check_output(oldcmd),np.uint8).reshape(-1,1024,640,3)
+def three(name,rect,scale):
+    l,t,r,bottom=rect
+    width,height=int((r-l)*scale),int((bottom-t)*scale)
+    sheet=Image.new('RGB',(width*3+8,height+62),navy)
+    pen=ImageDraw.Draw(sheet)
+    for i,(frame,caption) in enumerate(zip([a,before[0],b],['全身原画 v3','修正前','修正後'])):
+        x=i*(width+4)
+        label(pen,x+20,30,caption,23,mint if i==2 else 'white')
+        sheet.paste(Image.fromarray(frame[t:bottom,l:r]).resize((width,height),Image.Resampling.LANCZOS),(x,62))
+    sheet.save(out/(name+'.png'))
+three('three-full',(152,18,488,1004),1.2)
+three('three-face',(235,42,409,215),3)
+three('three-uniform',(172,193,468,532),1.6)
+def pick(im,dy):
+    st=stats(im,dy)
+    def width(k):return st[k][1]-st[k][0]+1
+    return [st['body'][2],st['chin'][2],st['mouth'][5],st['body'][3],width('outer_125'),
+        width('cheek_175'),width('cheek_180'),*st['iris_left'][4:],*st['iris_right'][4:],*st['nose'][4:],
+        *st['fringe_end'][4:],width('ribbon'),st['ribbon'][3]-st['ribbon'][2]+1,
+        st['hand_left'][3],st['hand_right'][3],st['hem'][3],
+        st['leg_right_665'][0]-st['leg_left_665'][1]-1,st['shoe_right'][4]-st['shoe_left'][4]]
+with (out/'changes.csv').open('w',encoding='utf8',newline='') as f:
+    writer=csv.writer(f,lineterminator='\n')
+    writer.writerow(['frame','source','top','chin','mouth','floor','hair125','cheek175','cheek180','iris_l_x','iris_l_y','iris_r_x','iris_r_y','nose_x','nose_y','fringe_x','fringe_y','ribbon_w','ribbon_h','finger_l','finger_r','hem','knees_gap','shoe_spacing'])
+    writer.writerow(['-','art',*np.round(pick(a,0),2)])
+    for i,sample in enumerate(samples):
+        dy=[0,-1,-3,-1,0][i]
+        old,new=pick(before[i],dy),pick(frames[i],dy)
+        assert old[:4]==new[:4],(sample,old[:4],new[:4])
+        writer.writerow([sample,'before',*np.round(old,2)])
+        writer.writerow([sample,'after',*np.round(new,2)])
