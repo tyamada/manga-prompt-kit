@@ -8,11 +8,17 @@
 
 ### サンプルPDFをダウンロード
 
-『ためし部』第1〜21話を、各話17言語・地域版、計357冊のPDFで配布しています。
+『ためし部』第1〜22話を、各話17言語・地域版、計374冊のPDFで配布しています。
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
+
+### 2026年12月19日 第22話「つづきは、ここ！」公開
+
+2月後半、学年末考査まであと一週間。しおりでページは開けても、どの問題まで解いたか思い出せないこよみ。四人で、次の一問を指さすしおりを試します。 初版は全17言語・地域版です。
+
+[第22話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261219-ep22-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261219-ep22-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261219-ep22-v1)
 
 ### 2026年12月17日 第21話「ほどきたくない！」公開
 
