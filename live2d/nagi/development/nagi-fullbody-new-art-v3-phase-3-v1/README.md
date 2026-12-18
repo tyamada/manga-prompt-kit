@@ -1,8 +1,10 @@
 # 瀬尾凪　フェーズ3 v1
 
-**現在の制作対象は[新作モデル](original/README.md)**。[通し動画](original/preview/original.mp4) ／ [VTube Studio用ZIP](original/nagi-phase3-v1-VTS.zip)
+**現在の制作対象は[全身原画v3・PSD組み込み版](psd-rig/README.md)**。[通し動画](psd-rig/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-rig/nagi-phase3-v1-psd-VTS.zip) ／ [原画比較](psd-rig/preview/comparison.png)
 
-2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [original/source/build.ps1](original/source/build.ps1) から行う。
+[組み込み前の新作](original/README.md) ／ [通し動画](original/preview/original.mp4) ／ [VTube Studio用ZIP](original/nagi-phase3-v1-VTS.zip)
+
+2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-rig/source/build.ps1](psd-rig/source/build.ps1) から行う。
 
 ---
 
