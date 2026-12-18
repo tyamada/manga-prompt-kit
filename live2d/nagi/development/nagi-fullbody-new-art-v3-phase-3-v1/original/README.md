@@ -37,3 +37,5 @@ F1〜F6は通常顔、少し考える、静かに驚く、安心して笑う、�
 Windowsで [build.ps1](source/build.ps1) に -CubismApp（Cubism Editor 5.3のapp）と -Scratch（未作成の外部作業先）を指定。JDK 17以上、PythonとNumPy・Pillow、FFmpeg、メイリオを使用。既存の汎用処理は [メッシュとアトラスの作成](../../nagi-fullbody-new-art-v1/source/BuildNagi.java)・[Core描画](../../nagi-fullbody-new-art-v1/source/RenderComparison.java)。作業先に編集用CMO3とレイヤーごとのPNGを生成し、CMO3を再読込して書き出す。Cubismのライブラリは同梱しない。
 
 瀬尾凪 ／ こまいろ日和・校内くらし試作部 ／ [CC BY 4.0](../../../LICENSE.md)。全身原画v3のデザインを基に新規作画、変形・動き付け、比較用に描画。
+
+[全身原画v3を直接分割した素材分け用PSDと検査結果](parts-v3/README.md)は次の組み込み用。上記の動画・ZIPは分割前のモデル。
