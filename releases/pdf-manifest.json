@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 374,
-  "unique_bytes": 5354313112,
+  "pdf_count": 391,
+  "unique_bytes": 5604399705,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -10465,13 +10465,506 @@
       "published_on": "2026-12-19",
       "release_tag": "manga-pdf-20261219-ep22-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep22-v1/tameshibu_episode22_zh_tw.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 23 / Noch eine Verbeugung",
+      "filename": "tameshibu_episode23_de.pdf",
+      "pages": 8,
+      "bytes": 13906689,
+      "sha256": "137209365dfd39a7ac9318ecf0dda20af8c81c3db3b73021243b47710946a022",
+      "language_key": "de",
+      "sample_id": "ep23_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_de.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_de.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 23 / One More Bow",
+      "filename": "tameshibu_episode23_en.pdf",
+      "pages": 8,
+      "bytes": 13820958,
+      "sha256": "62e0e6d92162e4ef7ee4db00799b17ce2dc43749ee8b304db5e46318a243a9ae",
+      "language_key": "en",
+      "sample_id": "ep23_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_en.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_en.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 23 / Otra reverencia",
+      "filename": "tameshibu_episode23_es.pdf",
+      "pages": 8,
+      "bytes": 13918370,
+      "sha256": "fbc9724b36b90da0e39d9d38f7ff0462f9b275b75d9c1801d932b335c58205d3",
+      "language_key": "es",
+      "sample_id": "ep23_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_es.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_es.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 23 / Otra reverencia",
+      "filename": "tameshibu_episode23_es_419.pdf",
+      "pages": 8,
+      "bytes": 13928859,
+      "sha256": "eaa8d5d77784d9c3bf155e8b9c7f3bc2f93d0a8d65c22d0f83f78517cb40678a",
+      "language_key": "es_419",
+      "sample_id": "ep23_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_es_419.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 23 / On s’incline encore une fois",
+      "filename": "tameshibu_episode23_fr.pdf",
+      "pages": 8,
+      "bytes": 13939763,
+      "sha256": "db9913cd1981b840ee69d56d502a6b419c9f47e3ae38ec9e465bd7420720be80",
+      "language_key": "fr",
+      "sample_id": "ep23_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_fr.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 23 / Membungkuk Sekali Lagi",
+      "filename": "tameshibu_episode23_id.pdf",
+      "pages": 8,
+      "bytes": 13943840,
+      "sha256": "72857a72c4e9aacb262d342448762fa8ba6031c9c35ae81c00242c0de7a70cc5",
+      "language_key": "id",
+      "sample_id": "ep23_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_id.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_id.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 23 / Un altro inchino",
+      "filename": "tameshibu_episode23_it.pdf",
+      "pages": 8,
+      "bytes": 13882836,
+      "sha256": "e18a6433be6de6d5423754c440dbe127c7045217e6a6398b679527a631f172e5",
+      "language_key": "it",
+      "sample_id": "ep23_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_it.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_it.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "ja-JP",
+      "title": "ためし部 第２３話　ぺこり、もう一度",
+      "filename": "tameshibu_episode23_ja.pdf",
+      "pages": 8,
+      "bytes": 14101132,
+      "sha256": "4768384833b158bde888a9a43fe396b976a00cd29058816d4cd82dbe13376b73",
+      "language_key": "ja",
+      "sample_id": "ep23_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_ja.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제23화 / 꾸벅, 한 번 더",
+      "filename": "tameshibu_episode23_ko.pdf",
+      "pages": 8,
+      "bytes": 13629936,
+      "sha256": "7e3b35a5af60c4e4d9bfcbf17fa20df1a3fa7fc7f9ec4015d10a17c27132e48e",
+      "language_key": "ko",
+      "sample_id": "ep23_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_ko.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग २३ / फेरि एकपटक शिर झुकाएर",
+      "filename": "tameshibu_episode23_ne.pdf",
+      "pages": 8,
+      "bytes": 17620591,
+      "sha256": "9d044fccacc712c2efd176ca23d1e84bc36ab67a378ffd16242c87a0a29b9520",
+      "language_key": "ne",
+      "sample_id": "ep23_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_ne.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 23 / Mais uma reverência",
+      "filename": "tameshibu_episode23_pt.pdf",
+      "pages": 8,
+      "bytes": 13922121,
+      "sha256": "219cc739f1ca26d7ea1408b62c8ee9c880fef1634a51bd4534435a93d5510cf6",
+      "language_key": "pt",
+      "sample_id": "ep23_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_pt.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 23 / Mais uma reverência",
+      "filename": "tameshibu_episode23_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 13934899,
+      "sha256": "f94706850e2167b7817eaf01f380be15b4d359e70c54c81d5f4b92a9b31b926b",
+      "language_key": "pt_pt",
+      "sample_id": "ep23_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_pt_pt.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 23 / Yuko Pa Ulit",
+      "filename": "tameshibu_episode23_tl.pdf",
+      "pages": 8,
+      "bytes": 13967926,
+      "sha256": "300dccdb3a1864ee564d02bab0c080d055f7258a51462dd1c21bb6bf720e6230",
+      "language_key": "fil",
+      "sample_id": "ep23_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_tl.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 23 / Cúi chào lần nữa",
+      "filename": "tameshibu_episode23_vi.pdf",
+      "pages": 8,
+      "bytes": 17196220,
+      "sha256": "74009bc86b07f0eb8affdc5549a34afdcc2ef47a439d4813cc7e09fb55d9dd17",
+      "language_key": "vi",
+      "sample_id": "ep23_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_vi.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第23话 / 再鞠一躬",
+      "filename": "tameshibu_episode23_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 13792675,
+      "sha256": "0db37875a83f4e376bf1fbf683e0cd45821eddb6eed4eadea80593caec8c5cd9",
+      "language_key": "zh_cn",
+      "sample_id": "ep23_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_cn.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第23話 / 再鞠多次躬",
+      "filename": "tameshibu_episode23_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 17280401,
+      "sha256": "e65e0822ea7044444ed5a86d318e66cd602b00ccf2018470155d8bad8ea6ad69",
+      "language_key": "zh_hk",
+      "sample_id": "ep23_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_hk.pdf"
+    },
+    {
+      "episode": 23,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第23話 / 再鞠一次躬",
+      "filename": "tameshibu_episode23_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 17299377,
+      "sha256": "12422b4b7b06424858a3fa411d8853b22dd5fd376cb2d024193dbafa225e24b2",
+      "language_key": "zh_tw",
+      "sample_id": "ep23_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode23_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode23_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep23-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月15日、第19話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第20話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第21話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第22話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月15日、第19話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第20話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第21話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第22話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第23話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
   "updated_on": "2026-12-19",
-  "latest_release_tag": "manga-pdf-20261219-ep22-v1",
+  "latest_release_tag": "manga-pdf-20261219-ep23-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -10569,6 +11062,10 @@
     },
     {
       "tag": "manga-pdf-20261219-ep22-v1",
+      "pdf_count": 17
+    },
+    {
+      "tag": "manga-pdf-20261219-ep23-v1",
       "pdf_count": 17
     }
   ],

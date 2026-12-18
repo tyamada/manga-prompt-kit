@@ -8,11 +8,17 @@
 
 ### サンプルPDFをダウンロード
 
-『ためし部』第1〜22話を、各話17言語・地域版、計374冊のPDFで配布しています。
+『ためし部』第1〜23話を、各話17言語・地域版、計391冊のPDFで配布しています。
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
+
+### 2026年12月19日 第23話「ぺこり、もう一度」公開
+
+3月前半、卒業式の飾り付けを手伝うためし部。窓辺に置いた紙の花が、こよみにぺこり。先輩にもおじぎでごあいさつしようと、四人は糸を使った仕掛けを試します。 初版は全17言語・地域版です。
+
+[第23話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261219-ep23-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261219-ep23-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261219-ep23-v1)
 
 ### 2026年12月19日 第22話「つづきは、ここ！」公開
 
