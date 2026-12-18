@@ -1,4 +1,14 @@
-# 瀬尾凪　フェーズ3 v1　顔の上下・傾き追従の試作
+# 瀬尾凪　フェーズ3 v1
+
+**現在の制作対象は[新作モデル](original/README.md)**。[通し動画](original/preview/original.mp4) ／ [VTube Studio用ZIP](original/nagi-phase3-v1-VTS.zip)
+
+2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [original/source/build.ps1](original/source/build.ps1) から行う。
+
+---
+
+## 比較専用　旧モデルからの顔追従試作
+
+以下の記録と、この階層の runtime・source・preview・ZIP は旧モデル由来の試作。新作の素材として使用しない。
 
 2026年12月18日　開発版。[制作計画](../../docs/fullbody-new-rig-plan-2026-12-18.md)のうち、顔の上下・傾きと目・眉・口の追従を実装した。[v195](../nagi-fullbody-new-art-v3-tracking-v195/README.md)の編集データの複製から別のモデルを作成し、モデル名・モデルID・ホットキーIDを分けた。既存の配布版やVTube Studioへの登録は変更していない。
 
