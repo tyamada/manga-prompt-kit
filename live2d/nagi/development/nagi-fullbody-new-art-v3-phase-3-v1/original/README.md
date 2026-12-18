@@ -4,6 +4,8 @@
 
 [6動作の通し動画・無音](preview/original.mp4) ／ [動作一覧](preview/actions.png) ／ [6表情](preview/expressions.png) ／ [角度XYZ](preview/angles.png) ／ [VTube Studio用ZIP](nagi-phase3-v1-VTS.zip)
 
+[全身原画v3と新作の待機姿を比較](preview/idle-audit/README.md) ／ [顔の拡大と輪郭](preview/idle-audit/face.png)
+
 ## 新作した範囲
 
 - [全身原画v3の待機姿](../../nagi-fullbody-new-art-v3/art/idle.png)を外見の参考に、[作画用のパス](source/art.py)から顔・髪・制服・手足を新たに描いた。色と線は新作のため原画と細部が異なる。手は休めた形、開いた形、説明用の上向きの形を用意。眉は顔の地色から分離し、閉眼線も独立させた。
