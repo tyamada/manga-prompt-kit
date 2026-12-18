@@ -4,7 +4,7 @@
 
 [比較動画（無音・約12秒）](preview/face-rig/face-yz.mp4) ／ [角度別の比較](preview/face-rig/poses.png) ／ [6モーションの抜粋](preview/face-rig/actions.png) ／ [VTube Studio用の開発版ZIP](nagi-fullbody-new-art-v3-phase-3-v1-VTS.zip)
 
-動画の左はv195、右はフェーズ3 v1。0〜3秒は上下、3〜6秒は傾き、6〜12秒は左右向き・上下・傾きの組み合わせ。左右に同じ入力を与え、まばたきと後半の開口も重ねた。入力は検証用に生成したもので、実カメラ・マイク・VTube Studioでの実機確認は行っていない。
+動画の左はv195、右はフェーズ3 v1。0〜3秒は上下、3〜6秒は傾き、6〜12秒は左右向き・上下・傾きの組み合わせ。左右に同じ入力を与え、まばたきと後半の開口も重ねた。入力は検証用に生成したもので、この動画はCubism Coreで描画した。別途、[Windows版VTube Studioでの追従確認](preview/studio/README.md)と[実機映像](preview/studio/vts-yz.mp4)を収録した。カメラ・マイクは未使用。
 
 ## 実装した構造
 
