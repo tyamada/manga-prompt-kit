@@ -6,8 +6,8 @@
   "repository": "tyamada/manga-prompt-kit",
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
-  "pdf_count": 391,
-  "unique_bytes": 5604399705,
+  "pdf_count": 408,
+  "unique_bytes": 5832189010,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -10958,13 +10958,506 @@
       "published_on": "2026-12-19",
       "release_tag": "manga-pdf-20261219-ep23-v1",
       "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep23-v1/tameshibu_episode23_zh_tw.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "de-DE",
+      "title": "DER PROBIERCLUB / Folge 24 / Wir vier wie immer",
+      "filename": "tameshibu_episode24_de.pdf",
+      "pages": 8,
+      "bytes": 12589941,
+      "sha256": "6d651cee67288333b3f9a996acc1d2e4d8c1ce0b0b99e5fda6a91f056fee01a7",
+      "language_key": "de",
+      "sample_id": "ep24_de",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_de.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_de.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_de.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "en-US",
+      "title": "THE TRY-IT CLUB / Episode 24 / The Usual Four",
+      "filename": "tameshibu_episode24_en.pdf",
+      "pages": 8,
+      "bytes": 12568697,
+      "sha256": "af169f37ef793c911901270e139d38fca35836d3cb39039301f6cfd4c199cd6b",
+      "language_key": "en",
+      "sample_id": "ep24_en",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_en.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_en.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_en.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "es-ES",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 24 / Las cuatro de siempre",
+      "filename": "tameshibu_episode24_es.pdf",
+      "pages": 8,
+      "bytes": 12597055,
+      "sha256": "906dda9e4269a4237570932c529fa8c4c4ab35bc65105115ab05452dd073d2ac",
+      "language_key": "es",
+      "sample_id": "ep24_es",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_es.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_es.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_es.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "es-419",
+      "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 24 / Las cuatro de siempre",
+      "filename": "tameshibu_episode24_es_419.pdf",
+      "pages": 8,
+      "bytes": 12595399,
+      "sha256": "835c329168c22aa8f2405933c47bd2a8c374b09e6c52126c55812c40dd693a9e",
+      "language_key": "es_419",
+      "sample_id": "ep24_es_419",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_es_419.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_es_419.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_es_419.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "fr-FR",
+      "title": "LE CLUB DES ESSAIS / Épisode 24 / Les quatre, comme toujours",
+      "filename": "tameshibu_episode24_fr.pdf",
+      "pages": 8,
+      "bytes": 12658282,
+      "sha256": "0eeeeb46be86a3a0f07ee265f216241b9c8162342d900a3a8a34f3811513952d",
+      "language_key": "fr",
+      "sample_id": "ep24_fr",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_fr.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_fr.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_fr.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "id-ID",
+      "title": "KLUB COBA-COBA / Episode 24 / Empat Seperti Biasa",
+      "filename": "tameshibu_episode24_id.pdf",
+      "pages": 8,
+      "bytes": 12646096,
+      "sha256": "3dbac9f2f7442c269e45870e5ab02c41fb48b71457a2006117bd598cf38c9bb7",
+      "language_key": "id",
+      "sample_id": "ep24_id",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_id.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_id.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_id.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "it-IT",
+      "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 24 / Le quattro di sempre",
+      "filename": "tameshibu_episode24_it.pdf",
+      "pages": 8,
+      "bytes": 12604580,
+      "sha256": "124bc0e3bffc1a72e76a176eb5c8db36f618321b39d73c68e1ea1a5ec47f5bcd",
+      "language_key": "it",
+      "sample_id": "ep24_it",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_it.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_it.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_it.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "ja-JP",
+      "title": "ためし部 第２４話　いつもの四人",
+      "filename": "tameshibu_episode24_ja.pdf",
+      "pages": 8,
+      "bytes": 12752040,
+      "sha256": "c890338d71fba64f9b0b9de7164eae116c939e5245a2f6d978e544a9e6779a21",
+      "language_key": "ja",
+      "sample_id": "ep24_ja",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_ja.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_ja.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_ja.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "ko-KR",
+      "title": "해봄부 / 제24화 / 우리다운 네 사람",
+      "filename": "tameshibu_episode24_ko.pdf",
+      "pages": 8,
+      "bytes": 12279251,
+      "sha256": "94d77ef598bbb1cf3d634f427de508e2fe579eb9ad42cfc99011d7858de4b7d0",
+      "language_key": "ko",
+      "sample_id": "ep24_ko",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_ko.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_ko.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_ko.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "ne-NP",
+      "title": "प्रयोग क्लब / भाग २४ / सधैँझैँ हामी चार जना",
+      "filename": "tameshibu_episode24_ne.pdf",
+      "pages": 8,
+      "bytes": 16307831,
+      "sha256": "fd5d9ed85f8cd074eeda13276558807cbe2906c930200152bc7be84144217169",
+      "language_key": "ne",
+      "sample_id": "ep24_ne",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_ne.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_ne.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_ne.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "pt-BR",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 24 / As quatro de sempre",
+      "filename": "tameshibu_episode24_pt.pdf",
+      "pages": 8,
+      "bytes": 12580357,
+      "sha256": "4d21aef0e4e426de088fba1215e21bf068d9646c02e9a0a6c940945ad7b2a309",
+      "language_key": "pt",
+      "sample_id": "ep24_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_pt.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "pt-PT",
+      "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 24 / As quatro de sempre",
+      "filename": "tameshibu_episode24_pt_pt.pdf",
+      "pages": 8,
+      "bytes": 12580128,
+      "sha256": "70a999c40514e9b93f890ab5f01409ac003c64605cfe1c437d45f9c82ed2a617",
+      "language_key": "pt_pt",
+      "sample_id": "ep24_pt_pt",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_pt_pt.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_pt_pt.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_pt_pt.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "fil-PH",
+      "title": "CLUB NG MGA PAGSUBOK / Kabanata 24 / Tayong Apat Gaya ng Dati",
+      "filename": "tameshibu_episode24_tl.pdf",
+      "pages": 8,
+      "bytes": 12678467,
+      "sha256": "98e3e4d46a2834a54fa9c99c1be0b7ad617c07732c9963fa5e2d1b1fb9879d99",
+      "language_key": "fil",
+      "sample_id": "ep24_fil",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_tl.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_tl.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_tl.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "vi-VN",
+      "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 24 / Bốn Đứa Như Mọi Khi",
+      "filename": "tameshibu_episode24_vi.pdf",
+      "pages": 8,
+      "bytes": 15881888,
+      "sha256": "65e595d02bae4fd129ae877094b4c8b086c8530f6286dc1fdfccdee73f3919ef",
+      "language_key": "vi",
+      "sample_id": "ep24_vi",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_vi.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_vi.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_vi.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "zh-Hans-CN",
+      "title": "试试社 / 第24话 / 熟悉的四个人",
+      "filename": "tameshibu_episode24_zh_cn.pdf",
+      "pages": 8,
+      "bytes": 12473792,
+      "sha256": "e5a2c74d4841242865a3fa6005a213f3b9ab789f86c761e16e5381741b67718c",
+      "language_key": "zh_cn",
+      "sample_id": "ep24_zh_cn",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_cn.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_cn.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_cn.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "zh-Hant-HK",
+      "title": "試試社 / 第24話 / 熟悉的四個人",
+      "filename": "tameshibu_episode24_zh_hk.pdf",
+      "pages": 8,
+      "bytes": 16003535,
+      "sha256": "5730ee1a5da289edd74144a836e6f7fcd1a795d1683f3f18e74d54dc345f976e",
+      "language_key": "zh_hk",
+      "sample_id": "ep24_zh_hk",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_hk.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_hk.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_hk.pdf"
+    },
+    {
+      "episode": 24,
+      "locale": "zh-Hant-TW",
+      "title": "試試社 / 第24話 / 熟悉的四個人",
+      "filename": "tameshibu_episode24_zh_tw.pdf",
+      "pages": 8,
+      "bytes": 15991966,
+      "sha256": "010380b8707baf0fac7b256d56587b3740bb325047cb3901a580ebdfd5984e6b",
+      "language_key": "zh_tw",
+      "sample_id": "ep24_zh_tw",
+      "license": "CC-BY-4.0",
+      "status": "published_new_repository_release",
+      "legacy": [
+        {
+          "repository": "tyamada/MihirakiPDFViewer_Android",
+          "filename": "tameshibu_episode24_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_tw.pdf"
+        },
+        {
+          "repository": "tyamada/MihirakiPDFUtility_Android",
+          "filename": "tameshibu_episode24_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_tw.pdf"
+        }
+      ],
+      "edition": "2026-12-19 初版",
+      "published_on": "2026-12-19",
+      "release_tag": "manga-pdf-20261219-ep24-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_tw.pdf"
     }
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月15日、第19話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第20話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第21話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第22話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第23話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月15日、第19話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第20話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第21話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第22話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第23話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第24話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
   "updated_on": "2026-12-19",
-  "latest_release_tag": "manga-pdf-20261219-ep23-v1",
+  "latest_release_tag": "manga-pdf-20261219-ep24-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -11066,6 +11559,10 @@
     },
     {
       "tag": "manga-pdf-20261219-ep23-v1",
+      "pdf_count": 17
+    },
+    {
+      "tag": "manga-pdf-20261219-ep24-v1",
       "pdf_count": 17
     }
   ],

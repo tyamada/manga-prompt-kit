@@ -8,11 +8,17 @@
 
 ### サンプルPDFをダウンロード
 
-『ためし部』第1〜23話を、各話17言語・地域版、計391冊のPDFで配布しています。
+『ためし部』第1〜24話を、各話17言語・地域版、計408冊のPDFで配布しています。
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
+
+### 2026年12月19日 第24話「いつもの四人」公開
+
+3月後半、修了式の日。高校一年生最後の記念に、いつもの四人で写真を撮りたいこよみ。セルフタイマーを使ってみたら、今度は机が主役に。四人らしい一枚は撮れるのでしょうか。 初版は全17言語・地域版です。
+
+[第24話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261219-ep24-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261219-ep24-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261219-ep24-v1)
 
 ### 2026年12月19日 第23話「ぺこり、もう一度」公開
 
