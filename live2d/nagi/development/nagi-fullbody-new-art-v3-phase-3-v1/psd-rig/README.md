@@ -38,3 +38,5 @@ Xは−16から＋16まで4刻み、Y・Zは各±7、斜め2方向の計15姿勢
 [source/build.ps1](source/build.ps1) に CubismApp（Cubism Editor 5.3のapp）、Scratch（未作成の外部作業先）、jdk（javac）、py、ff（FFmpeg）を指定。JDK 17、Python、NumPy、Pillow、psd-tools、メイリオが必要。開発版のCMO3、runtime、検査データとZIPを更新する。Cubismライブラリは同梱しない。
 
 瀬尾凪 ／ こまいろ日和・校内くらし試作部 ／ [CC BY 4.0](../../../LICENSE.md)。全身原画v3とフェーズ3の補完素材をモデル化。後ろ髪の奥面の生成経緯は素材分け・補完PSDの記録を参照。
+
+[全567コマの原画比較と切替検査](preview/frame-audit/README.md) ／ [フレーム比較画面](preview/frame-audit/index.html)
