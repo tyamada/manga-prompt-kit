@@ -1,6 +1,8 @@
 # 瀬尾凪　フェーズ3 v1
 
-**現在の制作対象は[原画PSD・袖の陰影・手の開き調整版](psd-drape/README.md)**。[通し動画](psd-drape/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-drape/nagi-phase3-v1-drape-VTS.zip) ／ [腕・手と前腕の奥行き](psd-drape/preview/frame-audit/arms/README.md)
+**現在の制作対象は[原画PSD・前腕の奥行き・袖の丸み調整版](psd-round/README.md)**。[通し動画](psd-round/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-round/nagi-phase3-v1-round-VTS.zip) ／ [腕・手と前腕の奥行き](psd-round/preview/frame-audit/arms/README.md)
+
+[原画PSD・袖の陰影・手の開き調整版](psd-drape/README.md)。[通し動画](psd-drape/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-drape/nagi-phase3-v1-drape-VTS.zip) ／ [腕・手と前腕の奥行き](psd-drape/preview/frame-audit/arms/README.md)
 
 [原画PSD・肘・袖口調整版](psd-crease/README.md)。[通し動画](psd-crease/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-crease/nagi-phase3-v1-crease-VTS.zip) ／ [腕・手と前腕の奥行き](psd-crease/preview/frame-audit/arms/README.md)
 
@@ -38,7 +40,7 @@
 
 [組み込み前の新作](original/README.md) ／ [通し動画](original/preview/original.mp4) ／ [VTube Studio用ZIP](original/nagi-phase3-v1-VTS.zip)
 
-2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-drape/source/build.ps1](psd-drape/source/build.ps1) から行う。
+2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-round/source/build.ps1](psd-round/source/build.ps1) から行う。
 
 ---
 
