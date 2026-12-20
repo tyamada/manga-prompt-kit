@@ -1,6 +1,8 @@
 # 瀬尾凪　フェーズ3 v1
 
-**現在の制作対象は[原画PSD・細部調整版](psd-detail/README.md)**。[通し動画](psd-detail/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-detail/nagi-phase3-v1-detail-VTS.zip) ／ [全567コマの原画比較](psd-detail/preview/frame-audit/index.html)
+**現在の制作対象は[原画PSD・動作補間版](psd-flow/README.md)**。[通し動画](psd-flow/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-flow/nagi-phase3-v1-flow-VTS.zip) ／ [全567コマの原画比較](psd-flow/preview/frame-audit/index.html)
+
+[細部調整版](psd-detail/README.md) ／ [通し動画](psd-detail/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-detail/nagi-phase3-v1-detail-VTS.zip) ／ [全567コマの原画比較](psd-detail/preview/frame-audit/index.html)
 
 [遠近調整版](psd-depth/README.md) ／ [通し動画](psd-depth/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-depth/nagi-phase3-v1-depth-VTS.zip) ／ [全567コマの原画比較](psd-depth/preview/frame-audit/index.html)
 
@@ -12,7 +14,7 @@
 
 [組み込み前の新作](original/README.md) ／ [通し動画](original/preview/original.mp4) ／ [VTube Studio用ZIP](original/nagi-phase3-v1-VTS.zip)
 
-2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-detail/source/build.ps1](psd-detail/source/build.ps1) から行う。
+2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-flow/source/build.ps1](psd-flow/source/build.ps1) から行う。
 
 ---
 
