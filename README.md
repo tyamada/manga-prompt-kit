@@ -14,6 +14,12 @@
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
 
+### 2026年12月20日 第7〜9話 更新版を公開
+
+第7話「願いごとの表と裏」と第8話「夏休みの持ち帰り便」の表紙と最終ページの着色を見直しました。第9話「セミ待ち、三秒」は版表示のみの更新です。各17言語・地域版、計51冊です。
+
+[第7〜9話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261220-ep7-9-color-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261220-ep7-9-color-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261220-ep7-9-color-v1)
+
 ### 2026年12月20日 第4〜6話 着色修正版を公開
 
 「風と、なかよく。」「一滴ぶんの休憩」「雨あがりの矢印」の表紙と最終ページの着色を見直しました。各17言語・地域版、計51冊です。
