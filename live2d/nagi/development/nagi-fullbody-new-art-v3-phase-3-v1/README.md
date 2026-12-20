@@ -1,6 +1,8 @@
 # 瀬尾凪　フェーズ3 v1
 
-**現在の制作対象は[原画PSD・おじぎ・目幅再調整版](psd-focus/README.md)**。[通し動画](psd-focus/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-focus/nagi-phase3-v1-focus-VTS.zip) ／ [お礼](psd-focus/preview/frame-audit/bow/README.md) ／ [目幅](psd-focus/preview/frame-audit/eyes/README.md) ／ [腕と手](psd-focus/preview/frame-audit/arms/README.md)
+**現在の制作対象は[原画PSD・腕・手調整版](psd-reach/README.md)**。[通し動画](psd-reach/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-reach/nagi-phase3-v1-reach-VTS.zip) ／ [腕と手の再比較](psd-reach/preview/frame-audit/arms/README.md)
+
+[おじぎ・目幅再調整版](psd-focus/README.md) ／ [通し動画](psd-focus/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-focus/nagi-phase3-v1-focus-VTS.zip) ／ [お礼](psd-focus/preview/frame-audit/bow/README.md) ／ [目幅](psd-focus/preview/frame-audit/eyes/README.md) ／ [腕と手](psd-focus/preview/frame-audit/arms/README.md)
 
 [おじぎ調整版](psd-dip/README.md) ／ [通し動画](psd-dip/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-dip/nagi-phase3-v1-dip-VTS.zip) ／ [お礼の比較](psd-dip/preview/frame-audit/bow/README.md) ／ [目幅の比較](psd-dip/preview/frame-audit/eyes/README.md)
 
@@ -28,7 +30,7 @@
 
 [組み込み前の新作](original/README.md) ／ [通し動画](original/preview/original.mp4) ／ [VTube Studio用ZIP](original/nagi-phase3-v1-VTS.zip)
 
-2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-focus/source/build.ps1](psd-focus/source/build.ps1) から行う。
+2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-reach/source/build.ps1](psd-reach/source/build.ps1) から行う。
 
 ---
 
