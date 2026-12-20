@@ -1,0 +1,47 @@
+{
+  "art_vs_model": {
+    "mean": 0.09708709716796875,
+    "maximum": 11,
+    "changed": 64385,
+    "over10": 1
+  },
+  "filled_vs_model": {
+    "mean": 0.009633382161458334,
+    "maximum": 4,
+    "changed": 12674,
+    "over10": 0
+  },
+  "face": {
+    "mean": 0.44727409922656103,
+    "maximum": 2,
+    "changed": 5039,
+    "over10": 0
+  },
+  "eyes": {
+    "mean": 0.207010582010582,
+    "maximum": 2,
+    "changed": 939,
+    "over10": 0
+  },
+  "head": {
+    "mean": 0.38828616352201256,
+    "maximum": 4,
+    "changed": 10411,
+    "over10": 0
+  },
+  "shirt": {
+    "mean": 0.36178311275264186,
+    "maximum": 4,
+    "changed": 12859,
+    "over10": 0
+  },
+  "legs": {
+    "mean": 0.053826314432040084,
+    "maximum": 10,
+    "changed": 8234,
+    "over10": 0
+  },
+  "psd_layers": 131,
+  "mesh_count": 160,
+  "psd_sha256": "13756204fc53847c259fbbe9ec66a0c90df0656609b27156106c9527855a0f67"
+}
