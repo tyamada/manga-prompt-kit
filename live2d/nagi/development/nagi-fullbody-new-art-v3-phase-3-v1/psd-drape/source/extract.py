@@ -1,0 +1,140 @@
+from pathlib import Path
+import csv, sys, subprocess
+from psd_tools import PSDImage
+root=Path(__file__).resolve().parents[2]/'original'
+w=Path(sys.argv[1])
+# Reuse only parameter definitions and the unused opposite-side palm control from this phase.
+subprocess.run([sys.executable,'-B',root/'source/art.py',w],check=True)
+rows=[s for s in (w/'draw.txt').read_text().splitlines() if s.startswith('PalmL|')]
+assert len(rows)==1
+(w/'draw.txt').write_text('\n'.join(rows))
+fill=root/'parts-v3-fill'
+with (fill/'supplements.csv').open() as f:owner={r['layer']:r['moves_with'] for r in csv.DictReader(f)}
+psd=PSDImage.open(fill/'nagi-v3-underpaint.psd')
+assert len(psd)==131 and len(owner)==52
+data=[]
+for i,p in enumerate(psd,1):
+    n=p.name
+    tile=p.topil()
+    tile.save(w/(n+'.png'))
+    data.append(f'{n} {owner.get(n,n)} {p.left} {p.top} {tile.width} {tile.height} {i} {int(p.visible)}')
+(w/'layers.txt').write_text('\n'.join(data))
+# Recompose only the neutral contact edges of the underpaint in the new order.
+# For a foreground alpha a and hair alpha h, the equivalent foreground
+# colour is (1-h)*skin + h*hair when the order is reversed.
+import numpy as np
+from PIL import Image
+for target in ('Add_Skin','Add_EarRim_L','Add_EarRim_R'):
+    foreground=next(p for p in psd if p.name==target)
+    img=foreground.topil().convert('RGBA')
+    edge=Image.new('RGBA',img.size)
+    for layer in psd:
+        if layer.name.startswith(('Hair_Fall_', 'Add_LockJoin_')):
+            edge.alpha_composite(layer.topil().convert('RGBA'),(layer.left-foreground.left,layer.top-foreground.top))
+    mat=np.array(img)
+    hair=np.asarray(edge,dtype=float)
+    h=hair[:,:,3:]/255
+    mat[:,:,:3]=np.where(mat[:,:,3:]>0,np.rint(mat[:,:,:3]*(1-h)+h*hair[:,:,:3]),mat[:,:,:3])
+    # Keep three dark outline contacts opaque to avoid double rounding of 8-bit alpha.
+    if target=='Add_Skin':
+        for x,y in [(358,174),(355,179),(354,180)]:
+            mat[y-foreground.top,x-foreground.left,3]=255
+    Image.fromarray(mat).save(w/(target+'.png'))
+with (w/'parameters.txt').open('a') as f:f.write('\nReveal 0 1 0\n')
+with (w/'parameters.txt').open('a') as f:f.write('DepthR 0 1 0\nDepthL 0 1 0\nSeparate 0 1 0\n')
+
+# Isolate the painted hands from the full-body v3 key illustrations.
+from PIL import Image,ImageDraw
+import numpy as np
+def isolate(name,src,anchor,quarter,polygon):
+    art=Image.open(root.parents[1]/'nagi-fullbody-new-art-v3/art'/(src+'.png')).convert('RGBA')
+    mask=Image.new('L',art.size)
+    ImageDraw.Draw(mask).polygon(polygon,fill=255)
+    rgba=np.array(art)
+    rgba[:,:,3]=np.minimum(rgba[:,:,3],np.array(mask))
+    x,y=anchor
+    pad=Image.fromarray(rgba).crop((x-100,y-100,x+100,y+100))
+    pad=pad.rotate(quarter*90)
+    tile=pad.crop((48,86,152,194))
+    if name=='PalmR':
+        import cv2
+        a=np.array(tile)
+        _,lab,stats,_=cv2.connectedComponentsWithStats(np.uint8(a[:,:,3]>24))
+        group=1+stats[1:,4].argmax()
+        keep=cv2.dilate(np.uint8(lab==group),np.ones((3,3),np.uint8))
+        a[:,:,3]*=keep
+        tile=Image.fromarray(a)
+    tile.save(w/(name+'.png'))
+isolate('PalmR','wave-03',(206,269),2,[(154,178),(237,178),(244,225),(241,235),(222,258),(217,268),(207,271),(197,271),(192,262),(154,240)])
+isolate('OfferPalm','explain-03',(211,374),1,[(128,349),(190,349),(202,361),(209,365),(214,373),(214,381),(207,386),(193,395),(136,402)])
+isolate('ThanksR','bow-03',(275,500),0,[(265,501),(275,502),(285,499),(294,518),(294,551),(290,552),(287,548),(290,571),(283,576),(274,562),(266,535)])
+isolate('ThanksL','bow-03',(361,500),0,[(351,499),(362,502),(371,501),(372,534),(365,557),(353,575),(347,570),(349,546),(345,552),(342,550),(342,517)])
+with (w/'parameters.txt').open('a') as par:par.write('UpperR 0 1 0\nUpperL 0 1 0\n')
+with (w/'parameters.txt').open('a') as par:par.write('Fan 0 1 0\n')
+
+with (w/'parameters.txt').open('a') as par:par.write('LevelR -1 1 0\nLevelL -1 1 0\nLevelLip -1 1 0\n')
+
+with (w/'parameters.txt').open('a') as par:par.write('LockCarry -1 1 0\nLockCurve 0 1 0\n')
+with (w/'parameters.txt').open('a') as par:par.write('HeadDip 0 1 0\n')
+
+with (w/'parameters.txt').open('a') as par:par.write('Fold 0 1 0\n')
+with (w/'parameters.txt').open('a') as par:par.write('Reach 0 1 0\n')
+
+# Palm facing the camera, cut from the same full-body drawing as the reference.
+isolate('FrontPalm','explain-02',(203,363),1,[(158,319),(176,320),(194,340),(200,347),(206,358),(208,366),(205,373),(196,379),(196,392),(156,392)])
+with (w/'parameters.txt').open('a') as par:par.write('Front 0 1 0\n')
+# Map source illustrations to the reference chart, then isolate the hand
+# with a skin/ink matte. No previous model meshes or motion curves are used.
+import cv2 as cv
+sys.path.insert(0,str(root.parents[1]/'nagi-fullbody-new-art-v3-tracking-v179/preview/continuity-audit'))
+from audit import art,refs,phase
+def hand_tile(name,i,cx,cy,rot,clip):
+    pic=art(refs[i][0][1],phase(i))
+    pic=cv.warpAffine(pic,np.float32([[16/15,0,-64/3],[0,16/15,0]]),(640,1024))
+    b,g,r=pic.astype(np.int16).transpose(2,0,1)
+    alpha=np.uint8(np.clip((r-b-1)*26,0,255))
+    area=np.zeros_like(alpha)
+    cv.fillPoly(area,[np.int32(clip)],255)
+    mask=cv.bitwise_and(alpha,area)
+    mat=cv.getRotationMatrix2D((cx,cy),rot,1)
+    mat[:,2]+=[52-cx,14-cy]
+    tile=cv.warpAffine(np.dstack((pic,mask)),mat,(104,108))
+    if name=='SpreadHand':
+        rgb=tile[:,:,:3]
+        tile[:,:,:3]=cv.addWeighted(rgb,1.65,cv.GaussianBlur(rgb,(3,3),.8),-.65,0)
+    cv.imwrite(str(w/(name+'.png')),tile)
+hand_tile('NarrowHand',51,150,379,53,[(96,426),(99,407),(138,374),(143,374),(151,374),(159,382),(156,398),(122,424)])
+hand_tile('ReleaseHand',137,187,356,107,[(103,353),(127,317),(166,323),(193,341),(194,365),(176,381),(108,382)])
+hand_tile('CurlHand',135,199,361,95,[(134,365),(146,318),(182,325),(208,350),(209,374),(171,401),(133,389)])
+hand_tile('SpreadHand',132,201,364,75,[(145,383),(157,321),(186,336),(201,349),(207,360),(206,375),(184,398),(152,396)])
+import shutil
+shutil.copyfile(w/'NarrowHand.png',w/'OpeningOffer.png')
+
+# Sleeve folds in the local coordinates of the rotating joint.
+def cloth(name,i,center,angle,poly,edge):
+    p=refs[i][0][1]
+    if i==130:
+        rgba=cv.imread(str(p),-1)
+        pic=rgba[:,:,:3]
+    else:
+        pic=cv.warpAffine(art(p,phase(i)),np.float32([[16/15,0,-64/3],[0,16/15,0]]),(640,1024))
+    region=np.zeros(pic.shape[:2],np.uint8)
+    cv.fillPoly(region,[np.int32(poly)],255)
+    if i==130:
+        region[(rgba[:,:,3]<210)|(pic[:,:,0]<96)|(pic[:,:,2]>pic[:,:,0]+12.)]=0
+    else:
+        region[(pic[:,:,1]>233)|(pic[:,:,0]<107)]=0
+    mask=np.uint8(255*np.clip(cv.distanceTransform(region,cv.DIST_L2,5)/edge,0,1))
+    if i==39:
+        # Keep dark fold lines and the lower sleeve shadow legible at runtime scale.
+        pic=cv.addWeighted(pic,1.5,cv.GaussianBlur(pic,(3,3),.8),-.5,0)
+    mat=cv.getRotationMatrix2D(center,angle,1)
+    mat[:,2]+=np.array([48,48])-center
+    tile=cv.warpAffine(np.dstack((pic,mask)),mat,(96,96))
+    cv.imwrite(str(w/(name+'.png')),tile)
+cloth('WaveFold',51,(214,329),40,[(183,329),(195,319),(214,311),(228,310),(235,317),(229,333),(217,343),(198,361),(183,364),(168,349)],7)
+cloth('BentFold',39,(192,339),-29,[(172,343),(176,321),(196,300),(217,289),(233,311),(222,333),(216,345),(222,373),(205,382),(190,369)],4)
+cloth('RoundCuff',130,(203,363),72,[(191,337),(207,331),(223,336),(234,350),(237,366),(227,378),(210,387),(193,379),(202,374),(207,368),(207,360),(202,349),(192,345)],3)
+with (w/'parameters.txt').open('a') as par:
+    par.write('CuffEase -1 1 0\n')
+    for n in ('WaveFold','BentFold','RoundCuff','Uncurl','SleeveTuck'):par.write(n+' 0 1 0\n')
