@@ -1,6 +1,8 @@
 # 瀬尾凪　フェーズ3 v1
 
-**現在の制作対象は[原画PSD・袖の輪郭・関節位置調整版](psd-contour/README.md)**。[通し動画](psd-contour/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-contour/nagi-phase3-v1-contour-VTS.zip) ／ [腕・手とウエストの比較](psd-contour/preview/frame-audit/arms/README.md)
+**現在の制作対象は[原画PSD・上腕・前腕の奥行きと袖幅調整版](psd-sleeve-depth/README.md)**。[通し動画](psd-sleeve-depth/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-sleeve-depth/nagi-phase3-v1-sleeve-depth-VTS.zip) ／ [腕・手とウエストの比較](psd-sleeve-depth/preview/frame-audit/arms/README.md)
+
+[原画PSD・袖の輪郭・関節位置調整版](psd-contour/README.md)。[通し動画](psd-contour/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-contour/nagi-phase3-v1-contour-VTS.zip) ／ [腕・手とウエストの比較](psd-contour/preview/frame-audit/arms/README.md)
 
 [原画PSD・腕・手の再調整版](psd-fit/README.md)。[通し動画](psd-fit/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-fit/nagi-phase3-v1-fit-VTS.zip) ／ [腕・手とウエストの比較](psd-fit/preview/frame-audit/arms/README.md)
 
@@ -48,7 +50,7 @@
 
 [組み込み前の新作](original/README.md) ／ [通し動画](original/preview/original.mp4) ／ [VTube Studio用ZIP](original/nagi-phase3-v1-VTS.zip)
 
-2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-contour/source/build.ps1](psd-contour/source/build.ps1) から行う。
+2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-sleeve-depth/source/build.ps1](psd-sleeve-depth/source/build.ps1) から行う。
 
 ---
 
