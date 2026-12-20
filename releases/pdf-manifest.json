@@ -7,7 +7,7 @@
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
   "pdf_count": 408,
-  "unique_bytes": 5168133589,
+  "unique_bytes": 5154209617,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -7409,10 +7409,10 @@
       "episode": 16,
       "locale": "de-DE",
       "title": "DER PROBIERCLUB / Folge 16 / Es sollte nur eins sein",
-      "filename": "tameshibu_episode16_de.pdf",
+      "filename": "tameshibu_episode16_2_de.pdf",
       "pages": 8,
-      "bytes": 12547943,
-      "sha256": "359a2b87b2ceefb1efcc13b7d95d4649221be6ed66bde6cacfd2f2684bec8985",
+      "bytes": 12106536,
+      "sha256": "daf58c54d88fb9fad59f1e2067cd88416e21319df7e631a43e1057b638fec580",
       "language_key": "de",
       "sample_id": "ep16_de",
       "license": "CC-BY-4.0",
@@ -7420,28 +7420,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_de.pdf"
+          "filename": "tameshibu_episode16_2_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_de.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_de.pdf"
+          "filename": "tameshibu_episode16_2_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_de.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_de.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_de.pdf"
     },
     {
       "episode": 16,
       "locale": "en-US",
       "title": "THE TRY-IT CLUB / Episode 16 / It Was Supposed to Be One",
-      "filename": "tameshibu_episode16_en.pdf",
+      "filename": "tameshibu_episode16_2_en.pdf",
       "pages": 8,
-      "bytes": 12505092,
-      "sha256": "b0be91a39aabf9aeb58278484dce5a34371f9f0963f52e1d1eef11d37670aacd",
+      "bytes": 12063556,
+      "sha256": "2276e7f0bddd06551ed37aff5d716d3c3abb63ce03f0aca48231a9261698d935",
       "language_key": "en",
       "sample_id": "ep16_en",
       "license": "CC-BY-4.0",
@@ -7449,28 +7449,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_en.pdf"
+          "filename": "tameshibu_episode16_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_en.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_en.pdf"
+          "filename": "tameshibu_episode16_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_en.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_en.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_en.pdf"
     },
     {
       "episode": 16,
       "locale": "es-ES",
       "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 16 / Se suponía que era una",
-      "filename": "tameshibu_episode16_es.pdf",
+      "filename": "tameshibu_episode16_2_es.pdf",
       "pages": 8,
-      "bytes": 12607416,
-      "sha256": "de816a8e8957f04578734fe30274fdcf7fcf75077458f38c57a879b7badc26ab",
+      "bytes": 12165932,
+      "sha256": "22ae7c8a985cc93ef99f09330aecee56bb712cb738cbd87390486624c4728631",
       "language_key": "es",
       "sample_id": "ep16_es",
       "license": "CC-BY-4.0",
@@ -7478,28 +7478,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_es.pdf"
+          "filename": "tameshibu_episode16_2_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_es.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_es.pdf"
+          "filename": "tameshibu_episode16_2_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_es.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_es.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_es.pdf"
     },
     {
       "episode": 16,
       "locale": "es-419",
       "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 16 / Se suponía que era una",
-      "filename": "tameshibu_episode16_es_419.pdf",
+      "filename": "tameshibu_episode16_2_es_419.pdf",
       "pages": 8,
-      "bytes": 12584760,
-      "sha256": "61696619b634aaadfcbcf4d33b53b39a529485380f29ec879019b0107ddef4fc",
+      "bytes": 12143294,
+      "sha256": "91407e65f8deef33e860fc943361c20c797b6943594279a7709f2da3eb021356",
       "language_key": "es_419",
       "sample_id": "ep16_es_419",
       "license": "CC-BY-4.0",
@@ -7507,28 +7507,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_es_419.pdf"
+          "filename": "tameshibu_episode16_2_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_es_419.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_es_419.pdf"
+          "filename": "tameshibu_episode16_2_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_es_419.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_es_419.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_es_419.pdf"
     },
     {
       "episode": 16,
       "locale": "fr-FR",
       "title": "LE CLUB DES ESSAIS / Épisode 16 / Il ne devait y en avoir qu’une",
-      "filename": "tameshibu_episode16_fr.pdf",
+      "filename": "tameshibu_episode16_2_fr.pdf",
       "pages": 8,
-      "bytes": 12599263,
-      "sha256": "4df6f819d744467eff259439d2e4e3e1229c4d31e4f6d3e9a0f60e56d90845eb",
+      "bytes": 12157711,
+      "sha256": "39bb105a7fd91f19c36c41a0444379de866fa9ad674b4ca171057c34ed7539bc",
       "language_key": "fr",
       "sample_id": "ep16_fr",
       "license": "CC-BY-4.0",
@@ -7536,28 +7536,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_fr.pdf"
+          "filename": "tameshibu_episode16_2_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_fr.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_fr.pdf"
+          "filename": "tameshibu_episode16_2_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_fr.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_fr.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_fr.pdf"
     },
     {
       "episode": 16,
       "locale": "id-ID",
       "title": "KLUB COBA-COBA / Episode 16 / Padahal Cuma Mau Satu",
-      "filename": "tameshibu_episode16_id.pdf",
+      "filename": "tameshibu_episode16_2_id.pdf",
       "pages": 8,
-      "bytes": 12615398,
-      "sha256": "13e78c7cb47a51a1b01ebb921c95a9840ea5e3ecd27ea1b54ad631a95cab12a6",
+      "bytes": 12173878,
+      "sha256": "032f3c62b1f6a3539a9c16c915dcf6c5719874c8ed8587e7a6f03cf54fa1b70a",
       "language_key": "id",
       "sample_id": "ep16_id",
       "license": "CC-BY-4.0",
@@ -7565,28 +7565,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_id.pdf"
+          "filename": "tameshibu_episode16_2_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_id.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_id.pdf"
+          "filename": "tameshibu_episode16_2_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_id.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_id.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_id.pdf"
     },
     {
       "episode": 16,
       "locale": "it-IT",
       "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 16 / Doveva essere uno solo",
-      "filename": "tameshibu_episode16_it.pdf",
+      "filename": "tameshibu_episode16_2_it.pdf",
       "pages": 8,
-      "bytes": 12523193,
-      "sha256": "6468f95d3b815f743f9a18eebfd503654c4fdee41137172d913699a6aef45e08",
+      "bytes": 12081474,
+      "sha256": "764edfc4b20b50de385cbcc5801d0864de531025007135f5c69c03467e1228e8",
       "language_key": "it",
       "sample_id": "ep16_it",
       "license": "CC-BY-4.0",
@@ -7594,28 +7594,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_it.pdf"
+          "filename": "tameshibu_episode16_2_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_it.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_it.pdf"
+          "filename": "tameshibu_episode16_2_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_it.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_it.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_it.pdf"
     },
     {
       "episode": 16,
       "locale": "ja-JP",
       "title": "ためし部 第１６話　一枚のはず",
-      "filename": "tameshibu_episode16_ja.pdf",
+      "filename": "tameshibu_episode16_2_ja.pdf",
       "pages": 8,
-      "bytes": 12697971,
-      "sha256": "5e44356fe3149a8c37d7c49baeacf977729cf1826bc678bc79a3fa5e89dddbc0",
+      "bytes": 12247787,
+      "sha256": "c997ec51c1af392ec2ebcd902e08500916a05e8e5de0f4e537e37e49db9b918a",
       "language_key": "ja",
       "sample_id": "ep16_ja",
       "license": "CC-BY-4.0",
@@ -7623,28 +7623,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_ja.pdf"
+          "filename": "tameshibu_episode16_2_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_ja.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_ja.pdf"
+          "filename": "tameshibu_episode16_2_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_ja.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_ja.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_ja.pdf"
     },
     {
       "episode": 16,
       "locale": "ko-KR",
       "title": "해봄부 / 제16화 / 한 장인 줄 알았는데",
-      "filename": "tameshibu_episode16_ko.pdf",
+      "filename": "tameshibu_episode16_2_ko.pdf",
       "pages": 8,
-      "bytes": 12099210,
-      "sha256": "d3ce421019d5963a3f3689b8bf0696db9100547b4741190a7f0297d4fe2c7989",
+      "bytes": 11657865,
+      "sha256": "af3739feee0c9c879d1aa200172187f122665e03367e719458ad2969778471a3",
       "language_key": "ko",
       "sample_id": "ep16_ko",
       "license": "CC-BY-4.0",
@@ -7652,28 +7652,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_ko.pdf"
+          "filename": "tameshibu_episode16_2_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_ko.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_ko.pdf"
+          "filename": "tameshibu_episode16_2_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_ko.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_ko.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_ko.pdf"
     },
     {
       "episode": 16,
       "locale": "ne-NP",
       "title": "प्रयोग क्लब / भाग १६ / एउटा मात्रै लिने भनेको",
-      "filename": "tameshibu_episode16_ne.pdf",
+      "filename": "tameshibu_episode16_2_ne.pdf",
       "pages": 8,
-      "bytes": 12929673,
-      "sha256": "b35504091601c7a2e3c934412b035530237da1ec1bf0b9fc680177e9b0317536",
+      "bytes": 12486328,
+      "sha256": "51c90932a8029fbbce64faf609151f5635fa17e44b378a0f003e3c101d3f5fdb",
       "language_key": "ne",
       "sample_id": "ep16_ne",
       "license": "CC-BY-4.0",
@@ -7681,28 +7681,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_ne.pdf"
+          "filename": "tameshibu_episode16_2_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_ne.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_ne.pdf"
+          "filename": "tameshibu_episode16_2_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_ne.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_ne.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_ne.pdf"
     },
     {
       "episode": 16,
       "locale": "pt-BR",
       "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 16 / Era pra ser um só",
-      "filename": "tameshibu_episode16_pt.pdf",
+      "filename": "tameshibu_episode16_2_pt.pdf",
       "pages": 8,
-      "bytes": 12576087,
-      "sha256": "337c8a8eb42fbbc70d6e156f8f968ba3453c164843bf34331ed42e025cc6c5a1",
+      "bytes": 12134430,
+      "sha256": "85059a955cf9fe860bcda162b84ad7c1ed410d59bf02917f1e0ce4863b78eb30",
       "language_key": "pt",
       "sample_id": "ep16_pt",
       "license": "CC-BY-4.0",
@@ -7710,28 +7710,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_pt.pdf"
+          "filename": "tameshibu_episode16_2_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_pt.pdf"
+          "filename": "tameshibu_episode16_2_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_pt.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_pt.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_pt.pdf"
     },
     {
       "episode": 16,
       "locale": "pt-PT",
       "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 16 / Era para ser só um",
-      "filename": "tameshibu_episode16_pt_pt.pdf",
+      "filename": "tameshibu_episode16_2_pt_pt.pdf",
       "pages": 8,
-      "bytes": 12578186,
-      "sha256": "bcaf05719e9bf7a1b0f0d08be4888b87b30d03e6e7dbf15ff897378a54f8788d",
+      "bytes": 12136613,
+      "sha256": "1911d16e64aab809d40b02cce750693760ed94a5b597f1972d4cffe1e8bcfda2",
       "language_key": "pt_pt",
       "sample_id": "ep16_pt_pt",
       "license": "CC-BY-4.0",
@@ -7739,28 +7739,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_pt_pt.pdf"
+          "filename": "tameshibu_episode16_2_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_pt_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_pt_pt.pdf"
+          "filename": "tameshibu_episode16_2_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_pt_pt.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_pt_pt.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_pt_pt.pdf"
     },
     {
       "episode": 16,
       "locale": "fil-PH",
       "title": "CLUB NG MGA PAGSUBOK / Kabanata 16 / Isa Lang Dapat",
-      "filename": "tameshibu_episode16_tl.pdf",
+      "filename": "tameshibu_episode16_2_tl.pdf",
       "pages": 8,
-      "bytes": 12646168,
-      "sha256": "7170d7079bedc7311fac4f3dccc7991a16575f03562f036761340e34b73ffe41",
+      "bytes": 12204687,
+      "sha256": "8272e6c4b55ea26200e9a9173158c37c61e6c62a42b2d3dfa83a55aa4954954e",
       "language_key": "fil",
       "sample_id": "ep16_fil",
       "license": "CC-BY-4.0",
@@ -7768,28 +7768,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_tl.pdf"
+          "filename": "tameshibu_episode16_2_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_tl.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_tl.pdf"
+          "filename": "tameshibu_episode16_2_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_tl.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_tl.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_tl.pdf"
     },
     {
       "episode": 16,
       "locale": "vi-VN",
       "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 16 / Tưởng chỉ lấy một tờ",
-      "filename": "tameshibu_episode16_vi.pdf",
+      "filename": "tameshibu_episode16_2_vi.pdf",
       "pages": 8,
-      "bytes": 12428039,
-      "sha256": "c72d719202404a7542ff837c35f55ea0b6195fa9a4f94afe382da12ebc08af7b",
+      "bytes": 11986559,
+      "sha256": "980bb550299d52ca96b7d2245575fd1471549c7a4b64a2a22406224ccb7f486f",
       "language_key": "vi",
       "sample_id": "ep16_vi",
       "license": "CC-BY-4.0",
@@ -7797,28 +7797,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_vi.pdf"
+          "filename": "tameshibu_episode16_2_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_vi.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_vi.pdf"
+          "filename": "tameshibu_episode16_2_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_vi.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_vi.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_vi.pdf"
     },
     {
       "episode": 16,
       "locale": "zh-Hans-CN",
       "title": "试试社 / 第16话 / 本来只拿一张",
-      "filename": "tameshibu_episode16_zh_cn.pdf",
+      "filename": "tameshibu_episode16_2_zh_cn.pdf",
       "pages": 8,
-      "bytes": 12417954,
-      "sha256": "dafeddeed82435347c4a333ec86073ce6d1c35102cf42c13e39bb477d4985650",
+      "bytes": 11976550,
+      "sha256": "d3114fa0b3431407501b563c8dbe1b584b9f9bbb63ff2838d5e1bc506c44b960",
       "language_key": "zh_cn",
       "sample_id": "ep16_zh_cn",
       "license": "CC-BY-4.0",
@@ -7826,28 +7826,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_cn.pdf"
+          "filename": "tameshibu_episode16_2_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_zh_cn.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_cn.pdf"
+          "filename": "tameshibu_episode16_2_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_zh_cn.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_cn.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_zh_cn.pdf"
     },
     {
       "episode": 16,
       "locale": "zh-Hant-HK",
       "title": "試試社 / 第16話 / 本來只拿一張",
-      "filename": "tameshibu_episode16_zh_hk.pdf",
+      "filename": "tameshibu_episode16_2_zh_hk.pdf",
       "pages": 8,
-      "bytes": 12553578,
-      "sha256": "8913d480ebfa74b8760898e2c02b66d923bc2ac3ccaa494eef8a581778eb4961",
+      "bytes": 12112187,
+      "sha256": "4799939ef20611ac6284d7f06289aa6a772600d6c582d961019e1e37eb4f54d9",
       "language_key": "zh_hk",
       "sample_id": "ep16_zh_hk",
       "license": "CC-BY-4.0",
@@ -7855,28 +7855,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_hk.pdf"
+          "filename": "tameshibu_episode16_2_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_zh_hk.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_hk.pdf"
+          "filename": "tameshibu_episode16_2_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_zh_hk.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_hk.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_zh_hk.pdf"
     },
     {
       "episode": 16,
       "locale": "zh-Hant-TW",
       "title": "試試社 / 第16話 / 本來只拿一張",
-      "filename": "tameshibu_episode16_zh_tw.pdf",
+      "filename": "tameshibu_episode16_2_zh_tw.pdf",
       "pages": 8,
-      "bytes": 12570036,
-      "sha256": "a64cb925fd64bedb7d4f1a3137c722376826c2f5a26c26907fd79a1975ba660d",
+      "bytes": 12128648,
+      "sha256": "6a61e3fe1de65accda671055426c26139cdebbf6b00128464c6143e39e2a1ee6",
       "language_key": "zh_tw",
       "sample_id": "ep16_zh_tw",
       "license": "CC-BY-4.0",
@@ -7884,28 +7884,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode16_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_tw.pdf"
+          "filename": "tameshibu_episode16_2_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_zh_tw.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode16_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_tw.pdf"
+          "filename": "tameshibu_episode16_2_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_zh_tw.pdf"
         }
       ],
-      "edition": "2026-12-12 初版",
-      "published_on": "2026-12-12",
-      "release_tag": "manga-pdf-20261212-ep16-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261212-ep16-v1/tameshibu_episode16_zh_tw.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode16_2_zh_tw.pdf"
     },
     {
       "episode": 17,
       "locale": "de-DE",
       "title": "DER PROBIERCLUB / Folge 17 / Ein zweiter Raum im Fenster",
-      "filename": "tameshibu_episode17_de.pdf",
+      "filename": "tameshibu_episode17_2_de.pdf",
       "pages": 8,
-      "bytes": 10896177,
-      "sha256": "fec4b37dac129fc44cb498781e404a08fd29fbded7ac9bd5a74ec32729c60951",
+      "bytes": 10928965,
+      "sha256": "072f11de0898abd49babbc68d72c881943291c38ff1fd0f5dab7825db80e7ff9",
       "language_key": "de",
       "sample_id": "ep17_de",
       "license": "CC-BY-4.0",
@@ -7913,28 +7913,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_de.pdf"
+          "filename": "tameshibu_episode17_2_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_de.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_de.pdf"
+          "filename": "tameshibu_episode17_2_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_de.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_de.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_de.pdf"
     },
     {
       "episode": 17,
       "locale": "en-US",
       "title": "THE TRY-IT CLUB / Episode 17 / Another Room in the Window",
-      "filename": "tameshibu_episode17_en.pdf",
+      "filename": "tameshibu_episode17_2_en.pdf",
       "pages": 8,
-      "bytes": 10867971,
-      "sha256": "147c29f22fbedd1f29a0b59af4a54d260bac98aa96d1ebf85e730c64b16032bd",
+      "bytes": 10901002,
+      "sha256": "4976f478343c888228178aa0bc9d2e69fc1998062f45641f6578f8fb14a54d4d",
       "language_key": "en",
       "sample_id": "ep17_en",
       "license": "CC-BY-4.0",
@@ -7942,28 +7942,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_en.pdf"
+          "filename": "tameshibu_episode17_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_en.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_en.pdf"
+          "filename": "tameshibu_episode17_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_en.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_en.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_en.pdf"
     },
     {
       "episode": 17,
       "locale": "es-ES",
       "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 17 / Otra sala en la ventana",
-      "filename": "tameshibu_episode17_es.pdf",
+      "filename": "tameshibu_episode17_2_es.pdf",
       "pages": 8,
-      "bytes": 10871801,
-      "sha256": "12de1f81aa0e565e2cfad0d7ba91cc85c1829eaeb525998901dfaa80f5049344",
+      "bytes": 10904773,
+      "sha256": "0a8aa8da743092b1d532c1060ec71123c5647f3db52660060bc3467134836456",
       "language_key": "es",
       "sample_id": "ep17_es",
       "license": "CC-BY-4.0",
@@ -7971,28 +7971,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es.pdf"
+          "filename": "tameshibu_episode17_2_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_es.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es.pdf"
+          "filename": "tameshibu_episode17_2_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_es.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_es.pdf"
     },
     {
       "episode": 17,
       "locale": "es-419",
       "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 17 / Otra sala en la ventana",
-      "filename": "tameshibu_episode17_es_419.pdf",
+      "filename": "tameshibu_episode17_2_es_419.pdf",
       "pages": 8,
-      "bytes": 10866714,
-      "sha256": "a9638ce153e8db512abbc98da87a47d6f81b894dad32f2eb01efab65eed81a6a",
+      "bytes": 10899755,
+      "sha256": "178ff51516df031d7417bc883a85ebe4e34ff67d6889a05866f0fe5a311704b0",
       "language_key": "es_419",
       "sample_id": "ep17_es_419",
       "license": "CC-BY-4.0",
@@ -8000,28 +8000,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es_419.pdf"
+          "filename": "tameshibu_episode17_2_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_es_419.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es_419.pdf"
+          "filename": "tameshibu_episode17_2_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_es_419.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_es_419.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_es_419.pdf"
     },
     {
       "episode": 17,
       "locale": "fr-FR",
       "title": "LE CLUB DES ESSAIS / Épisode 17 / Une autre salle dans la fenêtre",
-      "filename": "tameshibu_episode17_fr.pdf",
+      "filename": "tameshibu_episode17_2_fr.pdf",
       "pages": 8,
-      "bytes": 10908064,
-      "sha256": "2c08e2ed1ef36a4792fcb9fb441b5a2a082afb160bcfb3d23b2860424bc5aa6f",
+      "bytes": 10940961,
+      "sha256": "35e2baec1c17e7600d5420d0e5fc16a782fbcbc5650d8db3a71b3273b287ab2e",
       "language_key": "fr",
       "sample_id": "ep17_fr",
       "license": "CC-BY-4.0",
@@ -8029,28 +8029,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_fr.pdf"
+          "filename": "tameshibu_episode17_2_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_fr.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_fr.pdf"
+          "filename": "tameshibu_episode17_2_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_fr.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_fr.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_fr.pdf"
     },
     {
       "episode": 17,
       "locale": "id-ID",
       "title": "KLUB COBA-COBA / Episode 17 / Satu Ruang Lagi di Jendela",
-      "filename": "tameshibu_episode17_id.pdf",
+      "filename": "tameshibu_episode17_2_id.pdf",
       "pages": 8,
-      "bytes": 10948904,
-      "sha256": "049d4631ee6d8f8cef3c2d74dc4e822b5dc7f889e4bd3f7b30979dd9d6be494e",
+      "bytes": 10981881,
+      "sha256": "35eaf26c73079e05191c3fcb5640af53eb034db884c5c501de7c4a7037ba3fa8",
       "language_key": "id",
       "sample_id": "ep17_id",
       "license": "CC-BY-4.0",
@@ -8058,28 +8058,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_id.pdf"
+          "filename": "tameshibu_episode17_2_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_id.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_id.pdf"
+          "filename": "tameshibu_episode17_2_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_id.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_id.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_id.pdf"
     },
     {
       "episode": 17,
       "locale": "it-IT",
       "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 17 / Un’altra stanza nella finestra",
-      "filename": "tameshibu_episode17_it.pdf",
+      "filename": "tameshibu_episode17_2_it.pdf",
       "pages": 8,
-      "bytes": 10863505,
-      "sha256": "ba592b61ab68621438f8e08a5d1c2c71c919737a1125c650dd4f87031ae1d912",
+      "bytes": 10896446,
+      "sha256": "d78ae3afa401aba17a05097ee76cdf1ae23b6c0260c183807083266a7d164166",
       "language_key": "it",
       "sample_id": "ep17_it",
       "license": "CC-BY-4.0",
@@ -8087,28 +8087,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_it.pdf"
+          "filename": "tameshibu_episode17_2_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_it.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_it.pdf"
+          "filename": "tameshibu_episode17_2_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_it.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_it.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_it.pdf"
     },
     {
       "episode": 17,
       "locale": "ja-JP",
       "title": "ためし部 第１７話　窓にもうひと部屋",
-      "filename": "tameshibu_episode17_ja.pdf",
+      "filename": "tameshibu_episode17_2_ja.pdf",
       "pages": 8,
-      "bytes": 10946229,
-      "sha256": "defe0bfc9849045999b7a49495ae9fa7266a13213db64005a0458238d6a4a8c8",
+      "bytes": 10970822,
+      "sha256": "ccc368d8a1e1f96d85a28ab5931cd1d59997187cdaebc599c18dc38c283291f7",
       "language_key": "ja",
       "sample_id": "ep17_ja",
       "license": "CC-BY-4.0",
@@ -8116,28 +8116,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ja.pdf"
+          "filename": "tameshibu_episode17_2_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_ja.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ja.pdf"
+          "filename": "tameshibu_episode17_2_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_ja.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ja.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_ja.pdf"
     },
     {
       "episode": 17,
       "locale": "ko-KR",
       "title": "해봄부 / 제17화 / 창에 방 하나 더",
-      "filename": "tameshibu_episode17_ko.pdf",
+      "filename": "tameshibu_episode17_2_ko.pdf",
       "pages": 8,
-      "bytes": 10523692,
-      "sha256": "7624018b5b6a019044362b21caf7dc3109d8ee2820c94db370289ff6f05d09b5",
+      "bytes": 10556848,
+      "sha256": "1a03c767c9494cd1564e0baa63b59354efc1ae8aaf3f1965242fb1441e7a650e",
       "language_key": "ko",
       "sample_id": "ep17_ko",
       "license": "CC-BY-4.0",
@@ -8145,28 +8145,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ko.pdf"
+          "filename": "tameshibu_episode17_2_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_ko.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ko.pdf"
+          "filename": "tameshibu_episode17_2_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_ko.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ko.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_ko.pdf"
     },
     {
       "episode": 17,
       "locale": "ne-NP",
       "title": "प्रयोग क्लब / भाग १७ / झ्यालमा अर्को कोठा",
-      "filename": "tameshibu_episode17_ne.pdf",
+      "filename": "tameshibu_episode17_2_ne.pdf",
       "pages": 8,
-      "bytes": 14541762,
-      "sha256": "96ad63b7c54eb828d2f9dec7436a70a6ec365760fc7eb6c64098bda6d69d4282",
+      "bytes": 14572680,
+      "sha256": "382eba2c8a3e9835ae5cbea47229e614d7d7e1c02915d870e182da99bd54b7ba",
       "language_key": "ne",
       "sample_id": "ep17_ne",
       "license": "CC-BY-4.0",
@@ -8174,28 +8174,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ne.pdf"
+          "filename": "tameshibu_episode17_2_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_ne.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ne.pdf"
+          "filename": "tameshibu_episode17_2_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_ne.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_ne.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_ne.pdf"
     },
     {
       "episode": 17,
       "locale": "pt-BR",
       "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 17 / Outra sala na janela",
-      "filename": "tameshibu_episode17_pt.pdf",
+      "filename": "tameshibu_episode17_2_pt.pdf",
       "pages": 8,
-      "bytes": 10866221,
-      "sha256": "f2267a183fff265166082dde14ed64d0b23d12ef408a7cb23c1fe1e86946b982",
+      "bytes": 10899282,
+      "sha256": "b460378dc1ea5a2cdb386cdd58b344bbd2629e810c2051585bc4ea42c6666df5",
       "language_key": "pt",
       "sample_id": "ep17_pt",
       "license": "CC-BY-4.0",
@@ -8203,28 +8203,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt.pdf"
+          "filename": "tameshibu_episode17_2_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt.pdf"
+          "filename": "tameshibu_episode17_2_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_pt.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_pt.pdf"
     },
     {
       "episode": 17,
       "locale": "pt-PT",
       "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 17 / Outra sala na janela",
-      "filename": "tameshibu_episode17_pt_pt.pdf",
+      "filename": "tameshibu_episode17_2_pt_pt.pdf",
       "pages": 8,
-      "bytes": 10883001,
-      "sha256": "d42b2f9a515c5648aa5a782b6377270351e343ba9246b4680a0ff7b5cc4b3357",
+      "bytes": 10916049,
+      "sha256": "2cc2e2b0da9222b3b5fcfcf9a29c3ca34e43dd6b102db7958170f80e0c1c59f6",
       "language_key": "pt_pt",
       "sample_id": "ep17_pt_pt",
       "license": "CC-BY-4.0",
@@ -8232,28 +8232,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt_pt.pdf"
+          "filename": "tameshibu_episode17_2_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_pt_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt_pt.pdf"
+          "filename": "tameshibu_episode17_2_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_pt_pt.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_pt_pt.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_pt_pt.pdf"
     },
     {
       "episode": 17,
       "locale": "fil-PH",
       "title": "CLUB NG MGA PAGSUBOK / Kabanata 17 / May Isa Pang Silid sa Bintana",
-      "filename": "tameshibu_episode17_tl.pdf",
+      "filename": "tameshibu_episode17_2_tl.pdf",
       "pages": 8,
-      "bytes": 10969673,
-      "sha256": "e63b73222e7e18da77acbef42c612117557897c994e6b36262cf68161cf6834b",
+      "bytes": 11002495,
+      "sha256": "a536d752ac79a4b278299eef541c48523d3ad55eadfc8755eb90218933609f7b",
       "language_key": "fil",
       "sample_id": "ep17_fil",
       "license": "CC-BY-4.0",
@@ -8261,28 +8261,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_tl.pdf"
+          "filename": "tameshibu_episode17_2_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_tl.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_tl.pdf"
+          "filename": "tameshibu_episode17_2_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_tl.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_tl.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_tl.pdf"
     },
     {
       "episode": 17,
       "locale": "vi-VN",
       "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 17 / Thêm một căn phòng trong cửa kính",
-      "filename": "tameshibu_episode17_vi.pdf",
+      "filename": "tameshibu_episode17_2_vi.pdf",
       "pages": 8,
-      "bytes": 14174200,
-      "sha256": "0fc126ed2ab0cd0a16a5613b9ce54f24c19eccf6113a7b9a26b10e1376443e85",
+      "bytes": 14207223,
+      "sha256": "ffdddac2e63cc9c98bc00d149d107412f4e0b147457eccfb525cb6576a55d3f8",
       "language_key": "vi",
       "sample_id": "ep17_vi",
       "license": "CC-BY-4.0",
@@ -8290,28 +8290,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_vi.pdf"
+          "filename": "tameshibu_episode17_2_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_vi.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_vi.pdf"
+          "filename": "tameshibu_episode17_2_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_vi.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_vi.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_vi.pdf"
     },
     {
       "episode": 17,
       "locale": "zh-Hans-CN",
       "title": "试试社 / 第17话 / 窗里还有一间活动室",
-      "filename": "tameshibu_episode17_zh_cn.pdf",
+      "filename": "tameshibu_episode17_2_zh_cn.pdf",
       "pages": 8,
-      "bytes": 10725559,
-      "sha256": "25557559657ba5f5e292de3486625e5c1f3780ea867908027178bc568c830043",
+      "bytes": 10758659,
+      "sha256": "f97fb8b5f14e7e0deda7d76ddb7fe992a30f22573246f281ae9a5f9298be2f3f",
       "language_key": "zh_cn",
       "sample_id": "ep17_zh_cn",
       "license": "CC-BY-4.0",
@@ -8319,28 +8319,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_cn.pdf"
+          "filename": "tameshibu_episode17_2_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_zh_cn.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_cn.pdf"
+          "filename": "tameshibu_episode17_2_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_zh_cn.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_cn.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_zh_cn.pdf"
     },
     {
       "episode": 17,
       "locale": "zh-Hant-HK",
       "title": "試試社 / 第17話 / 窗裏還有一間部室",
-      "filename": "tameshibu_episode17_zh_hk.pdf",
+      "filename": "tameshibu_episode17_2_zh_hk.pdf",
       "pages": 8,
-      "bytes": 14229561,
-      "sha256": "2a0c834fcf41ec89ef1007b70c297a69c0f6a3bc86337eed615807ea2faa0cd0",
+      "bytes": 14262659,
+      "sha256": "d04e13e051adf3e0e5dac87a5dce0716ba978b8325a523186f164f1762272078",
       "language_key": "zh_hk",
       "sample_id": "ep17_zh_hk",
       "license": "CC-BY-4.0",
@@ -8348,28 +8348,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_hk.pdf"
+          "filename": "tameshibu_episode17_2_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_zh_hk.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_hk.pdf"
+          "filename": "tameshibu_episode17_2_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_zh_hk.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_hk.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_zh_hk.pdf"
     },
     {
       "episode": 17,
       "locale": "zh-Hant-TW",
       "title": "試試社 / 第17話 / 窗裡還有一間社辦",
-      "filename": "tameshibu_episode17_zh_tw.pdf",
+      "filename": "tameshibu_episode17_2_zh_tw.pdf",
       "pages": 8,
-      "bytes": 14243444,
-      "sha256": "bf7deb7250df4d5d1e8ac7080631c91d6186783458e6d31d75068995a1f5c73c",
+      "bytes": 14276558,
+      "sha256": "7e5ef5876033b3f38ff92e473299e28091d1444b1542805e287fbaf792cc411b",
       "language_key": "zh_tw",
       "sample_id": "ep17_zh_tw",
       "license": "CC-BY-4.0",
@@ -8377,28 +8377,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode17_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_tw.pdf"
+          "filename": "tameshibu_episode17_2_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_zh_tw.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode17_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_tw.pdf"
+          "filename": "tameshibu_episode17_2_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_zh_tw.pdf"
         }
       ],
-      "edition": "2026-12-13 初版",
-      "published_on": "2026-12-13",
-      "release_tag": "manga-pdf-20261213-ep17-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261213-ep17-v1/tameshibu_episode17_zh_tw.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode17_2_zh_tw.pdf"
     },
     {
       "episode": 18,
       "locale": "de-DE",
       "title": "DER PROBIERCLUB / Folge 18 / Der leise Großputz",
-      "filename": "tameshibu_episode18_de.pdf",
+      "filename": "tameshibu_episode18_2_de.pdf",
       "pages": 8,
-      "bytes": 11667177,
-      "sha256": "c98436aaf67a2e385fe697ac01fd2551ffc5fa6418c80fd70e2a9636fcb55d2b",
+      "bytes": 11258276,
+      "sha256": "d93645dc2d4d8919ebeba36c6ba2d0d97403146475a4f08d84625b28020ac300",
       "language_key": "de",
       "sample_id": "ep18_de",
       "license": "CC-BY-4.0",
@@ -8406,28 +8406,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_de.pdf"
+          "filename": "tameshibu_episode18_2_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_de.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_de.pdf"
+          "filename": "tameshibu_episode18_2_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_de.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_de.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_de.pdf"
     },
     {
       "episode": 18,
       "locale": "en-US",
       "title": "THE TRY-IT CLUB / Episode 18 / The Quiet Cleanup",
-      "filename": "tameshibu_episode18_en.pdf",
+      "filename": "tameshibu_episode18_2_en.pdf",
       "pages": 8,
-      "bytes": 11619208,
-      "sha256": "87476d307b5cb0aee5ce2d50a7bc74d23e9bedf06c4a0f83862a683ce335b703",
+      "bytes": 11210329,
+      "sha256": "ff8cc8db606c786d8340bd9c4fe5534f802dbb80d9793a95b1ed730322b16fc0",
       "language_key": "en",
       "sample_id": "ep18_en",
       "license": "CC-BY-4.0",
@@ -8435,28 +8435,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_en.pdf"
+          "filename": "tameshibu_episode18_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_en.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_en.pdf"
+          "filename": "tameshibu_episode18_2_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_en.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_en.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_en.pdf"
     },
     {
       "episode": 18,
       "locale": "es-ES",
       "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 18 / Limpieza general en silencio",
-      "filename": "tameshibu_episode18_es.pdf",
+      "filename": "tameshibu_episode18_2_es.pdf",
       "pages": 8,
-      "bytes": 11663311,
-      "sha256": "785f4f8eaac85f1aba21bb2e2ae64c8db914417bb46a109816d9e85023737e26",
+      "bytes": 11254336,
+      "sha256": "39e78e23e0ed3c3a94f0b65ed15b92c57524564f0fca68c89d58e5bd685bd37a",
       "language_key": "es",
       "sample_id": "ep18_es",
       "license": "CC-BY-4.0",
@@ -8464,28 +8464,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es.pdf"
+          "filename": "tameshibu_episode18_2_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_es.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es.pdf"
+          "filename": "tameshibu_episode18_2_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_es.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_es.pdf"
     },
     {
       "episode": 18,
       "locale": "es-419",
       "title": "EL CLUB DE LOS EXPERIMENTOS / Episodio 18 / Limpieza general en silencio",
-      "filename": "tameshibu_episode18_es_419.pdf",
+      "filename": "tameshibu_episode18_2_es_419.pdf",
       "pages": 8,
-      "bytes": 11644568,
-      "sha256": "bf02a482a4fa7d5e9bcd82349c3d701a2b21cc22ec181eaf694fc7f227150732",
+      "bytes": 11235590,
+      "sha256": "325f3c26e7604814602c9d84376ff6f85a4d7aeef7d692ae117db3e0111de3ab",
       "language_key": "es_419",
       "sample_id": "ep18_es_419",
       "license": "CC-BY-4.0",
@@ -8493,28 +8493,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es_419.pdf"
+          "filename": "tameshibu_episode18_2_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_es_419.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es_419.pdf"
+          "filename": "tameshibu_episode18_2_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_es_419.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_es_419.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_es_419.pdf"
     },
     {
       "episode": 18,
       "locale": "fr-FR",
       "title": "LE CLUB DES ESSAIS / Épisode 18 / Grand ménage en silence",
-      "filename": "tameshibu_episode18_fr.pdf",
+      "filename": "tameshibu_episode18_2_fr.pdf",
       "pages": 8,
-      "bytes": 11677554,
-      "sha256": "1c1b72db8604abf8f418d47510459dc144ff7fcad741f7cc8cc54f5453ca7c4e",
+      "bytes": 11268598,
+      "sha256": "287c3333faa3101b15890e4f16c4641ba992d83dd1526ef025fcab549f3c0e95",
       "language_key": "fr",
       "sample_id": "ep18_fr",
       "license": "CC-BY-4.0",
@@ -8522,28 +8522,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_fr.pdf"
+          "filename": "tameshibu_episode18_2_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_fr.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_fr.pdf"
+          "filename": "tameshibu_episode18_2_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_fr.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_fr.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_fr.pdf"
     },
     {
       "episode": 18,
       "locale": "id-ID",
       "title": "KLUB COBA-COBA / Episode 18 / Bersih-Bersih Tanpa Ribut",
-      "filename": "tameshibu_episode18_id.pdf",
+      "filename": "tameshibu_episode18_2_id.pdf",
       "pages": 8,
-      "bytes": 11672160,
-      "sha256": "b27c94f870923265fa18e245a313bb5fad0f1937b411efda23e99cf90f95b6da",
+      "bytes": 11263175,
+      "sha256": "c4dc989f6e357a37ba279de68d976746d3b5648021fc2da661253dcc57207038",
       "language_key": "id",
       "sample_id": "ep18_id",
       "license": "CC-BY-4.0",
@@ -8551,28 +8551,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_id.pdf"
+          "filename": "tameshibu_episode18_2_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_id.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_id.pdf"
+          "filename": "tameshibu_episode18_2_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_id.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_id.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_id.pdf"
     },
     {
       "episode": 18,
       "locale": "it-IT",
       "title": "IL CLUB DEGLI ESPERIMENTI / Episodio 18 / Grandi pulizie in silenzio",
-      "filename": "tameshibu_episode18_it.pdf",
+      "filename": "tameshibu_episode18_2_it.pdf",
       "pages": 8,
-      "bytes": 11664190,
-      "sha256": "7428ac505048130385a8c3e9cc72f6421b6d5b9b886f569481aeb91d0f5dbf8e",
+      "bytes": 11255235,
+      "sha256": "ed661ba5dc9819f0d412ddb2922eb131cfa103f648ce5b567219ec9fd81fb1ab",
       "language_key": "it",
       "sample_id": "ep18_it",
       "license": "CC-BY-4.0",
@@ -8580,28 +8580,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_it.pdf"
+          "filename": "tameshibu_episode18_2_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_it.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_it.pdf"
+          "filename": "tameshibu_episode18_2_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_it.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_it.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_it.pdf"
     },
     {
       "episode": 18,
       "locale": "ja-JP",
       "title": "ためし部 第１８話　しずかな大そうじ",
-      "filename": "tameshibu_episode18_ja.pdf",
+      "filename": "tameshibu_episode18_2_ja.pdf",
       "pages": 8,
-      "bytes": 11719979,
-      "sha256": "288846bd88e49174b1c9a958388b35fcf16272dfe8e954f77af61af1f4ebb8b0",
+      "bytes": 11306264,
+      "sha256": "3b3d78966ab62f2b37eb52aa197b9cd0cc9dc66ae1ca462b10c018117704943e",
       "language_key": "ja",
       "sample_id": "ep18_ja",
       "license": "CC-BY-4.0",
@@ -8609,28 +8609,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ja.pdf"
+          "filename": "tameshibu_episode18_2_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_ja.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ja.pdf"
+          "filename": "tameshibu_episode18_2_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_ja.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ja.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_ja.pdf"
     },
     {
       "episode": 18,
       "locale": "ko-KR",
       "title": "해봄부 / 제18화 / 조용한 대청소",
-      "filename": "tameshibu_episode18_ko.pdf",
+      "filename": "tameshibu_episode18_2_ko.pdf",
       "pages": 8,
-      "bytes": 11357399,
-      "sha256": "6fe851bff08994414342ddbf1a41c58fecdd8a98f26d02ec87e7592c89ce6ecd",
+      "bytes": 10948540,
+      "sha256": "30a935321077ee2d5fecb69a1354ba5a0995d3357047fc60c34c386681a967ba",
       "language_key": "ko",
       "sample_id": "ep18_ko",
       "license": "CC-BY-4.0",
@@ -8638,28 +8638,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ko.pdf"
+          "filename": "tameshibu_episode18_2_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_ko.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ko.pdf"
+          "filename": "tameshibu_episode18_2_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_ko.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ko.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_ko.pdf"
     },
     {
       "episode": 18,
       "locale": "ne-NP",
       "title": "प्रयोग क्लब / भाग १८ / आवाज नगरी सरसफाइ",
-      "filename": "tameshibu_episode18_ne.pdf",
+      "filename": "tameshibu_episode18_2_ne.pdf",
       "pages": 8,
-      "bytes": 15356465,
-      "sha256": "fe82d5e062cc94ca5b4c282046532a35a6fbef9a462528799c94692ffc8f0529",
+      "bytes": 14945242,
+      "sha256": "e7511360afac946dc21c529602adff3753368f3a283f62f57758bbe7baa33a29",
       "language_key": "ne",
       "sample_id": "ep18_ne",
       "license": "CC-BY-4.0",
@@ -8667,28 +8667,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ne.pdf"
+          "filename": "tameshibu_episode18_2_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_ne.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ne.pdf"
+          "filename": "tameshibu_episode18_2_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_ne.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_ne.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_ne.pdf"
     },
     {
       "episode": 18,
       "locale": "pt-BR",
       "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 18 / Faxina em silêncio",
-      "filename": "tameshibu_episode18_pt.pdf",
+      "filename": "tameshibu_episode18_2_pt.pdf",
       "pages": 8,
-      "bytes": 11649191,
-      "sha256": "6e111b7aa635f64407af0311717d7f7051a9965cce3ce1a598eaf9a92e863ee8",
+      "bytes": 11240250,
+      "sha256": "2981b0d2e7b035e8cfc73706ca50b431ba197e1813a53beb05ed7f54fcfbaf9c",
       "language_key": "pt",
       "sample_id": "ep18_pt",
       "license": "CC-BY-4.0",
@@ -8696,28 +8696,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt.pdf"
+          "filename": "tameshibu_episode18_2_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt.pdf"
+          "filename": "tameshibu_episode18_2_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_pt.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_pt.pdf"
     },
     {
       "episode": 18,
       "locale": "pt-PT",
       "title": "O CLUBE DAS EXPERIÊNCIAS / Episódio 18 / Limpeza geral em silêncio",
-      "filename": "tameshibu_episode18_pt_pt.pdf",
+      "filename": "tameshibu_episode18_2_pt_pt.pdf",
       "pages": 8,
-      "bytes": 11667793,
-      "sha256": "314e19134559d729fdba50dcc285b440e0a18aef74898ccd0de9d9a1803ebe2d",
+      "bytes": 11258855,
+      "sha256": "df35f0201025c611c517643839cb5066f31c6e6da1631a801a5f4b14a1d48fd3",
       "language_key": "pt_pt",
       "sample_id": "ep18_pt_pt",
       "license": "CC-BY-4.0",
@@ -8725,28 +8725,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt_pt.pdf"
+          "filename": "tameshibu_episode18_2_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_pt_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt_pt.pdf"
+          "filename": "tameshibu_episode18_2_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_pt_pt.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_pt_pt.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_pt_pt.pdf"
     },
     {
       "episode": 18,
       "locale": "fil-PH",
       "title": "CLUB NG MGA PAGSUBOK / Kabanata 18 / Tahimik na Paglilinis",
-      "filename": "tameshibu_episode18_tl.pdf",
+      "filename": "tameshibu_episode18_2_tl.pdf",
       "pages": 8,
-      "bytes": 11728888,
-      "sha256": "a44664595ded7d60beb1d102839924a57f1c8d34acbdfe1998e1f2d3a247ad8d",
+      "bytes": 11320027,
+      "sha256": "95e23ebc8d9915d5c47fad24e64f6a9a6211db84fdcbe06085eae9cd148ed4c2",
       "language_key": "fil",
       "sample_id": "ep18_fil",
       "license": "CC-BY-4.0",
@@ -8754,28 +8754,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_tl.pdf"
+          "filename": "tameshibu_episode18_2_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_tl.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_tl.pdf"
+          "filename": "tameshibu_episode18_2_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_tl.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_tl.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_tl.pdf"
     },
     {
       "episode": 18,
       "locale": "vi-VN",
       "title": "CÂU LẠC BỘ THỬ NGHIỆM / Tập 18 / Buổi tổng vệ sinh yên ắng",
-      "filename": "tameshibu_episode18_vi.pdf",
+      "filename": "tameshibu_episode18_2_vi.pdf",
       "pages": 8,
-      "bytes": 14924720,
-      "sha256": "ebabc0f9ad2df880a94c977f4322d5c3137a2b1d0593430531f6713500949ff9",
+      "bytes": 14515848,
+      "sha256": "88dc183b6ca8ef65bc0361ab3dc10885522a7cc51f2c7229b6e17d7529eb3d62",
       "language_key": "vi",
       "sample_id": "ep18_vi",
       "license": "CC-BY-4.0",
@@ -8783,28 +8783,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_vi.pdf"
+          "filename": "tameshibu_episode18_2_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_vi.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_vi.pdf"
+          "filename": "tameshibu_episode18_2_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_vi.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_vi.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_vi.pdf"
     },
     {
       "episode": 18,
       "locale": "zh-Hans-CN",
       "title": "试试社 / 第18话 / 安静的大扫除",
-      "filename": "tameshibu_episode18_zh_cn.pdf",
+      "filename": "tameshibu_episode18_2_zh_cn.pdf",
       "pages": 8,
-      "bytes": 11499135,
-      "sha256": "9141a7aaa03ccb820e724b545abf25451badd4d2752e0fe6fbedb6425bd81126",
+      "bytes": 11090267,
+      "sha256": "fbbb9cfe12a547fb36551adb27e1fa2c392862d547b318e2ef467510c9edd083",
       "language_key": "zh_cn",
       "sample_id": "ep18_zh_cn",
       "license": "CC-BY-4.0",
@@ -8812,28 +8812,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_cn.pdf"
+          "filename": "tameshibu_episode18_2_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_zh_cn.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_cn.pdf"
+          "filename": "tameshibu_episode18_2_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_zh_cn.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_cn.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_zh_cn.pdf"
     },
     {
       "episode": 18,
       "locale": "zh-Hant-HK",
       "title": "試試社 / 第18話 / 靜悄悄的大掃除",
-      "filename": "tameshibu_episode18_zh_hk.pdf",
+      "filename": "tameshibu_episode18_2_zh_hk.pdf",
       "pages": 8,
-      "bytes": 15001462,
-      "sha256": "841cf7bc9a3700a83868c97eaedad90c6b232642d022f00d69dcd6cbf44d472e",
+      "bytes": 14592602,
+      "sha256": "ca58e02dd8d6142901486408089c2f5f9c338ee16441983e0031df076c32308a",
       "language_key": "zh_hk",
       "sample_id": "ep18_zh_hk",
       "license": "CC-BY-4.0",
@@ -8841,28 +8841,28 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_hk.pdf"
+          "filename": "tameshibu_episode18_2_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_zh_hk.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_hk.pdf"
+          "filename": "tameshibu_episode18_2_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_zh_hk.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_hk.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_zh_hk.pdf"
     },
     {
       "episode": 18,
       "locale": "zh-Hant-TW",
       "title": "試試社 / 第18話 / 安靜的大掃除",
-      "filename": "tameshibu_episode18_zh_tw.pdf",
+      "filename": "tameshibu_episode18_2_zh_tw.pdf",
       "pages": 8,
-      "bytes": 15018989,
-      "sha256": "162007d98dba177e26066a371ad4293afaa50adb06a22db2d7d9b4cf85bc27ad",
+      "bytes": 14610135,
+      "sha256": "0d81d477ce4e7ef1b57f926965022f05649a43a5a3120bd2bc73111db3fb6ac6",
       "language_key": "zh_tw",
       "sample_id": "ep18_zh_tw",
       "license": "CC-BY-4.0",
@@ -8870,19 +8870,19 @@
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode18_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_tw.pdf"
+          "filename": "tameshibu_episode18_2_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_zh_tw.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode18_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_tw.pdf"
+          "filename": "tameshibu_episode18_2_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_zh_tw.pdf"
         }
       ],
-      "edition": "2026-12-14 初版",
-      "published_on": "2026-12-14",
-      "release_tag": "manga-pdf-20261214-ep18-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261214-ep18-v1/tameshibu_episode18_zh_tw.pdf"
+      "edition": "2026-12-20 第2版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep16-18-color-v1/tameshibu_episode18_2_zh_tw.pdf"
     },
     {
       "episode": 19,
@@ -11845,9 +11845,9 @@
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月15日、第19話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第20話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第21話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第22話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第23話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第24話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月20日、第1〜3話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。 2026年12月20日、第4〜6話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。 2026年12月20日、第7〜9話の更新版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。 2026年12月20日、第10〜12話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。 2026年12月20日、第13〜15話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月15日、第19話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第20話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第21話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第22話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第23話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第24話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月20日、第1〜3話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。 2026年12月20日、第4〜6話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。 2026年12月20日、第7〜9話の更新版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。 2026年12月20日、第10〜12話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。 2026年12月20日、第13〜15話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。 2026年12月20日、第16〜18話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。",
   "updated_on": "2026-12-20",
-  "latest_release_tag": "manga-pdf-20261220-ep13-15-color-v1",
+  "latest_release_tag": "manga-pdf-20261220-ep16-18-color-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
@@ -11872,16 +11872,8 @@
       "pdf_count": 51
     },
     {
-      "tag": "manga-pdf-20261212-ep16-v1",
-      "pdf_count": 17
-    },
-    {
-      "tag": "manga-pdf-20261213-ep17-v1",
-      "pdf_count": 17
-    },
-    {
-      "tag": "manga-pdf-20261214-ep18-v1",
-      "pdf_count": 17
+      "tag": "manga-pdf-20261220-ep16-18-color-v1",
+      "pdf_count": 51
     },
     {
       "tag": "manga-pdf-20261215-ep19-v1",
