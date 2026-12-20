@@ -1,6 +1,8 @@
 # 瀬尾凪　フェーズ3 v1
 
-**現在の制作対象は[原画PSD・袖・手先調整版](psd-foreshorten/README.md)**。[通し動画](psd-foreshorten/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-foreshorten/nagi-phase3-v1-foreshorten-VTS.zip) ／ [腕・手と前腕の奥行き](psd-foreshorten/preview/frame-audit/arms/README.md)
+**現在の制作対象は[原画PSD・前腕・指先調整版](psd-arc/README.md)**。[通し動画](psd-arc/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-arc/nagi-phase3-v1-arc-VTS.zip) ／ [腕・手と前腕の奥行き](psd-arc/preview/frame-audit/arms/README.md)
+
+[原画PSD・袖・手先調整版](psd-foreshorten/README.md)。[通し動画](psd-foreshorten/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-foreshorten/nagi-phase3-v1-foreshorten-VTS.zip) ／ [腕・手と前腕の奥行き](psd-foreshorten/preview/frame-audit/arms/README.md)
 
 [腕・手調整版](psd-reach/README.md) ／ [通し動画](psd-reach/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-reach/nagi-phase3-v1-reach-VTS.zip) ／ [腕と手の再比較](psd-reach/preview/frame-audit/arms/README.md)
 
@@ -32,7 +34,7 @@
 
 [組み込み前の新作](original/README.md) ／ [通し動画](original/preview/original.mp4) ／ [VTube Studio用ZIP](original/nagi-phase3-v1-VTS.zip)
 
-2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-foreshorten/source/build.ps1](psd-foreshorten/source/build.ps1) から行う。
+2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-arc/source/build.ps1](psd-arc/source/build.ps1) から行う。
 
 ---
 
