@@ -14,6 +14,12 @@
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
 
+### 2026年12月20日 第10〜12話 着色修正版を公開
+
+第10話「タオルの待合室」、第11話「黒板、あと半分」、第12話「絵の前で、半歩」の着色修正版です。第10話は最後の4コマ、第11・12話は表紙と最後の4コマの色と影を見直し、吹き出しも調整しました。各17言語・地域版、計51冊です。
+
+[第10〜12話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261220-ep10-12-color-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261220-ep10-12-color-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261220-ep10-12-color-v1)
+
 ### 2026年12月20日 第7〜9話 更新版を公開
 
 第7話「願いごとの表と裏」と第8話「夏休みの持ち帰り便」の表紙と最終ページの着色を見直しました。第9話「セミ待ち、三秒」は版表示のみの更新です。各17言語・地域版、計51冊です。
