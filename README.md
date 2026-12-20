@@ -14,6 +14,12 @@
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
 
+### 2026年12月20日 第13〜15話 着色修正版を公開
+
+第13話「秋は何色？」、第14話「片っぽ、待ってます」、第15話「ひなた、移動中」の着色修正版です。表紙と8ページの色や影、吹き出しを見直しました。第13・14話の日本語版は人物紹介の説明文も枠内に収めました。各17言語・地域版、計51冊です。
+
+[第13〜15話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261220-ep13-15-color-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261220-ep13-15-color-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261220-ep13-15-color-v1)
+
 ### 2026年12月20日 第10〜12話 着色修正版を公開
 
 第10話「タオルの待合室」、第11話「黒板、あと半分」、第12話「絵の前で、半歩」の着色修正版です。第10話は最後の4コマ、第11・12話は表紙と最後の4コマの色と影を見直し、吹き出しも調整しました。各17言語・地域版、計51冊です。
