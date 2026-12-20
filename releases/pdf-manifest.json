@@ -7,7 +7,7 @@
   "tag_candidate": "manga-pdf-20261103-v1",
   "repository_url": "https://github.com/tyamada/manga-prompt-kit",
   "pdf_count": 408,
-  "unique_bytes": 5832189010,
+  "unique_bytes": 5224314844,
   "local_hashes_match_legacy_release_metadata": true,
   "entries": [
     {
@@ -16,25 +16,28 @@
       "language_key": "ja",
       "locale": "ja-JP",
       "title": "ためし部 第1話 ひと息マップ",
-      "filename": "tameshibu_episode1_2_ja.pdf",
+      "filename": "tameshibu_episode1_3_ja.pdf",
       "pages": 8,
-      "bytes": 24217661,
-      "sha256": "b84e714206e569318e31ee6255595649decdc57563933fb6d6453d96570de85a",
+      "bytes": 13614587,
+      "sha256": "22aa9fe99b15cc25c3d564b0264ca10522497e19d82a9d194aa6b6b969512241",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_2_ja.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_ja.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_2_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_2_ja.pdf"
+          "filename": "tameshibu_episode1_3_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_ja.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_2_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_2_ja.pdf"
+          "filename": "tameshibu_episode1_3_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_ja.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_ko",
@@ -42,25 +45,28 @@
       "language_key": "ko",
       "locale": "ko-KR",
       "title": "해봄부 제1화 한숨 돌림 지도",
-      "filename": "tameshibu_episode1_2_ko.pdf",
+      "filename": "tameshibu_episode1_3_ko.pdf",
       "pages": 8,
-      "bytes": 24105557,
-      "sha256": "fd2dfda658ae68d02f099f6315d255df163a5cb3251a5ba220e0086ae05c118d",
+      "bytes": 13504435,
+      "sha256": "a1f272603831951470a9c73740502524b3cc1304b339f600dd8ca2dca724dee7",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_2_ko.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_ko.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_2_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_2_ko.pdf"
+          "filename": "tameshibu_episode1_3_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_ko.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_2_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_2_ko.pdf"
+          "filename": "tameshibu_episode1_3_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_ko.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_zh_cn",
@@ -68,25 +74,28 @@
       "language_key": "zh_cn",
       "locale": "zh-Hans-CN",
       "title": "试试社 第1话 歇口气地图",
-      "filename": "tameshibu_episode1_2_zh_cn.pdf",
+      "filename": "tameshibu_episode1_3_zh_cn.pdf",
       "pages": 8,
-      "bytes": 24176113,
-      "sha256": "29ae2a200730a50dc58d310de5f71e75af9c378b5c2fa21b56d431637cbf2049",
+      "bytes": 13575085,
+      "sha256": "833e3925c935db0a6b6d7cda86afffe1ced027250dd9b8cd8f8b397d504f1de0",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_2_zh_cn.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_zh_cn.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_2_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_2_zh_cn.pdf"
+          "filename": "tameshibu_episode1_3_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_zh_cn.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_2_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_2_zh_cn.pdf"
+          "filename": "tameshibu_episode1_3_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_zh_cn.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_zh_tw",
@@ -94,25 +103,28 @@
       "language_key": "zh_tw",
       "locale": "zh-Hant-TW",
       "title": "試試社 第1話 歇口氣地圖",
-      "filename": "tameshibu_episode1_2_zh_tw.pdf",
+      "filename": "tameshibu_episode1_3_zh_tw.pdf",
       "pages": 8,
-      "bytes": 24190869,
-      "sha256": "91bbf0811957692eaae3aacf2633b49ffd2b42aa7787cc7f47f939d73a70d085",
+      "bytes": 13590021,
+      "sha256": "ec9763045042856eec0b486cb145114dff0665f6fd81d05ca55bd096fc31ef1f",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_2_zh_tw.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_zh_tw.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_2_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_2_zh_tw.pdf"
+          "filename": "tameshibu_episode1_3_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_zh_tw.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_2_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_2_zh_tw.pdf"
+          "filename": "tameshibu_episode1_3_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_3_zh_tw.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_de",
@@ -120,25 +132,28 @@
       "language_key": "de",
       "locale": "de-DE",
       "title": "Der Probierclub - Folge 1: Die Pausenkarte",
-      "filename": "tameshibu_episode1_3_de.pdf",
+      "filename": "tameshibu_episode1_4_de.pdf",
       "pages": 8,
-      "bytes": 24157992,
-      "sha256": "5a6a3ed7d0bdd8cf59a8f61768599377010bfeefc6efda0e235ac60f75a40e82",
+      "bytes": 13552259,
+      "sha256": "0b29911f483e885296354387396b950fc242acba3706c0fff9ebf0992502955a",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_de.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_de.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_de.pdf"
+          "filename": "tameshibu_episode1_4_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_de.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_de.pdf"
+          "filename": "tameshibu_episode1_4_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_de.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_en",
@@ -146,25 +161,28 @@
       "language_key": "en",
       "locale": "en-US",
       "title": "The Try-It Club - Episode 1: The Break-Time Map",
-      "filename": "tameshibu_episode1_3_en.pdf",
+      "filename": "tameshibu_episode1_4_en.pdf",
       "pages": 8,
-      "bytes": 24171133,
-      "sha256": "d375ae5bdf0de6b2c88ea65c4219b59390be84b7da162ff7eaaf9cdaefa75416",
+      "bytes": 13553625,
+      "sha256": "8fbd968ad4fad5e2ace432e5a1f6c24c61cfdbf710427d0c56d07649650f3957",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_en.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_en.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_en.pdf"
+          "filename": "tameshibu_episode1_4_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_en.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_en.pdf"
+          "filename": "tameshibu_episode1_4_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_en.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_es",
@@ -172,25 +190,28 @@
       "language_key": "es",
       "locale": "es-ES",
       "title": "EL CLUB DE LOS EXPERIMENTOS - EPISODIO 1 / MAPA DE DESCANSOS",
-      "filename": "tameshibu_episode1_3_es.pdf",
+      "filename": "tameshibu_episode1_4_es.pdf",
       "pages": 8,
-      "bytes": 24156910,
-      "sha256": "16fa00bac3cf7891c7331d0337e9bb545f87b1b6746553ebb008c833a211437b",
+      "bytes": 13544761,
+      "sha256": "72d592f26ae1ad6bbe42a34ca5a63c0c134b39d965e20b46a116c64c08e5fccb",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_es.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_es.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_es.pdf"
+          "filename": "tameshibu_episode1_4_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_es.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_es.pdf"
+          "filename": "tameshibu_episode1_4_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_es.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_es_419",
@@ -198,25 +219,28 @@
       "language_key": "es_419",
       "locale": "es-419",
       "title": "EL CLUB DE LOS EXPERIMENTOS - EPISODIO 1 / MAPA DE DESCANSOS [es-419]",
-      "filename": "tameshibu_episode1_3_es_419.pdf",
+      "filename": "tameshibu_episode1_4_es_419.pdf",
       "pages": 8,
-      "bytes": 24254110,
-      "sha256": "8c0c45c85639be440436ecc65ab2146368f52f9ebdaf0d2bc60304993fce1ca8",
+      "bytes": 13613124,
+      "sha256": "59c2b682a0e9eed96d40d9c138a168c87d9ca18c75975c861afa9bed00ae59f9",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_es_419.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_es_419.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_es_419.pdf"
+          "filename": "tameshibu_episode1_4_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_es_419.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_es_419.pdf"
+          "filename": "tameshibu_episode1_4_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_es_419.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_fr",
@@ -224,25 +248,28 @@
       "language_key": "fr",
       "locale": "fr-FR",
       "title": "Le Club des essais - Épisode 1 : Le plan des coins détente",
-      "filename": "tameshibu_episode1_3_fr.pdf",
+      "filename": "tameshibu_episode1_4_fr.pdf",
       "pages": 8,
-      "bytes": 24143308,
-      "sha256": "bb98cd6b113bac4a2b90382b2728171fe16f4a8d62e26bf84f84ee4b06511c9d",
+      "bytes": 13543401,
+      "sha256": "a483a0c11cb39f8db473ab5431d81fea8e0f80da772eb44a1d146442906c6d3f",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_fr.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_fr.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_fr.pdf"
+          "filename": "tameshibu_episode1_4_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_fr.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_fr.pdf"
+          "filename": "tameshibu_episode1_4_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_fr.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_id",
@@ -250,25 +277,28 @@
       "language_key": "id",
       "locale": "id-ID",
       "title": "KLUB COBA-COBA - EPISODE 1 / PETA TEMPAT ISTIRAHAT",
-      "filename": "tameshibu_episode1_3_id.pdf",
+      "filename": "tameshibu_episode1_4_id.pdf",
       "pages": 8,
-      "bytes": 25271260,
-      "sha256": "5cabd1d07766aedbee504f7b1cd13c084e8d54f3800a2a46c9f6e2a605d21261",
+      "bytes": 14296126,
+      "sha256": "29581867ed6e1932a9cb608c9c53af432a9e1f6a2feb437d0b936040e1c26298",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_id.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_id.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_id.pdf"
+          "filename": "tameshibu_episode1_4_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_id.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_id.pdf"
+          "filename": "tameshibu_episode1_4_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_id.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_it",
@@ -276,25 +306,28 @@
       "language_key": "it",
       "locale": "it-IT",
       "title": "IL CLUB DEGLI ESPERIMENTI - EPISODIO 1 / LA MAPPA DELLE PAUSE",
-      "filename": "tameshibu_episode1_3_it.pdf",
+      "filename": "tameshibu_episode1_4_it.pdf",
       "pages": 8,
-      "bytes": 24172615,
-      "sha256": "bd3100590786ec0f082c53075d0878b93d016ff86500d7a400335743012f4a06",
+      "bytes": 13554926,
+      "sha256": "16418b84f20fa42e6ffb1e79e73a22e20533731735489c542f756752531e4edc",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_it.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_it.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_it.pdf"
+          "filename": "tameshibu_episode1_4_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_it.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_it.pdf"
+          "filename": "tameshibu_episode1_4_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_it.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_ne",
@@ -302,25 +335,28 @@
       "language_key": "ne",
       "locale": "ne-NP",
       "title": "प्रयोग क्लब - भाग 1 / आरामको नक्सा",
-      "filename": "tameshibu_episode1_3_ne.pdf",
+      "filename": "tameshibu_episode1_4_ne.pdf",
       "pages": 8,
-      "bytes": 26921889,
-      "sha256": "e5808f2345f15b1d9d04ce7a8a5982839c3eebd87c7e4168b5d636b9b78e01a6",
+      "bytes": 14329524,
+      "sha256": "b901c880db4174ae121c7c50169e5e8dc6fb0b0d6586d924c50ba3cf34a289ed",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_ne.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_ne.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_ne.pdf"
+          "filename": "tameshibu_episode1_4_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_ne.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_ne.pdf"
+          "filename": "tameshibu_episode1_4_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_ne.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_pt",
@@ -328,25 +364,28 @@
       "language_key": "pt",
       "locale": "pt-BR",
       "title": "O CLUBE DAS EXPERIÊNCIAS - EPISÓDIO 1 / MAPA DO DESCANSO",
-      "filename": "tameshibu_episode1_3_pt.pdf",
+      "filename": "tameshibu_episode1_4_pt.pdf",
       "pages": 8,
-      "bytes": 24177415,
-      "sha256": "3bee185631c0db3dcf611a81fc109b7e625ddac9b0ae054babaed69574b14c53",
+      "bytes": 13558373,
+      "sha256": "94ad5fd435bb588ac768f2440314459d16ee46d3682dfae1ff42abeaefa98fad",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_pt.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_pt.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_pt.pdf"
+          "filename": "tameshibu_episode1_4_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_pt.pdf"
+          "filename": "tameshibu_episode1_4_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_pt.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_pt_pt",
@@ -354,25 +393,28 @@
       "language_key": "pt_pt",
       "locale": "pt-PT",
       "title": "O CLUBE DAS EXPERIÊNCIAS - EPISÓDIO 1 / MAPA DO DESCANSO [pt-PT]",
-      "filename": "tameshibu_episode1_3_pt_pt.pdf",
+      "filename": "tameshibu_episode1_4_pt_pt.pdf",
       "pages": 8,
-      "bytes": 24280745,
-      "sha256": "65c1afa54eef821547b6c6c7c90bb2557b772a32138f35ea14e15fa9823ff1ae",
+      "bytes": 13628672,
+      "sha256": "bd989f88f1540f45bbeb3483392efaae8071ed950e423c1d1e0d1a2f41aa400a",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_pt_pt.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_pt_pt.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_pt_pt.pdf"
+          "filename": "tameshibu_episode1_4_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_pt_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_pt_pt.pdf"
+          "filename": "tameshibu_episode1_4_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_pt_pt.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_fil",
@@ -380,25 +422,28 @@
       "language_key": "fil",
       "locale": "fil-PH",
       "title": "CLUB NG MGA PAGSUBOK - KABANATA 1 / MAPA NG PAHINGAHAN",
-      "filename": "tameshibu_episode1_3_tl.pdf",
+      "filename": "tameshibu_episode1_4_tl.pdf",
       "pages": 8,
-      "bytes": 25656921,
-      "sha256": "05d13e9ece34625de5973fabc5bfce2e0131c5e955aed32972ac0fa38f4d7455",
+      "bytes": 14320936,
+      "sha256": "8e80e2672050ed1186777667f5d94df20224dfbca6b095d7a6baaf6a63dbfcee",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_tl.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_tl.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_tl.pdf"
+          "filename": "tameshibu_episode1_4_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_tl.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_fil.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_fil.pdf"
+          "filename": "tameshibu_episode1_4_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_tl.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_vi",
@@ -406,25 +451,28 @@
       "language_key": "vi",
       "locale": "vi-VN",
       "title": "CÂU LẠC BỘ THỬ NGHIỆM - TẬP 1 / BẢN ĐỒ CHỖ NGHỈ",
-      "filename": "tameshibu_episode1_3_vi.pdf",
+      "filename": "tameshibu_episode1_4_vi.pdf",
       "pages": 8,
-      "bytes": 26004239,
-      "sha256": "bb7676e50b5a6659972f4ea8614567e41fd56e9bc0e200287576b300f4f3812c",
+      "bytes": 14308833,
+      "sha256": "8771bf1a50869c978b0c602e60599c024ff901bf78a5cfa2ded2f47b6ffc7fa4",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_vi.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_vi.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_vi.pdf"
+          "filename": "tameshibu_episode1_4_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_vi.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_vi.pdf"
+          "filename": "tameshibu_episode1_4_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_vi.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep1_zh_hk",
@@ -432,25 +480,28 @@
       "language_key": "zh_hk",
       "locale": "zh-Hant-HK",
       "title": "試試社 第1話 歇口氣地圖 [zh-Hant-HK]",
-      "filename": "tameshibu_episode1_3_zh_hk.pdf",
+      "filename": "tameshibu_episode1_4_zh_hk.pdf",
       "pages": 8,
-      "bytes": 24218401,
-      "sha256": "a337dff4adbb4d1c86e8df5077e90c4ccd09e8123f585c22b3f01b3b46510812",
+      "bytes": 13611277,
+      "sha256": "f18a4d219b014dd59654140710ffe5f1b774489cc8ae98aa9453a828d313b710",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode1_3_zh_hk.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_zh_hk.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode1_3_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_zh_hk.pdf"
+          "filename": "tameshibu_episode1_4_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_zh_hk.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode1_3_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode1_3_zh_hk.pdf"
+          "filename": "tameshibu_episode1_4_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode1_4_zh_hk.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_ja",
@@ -458,28 +509,28 @@
       "language_key": "ja",
       "locale": "ja-JP",
       "title": "ためし部 第2話 机、ひろがる。",
-      "filename": "tameshibu_episode2_4_ja.pdf",
+      "filename": "tameshibu_episode2_5_ja.pdf",
       "pages": 8,
-      "bytes": 21323572,
-      "sha256": "a95d90c296a3ea7f1fd48ce60c1c4b46dfb3bea3a5dbc4bf208719a2a1928c3b",
+      "bytes": 12508393,
+      "sha256": "d5aa90bae08fc0c8f6a1125168e500c0734b5ad739322c0055621189d8ffd47a",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode2_4_ja.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_5_ja.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_2_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_2_ja.pdf"
+          "filename": "tameshibu_episode2_5_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_5_ja.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_2_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_2_ja.pdf"
+          "filename": "tameshibu_episode2_5_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_5_ja.pdf"
         }
       ],
-      "edition": "2026-12-03 第4版（表紙の白縁修正）",
-      "release_tag": "manga-pdf-20261203-cover-outline-v1",
-      "published_on": "2026-12-03"
+      "edition": "2026-12-20 第5版",
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_ko",
@@ -487,25 +538,28 @@
       "language_key": "ko",
       "locale": "ko-KR",
       "title": "해봄부 제2화 책상이 넓어지다",
-      "filename": "tameshibu_episode2_2_ko.pdf",
+      "filename": "tameshibu_episode2_3_ko.pdf",
       "pages": 8,
-      "bytes": 24976048,
-      "sha256": "f21bfe8f1cf9e8e242a719ace06119cea3934e73800f4989d217a9373b41f55f",
+      "bytes": 12330187,
+      "sha256": "73bd993de8d433d6362803c2bbb55a711125aa2a3e281c56a6c600b54935a62b",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_2_ko.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_3_ko.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_2_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_2_ko.pdf"
+          "filename": "tameshibu_episode2_3_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_3_ko.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_2_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_2_ko.pdf"
+          "filename": "tameshibu_episode2_3_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_3_ko.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_zh_cn",
@@ -513,25 +567,28 @@
       "language_key": "zh_cn",
       "locale": "zh-Hans-CN",
       "title": "试试社 第2话 桌子变大了",
-      "filename": "tameshibu_episode2_2_zh_cn.pdf",
+      "filename": "tameshibu_episode2_3_zh_cn.pdf",
       "pages": 8,
-      "bytes": 25042963,
-      "sha256": "499870a2919840bb1758b85bcdfbe311a50c92fc47c4778c7966b080f875ca44",
+      "bytes": 12398051,
+      "sha256": "c399b17891797b9171e08e8232a47b4261ab5f5740b2d572d7164eca6cd5ceb5",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_2_zh_cn.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_3_zh_cn.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_2_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_2_zh_cn.pdf"
+          "filename": "tameshibu_episode2_3_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_3_zh_cn.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_2_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_2_zh_cn.pdf"
+          "filename": "tameshibu_episode2_3_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_3_zh_cn.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_zh_tw",
@@ -539,25 +596,28 @@
       "language_key": "zh_tw",
       "locale": "zh-Hant-TW",
       "title": "試試社 第2話 桌子變大了",
-      "filename": "tameshibu_episode2_2_zh_tw.pdf",
+      "filename": "tameshibu_episode2_3_zh_tw.pdf",
       "pages": 8,
-      "bytes": 25062567,
-      "sha256": "5a9e3d12a0f6b287e72916e21cfac22cdb24de534e1d1c73cdcc37413fdca8ad",
+      "bytes": 12417568,
+      "sha256": "e6bea2e1ebc6c28607bf6da0a86e418e6e5b3a5d76251ca00142ace8ea57f4dd",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_2_zh_tw.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_3_zh_tw.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_2_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_2_zh_tw.pdf"
+          "filename": "tameshibu_episode2_3_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_3_zh_tw.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_2_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_2_zh_tw.pdf"
+          "filename": "tameshibu_episode2_3_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_3_zh_tw.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_de",
@@ -565,25 +625,28 @@
       "language_key": "de",
       "locale": "de-DE",
       "title": "Der Probierclub - Folge 2: Mehr Platz am Tisch",
-      "filename": "tameshibu_episode2_3_de.pdf",
+      "filename": "tameshibu_episode2_4_de.pdf",
       "pages": 8,
-      "bytes": 25023530,
-      "sha256": "fb6deb88fd1f01f2c6cec45dd31f02949690c59f6017857f475880b7b59263d7",
+      "bytes": 12374139,
+      "sha256": "9808e7ad5731b1b6ed573292bcc2b6812b8a5740a22282ca1bd8ba282572b438",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_de.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_de.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_de.pdf"
+          "filename": "tameshibu_episode2_4_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_de.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_de.pdf"
+          "filename": "tameshibu_episode2_4_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_de.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_en",
@@ -591,25 +654,28 @@
       "language_key": "en",
       "locale": "en-US",
       "title": "The Try-It Club - Episode 2: Room to Grow",
-      "filename": "tameshibu_episode2_3_en.pdf",
+      "filename": "tameshibu_episode2_4_en.pdf",
       "pages": 8,
-      "bytes": 25044735,
-      "sha256": "116ebc328a0d62e36a28f8fc208b40c3597a2baa53ec09ac792a898bfe290ff9",
+      "bytes": 12376848,
+      "sha256": "23eb191e20bd890ba02c244f099cb918901a57489258c41a0caa697ff13c2457",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_en.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_en.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_en.pdf"
+          "filename": "tameshibu_episode2_4_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_en.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_en.pdf"
+          "filename": "tameshibu_episode2_4_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_en.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_es",
@@ -617,25 +683,28 @@
       "language_key": "es",
       "locale": "es-ES",
       "title": "EL CLUB DE LOS EXPERIMENTOS - EPISODIO 2 / LA MESA CRECE",
-      "filename": "tameshibu_episode2_3_es.pdf",
+      "filename": "tameshibu_episode2_4_es.pdf",
       "pages": 8,
-      "bytes": 25019208,
-      "sha256": "aedf4d6b716deaeb67d4ab4d9716c9a60359435071202b9033ebc5c389a2e42c",
+      "bytes": 12363713,
+      "sha256": "a82490cd1338e88bd553aa75710aa23234945fc93ff29c6ed88aa416f44b2779",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_es.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_es.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_es.pdf"
+          "filename": "tameshibu_episode2_4_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_es.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_es.pdf"
+          "filename": "tameshibu_episode2_4_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_es.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_es_419",
@@ -643,25 +712,28 @@
       "language_key": "es_419",
       "locale": "es-419",
       "title": "EL CLUB DE LOS EXPERIMENTOS - EPISODIO 2 / LA MESA CRECE [es-419]",
-      "filename": "tameshibu_episode2_3_es_419.pdf",
+      "filename": "tameshibu_episode2_4_es_419.pdf",
       "pages": 8,
-      "bytes": 25099528,
-      "sha256": "d021139d63f1c7b42e1e7cd25716a14aab93ba7cb453117fc2b232dccfc7db3d",
+      "bytes": 12418656,
+      "sha256": "9e1ad09ebc651849129214fed1aecfe83c27fcdca8d42ae2c8c31b257bfd2474",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_es_419.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_es_419.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_es_419.pdf"
+          "filename": "tameshibu_episode2_4_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_es_419.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_es_419.pdf"
+          "filename": "tameshibu_episode2_4_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_es_419.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_fr",
@@ -669,25 +741,28 @@
       "language_key": "fr",
       "locale": "fr-FR",
       "title": "Le Club des essais - Épisode 2 : La table s’agrandit",
-      "filename": "tameshibu_episode2_3_fr.pdf",
+      "filename": "tameshibu_episode2_4_fr.pdf",
       "pages": 8,
-      "bytes": 25026854,
-      "sha256": "057e3685aa480dba19eccccdff2abb1f1a6150b254857c9ea481b85bc691bb8e",
+      "bytes": 12377227,
+      "sha256": "6e9b9b9aaf9a314fb1e2b0c963cacfdbadcea9808a899016a6d9b24516bd5262",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_fr.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_fr.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_fr.pdf"
+          "filename": "tameshibu_episode2_4_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_fr.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_fr.pdf"
+          "filename": "tameshibu_episode2_4_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_fr.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_id",
@@ -695,25 +770,28 @@
       "language_key": "id",
       "locale": "id-ID",
       "title": "KLUB COBA-COBA - EPISODE 2 / MEJANYA MAKIN LUAS",
-      "filename": "tameshibu_episode2_3_id.pdf",
+      "filename": "tameshibu_episode2_4_id.pdf",
       "pages": 8,
-      "bytes": 26162578,
-      "sha256": "0cc8211b42ffe5901b4f732b10c8806c95781baac16bb17c2c0d789abefc2865",
+      "bytes": 13115671,
+      "sha256": "ab328445f39f3b10be0e2a4341800cfa7977b925d4126a15c03bbb7a8b40bf6e",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_id.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_id.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_id.pdf"
+          "filename": "tameshibu_episode2_4_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_id.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_id.pdf"
+          "filename": "tameshibu_episode2_4_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_id.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_it",
@@ -721,25 +799,28 @@
       "language_key": "it",
       "locale": "it-IT",
       "title": "IL CLUB DEGLI ESPERIMENTI - EPISODIO 2 / IL TAVOLO SI ALLARGA",
-      "filename": "tameshibu_episode2_3_it.pdf",
+      "filename": "tameshibu_episode2_4_it.pdf",
       "pages": 8,
-      "bytes": 25037473,
-      "sha256": "88af574b5bd78afcc97ab3fbf753bdf3580fd4542d07a7c20837a3c75168aa89",
+      "bytes": 12376345,
+      "sha256": "f1ca2a931279ee7417eba7a9acee4d51631aad0a3f4f4f0781bfe8ccc4bf0f8f",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_it.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_it.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_it.pdf"
+          "filename": "tameshibu_episode2_4_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_it.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_it.pdf"
+          "filename": "tameshibu_episode2_4_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_it.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_ne",
@@ -747,25 +828,28 @@
       "language_key": "ne",
       "locale": "ne-NP",
       "title": "प्रयोग क्लब - भाग 2 / टेबुल फराकिलो भयो",
-      "filename": "tameshibu_episode2_3_ne.pdf",
+      "filename": "tameshibu_episode2_4_ne.pdf",
       "pages": 8,
-      "bytes": 27892591,
-      "sha256": "b51240e1cdbaf80c6c5111ec3a43471a4f8d7546206c1c177f6f616831213863",
+      "bytes": 13169122,
+      "sha256": "011a8259856447a0fd218236dd3405742c9378c035dd8f39ec894ec866a4127d",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_ne.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_ne.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_ne.pdf"
+          "filename": "tameshibu_episode2_4_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_ne.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_ne.pdf"
+          "filename": "tameshibu_episode2_4_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_ne.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_pt",
@@ -773,25 +857,28 @@
       "language_key": "pt",
       "locale": "pt-BR",
       "title": "O CLUBE DAS EXPERIÊNCIAS - EPISÓDIO 2 / A MESA CRESCE",
-      "filename": "tameshibu_episode2_3_pt.pdf",
+      "filename": "tameshibu_episode2_4_pt.pdf",
       "pages": 8,
-      "bytes": 25020408,
-      "sha256": "8346916986db916e39fe50ae76f11d77c1028567c5cdd38aa2ed71f449d89071",
+      "bytes": 12365037,
+      "sha256": "b041a1d0afdedd8bde65f9f4e170b2a92f350684b694c4760a8ef329a4eafac6",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_pt.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_pt.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_pt.pdf"
+          "filename": "tameshibu_episode2_4_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_pt.pdf"
+          "filename": "tameshibu_episode2_4_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_pt.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_pt_pt",
@@ -799,25 +886,28 @@
       "language_key": "pt_pt",
       "locale": "pt-PT",
       "title": "O CLUBE DAS EXPERIÊNCIAS - EPISÓDIO 2 / A MESA CRESCE [pt-PT]",
-      "filename": "tameshibu_episode2_3_pt_pt.pdf",
+      "filename": "tameshibu_episode2_4_pt_pt.pdf",
       "pages": 8,
-      "bytes": 25146858,
-      "sha256": "0d2515497c44b8741d2409e8b7defe6067a1740211789db78dcdeb3a5ac0fc8a",
+      "bytes": 12448985,
+      "sha256": "56751cb17e6c77342e617fcffc6630158d33620cd7925fc7d6708e58e200fd73",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_pt_pt.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_pt_pt.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_pt_pt.pdf"
+          "filename": "tameshibu_episode2_4_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_pt_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_pt_pt.pdf"
+          "filename": "tameshibu_episode2_4_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_pt_pt.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_fil",
@@ -825,25 +915,28 @@
       "language_key": "fil",
       "locale": "fil-PH",
       "title": "CLUB NG MGA PAGSUBOK - KABANATA 2 / LUMUWANG ANG MESA",
-      "filename": "tameshibu_episode2_3_tl.pdf",
+      "filename": "tameshibu_episode2_4_tl.pdf",
       "pages": 8,
-      "bytes": 26167032,
-      "sha256": "572167796788b2951bdee6f527a4234e801d7750836459c97589cfde6659031f",
+      "bytes": 13121749,
+      "sha256": "d294c41c1bb07e96ea1b8717c49dcc20c8efcb2560ed2b85a530f51817fd2a92",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_tl.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_tl.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_tl.pdf"
+          "filename": "tameshibu_episode2_4_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_tl.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_fil.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_fil.pdf"
+          "filename": "tameshibu_episode2_4_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_tl.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_vi",
@@ -851,25 +944,28 @@
       "language_key": "vi",
       "locale": "vi-VN",
       "title": "CÂU LẠC BỘ THỬ NGHIỆM - TẬP 2 / CHIẾC BÀN RỘNG HƠN",
-      "filename": "tameshibu_episode2_3_vi.pdf",
+      "filename": "tameshibu_episode2_4_vi.pdf",
       "pages": 8,
-      "bytes": 26777713,
-      "sha256": "f9c78f36d545590b2ab473e3bc5e4374612d3a5e9c3bdf05705bc23e843c9d6d",
+      "bytes": 13132039,
+      "sha256": "390e5b6ebf4f0cd6a7b50993499204327cf6fac0f82a455f990c047fafc3880b",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_vi.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_vi.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_vi.pdf"
+          "filename": "tameshibu_episode2_4_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_vi.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_vi.pdf"
+          "filename": "tameshibu_episode2_4_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_vi.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep2_zh_hk",
@@ -877,25 +973,28 @@
       "language_key": "zh_hk",
       "locale": "zh-Hant-HK",
       "title": "試試社 第2話 桌子變大了 [zh-Hant-HK]",
-      "filename": "tameshibu_episode2_3_zh_hk.pdf",
+      "filename": "tameshibu_episode2_4_zh_hk.pdf",
       "pages": 8,
-      "bytes": 25139899,
-      "sha256": "cd2d5a59cdb6ed692171333466f4ab6a0a78f56912997d39f0da34f4f5c24407",
+      "bytes": 12462900,
+      "sha256": "2908b8272c52dfb0c4ad2049313771f337823f67a8de7d8ccab659ad8114278b",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode2_3_zh_hk.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_zh_hk.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode2_3_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_zh_hk.pdf"
+          "filename": "tameshibu_episode2_4_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_zh_hk.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode2_3_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode2_3_zh_hk.pdf"
+          "filename": "tameshibu_episode2_4_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode2_4_zh_hk.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_de",
@@ -903,69 +1002,57 @@
       "language_key": "de",
       "locale": "de-DE",
       "title": "Der Probierclub - Folge 3: Unterwegs",
-      "filename": "tameshibu_episode3_2_de.pdf",
+      "filename": "tameshibu_episode3_3_de.pdf",
       "pages": 8,
-      "bytes": 23293422,
-      "sha256": "154c2bcfda947a8cfd9c29242db1203b234b6e4e0e3cceebac7fdb163e810a9d",
+      "bytes": 10684803,
+      "sha256": "ec8d03f5625214abcf9a3300093695e511bc794899f3497f5564b75e224494de",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_de.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_de.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_de.pdf"
+          "filename": "tameshibu_episode3_3_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_de.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_de.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_de.pdf"
+          "filename": "tameshibu_episode3_3_de.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_de.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "episode": 3,
       "language_key": "en",
       "locale": "en-US",
       "title": "The Try-It Club - Episode 3: Out and About",
-      "filename": "tameshibu_episode3_3_en.pdf",
+      "filename": "tameshibu_episode3_4_en.pdf",
       "pages": 8,
-      "bytes": 23371002,
-      "sha256": "3f93debee2cf74ecacdf2bf8ea61379f252d0c90f20fb782b24f39740690d7c9",
+      "bytes": 10788217,
+      "sha256": "9a100c48a102fdbbbd4839dd2919cad4284fb20386afc202d4e187d9c64016ad",
       "sample_id": "ep3_en",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_3_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_3_en.pdf"
+          "filename": "tameshibu_episode3_4_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_4_en.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_3_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_3_en.pdf"
-        },
-        {
-          "repository": "tyamada/manga-prompt-kit",
-          "filename": "tameshibu_episode3_2_en.pdf",
-          "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_en.pdf"
-        },
-        {
-          "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_en.pdf"
-        },
-        {
-          "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_en.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_en.pdf"
+          "filename": "tameshibu_episode3_4_en.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_4_en.pdf"
         }
       ],
-      "edition": "2026-12-03 第3版（紙面文字修正）",
-      "published_on": "2026-12-03",
-      "release_tag": "manga-pdf-20261203-ep7-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_3_en.pdf"
+      "edition": "2026-12-20 第4版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_4_en.pdf"
     },
     {
       "sample_id": "ep3_es",
@@ -973,25 +1060,28 @@
       "language_key": "es",
       "locale": "es-ES",
       "title": "EL CLUB DE LOS EXPERIMENTOS - EPISODIO 3 / DE SALIDA",
-      "filename": "tameshibu_episode3_2_es.pdf",
+      "filename": "tameshibu_episode3_3_es.pdf",
       "pages": 8,
-      "bytes": 23340573,
-      "sha256": "0b4cb3338dfa1c10b379f06f3fcb5e22e95dd3b55985f5dfa8924f3153866be1",
+      "bytes": 10716082,
+      "sha256": "4a97adbdea4b7937879a4203c6e534bbaa2b63777927dfe467530240adbd5b47",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_es.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_es.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_es.pdf"
+          "filename": "tameshibu_episode3_3_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_es.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_es.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_es.pdf"
+          "filename": "tameshibu_episode3_3_es.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_es.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_es_419",
@@ -999,25 +1089,28 @@
       "language_key": "es_419",
       "locale": "es-419",
       "title": "EL CLUB DE LOS EXPERIMENTOS - EPISODIO 3 / DE SALIDA [es-419]",
-      "filename": "tameshibu_episode3_2_es_419.pdf",
+      "filename": "tameshibu_episode3_3_es_419.pdf",
       "pages": 8,
-      "bytes": 23341407,
-      "sha256": "ce3768015f0900b3ca39185cbe15c93291b0469a197425a02c91d333046e290d",
+      "bytes": 10716250,
+      "sha256": "84e8ff7df35930746442e0dc9521d0f58a58dfe7655c7d55a186fccb3f2d131c",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_es_419.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_es_419.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_es_419.pdf"
+          "filename": "tameshibu_episode3_3_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_es_419.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_es_419.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_es_419.pdf"
+          "filename": "tameshibu_episode3_3_es_419.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_es_419.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_fr",
@@ -1025,25 +1118,28 @@
       "language_key": "fr",
       "locale": "fr-FR",
       "title": "Le Club des essais - Épisode 3 : Le club en sortie",
-      "filename": "tameshibu_episode3_2_fr.pdf",
+      "filename": "tameshibu_episode3_3_fr.pdf",
       "pages": 8,
-      "bytes": 23317021,
-      "sha256": "0db9c86d971148c614113f8688c443dfdb9fac1df8bf251db7d58aeb114b76bc",
+      "bytes": 10702340,
+      "sha256": "323ed45d731eb12f9be65ce75fbed393c39d956cdcb3b296a9714d658354ad17",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_fr.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_fr.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_fr.pdf"
+          "filename": "tameshibu_episode3_3_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_fr.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_fr.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_fr.pdf"
+          "filename": "tameshibu_episode3_3_fr.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_fr.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_id",
@@ -1051,25 +1147,28 @@
       "language_key": "id",
       "locale": "id-ID",
       "title": "KLUB COBA-COBA - EPISODE 3 / KLUB JALAN-JALAN",
-      "filename": "tameshibu_episode3_2_id.pdf",
+      "filename": "tameshibu_episode3_3_id.pdf",
       "pages": 8,
-      "bytes": 25422842,
-      "sha256": "7b2397e14ab42ebe13529f2932384fc436a20c64dd61b0b0d369f82f023912c6",
+      "bytes": 11318999,
+      "sha256": "7e7dd6f92f404ed9ef7a0130ad3adaa892b67beeabfac15fc2cfb85771b1b7df",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_id.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_id.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_id.pdf"
+          "filename": "tameshibu_episode3_3_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_id.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_id.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_id.pdf"
+          "filename": "tameshibu_episode3_3_id.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_id.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_it",
@@ -1077,25 +1176,28 @@
       "language_key": "it",
       "locale": "it-IT",
       "title": "IL CLUB DEGLI ESPERIMENTI - EPISODIO 3 / IL CLUB IN TRASFERTA",
-      "filename": "tameshibu_episode3_2_it.pdf",
+      "filename": "tameshibu_episode3_3_it.pdf",
       "pages": 8,
-      "bytes": 23359485,
-      "sha256": "6dd3120e02b9f54550b3f2aa86106b9e09894b89264b62084e4bb119f2202415",
+      "bytes": 10729198,
+      "sha256": "367838fbb2073d969c508ae8bb0277e504cf4a68c4ab851e63b842ac2d981d99",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_it.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_it.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_it.pdf"
+          "filename": "tameshibu_episode3_3_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_it.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_it.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_it.pdf"
+          "filename": "tameshibu_episode3_3_it.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_it.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_ko",
@@ -1103,25 +1205,28 @@
       "language_key": "ko",
       "locale": "ko-KR",
       "title": "제3화 / 해봄부, 출장!",
-      "filename": "tameshibu_episode3_2_ko.pdf",
+      "filename": "tameshibu_episode3_3_ko.pdf",
       "pages": 8,
-      "bytes": 23239536,
-      "sha256": "68608db2b0b82d5e9a4a32bea21dc9d0aec12cf7cb827639f67d1c9c129b1402",
+      "bytes": 10624697,
+      "sha256": "755f7aa04c70a50debcce388c7f02fbc1a054e3eab72c16d62590ee16fe6c7db",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_ko.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_ko.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_ko.pdf"
+          "filename": "tameshibu_episode3_3_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_ko.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_ko.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_ko.pdf"
+          "filename": "tameshibu_episode3_3_ko.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_ko.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_ne",
@@ -1129,25 +1234,28 @@
       "language_key": "ne",
       "locale": "ne-NP",
       "title": "प्रयोग क्लब - भाग 3 / क्लबको पहिलो भ्रमण",
-      "filename": "tameshibu_episode3_2_ne.pdf",
+      "filename": "tameshibu_episode3_3_ne.pdf",
       "pages": 8,
-      "bytes": 24865140,
-      "sha256": "35b214440b9a62c2952b76298fd652ab2cf8c363ed6a9b5534d5758925fc49f7",
+      "bytes": 11349645,
+      "sha256": "51e0dfc9336f06d9c04ad95f9fa16c9fe5fc186f00204aa4130253ac8832b723",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_ne.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_ne.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_ne.pdf"
+          "filename": "tameshibu_episode3_3_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_ne.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_ne.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_ne.pdf"
+          "filename": "tameshibu_episode3_3_ne.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_ne.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_pt",
@@ -1155,25 +1263,28 @@
       "language_key": "pt",
       "locale": "pt-BR",
       "title": "O CLUBE DAS EXPERIÊNCIAS - EPISÓDIO 3 / O CLUBE VAI À BIBLIOTECA",
-      "filename": "tameshibu_episode3_2_pt.pdf",
+      "filename": "tameshibu_episode3_3_pt.pdf",
       "pages": 8,
-      "bytes": 23343998,
-      "sha256": "fb4897fe05f8266320eaf4af63ed4c8eb648ddd834f98260f145041998b606df",
+      "bytes": 10719591,
+      "sha256": "88b9076de218c3cd6bc7ad3e424ab650d22d4f4b4bcfc8756678979f5e51c641",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_pt.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_pt.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_pt.pdf"
+          "filename": "tameshibu_episode3_3_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_pt.pdf"
+          "filename": "tameshibu_episode3_3_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_pt.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_pt_pt",
@@ -1181,25 +1292,28 @@
       "language_key": "pt_pt",
       "locale": "pt-PT",
       "title": "O CLUBE DAS EXPERIÊNCIAS - EPISÓDIO 3 / O CLUBE VAI À BIBLIOTECA [pt-PT]",
-      "filename": "tameshibu_episode3_2_pt_pt.pdf",
+      "filename": "tameshibu_episode3_3_pt_pt.pdf",
       "pages": 8,
-      "bytes": 23388655,
-      "sha256": "2f435b10432795956ab47007f4895ac9501a0960ff880312972ee4793fe3753a",
+      "bytes": 10748621,
+      "sha256": "6fa90b762363f7ddc30e6fc94cb919354a6db49b9a5885c864cade6237f6a613",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_pt_pt.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_pt_pt.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_pt_pt.pdf"
+          "filename": "tameshibu_episode3_3_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_pt_pt.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_pt_pt.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_pt_pt.pdf"
+          "filename": "tameshibu_episode3_3_pt_pt.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_pt_pt.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_fil",
@@ -1207,25 +1321,28 @@
       "language_key": "fil",
       "locale": "fil-PH",
       "title": "CLUB NG MGA PAGSUBOK - KABANATA 3 / LUMABAS ANG CLUB",
-      "filename": "tameshibu_episode3_2_tl.pdf",
+      "filename": "tameshibu_episode3_3_tl.pdf",
       "pages": 8,
-      "bytes": 24986228,
-      "sha256": "f7fc208d9750fb5577c638817a10854546617e7bfeb3b9187b287b0fd07681d5",
+      "bytes": 11336496,
+      "sha256": "9916f8610119f2ea6bf272c352b7088b6a5fe9477dd118c90ac32316b70e91d1",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_tl.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_tl.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_tl.pdf"
+          "filename": "tameshibu_episode3_3_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_tl.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_tl.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_tl.pdf"
+          "filename": "tameshibu_episode3_3_tl.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_tl.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_vi",
@@ -1233,25 +1350,28 @@
       "language_key": "vi",
       "locale": "vi-VN",
       "title": "CÂU LẠC BỘ THỬ NGHIỆM - TẬP 3 / CÂU LẠC BỘ ĐI CÔNG TÁC",
-      "filename": "tameshibu_episode3_2_vi.pdf",
+      "filename": "tameshibu_episode3_3_vi.pdf",
       "pages": 8,
-      "bytes": 25454591,
-      "sha256": "6d018b311275fb0cf13ce3268f0b24175830d77e123699e50bfb06bf1bd6a639",
+      "bytes": 11382349,
+      "sha256": "a5b71a549a9dee63b1656983b9ba4acee0a899f30076a21bac95d3e0d18981fc",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_vi.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_vi.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_vi.pdf"
+          "filename": "tameshibu_episode3_3_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_vi.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_vi.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_vi.pdf"
+          "filename": "tameshibu_episode3_3_vi.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_vi.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_zh_cn",
@@ -1259,25 +1379,28 @@
       "language_key": "zh_cn",
       "locale": "zh-Hans-CN",
       "title": "第3话 / 试试社，出差啦！",
-      "filename": "tameshibu_episode3_2_zh_cn.pdf",
+      "filename": "tameshibu_episode3_3_zh_cn.pdf",
       "pages": 8,
-      "bytes": 23259855,
-      "sha256": "ca5b8c8eec3e34695ac02cd75ca66aaf83433e6eae09aa2943962ec918f61dcc",
+      "bytes": 10652932,
+      "sha256": "ec63f19d7b9475667be6c3c8796610da6b88df30ac48591cc71c9df2ddbc6556",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261103-v1/tameshibu_episode3_2_zh_cn.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_zh_cn.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_zh_cn.pdf"
+          "filename": "tameshibu_episode3_3_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_zh_cn.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_zh_cn.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_zh_cn.pdf"
+          "filename": "tameshibu_episode3_3_zh_cn.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_3_zh_cn.pdf"
         }
-      ]
+      ],
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "edition": "2026-12-20 第3版",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_zh_hk",
@@ -1285,28 +1408,28 @@
       "language_key": "zh_hk",
       "locale": "zh-Hant-HK",
       "title": "第3話 / 試試社，出差啦！ [zh-Hant-HK]",
-      "filename": "tameshibu_episode3_3_zh_hk.pdf",
+      "filename": "tameshibu_episode3_4_zh_hk.pdf",
       "pages": 8,
-      "bytes": 19537216,
-      "sha256": "c75de77bb04ebb622f01058a33fce0f857c5bf2fa69eeae1668a8ab057e30ec8",
+      "bytes": 10678352,
+      "sha256": "0a189c1c3636f205200ebebdeafc8b67fd4955c1b2e54b947372c3eca49e5cb8",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode3_3_zh_hk.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_4_zh_hk.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_zh_hk.pdf"
+          "filename": "tameshibu_episode3_4_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_4_zh_hk.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_zh_hk.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_zh_hk.pdf"
+          "filename": "tameshibu_episode3_4_zh_hk.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_4_zh_hk.pdf"
         }
       ],
-      "edition": "2026-12-03 第3版（表紙書体統一）",
-      "release_tag": "manga-pdf-20261203-cover-alignment-v1",
-      "published_on": "2026-12-03"
+      "edition": "2026-12-20 第4版",
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "published_on": "2026-12-20"
     },
     {
       "sample_id": "ep3_zh_tw",
@@ -1314,72 +1437,57 @@
       "language_key": "zh_tw",
       "locale": "zh-Hant-TW",
       "title": "第3話 / 試試社，出差啦！",
-      "filename": "tameshibu_episode3_3_zh_tw.pdf",
+      "filename": "tameshibu_episode3_4_zh_tw.pdf",
       "pages": 8,
-      "bytes": 19522098,
-      "sha256": "5f0a2efe2cc619294b72070fdc74e167c1e896da40b6c3aea8910973b191de4b",
+      "bytes": 10663236,
+      "sha256": "94c1554f13f40d03ea021500508426d4e59e6c597b9402e93ca50547b473ab7f",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-alignment-v1/tameshibu_episode3_3_zh_tw.pdf",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_4_zh_tw.pdf",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_2_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_zh_tw.pdf"
+          "filename": "tameshibu_episode3_4_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_4_zh_tw.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_2_zh_tw.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_2_zh_tw.pdf"
+          "filename": "tameshibu_episode3_4_zh_tw.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_4_zh_tw.pdf"
         }
       ],
-      "edition": "2026-12-03 第3版（表紙書体統一）",
-      "release_tag": "manga-pdf-20261203-cover-alignment-v1",
-      "published_on": "2026-12-03"
+      "edition": "2026-12-20 第4版",
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "published_on": "2026-12-20"
     },
     {
       "episode": 3,
       "language_key": "ja",
       "locale": "ja-JP",
       "title": "ためし部 第3話 出張、ためし部！",
-      "filename": "tameshibu_episode3_4_ja.pdf",
+      "filename": "tameshibu_episode3_5_ja.pdf",
       "pages": 8,
-      "bytes": 19692776,
-      "sha256": "aa4b51d7847293d4bcd616804b65d415c3e7e8949e2b7cb3196b8155671ef779",
+      "bytes": 10833971,
+      "sha256": "3e6c6ef1465397ac2caf33f0ccdd2782ebe7231b380d24b29d91b24cf43accf9",
       "sample_id": "ep3_ja",
       "license": "CC-BY-4.0",
       "status": "published_new_repository_release",
       "legacy": [
         {
           "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_4_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_4_ja.pdf"
+          "filename": "tameshibu_episode3_5_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_5_ja.pdf"
         },
         {
           "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_4_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_4_ja.pdf"
-        },
-        {
-          "repository": "tyamada/manga-prompt-kit",
-          "filename": "tameshibu_episode3_3_ja.pdf",
-          "url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-cover-outline-v1/tameshibu_episode3_3_ja.pdf"
-        },
-        {
-          "repository": "tyamada/MihirakiPDFViewer_Android",
-          "filename": "tameshibu_episode3_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFViewer_Android/releases/download/sample-manga-v2/tameshibu_episode3_ja.pdf"
-        },
-        {
-          "repository": "tyamada/MihirakiPDFUtility_Android",
-          "filename": "tameshibu_episode3_ja.pdf",
-          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/sample-manga-v2/tameshibu_episode3_ja.pdf"
+          "filename": "tameshibu_episode3_5_ja.pdf",
+          "url": "https://github.com/tyamada/MihirakiPDFUtility_Android/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_5_ja.pdf"
         }
       ],
-      "edition": "2026-12-03 第4版（紙面文字修正）",
-      "published_on": "2026-12-03",
-      "release_tag": "manga-pdf-20261203-ep7-v1",
-      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261203-ep7-v1/tameshibu_episode3_4_ja.pdf"
+      "edition": "2026-12-20 第5版",
+      "published_on": "2026-12-20",
+      "release_tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "new_download_url": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261220-ep1-3-color-v1/tameshibu_episode3_5_ja.pdf"
     },
     {
       "sample_id": "ep4_ja",
@@ -11455,31 +11563,31 @@
   ],
   "fixed_tag": "manga-pdf-20261103-v1",
   "release_url": "https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261103-v1",
-  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月15日、第19話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第20話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第21話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第22話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第23話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第24話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。",
-  "updated_on": "2026-12-19",
-  "latest_release_tag": "manga-pdf-20261219-ep24-v1",
+  "verification_scope": "第1〜3話51冊は従来の公開版と同一。第4話17冊は最終確認後の匿名取得でサイズ・SHA-256を検証。 第5話17冊も公開URLから匿名取得し、サイズ・SHA-256を検証。 第4話第2版の全17冊は公開後の匿名取得で再照合済み。 2026年12月3日の表紙書体統一版34冊は公開後の匿名取得で照合済み。 第5話のベトナム語・ネパール語の軽量版も匿名取得で照合し、全17版を品質98版に更新。 2026年12月3日の日本語版表紙白縁修正版4冊は公開後の匿名取得で照合済み。 2026年12月3日、第6話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 第6話簡体字第2版は全3配布先で匿名取得・SHA-256照合済み。 第6話簡体字第3版は全3配布先で匿名取得・SHA-256照合済み。 2026年12月3日、第7話17版・既刊改訂6版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月4日、第8話英語第2版を3リポジトリで匿名取得・SHA-256照合済み。 2026年12月5日、第9話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月6日、第10話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月7日、第11話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月8日、第12話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月9日、第13話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月10日、第14話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月11日、第15話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月12日、第16話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月13日、第17話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月14日、第18話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月15日、第19話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第20話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月17日、第21話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第22話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第23話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月19日、第24話17版を本リポジトリとAndroid両リポジトリで匿名取得・SHA-256照合済み。 2026年12月20日、第1〜3話の着色修正版計51冊を3配布先から匿名で取得し、SHA-256と全ページの描画を確認。",
+  "updated_on": "2026-12-20",
+  "latest_release_tag": "manga-pdf-20261220-ep1-3-color-v1",
   "distribution": "multiple_fixed_releases",
   "legacy_metadata_verification_scope": "既存第1〜3話51冊のみ。第4話は新しい最終確認・匿名取得検証に基づく。",
   "release_groups": [
     {
-      "tag": "manga-pdf-20261103-v1",
-      "pdf_count": 46
+      "tag": "manga-pdf-20261220-ep1-3-color-v1",
+      "pdf_count": 51
     },
     {
       "tag": "manga-pdf-20261203-cover-outline-v1",
-      "pdf_count": 2
-    },
-    {
-      "tag": "manga-pdf-20261203-ep7-v1",
-      "pdf_count": 23
+      "pdf_count": 1
     },
     {
       "tag": "manga-pdf-20261203-cover-alignment-v1",
-      "pdf_count": 29
+      "pdf_count": 27
     },
     {
       "tag": "manga-pdf-20261202-ep4-v2",
       "pdf_count": 2
+    },
+    {
+      "tag": "manga-pdf-20261203-ep7-v1",
+      "pdf_count": 21
     },
     {
       "tag": "manga-pdf-20261203-ep5-vi-ne-v2",
