@@ -1,0 +1,494 @@
+{
+  "Version": 1,
+  "Name": "瀬尾凪 フェーズ3 v1 原画PSD 前腕・指先調整版",
+  "ModelID": "685f1541c75f5d1a9b072d54b73700a3",
+  "FileReferences": {
+    "Icon": "",
+    "Model": "nagi-phase3-v1-arc.model3.json",
+    "IdleAnimation": "Breathing.motion3.json",
+    "IdleAnimationWhenTrackingLost": "Breathing.motion3.json"
+  },
+  "SavedModelPosition": {
+    "Position": {
+      "x": 0,
+      "y": 0,
+      "z": 0
+    },
+    "Rotation": {
+      "x": 0,
+      "y": 0,
+      "z": 0,
+      "w": 1
+    },
+    "Scale": {
+      "x": 0.8,
+      "y": 0.8,
+      "z": 1
+    }
+  },
+  "ModelPositionMovement": {
+    "Use": false,
+    "X": 0,
+    "Y": 0,
+    "Z": 0,
+    "SmoothingX": 6,
+    "SmoothingY": 6,
+    "SmoothingZ": 6
+  },
+  "ParameterSettings": [
+    {
+      "Folder": "",
+      "Name": "AngleX",
+      "Input": "FaceAngleX",
+      "InputRangeLower": -30,
+      "InputRangeUpper": 30,
+      "OutputRangeLower": -16.0,
+      "OutputRangeUpper": 16.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamAngleX",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "AngleY",
+      "Input": "FaceAngleY",
+      "InputRangeLower": -20,
+      "InputRangeUpper": 20,
+      "OutputRangeLower": -7.0,
+      "OutputRangeUpper": 7.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamAngleY",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "AngleZ",
+      "Input": "FaceAngleZ",
+      "InputRangeLower": -30,
+      "InputRangeUpper": 30,
+      "OutputRangeLower": -7,
+      "OutputRangeUpper": 7,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamAngleZ",
+      "Smoothing": 12,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "EyeLOpen",
+      "Input": "EyeOpenLeft",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0.0,
+      "OutputRangeUpper": 1.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeLOpen",
+      "Smoothing": 2,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "EyeROpen",
+      "Input": "EyeOpenRight",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0.0,
+      "OutputRangeUpper": 1.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeROpen",
+      "Smoothing": 2,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "EyeBallX",
+      "Input": "EyeRightX",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1.0,
+      "OutputRangeUpper": 1.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeBallX",
+      "Smoothing": 2,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "EyeBallY",
+      "Input": "EyeRightY",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1.0,
+      "OutputRangeUpper": 1.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamEyeBallY",
+      "Smoothing": 2,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "BrowLY",
+      "Input": "BrowLeftY",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1.0,
+      "OutputRangeUpper": 1.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBrowLY",
+      "Smoothing": 2,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "BrowRY",
+      "Input": "BrowRightY",
+      "InputRangeLower": -1,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": -1.0,
+      "OutputRangeUpper": 1.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamBrowRY",
+      "Smoothing": 2,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "MouthSmile",
+      "Input": "MouthSmile",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0,
+      "OutputRangeUpper": 1.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamMouthSmile",
+      "Smoothing": 2,
+      "Minimized": false
+    },
+    {
+      "Folder": "",
+      "Name": "MouthOpenY",
+      "Input": "MouthOpen",
+      "InputRangeLower": 0,
+      "InputRangeUpper": 1,
+      "OutputRangeLower": 0.0,
+      "OutputRangeUpper": 1.0,
+      "ClampInput": true,
+      "ClampOutput": true,
+      "UseBlinking": false,
+      "UseBreathing": false,
+      "OutputLive2D": "ParamMouthOpenY",
+      "Smoothing": 2,
+      "Minimized": false
+    }
+  ],
+  "ModelFolder": "<VTS_MODEL_BASE_PATH_PLACEHOLDER>",
+  "Hotkeys": [
+    {
+      "HotkeyID": "1c05acadbd2b53288c7c236b71f07cc4",
+      "Name": "あいさつ",
+      "Action": "TriggerAnimation",
+      "File": "Wave.motion3.json",
+      "Folder": "motions",
+      "Triggers": {
+        "Trigger1": "N1",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 1
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0
+    },
+    {
+      "HotkeyID": "986a06cf2d3d57de8b9f9a0972d3dd4b",
+      "Name": "説明",
+      "Action": "TriggerAnimation",
+      "File": "Offer.motion3.json",
+      "Folder": "motions",
+      "Triggers": {
+        "Trigger1": "N2",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 2
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0
+    },
+    {
+      "HotkeyID": "bbda883f43975f9c9184bb808266369f",
+      "Name": "お礼",
+      "Action": "TriggerAnimation",
+      "File": "Thanks.motion3.json",
+      "Folder": "motions",
+      "Triggers": {
+        "Trigger1": "N3",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 3
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0
+    },
+    {
+      "HotkeyID": "75ab7af53d3c5152bd0bc0b1ff5b5f98",
+      "Name": "左右の重心移動",
+      "Action": "TriggerAnimation",
+      "File": "Balance.motion3.json",
+      "Folder": "motions",
+      "Triggers": {
+        "Trigger1": "N4",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 4
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0
+    },
+    {
+      "HotkeyID": "6073dd842435597395e4ce6f0546fc36",
+      "Name": "顔の左右往復",
+      "Action": "TriggerAnimation",
+      "File": "Look.motion3.json",
+      "Folder": "motions",
+      "Triggers": {
+        "Trigger1": "F7",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0
+    },
+    {
+      "HotkeyID": "461298508e3f59af93bec722d7be110c",
+      "Name": "口の開閉",
+      "Action": "TriggerAnimation",
+      "File": "Speak.motion3.json",
+      "Folder": "motions",
+      "Triggers": {
+        "Trigger1": "F8",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0
+    },
+    {
+      "HotkeyID": "21fa491b2ba45f25aae094118ffd7c2b",
+      "Name": "通常顔",
+      "Action": "ToggleExpression",
+      "File": "Rest.exp3.json",
+      "Folder": "expressions",
+      "Triggers": {
+        "Trigger1": "F1",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0.25
+    },
+    {
+      "HotkeyID": "7de9a7abad235b6494e417d00d72e2c8",
+      "Name": "少し考える",
+      "Action": "ToggleExpression",
+      "File": "Ponder.exp3.json",
+      "Folder": "expressions",
+      "Triggers": {
+        "Trigger1": "F2",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0.25
+    },
+    {
+      "HotkeyID": "2ff06eb6330f5ea3875ed73da11720b5",
+      "Name": "静かに驚く",
+      "Action": "ToggleExpression",
+      "File": "Quiet.exp3.json",
+      "Folder": "expressions",
+      "Triggers": {
+        "Trigger1": "F3",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0.25
+    },
+    {
+      "HotkeyID": "80c98b72482d5eb4a901dea703919579",
+      "Name": "安心して笑う",
+      "Action": "ToggleExpression",
+      "File": "Relief.exp3.json",
+      "Folder": "expressions",
+      "Triggers": {
+        "Trigger1": "F4",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0.25
+    },
+    {
+      "HotkeyID": "63115889446c52b1bb0cc81bc1cae468",
+      "Name": "微笑む",
+      "Action": "ToggleExpression",
+      "File": "Soft.exp3.json",
+      "Folder": "expressions",
+      "Triggers": {
+        "Trigger1": "F5",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0.25
+    },
+    {
+      "HotkeyID": "a1b29483854158a6a1a91c8367d9e612",
+      "Name": "少し困る",
+      "Action": "ToggleExpression",
+      "File": "Uneasy.exp3.json",
+      "Folder": "expressions",
+      "Triggers": {
+        "Trigger1": "F6",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": -1
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0.25
+    },
+    {
+      "HotkeyID": "8647fe208fdd518d9aceb309499102f2",
+      "Name": "全6動作",
+      "Action": "TriggerAnimation",
+      "File": "Sequence.motion3.json",
+      "Folder": "motions",
+      "Triggers": {
+        "Trigger1": "F9",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 6
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "StopsOnLastFrame": false,
+      "DeactivateAfterKeyUp": false,
+      "DeactivateAfterSeconds": false,
+      "FadeSecondsAmount": 0
+    },
+    {
+      "HotkeyID": "e748f0e1579e53ccbbd55542ea550ef2",
+      "Name": "全身表示",
+      "Action": "MoveModel",
+      "File": "",
+      "Folder": "",
+      "Triggers": {
+        "Trigger1": "",
+        "Trigger2": "",
+        "Trigger3": "",
+        "ScreenButton": 5
+      },
+      "Position": {
+        "X": 0,
+        "Y": 0,
+        "Z": 0.8,
+        "Rotation": 0
+      },
+      "IsGlobal": false,
+      "IsActive": true,
+      "FadeSecondsAmount": 0.3
+    }
+  ],
+  "HotkeySettings": {
+    "UseKeyboardHotkeys": true,
+    "SendOnScreenHotkeysToPC": true,
+    "OnScreenHotkeyAlpha": 75,
+    "UseOnScreenHotkeys": true
+  }
+}

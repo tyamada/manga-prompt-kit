@@ -1,0 +1,61 @@
+{
+  "source_sha256": "f3a1c315a1001d30a47dcede052d930877a03a6e981f22d73bce2623d4f7cea4",
+  "size": [
+    640,
+    1024
+  ],
+  "layers": 79,
+  "hair_layers": 24,
+  "visible": 136582,
+  "unassigned": 0,
+  "overlaps": 0,
+  "different_pixels": 0,
+  "max_rgba": [
+    0,
+    0,
+    0,
+    0
+  ],
+  "coverage_probe": {
+    "bangs": {
+      "box_xyxy_exclusive": [
+        285,
+        110,
+        360,
+        151
+      ],
+      "-3": 378,
+      "3": 375
+    },
+    "fall_L": {
+      "box_xyxy_exclusive": [
+        270,
+        244,
+        294,
+        317
+      ],
+      "-3": 222,
+      "3": 67
+    },
+    "fall_R": {
+      "box_xyxy_exclusive": [
+        351,
+        244,
+        375,
+        317
+      ],
+      "-3": 73,
+      "3": 231
+    },
+    "ribbon": {
+      "box_xyxy_exclusive": [
+        293,
+        235,
+        355,
+        288
+      ],
+      "-3": 262,
+      "3": 250
+    }
+  }
+}

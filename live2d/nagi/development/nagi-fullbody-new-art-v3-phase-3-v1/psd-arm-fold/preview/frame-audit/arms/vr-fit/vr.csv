@@ -1,0 +1,15 @@
+﻿side,from,to,m,px,X_m,Y_m,Z_m
+right,rightShoulder,rightUpperArm,0.0685748,37.777,-0.0888758,1.3539115,-0.0251811
+right,rightUpperArm,rightLowerArm,0.2167691,119.415,-0.3056449,1.3539117,-0.0251811
+right,rightLowerArm,rightHand,0.2019974,111.278,-0.5076423,1.3539142,-0.0251503
+right,rightHand,rightMiddleProximal,0.0628695,34.634,-0.570053,1.3612205,-0.0231239
+right,rightMiddleProximal,rightMiddleIntermediate,0.034844,19.195,-0.604897,1.3612204,-0.0231239
+right,rightMiddleIntermediate,rightMiddleDistal,0.0214959,11.842,-0.6263929,1.3612205,-0.0231239
+right,rightMiddleDistal,skinTip,0.0236028,13.002,-0.6499843,1.3619362,-0.0229665
+left,leftShoulder,leftUpperArm,0.0685748,37.777,0.0888758,1.3539115,-0.0251811
+left,leftUpperArm,leftLowerArm,0.2167691,119.415,0.3056449,1.3539117,-0.0251811
+left,leftLowerArm,leftHand,0.2019974,111.278,0.5076423,1.3539142,-0.0251503
+left,leftHand,leftMiddleProximal,0.0628695,34.634,0.570053,1.3612205,-0.0231239
+left,leftMiddleProximal,leftMiddleIntermediate,0.034844,19.195,0.604897,1.3612204,-0.0231239
+left,leftMiddleIntermediate,leftMiddleDistal,0.0214959,11.842,0.6263929,1.3612205,-0.0231239
+left,leftMiddleDistal,skinTip,0.0236028,13.002,0.6499843,1.3619362,-0.0229665

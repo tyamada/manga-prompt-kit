@@ -1,0 +1,57 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瀬尾凪 ／ フェーズ3 v1　原画・修正前後の比較</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1280px;padding:16px;background:#151927;color:#eef2ff;font:15px/1.5 "Yu Gothic UI",sans-serif}h1{font-size:19px;margin:0 0 12px}nav,section{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin:9px 0}button,select,input{padding:6px 10px;font:inherit;border-radius:5px;border:1px solid #657091;color:white;background:#282f46;max-width:100%}button{cursor:pointer}button:hover,button:focus{background:#405279}a,b{color:#84e6d4}input[type=range]{width:100%;accent-color:#80dccf;padding:0}small{color:#c5d1ec}main{display:flex;gap:7px;justify-content:center}figure{margin:0;flex:1;min-width:0;text-align:center}figcaption{padding:5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.box{background:#f4f5f8;overflow:hidden;position:relative;margin:auto}img{position:absolute;max-width:none}#num{width:86px}#status{font-variant-numeric:tabular-nums}#links{word-break:break-all}strong{color:#ffc899}footer{margin-top:10px} @media(max-width:650px){body{padding:7px;font-size:12px}main{gap:2px}button,select{padding:5px}}
+</style>
+<h1>瀬尾凪　／　フェーズ3 v1　原画・修正前後の比較</h1>
+<nav id="motions"></nav>
+<section><button id="prev">◀ 前</button><input id="num" type="number" min="0" max="566"><button id="next">次 ▶</button><b id="status"></b><select id="crop"><option>全身</option><option>前髪と顎</option><option>画面左の肩・袖</option><option>画面右の髪・袖</option><option>両手・胴体</option><option>目と口</option></select><button id="old">修正前を隠す</button><button id="mode">前後の動画を並べる</button></section>
+<input id="time" type="range" min="0" max="566" aria-label="通しフレーム">
+<section id="marks"><strong>注目</strong></section>
+<section id="refs"></section>
+<main id="panels"></main>
+<footer><div id="links"></div><div id="stats"></div>
+<small>← → で1コマ、Shift併用で3コマ移動。原画がないコマは前・後の指定原画を表示。同時刻の別案は上の選択欄で切替。比較用画像はWebPで保存。顔・口だけの原画は範囲外を空白表示。原画と動画は姿勢・構図・表情が異なる場合があります。</small><br>
+<a href="../psd.mp4">通し動画</a>　<a href="frames.csv">フレーム一覧</a>　<a href="references.csv">照合記録</a>　<a href="README.md">所見</a></footer>
+<script src="data.js"></script>
+<script>
+const $=id=>document.getElementById(id),boxes=[[0,0,640,1024],[192,32,256,296],[80,174,244,304],[344,181,176,304],[0,129,522,481],[249,93,148,142]],starts=[15,105,198,287,398,504]
+let i=47,near=false,old=true
+function button(id,label,f){let b=document.createElement('button');b.textContent=label;b.onclick=f;$(id).append(b)}
+for(let j of [0,...starts,566])button('motions',j===566?'終端':frames[j][0],()=>jump(j))
+for(let [j,l,c] of [[28,'腕上げ',4],[60,'手振り',4],[47,'左肩',2],[74,'手の戻り',4],[141,'説明',4],[235,'両手',4],[323,'左袖',2],[356,'右袖',3],[421,'顎',1],[445,'前髪',1],[458,'顎下',1],[535,'開口',5]])button('marks','F'+j+' '+l,()=>{$('crop').selectedIndex=c;jump(j)})
+function panel(type,j,title,choices){
+ const f=document.createElement('figure'),cap=document.createElement('figcaption'),b=document.createElement('div'),pic=new Image()
+ const [x,y,w,h]=boxes[$('crop').selectedIndex]
+ b.className='box';b.style.aspectRatio=w+'/'+h;b.style.maxWidth=(63*w/h)+'vh'
+ function show(n){
+ pic.src=type+'-'+String(Math.floor(n/9)).padStart(2,'0')+'.webp'
+ pic.style.cssText='width:'+192000/w+'%;height:'+307200/h+'%;left:'+(-100*(640*(n%3)+x)/w)+'%;top:'+(-100*(1024*Math.floor(n%9/3)+y)/h)+'%'
+ }
+ cap.textContent=title;f.append(cap,b);b.append(pic);$('panels').append(f);show(j)
+ if(choices){
+ let sel=document.createElement('select'),a=document.createElement('a')
+ sel.setAttribute('aria-label',title)
+ choices.forEach(([k,n,id])=>sel.add(new Option(title+' '+n,id)))
+ function choose(){show(+sel.value);a.href='../../../../'+paths[+sel.value];a.textContent='原画を開く'}
+ sel.onchange=choose;choose();$('refs').append(sel,a)
+ }
+}
+function jump(n){
+ i=Math.max(0,Math.min(566,Math.round(+n||0)));$('time').value=$('num').value=i
+ const [title,match,links,step,frag,hair,jaw,shoulder]=frames[i],s=starts.findLast(v=>v<=i)
+ $('status').textContent='F'+i+'　'+(i/30).toFixed(3)+'秒　'+title+(title==='待機'?'':'　動作内 '+((i-s)/30).toFixed(3)+'秒')+'　'+match
+ $('refs').replaceChildren();$('panels').replaceChildren()
+ function video(j){panel('video',j,'修正後 F'+j+'　'+(j/30).toFixed(3)+'秒')}
+ function reference(k){let list=links.filter(v=>v[0]===k);panel('ref',list[0][2],k<0?'待機原画':'原画 F'+k,list)}
+ if(near){video(Math.max(0,i-1));video(i);video(Math.min(566,i+1))}
+ else {reference(links[0][0]);if(old)panel('../../../psd-motion/preview/frame-audit/video',i,'修正前 F'+i);video(i);if(links.at(-1)[0]!==links[0][0])reference(links.at(-1)[0])}
+ $('stats').textContent='圧縮前の前コマ差 '+step+' px　独立した小片の合計 '+frag+' px　囲まれた空白（頭髪／顎下／左肩付近） '+[hair,jaw,shoulder].join(' / ')+' px'
+}
+$('prev').onclick=()=>jump(i-1);$('next').onclick=()=>jump(i+1);$('crop').onchange=()=>jump(i)
+$('num').onchange=$('time').oninput=e=>jump(e.target.value)
+$('old').onclick=()=>{old=!old;near=false;$('mode').textContent='前後の動画を並べる';$('old').textContent=old?'修正前を隠す':'修正前を表示';jump(i)}
+$('mode').onclick=()=>{near=!near;$('mode').textContent=near?'原画と並べる':'前後の動画を並べる';jump(i)}
+onkeydown=e=>{if(!['ArrowLeft','ArrowRight'].includes(e.key)||e.target.tagName==='SELECT')return;e.preventDefault();jump(i+(e.key==='ArrowRight'?1:-1)*(e.shiftKey?3:1))}
+jump(47)
+</script></html>

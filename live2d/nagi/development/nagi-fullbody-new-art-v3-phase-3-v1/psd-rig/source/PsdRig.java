@@ -1,0 +1,318 @@
+package nagi;
+import static nagi.BuildNagi.*;
+import java.util.*;
+import java.io.*;
+import java.nio.file.*;
+import java.awt.geom.*;
+import java.awt.image.BufferedImage;
+import java.awt.Color;
+import java.awt.BasicStroke;
+import java.awt.RenderingHints;
+import javax.imageio.ImageIO;
+import com.live2d.cubism.doc.model.CModelSource;
+import com.live2d.cubism.doc.model.deformer.rotation.*;
+import com.live2d.cubism.doc.model.deformer.warp.*;
+import com.live2d.cubism.doc.model.interpolator.*;
+import com.live2d.cubism.doc.model.id.*;
+import com.live2d.cubism.doc.model.texture.textureAtlas.CTextureAtlas;
+import com.live2d.cubism.doc.model.exporter.*;
+import com.live2d.type.CDeformerGuid;
+
+// Blank document. Only the repository's mesh/atlas writer is shared.
+public class PsdRig {
+    static final String NAME="nagi-phase3-v1-psd";
+    final CModelSource m=new CModelSource("瀬尾凪 フェーズ3 v1 新作",false);
+    final Map<String,Key> params=new LinkedHashMap<>();
+    final Map<String,Joint> joints=new HashMap<>();
+    final List<CTextureAtlas> pages=new ArrayList<>();
+    record Joint(CDeformerGuid id,float x,float y){}
+    int tx=6,ty=6,rh=0;
+    void param(String id,float lo,float hi,float rest){
+        params.put(id,parameter(m,"Param"+id,id,lo,hi,rest));
+    }
+    static float bodyX(float weight,float y){return weight*29*Math.max(0,Math.min(1,(916-y)/415));}
+    static float bodyY(float breath,float bow,float y){
+        return -3*breath*Math.max(0,Math.min(1,(405-y)/160))+bow*32*Math.max(0,Math.min(1,(395-y)/179));
+    }
+    void joint(String name,String parent,float x,float y,String angle,float gain){
+        tree.add("rotation,"+name+","+parent+","+angle+",");
+        var d=new CRotationDeformerSource(m);
+        d.setId(new CDeformerId("Joint"+name));d.setLocalName(name);d.setVisible(true);
+        d.setHandleLengthOnCanvas(44);d.setCircleRadiusOnCanvas(9);
+        var par=joints.get(parent);
+        if(par!=null)d.setTargetDeformerGuid(par.id);
+        float a=lx(parent,x),b=ly(parent,y);
+        var f=new CRotationDeformerForm(d,null,d.getCoordType());
+        f.setOriginX(a);f.setOriginY(b);f.setAngle(0);f.setScale(1);d.getKeyforms().add(f);
+        var grid=d.getKeyformGridSource();grid.setInitialKeyform(f.getGuid());
+        m.getRootPart().addChild(d,m.getRootPart().getChildren().size());
+        List<String> ids=new ArrayList<>(List.of(angle));
+
+        for(var id:ids){
+            var k=params.get(id);
+            for(float val:k.values())grid.addKey(val,k.parameter().getGuid());
+        }
+        for(var cell:grid.getKeyformsOnGrid()){
+            var q=d.getKeyForm(cell.b());
+            float ox=a,oy=b,ang=0;
+            for(var k:cell.a().a())for(String id:ids)if(k.getParameterGuid().equals(params.get(id).parameter().getGuid())){
+                float v=k.getValue();
+                if(name.equals("Pelvis"))ox+=bodyX(v,y);else if(id.equals(angle))ang=v*gain;
+                else if(id.equals("Weight"))ox+=bodyX(v,y);
+                else if(id.equals("Breath"))oy+=bodyY(v,0,y);
+                else if(id.equals("Bow"))oy+=bodyY(0,v,y);
+            }
+            q.setOriginX(ox);q.setOriginY(oy);q.setAngle(ang);q.setScale(1);q.setUpdated();
+        }
+        d.setUpdatedFlag();joints.put(name,new Joint(d.getGuid(),x,y));
+    }
+    record Box(float l,float t,float w,float h){}
+    final Map<String,Box> boxes=new HashMap<>();
+    final List<String> tree=new ArrayList<>();
+    float lx(String name,float x){var b=boxes.get(name);return b!=null?(x-b.l)/b.w:x-(joints.containsKey(name)?joints.get(name).x:0);}
+    float ly(String name,float y){var b=boxes.get(name);return b!=null?(y-b.t)/b.h:y-(joints.containsKey(name)?joints.get(name).y:0);}
+    static float clamp(float a){return Math.min(1,Math.max(0,a));}
+    void warp(String name,String parent,int left,int top,int width,int height,int rows,int cols,String keys,String kind,float gain){
+        var d=new CWarpDeformerSource(m);
+        d.setId(new CDeformerId(name));d.setLocalName(name);d.setRow(rows);d.setCol(cols);
+        if(joints.containsKey(parent))d.setTargetDeformerGuid(joints.get(parent).id);
+        m.getDeformerSourceSet().add(d,m.getDeformerSourceSet().getSources().size());
+        m.getRootPart().addChild(d,m.getRootPart().getChildren().size());
+        var grid=new KeyformGridSource(d);d.setKeyformGridSource(grid);d.getKeyforms().clear();
+        int count=1;
+        for(String id:keys.split(",")){
+            var key=params.get(id);var binding=new KeyformBindingSource(grid);
+            binding.setParameterGuid(key.parameter().getGuid());binding.setKeys(new ArrayList<>(key.values()));
+            binding.setInterpolationType(InterpolationType.LINEAR);grid.getKeyformBindings().add(binding);
+            count*=key.values().size();
+        }
+        for(int index=0;index<count;index++){
+            var f=new CWarpDeformerForm(d,null,parent.equals("root")?CANVAS:LOCAL);
+            var pts=points(left,top,width,height,rows,cols);
+            var at=new ArrayList<KeyOnParameter>();float[] v=new float[4];int k=0,num=index;
+            for(var binding:grid.getKeyformBindings()){
+                var vals=binding.getKeys();int j=num%vals.size();num/=vals.size();at.add(new KeyOnParameter(binding,j));v[k++]=vals.get(j);
+            }
+            for(int t=0;t<pts.length;t+=2){
+                float x=pts[t],y=pts[t+1],dx=x-322,dy=0,shift=0;
+                switch(kind){
+                    case "chest"->{dy=bodyY(v[0],v[1],y);shift=dx*.008f*v[0]*clamp((390-y)/130);}
+                    case "ground"->{shift=bodyX(v[0],y);dy=.8f*v[1]*clamp((600-y)/200);}
+                    case "hair","face"->{
+                        float depth=clamp(1-dx*dx/6700),a=clamp((236-y)/53);
+                        shift=v[0]/16*(2+14*depth)*a*clamp((y-49)/78);
+                        dy=a*(-v[1]/7*(1+3*depth)+v[2]*(16+.13f*(155-y)));
+                        if(kind.equals("hair")){float d0=clamp((y-top-8)/(height-14));shift+=gain*v[3]*d0*d0;}
+                    }
+                    case "neck"->{float a=clamp((225-y)/35);shift=a*(v[0]*.28f+v[1]*.19f);dy=-a*v[2]*.3f;}
+                    case "cloth"->{float a=clamp((306-y)/62)*clamp((96-Math.abs(dx))/45);
+                        shift=a*v[0]*.16f;dy=a*(v[0]*dx*.002f-v[1]*.09f);}
+                    case "sleeve"->{float a=clamp((y-330)/55);shift=gain*3*a*Math.abs(v[0])/140;dy=-2*a*Math.abs(v[0])/140;}
+                    case "bowtie"->{float a=clamp((y-top-8)/(height-14));shift=v[0]*gain*a*a;}
+                }
+                pts[t]=lx(parent,x+shift);pts[t+1]=ly(parent,y+dy);
+            }
+            f.setPositions(pts);f.setOpacity(1);d.getKeyforms().add(f);
+            grid.getKeyformsOnGrid().add(new KeyformOnGrid(new KeyformGridAccessKey(at),f.getGuid()));
+        }
+        d.setUpdatedFlag();joints.put(name,new Joint(d.getGuid(),0,0));
+        boxes.put(name,new Box(left,top,width,height));tree.add("warp,"+name+","+parent+","+keys.replace(',','+')+","+rows+"x"+cols);
+    }
+    void rig(){
+        joint("Pelvis","root",320,395,"Weight",0);
+        joint("Torso","Pelvis",320,395,"Weight",.8f);
+        warp("Ground","root",128,360,384,656,24,12,"Weight,Bow","ground",1);
+        warp("Chest","Torso",-192,-192,1024,1024,32,32,"Breath,Bow","chest",1);
+        joint("Neck","Chest",322,204,"AngleZ",1);
+        warp("FaceXY","Neck",128,0,384,512,32,24,"AngleX,AngleY,Bow","face",1);
+        warp("Throat","Chest",272,144,96,112,8,6,"AngleX,AngleZ,AngleY","neck",1);
+        warp("Blouse","Chest",192,176,256,240,12,12,"AngleX,AngleY","cloth",1);
+        for(String side:List.of("R","L")){
+            int k=side.equals("R")?1:-1;
+            joint("Arm"+side,"Chest",320-k*71,264,"Arm"+side,1);
+            joint("Elbow"+side,"Arm"+side,320-k*90,387,"Elbow"+side,1);
+            joint("Hand"+side,"Elbow"+side,320-k*115,517,"Wrist"+side,1);
+            warp("Sleeve"+side,"Arm"+side,160,208,320,224,10,8,"Elbow"+side,"sleeve",k);
+            for(String type:List.of("Loop","Tail")){
+                String n=type+side;
+                joint(n,"Blouse",323,250,"Ribbon",type.equals("Tail")?5:2);
+                warp("Curve"+n,n,272,216,104,88,8,8,"Ribbon","bowtie",type.equals("Tail")?3:1);
+            }
+        }
+    }
+    String hair(String n,int x,int y,int w,int h){
+        if(n.equals("Hair_Crown"))return "FaceXY";
+        String target="Bend"+n;
+        if(!joints.containsKey(target)){
+            boolean back=n.startsWith("Hair_Back"),bang=n.startsWith("Hair_Bang"),fall=n.startsWith("Hair_Fall");
+            float gain=back?3:fall?2:bang?1.4f:1;
+            float px=back?322:x+w/2,py=back?121:fall?165:y+3;
+            if(fall){px=n.endsWith("_L")?280:364;y=150;h=220;x-=20;w+=40;}
+            if(n.startsWith("Hair_Temple")){x-=10;w+=20;}
+            if(back){x=160;y=52;w=320;h=428;}
+            joint("Root"+n,"Neck",px,py,"Hair",back?-.8f:fall?-1.1f:-.65f);
+            warp(target,"Root"+n,x-8,y-8,w+16,h+16,Math.max(5,h/12),Math.max(5,w/14),"AngleX,AngleY,Bow,Hair","hair",gain*(n.contains("Inner")||n.contains("Wisp")?1.4f:1));
+        }
+        return target;
+    }
+    static float num(String s){return Float.parseFloat(s);}
+    static Color col(String s){return new Color(Integer.parseInt(s,16));}
+    // Compact path notation: fill/stroke/width, followed by absolute M,L,Q,C,Z.
+    void art(String[] a)throws Exception{
+        String id=a[0],target=a[1],style=a[2],side=a[3];
+        int order=Integer.parseInt(a[4]);float sign=side.equals("L")?-1:1;
+        int scale=2;
+        var im=new BufferedImage(1280,2048,BufferedImage.TYPE_INT_ARGB);
+        var g=im.createGraphics();g.scale(scale,scale);
+        if(sign<0){g.translate(640,0);g.scale(-1,1);}
+        g.setRenderingHint(RenderingHints.KEY_ANTIALIASING,RenderingHints.VALUE_ANTIALIAS_ON);
+        Rectangle2D box=null;
+        for(String line:a[6].split(";")){
+            String[] z=line.trim().split(" +");int t=3;
+            var path=new Path2D.Float();
+            while(t<z.length)switch(z[t++]){
+                case "M"->path.moveTo(num(z[t++]),num(z[t++]));
+                case "L"->path.lineTo(num(z[t++]),num(z[t++]));
+                case "Q"->path.quadTo(num(z[t++]),num(z[t++]),num(z[t++]),num(z[t++]));
+                case "C"->path.curveTo(num(z[t++]),num(z[t++]),num(z[t++]),num(z[t++]),num(z[t++]),num(z[t++]));
+                case "Z"->path.closePath();
+                default->throw new Exception(id+" "+line);
+            }
+            box=box==null?path.getBounds2D():box.createUnion(path.getBounds2D());
+            if(!z[0].equals("-")){g.setColor(col(z[0]));g.fill(path);}
+            if(!z[1].equals("-")){g.setColor(col(z[1]));g.setStroke(new BasicStroke(num(z[2]),1,1));g.draw(path);}
+        }
+        g.dispose();
+        int left=(int)Math.floor(sign<0?640-box.getMaxX():box.getMinX())-2,top=(int)Math.floor(box.getMinY())-2;
+        int w=(int)Math.ceil(box.getWidth())+5,h=(int)Math.ceil(box.getHeight())+5;
+        ImageIO.write(im.getSubimage(left*2,top*2,w*2,h*2),"png",new File(id+".png"));
+        mesh(id,target,style,side,style.equals("palm")?190:order,a[5],left,top,w,h,2);
+    }
+    Map<String,int[]> bounds=new HashMap<>();
+    void layer(String[] z)throws Exception{
+        String id=z[0],n=z[1],side=n.endsWith("_L")?"R":"L";
+        int left=Integer.parseInt(z[2]),top=Integer.parseInt(z[3]),w=Integer.parseInt(z[4]),h=Integer.parseInt(z[5]);
+        String target="Ground",style="fixed",keys="-";
+        String eye="Eye"+side+"Open";
+        if(n.startsWith("Hair_")){
+            var b=bounds.get(n);target=hair(n,b[0],b[1],b[2],b[3]);
+        }else if(n.equals("Neck"))target="Throat";
+        else if(n.matches("Shirt|Shoulder_.*|Collar_.*|Ribbon_Knot"))target="Blouse";
+        else if(n.startsWith("Ribbon_"))target="Curve"+(n.contains("Tail")?"Tail":"Loop")+side;
+        else if(n.startsWith("Sleeve_"))target="Sleeve"+side;
+        else if(n.matches("(Cuff|Forearm)_.*"))target="Elbow"+side;
+        else if(n.startsWith("Hand_")){target="Hand"+side;style="rest";keys="Palm"+side+(side.equals("R")?",Offer":"");}
+        else if(n.matches("(Thigh|Calf|Sock|Shoe|Skirt)_.*|Waist"))target="Ground";
+        else{
+            target="FaceXY";
+            if(id.startsWith("Add_Closed")){style="closed";keys=eye+",Eye"+side+"Smile";}
+            else if(n.startsWith("Iris")){style="iris";keys=eye+",EyeBallX,EyeBallY";}
+            else if(n.startsWith("White")){style="eye";keys=eye;}
+            else if(n.matches("(Lash|Lid).*")){style="lid";keys=eye+",Eye"+side+"Smile";}
+            else if(n.startsWith("Brow")){style="brow";keys="Brow"+side+"Y,BrowAngle,Reveal";}
+            else if(n.startsWith("Lip")){style=id.startsWith("Add")?"inside":"mouth";keys="MouthOpenY,MouthSmile,MouthForm";}
+        }
+        if(id.contains("Blend")){style="blend";keys="Reveal";}
+        if(z[7].equals("0")&&style.equals("fixed"))throw new Exception(id);
+        mesh(id,target,style,side,Integer.parseInt(z[6])*2,keys,left,top,w,h,1);
+    }
+    void mesh(String id,String target,String style,String side,int order,String controls,int left,int top,int w,int h,int scale)throws Exception{
+        float sign=side.equals("L")?-1:1;
+        tree.add("mesh,"+id+","+target+","+controls.replace(',','+')+",");
+        if(tx+w*scale>2040){tx=6;ty+=rh+8;rh=0;}
+        if(pages.isEmpty()||ty+h*scale>2040){
+            var page=new CTextureAtlas(m,"Nagi "+pages.size(),2048,2048);
+            m.getTextureManager().addTextureAtlas(page,pages.size());pages.add(page);tx=ty=6;rh=0;
+        }
+        int rows=Math.max(3,h/7),cols=Math.max(4,w/7);
+        var base=points(left,top,w,h,rows,cols);
+        var mesh=sprite(m,pages.get(pages.size()-1),new Sprite(id,left,top,1f/scale,w*scale,h*scale),tx,ty,rows,cols,base);
+        tx+=w*scale+8;rh=Math.max(rh,h*scale);
+        mesh.setId(new CDrawableId(id));mesh.setLocalName(id);
+        var parent=joints.get(target);
+        if(parent!=null)mesh.setTargetDeformerGuid(parent.id);
+        var keys=new ArrayList<Key>();int count=1;
+        if(!controls.equals("-"))for(var key:controls.split(",")){var k=params.get(key);keys.add(k);count*=k.values().size();}
+        if(style.equals("guard")){var k=keys.get(0);keys.set(0,new Key(k.parameter(),List.of(k.values().get(0),-4f,0f,4f,k.values().get(2)),null));count=5;}
+        var forms=new ArrayList<Form>();
+        for(int j=0;j<count;j++){
+            int rest=j;var idx=new ArrayList<Integer>();float[] v=new float[6];int n=0;
+            for(var k:keys){int r=rest%k.values().size();idx.add(r);v[n++]=k.values().get(r);rest/=k.values().size();}
+            var pts=base.clone();float opacity=1;
+            for(int t=0;t<pts.length;t+=2){
+                float x=pts[t],y=pts[t+1];
+                switch(style){
+                    case "brow"->{opacity=id.startsWith("Add")?v[2]:1-v[2];y-=v[0]*4+v[1]*sign*(x-(320-23*sign))*.18f;}
+                    case "closed"->{opacity=1-v[0];float u=(x-(320-sign*24))/16;y-=v[1]*4*(1-u*u);}
+                    case "eye","iris","lid"->{
+                        if(style.equals("iris")){x+=v[1]*2.4f;y-=v[2]*1.25f;}
+                        float close=1-v[0];y=150+(y-150)*(.08f+.92f*v[0]);
+                        if(style.equals("lid")){y+=v[1]*close*1.6f;opacity=v[0];}
+                        else opacity=Math.min(1,v[0]*2);
+                    }
+                    case "guard"->opacity=Math.min(1,Math.abs(v[0])/4);
+                    case "blend"->opacity=v[0];
+                    case "mouth","inside"->{
+                        float edge=Math.min(1,Math.abs(x-322)/9);
+                        x+=.23f*(x-322)*v[1];y-=edge*(v[2]*2+v[1]*1.2f);
+                        if(style.equals("inside")){opacity=v[0];y=181+(y-181)*(.1f+.9f*v[0]);}else opacity=1-v[0];
+                    }
+                    case "rest"->opacity=(1-v[0])*(1-v[1]);
+                    case "palm"->opacity=v[0];
+                }
+                x=lx(target,x);y=ly(target,y);
+                pts[t]=x;pts[t+1]=y;
+            }
+            forms.add(new Form(pts,order,opacity,parent==null?CANVAS:LOCAL,idx));
+        }
+        setKeys(mesh,keys,forms);
+    }
+    // Small joint overlaps revealed only when the corresponding limb rotates.
+    void bridges()throws Exception{
+        for(String s:List.of("R","L")){
+            art(new String[]{"CapGuard"+s,"Arm"+s,"guard",s,"51","Arm"+s,
+                "dacfe3 - 0 M 233 274 Q 230 244 247 244 Q 268 240 269 267 L 256 296 Z"});
+            art(new String[]{"ElbowGuard"+s,"Arm"+s,"guard",s,"51","Elbow"+s,
+                "d7cee0 91869f .65 M 212 387 C 212 363 249 363 249 387 C 249 412 212 412 212 387 Z"});
+            art(new String[]{"CuffGuard"+s,"Elbow"+s,"guard",s,"51","Wrist"+s,
+                "efc2ab - 0 M 197 513 L 214 514 L 213 526 Q 201 531 195 523 Z"});
+        }
+        art(new String[]{"HairLining","FaceXY","fixed","R","1","-",
+             "39374f - 0 M 258 112 Q 263 62 320 55 Q 375 60 381 119 L 375 171 L 346 183 L 298 182 L 263 169 Z"});
+    }
+    void run()throws Exception{
+        com.live2d.graphics.filter.CubismStaticFilterLibrary.INSTANCE.initFilter();
+        m.getCanvas().setPixelSize(640,1024);
+        for(String s:Files.readAllLines(Path.of("parameters.txt"))){
+            String[] a=s.split(" ");param(a[0],num(a[1]),num(a[2]),num(a[3]));
+        }
+        rig();bridges();
+        var lines=Files.readAllLines(Path.of("layers.txt"));
+        for(String line:lines){
+            var z=line.split(" ");bounds.put(z[0],new int[]{Integer.parseInt(z[2]),Integer.parseInt(z[3]),Integer.parseInt(z[4]),Integer.parseInt(z[5])});
+        }
+        for(String line:lines)layer(line.split(" "));
+
+        for(String line:Files.readAllLines(Path.of("draw.txt")))art(line.split("\\|"));
+        Files.write(Path.of("tree.csv"),tree);
+        var progress=Class.forName("com.live2d.util.a.a");
+        var neutral=progress.getMethod("e").invoke(null);
+        for(var page:pages)page.getClass().getMethod("updateTexture",boolean.class,boolean.class,progress).invoke(page,true,true,neutral);
+        m.updateModelInstances();
+        var file=new File(NAME+".cmo3").getCanonicalFile();
+        if(!m.saveModel(file,false))throw new Exception("save");
+        var model=CModelSource.Companion.a(file,false);
+        var options=new CModelExportSettingDialogData();options.setup(model);
+        var settings=options.toMocSetting();settings.setExportFormat(CMocExportFormat.V5_00_00);
+        settings.setOriginX(320);settings.setOriginY(512);settings.setPixelsPerUnit(640);settings.setExportInvisibleArtMesh(true);
+        var exporter=new com.live2d.cubism.doc.model.exporter.x();exporter.a(settings);
+        var data=exporter.a(model,null);byte[] raw=new byte[data.a().size()];
+        for(int i=0;i<raw.length;i++)raw[i]=data.a().get(i);
+        Files.write(Path.of(NAME+".moc3"),raw);
+        for(int i=0;i<data.b().size();i++)try(var stream=Files.newOutputStream(Path.of("texture_"+i+".png"))){
+            data.b().get(i).getImage().writeImageAsPng(stream);
+        }
+        System.out.println("Saved "+model.getAllDrawables().size()+" meshes and "+data.b().size()+" atlases");
+    }
+    public static void main(String[] args){try{new PsdRig().run();System.exit(0);}catch(Throwable e){e.printStackTrace();System.exit(1);}}
+}

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪　腕・手とお礼のウエストのコマ送り比較</title>
+<style>
+body{max-width:1280px;margin:auto;padding:12px 3%;font-family:system-ui,sans-serif;background:#112035;color:#e8eef6}h1{font-size:20px}video,input{width:100%}button,select{padding:8px;background:#203751;color:white;border:1px solid #60809e;border-radius:6px;margin:4px}a{color:#9adede}output{font-variant-numeric:tabular-nums}button:hover{background:#38607b}
+</style>
+<h1>瀬尾凪　フェーズ3 v1　腕・手とお礼のウエストの比較</h1>
+<p>左が原画、右が修正版。<span style="color:#ffad4b">橙が上腕</span>、<span style="color:#8cdf87">緑が前腕</span>、<span style="color:#ed98ec">紫が手</span>。肩と肘の位置は推定です。</p>
+<video id="v" preload="auto" muted playsinline src="arms.mp4"></video>
+<input id="slider" type="range" min="0" max="566" value="0" aria-label="通しフレーム">
+<div><select id="pick" aria-label="モーション"></select><button id="back">前のコマ</button><button id="play">再生</button><button id="next">次のコマ</button> <output id="label"></output></div>
+<nav aria-label="比較箇所">
+<button onclick="seek(39)">あいさつ 0.800秒</button>
+<button onclick="seek(130)">説明 0.833秒</button>
+<button onclick="seek(225)">お礼 0.900秒</button>
+<button onclick="seek(235)">お礼 1.233秒</button>
+<button onclick="seek(248)">お礼 1.667秒</button>
+<button onclick="seek(315)">重心移動 0.933秒</button>
+</nav>
+<p>左右の矢印キーで1コマずつ移動できます。原画が複数あるときは代表の1枚を表示します。F−1は待機原画です。</p>
+<p><a href="targets.png">修正箇所の拡大</a>　<a href="waist.mp4">お礼の比較動画</a>　<a href="waist.png">お礼のウエスト</a>　<a href="roundness.csv">袖の丸み</a>　<a href="depth.csv">前腕の奥行き推定</a>　<a href="elbow.png">肘の連続比較</a>　<a href="fingers.png">指の開き</a>　<a href="pivot.csv">関節軸の検算</a>　<a href="arms.csv">全コマ測定表</a>　<a href="changes.csv">修正前後の比較</a>　<a href="README.md">測定方法と結果</a></p>
+<details open><summary>お礼のウエスト　左3列が原画、右端が修正版</summary>
+<img src="waist-art.png" width="100%" alt="深いおじぎではウエスト上端の曲がりを比較"></details>
+<img src="waist-curve.png" width="100%" alt="お礼の全81コマと原画のカーブ量"><details><summary>ウエスト上端の測定線　原画・前版・今回</summary><img src="waist.png" width="100%" alt="中央の下がり幅"></details>
+<details><summary>お礼の右袖　0.900秒</summary><img src="bow-width.png" width="100%" alt="原画、前版、今回の右袖"></details>
+<details><summary>袖の丸みと奥行き</summary><img src="roundness.png" width="100%" alt="袖口と袖本体の弧の測定"></details>
+<script>
+const el=id=>document.getElementById(id),v=el('v'),bar=el('slider'),pick=el('pick')
+const marks=[[0,14,'待機'],[15,96,'あいさつ'],[105,189,'説明'],[198,278,'お礼'],[287,389,'左右の重心移動'],[398,494,'顔の左右往復'],[504,566,'口の開閉']]
+for(const [f,,name] of marks)pick.add(new Option(name,f))
+function update(f){
+ const [start,,name]=marks.find(([a,b])=>a<=f&&f<=b)||[f,f,'待機']
+ pick.value=String(name==="待機"?0:start)
+ bar.value=f
+ el('label').textContent='F'+f+' / 566　通し '+(f/30).toFixed(3)+'秒　'+name+' '+(name==='待機'?'':((f-start)/30).toFixed(3)+'秒')
+}
+function seek(f){v.pause();f=Math.max(0,Math.min(566,f));v.currentTime=(f+.25)/30;update(f)}
+pick.onchange=()=>seek(Number(pick.value))
+bar.oninput=()=>seek(Number(bar.value))
+el('back').onclick=()=>seek(Number(bar.value)-1)
+el('next').onclick=()=>seek(Number(bar.value)+1)
+el('play').onclick=()=>v.paused?v.play():v.pause()
+v.onpause=()=>el('play').textContent='再生'
+v.onplay=()=>el('play').textContent='一時停止'
+document.onkeydown=e=>{if(e.target===pick||!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();seek(Number(bar.value)+(e.key==='ArrowLeft'?-1:1))}
+function tick(){if(!v.paused)update(Math.min(566,Math.floor(v.currentTime*30)));requestAnimationFrame(tick)}
+v.onended=()=>update(566)
+update(0);tick()
+</script>
+</html>

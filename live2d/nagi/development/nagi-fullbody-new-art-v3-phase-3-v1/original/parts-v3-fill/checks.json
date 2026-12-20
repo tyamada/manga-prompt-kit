@@ -1,0 +1,86 @@
+{
+  "original_layers": 79,
+  "extra_layers": 52,
+  "active_extra": 41,
+  "original_psd_sha256": "9981bb9893cea55d8377c97c3f54abf085422996067e5fe9a018d0789ff4f9cb",
+  "original_only": {
+    "pixels": 0,
+    "max_channels": [
+      0,
+      0,
+      0,
+      0
+    ],
+    "mean_abs": 0.0
+  },
+  "with_fills": {
+    "pixels": 83406,
+    "max_channels": [
+      11,
+      9,
+      8,
+      15
+    ],
+    "mean_abs": 0.08518
+  },
+  "on_light": {
+    "pixels": 54106,
+    "max_channels": [
+      10,
+      10,
+      9
+    ],
+    "mean_abs": 0.08798
+  },
+  "silhouette_change": 0,
+  "before_empty_after_empty_after_under240": {
+    "bangs": {
+      "-3": [
+        378,
+        0,
+        0
+      ],
+      "3": [
+        375,
+        0,
+        0
+      ]
+    },
+    "fall_L": {
+      "-3": [
+        222,
+        0,
+        0
+      ],
+      "3": [
+        67,
+        0,
+        0
+      ]
+    },
+    "fall_R": {
+      "-3": [
+        73,
+        0,
+        0
+      ],
+      "3": [
+        231,
+        0,
+        0
+      ]
+    },
+    "ribbon": {
+      "-3": [
+        262,
+        0,
+        0
+      ],
+      "3": [
+        250,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪　肘と袖口のコマ送り比較</title>
+<style>
+body{max-width:1280px;margin:auto;padding:12px 3%;font-family:system-ui,sans-serif;background:#112035;color:#e8eef6}h1{font-size:20px}video,input{width:100%}button,select{padding:8px;background:#203751;color:white;border:1px solid #60809e;border-radius:6px;margin:4px}a{color:#9adede}output{font-variant-numeric:tabular-nums}button:hover{background:#38607b}
+</style>
+<h1>瀬尾凪　フェーズ3 v1　肘と袖口の比較</h1>
+<p>左が原画、右が修正版。<span style="color:#ffad4b">橙が上腕</span>、<span style="color:#8cdf87">緑が前腕</span>、<span style="color:#ed98ec">紫が手</span>。肩と肘の位置は推定です。</p>
+<video id="v" preload="auto" muted playsinline src="arms.mp4"></video>
+<input id="slider" type="range" min="0" max="566" value="0" aria-label="通しフレーム">
+<div><select id="pick" aria-label="モーション"></select><button id="back">前のコマ</button><button id="play">再生</button><button id="next">次のコマ</button> <output id="label"></output></div>
+<p>左右の矢印キーで1コマずつ移動できます。原画が複数あるときは代表の1枚を表示します。F−1は待機原画です。</p>
+<p><a href="depth.csv">前腕の奥行き推定</a>　<a href="pivot.csv">関節軸の検算</a>　<a href="arms.csv">全コマ測定表</a>　<a href="changes.csv">修正前後の比較</a>　<a href="README.md">測定方法と結果</a></p>
+<script>
+const el=id=>document.getElementById(id),v=el('v'),bar=el('slider'),pick=el('pick')
+const marks=[[0,14,'待機'],[15,96,'あいさつ'],[105,189,'説明'],[198,278,'お礼'],[287,389,'左右の重心移動'],[398,494,'顔の左右往復'],[504,566,'口の開閉']]
+for(const [f,,name] of marks)pick.add(new Option(name,f))
+function update(f){
+ const [start,,name]=marks.find(([a,b])=>a<=f&&f<=b)||[f,f,'待機']
+ bar.value=f
+ el('label').textContent='F'+f+' / 566　通し '+(f/30).toFixed(3)+'秒　'+name+' '+(name==='待機'?'':((f-start)/30).toFixed(3)+'秒')
+}
+function seek(f){v.pause();f=Math.max(0,Math.min(566,f));v.currentTime=(f+.25)/30;update(f)}
+pick.onchange=()=>seek(Number(pick.value))
+bar.oninput=()=>seek(Number(bar.value))
+el('back').onclick=()=>seek(Number(bar.value)-1)
+el('next').onclick=()=>seek(Number(bar.value)+1)
+el('play').onclick=()=>v.paused?v.play():v.pause()
+v.onpause=()=>el('play').textContent='再生'
+v.onplay=()=>el('play').textContent='一時停止'
+document.onkeydown=e=>{if(e.target===pick||!['ArrowLeft','ArrowRight'].includes(e.key))return;e.preventDefault();seek(Number(bar.value)+(e.key==='ArrowLeft'?-1:1))}
+function tick(){if(!v.paused)update(Math.min(566,Math.floor(v.currentTime*30)));requestAnimationFrame(tick)}
+v.onended=()=>update(566)
+update(0);tick()
+</script>
+</html>

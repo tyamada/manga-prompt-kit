@@ -1,0 +1,51 @@
+[
+  {
+    "name": "あいさつ",
+    "frames": 82,
+    "peak_step_frame": 9,
+    "peak_mean_rgb_step": 1.1866,
+    "returned": true
+  },
+  {
+    "name": "説明",
+    "frames": 85,
+    "peak_step_frame": 10,
+    "peak_mean_rgb_step": 1.1919,
+    "returned": true
+  },
+  {
+    "name": "お礼",
+    "frames": 81,
+    "peak_step_frame": 64,
+    "peak_mean_rgb_step": 2.8643,
+    "returned": true
+  },
+  {
+    "name": "左右の重心移動",
+    "frames": 103,
+    "peak_step_frame": 49,
+    "peak_mean_rgb_step": 2.3151,
+    "returned": true
+  },
+  {
+    "name": "顔の左右往復",
+    "frames": 97,
+    "peak_step_frame": 34,
+    "peak_mean_rgb_step": 0.5177,
+    "returned": true
+  },
+  {
+    "name": "口の開閉",
+    "frames": 63,
+    "peak_step_frame": 6,
+    "peak_mean_rgb_step": 0.2431,
+    "returned": true
+  },
+  {
+    "name": "呼吸",
+    "frames": 133,
+    "peak_step_frame": 100,
+    "peak_mean_rgb_step": 0.0712,
+    "returned": true
+  }
+]

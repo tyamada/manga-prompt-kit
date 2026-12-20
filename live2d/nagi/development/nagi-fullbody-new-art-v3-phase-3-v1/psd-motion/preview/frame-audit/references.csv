@@ -1,0 +1,968 @@
+﻿F,通し秒,照合,参照F,原画名,原画,対象,RGB平均差
+0,0.000,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.104
+1,0.033,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.103
+2,0.067,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.101
+3,0.100,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.102
+4,0.133,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.104
+5,0.167,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.113
+6,0.200,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.124
+7,0.233,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.148
+8,0.267,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.177
+9,0.300,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.213
+10,0.333,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.255
+11,0.367,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.304
+12,0.400,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.358
+13,0.433,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.416
+14,0.467,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.479
+15,0.500,指定,15,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.546
+16,0.533,前後,15,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.651
+16,0.533,前後,17,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0567.png,上半身と腕,4.815
+17,0.567,指定,17,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0567.png,上半身と腕,4.719
+18,0.600,前後,17,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0567.png,上半身と腕,4.707
+18,0.600,前後,19,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-0633.png,上半身と腕,5.542
+19,0.633,指定,19,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-0633.png,上半身と腕,5.612
+20,0.667,前後,19,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-0633.png,上半身と腕,5.909
+20,0.667,前後,21,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0700.png,上半身と腕,6.556
+21,0.700,指定,21,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0700.png,上半身と腕,6.779
+22,0.733,前後,21,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0700.png,上半身と腕,7.51
+22,0.733,前後,23,あいさつ01,nagi-fullbody-new-art-v3/art/wave-01.png,上半身と腕,11.38
+23,0.767,指定,23,あいさつ01,nagi-fullbody-new-art-v3/art/wave-01.png,上半身と腕,11.694
+24,0.800,前後,23,あいさつ01,nagi-fullbody-new-art-v3/art/wave-01.png,上半身と腕,12.369
+24,0.800,前後,26,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-0867.png,上半身と腕,7.511
+25,0.833,前後,23,あいさつ01,nagi-fullbody-new-art-v3/art/wave-01.png,上半身と腕,12.795
+25,0.833,前後,26,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-0867.png,上半身と腕,7.654
+26,0.867,指定,26,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-0867.png,上半身と腕,7.944
+27,0.900,前後,26,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-0867.png,上半身と腕,8.193
+27,0.900,前後,28,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0942.png,上半身と腕,8.12
+28,0.933,指定,28,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0942.png,上半身と腕,8.381
+29,0.967,前後,28,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0942.png,上半身と腕,8.652
+29,0.967,前後,31,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1033.png,上半身と腕,9.901
+30,1.000,前後,28,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-0942.png,上半身と腕,9.012
+30,1.000,前後,31,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1033.png,上半身と腕,9.872
+31,1.033,指定,31,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1033.png,上半身と腕,10.101
+32,1.067,前後,31,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1033.png,上半身と腕,10.389
+32,1.067,前後,34,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1117.png,上半身と腕,9.002
+33,1.100,前後,31,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1033.png,上半身と腕,10.582
+33,1.100,前後,34,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1117.png,上半身と腕,8.948
+34,1.133,指定,34,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1117.png,上半身と腕,9.114
+35,1.167,前後,34,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1117.png,上半身と腕,9.235
+35,1.167,前後,36,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1200.png,上半身と腕,9.252
+36,1.200,指定,36,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1200.png,上半身と腕,9.308
+37,1.233,前後,36,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1200.png,上半身と腕,9.168
+37,1.233,前後,39,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1292.png,上半身と腕,9.133
+38,1.267,前後,36,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1200.png,上半身と腕,9.322
+38,1.267,前後,39,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1292.png,上半身と腕,8.947
+39,1.300,指定,39,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1292.png,上半身と腕,8.811
+40,1.333,前後,39,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1292.png,上半身と腕,8.79
+40,1.333,前後,41,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1367.png,上半身と腕,9.54
+41,1.367,指定,41,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1367.png,上半身と腕,9.615
+42,1.400,前後,41,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1367.png,上半身と腕,9.676
+42,1.400,前後,44,あいさつ02,nagi-fullbody-new-art-v3/art/wave-02.png,上半身と腕,11.778
+43,1.433,前後,41,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-1367.png,上半身と腕,9.712
+43,1.433,前後,44,あいさつ02,nagi-fullbody-new-art-v3/art/wave-02.png,上半身と腕,11.819
+44,1.467,指定,44,あいさつ02,nagi-fullbody-new-art-v3/art/wave-02.png,上半身と腕,11.91
+45,1.500,前後,44,あいさつ02,nagi-fullbody-new-art-v3/art/wave-02.png,上半身と腕,11.887
+45,1.500,前後,46,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1525.png,上半身と腕,9.6
+46,1.533,指定,46,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1525.png,上半身と腕,9.601
+47,1.567,指定,47,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1583.png,上半身と腕,9.659
+48,1.600,前後,47,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1583.png,上半身と腕,9.864
+48,1.600,前後,49,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1642.png,上半身と腕,9.789
+49,1.633,指定,49,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1642.png,上半身と腕,9.704
+50,1.667,前後,49,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1642.png,上半身と腕,9.912
+50,1.667,前後,51,追加原画,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/wave-120.png,上半身と腕,9.313
+51,1.700,指定,51,追加原画,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/wave-120.png,上半身と腕,9.294
+52,1.733,前後,51,追加原画,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/wave-120.png,上半身と腕,9.212
+52,1.733,前後,54,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1783.png,上半身と腕,10.094
+53,1.767,前後,51,追加原画,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/wave-120.png,上半身と腕,9.069
+53,1.767,前後,54,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1783.png,上半身と腕,10.007
+54,1.800,指定,54,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1783.png,上半身と腕,9.986
+55,1.833,前後,54,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1783.png,上半身と腕,9.918
+55,1.833,前後,56,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1867.png,上半身と腕,10.539
+56,1.867,指定,56,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1867.png,上半身と腕,10.533
+57,1.900,前後,56,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1867.png,上半身と腕,10.498
+57,1.900,前後,59,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1950.png,上半身と腕,10.018
+58,1.933,前後,56,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-1867.png,上半身と腕,10.204
+58,1.933,前後,59,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1950.png,上半身と腕,10.022
+59,1.967,指定,59,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1950.png,上半身と腕,9.692
+60,2.000,前後,59,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-1950.png,上半身と腕,9.596
+60,2.000,前後,61,あいさつ03,nagi-fullbody-new-art-v3/art/wave-03.png,上半身と腕,12.411
+61,2.033,指定,61,あいさつ03,nagi-fullbody-new-art-v3/art/wave-03.png,上半身と腕,12.383
+62,2.067,指定,62,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2075.png,上半身と腕,9.256
+63,2.100,前後,62,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2075.png,上半身と腕,9.263
+63,2.100,前後,64,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-2117.png,上半身と腕,9.731
+64,2.133,指定,64,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-2117.png,上半身と腕,9.683
+65,2.167,指定,65,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2158.png,上半身と腕,9.924
+66,2.200,指定,66,あいさつ04,nagi-fullbody-new-art-v3/art/wave-04.png,上半身と腕,12.284
+67,2.233,指定,67,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2217.png,上半身と腕,9.538
+67,2.233,指定,67,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-2233.png,上半身と腕,10.222
+68,2.267,指定,68,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2250.png,上半身と腕,9.858
+68,2.267,指定,68,追加原画,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/wave-177.png,上半身と腕,10.51
+69,2.300,前後,68,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2250.png,上半身と腕,9.889
+69,2.300,前後,68,追加原画,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/wave-177.png,上半身と腕,10.538
+69,2.300,前後,70,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2333.png,上半身と腕,9.867
+70,2.333,指定,70,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2333.png,上半身と腕,9.843
+71,2.367,前後,70,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2333.png,上半身と腕,10.07
+71,2.367,前後,73,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2433.png,上半身と腕,10.419
+72,2.400,前後,70,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2333.png,上半身と腕,10.198
+72,2.400,前後,73,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2433.png,上半身と腕,10.385
+73,2.433,指定,73,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2433.png,上半身と腕,10.445
+74,2.467,前後,73,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2433.png,上半身と腕,10.527
+74,2.467,前後,75,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2500.png,上半身と腕,9.299
+75,2.500,指定,75,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2500.png,上半身と腕,9.007
+76,2.533,前後,75,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2500.png,上半身と腕,9.274
+76,2.533,前後,77,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2567.png,上半身と腕,9.017
+77,2.567,指定,77,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2567.png,上半身と腕,9.114
+78,2.600,前後,77,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2567.png,上半身と腕,9.094
+78,2.600,前後,80,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2667.png,上半身と腕,9.464
+79,2.633,前後,77,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2567.png,上半身と腕,9.033
+79,2.633,前後,80,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2667.png,上半身と腕,9.476
+80,2.667,指定,80,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2667.png,上半身と腕,9.449
+81,2.700,前後,80,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2667.png,上半身と腕,9.313
+81,2.700,前後,82,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-2733.png,上半身と腕,9.44
+82,2.733,指定,82,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-2733.png,上半身と腕,9.401
+83,2.767,前後,82,中間v1,nagi-fullbody-new-art-v3-wave-midpoints-v1/art/wave-2733.png,上半身と腕,9.296
+83,2.767,前後,84,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2800.png,上半身と腕,8.415
+84,2.800,指定,84,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2800.png,上半身と腕,8.24
+85,2.833,前後,84,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2800.png,上半身と腕,8.065
+85,2.833,前後,87,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2900.png,上半身と腕,8.069
+86,2.867,前後,84,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2800.png,上半身と腕,7.865
+86,2.867,前後,87,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2900.png,上半身と腕,7.571
+87,2.900,指定,87,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2900.png,上半身と腕,7.24
+88,2.933,前後,87,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-2900.png,上半身と腕,7.007
+88,2.933,前後,89,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2967.png,上半身と腕,7.839
+89,2.967,指定,89,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2967.png,上半身と腕,7.638
+90,3.000,前後,89,中間v2,nagi-fullbody-new-art-v3-wave-midpoints-v2/art/wave-2967.png,上半身と腕,7.637
+90,3.000,前後,91,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-3033.png,上半身と腕,5.874
+91,3.033,指定,91,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-3033.png,上半身と腕,5.788
+92,3.067,前後,91,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-3033.png,上半身と腕,5.794
+92,3.067,前後,94,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-3133.png,上半身と腕,5.388
+93,3.100,前後,91,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-3033.png,上半身と腕,5.784
+93,3.100,前後,94,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-3133.png,上半身と腕,5.348
+94,3.133,指定,94,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-3133.png,上半身と腕,5.367
+95,3.167,前後,94,今回追加,nagi-fullbody-new-art-v3-wave-midpoints-v3/art/wave-3133.png,上半身と腕,5.366
+95,3.167,前後,96,待機復帰,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,4.201
+96,3.200,指定,96,待機復帰,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,4.16
+97,3.233,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,4.042
+98,3.267,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.982
+99,3.300,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.905
+100,3.333,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.848
+101,3.367,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.798
+102,3.400,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.735
+103,3.433,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.669
+104,3.467,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.607
+105,3.500,指定,105,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.55
+106,3.533,前後,105,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.501
+106,3.533,前後,108,追加 01,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0300.png,上半身と腕,5.233
+107,3.567,前後,105,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.486
+107,3.567,前後,108,追加 01,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0300.png,上半身と腕,5.163
+108,3.600,指定,108,追加 01,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0300.png,上半身と腕,5.244
+109,3.633,前後,108,追加 01,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0300.png,上半身と腕,5.397
+109,3.633,前後,111,追加 02,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0400.png,上半身と腕,7.361
+110,3.667,前後,108,追加 01,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0300.png,上半身と腕,5.622
+110,3.667,前後,111,追加 02,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0400.png,上半身と腕,7.535
+111,3.700,指定,111,追加 02,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0400.png,上半身と腕,7.7
+112,3.733,前後,111,追加 02,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0400.png,上半身と腕,7.995
+112,3.733,前後,113,追加 03,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0467.png,上半身と腕,7.473
+113,3.767,指定,113,追加 03,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0467.png,上半身と腕,7.558
+114,3.800,前後,113,追加 03,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0467.png,上半身と腕,7.721
+114,3.800,前後,116,追加 04,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0567.png,上半身と腕,9.611
+115,3.833,前後,113,追加 03,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0467.png,上半身と腕,8.148
+115,3.833,前後,116,追加 04,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0567.png,上半身と腕,9.625
+116,3.867,指定,116,追加 04,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0567.png,上半身と腕,9.764
+117,3.900,前後,116,追加 04,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0567.png,上半身と腕,10.113
+117,3.900,前後,119,説明01,nagi-fullbody-new-art-v3/art/explain-01.png,上半身と腕,12.211
+118,3.933,前後,116,追加 04,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0567.png,上半身と腕,10.437
+118,3.933,前後,119,説明01,nagi-fullbody-new-art-v3/art/explain-01.png,上半身と腕,12.211
+119,3.967,指定,119,説明01,nagi-fullbody-new-art-v3/art/explain-01.png,上半身と腕,12.38
+120,4.000,前後,119,説明01,nagi-fullbody-new-art-v3/art/explain-01.png,上半身と腕,12.546
+120,4.000,前後,122,追加 05,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0767.png,上半身と腕,10.523
+121,4.033,前後,119,説明01,nagi-fullbody-new-art-v3/art/explain-01.png,上半身と腕,12.887
+121,4.033,前後,122,追加 05,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0767.png,上半身と腕,11.021
+122,4.067,指定,122,追加 05,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0767.png,上半身と腕,11.404
+123,4.100,前後,122,追加 05,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0767.png,上半身と腕,11.773
+123,4.100,前後,125,v161・0667,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0667.png,上半身と腕,12.484
+124,4.133,前後,122,追加 05,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-0767.png,上半身と腕,12.084
+124,4.133,前後,125,v161・0667,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0667.png,上半身と腕,12.693
+125,4.167,指定,125,v161・0667,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0667.png,上半身と腕,12.945
+126,4.200,前後,125,v161・0667,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0667.png,上半身と腕,13.038
+126,4.200,前後,128,v85・077,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/explain-077.png,上半身と腕,12.024
+126,4.200,前後,128,v161・0767,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0767.png,上半身と腕,12.375
+127,4.233,前後,125,v161・0667,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0667.png,上半身と腕,13.229
+127,4.233,前後,128,v85・077,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/explain-077.png,上半身と腕,12.187
+127,4.233,前後,128,v161・0767,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0767.png,上半身と腕,12.498
+128,4.267,指定,128,v85・077,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/explain-077.png,上半身と腕,12.174
+128,4.267,指定,128,v161・0767,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0767.png,上半身と腕,12.512
+129,4.300,前後,128,v85・077,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/explain-077.png,上半身と腕,12.288
+129,4.300,前後,128,v161・0767,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0767.png,上半身と腕,12.639
+129,4.300,前後,130,説明02,nagi-fullbody-new-art-v3/art/explain-02.png,上半身と腕,13.663
+129,4.300,前後,130,v156・0833,nagi-fullbody-new-art-v3-tracking-v156/motion-art/explain-0833.png,上半身と腕,12.7
+130,4.333,指定,130,説明02,nagi-fullbody-new-art-v3/art/explain-02.png,上半身と腕,13.727
+130,4.333,指定,130,v156・0833,nagi-fullbody-new-art-v3-tracking-v156/motion-art/explain-0833.png,上半身と腕,12.787
+131,4.367,前後,130,説明02,nagi-fullbody-new-art-v3/art/explain-02.png,上半身と腕,13.86
+131,4.367,前後,130,v156・0833,nagi-fullbody-new-art-v3-tracking-v156/motion-art/explain-0833.png,上半身と腕,12.933
+131,4.367,前後,132,v161・0900,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0900.png,上半身と腕,13.345
+132,4.400,指定,132,v161・0900,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0900.png,上半身と腕,13.392
+133,4.433,前後,132,v161・0900,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0900.png,上半身と腕,13.444
+133,4.433,前後,135,追加 06,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1200.png,上半身と腕,13.172
+134,4.467,前後,132,v161・0900,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-0900.png,上半身と腕,13.41
+134,4.467,前後,135,追加 06,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1200.png,上半身と腕,13.161
+135,4.500,指定,135,追加 06,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1200.png,上半身と腕,13.163
+136,4.533,前後,135,追加 06,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1200.png,上半身と腕,13.133
+136,4.533,前後,137,v161・1067,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-1067.png,上半身と腕,12.852
+137,4.567,指定,137,v161・1067,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-1067.png,上半身と腕,12.869
+138,4.600,前後,137,v161・1067,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-1067.png,上半身と腕,12.821
+138,4.600,前後,139,追加 07,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1333.png,上半身と腕,13.089
+139,4.633,指定,139,追加 07,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1333.png,上半身と腕,13.078
+140,4.667,前後,139,追加 07,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1333.png,上半身と腕,13.069
+140,4.667,前後,141,説明03,nagi-fullbody-new-art-v3/art/explain-03.png,上半身と腕,12.578
+140,4.667,前後,141,v85・120,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/explain-120.png,上半身と腕,11.148
+141,4.700,指定,141,説明03,nagi-fullbody-new-art-v3/art/explain-03.png,上半身と腕,12.639
+141,4.700,指定,141,v85・120,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/explain-120.png,上半身と腕,11.185
+142,4.733,指定,142,v161・1233,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-1233.png,上半身と腕,13.027
+143,4.767,前後,142,v161・1233,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-1233.png,上半身と腕,13.021
+143,4.767,前後,145,追加 08,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1533.png,上半身と腕,12.586
+144,4.800,前後,142,v161・1233,nagi-fullbody-new-art-v3-tracking-v161/motion-art/explain-1233.png,上半身と腕,12.976
+144,4.800,前後,145,追加 08,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1533.png,上半身と腕,12.542
+145,4.833,指定,145,追加 08,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1533.png,上半身と腕,12.502
+146,4.867,前後,145,追加 08,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1533.png,上半身と腕,12.43
+146,4.867,前後,148,追加 09,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1633.png,上半身と腕,12.584
+147,4.900,前後,145,追加 08,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1533.png,上半身と腕,12.374
+147,4.900,前後,148,追加 09,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1633.png,上半身と腕,12.532
+148,4.933,指定,148,追加 09,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1633.png,上半身と腕,12.482
+149,4.967,前後,148,追加 09,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1633.png,上半身と腕,12.445
+149,4.967,前後,151,追加 10,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1733.png,上半身と腕,12.657
+150,5.000,前後,148,追加 09,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1633.png,上半身と腕,12.39
+150,5.000,前後,151,追加 10,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1733.png,上半身と腕,12.592
+151,5.033,指定,151,追加 10,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1733.png,上半身と腕,12.551
+152,5.067,前後,151,追加 10,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1733.png,上半身と腕,12.515
+152,5.067,前後,154,追加 11,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1833.png,上半身と腕,12.353
+153,5.100,前後,151,追加 10,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1733.png,上半身と腕,12.503
+153,5.100,前後,154,追加 11,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1833.png,上半身と腕,12.34
+154,5.133,指定,154,追加 11,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1833.png,上半身と腕,12.282
+155,5.167,前後,154,追加 11,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1833.png,上半身と腕,12.257
+155,5.167,前後,156,追加 12,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1900.png,上半身と腕,12.172
+156,5.200,指定,156,追加 12,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1900.png,上半身と腕,12.162
+157,5.233,前後,156,追加 12,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1900.png,上半身と腕,12.182
+157,5.233,前後,159,追加 13,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2000.png,上半身と腕,12.212
+158,5.267,前後,156,追加 12,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-1900.png,上半身と腕,12.227
+158,5.267,前後,159,追加 13,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2000.png,上半身と腕,12.185
+159,5.300,指定,159,追加 13,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2000.png,上半身と腕,12.207
+160,5.333,前後,159,追加 13,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2000.png,上半身と腕,12.271
+160,5.333,前後,162,追加 14,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2100.png,上半身と腕,12.361
+161,5.367,前後,159,追加 13,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2000.png,上半身と腕,12.335
+161,5.367,前後,162,追加 14,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2100.png,上半身と腕,12.36
+162,5.400,指定,162,追加 14,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2100.png,上半身と腕,12.322
+163,5.433,前後,162,追加 14,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2100.png,上半身と腕,12.331
+163,5.433,前後,165,追加 15,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2200.png,上半身と腕,11.848
+164,5.467,前後,162,追加 14,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2100.png,上半身と腕,12.364
+164,5.467,前後,165,追加 15,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2200.png,上半身と腕,11.802
+165,5.500,指定,165,追加 15,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2200.png,上半身と腕,11.761
+166,5.533,前後,165,追加 15,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2200.png,上半身と腕,11.658
+166,5.533,前後,168,説明04,nagi-fullbody-new-art-v3/art/explain-04.png,上半身と腕,12.165
+167,5.567,前後,165,追加 15,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2200.png,上半身と腕,11.565
+167,5.567,前後,168,説明04,nagi-fullbody-new-art-v3/art/explain-04.png,上半身と腕,12.119
+168,5.600,指定,168,説明04,nagi-fullbody-new-art-v3/art/explain-04.png,上半身と腕,12.03
+169,5.633,前後,168,説明04,nagi-fullbody-new-art-v3/art/explain-04.png,上半身と腕,12.044
+169,5.633,前後,171,追加 16,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2400.png,上半身と腕,11.272
+170,5.667,前後,168,説明04,nagi-fullbody-new-art-v3/art/explain-04.png,上半身と腕,11.96
+170,5.667,前後,171,追加 16,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2400.png,上半身と腕,11.084
+171,5.700,指定,171,追加 16,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2400.png,上半身と腕,10.996
+172,5.733,前後,171,追加 16,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2400.png,上半身と腕,10.872
+172,5.733,前後,174,追加 17,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2500.png,上半身と腕,10.385
+173,5.767,前後,171,追加 16,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2400.png,上半身と腕,10.72
+173,5.767,前後,174,追加 17,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2500.png,上半身と腕,10.144
+174,5.800,指定,174,追加 17,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2500.png,上半身と腕,9.858
+175,5.833,前後,174,追加 17,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2500.png,上半身と腕,9.66
+175,5.833,前後,177,追加 18,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2600.png,上半身と腕,8.808
+176,5.867,前後,174,追加 17,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2500.png,上半身と腕,9.508
+176,5.867,前後,177,追加 18,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2600.png,上半身と腕,8.478
+177,5.900,指定,177,追加 18,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2600.png,上半身と腕,8.063
+178,5.933,前後,177,追加 18,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2600.png,上半身と腕,7.593
+178,5.933,前後,180,追加 19,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2700.png,上半身と腕,8.482
+179,5.967,前後,177,追加 18,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2600.png,上半身と腕,7.292
+179,5.967,前後,180,追加 19,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2700.png,上半身と腕,8.136
+180,6.000,指定,180,追加 19,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2700.png,上半身と腕,7.624
+181,6.033,前後,180,追加 19,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2700.png,上半身と腕,7.188
+181,6.033,前後,183,追加 20,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2800.png,上半身と腕,7.189
+182,6.067,前後,180,追加 19,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2700.png,上半身と腕,6.933
+182,6.067,前後,183,追加 20,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2800.png,上半身と腕,6.914
+183,6.100,指定,183,追加 20,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2800.png,上半身と腕,6.745
+184,6.133,前後,183,追加 20,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2800.png,上半身と腕,6.545
+184,6.133,前後,186,追加 21,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2900.png,上半身と腕,6.421
+185,6.167,前後,183,追加 20,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2800.png,上半身と腕,6.361
+185,6.167,前後,186,追加 21,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2900.png,上半身と腕,6.219
+186,6.200,指定,186,追加 21,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2900.png,上半身と腕,6.12
+187,6.233,前後,186,追加 21,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2900.png,上半身と腕,6.111
+187,6.233,前後,189,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,4.957
+188,6.267,前後,186,追加 21,nagi-fullbody-new-art-v3-explain-midpoints-v1/art/explain-2900.png,上半身と腕,6.168
+188,6.267,前後,189,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.014
+189,6.300,指定,189,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.028
+190,6.333,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.046
+191,6.367,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.064
+192,6.400,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.08
+193,6.433,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.094
+194,6.467,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.105
+195,6.500,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.121
+196,6.533,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.126
+197,6.567,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.126
+198,6.600,指定,198,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.129
+198,6.600,指定,198,途中原画 F198,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f198.png,上半身と腕,13.016
+199,6.633,前後,198,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.088
+199,6.633,前後,198,途中原画 F198,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f198.png,上半身と腕,12.968
+199,6.633,前後,201,追加 01,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0100.png,上半身と腕,5.326
+200,6.667,前後,198,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,5.138
+200,6.667,前後,198,途中原画 F198,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f198.png,上半身と腕,12.987
+200,6.667,前後,201,追加 01,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0100.png,上半身と腕,5.489
+201,6.700,指定,201,追加 01,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0100.png,上半身と腕,5.767
+202,6.733,前後,201,追加 01,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0100.png,上半身と腕,6.185
+202,6.733,前後,204,追加 02,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0200.png,上半身と腕,7.564
+203,6.767,前後,201,追加 01,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0100.png,上半身と腕,6.671
+203,6.767,前後,204,追加 02,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0200.png,上半身と腕,8.063
+204,6.800,指定,204,追加 02,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0200.png,上半身と腕,8.665
+205,6.833,前後,204,追加 02,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0200.png,上半身と腕,9.329
+205,6.833,前後,207,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-030.png,上半身と腕,8.561
+205,6.833,前後,207,途中原画 F207,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f207.png,上半身と腕,17.107
+206,6.867,前後,204,追加 02,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0200.png,上半身と腕,9.991
+206,6.867,前後,207,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-030.png,上半身と腕,8.426
+206,6.867,前後,207,途中原画 F207,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f207.png,上半身と腕,17.279
+207,6.900,指定,207,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-030.png,上半身と腕,8.595
+207,6.900,指定,207,途中原画 F207,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f207.png,上半身と腕,17.548
+208,6.933,前後,207,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-030.png,上半身と腕,8.988
+208,6.933,前後,207,途中原画 F207,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f207.png,上半身と腕,17.852
+208,6.933,前後,209,追加 03,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0367.png,上半身と腕,9.115
+209,6.967,指定,209,追加 03,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0367.png,上半身と腕,9.033
+210,7.000,前後,209,追加 03,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0367.png,上半身と腕,9.124
+210,7.000,前後,211,お礼01,nagi-fullbody-new-art-v3/art/bow-01.png,上半身と腕,11.756
+211,7.033,指定,211,お礼01,nagi-fullbody-new-art-v3/art/bow-01.png,上半身と腕,11.643
+212,7.067,前後,211,お礼01,nagi-fullbody-new-art-v3/art/bow-01.png,上半身と腕,11.634
+212,7.067,前後,214,追加 04,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0533.png,上半身と腕,9.568
+213,7.100,前後,211,お礼01,nagi-fullbody-new-art-v3/art/bow-01.png,上半身と腕,11.703
+213,7.100,前後,214,追加 04,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0533.png,上半身と腕,9.171
+214,7.133,指定,214,追加 04,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0533.png,上半身と腕,9.43
+215,7.167,前後,214,追加 04,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0533.png,上半身と腕,9.748
+215,7.167,前後,216,途中原画 F216,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f216.png,上半身と腕,18.312
+216,7.200,指定,216,途中原画 F216,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f216.png,上半身と腕,18.097
+217,7.233,前後,216,途中原画 F216,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f216.png,上半身と腕,18.22
+217,7.233,前後,218,追加 05,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0667.png,上半身と腕,10.941
+218,7.267,指定,218,追加 05,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0667.png,上半身と腕,10.593
+219,7.300,前後,218,追加 05,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0667.png,上半身と腕,10.295
+219,7.300,前後,220,途中原画 F220,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f220.png,上半身と腕,18.521
+220,7.333,指定,220,途中原画 F220,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f220.png,上半身と腕,18.219
+221,7.367,前後,220,途中原画 F220,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f220.png,上半身と腕,18.09
+221,7.367,前後,222,お礼02,nagi-fullbody-new-art-v3/art/bow-02.png,上半身と腕,12.007
+222,7.400,指定,222,お礼02,nagi-fullbody-new-art-v3/art/bow-02.png,上半身と腕,11.989
+223,7.433,前後,222,お礼02,nagi-fullbody-new-art-v3/art/bow-02.png,上半身と腕,12.342
+223,7.433,前後,225,追加 06,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0900.png,上半身と腕,11.362
+224,7.467,前後,222,お礼02,nagi-fullbody-new-art-v3/art/bow-02.png,上半身と腕,12.898
+224,7.467,前後,225,追加 06,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0900.png,上半身と腕,11.604
+225,7.500,指定,225,追加 06,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0900.png,上半身と腕,12.067
+226,7.533,前後,225,追加 06,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0900.png,上半身と腕,12.57
+226,7.533,前後,228,途中原画 F228,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f228.png,上半身と腕,19.174
+227,7.567,前後,225,追加 06,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-0900.png,上半身と腕,12.945
+227,7.567,前後,228,途中原画 F228,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f228.png,上半身と腕,19.35
+228,7.600,指定,228,途中原画 F228,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f228.png,上半身と腕,19.585
+229,7.633,前後,228,途中原画 F228,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f228.png,上半身と腕,19.774
+229,7.633,前後,230,追加 07,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1067.png,上半身と腕,11.937
+230,7.667,指定,230,追加 07,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1067.png,上半身と腕,12.107
+231,7.700,前後,230,追加 07,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1067.png,上半身と腕,12.133
+231,7.700,前後,233,追加 08,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1167.png,上半身と腕,12.256
+232,7.733,前後,230,追加 07,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1067.png,上半身と腕,12.128
+232,7.733,前後,233,追加 08,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1167.png,上半身と腕,12.235
+233,7.767,指定,233,追加 08,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1167.png,上半身と腕,12.226
+234,7.800,前後,233,追加 08,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1167.png,上半身と腕,12.258
+234,7.800,前後,235,お礼03,nagi-fullbody-new-art-v3/art/bow-03.png,上半身と腕,13.063
+234,7.800,前後,235,v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/bow-f037.png,上半身と腕,19.412
+234,7.800,前後,235,途中原画 F235,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f235.png,上半身と腕,19.508
+235,7.833,指定,235,お礼03,nagi-fullbody-new-art-v3/art/bow-03.png,上半身と腕,13.077
+235,7.833,指定,235,v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/bow-f037.png,上半身と腕,19.429
+235,7.833,指定,235,途中原画 F235,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f235.png,上半身と腕,19.524
+236,7.867,前後,235,お礼03,nagi-fullbody-new-art-v3/art/bow-03.png,上半身と腕,13.062
+236,7.867,前後,235,v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/bow-f037.png,上半身と腕,19.414
+236,7.867,前後,235,途中原画 F235,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f235.png,上半身と腕,19.504
+236,7.867,前後,237,追加 09,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1300.png,上半身と腕,12.566
+237,7.900,指定,237,追加 09,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1300.png,上半身と腕,12.578
+238,7.933,前後,237,追加 09,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1300.png,上半身と腕,12.574
+238,7.933,前後,240,追加 10,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1400.png,上半身と腕,12.248
+239,7.967,前後,237,追加 09,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1300.png,上半身と腕,12.574
+239,7.967,前後,240,追加 10,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1400.png,上半身と腕,12.245
+240,8.000,指定,240,追加 10,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1400.png,上半身と腕,12.248
+241,8.033,前後,240,追加 10,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1400.png,上半身と腕,12.224
+241,8.033,前後,242,途中原画 F242,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f242.png,上半身と腕,19.923
+242,8.067,指定,242,途中原画 F242,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f242.png,上半身と腕,19.904
+243,8.100,前後,242,途中原画 F242,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f242.png,上半身と腕,19.885
+243,8.100,前後,245,追加 11,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1567.png,上半身と腕,12.346
+244,8.133,前後,242,途中原画 F242,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f242.png,上半身と腕,19.931
+244,8.133,前後,245,追加 11,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1567.png,上半身と腕,12.366
+245,8.167,指定,245,追加 11,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1567.png,上半身と腕,12.381
+246,8.200,前後,245,追加 11,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1567.png,上半身と腕,12.365
+246,8.200,前後,248,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-167.png,上半身と腕,13.064
+246,8.200,前後,248,v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/bow-f050.png,上半身と腕,16.855
+246,8.200,前後,248,途中原画 F248,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f248.png,上半身と腕,19.425
+247,8.233,前後,245,追加 11,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1567.png,上半身と腕,12.251
+247,8.233,前後,248,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-167.png,上半身と腕,12.927
+247,8.233,前後,248,v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/bow-f050.png,上半身と腕,16.643
+247,8.233,前後,248,途中原画 F248,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f248.png,上半身と腕,19.311
+248,8.267,指定,248,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-167.png,上半身と腕,12.841
+248,8.267,指定,248,v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/bow-f050.png,上半身と腕,16.44
+248,8.267,指定,248,途中原画 F248,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f248.png,上半身と腕,19.305
+249,8.300,前後,248,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-167.png,上半身と腕,12.745
+249,8.300,前後,248,v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/bow-f050.png,上半身と腕,16.268
+249,8.300,前後,248,途中原画 F248,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f248.png,上半身と腕,19.298
+249,8.300,前後,250,追加 12,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1733.png,上半身と腕,11.642
+250,8.333,指定,250,追加 12,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1733.png,上半身と腕,11.65
+251,8.367,前後,250,追加 12,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1733.png,上半身と腕,11.639
+251,8.367,前後,253,追加 13,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1833.png,上半身と腕,11.745
+252,8.400,前後,250,追加 12,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1733.png,上半身と腕,11.705
+252,8.400,前後,253,追加 13,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1833.png,上半身と腕,11.786
+253,8.433,指定,253,追加 13,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1833.png,上半身と腕,11.9
+254,8.467,前後,253,追加 13,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-1833.png,上半身と腕,12.058
+254,8.467,前後,255,途中原画 F255,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f255.png,上半身と腕,19.494
+255,8.500,指定,255,途中原画 F255,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f255.png,上半身と腕,19.604
+256,8.533,指定,256,お礼04,nagi-fullbody-new-art-v3/art/bow-04.png,上半身と腕,14.367
+257,8.567,前後,256,お礼04,nagi-fullbody-new-art-v3/art/bow-04.png,上半身と腕,15.627
+257,8.567,前後,258,追加 14,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2000.png,上半身と腕,13.076
+258,8.600,指定,258,追加 14,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2000.png,上半身と腕,14.672
+259,8.633,前後,258,追加 14,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2000.png,上半身と腕,16.331
+259,8.633,前後,261,追加 15,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2100.png,上半身と腕,10.601
+260,8.667,前後,258,追加 14,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2000.png,上半身と腕,17.923
+260,8.667,前後,261,追加 15,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2100.png,上半身と腕,11.047
+261,8.700,指定,261,追加 15,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2100.png,上半身と腕,12.72
+262,8.733,前後,261,追加 15,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2100.png,上半身と腕,14.183
+262,8.733,前後,263,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-217.png,上半身と腕,8.615
+262,8.733,前後,263,途中原画 F263,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f263.png,上半身と腕,16.174
+263,8.767,指定,263,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-217.png,上半身と腕,9.345
+263,8.767,指定,263,途中原画 F263,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f263.png,上半身と腕,14.466
+264,8.800,前後,263,v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/bow-217.png,上半身と腕,10.418
+264,8.800,前後,263,途中原画 F263,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f263.png,上半身と腕,14.777
+264,8.800,前後,265,追加 16,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2233.png,上半身と腕,6.605
+265,8.833,指定,265,追加 16,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2233.png,上半身と腕,8.06
+266,8.867,前後,265,追加 16,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2233.png,上半身と腕,8.942
+266,8.867,前後,268,追加 17,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2333.png,上半身と腕,5.521
+267,8.900,前後,265,追加 16,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2233.png,上半身と腕,9.48
+267,8.900,前後,268,追加 17,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2333.png,上半身と腕,4.738
+268,8.933,指定,268,追加 17,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2333.png,上半身と腕,4.501
+269,8.967,前後,268,追加 17,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2333.png,上半身と腕,4.476
+269,8.967,前後,270,途中原画 F270,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f270.png,上半身と腕,12.695
+270,9.000,指定,270,途中原画 F270,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f270.png,上半身と腕,12.702
+271,9.033,前後,270,途中原画 F270,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f270.png,上半身と腕,12.624
+271,9.033,前後,273,追加 18,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2500.png,上半身と腕,4.952
+272,9.067,前後,270,途中原画 F270,nagi-fullbody-new-art-v3-v114-intermediate-art-v1/art/f270.png,上半身と腕,12.577
+272,9.067,前後,273,追加 18,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2500.png,上半身と腕,4.925
+273,9.100,指定,273,追加 18,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2500.png,上半身と腕,4.9
+274,9.133,前後,273,追加 18,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2500.png,上半身と腕,4.874
+274,9.133,前後,275,追加 19,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2567.png,上半身と腕,5.013
+275,9.167,指定,275,追加 19,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2567.png,上半身と腕,4.983
+276,9.200,前後,275,追加 19,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2567.png,上半身と腕,4.994
+276,9.200,前後,278,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.496
+277,9.233,前後,275,追加 19,nagi-fullbody-new-art-v3-bow-midpoints-v1/art/bow-2567.png,上半身と腕,5.01
+277,9.233,前後,278,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.478
+278,9.267,指定,278,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.505
+279,9.300,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.562
+280,9.333,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.629
+281,9.367,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.705
+282,9.400,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.793
+283,9.433,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.87
+284,9.467,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.943
+285,9.500,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.019
+286,9.533,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.097
+287,9.567,指定,287,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.16
+288,9.600,前後,287,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.304
+288,9.600,前後,290,追加 01,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0100.png,上半身と腕,5.378
+289,9.633,前後,287,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.71
+289,9.633,前後,290,追加 01,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0100.png,上半身と腕,5.488
+290,9.667,指定,290,追加 01,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0100.png,上半身と腕,5.974
+291,9.700,前後,290,追加 01,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0100.png,上半身と腕,6.634
+291,9.700,前後,293,追加 02,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0200.png,上半身と腕,6.26
+292,9.733,前後,290,追加 01,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0100.png,上半身と腕,7.299
+292,9.733,前後,293,追加 02,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0200.png,上半身と腕,6.886
+293,9.767,指定,293,追加 02,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0200.png,上半身と腕,7.677
+294,9.800,前後,293,追加 02,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0200.png,上半身と腕,8.49
+294,9.800,前後,296,追加 03,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0300.png,上半身と腕,6.591
+295,9.833,前後,293,追加 02,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0200.png,上半身と腕,9.247
+295,9.833,前後,296,追加 03,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0300.png,上半身と腕,7.411
+296,9.867,指定,296,追加 03,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0300.png,上半身と腕,8.317
+297,9.900,前後,296,追加 03,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0300.png,上半身と腕,9.183
+297,9.900,前後,299,追加 04,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0400.png,上半身と腕,8.708
+298,9.933,前後,296,追加 03,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0300.png,上半身と腕,10.049
+298,9.933,前後,299,追加 04,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0400.png,上半身と腕,9.473
+299,9.967,指定,299,追加 04,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0400.png,上半身と腕,10.22
+300,10.000,前後,299,追加 04,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0400.png,上半身と腕,11.03
+300,10.000,前後,302,重心移動01,nagi-fullbody-new-art-v3/art/shift-01.png,上半身と腕,10.836
+301,10.033,前後,299,追加 04,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0400.png,上半身と腕,11.678
+301,10.033,前後,302,重心移動01,nagi-fullbody-new-art-v3/art/shift-01.png,上半身と腕,11.355
+302,10.067,指定,302,重心移動01,nagi-fullbody-new-art-v3/art/shift-01.png,上半身と腕,11.978
+303,10.100,前後,302,重心移動01,nagi-fullbody-new-art-v3/art/shift-01.png,上半身と腕,12.529
+303,10.100,前後,304,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-057.png,上半身と腕,12.814
+303,10.100,前後,304,姿勢指定 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/shift-f017.png,上半身と腕,17.103
+304,10.133,指定,304,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-057.png,上半身と腕,13.356
+304,10.133,指定,304,姿勢指定 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/shift-f017.png,上半身と腕,17.615
+305,10.167,前後,304,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-057.png,上半身と腕,13.811
+305,10.167,前後,304,姿勢指定 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/shift-f017.png,上半身と腕,18.01
+305,10.167,前後,307,追加 05,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0667.png,上半身と腕,10.726
+306,10.200,前後,304,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-057.png,上半身と腕,14.242
+306,10.200,前後,304,姿勢指定 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/shift-f017.png,上半身と腕,18.385
+306,10.200,前後,307,追加 05,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0667.png,上半身と腕,11.134
+307,10.233,指定,307,追加 05,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0667.png,上半身と腕,11.513
+308,10.267,前後,307,追加 05,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0667.png,上半身と腕,11.877
+308,10.267,前後,310,追加 06,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0767.png,上半身と腕,9.752
+309,10.300,前後,307,追加 05,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0667.png,上半身と腕,12.093
+309,10.300,前後,310,追加 06,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0767.png,上半身と腕,9.842
+310,10.333,指定,310,追加 06,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0767.png,上半身と腕,9.95
+311,10.367,前後,310,追加 06,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0767.png,上半身と腕,9.961
+311,10.367,前後,312,追加 07,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0833.png,上半身と腕,10.051
+312,10.400,指定,312,追加 07,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0833.png,上半身と腕,10.036
+313,10.433,前後,312,追加 07,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0833.png,上半身と腕,9.952
+313,10.433,前後,315,重心移動02,nagi-fullbody-new-art-v3/art/shift-02.png,上半身と腕,11.378
+314,10.467,前後,312,追加 07,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-0833.png,上半身と腕,9.921
+314,10.467,前後,315,重心移動02,nagi-fullbody-new-art-v3/art/shift-02.png,上半身と腕,11.362
+315,10.500,指定,315,重心移動02,nagi-fullbody-new-art-v3/art/shift-02.png,上半身と腕,11.303
+316,10.533,前後,315,重心移動02,nagi-fullbody-new-art-v3/art/shift-02.png,上半身と腕,11.319
+316,10.533,前後,318,追加 08,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1033.png,上半身と腕,10.036
+317,10.567,前後,315,重心移動02,nagi-fullbody-new-art-v3/art/shift-02.png,上半身と腕,11.256
+317,10.567,前後,318,追加 08,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1033.png,上半身と腕,9.943
+318,10.600,指定,318,追加 08,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1033.png,上半身と腕,9.909
+319,10.633,前後,318,追加 08,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1033.png,上半身と腕,9.86
+319,10.633,前後,321,追加 09,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1133.png,上半身と腕,9.795
+320,10.667,前後,318,追加 08,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1033.png,上半身と腕,9.855
+320,10.667,前後,321,追加 09,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1133.png,上半身と腕,9.785
+321,10.700,指定,321,追加 09,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1133.png,上半身と腕,9.755
+322,10.733,前後,321,追加 09,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1133.png,上半身と腕,9.784
+322,10.733,前後,324,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-123.png,上半身と腕,10.678
+322,10.733,前後,324,姿勢指定 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/shift-f037.png,上半身と腕,14.635
+323,10.767,前後,321,追加 09,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1133.png,上半身と腕,9.812
+323,10.767,前後,324,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-123.png,上半身と腕,10.758
+323,10.767,前後,324,姿勢指定 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/shift-f037.png,上半身と腕,14.691
+324,10.800,指定,324,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-123.png,上半身と腕,10.933
+324,10.800,指定,324,姿勢指定 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/shift-f037.png,上半身と腕,14.892
+325,10.833,前後,324,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-123.png,上半身と腕,11.137
+325,10.833,前後,324,姿勢指定 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/shift-f037.png,上半身と腕,15.107
+325,10.833,前後,327,追加 10,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1333.png,上半身と腕,9.634
+326,10.867,前後,324,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-123.png,上半身と腕,11.428
+326,10.867,前後,324,姿勢指定 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/shift-f037.png,上半身と腕,15.44
+326,10.867,前後,327,追加 10,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1333.png,上半身と腕,9.831
+327,10.900,指定,327,追加 10,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1333.png,上半身と腕,10.067
+328,10.933,前後,327,追加 10,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1333.png,上半身と腕,10.361
+328,10.933,前後,329,追加 11,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1400.png,上半身と腕,9.231
+329,10.967,指定,329,追加 11,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1400.png,上半身と腕,9.42
+330,11.000,前後,329,追加 11,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1400.png,上半身と腕,9.738
+330,11.000,前後,332,追加 12,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1500.png,上半身と腕,9.174
+331,11.033,前後,329,追加 11,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1400.png,上半身と腕,10.158
+331,11.033,前後,332,追加 12,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1500.png,上半身と腕,9.087
+332,11.067,指定,332,追加 12,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1500.png,上半身と腕,9.241
+333,11.100,前後,332,追加 12,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1500.png,上半身と腕,9.444
+333,11.100,前後,335,追加 13,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1600.png,上半身と腕,9.773
+334,11.133,前後,332,追加 12,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1500.png,上半身と腕,9.823
+334,11.133,前後,335,追加 13,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1600.png,上半身と腕,9.238
+335,11.167,指定,335,追加 13,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1600.png,上半身と腕,8.956
+336,11.200,前後,335,追加 13,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1600.png,上半身と腕,8.888
+336,11.200,前後,337,追加 14,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1667.png,上半身と腕,9.062
+337,11.233,指定,337,追加 14,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1667.png,上半身と腕,8.734
+338,11.267,前後,337,追加 14,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1667.png,上半身と腕,8.759
+338,11.267,前後,340,重心移動03,nagi-fullbody-new-art-v3/art/shift-03.png,上半身と腕,9.609
+339,11.300,前後,337,追加 14,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1667.png,上半身と腕,9.068
+339,11.300,前後,340,重心移動03,nagi-fullbody-new-art-v3/art/shift-03.png,上半身と腕,9.598
+340,11.333,指定,340,重心移動03,nagi-fullbody-new-art-v3/art/shift-03.png,上半身と腕,10.054
+341,11.367,前後,340,重心移動03,nagi-fullbody-new-art-v3/art/shift-03.png,上半身と腕,10.571
+341,11.367,前後,343,追加 15,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1867.png,上半身と腕,8.719
+342,11.400,前後,340,重心移動03,nagi-fullbody-new-art-v3/art/shift-03.png,上半身と腕,11.32
+342,11.400,前後,343,追加 15,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1867.png,上半身と腕,8.917
+343,11.433,指定,343,追加 15,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1867.png,上半身と腕,9.274
+344,11.467,前後,343,追加 15,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1867.png,上半身と腕,9.86
+344,11.467,前後,346,追加 16,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1967.png,上半身と腕,9.306
+345,11.500,前後,343,追加 15,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1867.png,上半身と腕,10.502
+345,11.500,前後,346,追加 16,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1967.png,上半身と腕,9.193
+346,11.533,指定,346,追加 16,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1967.png,上半身と腕,9.308
+347,11.567,前後,346,追加 16,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1967.png,上半身と腕,9.556
+347,11.567,前後,349,追加 17,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2067.png,上半身と腕,9.872
+348,11.600,前後,346,追加 16,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-1967.png,上半身と腕,9.979
+348,11.600,前後,349,追加 17,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2067.png,上半身と腕,9.66
+349,11.633,指定,349,追加 17,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2067.png,上半身と腕,9.47
+350,11.667,前後,349,追加 17,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2067.png,上半身と腕,9.373
+350,11.667,前後,352,追加 18,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2167.png,上半身と腕,11.448
+351,11.700,前後,349,追加 17,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2067.png,上半身と腕,9.268
+351,11.700,前後,352,追加 18,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2167.png,上半身と腕,11.192
+352,11.733,指定,352,追加 18,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2167.png,上半身と腕,11.036
+353,11.767,前後,352,追加 18,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2167.png,上半身と腕,10.895
+353,11.767,前後,355,重心移動04,nagi-fullbody-new-art-v3/art/shift-04.png,上半身と腕,11.074
+354,11.800,前後,352,追加 18,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2167.png,上半身と腕,10.849
+354,11.800,前後,355,重心移動04,nagi-fullbody-new-art-v3/art/shift-04.png,上半身と腕,11.031
+355,11.833,指定,355,重心移動04,nagi-fullbody-new-art-v3/art/shift-04.png,上半身と腕,10.962
+356,11.867,前後,355,重心移動04,nagi-fullbody-new-art-v3/art/shift-04.png,上半身と腕,11.005
+356,11.867,前後,358,追加 19,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2367.png,上半身と腕,10.839
+357,11.900,前後,355,重心移動04,nagi-fullbody-new-art-v3/art/shift-04.png,上半身と腕,11.016
+357,11.900,前後,358,追加 19,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2367.png,上半身と腕,10.884
+358,11.933,指定,358,追加 19,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2367.png,上半身と腕,11.021
+359,11.967,前後,358,追加 19,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2367.png,上半身と腕,11.199
+359,11.967,前後,361,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-247.png,上半身と腕,11.918
+360,12.000,前後,358,追加 19,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2367.png,上半身と腕,11.354
+360,12.000,前後,361,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-247.png,上半身と腕,12.111
+361,12.033,指定,361,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-247.png,上半身と腕,12.265
+362,12.067,前後,361,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-247.png,上半身と腕,12.425
+362,12.067,前後,364,追加 20,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2567.png,上半身と腕,11.424
+363,12.100,前後,361,時刻指定 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/shift-247.png,上半身と腕,12.44
+363,12.100,前後,364,追加 20,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2567.png,上半身と腕,11.434
+364,12.133,指定,364,追加 20,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2567.png,上半身と腕,11.48
+365,12.167,前後,364,追加 20,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2567.png,上半身と腕,11.506
+365,12.167,前後,367,追加 21,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2667.png,上半身と腕,10.657
+366,12.200,前後,364,追加 20,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2567.png,上半身と腕,11.571
+366,12.200,前後,367,追加 21,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2667.png,上半身と腕,10.726
+367,12.233,指定,367,追加 21,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2667.png,上半身と腕,10.827
+368,12.267,前後,367,追加 21,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2667.png,上半身と腕,10.96
+368,12.267,前後,369,追加 22,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2733.png,上半身と腕,9.44
+369,12.300,指定,369,追加 22,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2733.png,上半身と腕,9.577
+370,12.333,前後,369,追加 22,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2733.png,上半身と腕,9.731
+370,12.333,前後,372,追加 23,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2833.png,上半身と腕,7.775
+371,12.367,前後,369,追加 22,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2733.png,上半身と腕,9.953
+371,12.367,前後,372,追加 23,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2833.png,上半身と腕,7.457
+372,12.400,指定,372,追加 23,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2833.png,上半身と腕,7.235
+373,12.433,前後,372,追加 23,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2833.png,上半身と腕,7.188
+373,12.433,前後,375,追加 24,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2933.png,上半身と腕,9.859
+374,12.467,前後,372,追加 23,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2833.png,上半身と腕,7.275
+374,12.467,前後,375,追加 24,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2933.png,上半身と腕,9.082
+375,12.500,指定,375,追加 24,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2933.png,上半身と腕,8.259
+376,12.533,前後,375,追加 24,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2933.png,上半身と腕,7.417
+376,12.533,前後,378,追加 25,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3033.png,上半身と腕,11.257
+377,12.567,前後,375,追加 24,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-2933.png,上半身と腕,6.6
+377,12.567,前後,378,追加 25,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3033.png,上半身と腕,10.534
+378,12.600,指定,378,追加 25,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3033.png,上半身と腕,9.766
+379,12.633,前後,378,追加 25,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3033.png,上半身と腕,8.896
+379,12.633,前後,381,追加 26,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3133.png,上半身と腕,9.762
+380,12.667,前後,378,追加 25,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3033.png,上半身と腕,8.015
+380,12.667,前後,381,追加 26,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3133.png,上半身と腕,8.965
+381,12.700,指定,381,追加 26,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3133.png,上半身と腕,8.122
+382,12.733,前後,381,追加 26,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3133.png,上半身と腕,7.245
+382,12.733,前後,383,追加 27,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3200.png,上半身と腕,6.398
+383,12.767,指定,383,追加 27,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3200.png,上半身と腕,5.487
+384,12.800,前後,383,追加 27,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3200.png,上半身と腕,4.807
+384,12.800,前後,386,追加 28,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3300.png,上半身と腕,5.158
+385,12.833,前後,383,追加 27,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3200.png,上半身と腕,4.533
+385,12.833,前後,386,追加 28,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3300.png,上半身と腕,4.811
+386,12.867,指定,386,追加 28,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3300.png,上半身と腕,4.637
+387,12.900,前後,386,追加 28,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3300.png,上半身と腕,4.735
+387,12.900,前後,389,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.031
+388,12.933,前後,386,追加 28,nagi-fullbody-new-art-v3-shift-midpoints-v1/art/shift-3300.png,上半身と腕,5.069
+388,12.933,前後,389,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.345
+389,12.967,指定,389,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.193
+390,13.000,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.174
+391,13.033,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.154
+392,13.067,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.137
+393,13.100,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.114
+394,13.133,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.117
+395,13.167,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.113
+396,13.200,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.116
+397,13.233,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,2.116
+398,13.267,指定,398,待機,nagi-fullbody-new-art-v3/art/idle.png,顔,2.795
+399,13.300,前後,398,待機,nagi-fullbody-new-art-v3/art/idle.png,顔,3.216
+399,13.300,前後,401,追加 01,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0100.png,顔,18.512
+400,13.333,前後,398,待機,nagi-fullbody-new-art-v3/art/idle.png,顔,5.842
+400,13.333,前後,401,追加 01,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0100.png,顔,17.481
+401,13.367,指定,401,追加 01,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0100.png,顔,17.672
+402,13.400,前後,401,追加 01,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0100.png,顔,17.826
+402,13.400,前後,404,追加 02,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0200.png,顔,19.082
+403,13.433,前後,401,追加 01,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0100.png,顔,19.054
+403,13.433,前後,404,追加 02,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0200.png,顔,18.426
+404,13.467,指定,404,追加 02,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0200.png,顔,17.993
+405,13.500,前後,404,追加 02,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0200.png,顔,18.643
+405,13.500,前後,407,追加 03,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0300.png,顔,22.826
+406,13.533,前後,404,追加 02,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0200.png,顔,19.942
+406,13.533,前後,407,追加 03,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0300.png,顔,22.183
+407,13.567,指定,407,追加 03,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0300.png,顔,22.419
+408,13.600,前後,407,追加 03,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0300.png,顔,23.246
+408,13.600,前後,410,追加 04,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0400.png,顔,24.139
+409,13.633,前後,407,追加 03,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0300.png,顔,24.936
+409,13.633,前後,410,追加 04,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0400.png,顔,24.63
+410,13.667,指定,410,追加 04,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0400.png,顔,25.317
+411,13.700,前後,410,追加 04,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0400.png,顔,26.371
+411,13.700,前後,413,追加 05,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0500.png,顔,29.158
+412,13.733,前後,410,追加 04,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0400.png,顔,27.553
+412,13.733,前後,413,追加 05,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0500.png,顔,28.643
+413,13.767,指定,413,追加 05,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0500.png,顔,28.7
+414,13.800,前後,413,追加 05,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0500.png,顔,28.6
+414,13.800,前後,415,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-057.png,顔,33.751
+414,13.800,前後,415,全身 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/turn-f017.png,顔,43.154
+415,13.833,指定,415,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-057.png,顔,33.293
+415,13.833,指定,415,全身 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/turn-f017.png,顔,43.108
+416,13.867,前後,415,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-057.png,顔,32.834
+416,13.867,前後,415,全身 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/turn-f017.png,顔,42.853
+416,13.867,前後,418,追加 06,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0667.png,顔,35.532
+417,13.900,前後,415,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-057.png,顔,32.774
+417,13.900,前後,415,全身 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/turn-f017.png,顔,42.928
+417,13.900,前後,418,追加 06,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0667.png,顔,35.465
+418,13.933,指定,418,追加 06,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0667.png,顔,35.2
+419,13.967,前後,418,追加 06,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0667.png,顔,35.315
+419,13.967,前後,421,追加 07,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0767.png,顔,36.717
+420,14.000,前後,418,追加 06,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0667.png,顔,35.159
+420,14.000,前後,421,追加 07,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0767.png,顔,36.445
+421,14.033,指定,421,追加 07,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0767.png,顔,36.669
+422,14.067,前後,421,追加 07,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0767.png,顔,36.695
+422,14.067,前後,424,追加 08,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0867.png,顔,37.104
+423,14.100,前後,421,追加 07,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0767.png,顔,36.759
+423,14.100,前後,424,追加 08,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0867.png,顔,37.166
+424,14.133,指定,424,追加 08,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0867.png,顔,37.099
+425,14.167,前後,424,追加 08,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0867.png,顔,37.113
+425,14.167,前後,427,追加 09,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0967.png,顔,35.112
+426,14.200,前後,424,追加 08,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0867.png,顔,37.128
+426,14.200,前後,427,追加 09,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0967.png,顔,35.137
+427,14.233,指定,427,追加 09,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0967.png,顔,35.205
+428,14.267,前後,427,追加 09,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0967.png,顔,35.177
+428,14.267,前後,430,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-107.png,顔,30.634
+429,14.300,前後,427,追加 09,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-0967.png,顔,34.971
+429,14.300,前後,430,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-107.png,顔,30.489
+430,14.333,指定,430,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-107.png,顔,30.658
+431,14.367,前後,430,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-107.png,顔,30.642
+431,14.367,前後,433,追加 10,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1167.png,顔,39.404
+432,14.400,前後,430,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-107.png,顔,31.01
+432,14.400,前後,433,追加 10,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1167.png,顔,38.471
+433,14.433,指定,433,追加 10,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1167.png,顔,37.084
+434,14.467,前後,433,追加 10,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1167.png,顔,35.578
+434,14.467,前後,436,追加 11,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1267.png,顔,36.846
+435,14.500,前後,433,追加 10,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1167.png,顔,33.74
+435,14.500,前後,436,追加 11,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1267.png,顔,35.239
+436,14.533,指定,436,追加 11,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1267.png,顔,33.577
+437,14.567,前後,436,追加 11,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1267.png,顔,31.249
+437,14.567,前後,439,追加 12,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1367.png,顔,34.628
+438,14.600,前後,436,追加 11,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1267.png,顔,28.961
+438,14.600,前後,439,追加 12,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1367.png,顔,32.649
+439,14.633,指定,439,追加 12,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1367.png,顔,30.221
+440,14.667,前後,439,追加 12,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1367.png,顔,27.817
+440,14.667,前後,442,追加 13,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1467.png,顔,28.777
+441,14.700,前後,439,追加 12,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1367.png,顔,25.054
+441,14.700,前後,442,追加 13,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1467.png,顔,25.673
+442,14.733,指定,442,追加 13,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1467.png,顔,22.765
+443,14.767,前後,442,追加 13,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1467.png,顔,20.045
+443,14.767,前後,445,追加 14,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1567.png,顔,22.292
+444,14.800,前後,442,追加 13,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1467.png,顔,20.119
+444,14.800,前後,445,追加 14,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1567.png,顔,19.326
+445,14.833,指定,445,追加 14,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1567.png,顔,17.875
+446,14.867,前後,445,追加 14,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1567.png,顔,19.048
+446,14.867,前後,448,追加 15,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1667.png,顔,26.377
+447,14.900,前後,445,追加 14,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1567.png,顔,21.49
+447,14.900,前後,448,追加 15,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1667.png,顔,24.329
+448,14.933,指定,448,追加 15,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1667.png,顔,22.992
+449,14.967,前後,448,追加 15,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1667.png,顔,22.29
+449,14.967,前後,451,追加 16,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1767.png,顔,22.144
+450,15.000,前後,448,追加 15,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1667.png,顔,21.921
+450,15.000,前後,451,追加 16,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1767.png,顔,22.49
+451,15.033,指定,451,追加 16,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1767.png,顔,24.701
+452,15.067,前後,451,追加 16,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1767.png,顔,27.773
+452,15.067,前後,454,追加 17,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1867.png,顔,28.778
+453,15.100,前後,451,追加 16,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1767.png,顔,30.312
+453,15.100,前後,454,追加 17,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1867.png,顔,31.565
+454,15.133,指定,454,追加 17,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1867.png,顔,34.06
+455,15.167,前後,454,追加 17,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1867.png,顔,36.155
+455,15.167,前後,457,追加 18,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1967.png,顔,35.537
+456,15.200,前後,454,追加 17,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1867.png,顔,38.403
+456,15.200,前後,457,追加 18,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1967.png,顔,37.561
+457,15.233,指定,457,追加 18,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1967.png,顔,39.249
+458,15.267,前後,457,追加 18,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1967.png,顔,40.952
+458,15.267,前後,460,追加 19,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2067.png,顔,36.974
+459,15.300,前後,457,追加 18,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-1967.png,顔,42.164
+459,15.300,前後,460,追加 19,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2067.png,顔,38.242
+460,15.333,指定,460,追加 19,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2067.png,顔,39.498
+461,15.367,前後,460,追加 19,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2067.png,顔,40.224
+461,15.367,前後,462,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-213.png,顔,45.331
+461,15.367,前後,462,全身 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/turn-f064.png,顔,47.169
+462,15.400,指定,462,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-213.png,顔,46.018
+462,15.400,指定,462,全身 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/turn-f064.png,顔,47.12
+463,15.433,前後,462,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-213.png,顔,46.575
+463,15.433,前後,462,全身 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/turn-f064.png,顔,47.085
+463,15.433,前後,465,追加 20,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2233.png,顔,39.678
+464,15.467,前後,462,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-213.png,顔,46.819
+464,15.467,前後,462,全身 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/turn-f064.png,顔,47.126
+464,15.467,前後,465,追加 20,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2233.png,顔,39.819
+465,15.500,指定,465,追加 20,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2233.png,顔,39.81
+466,15.533,前後,465,追加 20,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2233.png,顔,39.809
+466,15.533,前後,468,追加 21,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2333.png,顔,38.419
+467,15.567,前後,465,追加 20,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2233.png,顔,39.795
+467,15.567,前後,468,追加 21,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2333.png,顔,38.4
+468,15.600,指定,468,追加 21,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2333.png,顔,38.383
+469,15.633,前後,468,追加 21,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2333.png,顔,38.364
+469,15.633,前後,470,追加 22,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2400.png,顔,39.037
+470,15.667,指定,470,追加 22,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2400.png,顔,39.01
+471,15.700,前後,470,追加 22,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2400.png,顔,38.963
+471,15.700,前後,473,追加 23,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2500.png,顔,38.124
+472,15.733,前後,470,追加 22,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2400.png,顔,38.802
+472,15.733,前後,473,追加 23,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2500.png,顔,37.878
+473,15.767,指定,473,追加 23,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2500.png,顔,38.018
+474,15.800,前後,473,追加 23,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2500.png,顔,37.93
+474,15.800,前後,476,追加 24,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2600.png,顔,38.217
+475,15.833,前後,473,追加 23,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2500.png,顔,38.416
+475,15.833,前後,476,追加 24,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2600.png,顔,38.066
+476,15.867,指定,476,追加 24,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2600.png,顔,37.914
+477,15.900,前後,476,追加 24,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2600.png,顔,38.28
+477,15.900,前後,478,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-267.png,顔,35.283
+478,15.933,指定,478,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-267.png,顔,34.951
+479,15.967,前後,478,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-267.png,顔,34.946
+479,15.967,前後,481,追加 25,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2767.png,顔,32.211
+480,16.000,前後,478,胸上 v85,nagi-fullbody-new-art-v3-tracking-v85/motion-art/art/turncheck-267.png,顔,35.123
+480,16.000,前後,481,追加 25,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2767.png,顔,30.16
+481,16.033,指定,481,追加 25,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2767.png,顔,28.126
+482,16.067,前後,481,追加 25,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2767.png,顔,26.66
+482,16.067,前後,484,追加 26,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2867.png,顔,30.712
+483,16.100,前後,481,追加 25,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2767.png,顔,26.582
+483,16.100,前後,484,追加 26,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2867.png,顔,28.157
+484,16.133,指定,484,追加 26,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2867.png,顔,25.274
+485,16.167,前後,484,追加 26,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2867.png,顔,23.642
+485,16.167,前後,486,追加 27,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2933.png,顔,26.851
+486,16.200,指定,486,追加 27,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2933.png,顔,26.053
+487,16.233,前後,486,追加 27,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2933.png,顔,26.031
+487,16.233,前後,489,追加 28,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-3033.png,顔,22.146
+488,16.267,前後,486,追加 27,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-2933.png,顔,26.272
+488,16.267,前後,489,追加 28,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-3033.png,顔,21.695
+489,16.300,指定,489,追加 28,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-3033.png,顔,21.905
+490,16.333,前後,489,追加 28,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-3033.png,顔,22.479
+490,16.333,前後,492,追加 29,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-3133.png,顔,23.316
+491,16.367,前後,489,追加 28,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-3033.png,顔,23.242
+491,16.367,前後,492,追加 29,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-3133.png,顔,24.281
+492,16.400,指定,492,追加 29,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-3133.png,顔,24.836
+493,16.433,前後,492,追加 29,nagi-fullbody-new-art-v3-turn-midpoints-v1/art/turn-3133.png,顔,25.975
+493,16.433,前後,494,待機,nagi-fullbody-new-art-v3/art/idle.png,顔,11.911
+494,16.467,指定,494,待機,nagi-fullbody-new-art-v3/art/idle.png,顔,11.512
+495,16.500,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.882
+496,16.533,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.804
+497,16.567,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.768
+498,16.600,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.72
+499,16.633,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.654
+500,16.667,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.56
+501,16.700,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.533
+502,16.733,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.465
+503,16.767,待機,,待機,nagi-fullbody-new-art-v3/art/idle.png,上半身と腕,3.391
+504,16.800,指定,504,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,17.318
+505,16.833,前後,504,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,17.149
+505,16.833,前後,507,追加 01,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0100.png,目と口,23.5
+506,16.867,前後,504,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,17.066
+506,16.867,前後,507,追加 01,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0100.png,目と口,23.424
+507,16.900,指定,507,追加 01,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0100.png,目と口,23.353
+508,16.933,前後,507,追加 01,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0100.png,目と口,23.336
+508,16.933,前後,510,追加 02,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0200.png,目と口,18.735
+509,16.967,前後,507,追加 01,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0100.png,目と口,23.34
+509,16.967,前後,510,追加 02,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0200.png,目と口,18.724
+510,17.000,指定,510,追加 02,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0200.png,目と口,18.793
+511,17.033,前後,510,追加 02,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0200.png,目と口,19.082
+511,17.033,前後,513,追加 03,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0300.png,目と口,21.287
+511,17.033,前後,513,開口 18%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-018.png,口,18.388
+512,17.067,前後,510,追加 02,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0200.png,目と口,19.224
+512,17.067,前後,513,追加 03,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0300.png,目と口,21.258
+512,17.067,前後,513,開口 18%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-018.png,口,18.405
+513,17.100,指定,513,追加 03,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0300.png,目と口,21.204
+513,17.100,指定,513,開口 18%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-018.png,口,18.174
+514,17.133,前後,513,追加 03,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0300.png,目と口,21.282
+514,17.133,前後,513,開口 18%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-018.png,口,18.417
+514,17.133,前後,515,追加 04,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0367.png,目と口,30.454
+514,17.133,前後,515,閉眼,nagi-fullbody-new-art-v3-expression-art-v2/art/blink-both.png,目,47.56
+514,17.133,前後,515,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/blink-both.png,目,58.853
+515,17.167,指定,515,追加 04,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0367.png,目と口,30.575
+515,17.167,指定,515,閉眼,nagi-fullbody-new-art-v3-expression-art-v2/art/blink-both.png,目,47.587
+515,17.167,指定,515,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/blink-both.png,目,58.941
+516,17.200,前後,515,追加 04,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0367.png,目と口,28.568
+516,17.200,前後,515,閉眼,nagi-fullbody-new-art-v3-expression-art-v2/art/blink-both.png,目,45.214
+516,17.200,前後,515,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/blink-both.png,目,55.947
+516,17.200,前後,517,追加 05,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0433.png,目と口,30.177
+516,17.200,前後,517,開口 42%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-042.png,口,20.219
+516,17.200,前後,517,閉眼,nagi-fullbody-new-art-v3-expression-art-v2/art/blink-both.png,目,45.214
+516,17.200,前後,517,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/blink-both.png,目,55.947
+517,17.233,指定,517,追加 05,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0433.png,目と口,23.638
+517,17.233,指定,517,開口 42%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-042.png,口,20.11
+517,17.233,指定,517,閉眼,nagi-fullbody-new-art-v3-expression-art-v2/art/blink-both.png,目,32.09
+517,17.233,指定,517,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/blink-both.png,目,46.035
+518,17.267,前後,517,追加 05,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0433.png,目と口,23.657
+518,17.267,前後,517,開口 42%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-042.png,口,19.979
+518,17.267,前後,517,閉眼,nagi-fullbody-new-art-v3-expression-art-v2/art/blink-both.png,目,30.603
+518,17.267,前後,517,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/blink-both.png,目,46.506
+518,17.267,前後,519,追加 06,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0500.png,目と口,23.198
+518,17.267,前後,519,半目,nagi-fullbody-new-art-v3-expression-art-v2/art/blink-half.png,目,34.837
+519,17.300,指定,519,追加 06,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0500.png,目と口,23.291
+519,17.300,指定,519,半目,nagi-fullbody-new-art-v3-expression-art-v2/art/blink-half.png,目,34.984
+520,17.333,前後,519,追加 06,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0500.png,目と口,22.734
+520,17.333,前後,519,半目,nagi-fullbody-new-art-v3-expression-art-v2/art/blink-half.png,目,33.341
+520,17.333,前後,521,開口 70%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-070.png,口,23.041
+521,17.367,指定,521,開口 70%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-070.png,口,23.351
+522,17.400,前後,521,開口 70%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-070.png,口,23.487
+522,17.400,前後,524,追加 07,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0667.png,目と口,25.825
+523,17.433,前後,521,開口 70%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-070.png,口,23.575
+523,17.433,前後,524,追加 07,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0667.png,目と口,25.511
+524,17.467,指定,524,追加 07,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0667.png,目と口,25.592
+525,17.500,前後,524,追加 07,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0667.png,目と口,25.745
+525,17.500,前後,527,追加 08,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0767.png,目と口,26.574
+526,17.533,前後,524,追加 07,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0667.png,目と口,25.801
+526,17.533,前後,527,追加 08,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0767.png,目と口,26.625
+527,17.567,指定,527,追加 08,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0767.png,目と口,26.463
+528,17.600,前後,527,追加 08,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0767.png,目と口,26.294
+528,17.600,前後,530,追加 09,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0867.png,目と口,27.133
+529,17.633,前後,527,追加 08,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0767.png,目と口,26.138
+529,17.633,前後,530,追加 09,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0867.png,目と口,26.985
+530,17.667,指定,530,追加 09,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0867.png,目と口,26.924
+531,17.700,前後,530,追加 09,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-0867.png,目と口,26.97
+531,17.700,前後,532,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,23.141
+531,17.700,前後,532,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,26.688
+532,17.733,指定,532,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,23.198
+532,17.733,指定,532,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,27.033
+533,17.767,前後,532,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,24.395
+533,17.767,前後,532,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,27.823
+533,17.767,前後,535,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,24.395
+533,17.767,前後,535,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,27.823
+534,17.800,前後,532,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,24.82
+534,17.800,前後,532,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,28.296
+534,17.800,前後,535,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,24.82
+534,17.800,前後,535,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,28.296
+535,17.833,指定,535,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,24.84
+535,17.833,指定,535,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,28.431
+536,17.867,前後,535,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,25.084
+536,17.867,前後,535,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,28.619
+536,17.867,前後,538,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,25.084
+536,17.867,前後,538,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,28.619
+537,17.900,前後,535,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,25.174
+537,17.900,前後,535,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,28.88
+537,17.900,前後,538,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,25.174
+537,17.900,前後,538,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,28.88
+538,17.933,指定,538,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,25.218
+538,17.933,指定,538,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,28.964
+539,17.967,前後,538,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,25.351
+539,17.967,前後,538,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,29.165
+539,17.967,前後,540,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,25.351
+539,17.967,前後,540,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,29.165
+540,18.000,指定,540,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,25.176
+540,18.000,指定,540,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,29.302
+541,18.033,前後,540,開口 100%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-100.png,口,24.87
+541,18.033,前後,540,別案 v112,nagi-fullbody-new-art-v3-v112-key-art-v1/art/mouth-100.png,口,29.024
+541,18.033,前後,542,追加 10,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1267.png,目と口,26.341
+542,18.067,指定,542,追加 10,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1267.png,目と口,26.14
+543,18.100,前後,542,追加 10,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1267.png,目と口,26.16
+543,18.100,前後,544,追加 11,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1333.png,目と口,23.765
+544,18.133,指定,544,追加 11,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1333.png,目と口,23.911
+545,18.167,前後,544,追加 11,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1333.png,目と口,23.954
+545,18.167,前後,547,開口 70%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-070.png,口,23.094
+546,18.200,前後,544,追加 11,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1333.png,目と口,23.985
+546,18.200,前後,547,開口 70%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-070.png,口,23.299
+547,18.233,指定,547,開口 70%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-070.png,口,23.124
+548,18.267,前後,547,開口 70%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-070.png,口,22.848
+548,18.267,前後,549,開口 42%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-042.png,口,20.425
+549,18.300,指定,549,開口 42%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-042.png,口,20.235
+550,18.333,前後,549,開口 42%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-042.png,口,19.795
+550,18.333,前後,552,開口 18%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-018.png,口,19.685
+551,18.367,前後,549,開口 42%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-042.png,口,19.778
+551,18.367,前後,552,開口 18%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-018.png,口,20.697
+552,18.400,指定,552,開口 18%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-018.png,口,21.28
+553,18.433,前後,552,開口 18%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-018.png,口,20.833
+553,18.433,前後,555,追加 12,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1700.png,目と口,23.054
+554,18.467,前後,552,開口 18%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-018.png,口,19.522
+554,18.467,前後,555,追加 12,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1700.png,目と口,22.824
+555,18.500,指定,555,追加 12,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1700.png,目と口,22.557
+556,18.533,前後,555,追加 12,nagi-fullbody-new-art-v3-mouth-midpoints-v1/art/mouth-1700.png,目と口,22.474
+556,18.533,前後,557,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,17.203
+557,18.567,指定,557,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.649
+558,18.600,前後,557,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.521
+558,18.600,前後,560,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.521
+559,18.633,前後,557,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.5
+559,18.633,前後,560,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.5
+560,18.667,指定,560,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.49
+561,18.700,前後,560,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.482
+561,18.700,前後,563,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.482
+562,18.733,前後,560,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.466
+562,18.733,前後,563,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.466
+563,18.767,指定,563,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.513
+564,18.800,前後,563,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.59
+564,18.800,前後,566,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.59
+565,18.833,前後,563,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.643
+565,18.833,前後,566,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.643
+566,18.867,指定,566,開口 0%,nagi-fullbody-new-art-v3-expression-art-v2/art/mouth-000.png,口,16.652

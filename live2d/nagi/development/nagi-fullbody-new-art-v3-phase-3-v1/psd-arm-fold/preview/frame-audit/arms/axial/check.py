@@ -1,0 +1,47 @@
+import csv,numpy as np
+from pathlib import Path
+p=Path(__file__).parent
+def read(n):return list(csv.reader((p/(n+'.csv')).read_text(encoding='utf-8-sig').splitlines()))[1:]
+a=read('fingers')
+assert len(a)==5670
+j=read('segments')
+r=read('motion')
+t=read('twist')
+ro=read('finger-roll')
+out=[['F','動作','秒','区分','原画案数','指の目視点数','関節最大移動','関節最大二階差分','指節最大方向変化','上腕最大ひねり変化','前腕最大ひねり変化','最大傾斜変化','次への最大移動','指ひねり最大変化','指の面の最大変化']]
+x=np.array([w[6:9]for w in r],float).reshape(567,10,3)
+h=np.array([w[7:10]for w in j],float).reshape(567,28,3)
+base=np.array([w[5:8]for w in a],float).reshape(567,2,5,3)
+rad=np.linalg.norm(base-x.reshape(567,2,5,3)[:,:,2,None,:],axis=-1)
+assert abs(rad-rad[0]).max()<.00005
+pos=np.concatenate([x,h,base.reshape(567,10,3)],1)
+delta=pos-np.roll(pos,1,axis=0)
+vel=np.linalg.norm(delta,axis=-1).max(1)
+acc=np.linalg.norm(delta-np.roll(delta,1,axis=0),axis=-1).max(1)
+tilt=np.array([w[12]for w in r if w[12]],float).reshape(567,-1)
+dt=abs(tilt-np.roll(tilt,1,axis=0)).max(1)
+arts=read('art')
+for i in range(567):
+ q=r[10*i]
+ assert np.max(abs(h[i,[1,4,7,10,13,15,18,21,24,27]]-np.array([w[8:11]for w in a[i*10:i*10+10]],float)))<.00002
+ out.append(q[:3]+[q[4],sum(w[0]==str(i) for w in arts)//10,sum(bool(w[-2]) for w in a[10*i:10*i+10])]+[round(float(v),5) for v in [vel[i],acc[i],max(float(w[12]) for w in j[i*28:i*28+28]),*[max(abs(float(w[k]))for w in t[i*2:i*2+2])for k in [11,12]],dt[i],vel[(i+1)%567],*[max(abs(float(w[k]))for w in ro[i*28:i*28+28])for k in [9,13]]]])
+with (p/'continuity.csv').open('w',encoding='utf-8-sig',newline='') as f:csv.writer(f,lineterminator='\n').writerows(out)
+print('art / tips',sum(r[4] for r in out[1:]),sum(r[5] for r in out[1:]))
+for b in [read('../phalanges/fingers'),a]:
+ print(np.mean([float(w[-2])for w in b if w[-2]]),[max((float(w[k]),w[0]) for w in b if w[4]=='親指' and int(w[0])<=96)for k in [12,13,14]])
+for i in np.where(np.roll([w[1]for w in out[1:]],1)!=np.array([w[1]for w in out[1:]]))[0]:assert vel[i]==0
+
+for m in dict.fromkeys(row[1]for row in out[1:]):
+ rr=[row for row in out[1:]if row[1]==m]
+ print(m, np.round(np.array([row[6:]for row in rr]).max(0),2))
+
+assert np.max(abs(np.array([w[5:11] for w in read('../phalanges/fingers') if w[1]=='待機'],float)-np.array([w[5:11] for w in a if w[1]=='待機'],float)))<.00002
+print('thumb change',max(abs(rad-rad[0]).ravel()))
+
+old=read('../phalanges/motion')
+for u,b in zip(old,r):
+ if u[1]=='待機' or u[0]=='130' or int(u[0])>=279:
+  assert u[6:9]==b[6:9]
+assert len(ro)==15876 and len(arts)==2290
+for row in ro:
+ assert np.isclose(np.linalg.norm(np.array(row[10:13],float)),1,atol=.00002)
