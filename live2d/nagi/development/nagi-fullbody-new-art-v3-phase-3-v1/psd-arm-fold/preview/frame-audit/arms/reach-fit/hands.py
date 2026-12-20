@@ -1,0 +1,145 @@
+from pathlib import Path
+import csv, numpy as np
+from PIL import Image, ImageDraw, ImageFont
+folder=Path(__file__).resolve().parent
+__file__=str(folder.parent/'compare.py')
+exec(Path(__file__).read_text(encoding='utf8').split('def write(')[0])
+def read(n):return list(csv.reader((folder/(n+'.csv')).read_text(encoding='utf-8-sig').splitlines()))[1:]
+hand=read('fingers')
+ph=read('segments')
+prev=read('../view-fit/segments')
+prevhand=read('../view-fit/fingers')
+x=np.array([r[6:9]for r in read('motion')],float).reshape(567,2,5,3)
+old=np.array([r[6:9]for r in read('../view-fit/motion')],float).reshape(x.shape)
+page=Image.new('RGB',(1200,820),'#edf2f7')
+draw=ImageDraw.Draw(page)
+def label(a,b,t,size=20,color='#193350'):
+ draw.text((a,b),t,fill=color,font=ImageFont.truetype('meiryo.ttc',size),anchor='lm')
+label(20,30,'瀬尾凪    /    フェーズ3 v1     指節のひねりと前腕の奥行き',26)
+label(20,68,'灰  前回の5指の骨格      青緑  今回の骨格      橙の輪  原画の目視点      紫  袖の折れ目',18)
+for i,(f,a,b,title) in enumerate([(54,45,244,'手振り 1.300 秒'),(119,80,405,'説明 0.467 秒'),(240,181,334,'お礼 1.400 秒'),(51,45,324,'手振り 1.200 秒'),(122,86,382,'説明 0.567 秒'),(240,190,455,'お礼 1.400 秒')]):
+ u=14+395*(i%3);y=120+356*(i//3)
+ rf=54 if f==53 else f
+ im=Image.fromarray(norm(refs[rf][0][1],phase(rf))[b:b+135,a:a+170,::-1]).resize((374,297),Image.Resampling.LANCZOS)
+ page.paste(im,(u,y))
+ label(u,y-18,title+('  原画 F54' if f==53 else '   F'+str(f)))
+ def xy(pt):return tuple((np.array(pt[:2],float)-[a,b])*2.2+[u,y])
+ def circle(pt,c,r=6):
+  h,k=xy(pt);draw.ellipse((h-r,k-r,h+r,k+r),outline=c,width=2)
+ if i==2:
+  r=next(r for r in read('bow-center')if r[0]=='240')
+  circle(r[5:7],'#8232aa',10);circle(r[7:9],'#e06b13',9)
+  for val,c in [(old,'#798696'),(x,'#008277')]:
+   e=val[f,0,1]
+   draw.line([xy(e+.4*(v-e))for v in val[f,0,:3]],fill=c,width=3)
+   circle(e,c,4)
+  continue
+ for r in prevhand[f*10:f*10+5]:
+  draw.line([xy(old[f,0,2]),xy(r[5:7])]+[xy(w[7:9])for w in prev[f*28:f*28+14] if w[4]==r[4]],fill='#858d98',width=5)
+ for r in hand[f*10:f*10+5]:
+  draw.line([xy(x[f,0,2]),xy(r[5:7])]+[xy(w[7:9])for w in ph[f*28:f*28+14] if w[4]==r[4]],fill='#007876',width=3)
+  circle(r[8:10],'#007876',3)
+  if r[-1]:circle(r[-4:-2],'#da6019')
+page.save(folder/'hands.png')
+
+page=Image.new('RGB',(1000,640),'#edf2f7')
+draw=ImageDraw.Draw(page)
+label(20,32,'お礼  1.400 秒     /     正面原画から生成した左右斜めの補助絵',25)
+label(20,69,'橙の輪  補助絵の目視点      灰  前回      青緑  調整後     （肩を重ねて比較）',18)
+aux=Image.open(folder/'../phalanges/oblique.png').convert('RGB')
+for s,(a,c) in enumerate([(165,350),(936,1186)]):
+ u=20+490*s;y=100;b=212
+ page.paste(aux.crop((a,b,a+470,b+472)),(u,y))
+ sel=read('oblique')[s*2:s*2+2]
+ for j,color in [(4,'#798696'),(6,'#007876')]:
+  points=[(c-a+u,289-b+y)]+[(float(r[j])-a+u,float(r[j+1])-b+y) for r in sel]
+  draw.line(points,fill=color,width=4)
+  for h,k in points:draw.ellipse((h-4,k-4,h+4,k+4),fill=color)
+ for r in sel:
+  h,k=float(r[2])-a+u,float(r[3])-b+y
+  draw.ellipse((h-9,k-9,h+9,k+9),outline='#da6019',width=3)
+ label(u,600,('本人右腕','本人左腕')[s]+'    手首の差   %.1f → %.1f px相当'%(float(sel[1][8]),float(sel[1][9])),18)
+page.save(folder/'bow.png')
+# Angle and frame-to-frame changes. Solid lines are fitted, dots are the art guide times.
+t=read('finger-roll')
+page=Image.new('RGB',(1240,765),'#f4f7fa')
+draw=ImageDraw.Draw(page)
+label(30,38,'瀬尾凪    /    右手の各指の第1節の回転',26)
+colors=['#a03a6b','#147670','#3465af','#ba590b','#6948bf']
+zz=np.array([w[8] for w in t],float).reshape(567,2,14)[:,0,[0,2,5,8,11]]
+for j,title in enumerate(['親指','人差し指','中指','薬指','小指']):
+ label(603+j*133,38,title,19,colors[j])
+for i,(lo,hi,name) in enumerate([(15,96,'手振り'),(105,189,'説明'),(198,278,'お礼')]):
+ y=135+210*i
+ label(26,y-43,name,21)
+ def xx(f):return 156+1030*(f-lo)/(hi-lo)
+ for v0 in [-10,0,10,20]:
+  h=y+56-v0*3.3
+  draw.line([(145,h),(1190,h)],fill='#9eb0c0' if v0==0 else '#dbe3e8',width=2)
+  label(85,h,str(v0)+'°',15)
+ for f in range(lo,hi+1,15):
+  label(xx(f)-12,y+134,'%.1fs'%((f-lo)/30),14)
+ for j in [2,1,3,4,0]:
+  pts=[(xx(f),y+56-zz[f,j]*3.3)for f in range(lo,hi+1)]
+  draw.line(pts,fill=colors[j],width=3)
+  for f in range(lo,hi+1):
+   if hand[10*f+j][-1]:
+    u,k=pts[f-lo];draw.ellipse((u-4,k-4,u+4,k+4),fill=colors[j])
+label(30,736,'根元から数えて第1節。点は指先を読めた時刻。角度は掌を基準にした推定値で、指先から直接測った値ではありません。',17)
+page.save(folder/'roll.png')
+page=Image.new('RGB',(1130,725),'#f4f7fa')
+draw=ImageDraw.Draw(page)
+label(30,32,'右手   /   手振りと説明での指節ごとの相対回転',25)
+for h,title in enumerate(['付け根側','第2節','第3節']):
+ label(743+117*h,32,title,18,colors[h])
+val=np.array([r[8] for r in t],float).reshape(567,2,14)
+for col,(lo,hi,title) in enumerate([(15,96,'手振り'),(105,189,'説明')]):
+ x=114+col*511
+ label(x,80,title,20)
+ for j,(name,start,ampl) in enumerate(zip(['親指','人差し指','中指','薬指','小指'],[0,2,5,8,11],[21,8,4,6,10])):
+  y=150+105*j
+  if col==0:label(12,y,name,17)
+  for sign in (1,0,-1):
+   hgt=y-38*sign
+   draw.line([(x+32,hgt),(x+478,hgt)],fill='#afc1d0' if sign==0 else '#dce4eb',width=1)
+   label(x-13,hgt,str(ampl*sign)+'°',13)
+  for h in range(2 if j==0 else 3):
+   pts=[(x+32+446*(f-lo)/(hi-lo),y-38*val[f,0,h+start]/ampl) for f in range(lo,hi+1)]
+   draw.line(pts,fill=colors[h],width=2)
+ for f in range(lo,hi+1,15):label(x+24+446*(f-lo)/(hi-lo),637,'%.1f'%(float(f-lo)/30),14)
+label(26,687,'横軸は動作内の秒数。縦軸の範囲は指ごとに異なります。掌と親の節から受け継いだ向きに対する回転の推定です。',16)
+page.save(folder/'joints.png')
+page=Image.new('RGB',(1240,1135),'#f4f7fa')
+draw=ImageDraw.Draw(page)
+label(20,34,'本人右手    /    指の表裏と原画の照合',26)
+label(20,77,'＋は爪側が手前、−は指腹側が手前。数値は末節の面の向きの奥行き成分で、角度ではありません。',18)
+rows=read('surface')
+for i,f in enumerate([39,49,51,54,56,59,62,73,119,122,125,130]):
+ sel=[r for r in rows if int(r[0])==f]
+ u=20+302*(i%4); y=131+330*(i//4)
+ label(u,y,'F%d    %s    %s'%(f,sel[0][6],sel[0][7]),17)
+ cx,cy=np.array(hand[10*f+2][5:7],float)
+ a=max(0,int(cx)-61);b=int(cy)-48 if f in (119,122,39,49,51) else int(cy)-58
+ im=Image.fromarray(norm(refs[f][0][1],phase(f))[b:b+110,a:a+122,::-1]).resize((280,252),Image.Resampling.LANCZOS)
+ page.paste(im,(u,y+22))
+ r=min(sel,key=lambda t:float(t[8])*(1 if t[6]=='爪' else -1))
+ label(u,y+296,'%s   %+.2f → %+.2f'%(r[4],float(r[8]),float(r[10])),17,'#146965')
+label(20,1110,'各コマの表示値は、前回の向きと原画の手掛かりの一致が最も弱かった指。重なって読めない指は除外。',17)
+page.save(folder/'surface.png')
+page=Image.new('RGB',(1210,660),'#f4f7fa')
+draw=ImageDraw.Draw(page)
+label(32,36,'爪側の向き    /    左右の手を別方向から照合',26)
+label(32,82,'補助絵で爪側が見える指のうち、ボーンでも爪側が手前を向く本数。灰は前回、青緑は今回。',18)
+aux=Image.open(folder/'../phalanges/oblique.png').convert('RGB')
+for i,(name,cx,cy,kind) in enumerate([('right',477,803,'待機側面'),('left',497,806,'待機側面'),('front-right',368,808,'待機斜め'),('front-left',609,811,'待機斜め'),('',352,615,'お礼斜め'),('',1183,615,'お礼斜め')]):
+ u=22+i*196
+ rows=[r for r in read('nails') if r[4]==kind and r[3]=='RL'[i%2]]
+ label(u+10,133,kind+'   本人'+'右左'[i%2],17)
+ img=Image.open(folder.parent/'idle-8views'/(name+'.png')) if name else aux
+ crop=img.crop((cx-52,cy-20,cx+52,cy+150)).resize((185,302),Image.Resampling.LANCZOS)
+ if name:page.paste(crop,(u,168),crop)
+ else:page.paste(crop,(u,168))
+ for j,c in enumerate(['#677586','#007970']):
+  label(u+12,505+j*42,('前回','今回')[j]+'    %d / %d'%(sum(int(r[-2+j])for r in rows),len(rows)),20,c)
+label(32,610,'待機は左右の真横と斜め前、お礼は1.400秒の斜め前。生成した補助絵のため、回転角の実測には使えません。',17)
+page.save(folder/'nails.png')
