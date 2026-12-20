@@ -1,0 +1,111 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "nagi-phase3-v1-detail.moc3",
+    "Textures": [
+      "texture_0.png"
+    ],
+    "Expressions": [
+      {
+        "Name": "通常顔",
+        "File": "expressions/Rest.exp3.json"
+      },
+      {
+        "Name": "少し考える",
+        "File": "expressions/Ponder.exp3.json"
+      },
+      {
+        "Name": "静かに驚く",
+        "File": "expressions/Quiet.exp3.json"
+      },
+      {
+        "Name": "安心して笑う",
+        "File": "expressions/Relief.exp3.json"
+      },
+      {
+        "Name": "微笑む",
+        "File": "expressions/Soft.exp3.json"
+      },
+      {
+        "Name": "少し困る",
+        "File": "expressions/Uneasy.exp3.json"
+      }
+    ],
+    "Motions": {
+      "あいさつ": [
+        {
+          "File": "motions/Wave.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "説明": [
+        {
+          "File": "motions/Offer.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "お礼": [
+        {
+          "File": "motions/Thanks.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "左右の重心移動": [
+        {
+          "File": "motions/Balance.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "顔の左右往復": [
+        {
+          "File": "motions/Look.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "口の開閉": [
+        {
+          "File": "motions/Speak.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "呼吸": [
+        {
+          "File": "motions/Breathing.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "全6動作": [
+        {
+          "File": "motions/Sequence.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ],
+  "HitAreas": []
+}
