@@ -14,6 +14,12 @@
 
 [ページの更新手順](docs/sample-download-maintenance.md)。
 
+### 2026年12月20日 第4〜6話 着色修正版を公開
+
+「風と、なかよく。」「一滴ぶんの休憩」「雨あがりの矢印」の表紙と最終ページの着色を見直しました。各17言語・地域版、計51冊です。
+
+[第4〜6話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261220-ep4-6-color-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261220-ep4-6-color-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261220-ep4-6-color-v1)
+
 ### 2026年12月20日 第1〜3話 着色修正版を公開
 
 「ひと息マップ」「机、ひろがる。」「出張、ためし部！」の表紙と最終ページの着色を見直しました。各17言語・地域版、計51冊です。
