@@ -1,6 +1,6 @@
 # 瀬尾凪　フェーズ3 v1
 
-**現在の制作対象は[原画PSD・腕・手の立体動作版](psd-arm-space/README.md)**。[通し動画](psd-arm-space/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-arm-space/nagi-phase3-v1-arm-space-VTS.zip) ／ [腕・手とウエストの比較](psd-arm-space/preview/frame-audit/arms/README.md)
+**現在の制作対象は[原画PSD・袖・指先調整版](psd-arm-fit/README.md)**。[通し動画](psd-arm-fit/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-arm-fit/nagi-phase3-v1-arm-fit-VTS.zip) ／ [腕・手とウエストの比較](psd-arm-fit/preview/frame-audit/arms/README.md)
 
 [原画PSD・袖の丸み・太さ調整版](psd-taper/README.md)。[通し動画](psd-taper/preview/psd.mp4) ／ [VTube Studio用ZIP](psd-taper/nagi-phase3-v1-taper-VTS.zip) ／ [腕・手とウエストの比較](psd-taper/preview/frame-audit/arms/README.md)
 
@@ -54,7 +54,7 @@
 
 [組み込み前の新作](original/README.md) ／ [通し動画](original/preview/original.mp4) ／ [VTube Studio用ZIP](original/nagi-phase3-v1-VTS.zip)
 
-2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-arm-space/source/build.ps1](psd-arm-space/source/build.ps1) から行う。
+2026年12月18日以降、v195から引き継ぐのは動作・表情と再生方法の仕様のみ。新規制作と再書き出しは [psd-arm-fit/source/build.ps1](psd-arm-fit/source/build.ps1) から行う。
 
 ---
 
