@@ -1,5 +1,7 @@
 # 瀬尾凪　3Dボーンv2
 
+[音声付き全身紹介・構造比較（横長2本）](introduction/README.md)
+
 [全6モーション](preview/psd.mp4) ／ [原画との比較動画](preview/frame-audit/arms/arms.mp4) ／ [計測と残差](preview/frame-audit/arms/README.md)
 
 [VTube Studio用ZIP](nagi-3d-bone-v2-VTS.zip) ／ [Cubism編集用CMO3](nagi-3d-bone-v2.cmo3) ／ [分割PSD](nagi-3d-bone-v2.psd)
