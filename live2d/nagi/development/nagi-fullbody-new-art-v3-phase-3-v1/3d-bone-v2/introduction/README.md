@@ -1,5 +1,7 @@
 # 瀬尾凪　3Dボーンv2の全身モデル紹介
 
+YouTube（各36.6秒、VOICEVOX：波音リツ） · [全身モーション紹介](https://www.youtube.com/watch?v=VTFXIWti9cU) · [3Dボーン・パーツ分割・完成表示の比較](https://www.youtube.com/watch?v=XgNwtm3Doa4)
+
 [動作紹介](nagi-v2-introduction.mp4) ／ [構造と動きの比較](nagi-v2-comparison.mp4) ／ [開発モデル](../README.md)
 
 どちらも横長 1920×1080、30 fps、36.6秒。紹介版は全身と拡大表示を併置。比較版の左は[共通骨格の推定値](../../psd-arm-fold/preview/frame-audit/arms/ray-fit/README.md)から両腕と指を正面・真上へ投影した図。真上の図は下が手前で、奥行きの原点は左右それぞれの肩。両肩を結ぶ細線は位置の目安。頭部や脚の3D骨格は含まない。
