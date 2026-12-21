@@ -362,6 +362,8 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 ## 瀬尾凪Live2Dモデル
 
+**3Dボーンv2（開発版）** · YouTube（各36.6秒、VOICEVOX：波音リツ） · [全身モーション紹介](https://www.youtube.com/watch?v=VTFXIWti9cU) · [3Dボーン・パーツ分割・完成表示の比較](https://www.youtube.com/watch?v=XgNwtm3Doa4) · [動画の見どころ](https://tyamada.github.io/manga-prompt-kit/#nagi-3d-bone-v2)
+
 **最新の全身トラッキング版 v17** · [モデル詳細](live2d/nagi/development/nagi-fullbody-temple-v17/README.md) · [配布ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [音声付き紹介動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction) · [YouTubeで視聴](https://www.youtube.com/watch?v=HYbDvDUssds)
 
 **全身原画v3 フェーズ2.5 v166（開発版）** · [片側の肩と後ろ髪の原画比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v166/preview/explain-shoulder-idle-overlay.jpg) · [波音リツ音声付き通し比較](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v166/preview/v165-v166-explain-wave-ritsu.mp4) · [VTube Studio用ZIP](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v166/nagi-fullbody-new-art-v3-tracking-v166-VTS.zip) · [VTube Studioでの全身・肩の比較（無音）](live2d/nagi/development/nagi-fullbody-new-art-v3-tracking-v166/preview/v165-v166-vtube-studio-explain-shoulder.mp4)

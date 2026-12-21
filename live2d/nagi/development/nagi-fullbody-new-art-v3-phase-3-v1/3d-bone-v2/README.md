@@ -1,5 +1,9 @@
 # 瀬尾凪　3Dボーンv2
 
+YouTube（各36.6秒、VOICEVOX：波音リツ） · [全身モーション紹介](https://www.youtube.com/watch?v=VTFXIWti9cU) · [3Dボーン・パーツ分割・完成表示の比較](https://www.youtube.com/watch?v=XgNwtm3Doa4)
+
+[音声付き全身紹介・構造比較（横長2本）](introduction/README.md)
+
 [全6モーション](preview/psd.mp4) ／ [原画との比較動画](preview/frame-audit/arms/arms.mp4) ／ [計測と残差](preview/frame-audit/arms/README.md)
 
 [VTube Studio用ZIP](nagi-3d-bone-v2-VTS.zip) ／ [Cubism編集用CMO3](nagi-3d-bone-v2.cmo3) ／ [分割PSD](nagi-3d-bone-v2.psd)

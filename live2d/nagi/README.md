@@ -1,5 +1,9 @@
 # 瀬尾凪｜Live2D口パク・まばたき試作
 
+## 3Dボーンv2（開発版）
+
+YouTube（各36.6秒、VOICEVOX：波音リツ） · [全身モーション紹介](https://www.youtube.com/watch?v=VTFXIWti9cU) · [3Dボーン・パーツ分割・完成表示の比較](https://www.youtube.com/watch?v=XgNwtm3Doa4)
+
 『ためし部』瀬尾凪の冬の室内制服モデルです。正面全身の原画、分割PSD、編集用CMO3、Cubism Viewerで再生できる口リグ試作を収録しています。
 
 [制作チャットに送ったLive2D依頼の原文（Qiita「マンガ制作シリーズ」第12回の参照資料）](handoff-prompts.md)
