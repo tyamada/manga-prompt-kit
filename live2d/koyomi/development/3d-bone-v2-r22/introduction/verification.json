@@ -1,0 +1,69 @@
+{
+  "model": "dde450d1",
+  "runtimeMocSha256": "4178bd50f4bdd5f3ed7f1e00f9effef369cd132a75da91160534c02620138ccb",
+  "v24Sha256": "8f5938133ce3cb2a0f52a16dc07e1352c46663782651a44c128c21fc038d367c",
+  "audioHashes": {
+    "aac": "6bf9e2b36942d8a52d81d53f90bc650c81fafe6036c5493c29f4325f564eb038",
+    "pcm": "5ef6e9e5a1b6f0e3248acd57339d6d1daefeaa83bee608019804513269a88eab"
+  },
+  "voice": "VOICEVOX:春日部つむぎ",
+  "mouthBestLagFrames": 0,
+  "mouthCorrelation": 0.9550874807839981,
+  "videos": {
+    "introduction": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720,
+          "r_frame_rate": "60/1",
+          "start_time": "0.000000",
+          "duration": "15.700000",
+          "nb_frames": "942"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "15.696689",
+          "nb_frames": "677"
+        }
+      ],
+      "sha256": "76c04944eb6270482fc47baf42b09f301e0954f61731367a6369e4ef37b09d13",
+      "audioMatchesV24": true,
+      "subtitleFramesChecked": 942,
+      "maxMeanCaptionDifference": 1.0301994301994302
+    },
+    "structure": {
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080,
+          "r_frame_rate": "60/1",
+          "start_time": "0.000000",
+          "duration": "15.700000",
+          "nb_frames": "942"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio",
+          "r_frame_rate": "0/0",
+          "start_time": "0.000000",
+          "duration": "15.696689",
+          "nb_frames": "677"
+        }
+      ],
+      "sha256": "2642b74feade8515b0fd4e5f7eea62004dedf1d2e8878469620d204bc4bf487d",
+      "audioMatchesV24": true,
+      "subtitleFramesChecked": 942
+    }
+  },
+  "maxBowSlot": 130.0,
+  "bowMotionSha256": "bc648a65f5ea95513b79a3c9cd887d3868e80333ab2186e9445538292ed4b07a",
+  "bowEndSeconds": 14.75,
+  "bowHoldSeconds": 0.5
+}

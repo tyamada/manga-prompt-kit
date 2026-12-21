@@ -1,0 +1,12 @@
+motion,samples,min_signed_area_ratio,max_elbow_step_deg,mean_elbow_error_px,mean_wrist_error_px
+face,181,0.744105,0,,
+fist,173,0.131352,12.02,0.88,5.54
+gesture-present,187,0.086563,4.95,0.61,4.12
+gesture-thanks,181,0.255121,1.17,0.33,0.61
+gestures-showcase,598,0.056995,3.55,1.1,2.19
+idle-weight,409,0.944288,0.09,1.56,2.35
+introduction-recorded,598,0.057924,12.95,0.9,4.08
+introduction,598,0.082204,12.95,0.9,4.08
+mouth,121,0.093952,0,,
+point,173,0.131352,12.76,1.01,3.22
+wave,173,0.082204,12.97,0.8,0.06

@@ -1,0 +1,4170 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "角度 X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "角度 Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "角度 Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "左目　開閉"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "左目　笑顔"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "右目　開閉"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "右目　笑顔"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "目玉 X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "目玉 Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "左眉　上下"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "右眉　上下"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "左眉　左右"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "右眉　左右"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "左眉　角度"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "右眉　角度"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "左眉　変形"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "右眉　変形"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "口　変形"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "口　開閉"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "照れ"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "体の回転 X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "体の回転 Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "体の回転 Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "呼吸"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "髪揺れ　前"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "髪揺れ　横"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "髪揺れ　後"
+		},
+		{
+			"Id": "ParamWeight",
+			"GroupId": "",
+			"Name": "骨盤の左右"
+		},
+		{
+			"Id": "ParamHairDrift",
+			"GroupId": "",
+			"Name": "ボブの遅れ"
+		},
+		{
+			"Id": "ParamClothDrift",
+			"GroupId": "",
+			"Name": "裾とリボンの遅れ"
+		},
+		{
+			"Id": "ParamBow",
+			"GroupId": "",
+			"Name": "お礼の深さ"
+		},
+		{
+			"Id": "ParamExprMouthOpen",
+			"GroupId": "",
+			"Name": "表情の開口"
+		},
+		{
+			"Id": "ParamExprSurpriseBlend",
+			"GroupId": "",
+			"Name": "驚き"
+		},
+		{
+			"Id": "ParamExprBrowR",
+			"GroupId": "",
+			"Name": "表情・眉 R"
+		},
+		{
+			"Id": "ParamExprEyeNarrowR",
+			"GroupId": "",
+			"Name": "表情・まぶた R"
+		},
+		{
+			"Id": "ParamExprBrowL",
+			"GroupId": "",
+			"Name": "表情・眉 L"
+		},
+		{
+			"Id": "ParamExprEyeNarrowL",
+			"GroupId": "",
+			"Name": "表情・まぶた L"
+		},
+		{
+			"Id": "ParamHandFit",
+			"GroupId": "",
+			"Name": "HandFit"
+		},
+		{
+			"Id": "ParamFingerReach",
+			"GroupId": "",
+			"Name": "FingerReach"
+		},
+		{
+			"Id": "ParamShowSpan",
+			"GroupId": "",
+			"Name": "ShowSpan"
+		},
+		{
+			"Id": "ParamWaveReach",
+			"GroupId": "",
+			"Name": "WaveReach"
+		},
+		{
+			"Id": "ParamPointFullness",
+			"GroupId": "",
+			"Name": "PointFullness"
+		},
+		{
+			"Id": "ParamShowEdge",
+			"GroupId": "",
+			"Name": "ShowEdge"
+		},
+		{
+			"Id": "ParamGather",
+			"GroupId": "",
+			"Name": "Gather"
+		},
+		{
+			"Id": "ParamRestFill",
+			"GroupId": "",
+			"Name": "RestFill"
+		},
+		{
+			"Id": "ParamGripFill",
+			"GroupId": "",
+			"Name": "GripFill"
+		},
+		{
+			"Id": "ParamRelease",
+			"GroupId": "",
+			"Name": "Release"
+		},
+		{
+			"Id": "ParamWaveSleeve",
+			"GroupId": "",
+			"Name": "WaveSleeve"
+		},
+		{
+			"Id": "ParamReturnEase",
+			"GroupId": "",
+			"Name": "ReturnEase"
+		},
+		{
+			"Id": "ParamElbowSide",
+			"GroupId": "",
+			"Name": "ElbowSide"
+		},
+		{
+			"Id": "ParamElbowTaper",
+			"GroupId": "",
+			"Name": "ElbowTaper"
+		},
+		{
+			"Id": "ParamPalm22View",
+			"GroupId": "",
+			"Name": "Palm22View"
+		},
+		{
+			"Id": "ParamBowHands",
+			"GroupId": "",
+			"Name": "BowHands"
+		},
+		{
+			"Id": "ParamPresentView",
+			"GroupId": "",
+			"Name": "PresentView"
+		},
+		{
+			"Id": "ParamIntroCloth",
+			"GroupId": "",
+			"Name": "IntroCloth"
+		},
+		{
+			"Id": "ParamIntroAxis",
+			"GroupId": "",
+			"Name": "IntroAxis"
+		},
+		{
+			"Id": "ParamIntroRib",
+			"GroupId": "",
+			"Name": "IntroRib"
+		},
+		{
+			"Id": "ParamIntroFold",
+			"GroupId": "",
+			"Name": "IntroFold"
+		},
+		{
+			"Id": "ParamBowFoldR",
+			"GroupId": "",
+			"Name": "BowFoldR"
+		},
+		{
+			"Id": "ParamBowFoldL",
+			"GroupId": "",
+			"Name": "BowFoldL"
+		},
+		{
+			"Id": "ParamJoinOpenR",
+			"GroupId": "",
+			"Name": "JoinOpenR"
+		},
+		{
+			"Id": "ParamJoinFist",
+			"GroupId": "",
+			"Name": "JoinFist"
+		},
+		{
+			"Id": "ParamJoinOffer1",
+			"GroupId": "",
+			"Name": "JoinOffer1"
+		},
+		{
+			"Id": "ParamJoinOffer2",
+			"GroupId": "",
+			"Name": "JoinOffer2"
+		},
+		{
+			"Id": "ParamJoinOffer3",
+			"GroupId": "",
+			"Name": "JoinOffer3"
+		},
+		{
+			"Id": "ParamJoinOffer4",
+			"GroupId": "",
+			"Name": "JoinOffer4"
+		},
+		{
+			"Id": "ParamJoinOffer5",
+			"GroupId": "",
+			"Name": "JoinOffer5"
+		},
+		{
+			"Id": "ParamJoinBowRelaxR",
+			"GroupId": "",
+			"Name": "JoinBowRelaxR"
+		},
+		{
+			"Id": "ParamJoinBowFlatR",
+			"GroupId": "",
+			"Name": "JoinBowFlatR"
+		},
+		{
+			"Id": "ParamJoinOpenL",
+			"GroupId": "",
+			"Name": "JoinOpenL"
+		},
+		{
+			"Id": "ParamJoinBowRelaxL",
+			"GroupId": "",
+			"Name": "JoinBowRelaxL"
+		},
+		{
+			"Id": "ParamJoinBowFlatL",
+			"GroupId": "",
+			"Name": "JoinBowFlatL"
+		},
+		{
+			"Id": "ParamJoinShowPalmR",
+			"GroupId": "",
+			"Name": "JoinShowPalmR"
+		},
+		{
+			"Id": "ParamJoinGatherR",
+			"GroupId": "",
+			"Name": "JoinGatherR"
+		},
+		{
+			"Id": "ParamJoinGatherL",
+			"GroupId": "",
+			"Name": "JoinGatherL"
+		},
+		{
+			"Id": "ParamJoinFacing02",
+			"GroupId": "",
+			"Name": "JoinFacing02"
+		},
+		{
+			"Id": "ParamJoinFacing03",
+			"GroupId": "",
+			"Name": "JoinFacing03"
+		},
+		{
+			"Id": "ParamJoinFacing04",
+			"GroupId": "",
+			"Name": "JoinFacing04"
+		},
+		{
+			"Id": "ParamJoinFacing05",
+			"GroupId": "",
+			"Name": "JoinFacing05"
+		},
+		{
+			"Id": "ParamJoinFacing06",
+			"GroupId": "",
+			"Name": "JoinFacing06"
+		},
+		{
+			"Id": "ParamJoinFacing07",
+			"GroupId": "",
+			"Name": "JoinFacing07"
+		},
+		{
+			"Id": "ParamJoinFacing08",
+			"GroupId": "",
+			"Name": "JoinFacing08"
+		},
+		{
+			"Id": "ParamJoinFacing10",
+			"GroupId": "",
+			"Name": "JoinFacing10"
+		},
+		{
+			"Id": "ParamJoinFacing11",
+			"GroupId": "",
+			"Name": "JoinFacing11"
+		},
+		{
+			"Id": "ParamJoinFacing12",
+			"GroupId": "",
+			"Name": "JoinFacing12"
+		},
+		{
+			"Id": "ParamJoinFacing13",
+			"GroupId": "",
+			"Name": "JoinFacing13"
+		},
+		{
+			"Id": "ParamJoinFacing14",
+			"GroupId": "",
+			"Name": "JoinFacing14"
+		},
+		{
+			"Id": "ParamJoinFacing15",
+			"GroupId": "",
+			"Name": "JoinFacing15"
+		},
+		{
+			"Id": "ParamJoinFacing16",
+			"GroupId": "",
+			"Name": "JoinFacing16"
+		},
+		{
+			"Id": "ParamJoinFacing17",
+			"GroupId": "",
+			"Name": "JoinFacing17"
+		},
+		{
+			"Id": "ParamJoinFacing18",
+			"GroupId": "",
+			"Name": "JoinFacing18"
+		},
+		{
+			"Id": "ParamJoinFacing19",
+			"GroupId": "",
+			"Name": "JoinFacing19"
+		},
+		{
+			"Id": "ParamJoinFacing20",
+			"GroupId": "",
+			"Name": "JoinFacing20"
+		},
+		{
+			"Id": "ParamJoinFacing21",
+			"GroupId": "",
+			"Name": "JoinFacing21"
+		},
+		{
+			"Id": "ParamJoinFacing22",
+			"GroupId": "",
+			"Name": "JoinFacing22"
+		},
+		{
+			"Id": "ParamJoinFacing23",
+			"GroupId": "",
+			"Name": "JoinFacing23"
+		},
+		{
+			"Id": "ParamJoinFacing24",
+			"GroupId": "",
+			"Name": "JoinFacing24"
+		},
+		{
+			"Id": "ParamJoinFacing25",
+			"GroupId": "",
+			"Name": "JoinFacing25"
+		},
+		{
+			"Id": "ParamJoinFacing26",
+			"GroupId": "",
+			"Name": "JoinFacing26"
+		},
+		{
+			"Id": "ParamJoinFacing27",
+			"GroupId": "",
+			"Name": "JoinFacing27"
+		},
+		{
+			"Id": "ParamJoinFacing28",
+			"GroupId": "",
+			"Name": "JoinFacing28"
+		},
+		{
+			"Id": "ParamJoinFacing29",
+			"GroupId": "",
+			"Name": "JoinFacing29"
+		},
+		{
+			"Id": "ParamJoinFacing30",
+			"GroupId": "",
+			"Name": "JoinFacing30"
+		},
+		{
+			"Id": "ParamJoinFacing31",
+			"GroupId": "",
+			"Name": "JoinFacing31"
+		},
+		{
+			"Id": "ParamJoinFacing32",
+			"GroupId": "",
+			"Name": "JoinFacing32"
+		},
+		{
+			"Id": "ParamJoinPoint",
+			"GroupId": "",
+			"Name": "JoinPoint"
+		},
+		{
+			"Id": "ParamJoinRelax77",
+			"GroupId": "",
+			"Name": "JoinRelax77"
+		},
+		{
+			"Id": "ParamJoinRelax78",
+			"GroupId": "",
+			"Name": "JoinRelax78"
+		},
+		{
+			"Id": "ParamJoinRelax79",
+			"GroupId": "",
+			"Name": "JoinRelax79"
+		},
+		{
+			"Id": "ParamJoinRelax80",
+			"GroupId": "",
+			"Name": "JoinRelax80"
+		},
+		{
+			"Id": "ParamJoinRelax35",
+			"GroupId": "",
+			"Name": "JoinRelax35"
+		},
+		{
+			"Id": "ParamJoinRelax81",
+			"GroupId": "",
+			"Name": "JoinRelax81"
+		},
+		{
+			"Id": "ParamJoinRelax82",
+			"GroupId": "",
+			"Name": "JoinRelax82"
+		},
+		{
+			"Id": "ParamJoinRelax83",
+			"GroupId": "",
+			"Name": "JoinRelax83"
+		},
+		{
+			"Id": "ParamJoinRelax84",
+			"GroupId": "",
+			"Name": "JoinRelax84"
+		},
+		{
+			"Id": "ParamJoinRelax85",
+			"GroupId": "",
+			"Name": "JoinRelax85"
+		},
+		{
+			"Id": "ParamJoinRelax86",
+			"GroupId": "",
+			"Name": "JoinRelax86"
+		},
+		{
+			"Id": "ParamJoinRelax87",
+			"GroupId": "",
+			"Name": "JoinRelax87"
+		},
+		{
+			"Id": "ParamBowForm",
+			"GroupId": "",
+			"Name": "BowForm"
+		},
+		{
+			"Id": "ParamBowRise",
+			"GroupId": "",
+			"Name": "BowRise"
+		},
+		{
+			"Id": "ParamKneeShiftR",
+			"GroupId": "",
+			"Name": "KneeShiftR"
+		},
+		{
+			"Id": "ParamKneeShiftL",
+			"GroupId": "",
+			"Name": "KneeShiftL"
+		},
+		{
+			"Id": "ParamWaveView",
+			"GroupId": "",
+			"Name": "WaveView"
+		},
+		{
+			"Id": "ParamPointView",
+			"GroupId": "",
+			"Name": "PointView"
+		},
+		{
+			"Id": "ParamFistView",
+			"GroupId": "",
+			"Name": "FistView"
+		},
+		{
+			"Id": "ParamShowPalmView",
+			"GroupId": "",
+			"Name": "ShowPalmView"
+		},
+		{
+			"Id": "ParamShoulderR",
+			"GroupId": "",
+			"Name": "ShoulderR"
+		},
+		{
+			"Id": "ParamElbowR",
+			"GroupId": "",
+			"Name": "ElbowR"
+		},
+		{
+			"Id": "ParamUpperLengthR",
+			"GroupId": "",
+			"Name": "UpperLengthR"
+		},
+		{
+			"Id": "ParamFitXR",
+			"GroupId": "",
+			"Name": "FitXR"
+		},
+		{
+			"Id": "ParamFitYR",
+			"GroupId": "",
+			"Name": "FitYR"
+		},
+		{
+			"Id": "ParamWristR",
+			"GroupId": "",
+			"Name": "WristR"
+		},
+		{
+			"Id": "ParamLowerLengthR",
+			"GroupId": "",
+			"Name": "LowerLengthR"
+		},
+		{
+			"Id": "ParamPalmDepthR",
+			"GroupId": "",
+			"Name": "PalmDepthR"
+		},
+		{
+			"Id": "ParamThumbFanR",
+			"GroupId": "",
+			"Name": "ThumbFanR"
+		},
+		{
+			"Id": "ParamThumbCurlR",
+			"GroupId": "",
+			"Name": "ThumbCurlR"
+		},
+		{
+			"Id": "ParamIndexFanR",
+			"GroupId": "",
+			"Name": "IndexFanR"
+		},
+		{
+			"Id": "ParamIndexCurlR",
+			"GroupId": "",
+			"Name": "IndexCurlR"
+		},
+		{
+			"Id": "ParamMiddleFanR",
+			"GroupId": "",
+			"Name": "MiddleFanR"
+		},
+		{
+			"Id": "ParamMiddleCurlR",
+			"GroupId": "",
+			"Name": "MiddleCurlR"
+		},
+		{
+			"Id": "ParamRingFanR",
+			"GroupId": "",
+			"Name": "RingFanR"
+		},
+		{
+			"Id": "ParamRingCurlR",
+			"GroupId": "",
+			"Name": "RingCurlR"
+		},
+		{
+			"Id": "ParamLittleFanR",
+			"GroupId": "",
+			"Name": "LittleFanR"
+		},
+		{
+			"Id": "ParamLittleCurlR",
+			"GroupId": "",
+			"Name": "LittleCurlR"
+		},
+		{
+			"Id": "ParamShoulderL",
+			"GroupId": "",
+			"Name": "ShoulderL"
+		},
+		{
+			"Id": "ParamElbowL",
+			"GroupId": "",
+			"Name": "ElbowL"
+		},
+		{
+			"Id": "ParamUpperLengthL",
+			"GroupId": "",
+			"Name": "UpperLengthL"
+		},
+		{
+			"Id": "ParamWristL",
+			"GroupId": "",
+			"Name": "WristL"
+		},
+		{
+			"Id": "ParamLowerLengthL",
+			"GroupId": "",
+			"Name": "LowerLengthL"
+		},
+		{
+			"Id": "ParamPalmDepthL",
+			"GroupId": "",
+			"Name": "PalmDepthL"
+		},
+		{
+			"Id": "ParamThumbFanL",
+			"GroupId": "",
+			"Name": "ThumbFanL"
+		},
+		{
+			"Id": "ParamThumbCurlL",
+			"GroupId": "",
+			"Name": "ThumbCurlL"
+		},
+		{
+			"Id": "ParamIndexFanL",
+			"GroupId": "",
+			"Name": "IndexFanL"
+		},
+		{
+			"Id": "ParamIndexCurlL",
+			"GroupId": "",
+			"Name": "IndexCurlL"
+		},
+		{
+			"Id": "ParamMiddleFanL",
+			"GroupId": "",
+			"Name": "MiddleFanL"
+		},
+		{
+			"Id": "ParamMiddleCurlL",
+			"GroupId": "",
+			"Name": "MiddleCurlL"
+		},
+		{
+			"Id": "ParamRingFanL",
+			"GroupId": "",
+			"Name": "RingFanL"
+		},
+		{
+			"Id": "ParamRingCurlL",
+			"GroupId": "",
+			"Name": "RingCurlL"
+		},
+		{
+			"Id": "ParamLittleFanL",
+			"GroupId": "",
+			"Name": "LittleFanL"
+		},
+		{
+			"Id": "ParamLittleCurlL",
+			"GroupId": "",
+			"Name": "LittleCurlL"
+		},
+		{
+			"Id": "ParamRelax77",
+			"GroupId": "",
+			"Name": "Relax77"
+		},
+		{
+			"Id": "ParamLeadCurl",
+			"GroupId": "",
+			"Name": "LeadCurl"
+		},
+		{
+			"Id": "ParamRelax78",
+			"GroupId": "",
+			"Name": "Relax78"
+		},
+		{
+			"Id": "ParamRelax79",
+			"GroupId": "",
+			"Name": "Relax79"
+		},
+		{
+			"Id": "ParamRelax80",
+			"GroupId": "",
+			"Name": "Relax80"
+		},
+		{
+			"Id": "ParamRelax35",
+			"GroupId": "",
+			"Name": "Relax35"
+		},
+		{
+			"Id": "ParamRelax81",
+			"GroupId": "",
+			"Name": "Relax81"
+		},
+		{
+			"Id": "ParamRelax82",
+			"GroupId": "",
+			"Name": "Relax82"
+		},
+		{
+			"Id": "ParamRelax83",
+			"GroupId": "",
+			"Name": "Relax83"
+		},
+		{
+			"Id": "ParamRelax84",
+			"GroupId": "",
+			"Name": "Relax84"
+		},
+		{
+			"Id": "ParamRelax85",
+			"GroupId": "",
+			"Name": "Relax85"
+		},
+		{
+			"Id": "ParamRelax86",
+			"GroupId": "",
+			"Name": "Relax86"
+		},
+		{
+			"Id": "ParamRelax87",
+			"GroupId": "",
+			"Name": "Relax87"
+		},
+		{
+			"Id": "ParamSeamTurn",
+			"GroupId": "",
+			"Name": "SeamTurn"
+		},
+		{
+			"Id": "ParamRibTurn",
+			"GroupId": "",
+			"Name": "RibTurn"
+		},
+		{
+			"Id": "ParamSleeveReach",
+			"GroupId": "",
+			"Name": "SleeveReach"
+		},
+		{
+			"Id": "ParamSleeveWidth",
+			"GroupId": "",
+			"Name": "SleeveWidth"
+		},
+		{
+			"Id": "ParamRibSide",
+			"GroupId": "",
+			"Name": "RibSide"
+		},
+		{
+			"Id": "ParamRibLip",
+			"GroupId": "",
+			"Name": "RibLip"
+		},
+		{
+			"Id": "ParamRibWidth",
+			"GroupId": "",
+			"Name": "RibWidth"
+		},
+		{
+			"Id": "ParamRibDepth",
+			"GroupId": "",
+			"Name": "RibDepth"
+		},
+		{
+			"Id": "ParamFoldView",
+			"GroupId": "",
+			"Name": "FoldView"
+		},
+		{
+			"Id": "ParamWaveTilt",
+			"GroupId": "",
+			"Name": "WaveTilt"
+		},
+		{
+			"Id": "ParamOpenRib",
+			"GroupId": "",
+			"Name": "OpenRib"
+		},
+		{
+			"Id": "ParamIntroTurn",
+			"GroupId": "",
+			"Name": "IntroTurn"
+		},
+		{
+			"Id": "ParamPalm02View",
+			"GroupId": "",
+			"Name": "Palm02View"
+		},
+		{
+			"Id": "ParamCrease02",
+			"GroupId": "",
+			"Name": "Crease02"
+		},
+		{
+			"Id": "ParamPalm03View",
+			"GroupId": "",
+			"Name": "Palm03View"
+		},
+		{
+			"Id": "ParamCrease03",
+			"GroupId": "",
+			"Name": "Crease03"
+		},
+		{
+			"Id": "ParamPalm04View",
+			"GroupId": "",
+			"Name": "Palm04View"
+		},
+		{
+			"Id": "ParamCrease04",
+			"GroupId": "",
+			"Name": "Crease04"
+		},
+		{
+			"Id": "ParamPalm05View",
+			"GroupId": "",
+			"Name": "Palm05View"
+		},
+		{
+			"Id": "ParamCrease05",
+			"GroupId": "",
+			"Name": "Crease05"
+		},
+		{
+			"Id": "ParamPalm06View",
+			"GroupId": "",
+			"Name": "Palm06View"
+		},
+		{
+			"Id": "ParamCrease06",
+			"GroupId": "",
+			"Name": "Crease06"
+		},
+		{
+			"Id": "ParamPalm07View",
+			"GroupId": "",
+			"Name": "Palm07View"
+		},
+		{
+			"Id": "ParamCrease07",
+			"GroupId": "",
+			"Name": "Crease07"
+		},
+		{
+			"Id": "ParamPalm08View",
+			"GroupId": "",
+			"Name": "Palm08View"
+		},
+		{
+			"Id": "ParamCrease08",
+			"GroupId": "",
+			"Name": "Crease08"
+		},
+		{
+			"Id": "ParamCrease09",
+			"GroupId": "",
+			"Name": "Crease09"
+		},
+		{
+			"Id": "ParamPalm10View",
+			"GroupId": "",
+			"Name": "Palm10View"
+		},
+		{
+			"Id": "ParamCrease10",
+			"GroupId": "",
+			"Name": "Crease10"
+		},
+		{
+			"Id": "ParamPalm11View",
+			"GroupId": "",
+			"Name": "Palm11View"
+		},
+		{
+			"Id": "ParamCrease11",
+			"GroupId": "",
+			"Name": "Crease11"
+		},
+		{
+			"Id": "ParamPalm12View",
+			"GroupId": "",
+			"Name": "Palm12View"
+		},
+		{
+			"Id": "ParamCrease12",
+			"GroupId": "",
+			"Name": "Crease12"
+		},
+		{
+			"Id": "ParamPalm13View",
+			"GroupId": "",
+			"Name": "Palm13View"
+		},
+		{
+			"Id": "ParamCrease13",
+			"GroupId": "",
+			"Name": "Crease13"
+		},
+		{
+			"Id": "ParamPalm14View",
+			"GroupId": "",
+			"Name": "Palm14View"
+		},
+		{
+			"Id": "ParamCrease14",
+			"GroupId": "",
+			"Name": "Crease14"
+		},
+		{
+			"Id": "ParamPalm15View",
+			"GroupId": "",
+			"Name": "Palm15View"
+		},
+		{
+			"Id": "ParamCrease15",
+			"GroupId": "",
+			"Name": "Crease15"
+		},
+		{
+			"Id": "ParamPalm16View",
+			"GroupId": "",
+			"Name": "Palm16View"
+		},
+		{
+			"Id": "ParamCrease16",
+			"GroupId": "",
+			"Name": "Crease16"
+		},
+		{
+			"Id": "ParamPalm17View",
+			"GroupId": "",
+			"Name": "Palm17View"
+		},
+		{
+			"Id": "ParamCrease17",
+			"GroupId": "",
+			"Name": "Crease17"
+		},
+		{
+			"Id": "ParamPalm18View",
+			"GroupId": "",
+			"Name": "Palm18View"
+		},
+		{
+			"Id": "ParamCrease18",
+			"GroupId": "",
+			"Name": "Crease18"
+		},
+		{
+			"Id": "ParamPalm19View",
+			"GroupId": "",
+			"Name": "Palm19View"
+		},
+		{
+			"Id": "ParamCrease19",
+			"GroupId": "",
+			"Name": "Crease19"
+		},
+		{
+			"Id": "ParamPalm20View",
+			"GroupId": "",
+			"Name": "Palm20View"
+		},
+		{
+			"Id": "ParamCrease20",
+			"GroupId": "",
+			"Name": "Crease20"
+		},
+		{
+			"Id": "ParamPalm21View",
+			"GroupId": "",
+			"Name": "Palm21View"
+		},
+		{
+			"Id": "ParamCrease21",
+			"GroupId": "",
+			"Name": "Crease21"
+		},
+		{
+			"Id": "ParamCrease22",
+			"GroupId": "",
+			"Name": "Crease22"
+		},
+		{
+			"Id": "ParamPalm23View",
+			"GroupId": "",
+			"Name": "Palm23View"
+		},
+		{
+			"Id": "ParamCrease23",
+			"GroupId": "",
+			"Name": "Crease23"
+		},
+		{
+			"Id": "ParamPalm24View",
+			"GroupId": "",
+			"Name": "Palm24View"
+		},
+		{
+			"Id": "ParamCrease24",
+			"GroupId": "",
+			"Name": "Crease24"
+		},
+		{
+			"Id": "ParamPalm25View",
+			"GroupId": "",
+			"Name": "Palm25View"
+		},
+		{
+			"Id": "ParamCrease25",
+			"GroupId": "",
+			"Name": "Crease25"
+		},
+		{
+			"Id": "ParamPalm26View",
+			"GroupId": "",
+			"Name": "Palm26View"
+		},
+		{
+			"Id": "ParamCrease26",
+			"GroupId": "",
+			"Name": "Crease26"
+		},
+		{
+			"Id": "ParamPalm27View",
+			"GroupId": "",
+			"Name": "Palm27View"
+		},
+		{
+			"Id": "ParamCrease27",
+			"GroupId": "",
+			"Name": "Crease27"
+		},
+		{
+			"Id": "ParamPalm28View",
+			"GroupId": "",
+			"Name": "Palm28View"
+		},
+		{
+			"Id": "ParamCrease28",
+			"GroupId": "",
+			"Name": "Crease28"
+		},
+		{
+			"Id": "ParamPalm29View",
+			"GroupId": "",
+			"Name": "Palm29View"
+		},
+		{
+			"Id": "ParamCrease29",
+			"GroupId": "",
+			"Name": "Crease29"
+		},
+		{
+			"Id": "ParamPalm30View",
+			"GroupId": "",
+			"Name": "Palm30View"
+		},
+		{
+			"Id": "ParamCrease30",
+			"GroupId": "",
+			"Name": "Crease30"
+		},
+		{
+			"Id": "ParamPalm31View",
+			"GroupId": "",
+			"Name": "Palm31View"
+		},
+		{
+			"Id": "ParamCrease31",
+			"GroupId": "",
+			"Name": "Crease31"
+		},
+		{
+			"Id": "ParamPalm32View",
+			"GroupId": "",
+			"Name": "Palm32View"
+		},
+		{
+			"Id": "ParamCrease32",
+			"GroupId": "",
+			"Name": "Crease32"
+		},
+		{
+			"Id": "ParamOfferXR",
+			"GroupId": "",
+			"Name": "OfferXR"
+		},
+		{
+			"Id": "ParamOfferYR",
+			"GroupId": "",
+			"Name": "OfferYR"
+		},
+		{
+			"Id": "ParamPresentAngle",
+			"GroupId": "",
+			"Name": "PresentAngle"
+		},
+		{
+			"Id": "ParamPresentSpan",
+			"GroupId": "",
+			"Name": "PresentSpan"
+		},
+		{
+			"Id": "ParamPresent01View",
+			"GroupId": "",
+			"Name": "Present01View"
+		},
+		{
+			"Id": "ParamPresent02View",
+			"GroupId": "",
+			"Name": "Present02View"
+		},
+		{
+			"Id": "ParamPresent03View",
+			"GroupId": "",
+			"Name": "Present03View"
+		},
+		{
+			"Id": "ParamPresent04View",
+			"GroupId": "",
+			"Name": "Present04View"
+		},
+		{
+			"Id": "ParamPresent05View",
+			"GroupId": "",
+			"Name": "Present05View"
+		},
+		{
+			"Id": "ParamBowJoinView",
+			"GroupId": "",
+			"Name": "BowJoinView"
+		},
+		{
+			"Id": "ParamBowInkSlot",
+			"GroupId": "",
+			"Name": "BowInkSlot"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "PartRough",
+			"Name": "ラフ"
+		},
+		{
+			"Id": "PartFace",
+			"Name": "顔"
+		},
+		{
+			"Id": "PartEye",
+			"Name": "目"
+		},
+		{
+			"Id": "PartEyeBall",
+			"Name": "目玉"
+		},
+		{
+			"Id": "PartBrow",
+			"Name": "まゆ毛"
+		},
+		{
+			"Id": "PartMouth",
+			"Name": "口"
+		},
+		{
+			"Id": "PartNose",
+			"Name": "鼻"
+		},
+		{
+			"Id": "PartEar",
+			"Name": "耳"
+		},
+		{
+			"Id": "PartHairFront",
+			"Name": "前髪"
+		},
+		{
+			"Id": "PartHairSide",
+			"Name": "横髪"
+		},
+		{
+			"Id": "PartHairBack",
+			"Name": "後ろ髪"
+		},
+		{
+			"Id": "PartNeck",
+			"Name": "首"
+		},
+		{
+			"Id": "PartBody",
+			"Name": "体"
+		},
+		{
+			"Id": "PartBackground",
+			"Name": "背景"
+		},
+		{
+			"Id": "PartSketch",
+			"Name": "[ 下絵 ]"
+		}
+	],
+	"ArtMeshes": [
+		{
+			"Id": "HairPin",
+			"Name": "HairPin"
+		},
+		{
+			"Id": "Fringe",
+			"Name": "Fringe"
+		},
+		{
+			"Id": "BobR",
+			"Name": "BobR"
+		},
+		{
+			"Id": "BobL",
+			"Name": "BobL"
+		},
+		{
+			"Id": "BobCenter",
+			"Name": "BobCenter"
+		},
+		{
+			"Id": "HairLining",
+			"Name": "HairLining"
+		},
+		{
+			"Id": "EyeWhiteR",
+			"Name": "EyeWhiteR"
+		},
+		{
+			"Id": "IrisR",
+			"Name": "IrisR"
+		},
+		{
+			"Id": "BrowR",
+			"Name": "BrowR"
+		},
+		{
+			"Id": "FlushR",
+			"Name": "FlushR"
+		},
+		{
+			"Id": "EyeWhiteL",
+			"Name": "EyeWhiteL"
+		},
+		{
+			"Id": "IrisL",
+			"Name": "IrisL"
+		},
+		{
+			"Id": "BrowL",
+			"Name": "BrowL"
+		},
+		{
+			"Id": "FlushL",
+			"Name": "FlushL"
+		},
+		{
+			"Id": "Skin",
+			"Name": "Skin"
+		},
+		{
+			"Id": "Nose",
+			"Name": "Nose"
+		},
+		{
+			"Id": "Oral",
+			"Name": "Oral"
+		},
+		{
+			"Id": "ThighR",
+			"Name": "ThighR"
+		},
+		{
+			"Id": "ShinR",
+			"Name": "ShinR"
+		},
+		{
+			"Id": "SockR",
+			"Name": "SockR"
+		},
+		{
+			"Id": "LoaferR",
+			"Name": "LoaferR"
+		},
+		{
+			"Id": "ThighL",
+			"Name": "ThighL"
+		},
+		{
+			"Id": "ShinL",
+			"Name": "ShinL"
+		},
+		{
+			"Id": "SockL",
+			"Name": "SockL"
+		},
+		{
+			"Id": "LoaferL",
+			"Name": "LoaferL"
+		},
+		{
+			"Id": "Pleat0",
+			"Name": "Pleat0"
+		},
+		{
+			"Id": "Pleat1",
+			"Name": "Pleat1"
+		},
+		{
+			"Id": "Pleat2",
+			"Name": "Pleat2"
+		},
+		{
+			"Id": "Pleat3",
+			"Name": "Pleat3"
+		},
+		{
+			"Id": "Pleat4",
+			"Name": "Pleat4"
+		},
+		{
+			"Id": "Pleat5",
+			"Name": "Pleat5"
+		},
+		{
+			"Id": "Pleat6",
+			"Name": "Pleat6"
+		},
+		{
+			"Id": "NeckBase",
+			"Name": "NeckBase"
+		},
+		{
+			"Id": "NeckSkin",
+			"Name": "NeckSkin"
+		},
+		{
+			"Id": "KnitBase",
+			"Name": "KnitBase"
+		},
+		{
+			"Id": "Collar",
+			"Name": "Collar"
+		},
+		{
+			"Id": "CardiganR",
+			"Name": "CardiganR"
+		},
+		{
+			"Id": "RibbonR",
+			"Name": "RibbonR"
+		},
+		{
+			"Id": "CardiganL",
+			"Name": "CardiganL"
+		},
+		{
+			"Id": "RibbonL",
+			"Name": "RibbonL"
+		},
+		{
+			"Id": "IntroWrinkleR",
+			"Name": "IntroWrinkleR"
+		},
+		{
+			"Id": "IntroHingeR",
+			"Name": "IntroHingeR"
+		},
+		{
+			"Id": "ShoulderCapR",
+			"Name": "ShoulderCapR"
+		},
+		{
+			"Id": "ElbowRoundR",
+			"Name": "ElbowRoundR"
+		},
+		{
+			"Id": "WristBaseR",
+			"Name": "WristBaseR"
+		},
+		{
+			"Id": "BowShoulderR",
+			"Name": "BowShoulderR"
+		},
+		{
+			"Id": "ArmholeR",
+			"Name": "ArmholeR"
+		},
+		{
+			"Id": "BandLiningR",
+			"Name": "BandLiningR"
+		},
+		{
+			"Id": "UpperR",
+			"Name": "UpperR"
+		},
+		{
+			"Id": "LowerR",
+			"Name": "LowerR"
+		},
+		{
+			"Id": "CuffR",
+			"Name": "CuffR"
+		},
+		{
+			"Id": "ThumbR",
+			"Name": "ThumbR"
+		},
+		{
+			"Id": "IndexR",
+			"Name": "IndexR"
+		},
+		{
+			"Id": "MiddleR",
+			"Name": "MiddleR"
+		},
+		{
+			"Id": "RingR",
+			"Name": "RingR"
+		},
+		{
+			"Id": "LittleR",
+			"Name": "LittleR"
+		},
+		{
+			"Id": "PalmR",
+			"Name": "PalmR"
+		},
+		{
+			"Id": "ShoulderCapL",
+			"Name": "ShoulderCapL"
+		},
+		{
+			"Id": "ElbowRoundL",
+			"Name": "ElbowRoundL"
+		},
+		{
+			"Id": "WristBaseL",
+			"Name": "WristBaseL"
+		},
+		{
+			"Id": "BowShoulderL",
+			"Name": "BowShoulderL"
+		},
+		{
+			"Id": "ArmholeL",
+			"Name": "ArmholeL"
+		},
+		{
+			"Id": "BandLiningL",
+			"Name": "BandLiningL"
+		},
+		{
+			"Id": "UpperL",
+			"Name": "UpperL"
+		},
+		{
+			"Id": "LowerL",
+			"Name": "LowerL"
+		},
+		{
+			"Id": "CuffL",
+			"Name": "CuffL"
+		},
+		{
+			"Id": "ThumbL",
+			"Name": "ThumbL"
+		},
+		{
+			"Id": "IndexL",
+			"Name": "IndexL"
+		},
+		{
+			"Id": "MiddleL",
+			"Name": "MiddleL"
+		},
+		{
+			"Id": "RingL",
+			"Name": "RingL"
+		},
+		{
+			"Id": "LittleL",
+			"Name": "LittleL"
+		},
+		{
+			"Id": "PalmL",
+			"Name": "PalmL"
+		},
+		{
+			"Id": "PointHeel",
+			"Name": "PointHeel"
+		},
+		{
+			"Id": "PointDigits",
+			"Name": "PointDigits"
+		},
+		{
+			"Id": "FistHeel",
+			"Name": "FistHeel"
+		},
+		{
+			"Id": "FistDigits",
+			"Name": "FistDigits"
+		},
+		{
+			"Id": "ShowPalmR",
+			"Name": "ShowPalmR"
+		},
+		{
+			"Id": "Relax77",
+			"Name": "Relax77"
+		},
+		{
+			"Id": "Relax78",
+			"Name": "Relax78"
+		},
+		{
+			"Id": "Relax79",
+			"Name": "Relax79"
+		},
+		{
+			"Id": "Relax80",
+			"Name": "Relax80"
+		},
+		{
+			"Id": "Relax35",
+			"Name": "Relax35"
+		},
+		{
+			"Id": "Relax81",
+			"Name": "Relax81"
+		},
+		{
+			"Id": "Relax82",
+			"Name": "Relax82"
+		},
+		{
+			"Id": "Relax83",
+			"Name": "Relax83"
+		},
+		{
+			"Id": "Relax84",
+			"Name": "Relax84"
+		},
+		{
+			"Id": "Relax85",
+			"Name": "Relax85"
+		},
+		{
+			"Id": "Relax86",
+			"Name": "Relax86"
+		},
+		{
+			"Id": "Relax87",
+			"Name": "Relax87"
+		},
+		{
+			"Id": "GatherR",
+			"Name": "GatherR"
+		},
+		{
+			"Id": "GatherL",
+			"Name": "GatherL"
+		},
+		{
+			"Id": "WaveEaseR",
+			"Name": "WaveEaseR"
+		},
+		{
+			"Id": "WaveCuffR",
+			"Name": "WaveCuffR"
+		},
+		{
+			"Id": "WaveFoldR",
+			"Name": "WaveFoldR"
+		},
+		{
+			"Id": "WaveDropR",
+			"Name": "WaveDropR"
+		},
+		{
+			"Id": "InsideRib",
+			"Name": "InsideRib"
+		},
+		{
+			"Id": "Facing02",
+			"Name": "Facing02"
+		},
+		{
+			"Id": "Crease02",
+			"Name": "Crease02"
+		},
+		{
+			"Id": "Facing03",
+			"Name": "Facing03"
+		},
+		{
+			"Id": "Crease03",
+			"Name": "Crease03"
+		},
+		{
+			"Id": "Facing04",
+			"Name": "Facing04"
+		},
+		{
+			"Id": "Crease04",
+			"Name": "Crease04"
+		},
+		{
+			"Id": "Facing05",
+			"Name": "Facing05"
+		},
+		{
+			"Id": "Crease05",
+			"Name": "Crease05"
+		},
+		{
+			"Id": "Facing06",
+			"Name": "Facing06"
+		},
+		{
+			"Id": "Crease06",
+			"Name": "Crease06"
+		},
+		{
+			"Id": "Facing07",
+			"Name": "Facing07"
+		},
+		{
+			"Id": "Crease07",
+			"Name": "Crease07"
+		},
+		{
+			"Id": "Facing08",
+			"Name": "Facing08"
+		},
+		{
+			"Id": "Crease08",
+			"Name": "Crease08"
+		},
+		{
+			"Id": "Crease09",
+			"Name": "Crease09"
+		},
+		{
+			"Id": "Facing10",
+			"Name": "Facing10"
+		},
+		{
+			"Id": "Crease10",
+			"Name": "Crease10"
+		},
+		{
+			"Id": "Facing11",
+			"Name": "Facing11"
+		},
+		{
+			"Id": "Crease11",
+			"Name": "Crease11"
+		},
+		{
+			"Id": "Facing12",
+			"Name": "Facing12"
+		},
+		{
+			"Id": "Crease12",
+			"Name": "Crease12"
+		},
+		{
+			"Id": "Facing13",
+			"Name": "Facing13"
+		},
+		{
+			"Id": "Crease13",
+			"Name": "Crease13"
+		},
+		{
+			"Id": "Facing14",
+			"Name": "Facing14"
+		},
+		{
+			"Id": "Crease14",
+			"Name": "Crease14"
+		},
+		{
+			"Id": "Facing15",
+			"Name": "Facing15"
+		},
+		{
+			"Id": "Crease15",
+			"Name": "Crease15"
+		},
+		{
+			"Id": "Facing16",
+			"Name": "Facing16"
+		},
+		{
+			"Id": "Crease16",
+			"Name": "Crease16"
+		},
+		{
+			"Id": "Facing17",
+			"Name": "Facing17"
+		},
+		{
+			"Id": "Crease17",
+			"Name": "Crease17"
+		},
+		{
+			"Id": "Facing18",
+			"Name": "Facing18"
+		},
+		{
+			"Id": "Crease18",
+			"Name": "Crease18"
+		},
+		{
+			"Id": "Facing19",
+			"Name": "Facing19"
+		},
+		{
+			"Id": "Crease19",
+			"Name": "Crease19"
+		},
+		{
+			"Id": "Facing20",
+			"Name": "Facing20"
+		},
+		{
+			"Id": "Crease20",
+			"Name": "Crease20"
+		},
+		{
+			"Id": "Facing21",
+			"Name": "Facing21"
+		},
+		{
+			"Id": "Crease21",
+			"Name": "Crease21"
+		},
+		{
+			"Id": "Facing22",
+			"Name": "Facing22"
+		},
+		{
+			"Id": "Crease22",
+			"Name": "Crease22"
+		},
+		{
+			"Id": "Facing23",
+			"Name": "Facing23"
+		},
+		{
+			"Id": "Crease23",
+			"Name": "Crease23"
+		},
+		{
+			"Id": "Facing24",
+			"Name": "Facing24"
+		},
+		{
+			"Id": "Crease24",
+			"Name": "Crease24"
+		},
+		{
+			"Id": "Facing25",
+			"Name": "Facing25"
+		},
+		{
+			"Id": "Crease25",
+			"Name": "Crease25"
+		},
+		{
+			"Id": "Facing26",
+			"Name": "Facing26"
+		},
+		{
+			"Id": "Crease26",
+			"Name": "Crease26"
+		},
+		{
+			"Id": "Facing27",
+			"Name": "Facing27"
+		},
+		{
+			"Id": "Crease27",
+			"Name": "Crease27"
+		},
+		{
+			"Id": "Facing28",
+			"Name": "Facing28"
+		},
+		{
+			"Id": "Crease28",
+			"Name": "Crease28"
+		},
+		{
+			"Id": "Facing29",
+			"Name": "Facing29"
+		},
+		{
+			"Id": "Crease29",
+			"Name": "Crease29"
+		},
+		{
+			"Id": "Facing30",
+			"Name": "Facing30"
+		},
+		{
+			"Id": "Crease30",
+			"Name": "Crease30"
+		},
+		{
+			"Id": "Facing31",
+			"Name": "Facing31"
+		},
+		{
+			"Id": "Crease31",
+			"Name": "Crease31"
+		},
+		{
+			"Id": "Facing32",
+			"Name": "Facing32"
+		},
+		{
+			"Id": "Crease32",
+			"Name": "Crease32"
+		},
+		{
+			"Id": "ReturnFoldR",
+			"Name": "ReturnFoldR"
+		},
+		{
+			"Id": "ReturnRibR",
+			"Name": "ReturnRibR"
+		},
+		{
+			"Id": "PresentLowerR",
+			"Name": "PresentLowerR"
+		},
+		{
+			"Id": "OfferRib1",
+			"Name": "OfferRib1"
+		},
+		{
+			"Id": "OfferPalm1",
+			"Name": "OfferPalm1"
+		},
+		{
+			"Id": "OfferDigits1",
+			"Name": "OfferDigits1"
+		},
+		{
+			"Id": "OfferRib2",
+			"Name": "OfferRib2"
+		},
+		{
+			"Id": "OfferPalm2",
+			"Name": "OfferPalm2"
+		},
+		{
+			"Id": "OfferDigits2",
+			"Name": "OfferDigits2"
+		},
+		{
+			"Id": "OfferRib3",
+			"Name": "OfferRib3"
+		},
+		{
+			"Id": "OfferPalm3",
+			"Name": "OfferPalm3"
+		},
+		{
+			"Id": "OfferDigits3",
+			"Name": "OfferDigits3"
+		},
+		{
+			"Id": "OfferRib4",
+			"Name": "OfferRib4"
+		},
+		{
+			"Id": "OfferPalm4",
+			"Name": "OfferPalm4"
+		},
+		{
+			"Id": "OfferDigits4",
+			"Name": "OfferDigits4"
+		},
+		{
+			"Id": "OfferRib5",
+			"Name": "OfferRib5"
+		},
+		{
+			"Id": "OfferPalm5",
+			"Name": "OfferPalm5"
+		},
+		{
+			"Id": "OfferDigits5",
+			"Name": "OfferDigits5"
+		},
+		{
+			"Id": "BowSideR",
+			"Name": "BowSideR"
+		},
+		{
+			"Id": "BowUnderarmR",
+			"Name": "BowUnderarmR"
+		},
+		{
+			"Id": "BowRelaxR",
+			"Name": "BowRelaxR"
+		},
+		{
+			"Id": "BowFlatR",
+			"Name": "BowFlatR"
+		},
+		{
+			"Id": "BowSideL",
+			"Name": "BowSideL"
+		},
+		{
+			"Id": "BowUnderarmL",
+			"Name": "BowUnderarmL"
+		},
+		{
+			"Id": "BowRelaxL",
+			"Name": "BowRelaxL"
+		},
+		{
+			"Id": "BowFlatL",
+			"Name": "BowFlatL"
+		},
+		{
+			"Id": "BowSeamR",
+			"Name": "BowSeamR"
+		},
+		{
+			"Id": "BowSeamL",
+			"Name": "BowSeamL"
+		},
+		{
+			"Id": "BowInk001UpperR",
+			"Name": "BowInk001UpperR"
+		},
+		{
+			"Id": "BowInk002UpperR",
+			"Name": "BowInk002UpperR"
+		},
+		{
+			"Id": "BowInk003UpperR",
+			"Name": "BowInk003UpperR"
+		},
+		{
+			"Id": "BowInk004UpperR",
+			"Name": "BowInk004UpperR"
+		},
+		{
+			"Id": "BowInk005UpperR",
+			"Name": "BowInk005UpperR"
+		},
+		{
+			"Id": "BowInk006UpperR",
+			"Name": "BowInk006UpperR"
+		},
+		{
+			"Id": "BowInk007UpperR",
+			"Name": "BowInk007UpperR"
+		},
+		{
+			"Id": "BowInk008UpperR",
+			"Name": "BowInk008UpperR"
+		},
+		{
+			"Id": "BowInk009UpperR",
+			"Name": "BowInk009UpperR"
+		},
+		{
+			"Id": "BowInk010UpperR",
+			"Name": "BowInk010UpperR"
+		},
+		{
+			"Id": "BowInk011UpperR",
+			"Name": "BowInk011UpperR"
+		},
+		{
+			"Id": "BowInk012UpperR",
+			"Name": "BowInk012UpperR"
+		},
+		{
+			"Id": "BowInk013UpperR",
+			"Name": "BowInk013UpperR"
+		},
+		{
+			"Id": "BowInk014UpperR",
+			"Name": "BowInk014UpperR"
+		},
+		{
+			"Id": "BowInk015UpperR",
+			"Name": "BowInk015UpperR"
+		},
+		{
+			"Id": "BowInk016UpperR",
+			"Name": "BowInk016UpperR"
+		},
+		{
+			"Id": "BowInk017UpperR",
+			"Name": "BowInk017UpperR"
+		},
+		{
+			"Id": "BowInk018UpperR",
+			"Name": "BowInk018UpperR"
+		},
+		{
+			"Id": "BowInk019UpperR",
+			"Name": "BowInk019UpperR"
+		},
+		{
+			"Id": "BowInk020UpperR",
+			"Name": "BowInk020UpperR"
+		},
+		{
+			"Id": "BowInk021UpperR",
+			"Name": "BowInk021UpperR"
+		},
+		{
+			"Id": "BowInk022UpperR",
+			"Name": "BowInk022UpperR"
+		},
+		{
+			"Id": "BowInk023UpperR",
+			"Name": "BowInk023UpperR"
+		},
+		{
+			"Id": "BowInk024UpperR",
+			"Name": "BowInk024UpperR"
+		},
+		{
+			"Id": "BowInk025UpperR",
+			"Name": "BowInk025UpperR"
+		},
+		{
+			"Id": "BowInk026UpperR",
+			"Name": "BowInk026UpperR"
+		},
+		{
+			"Id": "BowInk027UpperR",
+			"Name": "BowInk027UpperR"
+		},
+		{
+			"Id": "BowInk028UpperR",
+			"Name": "BowInk028UpperR"
+		},
+		{
+			"Id": "BowInk029UpperR",
+			"Name": "BowInk029UpperR"
+		},
+		{
+			"Id": "BowInk030UpperR",
+			"Name": "BowInk030UpperR"
+		},
+		{
+			"Id": "BowInk031UpperR",
+			"Name": "BowInk031UpperR"
+		},
+		{
+			"Id": "BowInk032UpperR",
+			"Name": "BowInk032UpperR"
+		},
+		{
+			"Id": "BowInk033UpperR",
+			"Name": "BowInk033UpperR"
+		},
+		{
+			"Id": "BowInk034UpperR",
+			"Name": "BowInk034UpperR"
+		},
+		{
+			"Id": "BowInk035UpperR",
+			"Name": "BowInk035UpperR"
+		},
+		{
+			"Id": "BowInk036UpperR",
+			"Name": "BowInk036UpperR"
+		},
+		{
+			"Id": "BowInk037UpperR",
+			"Name": "BowInk037UpperR"
+		},
+		{
+			"Id": "BowInk038UpperR",
+			"Name": "BowInk038UpperR"
+		},
+		{
+			"Id": "BowInk039UpperR",
+			"Name": "BowInk039UpperR"
+		},
+		{
+			"Id": "BowInk040UpperR",
+			"Name": "BowInk040UpperR"
+		},
+		{
+			"Id": "BowInk041UpperR",
+			"Name": "BowInk041UpperR"
+		},
+		{
+			"Id": "BowInk042UpperR",
+			"Name": "BowInk042UpperR"
+		},
+		{
+			"Id": "BowInk043UpperR",
+			"Name": "BowInk043UpperR"
+		},
+		{
+			"Id": "BowInk044UpperR",
+			"Name": "BowInk044UpperR"
+		},
+		{
+			"Id": "BowInk045UpperR",
+			"Name": "BowInk045UpperR"
+		},
+		{
+			"Id": "BowInk046UpperR",
+			"Name": "BowInk046UpperR"
+		},
+		{
+			"Id": "BowInk047UpperR",
+			"Name": "BowInk047UpperR"
+		},
+		{
+			"Id": "BowInk048UpperR",
+			"Name": "BowInk048UpperR"
+		},
+		{
+			"Id": "BowInk049UpperR",
+			"Name": "BowInk049UpperR"
+		},
+		{
+			"Id": "BowInk050UpperR",
+			"Name": "BowInk050UpperR"
+		},
+		{
+			"Id": "BowInk051UpperR",
+			"Name": "BowInk051UpperR"
+		},
+		{
+			"Id": "BowInk052UpperR",
+			"Name": "BowInk052UpperR"
+		},
+		{
+			"Id": "BowInk053UpperR",
+			"Name": "BowInk053UpperR"
+		},
+		{
+			"Id": "BowInk054UpperR",
+			"Name": "BowInk054UpperR"
+		},
+		{
+			"Id": "BowInk055UpperR",
+			"Name": "BowInk055UpperR"
+		},
+		{
+			"Id": "BowInk056UpperR",
+			"Name": "BowInk056UpperR"
+		},
+		{
+			"Id": "BowInk057UpperR",
+			"Name": "BowInk057UpperR"
+		},
+		{
+			"Id": "BowInk058UpperR",
+			"Name": "BowInk058UpperR"
+		},
+		{
+			"Id": "BowInk059UpperR",
+			"Name": "BowInk059UpperR"
+		},
+		{
+			"Id": "BowInk060UpperR",
+			"Name": "BowInk060UpperR"
+		},
+		{
+			"Id": "BowInk061UpperR",
+			"Name": "BowInk061UpperR"
+		},
+		{
+			"Id": "BowInk062UpperR",
+			"Name": "BowInk062UpperR"
+		},
+		{
+			"Id": "BowInk063UpperR",
+			"Name": "BowInk063UpperR"
+		},
+		{
+			"Id": "BowInk064UpperR",
+			"Name": "BowInk064UpperR"
+		},
+		{
+			"Id": "BowInk065UpperR",
+			"Name": "BowInk065UpperR"
+		},
+		{
+			"Id": "BowInk066UpperR",
+			"Name": "BowInk066UpperR"
+		},
+		{
+			"Id": "BowInk067UpperR",
+			"Name": "BowInk067UpperR"
+		},
+		{
+			"Id": "BowInk068UpperR",
+			"Name": "BowInk068UpperR"
+		},
+		{
+			"Id": "BowInk069UpperR",
+			"Name": "BowInk069UpperR"
+		},
+		{
+			"Id": "BowInk070UpperR",
+			"Name": "BowInk070UpperR"
+		},
+		{
+			"Id": "BowInk071UpperR",
+			"Name": "BowInk071UpperR"
+		},
+		{
+			"Id": "BowInk072UpperR",
+			"Name": "BowInk072UpperR"
+		},
+		{
+			"Id": "BowInk073UpperR",
+			"Name": "BowInk073UpperR"
+		},
+		{
+			"Id": "BowInk074UpperR",
+			"Name": "BowInk074UpperR"
+		},
+		{
+			"Id": "BowInk075UpperR",
+			"Name": "BowInk075UpperR"
+		},
+		{
+			"Id": "BowInk076UpperR",
+			"Name": "BowInk076UpperR"
+		},
+		{
+			"Id": "BowInk077UpperR",
+			"Name": "BowInk077UpperR"
+		},
+		{
+			"Id": "BowInk078UpperR",
+			"Name": "BowInk078UpperR"
+		},
+		{
+			"Id": "BowInk079UpperR",
+			"Name": "BowInk079UpperR"
+		},
+		{
+			"Id": "BowInk080UpperR",
+			"Name": "BowInk080UpperR"
+		},
+		{
+			"Id": "BowInk081UpperR",
+			"Name": "BowInk081UpperR"
+		},
+		{
+			"Id": "BowInk082UpperR",
+			"Name": "BowInk082UpperR"
+		},
+		{
+			"Id": "BowInk083UpperR",
+			"Name": "BowInk083UpperR"
+		},
+		{
+			"Id": "BowInk084UpperR",
+			"Name": "BowInk084UpperR"
+		},
+		{
+			"Id": "BowInk085UpperR",
+			"Name": "BowInk085UpperR"
+		},
+		{
+			"Id": "BowInk086UpperR",
+			"Name": "BowInk086UpperR"
+		},
+		{
+			"Id": "BowInk087UpperR",
+			"Name": "BowInk087UpperR"
+		},
+		{
+			"Id": "BowInk088UpperR",
+			"Name": "BowInk088UpperR"
+		},
+		{
+			"Id": "BowInk089UpperR",
+			"Name": "BowInk089UpperR"
+		},
+		{
+			"Id": "BowInk090UpperR",
+			"Name": "BowInk090UpperR"
+		},
+		{
+			"Id": "BowInk091UpperR",
+			"Name": "BowInk091UpperR"
+		},
+		{
+			"Id": "BowInk092UpperR",
+			"Name": "BowInk092UpperR"
+		},
+		{
+			"Id": "BowInk093UpperR",
+			"Name": "BowInk093UpperR"
+		},
+		{
+			"Id": "BowInk094UpperR",
+			"Name": "BowInk094UpperR"
+		},
+		{
+			"Id": "BowInk095UpperR",
+			"Name": "BowInk095UpperR"
+		},
+		{
+			"Id": "BowInk096UpperR",
+			"Name": "BowInk096UpperR"
+		},
+		{
+			"Id": "BowInk097UpperR",
+			"Name": "BowInk097UpperR"
+		},
+		{
+			"Id": "BowInk098UpperR",
+			"Name": "BowInk098UpperR"
+		},
+		{
+			"Id": "BowInk099UpperR",
+			"Name": "BowInk099UpperR"
+		},
+		{
+			"Id": "BowInk100UpperR",
+			"Name": "BowInk100UpperR"
+		},
+		{
+			"Id": "BowInk101UpperR",
+			"Name": "BowInk101UpperR"
+		},
+		{
+			"Id": "BowInk102UpperR",
+			"Name": "BowInk102UpperR"
+		},
+		{
+			"Id": "BowInk103UpperR",
+			"Name": "BowInk103UpperR"
+		},
+		{
+			"Id": "BowInk104UpperR",
+			"Name": "BowInk104UpperR"
+		},
+		{
+			"Id": "BowInk105UpperR",
+			"Name": "BowInk105UpperR"
+		},
+		{
+			"Id": "BowInk106UpperR",
+			"Name": "BowInk106UpperR"
+		},
+		{
+			"Id": "BowInk107UpperR",
+			"Name": "BowInk107UpperR"
+		},
+		{
+			"Id": "BowInk108UpperR",
+			"Name": "BowInk108UpperR"
+		},
+		{
+			"Id": "BowInk109UpperR",
+			"Name": "BowInk109UpperR"
+		},
+		{
+			"Id": "BowInk110UpperR",
+			"Name": "BowInk110UpperR"
+		},
+		{
+			"Id": "BowInk111UpperR",
+			"Name": "BowInk111UpperR"
+		},
+		{
+			"Id": "BowInk112UpperR",
+			"Name": "BowInk112UpperR"
+		},
+		{
+			"Id": "BowInk113UpperR",
+			"Name": "BowInk113UpperR"
+		},
+		{
+			"Id": "BowInk114UpperR",
+			"Name": "BowInk114UpperR"
+		},
+		{
+			"Id": "BowInk115UpperR",
+			"Name": "BowInk115UpperR"
+		},
+		{
+			"Id": "BowInk116UpperR",
+			"Name": "BowInk116UpperR"
+		},
+		{
+			"Id": "BowInk117UpperR",
+			"Name": "BowInk117UpperR"
+		},
+		{
+			"Id": "BowInk118UpperR",
+			"Name": "BowInk118UpperR"
+		},
+		{
+			"Id": "BowInk119UpperR",
+			"Name": "BowInk119UpperR"
+		},
+		{
+			"Id": "BowInk120UpperR",
+			"Name": "BowInk120UpperR"
+		},
+		{
+			"Id": "BowInk121UpperR",
+			"Name": "BowInk121UpperR"
+		},
+		{
+			"Id": "BowInk122UpperR",
+			"Name": "BowInk122UpperR"
+		},
+		{
+			"Id": "BowInk123UpperR",
+			"Name": "BowInk123UpperR"
+		},
+		{
+			"Id": "BowInk124UpperR",
+			"Name": "BowInk124UpperR"
+		},
+		{
+			"Id": "BowInk125UpperR",
+			"Name": "BowInk125UpperR"
+		},
+		{
+			"Id": "BowInk126UpperR",
+			"Name": "BowInk126UpperR"
+		},
+		{
+			"Id": "BowInk127UpperR",
+			"Name": "BowInk127UpperR"
+		},
+		{
+			"Id": "BowInk128UpperR",
+			"Name": "BowInk128UpperR"
+		},
+		{
+			"Id": "BowInk129UpperR",
+			"Name": "BowInk129UpperR"
+		},
+		{
+			"Id": "BowInk130UpperR",
+			"Name": "BowInk130UpperR"
+		},
+		{
+			"Id": "BowInk001LowerR",
+			"Name": "BowInk001LowerR"
+		},
+		{
+			"Id": "BowInk002LowerR",
+			"Name": "BowInk002LowerR"
+		},
+		{
+			"Id": "BowInk003LowerR",
+			"Name": "BowInk003LowerR"
+		},
+		{
+			"Id": "BowInk004LowerR",
+			"Name": "BowInk004LowerR"
+		},
+		{
+			"Id": "BowInk005LowerR",
+			"Name": "BowInk005LowerR"
+		},
+		{
+			"Id": "BowInk006LowerR",
+			"Name": "BowInk006LowerR"
+		},
+		{
+			"Id": "BowInk007LowerR",
+			"Name": "BowInk007LowerR"
+		},
+		{
+			"Id": "BowInk008LowerR",
+			"Name": "BowInk008LowerR"
+		},
+		{
+			"Id": "BowInk009LowerR",
+			"Name": "BowInk009LowerR"
+		},
+		{
+			"Id": "BowInk010LowerR",
+			"Name": "BowInk010LowerR"
+		},
+		{
+			"Id": "BowInk011LowerR",
+			"Name": "BowInk011LowerR"
+		},
+		{
+			"Id": "BowInk012LowerR",
+			"Name": "BowInk012LowerR"
+		},
+		{
+			"Id": "BowInk013LowerR",
+			"Name": "BowInk013LowerR"
+		},
+		{
+			"Id": "BowInk014LowerR",
+			"Name": "BowInk014LowerR"
+		},
+		{
+			"Id": "BowInk015LowerR",
+			"Name": "BowInk015LowerR"
+		},
+		{
+			"Id": "BowInk016LowerR",
+			"Name": "BowInk016LowerR"
+		},
+		{
+			"Id": "BowInk017LowerR",
+			"Name": "BowInk017LowerR"
+		},
+		{
+			"Id": "BowInk018LowerR",
+			"Name": "BowInk018LowerR"
+		},
+		{
+			"Id": "BowInk019LowerR",
+			"Name": "BowInk019LowerR"
+		},
+		{
+			"Id": "BowInk020LowerR",
+			"Name": "BowInk020LowerR"
+		},
+		{
+			"Id": "BowInk021LowerR",
+			"Name": "BowInk021LowerR"
+		},
+		{
+			"Id": "BowInk022LowerR",
+			"Name": "BowInk022LowerR"
+		},
+		{
+			"Id": "BowInk023LowerR",
+			"Name": "BowInk023LowerR"
+		},
+		{
+			"Id": "BowInk024LowerR",
+			"Name": "BowInk024LowerR"
+		},
+		{
+			"Id": "BowInk025LowerR",
+			"Name": "BowInk025LowerR"
+		},
+		{
+			"Id": "BowInk026LowerR",
+			"Name": "BowInk026LowerR"
+		},
+		{
+			"Id": "BowInk027LowerR",
+			"Name": "BowInk027LowerR"
+		},
+		{
+			"Id": "BowInk028LowerR",
+			"Name": "BowInk028LowerR"
+		},
+		{
+			"Id": "BowInk029LowerR",
+			"Name": "BowInk029LowerR"
+		},
+		{
+			"Id": "BowInk030LowerR",
+			"Name": "BowInk030LowerR"
+		},
+		{
+			"Id": "BowInk031LowerR",
+			"Name": "BowInk031LowerR"
+		},
+		{
+			"Id": "BowInk032LowerR",
+			"Name": "BowInk032LowerR"
+		},
+		{
+			"Id": "BowInk033LowerR",
+			"Name": "BowInk033LowerR"
+		},
+		{
+			"Id": "BowInk034LowerR",
+			"Name": "BowInk034LowerR"
+		},
+		{
+			"Id": "BowInk035LowerR",
+			"Name": "BowInk035LowerR"
+		},
+		{
+			"Id": "BowInk036LowerR",
+			"Name": "BowInk036LowerR"
+		},
+		{
+			"Id": "BowInk037LowerR",
+			"Name": "BowInk037LowerR"
+		},
+		{
+			"Id": "BowInk038LowerR",
+			"Name": "BowInk038LowerR"
+		},
+		{
+			"Id": "BowInk039LowerR",
+			"Name": "BowInk039LowerR"
+		},
+		{
+			"Id": "BowInk040LowerR",
+			"Name": "BowInk040LowerR"
+		},
+		{
+			"Id": "BowInk041LowerR",
+			"Name": "BowInk041LowerR"
+		},
+		{
+			"Id": "BowInk042LowerR",
+			"Name": "BowInk042LowerR"
+		},
+		{
+			"Id": "BowInk043LowerR",
+			"Name": "BowInk043LowerR"
+		},
+		{
+			"Id": "BowInk044LowerR",
+			"Name": "BowInk044LowerR"
+		},
+		{
+			"Id": "BowInk045LowerR",
+			"Name": "BowInk045LowerR"
+		},
+		{
+			"Id": "BowInk046LowerR",
+			"Name": "BowInk046LowerR"
+		},
+		{
+			"Id": "BowInk047LowerR",
+			"Name": "BowInk047LowerR"
+		},
+		{
+			"Id": "BowInk048LowerR",
+			"Name": "BowInk048LowerR"
+		},
+		{
+			"Id": "BowInk049LowerR",
+			"Name": "BowInk049LowerR"
+		},
+		{
+			"Id": "BowInk050LowerR",
+			"Name": "BowInk050LowerR"
+		},
+		{
+			"Id": "BowInk051LowerR",
+			"Name": "BowInk051LowerR"
+		},
+		{
+			"Id": "BowInk052LowerR",
+			"Name": "BowInk052LowerR"
+		},
+		{
+			"Id": "BowInk053LowerR",
+			"Name": "BowInk053LowerR"
+		},
+		{
+			"Id": "BowInk054LowerR",
+			"Name": "BowInk054LowerR"
+		},
+		{
+			"Id": "BowInk055LowerR",
+			"Name": "BowInk055LowerR"
+		},
+		{
+			"Id": "BowInk056LowerR",
+			"Name": "BowInk056LowerR"
+		},
+		{
+			"Id": "BowInk057LowerR",
+			"Name": "BowInk057LowerR"
+		},
+		{
+			"Id": "BowInk058LowerR",
+			"Name": "BowInk058LowerR"
+		},
+		{
+			"Id": "BowInk059LowerR",
+			"Name": "BowInk059LowerR"
+		},
+		{
+			"Id": "BowInk060LowerR",
+			"Name": "BowInk060LowerR"
+		},
+		{
+			"Id": "BowInk061LowerR",
+			"Name": "BowInk061LowerR"
+		},
+		{
+			"Id": "BowInk062LowerR",
+			"Name": "BowInk062LowerR"
+		},
+		{
+			"Id": "BowInk063LowerR",
+			"Name": "BowInk063LowerR"
+		},
+		{
+			"Id": "BowInk064LowerR",
+			"Name": "BowInk064LowerR"
+		},
+		{
+			"Id": "BowInk065LowerR",
+			"Name": "BowInk065LowerR"
+		},
+		{
+			"Id": "BowInk066LowerR",
+			"Name": "BowInk066LowerR"
+		},
+		{
+			"Id": "BowInk067LowerR",
+			"Name": "BowInk067LowerR"
+		},
+		{
+			"Id": "BowInk068LowerR",
+			"Name": "BowInk068LowerR"
+		},
+		{
+			"Id": "BowInk069LowerR",
+			"Name": "BowInk069LowerR"
+		},
+		{
+			"Id": "BowInk070LowerR",
+			"Name": "BowInk070LowerR"
+		},
+		{
+			"Id": "BowInk071LowerR",
+			"Name": "BowInk071LowerR"
+		},
+		{
+			"Id": "BowInk072LowerR",
+			"Name": "BowInk072LowerR"
+		},
+		{
+			"Id": "BowInk073LowerR",
+			"Name": "BowInk073LowerR"
+		},
+		{
+			"Id": "BowInk074LowerR",
+			"Name": "BowInk074LowerR"
+		},
+		{
+			"Id": "BowInk075LowerR",
+			"Name": "BowInk075LowerR"
+		},
+		{
+			"Id": "BowInk076LowerR",
+			"Name": "BowInk076LowerR"
+		},
+		{
+			"Id": "BowInk077LowerR",
+			"Name": "BowInk077LowerR"
+		},
+		{
+			"Id": "BowInk078LowerR",
+			"Name": "BowInk078LowerR"
+		},
+		{
+			"Id": "BowInk079LowerR",
+			"Name": "BowInk079LowerR"
+		},
+		{
+			"Id": "BowInk080LowerR",
+			"Name": "BowInk080LowerR"
+		},
+		{
+			"Id": "BowInk081LowerR",
+			"Name": "BowInk081LowerR"
+		},
+		{
+			"Id": "BowInk082LowerR",
+			"Name": "BowInk082LowerR"
+		},
+		{
+			"Id": "BowInk083LowerR",
+			"Name": "BowInk083LowerR"
+		},
+		{
+			"Id": "BowInk084LowerR",
+			"Name": "BowInk084LowerR"
+		},
+		{
+			"Id": "BowInk085LowerR",
+			"Name": "BowInk085LowerR"
+		},
+		{
+			"Id": "BowInk086LowerR",
+			"Name": "BowInk086LowerR"
+		},
+		{
+			"Id": "BowInk087LowerR",
+			"Name": "BowInk087LowerR"
+		},
+		{
+			"Id": "BowInk088LowerR",
+			"Name": "BowInk088LowerR"
+		},
+		{
+			"Id": "BowInk089LowerR",
+			"Name": "BowInk089LowerR"
+		},
+		{
+			"Id": "BowInk090LowerR",
+			"Name": "BowInk090LowerR"
+		},
+		{
+			"Id": "BowInk091LowerR",
+			"Name": "BowInk091LowerR"
+		},
+		{
+			"Id": "BowInk092LowerR",
+			"Name": "BowInk092LowerR"
+		},
+		{
+			"Id": "BowInk093LowerR",
+			"Name": "BowInk093LowerR"
+		},
+		{
+			"Id": "BowInk094LowerR",
+			"Name": "BowInk094LowerR"
+		},
+		{
+			"Id": "BowInk095LowerR",
+			"Name": "BowInk095LowerR"
+		},
+		{
+			"Id": "BowInk096LowerR",
+			"Name": "BowInk096LowerR"
+		},
+		{
+			"Id": "BowInk097LowerR",
+			"Name": "BowInk097LowerR"
+		},
+		{
+			"Id": "BowInk098LowerR",
+			"Name": "BowInk098LowerR"
+		},
+		{
+			"Id": "BowInk099LowerR",
+			"Name": "BowInk099LowerR"
+		},
+		{
+			"Id": "BowInk100LowerR",
+			"Name": "BowInk100LowerR"
+		},
+		{
+			"Id": "BowInk101LowerR",
+			"Name": "BowInk101LowerR"
+		},
+		{
+			"Id": "BowInk102LowerR",
+			"Name": "BowInk102LowerR"
+		},
+		{
+			"Id": "BowInk103LowerR",
+			"Name": "BowInk103LowerR"
+		},
+		{
+			"Id": "BowInk104LowerR",
+			"Name": "BowInk104LowerR"
+		},
+		{
+			"Id": "BowInk105LowerR",
+			"Name": "BowInk105LowerR"
+		},
+		{
+			"Id": "BowInk106LowerR",
+			"Name": "BowInk106LowerR"
+		},
+		{
+			"Id": "BowInk107LowerR",
+			"Name": "BowInk107LowerR"
+		},
+		{
+			"Id": "BowInk108LowerR",
+			"Name": "BowInk108LowerR"
+		},
+		{
+			"Id": "BowInk109LowerR",
+			"Name": "BowInk109LowerR"
+		},
+		{
+			"Id": "BowInk110LowerR",
+			"Name": "BowInk110LowerR"
+		},
+		{
+			"Id": "BowInk111LowerR",
+			"Name": "BowInk111LowerR"
+		},
+		{
+			"Id": "BowInk112LowerR",
+			"Name": "BowInk112LowerR"
+		},
+		{
+			"Id": "BowInk113LowerR",
+			"Name": "BowInk113LowerR"
+		},
+		{
+			"Id": "BowInk114LowerR",
+			"Name": "BowInk114LowerR"
+		},
+		{
+			"Id": "BowInk115LowerR",
+			"Name": "BowInk115LowerR"
+		},
+		{
+			"Id": "BowInk116LowerR",
+			"Name": "BowInk116LowerR"
+		},
+		{
+			"Id": "BowInk117LowerR",
+			"Name": "BowInk117LowerR"
+		},
+		{
+			"Id": "BowInk118LowerR",
+			"Name": "BowInk118LowerR"
+		},
+		{
+			"Id": "BowInk119LowerR",
+			"Name": "BowInk119LowerR"
+		},
+		{
+			"Id": "BowInk120LowerR",
+			"Name": "BowInk120LowerR"
+		},
+		{
+			"Id": "BowInk121LowerR",
+			"Name": "BowInk121LowerR"
+		},
+		{
+			"Id": "BowInk122LowerR",
+			"Name": "BowInk122LowerR"
+		},
+		{
+			"Id": "BowInk123LowerR",
+			"Name": "BowInk123LowerR"
+		},
+		{
+			"Id": "BowInk124LowerR",
+			"Name": "BowInk124LowerR"
+		},
+		{
+			"Id": "BowInk125LowerR",
+			"Name": "BowInk125LowerR"
+		},
+		{
+			"Id": "BowInk126LowerR",
+			"Name": "BowInk126LowerR"
+		},
+		{
+			"Id": "BowInk127LowerR",
+			"Name": "BowInk127LowerR"
+		},
+		{
+			"Id": "BowInk128LowerR",
+			"Name": "BowInk128LowerR"
+		},
+		{
+			"Id": "BowInk129LowerR",
+			"Name": "BowInk129LowerR"
+		},
+		{
+			"Id": "BowInk130LowerR",
+			"Name": "BowInk130LowerR"
+		},
+		{
+			"Id": "BowInk001UpperL",
+			"Name": "BowInk001UpperL"
+		},
+		{
+			"Id": "BowInk002UpperL",
+			"Name": "BowInk002UpperL"
+		},
+		{
+			"Id": "BowInk003UpperL",
+			"Name": "BowInk003UpperL"
+		},
+		{
+			"Id": "BowInk004UpperL",
+			"Name": "BowInk004UpperL"
+		},
+		{
+			"Id": "BowInk005UpperL",
+			"Name": "BowInk005UpperL"
+		},
+		{
+			"Id": "BowInk006UpperL",
+			"Name": "BowInk006UpperL"
+		},
+		{
+			"Id": "BowInk007UpperL",
+			"Name": "BowInk007UpperL"
+		},
+		{
+			"Id": "BowInk008UpperL",
+			"Name": "BowInk008UpperL"
+		},
+		{
+			"Id": "BowInk009UpperL",
+			"Name": "BowInk009UpperL"
+		},
+		{
+			"Id": "BowInk010UpperL",
+			"Name": "BowInk010UpperL"
+		},
+		{
+			"Id": "BowInk011UpperL",
+			"Name": "BowInk011UpperL"
+		},
+		{
+			"Id": "BowInk012UpperL",
+			"Name": "BowInk012UpperL"
+		},
+		{
+			"Id": "BowInk013UpperL",
+			"Name": "BowInk013UpperL"
+		},
+		{
+			"Id": "BowInk014UpperL",
+			"Name": "BowInk014UpperL"
+		},
+		{
+			"Id": "BowInk015UpperL",
+			"Name": "BowInk015UpperL"
+		},
+		{
+			"Id": "BowInk016UpperL",
+			"Name": "BowInk016UpperL"
+		},
+		{
+			"Id": "BowInk017UpperL",
+			"Name": "BowInk017UpperL"
+		},
+		{
+			"Id": "BowInk018UpperL",
+			"Name": "BowInk018UpperL"
+		},
+		{
+			"Id": "BowInk019UpperL",
+			"Name": "BowInk019UpperL"
+		},
+		{
+			"Id": "BowInk020UpperL",
+			"Name": "BowInk020UpperL"
+		},
+		{
+			"Id": "BowInk021UpperL",
+			"Name": "BowInk021UpperL"
+		},
+		{
+			"Id": "BowInk022UpperL",
+			"Name": "BowInk022UpperL"
+		},
+		{
+			"Id": "BowInk023UpperL",
+			"Name": "BowInk023UpperL"
+		},
+		{
+			"Id": "BowInk024UpperL",
+			"Name": "BowInk024UpperL"
+		},
+		{
+			"Id": "BowInk025UpperL",
+			"Name": "BowInk025UpperL"
+		},
+		{
+			"Id": "BowInk026UpperL",
+			"Name": "BowInk026UpperL"
+		},
+		{
+			"Id": "BowInk027UpperL",
+			"Name": "BowInk027UpperL"
+		},
+		{
+			"Id": "BowInk028UpperL",
+			"Name": "BowInk028UpperL"
+		},
+		{
+			"Id": "BowInk029UpperL",
+			"Name": "BowInk029UpperL"
+		},
+		{
+			"Id": "BowInk030UpperL",
+			"Name": "BowInk030UpperL"
+		},
+		{
+			"Id": "BowInk031UpperL",
+			"Name": "BowInk031UpperL"
+		},
+		{
+			"Id": "BowInk032UpperL",
+			"Name": "BowInk032UpperL"
+		},
+		{
+			"Id": "BowInk033UpperL",
+			"Name": "BowInk033UpperL"
+		},
+		{
+			"Id": "BowInk034UpperL",
+			"Name": "BowInk034UpperL"
+		},
+		{
+			"Id": "BowInk035UpperL",
+			"Name": "BowInk035UpperL"
+		},
+		{
+			"Id": "BowInk036UpperL",
+			"Name": "BowInk036UpperL"
+		},
+		{
+			"Id": "BowInk037UpperL",
+			"Name": "BowInk037UpperL"
+		},
+		{
+			"Id": "BowInk038UpperL",
+			"Name": "BowInk038UpperL"
+		},
+		{
+			"Id": "BowInk039UpperL",
+			"Name": "BowInk039UpperL"
+		},
+		{
+			"Id": "BowInk040UpperL",
+			"Name": "BowInk040UpperL"
+		},
+		{
+			"Id": "BowInk041UpperL",
+			"Name": "BowInk041UpperL"
+		},
+		{
+			"Id": "BowInk042UpperL",
+			"Name": "BowInk042UpperL"
+		},
+		{
+			"Id": "BowInk043UpperL",
+			"Name": "BowInk043UpperL"
+		},
+		{
+			"Id": "BowInk044UpperL",
+			"Name": "BowInk044UpperL"
+		},
+		{
+			"Id": "BowInk045UpperL",
+			"Name": "BowInk045UpperL"
+		},
+		{
+			"Id": "BowInk046UpperL",
+			"Name": "BowInk046UpperL"
+		},
+		{
+			"Id": "BowInk047UpperL",
+			"Name": "BowInk047UpperL"
+		},
+		{
+			"Id": "BowInk048UpperL",
+			"Name": "BowInk048UpperL"
+		},
+		{
+			"Id": "BowInk049UpperL",
+			"Name": "BowInk049UpperL"
+		},
+		{
+			"Id": "BowInk050UpperL",
+			"Name": "BowInk050UpperL"
+		},
+		{
+			"Id": "BowInk051UpperL",
+			"Name": "BowInk051UpperL"
+		},
+		{
+			"Id": "BowInk052UpperL",
+			"Name": "BowInk052UpperL"
+		},
+		{
+			"Id": "BowInk053UpperL",
+			"Name": "BowInk053UpperL"
+		},
+		{
+			"Id": "BowInk054UpperL",
+			"Name": "BowInk054UpperL"
+		},
+		{
+			"Id": "BowInk055UpperL",
+			"Name": "BowInk055UpperL"
+		},
+		{
+			"Id": "BowInk056UpperL",
+			"Name": "BowInk056UpperL"
+		},
+		{
+			"Id": "BowInk057UpperL",
+			"Name": "BowInk057UpperL"
+		},
+		{
+			"Id": "BowInk058UpperL",
+			"Name": "BowInk058UpperL"
+		},
+		{
+			"Id": "BowInk059UpperL",
+			"Name": "BowInk059UpperL"
+		},
+		{
+			"Id": "BowInk060UpperL",
+			"Name": "BowInk060UpperL"
+		},
+		{
+			"Id": "BowInk061UpperL",
+			"Name": "BowInk061UpperL"
+		},
+		{
+			"Id": "BowInk062UpperL",
+			"Name": "BowInk062UpperL"
+		},
+		{
+			"Id": "BowInk063UpperL",
+			"Name": "BowInk063UpperL"
+		},
+		{
+			"Id": "BowInk064UpperL",
+			"Name": "BowInk064UpperL"
+		},
+		{
+			"Id": "BowInk065UpperL",
+			"Name": "BowInk065UpperL"
+		},
+		{
+			"Id": "BowInk066UpperL",
+			"Name": "BowInk066UpperL"
+		},
+		{
+			"Id": "BowInk067UpperL",
+			"Name": "BowInk067UpperL"
+		},
+		{
+			"Id": "BowInk068UpperL",
+			"Name": "BowInk068UpperL"
+		},
+		{
+			"Id": "BowInk069UpperL",
+			"Name": "BowInk069UpperL"
+		},
+		{
+			"Id": "BowInk070UpperL",
+			"Name": "BowInk070UpperL"
+		},
+		{
+			"Id": "BowInk071UpperL",
+			"Name": "BowInk071UpperL"
+		},
+		{
+			"Id": "BowInk072UpperL",
+			"Name": "BowInk072UpperL"
+		},
+		{
+			"Id": "BowInk073UpperL",
+			"Name": "BowInk073UpperL"
+		},
+		{
+			"Id": "BowInk074UpperL",
+			"Name": "BowInk074UpperL"
+		},
+		{
+			"Id": "BowInk075UpperL",
+			"Name": "BowInk075UpperL"
+		},
+		{
+			"Id": "BowInk076UpperL",
+			"Name": "BowInk076UpperL"
+		},
+		{
+			"Id": "BowInk077UpperL",
+			"Name": "BowInk077UpperL"
+		},
+		{
+			"Id": "BowInk078UpperL",
+			"Name": "BowInk078UpperL"
+		},
+		{
+			"Id": "BowInk079UpperL",
+			"Name": "BowInk079UpperL"
+		},
+		{
+			"Id": "BowInk080UpperL",
+			"Name": "BowInk080UpperL"
+		},
+		{
+			"Id": "BowInk081UpperL",
+			"Name": "BowInk081UpperL"
+		},
+		{
+			"Id": "BowInk082UpperL",
+			"Name": "BowInk082UpperL"
+		},
+		{
+			"Id": "BowInk083UpperL",
+			"Name": "BowInk083UpperL"
+		},
+		{
+			"Id": "BowInk084UpperL",
+			"Name": "BowInk084UpperL"
+		},
+		{
+			"Id": "BowInk085UpperL",
+			"Name": "BowInk085UpperL"
+		},
+		{
+			"Id": "BowInk086UpperL",
+			"Name": "BowInk086UpperL"
+		},
+		{
+			"Id": "BowInk087UpperL",
+			"Name": "BowInk087UpperL"
+		},
+		{
+			"Id": "BowInk088UpperL",
+			"Name": "BowInk088UpperL"
+		},
+		{
+			"Id": "BowInk089UpperL",
+			"Name": "BowInk089UpperL"
+		},
+		{
+			"Id": "BowInk090UpperL",
+			"Name": "BowInk090UpperL"
+		},
+		{
+			"Id": "BowInk091UpperL",
+			"Name": "BowInk091UpperL"
+		},
+		{
+			"Id": "BowInk092UpperL",
+			"Name": "BowInk092UpperL"
+		},
+		{
+			"Id": "BowInk093UpperL",
+			"Name": "BowInk093UpperL"
+		},
+		{
+			"Id": "BowInk094UpperL",
+			"Name": "BowInk094UpperL"
+		},
+		{
+			"Id": "BowInk095UpperL",
+			"Name": "BowInk095UpperL"
+		},
+		{
+			"Id": "BowInk096UpperL",
+			"Name": "BowInk096UpperL"
+		},
+		{
+			"Id": "BowInk097UpperL",
+			"Name": "BowInk097UpperL"
+		},
+		{
+			"Id": "BowInk098UpperL",
+			"Name": "BowInk098UpperL"
+		},
+		{
+			"Id": "BowInk099UpperL",
+			"Name": "BowInk099UpperL"
+		},
+		{
+			"Id": "BowInk100UpperL",
+			"Name": "BowInk100UpperL"
+		},
+		{
+			"Id": "BowInk101UpperL",
+			"Name": "BowInk101UpperL"
+		},
+		{
+			"Id": "BowInk102UpperL",
+			"Name": "BowInk102UpperL"
+		},
+		{
+			"Id": "BowInk103UpperL",
+			"Name": "BowInk103UpperL"
+		},
+		{
+			"Id": "BowInk104UpperL",
+			"Name": "BowInk104UpperL"
+		},
+		{
+			"Id": "BowInk105UpperL",
+			"Name": "BowInk105UpperL"
+		},
+		{
+			"Id": "BowInk106UpperL",
+			"Name": "BowInk106UpperL"
+		},
+		{
+			"Id": "BowInk107UpperL",
+			"Name": "BowInk107UpperL"
+		},
+		{
+			"Id": "BowInk108UpperL",
+			"Name": "BowInk108UpperL"
+		},
+		{
+			"Id": "BowInk109UpperL",
+			"Name": "BowInk109UpperL"
+		},
+		{
+			"Id": "BowInk110UpperL",
+			"Name": "BowInk110UpperL"
+		},
+		{
+			"Id": "BowInk111UpperL",
+			"Name": "BowInk111UpperL"
+		},
+		{
+			"Id": "BowInk112UpperL",
+			"Name": "BowInk112UpperL"
+		},
+		{
+			"Id": "BowInk113UpperL",
+			"Name": "BowInk113UpperL"
+		},
+		{
+			"Id": "BowInk114UpperL",
+			"Name": "BowInk114UpperL"
+		},
+		{
+			"Id": "BowInk115UpperL",
+			"Name": "BowInk115UpperL"
+		},
+		{
+			"Id": "BowInk116UpperL",
+			"Name": "BowInk116UpperL"
+		},
+		{
+			"Id": "BowInk117UpperL",
+			"Name": "BowInk117UpperL"
+		},
+		{
+			"Id": "BowInk118UpperL",
+			"Name": "BowInk118UpperL"
+		},
+		{
+			"Id": "BowInk119UpperL",
+			"Name": "BowInk119UpperL"
+		},
+		{
+			"Id": "BowInk120UpperL",
+			"Name": "BowInk120UpperL"
+		},
+		{
+			"Id": "BowInk121UpperL",
+			"Name": "BowInk121UpperL"
+		},
+		{
+			"Id": "BowInk122UpperL",
+			"Name": "BowInk122UpperL"
+		},
+		{
+			"Id": "BowInk123UpperL",
+			"Name": "BowInk123UpperL"
+		},
+		{
+			"Id": "BowInk124UpperL",
+			"Name": "BowInk124UpperL"
+		},
+		{
+			"Id": "BowInk125UpperL",
+			"Name": "BowInk125UpperL"
+		},
+		{
+			"Id": "BowInk126UpperL",
+			"Name": "BowInk126UpperL"
+		},
+		{
+			"Id": "BowInk127UpperL",
+			"Name": "BowInk127UpperL"
+		},
+		{
+			"Id": "BowInk128UpperL",
+			"Name": "BowInk128UpperL"
+		},
+		{
+			"Id": "BowInk129UpperL",
+			"Name": "BowInk129UpperL"
+		},
+		{
+			"Id": "BowInk130UpperL",
+			"Name": "BowInk130UpperL"
+		},
+		{
+			"Id": "BowInk001LowerL",
+			"Name": "BowInk001LowerL"
+		},
+		{
+			"Id": "BowInk002LowerL",
+			"Name": "BowInk002LowerL"
+		},
+		{
+			"Id": "BowInk003LowerL",
+			"Name": "BowInk003LowerL"
+		},
+		{
+			"Id": "BowInk004LowerL",
+			"Name": "BowInk004LowerL"
+		},
+		{
+			"Id": "BowInk005LowerL",
+			"Name": "BowInk005LowerL"
+		},
+		{
+			"Id": "BowInk006LowerL",
+			"Name": "BowInk006LowerL"
+		},
+		{
+			"Id": "BowInk007LowerL",
+			"Name": "BowInk007LowerL"
+		},
+		{
+			"Id": "BowInk008LowerL",
+			"Name": "BowInk008LowerL"
+		},
+		{
+			"Id": "BowInk009LowerL",
+			"Name": "BowInk009LowerL"
+		},
+		{
+			"Id": "BowInk010LowerL",
+			"Name": "BowInk010LowerL"
+		},
+		{
+			"Id": "BowInk011LowerL",
+			"Name": "BowInk011LowerL"
+		},
+		{
+			"Id": "BowInk012LowerL",
+			"Name": "BowInk012LowerL"
+		},
+		{
+			"Id": "BowInk013LowerL",
+			"Name": "BowInk013LowerL"
+		},
+		{
+			"Id": "BowInk014LowerL",
+			"Name": "BowInk014LowerL"
+		},
+		{
+			"Id": "BowInk015LowerL",
+			"Name": "BowInk015LowerL"
+		},
+		{
+			"Id": "BowInk016LowerL",
+			"Name": "BowInk016LowerL"
+		},
+		{
+			"Id": "BowInk017LowerL",
+			"Name": "BowInk017LowerL"
+		},
+		{
+			"Id": "BowInk018LowerL",
+			"Name": "BowInk018LowerL"
+		},
+		{
+			"Id": "BowInk019LowerL",
+			"Name": "BowInk019LowerL"
+		},
+		{
+			"Id": "BowInk020LowerL",
+			"Name": "BowInk020LowerL"
+		},
+		{
+			"Id": "BowInk021LowerL",
+			"Name": "BowInk021LowerL"
+		},
+		{
+			"Id": "BowInk022LowerL",
+			"Name": "BowInk022LowerL"
+		},
+		{
+			"Id": "BowInk023LowerL",
+			"Name": "BowInk023LowerL"
+		},
+		{
+			"Id": "BowInk024LowerL",
+			"Name": "BowInk024LowerL"
+		},
+		{
+			"Id": "BowInk025LowerL",
+			"Name": "BowInk025LowerL"
+		},
+		{
+			"Id": "BowInk026LowerL",
+			"Name": "BowInk026LowerL"
+		},
+		{
+			"Id": "BowInk027LowerL",
+			"Name": "BowInk027LowerL"
+		},
+		{
+			"Id": "BowInk028LowerL",
+			"Name": "BowInk028LowerL"
+		},
+		{
+			"Id": "BowInk029LowerL",
+			"Name": "BowInk029LowerL"
+		},
+		{
+			"Id": "BowInk030LowerL",
+			"Name": "BowInk030LowerL"
+		},
+		{
+			"Id": "BowInk031LowerL",
+			"Name": "BowInk031LowerL"
+		},
+		{
+			"Id": "BowInk032LowerL",
+			"Name": "BowInk032LowerL"
+		},
+		{
+			"Id": "BowInk033LowerL",
+			"Name": "BowInk033LowerL"
+		},
+		{
+			"Id": "BowInk034LowerL",
+			"Name": "BowInk034LowerL"
+		},
+		{
+			"Id": "BowInk035LowerL",
+			"Name": "BowInk035LowerL"
+		},
+		{
+			"Id": "BowInk036LowerL",
+			"Name": "BowInk036LowerL"
+		},
+		{
+			"Id": "BowInk037LowerL",
+			"Name": "BowInk037LowerL"
+		},
+		{
+			"Id": "BowInk038LowerL",
+			"Name": "BowInk038LowerL"
+		},
+		{
+			"Id": "BowInk039LowerL",
+			"Name": "BowInk039LowerL"
+		},
+		{
+			"Id": "BowInk040LowerL",
+			"Name": "BowInk040LowerL"
+		},
+		{
+			"Id": "BowInk041LowerL",
+			"Name": "BowInk041LowerL"
+		},
+		{
+			"Id": "BowInk042LowerL",
+			"Name": "BowInk042LowerL"
+		},
+		{
+			"Id": "BowInk043LowerL",
+			"Name": "BowInk043LowerL"
+		},
+		{
+			"Id": "BowInk044LowerL",
+			"Name": "BowInk044LowerL"
+		},
+		{
+			"Id": "BowInk045LowerL",
+			"Name": "BowInk045LowerL"
+		},
+		{
+			"Id": "BowInk046LowerL",
+			"Name": "BowInk046LowerL"
+		},
+		{
+			"Id": "BowInk047LowerL",
+			"Name": "BowInk047LowerL"
+		},
+		{
+			"Id": "BowInk048LowerL",
+			"Name": "BowInk048LowerL"
+		},
+		{
+			"Id": "BowInk049LowerL",
+			"Name": "BowInk049LowerL"
+		},
+		{
+			"Id": "BowInk050LowerL",
+			"Name": "BowInk050LowerL"
+		},
+		{
+			"Id": "BowInk051LowerL",
+			"Name": "BowInk051LowerL"
+		},
+		{
+			"Id": "BowInk052LowerL",
+			"Name": "BowInk052LowerL"
+		},
+		{
+			"Id": "BowInk053LowerL",
+			"Name": "BowInk053LowerL"
+		},
+		{
+			"Id": "BowInk054LowerL",
+			"Name": "BowInk054LowerL"
+		},
+		{
+			"Id": "BowInk055LowerL",
+			"Name": "BowInk055LowerL"
+		},
+		{
+			"Id": "BowInk056LowerL",
+			"Name": "BowInk056LowerL"
+		},
+		{
+			"Id": "BowInk057LowerL",
+			"Name": "BowInk057LowerL"
+		},
+		{
+			"Id": "BowInk058LowerL",
+			"Name": "BowInk058LowerL"
+		},
+		{
+			"Id": "BowInk059LowerL",
+			"Name": "BowInk059LowerL"
+		},
+		{
+			"Id": "BowInk060LowerL",
+			"Name": "BowInk060LowerL"
+		},
+		{
+			"Id": "BowInk061LowerL",
+			"Name": "BowInk061LowerL"
+		},
+		{
+			"Id": "BowInk062LowerL",
+			"Name": "BowInk062LowerL"
+		},
+		{
+			"Id": "BowInk063LowerL",
+			"Name": "BowInk063LowerL"
+		},
+		{
+			"Id": "BowInk064LowerL",
+			"Name": "BowInk064LowerL"
+		},
+		{
+			"Id": "BowInk065LowerL",
+			"Name": "BowInk065LowerL"
+		},
+		{
+			"Id": "BowInk066LowerL",
+			"Name": "BowInk066LowerL"
+		},
+		{
+			"Id": "BowInk067LowerL",
+			"Name": "BowInk067LowerL"
+		},
+		{
+			"Id": "BowInk068LowerL",
+			"Name": "BowInk068LowerL"
+		},
+		{
+			"Id": "BowInk069LowerL",
+			"Name": "BowInk069LowerL"
+		},
+		{
+			"Id": "BowInk070LowerL",
+			"Name": "BowInk070LowerL"
+		},
+		{
+			"Id": "BowInk071LowerL",
+			"Name": "BowInk071LowerL"
+		},
+		{
+			"Id": "BowInk072LowerL",
+			"Name": "BowInk072LowerL"
+		},
+		{
+			"Id": "BowInk073LowerL",
+			"Name": "BowInk073LowerL"
+		},
+		{
+			"Id": "BowInk074LowerL",
+			"Name": "BowInk074LowerL"
+		},
+		{
+			"Id": "BowInk075LowerL",
+			"Name": "BowInk075LowerL"
+		},
+		{
+			"Id": "BowInk076LowerL",
+			"Name": "BowInk076LowerL"
+		},
+		{
+			"Id": "BowInk077LowerL",
+			"Name": "BowInk077LowerL"
+		},
+		{
+			"Id": "BowInk078LowerL",
+			"Name": "BowInk078LowerL"
+		},
+		{
+			"Id": "BowInk079LowerL",
+			"Name": "BowInk079LowerL"
+		},
+		{
+			"Id": "BowInk080LowerL",
+			"Name": "BowInk080LowerL"
+		},
+		{
+			"Id": "BowInk081LowerL",
+			"Name": "BowInk081LowerL"
+		},
+		{
+			"Id": "BowInk082LowerL",
+			"Name": "BowInk082LowerL"
+		},
+		{
+			"Id": "BowInk083LowerL",
+			"Name": "BowInk083LowerL"
+		},
+		{
+			"Id": "BowInk084LowerL",
+			"Name": "BowInk084LowerL"
+		},
+		{
+			"Id": "BowInk085LowerL",
+			"Name": "BowInk085LowerL"
+		},
+		{
+			"Id": "BowInk086LowerL",
+			"Name": "BowInk086LowerL"
+		},
+		{
+			"Id": "BowInk087LowerL",
+			"Name": "BowInk087LowerL"
+		},
+		{
+			"Id": "BowInk088LowerL",
+			"Name": "BowInk088LowerL"
+		},
+		{
+			"Id": "BowInk089LowerL",
+			"Name": "BowInk089LowerL"
+		},
+		{
+			"Id": "BowInk090LowerL",
+			"Name": "BowInk090LowerL"
+		},
+		{
+			"Id": "BowInk091LowerL",
+			"Name": "BowInk091LowerL"
+		},
+		{
+			"Id": "BowInk092LowerL",
+			"Name": "BowInk092LowerL"
+		},
+		{
+			"Id": "BowInk093LowerL",
+			"Name": "BowInk093LowerL"
+		},
+		{
+			"Id": "BowInk094LowerL",
+			"Name": "BowInk094LowerL"
+		},
+		{
+			"Id": "BowInk095LowerL",
+			"Name": "BowInk095LowerL"
+		},
+		{
+			"Id": "BowInk096LowerL",
+			"Name": "BowInk096LowerL"
+		},
+		{
+			"Id": "BowInk097LowerL",
+			"Name": "BowInk097LowerL"
+		},
+		{
+			"Id": "BowInk098LowerL",
+			"Name": "BowInk098LowerL"
+		},
+		{
+			"Id": "BowInk099LowerL",
+			"Name": "BowInk099LowerL"
+		},
+		{
+			"Id": "BowInk100LowerL",
+			"Name": "BowInk100LowerL"
+		},
+		{
+			"Id": "BowInk101LowerL",
+			"Name": "BowInk101LowerL"
+		},
+		{
+			"Id": "BowInk102LowerL",
+			"Name": "BowInk102LowerL"
+		},
+		{
+			"Id": "BowInk103LowerL",
+			"Name": "BowInk103LowerL"
+		},
+		{
+			"Id": "BowInk104LowerL",
+			"Name": "BowInk104LowerL"
+		},
+		{
+			"Id": "BowInk105LowerL",
+			"Name": "BowInk105LowerL"
+		},
+		{
+			"Id": "BowInk106LowerL",
+			"Name": "BowInk106LowerL"
+		},
+		{
+			"Id": "BowInk107LowerL",
+			"Name": "BowInk107LowerL"
+		},
+		{
+			"Id": "BowInk108LowerL",
+			"Name": "BowInk108LowerL"
+		},
+		{
+			"Id": "BowInk109LowerL",
+			"Name": "BowInk109LowerL"
+		},
+		{
+			"Id": "BowInk110LowerL",
+			"Name": "BowInk110LowerL"
+		},
+		{
+			"Id": "BowInk111LowerL",
+			"Name": "BowInk111LowerL"
+		},
+		{
+			"Id": "BowInk112LowerL",
+			"Name": "BowInk112LowerL"
+		},
+		{
+			"Id": "BowInk113LowerL",
+			"Name": "BowInk113LowerL"
+		},
+		{
+			"Id": "BowInk114LowerL",
+			"Name": "BowInk114LowerL"
+		},
+		{
+			"Id": "BowInk115LowerL",
+			"Name": "BowInk115LowerL"
+		},
+		{
+			"Id": "BowInk116LowerL",
+			"Name": "BowInk116LowerL"
+		},
+		{
+			"Id": "BowInk117LowerL",
+			"Name": "BowInk117LowerL"
+		},
+		{
+			"Id": "BowInk118LowerL",
+			"Name": "BowInk118LowerL"
+		},
+		{
+			"Id": "BowInk119LowerL",
+			"Name": "BowInk119LowerL"
+		},
+		{
+			"Id": "BowInk120LowerL",
+			"Name": "BowInk120LowerL"
+		},
+		{
+			"Id": "BowInk121LowerL",
+			"Name": "BowInk121LowerL"
+		},
+		{
+			"Id": "BowInk122LowerL",
+			"Name": "BowInk122LowerL"
+		},
+		{
+			"Id": "BowInk123LowerL",
+			"Name": "BowInk123LowerL"
+		},
+		{
+			"Id": "BowInk124LowerL",
+			"Name": "BowInk124LowerL"
+		},
+		{
+			"Id": "BowInk125LowerL",
+			"Name": "BowInk125LowerL"
+		},
+		{
+			"Id": "BowInk126LowerL",
+			"Name": "BowInk126LowerL"
+		},
+		{
+			"Id": "BowInk127LowerL",
+			"Name": "BowInk127LowerL"
+		},
+		{
+			"Id": "BowInk128LowerL",
+			"Name": "BowInk128LowerL"
+		},
+		{
+			"Id": "BowInk129LowerL",
+			"Name": "BowInk129LowerL"
+		},
+		{
+			"Id": "BowInk130LowerL",
+			"Name": "BowInk130LowerL"
+		}
+	]
+}
