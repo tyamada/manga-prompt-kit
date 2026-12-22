@@ -22,6 +22,11 @@ public class AuditPalm {
             int[] hands=Arrays.stream(draw.getIds())
                 .filter(name->name.equals("HandR")||name.equals("HandRPresent")||name.startsWith("HandRTurn"))
                 .mapToInt(name->id(draw.getIds(),name)).toArray();
+            var digitPairs=new ArrayList<int[]>();
+            for(int i=0;i<draw.getCount();i++) {
+                String name=draw.getIds()[i];
+                if(name.startsWith("Digits"))digitPairs.add(new int[]{i,id(draw.getIds(),name.substring("Digits".length()))});
+            }
             int[] fixed=Arrays.stream(new String[]{"LoaferR","LoaferL","SleeveL","TorsoVest"})
                 .mapToInt(name->id(draw.getIds(),name)).toArray();
             var rest=Arrays.stream(fixed).mapToObj(i->draw.getVertexPositions()[i].clone()).toList();
@@ -31,6 +36,9 @@ public class AuditPalm {
                 for(var curve:curves)
                     params.getValues()[id(params.getIds(),curve.id())]=(float)curve.value(n/240f);
                 model.update();
+                for(var pair:digitPairs)
+                    if(Math.abs(draw.getOpacities()[pair[0]]-draw.getOpacities()[pair[1]])>1e-6f)
+                        throw new IllegalStateException("Palm/fingertip opacity keys differ");
                 for(int j=0;j<fixed.length;j++) {
                     var xy=draw.getVertexPositions()[fixed[j]];
                     for(int k=0;k<xy.length;k++)fixedMax=Math.max(fixedMax,Math.abs(xy[k]-rest.get(j)[k]));

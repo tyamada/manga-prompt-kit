@@ -17,6 +17,11 @@ public class AuditContacts {
             var d=model.getDrawables();
             var p=model.getParameters();
             var canvas=model.getCanvasInfo();
+            var headPairs=new ArrayList<int[]>();
+            for(int i=0;i<d.getCount();i++) {
+                String id=d.getIds()[i];
+                if(id.startsWith("HairShell"))headPairs.add(new int[]{i,index(d.getIds(),id.substring("HairShell".length()))});
+            }
             var initial=new ArrayList<float[]>();
             model.update();
             for(String id:FEET)initial.add(d.getVertexPositions()[index(d.getIds(),id)].clone());
@@ -28,6 +33,9 @@ public class AuditContacts {
                 for(var curve:curves)
                     p.getValues()[index(p.getIds(),curve.id())]=(float)curve.value(t);
                 model.update();
+                for(var pair:headPairs)
+                    if(Math.abs(d.getOpacities()[pair[0]]-d.getOpacities()[pair[1]])>1e-6f)
+                        throw new IllegalStateException("Face/hair opacity keys differ");
                 for(int foot=0;foot<FEET.length;foot++) {
                     var vertices=d.getVertexPositions()[index(d.getIds(),FEET[foot])];
                     for(int i=0;i<vertices.length;i++)max=Math.max(max,Math.abs(vertices[i]-initial.get(foot)[i]));

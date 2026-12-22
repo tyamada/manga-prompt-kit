@@ -35,9 +35,10 @@ public final class BuildFullBody {
     final ArrayList<String> tree=new ArrayList<>(List.of("id,type,parent,channels"));
     final Map<String,float[]> headVisibility=new HashMap<>();
     final Map<String,float[]> palmVisibility=new HashMap<>();
+    final Map<String,int[]> recutSampling=new HashMap<>();
     CParameterSource weight,bow,rise,present;
     int tx=2048,ty=2048,row=0;
-    record Sprite(String name,float x,float y,float scale,int w,int h) {}
+    record Sprite(String name,float x,float y,float scale,int w,int h,int imageX,int imageY) {}
     record Warp(CDeformerGuid guid,float x,float y,float w,float h) {}
     record Pose(int weight,int bow,int present,float x,float y,float angle,float[] xy) {}
     record Group(String id,float x,float y,float w,float h,boolean pivot,int n,List<Pose> poses) {}
@@ -123,8 +124,13 @@ public final class BuildFullBody {
         }
         return result;
     }
+    String visibilityOwner(String id) {
+        if(id.startsWith("HairShell"))return id.substring("HairShell".length());
+        if(id.startsWith("Digits"))return id.substring("Digits".length());
+        return id;
+    }
     void opacity(CArtMeshSource mesh,KeyformGridSource grid,String mode) {
-        String id=mesh.getId().toString();
+        String id=visibilityOwner(mesh.getId().toString());
         boolean hand=palmVisibility.containsKey(id);
         if(mode.equals("normal")&&!hand)return;
         if(mode.equals("shade")) {
@@ -158,8 +164,9 @@ public final class BuildFullBody {
     }
     void layer(String[] a)throws Exception {
         String id=a[0], target=a[1],mode=a[3];
-        int draw=Integer.parseInt(a[2]),x=Integer.parseInt(a[4]),y=Integer.parseInt(a[5]);
-        int w=Integer.parseInt(a[6])-x,h=Integer.parseInt(a[7])-y;
+        int draw=Integer.parseInt(a[2]),imageX=Integer.parseInt(a[4]),imageY=Integer.parseInt(a[5]);
+        int[] bounds=recutSampling.getOrDefault(id,new int[]{imageX,imageY,Integer.parseInt(a[6]),Integer.parseInt(a[7])});
+        int x=bounds[0],y=bounds[1],w=bounds[2]-x,h=bounds[3]-y;
         if(tx+w>2040){tx=5;ty+=row+8;row=0;}
         if(ty+h>2040){
             var atlas=new CTextureAtlas(model,"Sumire v2 original / "+(pages.size()+1),2048,2048);
@@ -168,7 +175,10 @@ public final class BuildFullBody {
         }
         int rows=Math.max(2,h/9),cols=Math.max(2,w/9);
         var xy=points(x,y,w,h,rows,cols);
-        var mesh=sprite(model,pages.get(pages.size()-1),new Sprite(id,x,y,1,w,h),tx,ty,rows,cols,xy);
+        // The two cutouts use the original mesh sampling and transparent
+        // padding, so corresponding seam vertices deform together.
+        var mesh=sprite(model,pages.get(pages.size()-1),
+            new Sprite(id,x,y,1,w,h,imageX-x,imageY-y),tx,ty,rows,cols,xy);
         tx+=w+8;row=Math.max(row,h);
         Warp warp=warps.get(target);
         var coord=warp==null?CANVAS:LOCAL;
@@ -183,7 +193,7 @@ public final class BuildFullBody {
         opacity(mesh,grid,mode);
         mesh.setMeshUpdatedFlag__testImpl();
         boolean direction=mode.equals("entry")||mode.equals("rise");
-        String channel=id.equals("HandR")||mode.equals("palm")?"GesturePresent":
+        String channel=visibilityOwner(id).equals("HandR")||mode.equals("palm")?"GesturePresent":
             mode.equals("normal")?"":"GestureBow"+(direction?"+BowRise":"");
         tree.add(id+",mesh,"+target+","+channel);
     }
@@ -221,6 +231,10 @@ public final class BuildFullBody {
         for(String line:Files.readAllLines(artDirectory.resolve("palm-visibility.csv"))){
             String[] a=line.split(",");palmVisibility.put(a[0],new float[]{Float.parseFloat(a[1]),Float.parseFloat(a[2])});
         }
+        for(String line:Files.readAllLines(artDirectory.resolve("bone-recut-sampling.csv"))) {
+            String[] a=line.split(",");
+            recutSampling.put(a[0],Arrays.stream(a,1,5).mapToInt(Integer::parseInt).toArray());
+        }
         for(String line:Files.readAllLines(artDirectory.resolve("layers.csv")))layer(line.split(","));
         Files.writeString(work.resolve("verification/implemented-tree.csv"),String.join("\n",tree)+"\n");
         var progress=Class.forName("com.live2d.util.a.a");
@@ -252,10 +266,10 @@ public final class BuildFullBody {
     }
     static CArtMeshSource sprite(CModelSource model,CTextureAtlas atlas,Sprite art,int tx,int ty,int rows,int cols,float[] artPoints) throws Exception {
         var loaded=ImageIO.read(artDirectory.resolve(art.name+".png").toFile());
-        var buffered=new java.awt.image.BufferedImage(loaded.getWidth(),loaded.getHeight(),java.awt.image.BufferedImage.TYPE_INT_ARGB);
+        var buffered=new java.awt.image.BufferedImage(art.w,art.h,java.awt.image.BufferedImage.TYPE_INT_ARGB);
         var graphics=buffered.createGraphics();
         graphics.setComposite(java.awt.AlphaComposite.Src);
-        graphics.drawImage(loaded,0,0,null);
+        graphics.drawImage(loaded,art.imageX,art.imageY,null);
         graphics.dispose();
         var image=CModelImage.Companion.a(model,art.name,new CImageResource(buffered,false),"折原すみれ 新規全身原画",new CModelImageGuid(UUID.randomUUID()));
         var entry=new CTextureAtlas.ModelImageEntry(atlas,image.getGuid(),new CAffine());
