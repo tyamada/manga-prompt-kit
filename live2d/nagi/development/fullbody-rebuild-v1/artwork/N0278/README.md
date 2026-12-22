@@ -1,5 +1,7 @@
 # 瀬尾凪　待機姿 N0278 ／ 追加原画 v1
 
+[待機の全身3D骨格 v1](../../skeleton/idle-v1/README.md) ／ [5方向の重ね合わせ](../../skeleton/idle-v1/index.html)
+
 [追加原画v5の再検査](v5/README.md) ／ [5方向の比較・拡大とv4切替](v5/audit/index.html)
 
 [追加原画v4の再検査](v4/README.md) ／ [5方向の比較・拡大とv3切替](v4/audit/index.html)

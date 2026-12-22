@@ -1,0 +1,11 @@
+﻿view,mode,n,median,max,outside
+正面,輪郭,6,0.0,0.0,
+正面,推定,24,0.0,2.0,
+右側,輪郭,4,3.21,3.26,"chin,nose,pupil.R"
+右側,推定,15,1.95,5.22,
+左側,輪郭,4,2.88,3.3,"chin,pupil.L"
+左側,推定,15,1.7,5.2,
+右前,輪郭,6,7.22,12.62,"chin,nose,middleTip.R,pupil.R,middleTip.L"
+右前,推定,26,6.88,23.38,"ankle.R,foot.R,toe.R,heelFloor.R,ballFloor.R,shoulder.L,elbow.L,wrist.L,palm.L,heelFloor.L,ballFloor.L"
+左前,輪郭,6,3.9,8.47,"chin,nose,middleTip.R,pupil.R"
+左前,推定,26,8.35,20.84,"shoulder.R,elbow.R,wrist.R,palm.R,knee.R,ankle.R,foot.R,toe.R,heelFloor.R,ballFloor.R,shoulder.L,wrist.L,toe.L,heelFloor.L,ballFloor.L"
