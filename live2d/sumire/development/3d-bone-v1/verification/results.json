@@ -1,0 +1,13 @@
+{
+  "fps": 24,
+  "palm_frames_including_end": 109,
+  "palm_start_end_rgb_pixel_diff": 0,
+  "shoe_max_rgb_pixel_diff": 0,
+  "min_left_margin_px": 10,
+  "max_foreground_at_left_edge": 0,
+  "forearm_3d_key_length_px": 120.4201,
+  "forearm_3d_key_length_span_px": 0.0,
+  "head_test_start_end_rgb_pixel_diff": 0,
+  "head_test_frame_18_rgb_pixel_diff": 59763,
+  "head_test_frame_36_rgb_pixel_diff": 61504
+}
