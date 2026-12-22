@@ -262,3 +262,9 @@ v10・v11の配布ZIPに含まれる `.vtube.json` の `ParameterSettings` を�
 Cubism Coreで5段階の入力に対する姿勢別の口元を描画し、動作終了時の姿勢パラメーターも照合しました。VTube Studioでの実マイク・カメラ追従は未確認です。
 
 [モデル詳細と検証](art-revision-v1/mouth-vts-v1/README.md) · [VTube Studio用ZIP](art-revision-v1/mouth-vts-v1/kurumi-art-mouth-vts-v1-sdk50.zip) · [再生成用ソース](art-revision-v1/mouth-vts-v1/kurumi-art-mouth-vts-v1-source.zip)
+
+## 3Dボーン版 v1　おじぎの腕・手の原画合わせ
+
+2026年12月22日、斜めと真横の原画に合わせ、前に出ていた右手と外側に残っていた左手の位置、二の腕・前腕・掌・指の角度を調整しました。VTube Studioで最深姿勢の10指の独立操作と、通常再生を含む11回の足の接地・待機復帰を確認しました。右の巻き袖の外側に薄い二重線、左腕時計の上に肌色の境界が残っています。
+
+[開発版モデル・制作資料・実機確認](3d-bone-v1-bow-art-aligned/README.md)

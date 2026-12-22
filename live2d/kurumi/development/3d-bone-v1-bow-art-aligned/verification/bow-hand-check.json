@@ -1,0 +1,43 @@
+{
+  "frames": 228,
+  "raw_skeleton_max_step_art_px": 8.913392558392562,
+  "other_motions_unchanged": [
+    "explain",
+    "finger-l-index",
+    "finger-l-little",
+    "finger-l-middle",
+    "finger-l-ring",
+    "finger-l-thumb",
+    "finger-r-index",
+    "finger-r-little",
+    "finger-r-middle",
+    "finger-r-ring",
+    "finger-r-thumb",
+    "wave",
+    "weight-shift"
+  ],
+  "protected_drawable_max_delta_art_px": 0.0,
+  "foot_and_head_art_preserved": true,
+  "return_equals_idle_pixels": true,
+  "wrist_px_xyz_at_1_50s": {
+    "right": [
+      326.5463851526614,
+      1000.4007451344203,
+      28.97998499855386
+    ],
+    "left": [
+      445.82692328294183,
+      973.6784549201841,
+      31.849290536634058
+    ]
+  },
+  "minimum_seam_overlap_pixels": {
+    "SleeveOuterR/CuffOuterR": 962,
+    "CuffOuterR/ForearmSkinR": 90,
+    "ForearmSkinR/PalmSurfaceR": 204,
+    "SleeveOuterL/CuffOuterL": 625,
+    "CuffOuterL/ForearmSkinL": 100,
+    "ForearmSkinL/PalmSurfaceL": 76
+  },
+  "individual_fingers_work_at_deep_pose": 10
+}

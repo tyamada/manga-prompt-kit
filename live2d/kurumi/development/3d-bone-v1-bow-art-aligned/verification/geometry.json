@@ -1,0 +1,321 @@
+{
+  "node_count": 61,
+  "key_count": 580,
+  "max_bone_length_error_px": 2.8421709430404007e-13,
+  "min_projected_plane_determinant": 0.4564157013612967,
+  "min_finger_plane_determinant_at_extremes": 0.23795580272268319,
+  "stance_xyz": {
+    "Root": [
+      410.0,
+      1798.0,
+      0.0
+    ],
+    "Pelvis": [
+      410.0,
+      728.0,
+      0.0
+    ],
+    "SpineLower": [
+      410.0,
+      676.0,
+      0.0
+    ],
+    "Chest": [
+      410.0,
+      525.0,
+      0.0
+    ],
+    "Neck": [
+      410.0,
+      386.0,
+      0.0
+    ],
+    "Head": [
+      410.0,
+      354.0,
+      0.0
+    ],
+    "PonyBase": [
+      495.0,
+      87.0,
+      -14.0
+    ],
+    "PonyMid": [
+      566.0,
+      179.0,
+      -18.0
+    ],
+    "PonyTip": [
+      565.0,
+      314.0,
+      -15.0
+    ],
+    "RibbonKnot": [
+      410.0,
+      477.0,
+      14.0
+    ],
+    "RibbonTailR": [
+      395.0,
+      488.0,
+      15.0
+    ],
+    "ClavicleR": [
+      384.0,
+      438.0,
+      0.0
+    ],
+    "UpperArmR": [
+      274.0,
+      455.0,
+      0.0
+    ],
+    "ForearmR": [
+      221.0,
+      647.0,
+      0.0
+    ],
+    "PalmR": [
+      100.0,
+      887.0,
+      0.0
+    ],
+    "ThumbBaseR": [
+      83.0,
+      932.0,
+      4.0
+    ],
+    "ThumbProximalR": [
+      81.0,
+      951.0,
+      4.0
+    ],
+    "ThumbDistalR": [
+      77.0,
+      973.0,
+      4.0
+    ],
+    "IndexProximalR": [
+      61.0,
+      938.0,
+      7.0
+    ],
+    "IndexMiddleR": [
+      50.0,
+      956.0,
+      7.0
+    ],
+    "IndexDistalR": [
+      39.0,
+      977.0,
+      7.0
+    ],
+    "MiddleProximalR": [
+      63.0,
+      948.0,
+      4.0
+    ],
+    "MiddleMiddleR": [
+      55.0,
+      969.0,
+      4.0
+    ],
+    "MiddleDistalR": [
+      52.0,
+      992.0,
+      4.0
+    ],
+    "RingProximalR": [
+      69.0,
+      947.0,
+      1.0
+    ],
+    "RingMiddleR": [
+      63.0,
+      971.0,
+      1.0
+    ],
+    "RingDistalR": [
+      60.0,
+      989.0,
+      1.0
+    ],
+    "LittleProximalR": [
+      75.0,
+      946.0,
+      -3.0
+    ],
+    "LittleMiddleR": [
+      70.0,
+      962.0,
+      -3.0
+    ],
+    "LittleDistalR": [
+      68.0,
+      980.0,
+      -3.0
+    ],
+    "ThighR": [
+      324.0,
+      818.0,
+      0.0
+    ],
+    "ShinR": [
+      311.0,
+      1231.0,
+      23.0
+    ],
+    "FootR": [
+      280.0,
+      1658.0,
+      4.0
+    ],
+    "ToeR": [
+      281.0,
+      1751.0,
+      25.0
+    ],
+    "SkirtCarrierR": [
+      306.0,
+      732.0,
+      0.0
+    ],
+    "RibbonTailL": [
+      425.0,
+      488.0,
+      15.0
+    ],
+    "ClavicleL": [
+      436.0,
+      438.0,
+      0.0
+    ],
+    "UpperArmL": [
+      553.0,
+      455.0,
+      0.0
+    ],
+    "ForearmL": [
+      601.0,
+      648.0,
+      0.0
+    ],
+    "PalmL": [
+      712.0,
+      875.0,
+      0.0
+    ],
+    "WatchL": [
+      713.0,
+      860.0,
+      6.0
+    ],
+    "ThumbBaseL": [
+      727.0,
+      935.0,
+      4.0
+    ],
+    "ThumbProximalL": [
+      729.0,
+      954.0,
+      4.0
+    ],
+    "ThumbDistalL": [
+      733.0,
+      976.0,
+      4.0
+    ],
+    "IndexProximalL": [
+      749.0,
+      938.0,
+      7.0
+    ],
+    "IndexMiddleL": [
+      760.0,
+      956.0,
+      7.0
+    ],
+    "IndexDistalL": [
+      771.0,
+      977.0,
+      7.0
+    ],
+    "MiddleProximalL": [
+      747.0,
+      948.0,
+      4.0
+    ],
+    "MiddleMiddleL": [
+      755.0,
+      969.0,
+      4.0
+    ],
+    "MiddleDistalL": [
+      758.0,
+      992.0,
+      4.0
+    ],
+    "RingProximalL": [
+      741.0,
+      947.0,
+      1.0
+    ],
+    "RingMiddleL": [
+      747.0,
+      971.0,
+      1.0
+    ],
+    "RingDistalL": [
+      750.0,
+      989.0,
+      1.0
+    ],
+    "LittleProximalL": [
+      735.0,
+      946.0,
+      -3.0
+    ],
+    "LittleMiddleL": [
+      740.0,
+      962.0,
+      -3.0
+    ],
+    "LittleDistalL": [
+      742.0,
+      980.0,
+      -3.0
+    ],
+    "ThighL": [
+      495.0,
+      818.0,
+      0.0
+    ],
+    "ShinL": [
+      510.0,
+      1231.0,
+      23.0
+    ],
+    "FootL": [
+      542.0,
+      1658.0,
+      4.0
+    ],
+    "ToeL": [
+      542.0,
+      1751.0,
+      25.0
+    ],
+    "SkirtCarrierL": [
+      514.0,
+      732.0,
+      0.0
+    ]
+  },
+  "motion_durations": {
+    "explain": 4.3,
+    "weight-shift": 4.8,
+    "bow": 3.78,
+    "wave": 3.2
+  },
+  "parameter": "ParamKurumiFullBody"
+}

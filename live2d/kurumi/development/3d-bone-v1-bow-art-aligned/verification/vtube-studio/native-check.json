@@ -1,0 +1,297 @@
+{
+  "version": "1.35.10",
+  "model": "kurumi-3d-bone-bow-art-aligned-v1",
+  "screen_size": [
+    960,
+    856
+  ],
+  "shoe_measurement_fps": 30,
+  "cases": [
+    {
+      "finger": null,
+      "verified_inputs": [],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiThumbCurlR",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.5832491874694823,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.8499559926986693,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.0832770204544064,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiIndexCurlR",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.5833483219146727,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.8500145721435546,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.0833319950103757,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiMiddleCurlR",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.583372654914856,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.8500398063659667,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.083377056121826,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiRingCurlR",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.5833420133590697,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.8500082635879516,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.083269810676575,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiLittleCurlR",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.5833320999145506,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.8499992513656616,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.0833319950103757,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiThumbCurlL",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.5833095693588255,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.8500163745880125,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.083349118232727,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiIndexCurlL",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.5839548444747924,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.8506228971481322,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.0839763689041138,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiMiddleCurlL",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.5833320999145506,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.8499992513656616,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.0833319950103757,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiRingCurlL",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.5832347679138183,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.849903721809387,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.0832391691207883,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    },
+    {
+      "finger": "ParamKurumiLittleCurlL",
+      "verified_inputs": [
+        {
+          "requested": -1,
+          "actual": -1,
+          "otherMax": 0,
+          "motionTime": 1.5833320999145506,
+          "posePlate": 57
+        },
+        {
+          "requested": 1,
+          "actual": 1,
+          "otherMax": 0,
+          "motionTime": 1.8499992513656616,
+          "posePlate": 57
+        },
+        {
+          "requested": 0,
+          "actual": 0,
+          "otherMax": 0,
+          "motionTime": 2.0833319950103757,
+          "posePlate": 57
+        }
+      ],
+      "idle_parameter_delta": 0,
+      "maximum_shoe_edge_delta_screen_px": 0
+    }
+  ]
+}

@@ -2,6 +2,7 @@
 
 『ためし部』三輪くるみのLive2Dモデルを制作中です。
 
+- [3Dボーン版 v1・おじぎ原画合わせ（実機確認済みの開発版）](development/3d-bone-v1-bow-art-aligned/README.md)
 - [原画修正版・口元修正版 v1（VTube Studio用開発版）](development/art-revision-v1/mouth-vts-v1/README.md) · [音声付き紹介動画（YouTube）](https://youtu.be/B9i5WSX_iX0)
 - [全身原画版の制作履歴と比較動画](development/illustration-fullbody-history.md)
 - [Live2D制作依頼の原文と引き継ぎ記録（Qiita第12回）](handoff-prompts.md)

@@ -1,0 +1,33 @@
+{
+  "art_meshes": 137,
+  "motions": {
+    "explain": {
+      "frames_checked": 130,
+      "end_pixels_equal_idle": true,
+      "reversed_triangles": 0,
+      "max_shoe_vertex_displacement_art_px": 0.0007193088531209924,
+      "max_projection_vs_core_pivot_error_art_px": 0.0012121972226164467
+    },
+    "weight-shift": {
+      "frames_checked": 145,
+      "end_pixels_equal_idle": true,
+      "reversed_triangles": 0,
+      "max_shoe_vertex_displacement_art_px": 0.0017340481281280518,
+      "max_projection_vs_core_pivot_error_art_px": 0.001421257632947841
+    },
+    "bow": {
+      "frames_checked": 115,
+      "end_pixels_equal_idle": true,
+      "reversed_triangles": 0,
+      "max_shoe_vertex_displacement_art_px": 0.000642240047454834,
+      "max_projection_vs_core_pivot_error_art_px": 1.2423838890997092
+    },
+    "wave": {
+      "frames_checked": 193,
+      "end_pixels_equal_idle": true,
+      "reversed_triangles": 0,
+      "max_shoe_vertex_displacement_art_px": 0.0,
+      "max_projection_vs_core_pivot_error_art_px": 0.001376405437840656
+    }
+  }
+}
