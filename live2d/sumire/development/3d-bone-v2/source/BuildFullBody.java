@@ -117,6 +117,14 @@ public final class BuildFullBody {
     }
     void opacity(CArtMeshSource mesh,KeyformGridSource grid,String mode) {
         if(mode.equals("normal"))return;
+        if(mode.equals("shade")) {
+            grid.addKey(0f,bow.getGuid());
+            grid.addKey(.35f,bow.getGuid());
+            grid.addKey(1f,bow.getGuid());
+            for(var cell:grid.getKeyformsOnGrid())
+                mesh.getKeyForm(cell.b()).setOpacity(cell.a().a().get(0).getValue()==1f?1f:0f);
+            return;
+        }
         float[] range=Objects.requireNonNull(headVisibility.get(mesh.getId().toString()));
         float enter=range[0],exit=range[1],edge=.0011f;
         var keys=new TreeMap<Float,Float>();

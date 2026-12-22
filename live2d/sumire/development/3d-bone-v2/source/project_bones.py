@@ -117,7 +117,8 @@ def solve(rest,calibrated,w,b):
     posed={}
     r=rz(-5*w)@rx(41*b)
     head_r=rz(-5*w)@rx(53*b)
-    arm_r=rz(-4*w)@rx(9*b)
+    # Positive pitch sends the hanging arm behind the advancing shoulder.
+    arm_r={s:rz(-4*w+sign*10*b)@rx(39*b) for s,sign in (("R",1),("L",-1))}
     hip_r=rz(-5*w)
     shift=np.array([32*w,-8*abs(w)-20*b,-37*b],float)
     pivot=rest["pelvis"]
@@ -152,7 +153,7 @@ def solve(rest,calibrated,w,b):
             posed[name]=rest[name].copy()
         else:
             p=row["parent"]
-            posed[name]=posed[p]+arm_r@(rest[name]-rest[p])
+            posed[name]=posed[p]+arm_r[name[-1]]@(rest[name]-rest[p])
     return posed,core,head_r,arm_r,hip_r,shift
 
 def segment_map(v,a,b,p,q,preserve_width=True):
@@ -176,13 +177,30 @@ def bow_shoulders(source, projected, b):
     # The torso, collar and shoulders share the same screen-space adjustment.
     influence=b*smooth((401-source[1])/185)
     return projected+np.array([(projected[0]-CENTER)*.22*influence,-27*influence])
+def waist_rise(x):
+    across=min(1,abs(x-CENTER)/99)
+    return 34+19*across*across
+
+
+def torso_surface(point, core, rest, b):
+    x,y=point
+    # Chest depth becomes visible as the torso pitches forward.
+    fullness=smooth((y-221)/48)*smooth((356-y)/70)*smooth((82-abs(x-CENTER))/45)
+    z=rest["chest"][2]+18+24*b*fullness
+    q=bow_shoulders(point,xy(core(coord(x,y,z))),b)
+    width=smooth((y-220)/39)*smooth((340-y)/63)
+    q[0]+=(q[0]-CENTER)*.115*b*width
+    q[1]-=b*waist_rise(x)*smooth((y-308)/89)
+    return q
+
+
 def mapping(group,v,rest,posed,core,hr,ar,hip_r,shift,w,b):
     point=np.array(v,dtype=float)
     if group in {"Torso","Throat"}:
         if group=="Throat":
             projected=xy(posed["neck"]+hr@(coord(*point,rest["neck"][2]+20)-rest["neck"]))
             return bow_shoulders(point,projected,b)
-        return bow_shoulders(point,xy(core(coord(*point,rest["chest"][2]+18))),b)
+        return torso_surface(point,core,rest,b)
     if group=="Head":
         center=xy(rest["head"])
         target=xy(posed["head"])
@@ -201,6 +219,14 @@ def mapping(group,v,rest,posed,core,hr,ar,hip_r,shift,w,b):
         side=-abs(w) if point[0]<=CENTER else abs(w)
         q[0]+=-7*w*t
         q[1]+=t*(-3*b+side*2)
+        # Match the upper curve of the skirt to the cardigan band.
+        # Taper toward a gentler hem curve to keep the skirt over the thighs.
+        hem=smooth((point[1]-421)/121) if group=="Skirt" else 0
+        across=min(1,abs(point[0]-CENTER)/110)
+        hem_rise=7+18*across*across
+        q[1]+=b*((1-hem)*waist_rise(point[0])+hem*hem_rise)
+        if group=="Skirt":
+            q[0]-=(point[0]-CENTER)*.095*b*smooth((472-point[1])/60)
         return xy(q)
     s=group[-1]
     kind=group[:-1]
@@ -214,18 +240,30 @@ def mapping(group,v,rest,posed,core,hr,ar,hip_r,shift,w,b):
         arm=(1-t)*u+t*f
         # Follow the vest at the armhole and hand motion back to the arm
         # bones between the armpit and elbow.
-        attached=smooth(b*8)*smooth((344-point[1])/57)
-        chest=xy(core(coord(*point,rest["chest"][2]+18)))
-        return bow_shoulders(point,arm*(1-attached)+chest*attached,b)
+        attached=smooth(b*8)*smooth((355-point[1])/74)
+        chest=torso_surface(point,core,rest,b)
+        q=bow_shoulders(point,arm,b)*(1-attached)+chest*attached
+        # Ease the outer fold across the chest-to-arm transition without
+        # pulling the sewn inner edge away from the vest.
+        inward=1 if s=="R" else -1
+        outside=smooth(inward*(a[0]-point[0])/23)
+        y=point[1]
+        q[0]+=inward*b*outside*(10*math.exp(-((y-250)/39)**2)-5*math.exp(-((y-311)/26)**2))
+        return q
     if kind in {"Hand","Cuff"}:
         a=rest["wrist"+s]
         q=posed["wrist"+s]
-        return xy(q+ar@(coord(*point,a[2])-a))
+        return xy(q+ar[s]@(coord(*point,a[2])-a))
     if kind in {"Thigh","Shin"}:
         bones=("hip","knee") if kind=="Thigh" else ("knee","ankle")
         a,k=(xy(rest[t+s]) for t in bones)
         u,v=(xy(posed[t+s]) for t in bones)
         q=segment_map(point,a,k,u,v)
+        if kind=="Thigh":
+            # Carry the existing under-hem skin shading with the cloth curve.
+            # Keep the knee and the entire lower leg on their original solve.
+            across=min(1,abs(point[0]-CENTER)/110)
+            q[1]-=b*(7+18*across*across)*smooth((620-point[1])/73)
         # Upper/lower leg positions share the knee. Below the ankle the sock
         # meets the fixed loafers, so the local deformation fades into floor space.
         if kind=="Shin":

@@ -235,6 +235,18 @@ def cut_parts(front,offset,dy):
     vest=cut_vest([(253,215),(287,211),(315,195),(369,193),(390,209),(430,219),(442,270),
         (414,336),(408,369),(423,407),(422,434),(263,434),(258,401),(270,367),(273,331),(248,287)])
     layers.append(("TorsoVest","Torso",270,"normal",vest))
+    across=np.clip(abs(xx-256)/75,0,1)
+    taper=np.clip((1-across)*4,0,1)
+    # Paint the rounded folds below the chest and above the waistband
+    # inside the vest, with a separate layer for the bow.
+    chest_line=320-24*across**2
+    waist_line=377-18*across**2
+    opacity=(104*np.exp(-((yy-chest_line)/13)**2)
+             +47*np.exp(-((yy-waist_line)/7)**2))*taper
+    opacity=np.minimum(opacity,np.asarray(vest.getchannel("A")))
+    shade=Image.new("RGBA",SIZE,(63,33,65,0))
+    shade.putalpha(Image.fromarray(np.where(opacity>=2,opacity,0).astype(np.uint8)))
+    layers.append(("VestBowShade","Torso",272,"shade",shade))
     add("Neck","Throat",301,[(321,167),(362,166),(370,194),(384,206),(359,219),(328,219),(303,209),(316,191)],
         [([(323,168),(362,167),(361,196),(368,209),(344,219),(321,207)],(243,186,156,255))])
     add("CollarR","Torso",311,[(306,195),(324,185),(344,215),(334,228),(306,220),(301,210)])
@@ -279,7 +291,7 @@ def cut_parts(front,offset,dy):
             if not box:raise ValueError(name)
             im.crop(box).save(PARTS/(name+".png"))
             writer.writerow((name,group,order,mode,*box))
-            if mode!="bow":neutral.alpha_composite(im)
+            if mode not in {"bow","shade"}:neutral.alpha_composite(im)
         neutral.save(VERIFY/"parts-neutral.png")
 
 if __name__=="__main__":
