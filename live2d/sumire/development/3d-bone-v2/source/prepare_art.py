@@ -7,6 +7,8 @@ import math
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
+from palm_gesture import palm_plate
+
 ROOT=Path(__file__).resolve().parents[1]
 ART=ROOT/"art"
 PARTS=ROOT/"source"/"parts"
@@ -265,6 +267,7 @@ def cut_parts(front,offset,dy):
         layers.append(("Sleeve"+s,"Arm"+s,247,"normal",cut_sleeve(sleeve,s)))
         add("Cuff"+s,"Cuff"+s,251,cuff)
         add("Hand"+s,"Hand"+s,252,hand)
+    layers.append(("HandRPresent","HandR",252,"palm",palm_plate()))
     headpoly=[(239,10),(447,10),(453,192),(424,207),(381,212),(366,183),(352,175),(344,181),(332,178),
         (317,203),(288,211),(247,201),(232,168)]
     # The original glasses and visible face are kept within the same motion-facing
@@ -291,7 +294,7 @@ def cut_parts(front,offset,dy):
             if not box:raise ValueError(name)
             im.crop(box).save(PARTS/(name+".png"))
             writer.writerow((name,group,order,mode,*box))
-            if mode not in {"bow","shade"}:neutral.alpha_composite(im)
+            if mode not in {"bow","shade","palm"}:neutral.alpha_composite(im)
         neutral.save(VERIFY/"parts-neutral.png")
 
 if __name__=="__main__":

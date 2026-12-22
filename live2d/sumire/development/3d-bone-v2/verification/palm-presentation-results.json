@@ -1,0 +1,19 @@
+{
+  "baseline": "baae2c70",
+  "fps": 24,
+  "palm_frames": 109,
+  "full_body_regression_frames": 205,
+  "final_idle_pixel_difference": 0,
+  "max_lower_body_difference": 0,
+  "max_existing_motion_pixel_difference": 0,
+  "min_screen_left_margin": 20,
+  "core": {
+    "samples": 1081.0,
+    "sample_hz": 240.0,
+    "max_fixed_drawable_delta_px": 0.0,
+    "min_max_hand_opacity": 1.0,
+    "overlap_samples": 1.0,
+    "overlap_24fps": 0.0,
+    "open_palm_frames": 34.0
+  }
+}

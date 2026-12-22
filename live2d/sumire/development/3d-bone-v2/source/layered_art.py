@@ -14,7 +14,7 @@ with (PLATES/"layers.csv").open() as f:
 for name,_,_,mode,x,y,_,_ in rows:
     with Image.open(PLATES/(name+".png")) as im:
         layer=PixelLayer.frompil(im.convert("RGBA"),doc,name=name,top=int(y),left=int(x))
-        layer.visible=mode not in {"shade","entry","rise"} and not name.startswith(("HeadMid","HeadBow"))
+        layer.visible=mode not in {"shade","entry","rise","palm"} and not name.startswith(("HeadMid","HeadBow"))
 path=ROOT/"sumire-3d-bone-v2.psd"
 doc.save(path)
 check=PSDImage.open(path)

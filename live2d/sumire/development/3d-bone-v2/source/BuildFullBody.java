@@ -28,16 +28,17 @@ public final class BuildFullBody {
     static Path artDirectory;
     static final List<Float> WEIGHT=List.of(-1f,-.5f,0f,.5f,1f);
     static final List<Float> BOW=List.of(0f,.2f,.4f,.6f,.8f,1f);
+    static final List<Float> PRESENT=List.of(0f,.2f,.4f,.53f,.62f,.74f,.86f,1f);
     final CModelSource model=new CModelSource(NAME,false);
     final Map<String,Warp> warps=new LinkedHashMap<>();
     final List<CTextureAtlas> pages=new ArrayList<>();
     final ArrayList<String> tree=new ArrayList<>(List.of("id,type,parent,channels"));
     final Map<String,float[]> headVisibility=new HashMap<>();
-    CParameterSource weight,bow,rise;
+    CParameterSource weight,bow,rise,present;
     int tx=2048,ty=2048,row=0;
     record Sprite(String name,float x,float y,float scale,int w,int h) {}
     record Warp(CDeformerGuid guid,float x,float y,float w,float h) {}
-    record Pose(int weight,int bow,float x,float y,float angle,float[] xy) {}
+    record Pose(int weight,int bow,int present,float x,float y,float angle,float[] xy) {}
     record Group(String id,float x,float y,float w,float h,boolean pivot,int n,List<Pose> poses) {}
 
     CParameterSource parameter(String id,String label,float lo,float hi) {
@@ -55,11 +56,15 @@ public final class BuildFullBody {
         grid.getKeyformBindings().add(bind);
         return bind;
     }
-    KeyformGridAccessKey key(KeyformBindingSource w,KeyformBindingSource b,Pose pose) {
-        return new KeyformGridAccessKey(List.of(new KeyOnParameter(w,pose.weight),new KeyOnParameter(b,pose.bow)));
+    KeyformGridAccessKey key(KeyformBindingSource w,KeyformBindingSource b,KeyformBindingSource p,Pose pose) {
+        var coords=new ArrayList<>(List.of(new KeyOnParameter(w,pose.weight),new KeyOnParameter(b,pose.bow)));
+        if(p!=null)coords.add(new KeyOnParameter(p,pose.present));
+        return new KeyformGridAccessKey(coords);
     }
     void addGroup(Group group) {
         var root=model.getRootPart();
+        boolean palms=group.poses.stream().anyMatch(p->p.present>0);
+        String channels="WeightShift+GestureBow"+(palms?"+GesturePresent":"");
         CRotationDeformerSource pivot=null;
         if(group.pivot) {
             String id=group.id+"Pivot";
@@ -70,15 +75,16 @@ public final class BuildFullBody {
             pivot.setKeyformGridSource(grid);pivot.getKeyforms().clear();
             var wb=binding(grid,weight,WEIGHT);
             var bb=binding(grid,bow,BOW);
+            var pb=palms?binding(grid,present,PRESENT):null;
             for(var pose:group.poses) {
                 var form=new CRotationDeformerForm(pivot,null,pivot.getCoordType());
                 form.setOriginX(pose.x);form.setOriginY(pose.y);form.setAngle(pose.angle);form.setScale(1);
                 pivot.getKeyforms().add(form);
-                grid.getKeyformsOnGrid().add(new KeyformOnGrid(key(wb,bb,pose),form.getGuid()));
+                grid.getKeyformsOnGrid().add(new KeyformOnGrid(key(wb,bb,pb,pose),form.getGuid()));
             }
             root.addChild(pivot,root.getChildren().size());
             pivot.setUpdatedFlag();
-            tree.add(id+",rotation,root,WeightShift+GestureBow");
+            tree.add(id+",rotation,root,"+channels);
         }
         var d=new CWarpDeformerSource(model);
         d.setId(new CDeformerId(group.id));d.setLocalName(group.id);d.setRow(group.n);d.setCol(group.n);
@@ -89,6 +95,7 @@ public final class BuildFullBody {
         d.setKeyformGridSource(grid);d.getKeyforms().clear();
         var wb=binding(grid,weight,WEIGHT);
         var bb=binding(grid,bow,BOW);
+        var pb=palms?binding(grid,present,PRESENT):null;
         for(var pose:group.poses) {
             var form=new CWarpDeformerForm(d,null,pivot==null?CANVAS:LOCAL);
             float[] xy=pose.xy.clone();
@@ -101,11 +108,11 @@ public final class BuildFullBody {
             }
             form.setPositions(xy);form.setOpacity(1);
             d.getKeyforms().add(form);
-            grid.getKeyformsOnGrid().add(new KeyformOnGrid(key(wb,bb,pose),form.getGuid()));
+            grid.getKeyformsOnGrid().add(new KeyformOnGrid(key(wb,bb,pb,pose),form.getGuid()));
         }
         d.setUpdatedFlag();
         warps.put(group.id,new Warp(d.getGuid(),group.x,group.y,group.w,group.h));
-        tree.add(group.id+",warp,"+(pivot==null?"root":group.id+"Pivot")+",WeightShift+GestureBow");
+        tree.add(group.id+",warp,"+(pivot==null?"root":group.id+"Pivot")+","+channels);
     }
     float[] points(float l,float t,float w,float h,int rows,int cols) {
         float[] result=new float[2*(rows+1)*(cols+1)];
@@ -116,6 +123,17 @@ public final class BuildFullBody {
         return result;
     }
     void opacity(CArtMeshSource mesh,KeyformGridSource grid,String mode) {
+        if(mode.equals("palm")||mesh.getId().toString().equals("HandR")) {
+            boolean open=mode.equals("palm");
+            float boundary=.62f;
+            float near=open?boundary-.0011f:boundary+.0011f;
+            for(float k:new float[]{0f,near,boundary,1f})grid.addKey(k,present.getGuid());
+            for(var cell:grid.getKeyformsOnGrid()) {
+                float p=cell.a().a().get(0).getValue();
+                mesh.getKeyForm(cell.b()).setOpacity(open?(p>=boundary?1f:0f):(p<=boundary?1f:0f));
+            }
+            return;
+        }
         if(mode.equals("normal"))return;
         if(mode.equals("shade")) {
             grid.addKey(0f,bow.getGuid());
@@ -173,7 +191,20 @@ public final class BuildFullBody {
         opacity(mesh,grid,mode);
         mesh.setMeshUpdatedFlag__testImpl();
         boolean direction=mode.equals("entry")||mode.equals("rise");
-        tree.add(id+",mesh,"+target+(mode.equals("normal")?",":",GestureBow"+(direction?"+BowRise":"")));
+        String channel=id.equals("HandR")||mode.equals("palm")?"GesturePresent":
+            mode.equals("normal")?"":"GestureBow"+(direction?"+BowRise":"");
+        tree.add(id+",mesh,"+target+","+channel);
+    }
+    void readProjection(Path path,Map<String,List<Pose>> poses,boolean palms)throws Exception {
+        for(String line:Files.readAllLines(path)) {
+            String[] a=line.split(",");
+            int first=palms?4:3;
+            float[] xy=new float[a.length-first-3];
+            for(int i=0;i<xy.length;i++)xy[i]=Float.parseFloat(a[i+first+3]);
+            poses.computeIfAbsent(a[0],k->new ArrayList<>()).add(new Pose(
+                Integer.parseInt(a[1]),Integer.parseInt(a[2]),palms?Integer.parseInt(a[3]):0,
+                Float.parseFloat(a[first]),Float.parseFloat(a[first+1]),Float.parseFloat(a[first+2]),xy));
+        }
     }
     void build(Path work)throws Exception {
         artDirectory=work.resolve("source/parts");
@@ -181,14 +212,12 @@ public final class BuildFullBody {
         weight=parameter("ParamWeightShift","左右重心",-1,1);
         bow=parameter("ParamGestureBow","腰からのおじぎ",0,1);
         rise=parameter("ParamBowRise","おじぎから起き上がる",0,1);
+        present=parameter("ParamGesturePresent","右手で紹介",0,1);
         var poses=new LinkedHashMap<String,List<Pose>>();
-        for(String line:Files.readAllLines(work.resolve("source/projection.csv"))) {
-            String[] a=line.split(",");
-            float[] xy=new float[a.length-6];
-            for(int i=0;i<xy.length;i++)xy[i]=Float.parseFloat(a[i+6]);
-            poses.computeIfAbsent(a[0],k->new ArrayList<>()).add(new Pose(Integer.parseInt(a[1]),
-                Integer.parseInt(a[2]),Float.parseFloat(a[3]),Float.parseFloat(a[4]),Float.parseFloat(a[5]),xy));
-        }
+        readProjection(work.resolve("source/projection.csv"),poses,false);
+        readProjection(work.resolve("source/palm-projection.csv"),poses,true);
+        var keyOrder=Comparator.comparingInt(Pose::present).thenComparingInt(Pose::bow).thenComparingInt(Pose::weight);
+        for(var keys:poses.values())keys.sort(keyOrder);
         for(String line:Files.readAllLines(work.resolve("source/groups.csv"))) {
             var a=line.split(",");
             addGroup(new Group(a[0],Float.parseFloat(a[1]),Float.parseFloat(a[2]),

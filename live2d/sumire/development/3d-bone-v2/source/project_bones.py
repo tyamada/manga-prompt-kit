@@ -5,6 +5,7 @@ import json
 import math
 
 import numpy as np
+from palm_gesture import PALM_GROUPS, PALM_KEYS, PalmPose, bind_arm
 
 ROOT=Path(__file__).resolve().parents[1]
 VERIFY=ROOT/"verification"
@@ -32,6 +33,7 @@ CURVES={
 }
 
 RISE=((0,0),(6.27,0),(6.51,1),(7.92,1),(8.12,0),(8.5,0))
+PRESENT=((0,0),(.42,0),(1.17,.42),(1.72,1),(2.42,1),(3.04,.46),(3.85,0),(4.5,0))
 
 
 def json_write(path,data):
@@ -286,9 +288,8 @@ def params_at(time):
         vals.append(value)
     return vals
 
-def motion(refs=True):
+def write_motion(path,motion_curves,duration):
     curves=[]
-    motion_curves={**CURVES,"ParamBowRise":RISE}
     for name,knots in motion_curves.items():
         seg=list(knots[0])
         for (t,v),(u,w) in zip(knots,knots[1:]):
@@ -296,14 +297,20 @@ def motion(refs=True):
             seg.extend([1,round(t+gap,8),v,round(u-gap,8),w,u,w])
         curves.append({"Target":"Parameter","Id":name,"Segments":seg})
     n=sum(len(k)-1 for k in motion_curves.values())
-    json_write(RUN/"full-body-acceptance.motion3.json",{"Version":3,"Meta":{"Duration":8.5,"Fps":24,"Loop":False,
+    json_write(path,{"Version":3,"Meta":{"Duration":duration,"Fps":24,"Loop":False,
       "AreBeziersRestricted":True,"CurveCount":len(curves),"TotalSegmentCount":n,"TotalPointCount":len(curves)+3*n,
       "UserDataCount":0,"TotalUserDataSize":0},"Curves":curves})
+
+
+def motion(refs=True):
+    write_motion(RUN/"full-body-acceptance.motion3.json",{**CURVES,"ParamBowRise":RISE},8.5)
+    write_motion(RUN/"palm-presentation.motion3.json",{"ParamGesturePresent":PRESENT},4.5)
     if refs:
         pages=[p.name for p in sorted(RUN.glob("texture_*.png"))]
         if pages:
             json_write(RUN/(MODEL+".model3.json"),{"Version":3,"FileReferences":{"Moc":MODEL+".moc3","Textures":pages,
-               "Motions":{"FullBody":[{"File":"full-body-acceptance.motion3.json","FadeInTime":0,"FadeOutTime":0}]}}})
+               "Motions":{"FullBody":[{"File":"full-body-acceptance.motion3.json","FadeInTime":0,"FadeOutTime":0}],
+                          "Present":[{"File":"palm-presentation.motion3.json","FadeInTime":0,"FadeOutTime":0}]}}})
 
 def main():
     calibrated,arch,anchors=calibrate()
@@ -313,6 +320,8 @@ def main():
         g.append((name,l,t,w,h,rot,GRID))
     csv_write(SOURCE/"groups.csv",None,g)
     records=[]
+    palm_records=[]
+    palm=[PalmPose(bind_arm(),p) for p in PALM_KEYS[1:]]
     for bi,b in enumerate(B):
         for wi,w in enumerate(W):
             posed,core,hr,ar,hip_r,shift=solve(rest,calibrated,w,b)
@@ -326,7 +335,17 @@ def main():
                 angle=math.degrees(math.atan2(v[1],v[0]))-90
                 records.append((name,wi,bi,*(round(x,5) for x in c),round(angle,5),
                                 *(round(n,5) for point in points for n in point)))
+                if name in PALM_GROUPS:
+                    for pi,p in enumerate(palm,1):
+                        def drive(v):
+                            return fn(v)+p.delta(name,v)
+                        transformed=[drive((l+ww*x/n,t+hh*y/n)) for y in range(n+1) for x in range(n+1)]
+                        # Preserve the existing rotation origin. The presentation's
+                        # arm and wrist projections are in the child warp grid.
+                        palm_records.append((name,wi,bi,pi,*c.round(5),round(angle,5),
+                                             *(round(value,5) for v in transformed for value in v)))
     csv_write(SOURCE/"projection.csv",None,records)
+    csv_write(SOURCE/"palm-projection.csv",None,palm_records)
     rows=[]
     for f in range(205):
         t=f/24;w,b=params_at(t)

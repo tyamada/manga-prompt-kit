@@ -9,6 +9,7 @@
 肩口に残った袖の二重輪郭は、胸と袖の素材の切り分けと袖付けの変形を調整した。[肩と袖のコマ送り比較](bow-shoulders-review.md)
 最深部の腕の後傾、胸の奥行き、カーディガンとスカートの曲線は[礼の全身シルエット比較](bow-silhouette-review.md)にまとめた。
 入りと起き上がりの[追加原画と登録座標](art/bow-intermediates.md)を用意し、[頭部を入れたリグとCoreの比較](bow-intermediate-rig-review.md)を記録した。
+次の動作は[右手を返して紹介するモーション](palm-presentation-review.md)。既存の全身確認モーションと別に再生できる。
 
 ## 新規原画と再計測
 
@@ -30,7 +31,7 @@
 
 [全身と骨格の比較試写](verification/fullbody-contact-review.mp4)の左はCore描画、右は同じ正面視点の骨格投影と床線。動作時間は8.5秒。 [全身コマ画像](verification/fullbody-keyframes.jpg) ／ [骨格と接地](verification/bone-contact-comparison.jpg) ／ [検証集計](verification/contact-results.json) ／ [全コマの投影座標](verification/bone-projection-frames.csv)
 
-この初回版では顔・眼鏡・髪を頭部の絵として動かし、指の骨格は計算しているが、個別の指リグや表情・呼吸・手振り・掌返しは未実装。頭部の切り替えと再検証の範囲は[おじぎの上半身修正](bow-upper-revision.md)を参照。ViewerとVTube Studioの実機再生は未検証。設計書にある87デフォーマ・125基本レイヤーは、全動作と顔リグを含めた制作案。
+この版では顔・眼鏡・髪を頭部の絵として動かす。個別の指リグ、表情、呼吸、手振りは未実装。頭部の切り替えと再検証の範囲は[おじぎの上半身修正](bow-upper-revision.md)を参照。ViewerとVTube Studioの実機再生は未検証。設計書にある87デフォーマ・125基本レイヤーは、全動作と顔リグを含めた制作案。
 
 ## 再生成
 
