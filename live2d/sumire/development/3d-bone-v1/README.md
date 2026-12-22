@@ -10,11 +10,11 @@
 
 3方向を512×1024に切り出し、床をY=990で統一。斜めの奥靴は初稿で手前より3 px高かったため、足首より下で接地を合わせた。正面の右・左、斜めの右・左、横で見える左はすべて靴裏Y=990。横の右足は遮蔽として記録した。[重ね合わせ](verification/joint-overlay.png) ／ [関節と靴の座標CSV](verification/joints.csv)
 
-新規正面画から固定下半身、右上腕袖・前腕袖・カフス・待機手、胸元・左腕、首、顔・眼鏡・髪を分割した。掌返し用の3姿勢は別の新規手原画から切り出し、待機手と同じ手首座標へ揃えた。袖と首の裏には試作用の補描を置いた。PSDの待機手以外の手素材は、待機合成時に非表示。[パーツ画像と配置](source/parts/layers.csv) ／ [待機再合成](verification/parts-neutral.png)
+新規正面画から固定下半身、右袖・カフス・待機手、胸元・左腕、首、顔・眼鏡・髪を分割した。掌返し用の3姿勢は別の新規手原画から切り出し、待機手と同じ手首座標へ揃えた。首の裏には試作用の補描を置いた。PSDの待機手以外の手素材は、待機合成時に非表示。[パーツ画像と配置](source/parts/layers.csv) ／ [待機再合成](verification/parts-neutral.png)
 
 ## 試作リグ
 
-回転デフォーマ4個、ワープデフォーマ6個、ArtMesh 44個（うち手37枚）。肩・肘・手首の回転は親子で連動する。前腕の軸を奥行き方向へ傾けて、正面投影の短縮率を計算した。前腕袖とカフスのワープ、手首の基準位置には同じ短縮率を使い、袖の厚みと掌の幅はワープで補間する。前腕の3D長は6つの姿勢キーで120.4201 px相当。奥行きとひねりは試作の設定値で、人体や横原画からの実測ではない。[キーと投影座標](verification/palm-bone-keys.csv) ／ [デフォーマの親子関係](verification/deformer-tree.csv)
+回転デフォーマ4個、ワープデフォーマ6個、ArtMesh 43個（うち手37枚）。肩・肘・手首の回転は親子で連動する。前腕の軸を奥行き方向へ傾けて、正面投影の短縮率を計算した。前腕袖とカフスのワープ、手首の基準位置には同じ短縮率を使い、袖の厚みと掌の幅はワープで補間する。前腕の3D長は6つの姿勢キーで120.4201 px相当。奥行きとひねりは試作の設定値で、人体や横原画からの実測ではない。[キーと投影座標](verification/palm-bone-keys.csv) ／ [デフォーマの親子関係](verification/deformer-tree.csv)
 
 | パラメータ | 既定値 | 試作範囲と用途 |
 | --- | --- | --- |
@@ -44,9 +44,24 @@
 
 [同じ全身画角の前後動画](verification/palm-before-after.mp4) ／ [全身のコマ比較](verification/palm-before-after-full-frames.jpg) ／ [1.250〜1.458秒の指先](verification/palm-before-after-outbound.png) ／ [3.167〜3.375秒の指先](verification/palm-before-after-return.png) ／ [コマごとのアルファと袖口の測定](verification/palm-alpha-comparison.csv) ／ [集計](verification/palm-revision-results.json)
 
+## 肘の内側の輪郭修正
+
+比較元は `887815b6` のモデル。採用した新規正面原画から、肘の内側の濃い縁と影を取り直した。上腕袖と前腕袖を1枚の右袖 `SleeveR` にまとめ、`SleeveJoinR` で肘を丸く曲げる。原画の輪郭と布の影が同じ変形を受ける構成にし、ベスト側に残っていた袖の切れ端は胸元のレイヤーから除いた。袖口は前腕の投影に追従し、手首・掌返しのモーション曲線は比較元と同じ。
+
+512×1024の固定全身画角、24 fps、終点込み109コマで比較した。動画の左は正面原画、中は修正前、右は修正後。左は静止の参照で、動作中の右袖の形と内縁の連続性は、修正前後のコマで確認した。Editor 5.3.05でもCMO3を再読込し、掌返しの0→約0.5→1→0を操作した。
+
+| 確認箇所 | 結果 |
+| --- | --- |
+| 待機時の肘の濃い縁・影 | 比較範囲で原画から欠けていたほぼ不透明な画素は88→0。うち暗い縁と影は25→0。分割パーツの再合成とCore描画で確認。 |
+| 掌返しの途中 | 入りの1.250〜1.458秒、戻りの3.250〜3.458秒を1コマずつ比較。肘をまたぐ外形をつなぎ、胸元付近に残っていた袖の二重線を解消。Coreで別々に離れた袖の島は0。 |
+| 袖口・手首 | 袖とカフスの不透明部は全コマで重なり、修正後の最小重なりは147 px（修正前191 px）。手とカフスの最小重なりは前後とも109 px。全コマで手のアルファ差0。手・カフス・下半身の頂点は1,001入力で差0。 |
+| 靴底と待機復帰 | 靴を含む領域は全コマでRGB差0。修正後の開始・終了の全身もRGB差0。 |
+
+[原画・修正前・修正後の全身動画](verification/elbow-before-after.mp4) ／ [同じ全身画角のコマ一覧](verification/elbow-before-after-full-frames.jpg) ／ [待機時の原画と濃い縁の対照](verification/elbow-original-edge-detail.png) ／ [掌返しの入り](verification/elbow-palm-outbound-frames.png) ／ [戻り](verification/elbow-palm-return-frames.png) ／ [フレーム別集計](verification/elbow-continuity-frames.csv) ／ [検証結果](verification/elbow-revision-results.json)
+
 ## 採用設定画とボーン・パーツの比較
 
-採用設定画は全身正面v03。左右中央と靴底を揃え、頭頂から床までが新規モデルと同じ高さになるよう縮尺を合わせた。長さ・幅は512×1024の画面上の投影値、角度は画面下向きを0°とした目安。関節と指の付け根は原画上で読み取れる位置を手で指定した。動作時の3Dの奥行きやひねりは正面設定画では測れない。
+この節は肘の修正前（モデル `939e7acf`）の比較。採用設定画は全身正面v03。左右中央と靴底を揃え、頭頂から床までが新規モデルと同じ高さになるよう縮尺を合わせた。長さ・幅は512×1024の画面上の投影値、角度は画面下向きを0°とした目安。関節と指の付け根は原画上で読み取れる位置を手で指定した。動作時の3Dの奥行きやひねりは正面設定画では測れない。
 
 | 右腕の区間 | 長さ 設定画→試作 | 角度 設定画→試作 | 試作の位置差 |
 | --- | ---: | ---: | --- |
@@ -76,4 +91,6 @@
 3. [BuildSumireBone.java](source/BuildSumireBone.java)をJDK 17以降とCubism Editor 5.3.05の `app/lib/*` および `app/lib/jogl/*` でコンパイルする。作業用ディレクトリに移り、Editor付属Javaで `sumire.bone.BuildSumireBone` にこのモデルフォルダーを渡す。クラスパスはコンパイル出力、`Live2D_Cubism.jar`、その他のJARの順とし、ネイティブライブラリの参照先に `app/dll64` と `app/dll64/windows-amd64` を指定する。CMO3を新規保存し、読み直してMOC3とテクスチャを生成する。
 4. [既存のCore描画ツール](../independent-fullbody-v1/tools/RenderSumireCore.java)を作業用コピーに取り、サイズを512×1024、テクスチャパスをランタイム直下の `texture_%d.png` に設定する。24 fpsで掌返し109コマと顔・首・胸55コマを描画し、[review.py](source/review.py)に各フレームフォルダーを渡す。
 
-5. 前版 `5bfc2c36`と修正版を同じ条件でCore描画し、[AuditPalmHands.java](source/AuditPalmHands.java)で頂点位置・手のアルファ・袖口との重なりを測定する。[compare_palm.py](source/compare_palm.py)でコマ比較と集計、[compare_setting.py](source/compare_setting.py)で採用設定画との比較を生成する。
+5. 前版 `5bfc2c36`と掌返しの輪郭修正版 `939e7acf` を同じ条件でCore描画し、[AuditPalmHands.java](source/AuditPalmHands.java)で頂点位置・手のアルファ・袖口との重なりを測定する。[compare_palm.py](source/compare_palm.py)でコマ比較と集計、[compare_setting.py](source/compare_setting.py)で採用設定画との比較を生成する。
+
+6. 肘の修正前 `887815b6` と現行版を同条件で描画し、[AuditElbowSleeve.java](source/AuditElbowSleeve.java)で袖とカフスの重なり、手のアルファ、頂点を比較する。[compare_elbow.py](source/compare_elbow.py)に修正前後の連続コマ、修正前のパーツ再合成画像を置いた作業先を渡し、3列の比較画像と集計を作る。

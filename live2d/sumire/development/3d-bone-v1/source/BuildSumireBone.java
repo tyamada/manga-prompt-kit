@@ -120,6 +120,33 @@ public final class BuildSumireBone {
     }
     float clamp(float n){return Math.max(0,Math.min(1,n));}
 
+    float[] bendSleeve(float x,float y,float ex,float ey,float vx,float vy,Bone bone) {
+        if(bone.elbow==0)return new float[]{x,y};
+        double length=Math.hypot(vx,vy);
+        double ux=vx/length,uy=vy/length,nx=-uy,ny=ux;
+        double along=(x-ex)*ux+(y-ey)*uy,cross=(x-ex)*nx+(y-ey)*ny;
+        double theta=Math.toRadians(bone.elbow),cos=Math.cos(theta),sin=Math.sin(theta);
+        double radius=42;
+        double trim=radius*Math.tan(theta/2);
+        if(along<=-trim)return new float[]{x,y};
+        double slope=bone.scale;
+        if(along>=trim/slope){
+            // Cuff remains on ForearmVolumeR. Match that transform in the overlap.
+            double projected=along/length;
+            double width=Math.sin(Math.toRadians(bone.twist))*.11;
+            double taper=clamp((float)projected*2)*clamp((float)((1.2-projected)*3));
+            double flex=cross*(1+width*taper);
+            double px=slope*along*ux+flex*nx,py=slope*along*uy+flex*ny;
+            return new float[]{ex+(float)(px*cos-py*sin),ey+(float)(px*sin+py*cos)};
+        }
+        // Fillet the sleeve through the elbow. The inner and outer edges are
+        // offsets of the same circular centerline, with no pivot at the cut.
+        double t=(along+trim)/(trim+trim/slope);
+        double a=t*theta,sa=Math.sin(a),ca=Math.cos(a);
+        double du=-trim+(radius-cross)*sa,dn=radius-(radius-cross)*ca;
+        return new float[]{ex+(float)(du*ux+dn*nx),ey+(float)(du*uy+dn*ny)};
+    }
+
     void rig(Path work)throws Exception {
         var jointsCsv=Files.readAllLines(work.resolve("verification/joints.csv"));
         Map<String,float[]> landmarks=new HashMap<>();
@@ -152,15 +179,10 @@ public final class BuildSumireBone {
         warp("Throat","Chest",220,143,76,81,pitch,pitchKeys,(x,y,v)->
             new float[]{x,y-v*.24f*clamp((208-y)/35)});
         rotate("ArmR","Chest",s[0],s[1],present,keys,v->new Transform(0,0,trajectory.get(v).shoulder));
-        warp("UpperClothR","ArmR",122,196,96,179,present,keys,(x,y,v)->{
-            float weight=clamp((y-e[1]+29)/53);
-            double angle=Math.toRadians(trajectory.get(v).elbow*weight*.54f);
-            float ax=x-e[0],ay=y-e[1];
-            return new float[]{e[0]+(float)(ax*Math.cos(angle)-ay*Math.sin(angle)),
-                               e[1]+(float)(ax*Math.sin(angle)+ay*Math.cos(angle))};
-        });
         rotate("ElbowR","ArmR",e[0],e[1],present,keys,v->new Transform(0,0,trajectory.get(v).elbow));
         float vx=w[0]-e[0],vy=w[1]-e[1],length2=vx*vx+vy*vy;
+        warp("SleeveJoinR","ArmR",90,201,130,245,present,keys,(x,y,v)->
+            bendSleeve(x,y,e[0],e[1],vx,vy,trajectory.get(v)));
         warp("ForearmVolumeR","ElbowR",84,316,104,151,present,keys,(x,y,v)->{
             var bone=trajectory.get(v);
             float projected=((x-e[0])*vx+(y-e[1])*vy)/length2;

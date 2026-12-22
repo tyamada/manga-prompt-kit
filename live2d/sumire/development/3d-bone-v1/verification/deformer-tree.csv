@@ -4,14 +4,13 @@ rotation,HeadRoll,Chest,ParamAngleZ
 warp,FaceXY,HeadRoll,ParamAngleY
 warp,Throat,Chest,ParamAngleY
 rotation,ArmR,Chest,ParamGesturePresent
-warp,UpperClothR,ArmR,ParamGesturePresent
 rotation,ElbowR,ArmR,ParamGesturePresent
+warp,SleeveJoinR,ArmR,ParamGesturePresent
 warp,ForearmVolumeR,ElbowR,ParamGesturePresent
 rotation,WristR,ElbowR,ParamGesturePresent
 warp,PalmPlaneR,WristR,ParamGesturePresent
 mesh,Ground,root,
-mesh,UpperSleeveR,UpperClothR,
-mesh,ForeSleeveR,ForearmVolumeR,
+mesh,SleeveR,SleeveJoinR,
 mesh,HandRest,PalmPlaneR,ParamGesturePresent
 mesh,CuffR,ForearmVolumeR,
 mesh,ChestCloth,Chest,
