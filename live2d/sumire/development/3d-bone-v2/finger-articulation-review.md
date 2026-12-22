@@ -26,6 +26,6 @@
 
 - 右・左の5指を、掌返しの入力0・0.62・1で正負の端まで単独入力した計60条件で、操作対象の頂点が動いた。ほかの指と、掌・袖口・腕・靴の検査頂点の移動は0 pxだった。
 - 固定した正面画角で24 fps・109コマを比較した。Y=560から床までの修正前後のRGB差は0画素。終了時の全身は冒頭とRGB差0画素で待機に戻った。240 Hz・1,081点の靴の検査頂点も移動0 pxだった。
-- Cubism Editor 5.3.05のライブラリで50デフォーマ・219 ArtMeshのCMO3を再読み込みして、SDK 5.0で書き出した。Editor画面、Viewer、VTube Studioでの再生は未確認。
+- Cubism Editor 5.3.05のライブラリで50デフォーマ・219 ArtMeshのCMO3を再読み込みして、SDK 5.0で書き出した。Editor画面とViewerでの再生は未確認。Windows Steam版VTube Studioでは掌返しと左右各指の単独動作を固定画角で再生した。[VTube Studioの検証記録と収録](verification/vts-fingers-review.md)を参照。
 
 [個別操作の測定CSV](verification/finger-control-isolation.csv) ／ [検証集計](verification/finger-articulation-results.json) ／ [編集用CMO3](source/sumire-3d-bone-v2.cmo3) ／ [分割PSD](source/sumire-3d-bone-v2.psd) ／ [ランタイム](runtime/sumire-3d-bone-v2.model3.json)
