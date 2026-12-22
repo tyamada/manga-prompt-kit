@@ -1,0 +1,289 @@
+"""Recalibrate the new drawing and project the full bone model into Cubism keys."""
+from pathlib import Path
+import csv
+import json
+import math
+
+import numpy as np
+
+ROOT=Path(__file__).resolve().parents[1]
+VERIFY=ROOT/"verification"
+SOURCE=ROOT/"source"
+RUN=ROOT/"runtime"
+MODEL="sumire-3d-bone-v2"
+W=(-1,-.5,0,.5,1)
+B=(0,.2,.4,.6,.8,1)
+CENTER,FLOOR=256,990
+GRID=8
+GROUPS={
+ "Torso":(151,180,211,254,1), "Belt":(154,379,204,58,1),
+ "Throat":(209,147,96,76,1), "Head":(132,0,241,221,1),
+ "Skirt":(122,387,270,190,1),
+ "ArmR":(80,192,146,264,1), "ArmL":(308,192,137,264,1),
+ "CuffR":(79,408,75,61,1), "CuffL":(371,408,70,61,1),
+ "HandR":(58,445,73,116,1), "HandL":(382,443,67,119,1),
+ "ThighR":(147,441,117,252,1), "ThighL":(252,441,118,253,1),
+ "ShinR":(163,634,91,318,1), "ShinL":(252,634,94,318,1),
+ "FootR":(179,909,79,90,1), "FootL":(252,909,79,90,1),
+}
+CURVES={
+ "ParamWeightShift":[(0,0),(.45,0),(1.25,-1),(1.7,-1),(2.55,0),(3.35,1),(3.8,1),(4.65,0),(8.5,0)],
+ "ParamGestureBow":[(0,0),(4.85,0),(5.55,.53),(6.12,1),(6.62,1),(7.38,.44),(8.12,0),(8.5,0)],
+}
+
+def json_write(path,data):
+    path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf8",newline="\n")
+
+def csv_write(path,head,lines):
+    with path.open("w",newline="",encoding="utf8") as f:
+        writer=csv.writer(f,lineterminator="\n")
+        if head:writer.writerow(head)
+        writer.writerows(lines)
+
+def rx(a):
+    a=math.radians(a)
+    c,s=math.cos(a),math.sin(a)
+    return np.array([[1,0,0],[0,c,-s],[0,s,c]])
+
+def rz(a):
+    a=math.radians(a)
+    c,s=math.cos(a),math.sin(a)
+    return np.array([[c,-s,0],[s,c,0],[0,0,1]])
+
+def xy(v):
+    return np.array([v[0]+CENTER,FLOOR-v[1]])
+
+def coord(x,y,z=0):
+    return np.array([x-CENTER,FLOOR-y,z],dtype=float)
+
+def fk(calibrated):
+    rest={}
+    for node in calibrated:
+        rest[node["id"]]=np.array(node["bind_px"])
+    return rest
+
+def calibrate():
+    arch=json.loads((ROOT/"rig-structure.json").read_text(encoding="utf8"))
+    anchors=json.loads((VERIFY/"measured-anchors.json").read_text(encoding="utf8"))
+    front=anchors["front"]
+    profile=anchors["side"]
+    height=FLOOR-front["crown"][1]
+    result=[]
+    positions={}
+    for row in arch["bones"]:
+        name=row["id"]
+        parent=row["parent"]
+        seed=np.array(row["bind"],dtype=float)*height
+        z_name=name[:-1]+"L" if name.endswith("R") else name
+        found=profile.get(z_name)
+        z=(profile["pelvis"][0]-found[0]) if found else seed[2]
+        if name=="world":
+            pos=np.zeros(3)
+        elif name in front:
+            pos=coord(*front[name],z)
+        elif name.startswith(("footBall","toe")):
+            side=name[-1]
+            anchor="frontSole"+side
+            pos=coord(front[anchor][0],FLOOR-(10 if name.startswith("toe") else 21),
+                      (profile["pelvis"][0]-profile["frontSoleL"][0])+(13 if name.startswith("toe") else -8))
+        elif parent:
+            base=np.array(next(n["bind"] for n in arch["bones"] if n["id"]==parent))*height
+            pos=positions[parent]+seed-base
+        else:
+            pos=seed
+        if name.startswith("knee"):
+            # Side-view depth uncertainty is resolved with a slight forward bend.
+            pos[2]+=19
+        positions[name]=pos
+        source="front marked + opposite-side depth estimate" if name.endswith("R") and name in front and found else                 "front and profile marked" if name in front and found else "front marked; depth estimated" if name in front else                 "floor/sole registration" if name.startswith(("footBall","toe")) or name=="world" else "provisional local offset"
+        if name.startswith("knee"):source+="; forward knee-pole calibration"
+        result.append({"id":name,"parent":parent,"bind_px":pos.round(6).tolist(),"basis":source,
+                       "bone_length_px":round(float(np.linalg.norm(pos-positions[parent])),6) if parent else 0})
+    json_write(VERIFY/"recalibrated-skeleton.json",{"height_px":height,"floor_y":FLOOR,
+        "coordinate_conversion":"world [image_x-256,990-image_y,depth toward camera]",
+        "joints":result})
+    return result,arch,anchors
+
+def knee_ik(h,a,L1,L2,preferred):
+    v=a-h;d=float(np.linalg.norm(v))
+    if not abs(L1-L2)<d<L1+L2:raise ValueError(f"Unreachable floor target {d} for {L1}+{L2}")
+    v=v/d
+    axial=(L1*L1-L2*L2+d*d)/(2*d)
+    pole=preferred-v*np.dot(preferred,v)
+    pole=pole/np.linalg.norm(pole)
+    return h+axial*v+math.sqrt(max(0,L1*L1-axial*axial))*pole
+
+def solve(rest,calibrated,w,b):
+    posed={}
+    r=rz(-5*w)@rx(41*b)
+    head_r=rz(-5*w)@rx(53*b)
+    arm_r=rz(-4*w)@rx(9*b)
+    hip_r=rz(-5*w)
+    shift=np.array([32*w,-8*abs(w)-20*b,-37*b],float)
+    pivot=rest["pelvis"]
+    def core(p,t=1):
+        rr=rz(-5*w*t)@rx(41*b*t)
+        return pivot+shift+rr@(p-pivot)
+    for row in calibrated:
+        name=row["id"]
+        if name=="world":posed[name]=rest[name].copy()
+        elif name in {"pelvis","lumbar","chest","neck","head","jaw","eyeR","eyeL"}:
+            if name in {"jaw","eyeR","eyeL"}:
+                posed[name]=posed["head"]+head_r@(rest[name]-rest["head"])
+            elif name=="head":
+                posed[name]=posed["neck"]+head_r@(rest[name]-rest["neck"])
+            elif name=="pelvis":
+                posed[name]=pivot+shift
+            else:
+                posed[name]=core(rest[name])
+        elif name.startswith("clavicle") or name.startswith("shoulder"):
+            posed[name]=core(rest[name])
+        elif name.startswith("hip"):
+            posed[name]=pivot+shift+hip_r@(rest[name]-pivot)
+        elif name.startswith("knee"):
+            s=name[-1]
+            h,k,a=(rest[t+s] for t in ("hip","knee","ankle"))
+            if w==0 and b==0:posed[name]=k.copy()
+            else:
+                v=a-h
+                pole=k-h-v*np.dot(k-h,v)/np.dot(v,v)
+                posed[name]=knee_ik(posed["hip"+s],a,np.linalg.norm(k-h),np.linalg.norm(a-k),pole)
+        elif name.startswith(("ankle","footBall","toe")):
+            posed[name]=rest[name].copy()
+        else:
+            p=row["parent"]
+            posed[name]=posed[p]+arm_r@(rest[name]-rest[p])
+    return posed,core,head_r,arm_r,hip_r,shift
+
+def segment_map(v,a,b,p,q,preserve_width=True):
+    u=b-a
+    length=np.linalg.norm(u)
+    uu=u/length
+    normal=np.array([-uu[1],uu[0]])
+    vv=q-p
+    ratio=np.linalg.norm(vv)/length
+    dd=vv/np.linalg.norm(vv)
+    nn=np.array([-dd[1],dd[0]])
+    d=v-a
+    return p+dd*np.dot(d,uu)*ratio+nn*np.dot(d,normal)*(1 if preserve_width else ratio)
+
+def smooth(x):
+    x=min(1,max(0,x))
+    return x*x*(3-2*x)
+
+def mapping(group,v,rest,posed,core,hr,ar,hip_r,shift,w,b):
+    point=np.array(v,dtype=float)
+    if group in {"Torso","Throat"}:
+        if group=="Throat":
+            return xy(posed["neck"]+hr@(coord(*point,rest["neck"][2]+20)-rest["neck"]))
+        return xy(core(coord(*point,rest["chest"][2]+18)))
+    if group=="Head":
+        center=xy(rest["head"])
+        target=xy(posed["head"])
+        d=point-center
+        scale=1-.23*b if group=="Head" else 1-.035*b
+        roll=rz(-5*w)[:2,:2]
+        # The alternate drawing is already foreshortened. Keep its crown and chin registered.
+        return target+roll@np.array([d[0]*(1+.025*b),d[1]*scale])+[0,5*b if group=="HeadBow" else 0]
+    if group in {"Belt","Skirt"}:
+        origin=rest["pelvis"]
+        p=coord(*point,8)
+        t=smooth((point[1]-415)/140) if group=="Skirt" else 0
+        q=origin+shift+hip_r@(p-origin)
+        side=-abs(w) if point[0]<=CENTER else abs(w)
+        q[0]+=-7*w*t
+        q[1]+=t*(-3*b+side*2)
+        return xy(q)
+    s=group[-1]
+    kind=group[:-1]
+    if kind=="Foot":return point
+    if kind=="Arm":
+        a,e,k=(xy(rest[t+s]) for t in ("shoulder","elbow","wrist"))
+        p,q,r=(xy(posed[t+s]) for t in ("shoulder","elbow","wrist"))
+        u=segment_map(point,a,e,p,q)
+        f=segment_map(point,e,k,q,r)
+        t=smooth((point[1]-e[1]+21)/42)
+        return (1-t)*u+t*f
+    if kind in {"Hand","Cuff"}:
+        a=rest["wrist"+s]
+        q=posed["wrist"+s]
+        return xy(q+ar@(coord(*point,a[2])-a))
+    if kind in {"Thigh","Shin"}:
+        bones=("hip","knee") if kind=="Thigh" else ("knee","ankle")
+        a,k=(xy(rest[t+s]) for t in bones)
+        u,v=(xy(posed[t+s]) for t in bones)
+        q=segment_map(point,a,k,u,v)
+        # Upper/lower leg positions share the knee. Below the ankle the sock
+        # meets the fixed loafers, so the local deformation fades into floor space.
+        if kind=="Shin":
+            t=smooth((point[1]-875)/55)
+            q=q*(1-t)+point*t
+        return q
+    raise ValueError(group)
+
+def params_at(time):
+    vals=[]
+    for curve in CURVES.values():
+        value=curve[-1][1]
+        for (a,x),(b,y) in zip(curve,curve[1:]):
+            if time<=b:
+                value=x+(y-x)*smooth((time-a)/(b-a))
+                break
+        vals.append(value)
+    return vals
+
+def motion(refs=True):
+    curves=[]
+    for name,knots in CURVES.items():
+        seg=list(knots[0])
+        for (t,v),(u,w) in zip(knots,knots[1:]):
+            gap=(u-t)/3
+            seg.extend([1,round(t+gap,8),v,round(u-gap,8),w,u,w])
+        curves.append({"Target":"Parameter","Id":name,"Segments":seg})
+    n=sum(len(k)-1 for k in CURVES.values())
+    json_write(RUN/"full-body-acceptance.motion3.json",{"Version":3,"Meta":{"Duration":8.5,"Fps":24,"Loop":False,
+      "AreBeziersRestricted":True,"CurveCount":2,"TotalSegmentCount":n,"TotalPointCount":2+3*n,
+      "UserDataCount":0,"TotalUserDataSize":0},"Curves":curves})
+    if refs:
+        pages=[p.name for p in sorted(RUN.glob("texture_*.png"))]
+        if pages:
+            json_write(RUN/(MODEL+".model3.json"),{"Version":3,"FileReferences":{"Moc":MODEL+".moc3","Textures":pages,
+               "Motions":{"FullBody":[{"File":"full-body-acceptance.motion3.json","FadeInTime":0,"FadeOutTime":0}]}}})
+
+def main():
+    calibrated,arch,anchors=calibrate()
+    rest=fk(calibrated)
+    g=[]
+    for name,(l,t,w,h,rot) in GROUPS.items():
+        g.append((name,l,t,w,h,rot,GRID))
+    csv_write(SOURCE/"groups.csv",None,g)
+    records=[]
+    for bi,b in enumerate(B):
+        for wi,w in enumerate(W):
+            posed,core,hr,ar,hip_r,shift=solve(rest,calibrated,w,b)
+            for name,l,t,ww,hh,rot,n in g:
+                fn=lambda p:mapping(name,p,rest,posed,core,hr,ar,hip_r,shift,w,b)
+                points=[fn((l+ww*x/n,t+hh*y/n)) for y in range(n+1) for x in range(n+1)]
+                c=fn((l+ww/2,t+hh/2))
+                start=fn((l+ww/2,t+hh/2-15))
+                end=fn((l+ww/2,t+hh/2+15))
+                v=end-start
+                angle=math.degrees(math.atan2(v[1],v[0]))-90
+                records.append((name,wi,bi,*(round(x,5) for x in c),round(angle,5),
+                                *(round(n,5) for point in points for n in point)))
+    csv_write(SOURCE/"projection.csv",None,records)
+    rows=[]
+    for f in range(205):
+        t=f/24;w,b=params_at(t)
+        posed,*_=solve(rest,calibrated,w,b)
+        for k,world in posed.items():
+            x,y=xy(world)
+            base=rest[k]
+            parent=next(j["parent"] for j in calibrated if j["id"]==k)
+            delta=np.linalg.norm(world-posed[parent])-np.linalg.norm(base-rest[parent]) if parent else 0
+            rows.append((f,round(t,6),round(w,6),round(b,6),k,round(x,5),round(y,5),round(world[2],5),round(delta,6)))
+    csv_write(VERIFY/"bone-projection-frames.csv",("frame","seconds","weight","bow","joint","screen_x","screen_y","z","parent_distance_error_px"),rows)
+    motion()
+
+if __name__=="__main__":
+    main()

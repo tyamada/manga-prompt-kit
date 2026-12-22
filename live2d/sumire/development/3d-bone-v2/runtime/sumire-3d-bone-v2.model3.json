@@ -1,0 +1,18 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "sumire-3d-bone-v2.moc3",
+    "Textures": [
+      "texture_0.png"
+    ],
+    "Motions": {
+      "FullBody": [
+        {
+          "File": "full-body-acceptance.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  }
+}

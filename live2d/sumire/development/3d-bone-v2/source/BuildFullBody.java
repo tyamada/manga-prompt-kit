@@ -1,0 +1,267 @@
+package sumire.v2;
+
+import com.live2d.cubism.doc.model.CModelSource;
+import com.live2d.cubism.doc.model.deformer.rotation.*;
+import com.live2d.cubism.doc.model.deformer.warp.*;
+import com.live2d.cubism.doc.model.drawable.artMesh.*;
+import com.live2d.cubism.doc.model.exporter.*;
+import com.live2d.cubism.doc.model.extension.textureInput.*;
+import com.live2d.cubism.doc.model.id.*;
+import com.live2d.cubism.doc.model.interpolator.*;
+import com.live2d.cubism.doc.model.param.CParameterSource;
+import com.live2d.cubism.doc.model.texture.modelImage.CModelImage;
+import com.live2d.cubism.doc.model.texture.textureAtlas.CTextureAtlas;
+import com.live2d.doc.CoordType;
+import com.live2d.graphics.CImageResource;
+import com.live2d.graphics3d.editableMesh.*;
+import com.live2d.type.*;
+import java.awt.geom.AffineTransform;
+import java.awt.image.BufferedImage;
+import java.io.File;
+import java.nio.file.*;
+import java.util.*;
+import javax.imageio.ImageIO;
+
+public final class BuildFullBody {
+    static final String NAME="sumire-3d-bone-v2";
+    static final CoordType CANVAS=new CoordType("Canvas"), LOCAL=new CoordType("DeformerLocal");
+    static Path artDirectory;
+    static final List<Float> WEIGHT=List.of(-1f,-.5f,0f,.5f,1f);
+    static final List<Float> BOW=List.of(0f,.2f,.4f,.6f,.8f,1f);
+    final CModelSource model=new CModelSource(NAME,false);
+    final Map<String,Warp> warps=new LinkedHashMap<>();
+    final List<CTextureAtlas> pages=new ArrayList<>();
+    final ArrayList<String> tree=new ArrayList<>(List.of("id,type,parent,channels"));
+    final Map<String,float[]> headVisibility=new HashMap<>();
+    CParameterSource weight,bow;
+    int tx=2048,ty=2048,row=0;
+    record Sprite(String name,float x,float y,float scale,int w,int h) {}
+    record Warp(CDeformerGuid guid,float x,float y,float w,float h) {}
+    record Pose(int weight,int bow,float x,float y,float angle,float[] xy) {}
+    record Group(String id,float x,float y,float w,float h,boolean pivot,int n,List<Pose> poses) {}
+
+    CParameterSource parameter(String id,String label,float lo,float hi) {
+        var set=model.getParameterSourceSet();
+        var p=new CParameterSource(new CParameterId(id),label,lo,hi,0,"",
+            new CParameterGuid(UUID.randomUUID()),CParameterSource.Type.NORMAL);
+        set.add(p,set.getGuidMap().size());
+        return p;
+    }
+    KeyformBindingSource binding(KeyformGridSource grid,CParameterSource p,List<Float> keys) {
+        var bind=new KeyformBindingSource(grid);
+        bind.setParameterGuid(p.getGuid());
+        bind.setKeys(new ArrayList<>(keys));
+        bind.setInterpolationType(InterpolationType.LINEAR);
+        grid.getKeyformBindings().add(bind);
+        return bind;
+    }
+    KeyformGridAccessKey key(KeyformBindingSource w,KeyformBindingSource b,Pose pose) {
+        return new KeyformGridAccessKey(List.of(new KeyOnParameter(w,pose.weight),new KeyOnParameter(b,pose.bow)));
+    }
+    void addGroup(Group group) {
+        var root=model.getRootPart();
+        CRotationDeformerSource pivot=null;
+        if(group.pivot) {
+            String id=group.id+"Pivot";
+            pivot=new CRotationDeformerSource(model);
+            pivot.setId(new CDeformerId(id));pivot.setLocalName(id);pivot.setVisible(true);
+            pivot.setHandleLengthOnCanvas(36);pivot.setCircleRadiusOnCanvas(8);
+            var grid=new KeyformGridSource(pivot);
+            pivot.setKeyformGridSource(grid);pivot.getKeyforms().clear();
+            var wb=binding(grid,weight,WEIGHT);
+            var bb=binding(grid,bow,BOW);
+            for(var pose:group.poses) {
+                var form=new CRotationDeformerForm(pivot,null,pivot.getCoordType());
+                form.setOriginX(pose.x);form.setOriginY(pose.y);form.setAngle(pose.angle);form.setScale(1);
+                pivot.getKeyforms().add(form);
+                grid.getKeyformsOnGrid().add(new KeyformOnGrid(key(wb,bb,pose),form.getGuid()));
+            }
+            root.addChild(pivot,root.getChildren().size());
+            pivot.setUpdatedFlag();
+            tree.add(id+",rotation,root,WeightShift+GestureBow");
+        }
+        var d=new CWarpDeformerSource(model);
+        d.setId(new CDeformerId(group.id));d.setLocalName(group.id);d.setRow(group.n);d.setCol(group.n);
+        if(pivot!=null)d.setTargetDeformerGuid(pivot.getGuid());
+        model.getDeformerSourceSet().add(d,model.getDeformerSourceSet().getSources().size());
+        root.addChild(d,root.getChildren().size());
+        var grid=new KeyformGridSource(d);
+        d.setKeyformGridSource(grid);d.getKeyforms().clear();
+        var wb=binding(grid,weight,WEIGHT);
+        var bb=binding(grid,bow,BOW);
+        for(var pose:group.poses) {
+            var form=new CWarpDeformerForm(d,null,pivot==null?CANVAS:LOCAL);
+            float[] xy=pose.xy.clone();
+            if(pivot!=null) {
+                double a=Math.toRadians(pose.angle),c=Math.cos(a),s=Math.sin(a);
+                for(int i=0;i<xy.length;i+=2) {
+                    float x=xy[i]-pose.x,y=xy[i+1]-pose.y;
+                    xy[i]=(float)(c*x+s*y);xy[i+1]=(float)(-s*x+c*y);
+                }
+            }
+            form.setPositions(xy);form.setOpacity(1);
+            d.getKeyforms().add(form);
+            grid.getKeyformsOnGrid().add(new KeyformOnGrid(key(wb,bb,pose),form.getGuid()));
+        }
+        d.setUpdatedFlag();
+        warps.put(group.id,new Warp(d.getGuid(),group.x,group.y,group.w,group.h));
+        tree.add(group.id+",warp,"+(pivot==null?"root":group.id+"Pivot")+",WeightShift+GestureBow");
+    }
+    float[] points(float l,float t,float w,float h,int rows,int cols) {
+        float[] result=new float[2*(rows+1)*(cols+1)];
+        for(int y=0;y<=rows;y++)for(int x=0;x<=cols;x++){
+            int i=2*(y*(cols+1)+x);
+            result[i]=l+w*x/cols;result[i+1]=t+h*y/rows;
+        }
+        return result;
+    }
+    void opacity(CArtMeshSource mesh,KeyformGridSource grid,String mode) {
+        if(mode.equals("normal"))return;
+        float[] range=Objects.requireNonNull(headVisibility.get(mesh.getId().toString()));
+        float enter=range[0],exit=range[1],edge=.006f;
+        var keys=new TreeMap<Float,Float>();
+        keys.put(0f,enter==0?1f:0f);
+        keys.put(1f,exit==1?1f:0f);
+        if(enter>0){keys.put(enter-edge,0f);keys.put(enter,1f);}
+        if(exit<1){keys.put(exit,1f);keys.put(exit+edge,0f);}
+        for(float k:keys.keySet())grid.addKey(k,bow.getGuid());
+        for(var cell:grid.getKeyformsOnGrid())
+            mesh.getKeyForm(cell.b()).setOpacity(keys.get(cell.a().a().get(0).getValue()));
+    }
+    void layer(String[] a)throws Exception {
+        String id=a[0], target=a[1],mode=a[3];
+        int draw=Integer.parseInt(a[2]),x=Integer.parseInt(a[4]),y=Integer.parseInt(a[5]);
+        int w=Integer.parseInt(a[6])-x,h=Integer.parseInt(a[7])-y;
+        if(tx+w>2040){tx=5;ty+=row+8;row=0;}
+        if(ty+h>2040){
+            var atlas=new CTextureAtlas(model,"Sumire v2 original / "+(pages.size()+1),2048,2048);
+            model.getTextureManager().addTextureAtlas(atlas,pages.size());pages.add(atlas);
+            tx=ty=5;row=0;
+        }
+        int rows=Math.max(2,h/9),cols=Math.max(2,w/9);
+        var xy=points(x,y,w,h,rows,cols);
+        var mesh=sprite(model,pages.get(pages.size()-1),new Sprite(id,x,y,1,w,h),tx,ty,rows,cols,xy);
+        tx+=w+8;row=Math.max(row,h);
+        Warp warp=warps.get(target);
+        var coord=warp==null?CANVAS:LOCAL;
+        if(warp!=null) {
+            mesh.setTargetDeformerGuid(warp.guid);
+            for(int i=0;i<xy.length;i+=2){xy[i]=(xy[i]-warp.x)/warp.w;xy[i+1]=(xy[i+1]-warp.y)/warp.h;}
+        }
+        var grid=new KeyformGridSource(mesh);
+        mesh.setKeyformGridSource(grid);
+        var form=new CArtMeshForm(mesh,draw,1,xy,coord);
+        mesh.getKeyforms().clear();mesh.getKeyforms().add(form);grid.setInitialKeyform(form.getGuid());
+        opacity(mesh,grid,mode);
+        mesh.setMeshUpdatedFlag__testImpl();
+        tree.add(id+",mesh,"+target+(mode.equals("normal")?",":",GestureBow"));
+    }
+    void build(Path work)throws Exception {
+        artDirectory=work.resolve("source/parts");
+        model.getCanvas().setPixelSize(512,1024);
+        weight=parameter("ParamWeightShift","左右重心",-1,1);
+        bow=parameter("ParamGestureBow","腰からのおじぎ",0,1);
+        var poses=new LinkedHashMap<String,List<Pose>>();
+        for(String line:Files.readAllLines(work.resolve("source/projection.csv"))) {
+            String[] a=line.split(",");
+            float[] xy=new float[a.length-6];
+            for(int i=0;i<xy.length;i++)xy[i]=Float.parseFloat(a[i+6]);
+            poses.computeIfAbsent(a[0],k->new ArrayList<>()).add(new Pose(Integer.parseInt(a[1]),
+                Integer.parseInt(a[2]),Float.parseFloat(a[3]),Float.parseFloat(a[4]),Float.parseFloat(a[5]),xy));
+        }
+        for(String line:Files.readAllLines(work.resolve("source/groups.csv"))) {
+            var a=line.split(",");
+            addGroup(new Group(a[0],Float.parseFloat(a[1]),Float.parseFloat(a[2]),
+                Float.parseFloat(a[3]),Float.parseFloat(a[4]),a[5].equals("1"),Integer.parseInt(a[6]),poses.get(a[0])));
+        }
+        for(String line:Files.readAllLines(artDirectory.resolve("bow-head-visibility.csv"))){
+            String[] a=line.split(",");headVisibility.put(a[0],new float[]{Float.parseFloat(a[1]),Float.parseFloat(a[2])});
+        }
+        for(String line:Files.readAllLines(artDirectory.resolve("layers.csv")))layer(line.split(","));
+        Files.writeString(work.resolve("verification/implemented-tree.csv"),String.join("\n",tree)+"\n");
+        var progress=Class.forName("com.live2d.util.a.a");
+        var neutral=progress.getMethod("e").invoke(null);
+        for(var atlas:pages)atlas.getClass().getMethod("updateTexture",boolean.class,boolean.class,progress)
+            .invoke(atlas,true,true,neutral);
+        model.updateModelInstances();
+        File file=work.resolve("source/"+NAME+".cmo3").toFile();
+        if(!model.saveModel(file,false))throw new IllegalStateException("CMO3 save failed");
+        var reopened=CModelSource.Companion.a(file,false);
+        var options=new CModelExportSettingDialogData();options.setup(reopened);
+        var settings=options.toMocSetting();
+        settings.setExportFormat(CMocExportFormat.V5_00_00);
+        settings.setOriginX(256);settings.setOriginY(512);settings.setPixelsPerUnit(512);
+        settings.setExportInvisibleArtMesh(true);
+        var exporter=new com.live2d.cubism.doc.model.exporter.x();exporter.a(settings);
+        var export=exporter.a(reopened,null);
+        byte[] moc=new byte[export.a().size()];
+        for(int i=0;i<moc.length;i++)moc[i]=export.a().get(i);
+        Files.write(work.resolve("runtime/"+NAME+".moc3"),moc);
+        for(int i=0;i<export.b().size();i++)try(var stream=Files.newOutputStream(work.resolve("runtime/texture_"+i+".png"))){
+            export.b().get(i).getImage().writeImageAsPng(stream);
+        }
+        System.out.println("Reopened CMO3: "+reopened.getAllDeformers().size()+" deformers, "+reopened.getAllDrawables().size()+" meshes");
+    }
+    public static void main(String[] args) {
+        try{new BuildFullBody().build(Path.of(args[0]));System.exit(0);}
+        catch(Throwable error){error.printStackTrace();System.exit(1);}
+    }
+    static CArtMeshSource sprite(CModelSource model,CTextureAtlas atlas,Sprite art,int tx,int ty,int rows,int cols,float[] artPoints) throws Exception {
+        var loaded=ImageIO.read(artDirectory.resolve(art.name+".png").toFile());
+        var buffered=new java.awt.image.BufferedImage(loaded.getWidth(),loaded.getHeight(),java.awt.image.BufferedImage.TYPE_INT_ARGB);
+        var graphics=buffered.createGraphics();
+        graphics.setComposite(java.awt.AlphaComposite.Src);
+        graphics.drawImage(loaded,0,0,null);
+        graphics.dispose();
+        var image=CModelImage.Companion.a(model,art.name,new CImageResource(buffered,false),"折原すみれ 新規全身原画",new CModelImageGuid(UUID.randomUUID()));
+        var entry=new CTextureAtlas.ModelImageEntry(atlas,image.getGuid(),new CAffine());
+        entry.setupWithModelImageLocalToAtlasTransform(new CAffine(AffineTransform.getTranslateInstance(tx,ty)));
+        atlas.getModelImages().add(entry);
+
+        var mesh=new CArtMeshSource(model);
+        mesh.setId(new CDrawableId(art.name));
+        mesh.setLocalName(art.name);
+
+        model.addParameterControllableSource(mesh);
+        model.getRootPart().addChild(mesh,model.getRootPart().getChildren().size());
+        var extension=new CTextureInputExtension(mesh);
+        mesh.addExtension(extension,mesh.getExtensions().size());
+        var input=new CTextureInput_ModelImage(extension,image);
+        extension.addTextureInput(input);
+        var region=new CTextureInput_TextureAtlasRegion(extension,atlas);
+        var transform=new AffineTransform();
+        transform.translate(art.x-tx*art.scale,art.y-ty*art.scale);
+        transform.scale(art.scale,art.scale);
+        region.setAtlasLocalToCanvasTransform(new CAffine(transform));
+        extension.addTextureInput(region);
+        extension.setCurrentTextureInputData(region);
+        mesh.setVisible(true);
+        mesh.setTextureState(com.live2d.cubism.doc.model.drawable.TextureState.TEXTURE_ATLAS);
+
+        var pos=new float[(rows+1)*(cols+1)*2];
+        var uvs=pos.clone();
+        var edges=new GEditableMesh2();
+        edges.setCoordType(CANVAS);
+        edges.setUseDelaunayTriangulation(false);
+        var tris=new ArrayList<Integer>();
+        for(int row=0;row<=rows;row++)for(int col=0;col<=cols;col++){
+            int at=row*(cols+1)+col;
+            uvs[at*2]=artPoints[at*2];
+            uvs[at*2+1]=artPoints[at*2+1];
+            edges.addPoint(uvs[at*2],uvs[at*2+1],MPoint2.PointType.NORMAL,at+1);
+            if(col>0)edges.addEdge(at-1,at,MEdge.EdgeType.USER_TRIANGULATION,false,false);
+            if(row>0)edges.addEdge(at-cols-1,at,MEdge.EdgeType.USER_TRIANGULATION,false,false);
+            if(row>0 && col>0){
+                int top=at-cols-1, diagonal=top-1;
+                edges.addEdge(diagonal,at,MEdge.EdgeType.USER_TRIANGULATION,false,false);
+                tris.addAll(List.of(diagonal,at,top,diagonal,at-1,at));
+            }
+        }
+        edges.setNextPointUid(pos.length/2+1);
+        mesh.setEditableMesh(edges);
+        mesh.setPositions(uvs.clone());
+        mesh.setUvs(uvs);
+        mesh.setIndices(tris.stream().mapToInt(Integer::intValue).toArray());
+        return mesh;
+    }
+}

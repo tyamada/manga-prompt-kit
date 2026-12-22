@@ -1,0 +1,35 @@
+# すみれ全身3Dボーン版 v2 初回制作・接地検証
+
+[編集用CMO3](source/sumire-3d-bone-v2.cmo3) ／ [分割PSD](source/sumire-3d-bone-v2.psd) ／ [ランタイム入口](runtime/sumire-3d-bone-v2.model3.json) ／ [全身と骨格の比較試写](verification/fullbody-contact-review.mp4) ／ [主なコマ](verification/fullbody-keyframes.jpg)
+
+[構成設計](README.md) の初回実装。採用設定用イラストを外見の参照にして、正面・斜め・横、礼の原画を新規に描いた。現行モデルのCMO3は空の編集データから作成し、使用した36 ArtMeshのテクスチャと34デフォーマをすべて新規に用意した。実装は左右重心移動と礼の確認に必要な範囲。v1のモデルデータやパーツは新規CMO3へ入れていない。
+
+## 新規原画と再計測
+
+[正面](art/front.png) ／ [斜め](art/oblique.png) ／ [側面](art/side.png) ／ [おじぎの新規原画](art/bow-raw.png) ／ [作画指示と採用範囲](art/prompts.md)
+
+三面を512×1024の同じキャンバスに登録し、床はY=990。靴底の読み取り点は正面が本人右(221,990)・左(291,990)、斜めが右(199,989)・左(277,990)、横が見える左(214,990)。斜めの奥の靴は原画の脚の比率を保つため、足首より下だけ2 pxまで補正し、輪郭の測定点は床線から1 px以内に収まった。横の右足は遮蔽扱いとした。正面の足首は右(217,916)・左(293,916)。関節中心は服の下のため推定を含む。隠れた指節や肩・骨盤の深度には仮値が残る。 [関節の重ね合わせ](verification/turnaround-joints.png) ／ [座標CSV](verification/measured-anchors.csv) ／ [再較正した69点](verification/recalibrated-skeleton.json)
+
+初回は正面原画の袖・カフス・手・胸・襟・リボン・首・脚・靴・腰帯とひだを分割し、隠れる太腿と首に補描を作成した。礼の新規原画から、頭頂が見える頭部を採用した。途中の頭部形状は新規の正面原画と礼原画を位置合わせして制作した。靴の床位置を先に決め、動く骨盤と固定した足首を使って左右の膝を解く。胸郭・頭を腰から前傾させ、両腕・首・裾に別々の投影を反映する。再生時は書き出したCubismキーで描画する。[待機時の再合成](verification/parts-neutral.png) ／ [実装した親子構成](verification/implemented-tree.csv)
+
+## 確認結果
+
+| 項目 | 結果 |
+| --- | --- |
+| 左右重心移動 | `ParamWeightShift` 既定値0、範囲−1〜+1。骨盤は画面上で左右に32 px移動。両膝を足首から解き、中央で待機へ復帰。 |
+| おじぎ | `ParamGestureBow` 既定値0、範囲0〜1。頭頂が見える決め姿勢から起き上がって復帰。胴体41°・頭53°は3D計算上の設定値。 |
+| 接地 | Cubism Coreの24 fps・終点込み205コマで、靴底領域のRGB差は全コマ0画素。240 Hz・2,041点の靴メッシュ頂点の移動は0.0001 px未満。骨格側の足首・前足部・つま先は全コマ0 px。 |
+| 復帰 | 左右移動の後とおじぎの後に、指定した待機コマで最初の全身描画とRGB差0画素。 |
+| Cubism Editor | 5.3.05でCMO3を読み込み、左右の重心移動、おじぎの深い姿勢、起き上がりを操作確認。 |
+
+[全身と骨格の比較試写](verification/fullbody-contact-review.mp4)の左はCore描画、右は同じ正面視点の骨格投影と床線。動作時間は8.5秒。 [全身コマ画像](verification/fullbody-keyframes.jpg) ／ [骨格と接地](verification/bone-contact-comparison.jpg) ／ [検証集計](verification/contact-results.json) ／ [全コマの投影座標](verification/bone-projection-frames.csv)
+
+この初回版では顔・眼鏡・髪を頭部の絵として動かし、指の骨格は計算しているが、個別の指リグや表情・呼吸・手振り・掌返しは未実装。深い礼へ入る区間と起き上がりの途中には、頭部の中間図の切り替えに伴う目元の線の変化が残る。ViewerとVTube Studioの実機再生は未検証。設計書にある87デフォーマ・125基本レイヤーは、全動作と顔リグを含めた制作案。
+
+## 再生成
+
+1. [prepare_art.py](source/prepare_art.py)で新規原画を登録・分割し、[prepare_bow_head.py](source/prepare_bow_head.py)で頭部の中間画を作る。必要なPythonライブラリはPillow、NumPy、OpenCV。分割PSDはpsd-toolsを使用する[layered_art.py](source/layered_art.py)で組み立てる。
+2. [project_bones.py](source/project_bones.py)で関節を再較正し、投影グリッド・動作JSONを作る。[BuildFullBody.java](source/BuildFullBody.java)をJDK 17以降とCubism Editor 5.3.05のライブラリでコンパイルし、Editor付属Javaで `sumire.v2.BuildFullBody` にこのモデルフォルダーを渡す。作業先は別の空フォルダーとし、クラスパスにEditorとJoglのJAR、ネイティブライブラリに `app/dll64` と `app/dll64/windows-amd64` を指定する。SDK 5.0形式を書き出したあと、投影スクリプトを再実行するとmodel3.jsonのテクスチャ参照が揃う。
+3. [既存のCore描画ツール](../independent-fullbody-v1/tools/RenderSumireCore.java)の作業用コピーを512×1024、テクスチャ参照をランタイム直下の `texture_%d.png` に設定して205コマ描く。同じ作業先で[AuditContacts.java](source/AuditContacts.java)を実行し、[review_contacts.py](source/review_contacts.py)にフレームフォルダーを渡す。
+
+すみれの既存の利用条件を参照。試写に音声素材は含めていない。[すみれの既存の利用条件](../independent-fullbody-v1/LICENSE.md)
