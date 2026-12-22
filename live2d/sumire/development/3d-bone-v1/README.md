@@ -67,6 +67,8 @@
 
 新規正面の体格・衣装の位置差は今回は比較記録に残した。ViewerとVTube Studioでの実機再生は未検証。
 
+右上腕の軸・袖幅・輪郭・明るさを3資料で比較した。[右上腕の追加比較](verification/upper-arm-comparison.md)
+
 ## 再生成
 
 1. [prepare.py](source/prepare.py)をPillowが使えるPythonで実行し、透過パーツ・座標表を生成する。[hand_transitions.py](source/hand_transitions.py)をNumPy・OpenCVが使えるPythonで実行し、掌の中間画像と表示区間を作る。[layered_art.py](source/layered_art.py)はPSDの再生成に使う。依存関係はPillowとpsd-tools。
