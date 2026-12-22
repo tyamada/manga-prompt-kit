@@ -1,5 +1,7 @@
 # 瀬尾凪　待機姿 N0278 ／ 追加原画 v1
 
+[修正版v2と再検査](v2/README.md) ／ [修正前後の5視点比較](v2/audit/index.html)
+
 [5視点の整合性検査](audit/README.md) ／ [高さと腕の比較図](audit/index.html) ／ [測定値](audit/measurements.csv)
 
 [5視点比較](index.html) ／ [正面原画](../../../nagi-fullbody-new-art-v3/art/idle.png) ／ [再制作計画](../../../../docs/fullbody-phase3-bone-rebuild-v1.md)
