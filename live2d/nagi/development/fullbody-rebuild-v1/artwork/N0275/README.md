@@ -1,5 +1,7 @@
 # 瀬尾凪 N0275｜説明02　追加原画 v1
 
+[追加原画v2の再検査](v2/README.md) ／ [v1・v2の切替と拡大](v2/audit/index.html)
+
 [5方向の比較と拡大](audit/index.html) ／ [全身一覧](audit/overview.png) ／ [右腕と手](audit/hands.png) ／ [測定値とSHA-256](audit/measurements.csv)
 
 [再制作計画書v1](../../../../docs/fullbody-phase3-bone-rebuild-v1.md)と[時刻表](../../../nagi-fullbody-new-art-v3-explain-midpoints-v1/README.md)に基づく。動作内F25（25/30秒、約0.833秒）、通しF130、前余白0.2秒付きの旧単独動画ではF31（1.033秒）。[全身原画v3の説明02](../../../nagi-fullbody-new-art-v3/art/explain-02.png)を変更せず使用。同時刻の別画N0131とN0185は独立した台帳項目として残す。

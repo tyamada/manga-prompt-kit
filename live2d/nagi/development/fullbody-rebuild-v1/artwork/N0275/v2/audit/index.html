@@ -1,0 +1,43 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><title>瀬尾凪｜説明02　5方向の原画</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#eff4f7;color:#17344b;font:16px "Yu Gothic UI",sans-serif}header,nav,footer{display:flex;align-items:center;justify-content:space-between;padding:14px 2%}header{background:#122f45;color:white}h1{font-size:22px;margin:0}b{color:#47dbc2}nav{flex-wrap:wrap;gap:12px}select{font:inherit;padding:4px}main{display:flex;margin:0 1%;gap:3px;overflow:auto}section{flex:1;min-width:235px;text-align:center;background:white}h2{font-size:17px;margin:10px 0 0}svg{display:block;width:100%;max-height:84vh}footer{font-size:15px}.still nav{display:none}.still svg{max-height:none}.still footer{font-size:17px}a{color:#007067}</style>
+<header><h1>瀬尾 凪　｜　説明 02　 <b>0.833 s</b></h1><span>N0275　 /　 F25　　 追加原画 v2</span></header>
+<nav><label><input type="checkbox" id="before">修正前のv1</label><select id="direction"><option>5方向</option></select><select id="crop"><option>全身</option><option>右腕と手</option><option>顔</option><option>下げた左手と裾</option><option>足元</option></select><label><input type="checkbox" id="axes" checked>正面の高さ</label><label><input type="checkbox" id="marks">観察点と腕</label><a href="measurements.csv">測定表</a></nav>
+<main id="plate"></main><footer>本人基準　｜　正面身長 930 px に統一　・　頭頂と最下端を基準に表示　・　側面で隠れた関節は採点外</footer>
+<script>
+const views=[
+['右側90°','right90',1007,1561,73,1495,null,493,[542,214],[551,296],[454,590],[527,880],[488,1020],[471,388],[468,539],[632,544],[703,494],[742,580],null,null],
+['右前45°','right45',1007,1562,80,1499,1499,513,[513,220],[541,303],[566,596],[510,886],[463,1025],[410,394],[394,545],[485,550],[522,499],[566,584],[658,787],[648,897]],
+['正面','front',640,1024,51,981,981,320,[301,143],[323,197],[320,389],[320,579],[292,670],[254,257],[226,356],[202,359],[168,327],[177,381],[424,514],[428,588]],
+['左前45°','left45',1008,1560,77,1498,1498,488,[486,218],[461,300],[459,594],[459,884],[536,1023],[404,391],[400,542],[261,548],[191,496],[150,583],[640,784],[631,898]],
+['左側90°','left90',1007,1561,73,1489,null,472,[435,213],[426,295],[462,588],[460,877],[464,1016],null,null,[330,542],[260,493],[220,576],[504,778],[496,891]]]
+const labels=['目','顎先','腰帯','裾','膝','右肩中心','右肘','右手首','右親指先','右中指先付近','左手首','左指先']
+const H=v=>v[5]-v[4],X=(v,p)=>(p[0]-v[7])*930/H(v),Y=(v,p)=>51+(p[1]-v[4])*930/H(v),src=v=>v[1]=='front'?'../../../../../nagi-fullbody-new-art-v3/art/explain-02.png':'../explain-'+v[1]+'.png'
+const old=[
+['右側90°','right90',1007,1561,73,1495,null,493,[542,214],[551,296],[454,590],[527,880],[488,1020],[471,400],[468,548],[632,544],[713,493],[765,543],null,null],
+['右前45°','right45',1007,1562,80,1499,1497,513,[513,220],[541,303],[566,596],[510,886],[463,1025],[410,396],[434,551],[508,550],[557,510],[616,553],[658,782],[648,897]],
+['正面','front',640,1024,51,981,981,320,[301,143],[323,197],[320,389],[320,579],[292,670],[254,257],[226,356],[202,359],[168,327],[177,381],[424,514],[428,588]],
+['左前45°','left45',1008,1560,77,1498,1496,488,[486,218],[461,300],[459,594],[459,884],[536,1023],[404,391],[373,551],[265,548],[177,499],[147,555],[640,784],[631,898]],
+['左側90°','left90',1007,1561,73,1489,null,472,[435,213],[426,295],[462,588],[460,877],[464,1016],null,null,[330,542],[249,490],[200,543],[504,781],[496,891]]]
+
+const el=k=>document.getElementById(k)
+for(let v of views)el('direction').add(new Option(v[0]))
+if(location.hash){document.body.className='still';el('axes').checked=false;el('crop').selectedIndex=location.hash==='#hands'?1:0}
+function draw(){
+ let dir=el('direction').selectedIndex,m=el('crop').selectedIndex
+ el('plate').innerHTML=(el("before").checked?old:views).map((v,i)=>{
+ if(dir&&i!==dir-1)return ''
+ let scale=930/H(v),right=X(v,v[15]),left=v[18]?X(v,v[18]):0
+ let box=[i===3?'-241 38 416 960':'-208 38 416 960',[(i===3?-268:i===4?-213:i===0?-95:i===2?-204:-135),221,310,202].join(' '),'-114 38 228 193',[left-98,430,196,206].join(' '),'-128 840 256 156'][m]
+ let lines='',points=''
+ if(el('axes').checked)for(let [name,y] of [['頭頂',51],['目',143],['顎',197],['右手首',359],['腰',389],['左手首',514],['裾',579],['膝',670],['靴底',981]]){
+ lines+='<path d="M-275 '+y+' H230" fill="none" stroke="#007783" opacity=".65" stroke-dasharray="6 4"/><text x="'+(i===3?-238:-204)+'" y="'+(y-3)+'" font-size="12" fill="#14607b">'+name+'</text>'}
+ if(el('marks').checked){
+ let arm=v.slice(13,18).filter((p,j)=>p&&j!==3).map(p=>X(v,p)+','+Y(v,p)).join(' ')
+ points='<polyline points="'+arm+'" fill="none" stroke="#c6420f" stroke-width="2"/>'
+ v.slice(8).forEach((p,j)=>{if(p)points+='<circle cx="'+X(v,p)+'" cy="'+Y(v,p)+'" r="3.4" fill="'+(j>=5&&j<10?'#cc390e':'#006798')+'" stroke="white"><title>'+labels[j]+'　Y '+Y(v,p).toFixed(1)+'</title></circle>'})
+ }
+ return '<section><h2>'+v[0]+'</h2><svg viewBox="'+box+'"><image href="'+(el('before').checked&&i!==2?'../':'')+src(v)+'" x="'+(-v[7]*scale)+'" y="'+(51-v[4]*scale)+'" width="'+v[2]*scale+'" height="'+v[3]*scale+'"/>'+lines+points+'</svg></section>'
+ }).join('')
+}
+document.onchange=draw;draw()
+</script></html>
