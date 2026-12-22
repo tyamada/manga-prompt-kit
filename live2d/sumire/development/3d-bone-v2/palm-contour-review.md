@@ -13,3 +13,5 @@
 Cubism Editor 5.3.05のライブラリで34デフォーマ・65 ArtMeshのCMO3を再読み込みし、SDK 5.0に書き出した。Viewer、VTube Studio、Editor画面での再生と指の独立操作は未確認。
 
 [編集用CMO3](source/sumire-3d-bone-v2.cmo3) ／ [ランタイム](runtime/sumire-3d-bone-v2.model3.json) ／ [比較の再生成](source/review_palm_contours.py)
+
+[右腕のボーンと前後角の調査](palm-depth-audit.md)
