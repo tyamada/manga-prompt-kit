@@ -2,6 +2,7 @@
 from pathlib import Path
 import csv
 import json
+import math
 
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter
@@ -122,6 +123,50 @@ def cut_parts(front,offset,dy):
             ImageDraw.Draw(back).polygon(loc(points),fill=color)
         back.alpha_composite(layer)
         return back
+    pixels=np.asarray(front)
+    yy,xx=np.indices(pixels.shape[:2])
+    rr,gg,bb,aa=(pixels[:,:,i].astype(np.int16) for i in range(4))
+    # The navy seam has a lower red channel than skin. Read the last skirt
+    # pixel in each column so neither half of the seam drags the other material.
+    navy=(aa>120)&(bb>=rr-7)&(rr<150)&(yy>=402)&(yy<=556)&(xx>=141)&(xx<=371)
+    hem=np.where(navy,yy,-1).max(axis=0)
+    is_skin=(aa>=220)&(rr>140)&(rr-bb>20)&(rr-gg>15)
+    def seam_layer(poly):
+        im=cut(poly)
+        src=np.asarray(im).copy()
+        src[:,:,3]=np.where(yy<=hem[None,:],src[:,:,3],0)
+        return Image.fromarray(src)
+    def thigh_layer(poly, side):
+        plate=np.asarray(cut(poly)).copy()
+        lo,hi=(166,256) if side=="R" else (257,348)
+        scan=np.arange(562,603)
+        target_left=[];target_right=[]
+        for y in scan:
+            occupied=np.flatnonzero(is_skin[y,lo:hi])+lo
+            target_left.append(occupied[0]-.7)
+            target_right.append(occupied[-1]+1.15)
+        left=np.polyfit(scan,target_left,1)
+        right=np.polyfit(scan,target_right,1)
+        out=np.zeros_like(plate)
+        # Extend the measured leg boundaries towards the hip and continue the
+        # visible skin's horizontal shading into the material hidden by the skirt.
+        skin_sample=pixels[565,int(round(target_left[3])):int(round(target_right[3]))+1,:3]
+        darkest=(81,57,55) if side=="R" else (83,56,55)
+        for y in range(458,565):
+            l=float(np.polyval(left,y));r=float(np.polyval(right,y))
+            for x in range(max(0,int(math.floor(l))-1),min(512,int(math.ceil(r))+2)):
+                if y>hem[x]+1:continue
+                coverage=max(0,min(1,x+1-l,r+1-x))
+                if not coverage:continue
+                t=max(0,min(1,(x-l)/(r-l)))
+                shade=skin_sample[round(t*(len(skin_sample)-1))].astype(float)
+                if min(x-l,r-x)<.65:shade=np.array(darkest)*.60+shade*.40
+                out[y,x,:3]=np.rint(shade).astype(np.uint8)
+                out[y,x,3]=round(255*coverage)
+        plate[:,:,3]=np.where(yy>hem[None,:],plate[:,:,3],0)
+        im=Image.fromarray(out)
+        im.alpha_composite(Image.fromarray(plate))
+        return im
     layers=[]
     def add(name,group,order,poly,under=(),mode="normal"):
         layers.append((name,group,order,mode,cut(poly,under)))
@@ -133,24 +178,23 @@ def cut_parts(front,offset,dy):
             shin=[(270,650),(336,650),(328,711),(329,762),(324,846),(320,934),(321,949),(269,948),(264,903),(259,813),(256,749)]
             sock=[(265,742),(280,750),(303,754),(327,748),(328,770),(327,858),(320,934),(321,953),(272,950),(259,891),(255,747)]
             shoe=[(269,928),(289,928),(304,925),(321,931),(334,947),(348,973),(343,1016),(269,1016)]
-            under=[([(254,473),(331,473),(332,557),(291,594),(266,561)],(242,181,157,255))]
         else:
             thigh=[(345,485),(438,488),(416,625),(414,695),(403,711),(353,713),(346,686),(345,623)]
             shin=[(346,650),(414,650),(417,700),(423,763),(409,920),(413,950),(354,949),(351,858),(347,771)]
             sock=[(357,750),(376,756),(395,751),(424,743),(425,753),(410,903),(414,953),(353,951),(355,906),(349,833)]
             shoe=[(345,942),(359,930),(383,926),(402,929),(415,943),(419,974),(419,1016),(343,1016)]
-            under=[([(352,473),(431,473),(421,555),(394,595),(355,556)],(241,183,160,255))]
-        add("Thigh"+s,"Thigh"+s,120,thigh,under)
+        layers.append(("Thigh"+s,"Thigh"+s,120,"normal",thigh_layer(thigh,s)))
         add("Shin"+s,"Shin"+s,130,shin)
         add("Sock"+s,"Shin"+s,140,sock)
         add("Loafer"+s,"Foot"+s,150,shoe)
     # Shared skirt warp, with individual panels and an underlay for the moving hem.
     skirt=[(266,413),(420,413),(462,534),(468,560),(439,574),(258,573),(222,552),(224,528)]
-    add("SkirtUnder","Skirt",180,skirt)
+    layers.append(("SkirtUnder","Skirt",180,"normal",seam_layer(skirt)))
     for i,(a,b) in enumerate([(220,302),(300,350),(348,396),(394,464)]):
         top=(max(a,250),min(b,434))
         if top[0]>=top[1]:continue
-        add("SkirtPanel"+str(i+1),"Skirt",184+i,[(top[0],419),(top[1],419),(b,556),(b,573),(a,573),(a,556)])
+        shape=[(top[0],419),(top[1],419),(b,556),(b,573),(a,573),(a,556)]
+        layers.append(("SkirtPanel"+str(i+1),"Skirt",184+i,"normal",seam_layer(shape)))
     add("Belt","Belt",235,[(263,400),(422,399),(428,426),(414,436),(264,438),(254,427)])
     add("TorsoVest","Torso",270,[(253,215),(287,211),(315,195),(369,193),(390,209),(430,219),(442,270),
         (414,336),(408,369),(423,407),(422,434),(263,434),(258,401),(270,367),(273,331),(248,287)],
