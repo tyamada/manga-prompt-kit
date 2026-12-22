@@ -118,10 +118,11 @@ public final class BuildFullBody {
     void opacity(CArtMeshSource mesh,KeyformGridSource grid,String mode) {
         if(mode.equals("normal"))return;
         float[] range=Objects.requireNonNull(headVisibility.get(mesh.getId().toString()));
-        float enter=range[0],exit=range[1],edge=.006f;
+        float enter=range[0],exit=range[1],edge=.0011f;
         var keys=new TreeMap<Float,Float>();
         keys.put(0f,enter==0?1f:0f);
         keys.put(1f,exit==1?1f:0f);
+        // Leave one full-opacity head at the handoff and keep the overlap subframe-short.
         if(enter>0){keys.put(enter-edge,0f);keys.put(enter,1f);}
         if(exit<1){keys.put(exit,1f);keys.put(exit+edge,0f);}
         for(float k:keys.keySet())grid.addKey(k,bow.getGuid());

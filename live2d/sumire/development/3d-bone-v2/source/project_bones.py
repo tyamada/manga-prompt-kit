@@ -171,20 +171,28 @@ def smooth(x):
     x=min(1,max(0,x))
     return x*x*(3-2*x)
 
+def bow_shoulders(source, projected, b):
+    # Keep this correction above the waist and fade it along the sleeve.
+    # The torso, collar and shoulders share the same screen-space adjustment.
+    influence=b*smooth((401-source[1])/185)
+    return projected+np.array([(projected[0]-CENTER)*.22*influence,-27*influence])
 def mapping(group,v,rest,posed,core,hr,ar,hip_r,shift,w,b):
     point=np.array(v,dtype=float)
     if group in {"Torso","Throat"}:
         if group=="Throat":
-            return xy(posed["neck"]+hr@(coord(*point,rest["neck"][2]+20)-rest["neck"]))
-        return xy(core(coord(*point,rest["chest"][2]+18)))
+            projected=xy(posed["neck"]+hr@(coord(*point,rest["neck"][2]+20)-rest["neck"]))
+            return bow_shoulders(point,projected,b)
+        return bow_shoulders(point,xy(core(coord(*point,rest["chest"][2]+18))),b)
     if group=="Head":
         center=xy(rest["head"])
         target=xy(posed["head"])
         d=point-center
-        scale=1-.23*b if group=="Head" else 1-.035*b
+        turn=smooth(b)
+        scale=1+.23*turn
         roll=rz(-5*w)[:2,:2]
-        # The alternate drawing is already foreshortened. Keep its crown and chin registered.
-        return target+roll@np.array([d[0]*(1+.025*b),d[1]*scale])+[0,5*b if group=="HeadBow" else 0]
+        # The alternate drawing already contains the downward perspective.
+        # Use one correction around the registered face for every drawing.
+        return target+roll@np.array([d[0]*(1+.19*turn),d[1]*scale])+[0,-39*turn]
     if group in {"Belt","Skirt"}:
         origin=rest["pelvis"]
         p=coord(*point,8)
@@ -203,7 +211,7 @@ def mapping(group,v,rest,posed,core,hr,ar,hip_r,shift,w,b):
         u=segment_map(point,a,e,p,q)
         f=segment_map(point,e,k,q,r)
         t=smooth((point[1]-e[1]+21)/42)
-        return (1-t)*u+t*f
+        return bow_shoulders(point,(1-t)*u+t*f,b)
     if kind in {"Hand","Cuff"}:
         a=rest["wrist"+s]
         q=posed["wrist"+s]

@@ -48,6 +48,7 @@
     "sample_hz": 240.0,
     "max_shoe_vertex_difference_px": 9.1552734e-05,
     "min_max_head_opacity": 1.0,
-    "head_switch_overlap_samples": 58.0
+    "head_switch_overlap_samples": 7.0,
+    "head_switch_overlap_frames_24fps": 0.0
   }
 }

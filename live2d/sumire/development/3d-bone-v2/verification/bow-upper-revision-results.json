@@ -1,0 +1,35 @@
+{
+  "baseline": "b9dc48e1",
+  "fps": 24,
+  "frame_count": 205,
+  "most_deeply_bowed_frame": 148,
+  "reviewed_eye_frames": [
+    [
+      134,
+      135,
+      136,
+      137,
+      138
+    ],
+    [
+      169,
+      170,
+      171,
+      172,
+      173
+    ]
+  ],
+  "max_pixels_changed_y500_through_floor": 0,
+  "max_pixels_changed_shoe_region": 0,
+  "before_after_idle_pixel_difference": 0,
+  "after_shift_return_pixel_difference": 0,
+  "after_bow_return_pixel_difference": 0,
+  "core": {
+    "samples": 2041,
+    "hz": 240,
+    "max_shoe_vertex_difference_px": 9.1552734e-05,
+    "min_max_head_opacity": 1.0,
+    "overlapping_head_samples": 7,
+    "overlapping_head_frames_24fps": 0
+  }
+}

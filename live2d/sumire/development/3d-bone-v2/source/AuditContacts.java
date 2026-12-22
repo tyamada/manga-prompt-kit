@@ -21,7 +21,7 @@ public class AuditContacts {
             model.update();
             for(String id:FEET)initial.add(d.getVertexPositions()[index(d.getIds(),id)].clone());
             float max=0,minHead=1;
-            int samples=0,doubleHeads=0;
+            int samples=0,doubleHeads=0,doubleHeadsAt24fps=0;
             for(int frame=0;frame<=2040;frame++) {
                 float t=frame/240f;
                 for(var curve:curves)
@@ -35,14 +35,17 @@ public class AuditContacts {
                 for(int i=0;i<d.getCount();i++)if(d.getIds()[i].startsWith("Head")) {
                     float o=d.getOpacities()[i];opacity=Math.max(opacity,o);if(o>.001f)count++;
                 }
-                if(count>1)doubleHeads++;
+                if(count>1) {
+                    doubleHeads++;
+                    if(frame%10==0)doubleHeadsAt24fps++;
+                }
                 minHead=Math.min(minHead,opacity);
                 samples++;
             }
             float pixels=max*canvas.getPixelsPerUnit();
             Files.writeString(work.resolve("verification/contacts-core.csv"),
-                "samples,sample_hz,max_shoe_vertex_difference_px,min_max_head_opacity,head_switch_overlap_samples\n"
-                +samples+",240,"+pixels+","+minHead+","+doubleHeads+"\n");
+                "samples,sample_hz,max_shoe_vertex_difference_px,min_max_head_opacity,head_switch_overlap_samples,head_switch_overlap_frames_24fps\n"
+                +samples+",240,"+pixels+","+minHead+","+doubleHeads+","+doubleHeadsAt24fps+"\n");
             if(pixels>1e-4 || minHead<.998f)throw new IllegalStateException("Contact or head opacity regression "+pixels+" "+minHead);
             System.out.printf(Locale.ROOT,"%d subframes; shoe vertices max %.8f px; head opacity %.5f%n",samples,pixels,minHead);
         }
