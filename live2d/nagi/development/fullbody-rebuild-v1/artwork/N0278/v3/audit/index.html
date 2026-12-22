@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>凪｜待機5視点の比較</title>
+<style>
+body{font:16px system-ui;color:#13324b;margin:2.5vw;background:#f6fafb}h1{font-size:1.5rem}label,select{margin-right:1em;line-height:2.5;font:inherit}p{line-height:1.7}article{overflow:auto;margin-top:1em}svg{background:#e5edf4;width:100%;min-width:1120px;display:block}text{font-size:15px;fill:#17314c}line{stroke:#1b7292;stroke-width:1;stroke-dasharray:6 4;opacity:.68}circle{stroke:white;stroke-width:1.4}polyline{stroke:#bc502a;stroke-width:2;fill:none}strong{color:#a3401e}
+</style>
+<label><input type="checkbox" id="old">修正前（v2）を表示</label><h1>瀬尾凪　待機姿の5視点比較 v3</h1>
+<select id="mode"><option>頭頂・一番低い靴底を統一</option><option>キャンバス高のみ統一</option><option>頭頂・両靴底の平均を統一</option></select>
+<label><input type="checkbox" checked id="axes">正面の高さ</label>
+<label><input type="checkbox" checked id="marks">観察点と腕</label>
+<p>青の破線は正面の基準。<strong>橙の線は肩・袖口・指先、赤の短線は靴底</strong>です。各点にカーソルを置くと換算値が出ます。平均基準では片足しか見えない側面はその足を使います。</p>
+<article><svg viewBox="0 0 1650 1096" id="chart"></svg></article>
+<p>高さは画像の上から下へ増える座標。顔と膝は手前側の代表点です。腕の線は投影上の直線距離で、骨の長さは示していません。</p>
+<script>
+const current=[["正面","../../../../nagi-fullbody-new-art-v3/art/idle.png",51,981,981,[301,149],[323,203],[320,390],[320,579],[287,679],[285,754],[[237,250],[203,523],[199,599]],[[403,250],[437,523],[441,599]]],["右側90°","../v2/idle-right90.png",74,1494,null,[540,224],[549,304],[540,588],[540,878],[496,1033],[475,1142],[[460,373],[473,800],[477,914]],null],["右前45°","idle-right45.png",80,1496,1494,[513,229],[541,311],[510,595],[510,885],[463,1035],[459,1149],[[395,384],[367,799],[380,915]],[[596,384],[654,799],[649,913]]],["左前45°","idle-left45.png",77,1496,1495,[486,226],[461,309],[459,594],[459,883],[536,1032],[536,1144],[[616,381],[638,797],[626,914]],[[393,382],[351,795],[358,910]]],["左側90°","../v2/idle-left90.png",74,1487,null,[435,224],[426,307],[460,591],[460,878],[462,1028],[495,1146],[[516,379],[494,790],[494,909]],null]], previous=[["正面","../../../../nagi-fullbody-new-art-v3/art/idle.png",51,981,981,[301,149],[323,203],[320,390],[320,579],[287,679],[285,754],[[237,250],[203,523],[199,599]],[[403,250],[437,523],[441,599]]],["右側90°","idle-right90.png",74,1494,null,[540,224],[549,304],[540,588],[540,878],[496,1033],[475,1142],[[460,373],[473,800],[477,914]],null],["右前45°","idle-right45.png",80,1496,1494,[513,235],[541,316],[510,592],[510,885],[463,1035],[459,1149],[[395,384],[367,791],[380,919]],[[596,383],[654,792],[649,916]]],["左前45°","idle-left45.png",77,1496,1495,[486,235],[461,314],[459,595],[459,890],[536,1032],[536,1144],[[616,393],[638,799],[626,912]],[[393,397],[351,796],[358,910]]],["左側90°","idle-left90.png",74,1487,null,[435,224],[426,307],[460,591],[460,878],[462,1028],[495,1146],[[516,379],[494,790],[494,909]],null]], el=id=>document.getElementById(id);
+function render(){
+let old=el("old").checked,views=old?previous:current;let m=el('mode').selectedIndex,base='',top='',cols=[1,2,0,3,4];
+cols.forEach((i,j)=>{
+let [title,src,t,f,o,e,c,w,h,k,s,u,v]=views[i],a=[640,1008,1007,1008,1008][i],b=[1024,1561,1562,1560,1561][i],x=230+j*306,
+scale=m===1?1024/b:930/((m===2&&o?(f+o)/2:f)-t),y=40+(m===1?0:51-t*scale),X=n=>x+(n-a/2)*scale,Y=n=>y+n*scale;
+base+='<text x="'+x+'" y="26" text-anchor="middle">'+title+'　'+((f-t)/(c[1]-t)).toFixed(2)+'頭身</text><image href="'+(old?"../../v2/":"../")+src+'" x="'+X(0)+'" y="'+y+'" width="'+a*scale+'" height="'+b*scale+'"/>';
+if(!el('marks').checked)return;
+function pt(p,l,color){top+='<circle fill="'+color+'" cx="'+X(p[0])+'" cy="'+Y(p[1])+'" r="4.5"><title>'+l+' Y '+(Y(p[1])-40).toFixed(1)+'</title></circle>'}
+;[e,c,w,h,k,s].forEach((p,n)=>pt(p,['目','顎','腰','裾','膝','靴下'][n],'#04799a'));
+for(let arm of [u,v])if(arm){top+='<polyline points="'+arm.map(p=>X(p[0])+','+Y(p[1])).join(' ')+'"/>';arm.forEach((p,n)=>pt(p,['肩','袖口','指先'][n],'#cf4d17'))}
+let xs=[[284,354],[510],[476,578],[510,406],[422]][i];
+xs.forEach((p,n)=>{let z=Y(n?o:f);top+='<path stroke="#ca2540" stroke-width="3" d="M'+(X(p)-21)+' '+z+'h42"/>'});
+top+='<text x="'+x+'" y="1072" text-anchor="middle">'+(o?'靴底差 '+((f-o)*scale).toFixed(1)+' px':'奥の靴は不可視')+'</text>';
+});
+if(el('axes').checked)for(let [h,l] of [[51,'頭頂'],[149,'目'],[203,'顎先'],[250,'肩'],[390,'腰'],[523,'袖口'],[579,'裾'],[599,'指先'],[679,'膝'],[754,'靴下'],[981,'靴底']])base+='<text x="6" y="'+(h+45)+'">'+l+' '+h+'</text><line x1="76" x2="1648" y1="'+(h+40)+'" y2="'+(h+40)+'"/>';
+el('chart').innerHTML=base+top;
+}
+document.onchange=render;render();
+</script></html>
