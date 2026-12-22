@@ -1,0 +1,24 @@
+{
+  "baseline": "de0accab",
+  "fps": 24,
+  "frames": 109,
+  "changed_pixels_y560_to_floor": 0,
+  "final_idle_pixel_difference": 0,
+  "compared_transitions": 11,
+  "max_wrist_aligned_silhouette_step": [
+    482,
+    267
+  ],
+  "median_dark_border_pixels": [
+    100.0,
+    125.0
+  ],
+  "min_turn_skin_pixels": [
+    524,
+    933
+  ],
+  "min_turn_dark_border_pixels": [
+    37,
+    96
+  ]
+}

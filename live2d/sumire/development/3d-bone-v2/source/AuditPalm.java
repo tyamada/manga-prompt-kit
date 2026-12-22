@@ -18,7 +18,10 @@ public class AuditPalm {
             var draw=model.getDrawables();
             var params=model.getParameters();
             model.update();
-            int folded=id(draw.getIds(),"HandR"), open=id(draw.getIds(),"HandRPresent");
+            int open=id(draw.getIds(),"HandRPresent");
+            int[] hands=Arrays.stream(draw.getIds())
+                .filter(name->name.equals("HandR")||name.equals("HandRPresent")||name.startsWith("HandRTurn"))
+                .mapToInt(name->id(draw.getIds(),name)).toArray();
             int[] fixed=Arrays.stream(new String[]{"LoaferR","LoaferL","SleeveL","TorsoVest"})
                 .mapToInt(name->id(draw.getIds(),name)).toArray();
             var rest=Arrays.stream(fixed).mapToObj(i->draw.getVertexPositions()[i].clone()).toList();
@@ -32,13 +35,19 @@ public class AuditPalm {
                     var xy=draw.getVertexPositions()[fixed[j]];
                     for(int k=0;k<xy.length;k++)fixedMax=Math.max(fixedMax,Math.abs(xy[k]-rest.get(j)[k]));
                 }
-                float a=draw.getOpacities()[folded],b=draw.getOpacities()[open];
-                handMin=Math.min(handMin,Math.max(a,b));
-                if(Math.min(a,b)>.001f) {
+                float highest=0;
+                int visible=0;
+                for(int hand:hands) {
+                    float alpha=draw.getOpacities()[hand];
+                    highest=Math.max(highest,alpha);
+                    if(alpha>.001f)visible++;
+                }
+                handMin=Math.min(handMin,highest);
+                if(visible>1) {
                     both++;
                     if(n%10==0)both24++;
                 }
-                if(n%10==0 && b>=.999f)open24++;
+                if(n%10==0 && draw.getOpacities()[open]>=.999f)open24++;
             }
             fixedMax*=model.getCanvasInfo().getPixelsPerUnit();
             if(fixedMax>.0001f || handMin<.998f || both24>0 || open24==0)

@@ -299,3 +299,5 @@ def cut_parts(front,offset,dy):
 
 if __name__=="__main__":
     cut_parts(*align_views())
+    from prepare_palm_transitions import generate
+    generate()

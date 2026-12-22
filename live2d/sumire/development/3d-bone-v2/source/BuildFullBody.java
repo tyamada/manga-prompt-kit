@@ -34,6 +34,7 @@ public final class BuildFullBody {
     final List<CTextureAtlas> pages=new ArrayList<>();
     final ArrayList<String> tree=new ArrayList<>(List.of("id,type,parent,channels"));
     final Map<String,float[]> headVisibility=new HashMap<>();
+    final Map<String,float[]> palmVisibility=new HashMap<>();
     CParameterSource weight,bow,rise,present;
     int tx=2048,ty=2048,row=0;
     record Sprite(String name,float x,float y,float scale,int w,int h) {}
@@ -123,18 +124,9 @@ public final class BuildFullBody {
         return result;
     }
     void opacity(CArtMeshSource mesh,KeyformGridSource grid,String mode) {
-        if(mode.equals("palm")||mesh.getId().toString().equals("HandR")) {
-            boolean open=mode.equals("palm");
-            float boundary=.62f;
-            float near=open?boundary-.0011f:boundary+.0011f;
-            for(float k:new float[]{0f,near,boundary,1f})grid.addKey(k,present.getGuid());
-            for(var cell:grid.getKeyformsOnGrid()) {
-                float p=cell.a().a().get(0).getValue();
-                mesh.getKeyForm(cell.b()).setOpacity(open?(p>=boundary?1f:0f):(p<=boundary?1f:0f));
-            }
-            return;
-        }
-        if(mode.equals("normal"))return;
+        String id=mesh.getId().toString();
+        boolean hand=palmVisibility.containsKey(id);
+        if(mode.equals("normal")&&!hand)return;
         if(mode.equals("shade")) {
             grid.addKey(0f,bow.getGuid());
             grid.addKey(.35f,bow.getGuid());
@@ -143,7 +135,7 @@ public final class BuildFullBody {
                 mesh.getKeyForm(cell.b()).setOpacity(cell.a().a().get(0).getValue()==1f?1f:0f);
             return;
         }
-        float[] range=Objects.requireNonNull(headVisibility.get(mesh.getId().toString()));
+        float[] range=Objects.requireNonNull((hand?palmVisibility:headVisibility).get(id));
         float enter=range[0],exit=range[1],edge=.0011f;
         var keys=new TreeMap<Float,Float>();
         keys.put(0f,enter==0?1f:0f);
@@ -151,7 +143,7 @@ public final class BuildFullBody {
         // Leave one full-opacity head at the handoff and keep the overlap subframe-short.
         if(enter>0){keys.put(enter-edge,0f);keys.put(enter,1f);}
         if(exit<1){keys.put(exit,1f);keys.put(exit+edge,0f);}
-        for(float k:keys.keySet())grid.addKey(k,bow.getGuid());
+        for(float k:keys.keySet())grid.addKey(k,(hand?present:bow).getGuid());
         boolean direction=mode.equals("entry")||mode.equals("rise");
         if(direction) {
             grid.addKey(0f,rise.getGuid());
@@ -225,6 +217,9 @@ public final class BuildFullBody {
         }
         for(String line:Files.readAllLines(artDirectory.resolve("bow-head-visibility.csv"))){
             String[] a=line.split(",");headVisibility.put(a[0],new float[]{Float.parseFloat(a[1]),Float.parseFloat(a[2])});
+        }
+        for(String line:Files.readAllLines(artDirectory.resolve("palm-visibility.csv"))){
+            String[] a=line.split(",");palmVisibility.put(a[0],new float[]{Float.parseFloat(a[1]),Float.parseFloat(a[2])});
         }
         for(String line:Files.readAllLines(artDirectory.resolve("layers.csv")))layer(line.split(","));
         Files.writeString(work.resolve("verification/implemented-tree.csv"),String.join("\n",tree)+"\n");

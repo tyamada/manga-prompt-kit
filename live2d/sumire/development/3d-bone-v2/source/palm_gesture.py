@@ -4,7 +4,7 @@ import math
 from pathlib import Path
 
 import numpy as np
-from PIL import Image, ImageChops, ImageDraw
+from PIL import Image, ImageChops, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parents[1]
 PALM_KEYS = (0, .2, .4, .53, .62, .74, .86, 1)
@@ -58,7 +58,7 @@ class PalmPose:
         rest=angle(palm-wrist)
         hand=basis(rest+(math.radians(171)-rest)*turning)
         # The drawn palm turns through an edge-on pose before showing its front.
-        width=1-.67*math.exp(-((value-.62)/.16)**2)*smooth(value/.3)
+        width=1-.49*math.exp(-((value-.62)/.19)**2)*smooth(value/.3)
         self.hand=hand@np.diag([1,width])@basis(-rest)
 
     def transform_sleeve(self, point, a, b, p, q):
@@ -72,7 +72,8 @@ class PalmPose:
         if group=="ArmR":
             upper=self.transform_sleeve(point,s,e,s,self.elbow)
             lower=self.transform_sleeve(point,e,w,self.elbow,self.wrist)
-            blend=smooth((point[1]-e[1]+31)/62)
+            blend_radius=31+9*smooth(self.value/.7)
+            blend=smooth((point[1]-e[1]+blend_radius)/(2*blend_radius))
             p=upper*(1-blend)+lower*blend
             p=point+(p-point)*smooth((point[1]-s[1]+2)/66)
         elif group=="ThighR":
@@ -98,7 +99,11 @@ def palm_plate():
     chroma=(r-b-13)*14
     dark=(183-np.maximum(np.maximum(r,g),b))*7
     coverage=Image.fromarray(np.clip(np.maximum(chroma,dark),0,255).astype(np.uint8))
-    source.putalpha(ImageChops.multiply(mask,coverage))
+    coverage=ImageChops.multiply(mask,coverage)
+    # Close holes in the dark linework without closing the finger valleys.
+    solid=coverage.point(lambda a: 255 if a>=116 else 0)
+    solid=solid.filter(ImageFilter.MaxFilter(3)).filter(ImageFilter.MinFilter(3))
+    source.putalpha(ImageChops.lighter(coverage,solid))
     bind=bind_arm()
     at=PalmPose(bind,1)
     m=at.hand/.42

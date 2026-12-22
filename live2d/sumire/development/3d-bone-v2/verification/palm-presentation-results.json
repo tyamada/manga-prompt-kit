@@ -12,8 +12,8 @@
     "sample_hz": 240.0,
     "max_fixed_drawable_delta_px": 0.0,
     "min_max_hand_opacity": 1.0,
-    "overlap_samples": 1.0,
+    "overlap_samples": 13.0,
     "overlap_24fps": 0.0,
-    "open_palm_frames": 34.0
+    "open_palm_frames": 25.0
   }
 }
