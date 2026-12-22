@@ -29,7 +29,7 @@ public class AuditArmControls {
             for(String side:new String[]{"R","L"}) {
                 String other=side.equals("R")?"L":"R";
                 int[] guides=Arrays.stream(new String[]{"Sleeve"+side,"ForearmSleeve"+side,
-                    "Cuff"+side,"Hand"+side,"DigitsHand"+side,"Sleeve"+other,"Loafer"+side})
+                    "Cuff"+side,"Hand"+side,"FingerMiddleHand"+side,"Sleeve"+other,"Loafer"+side})
                     .mapToInt(k->index(drawable.getIds(),k)).toArray();
                 int[] begins={0,1,3,4};
                 for(float p:new float[]{0f,.62f,1f}) {
@@ -44,7 +44,7 @@ public class AuditArmControls {
                                     && drawable.getOpacities()[k]>drawable.getOpacities()[active])active=k;
                         }
                         guides[3]=active;
-                        guides[4]=index(drawable.getIds(),"Digits"+drawable.getIds()[active]);
+                        guides[4]=index(drawable.getIds(),"FingerMiddle"+drawable.getIds()[active]);
                     }
                     var baseline=Arrays.stream(guides).mapToObj(k->drawable.getVertexPositions()[k].clone()).toList();
                     for(int i=0;i<controls.length;i++) {

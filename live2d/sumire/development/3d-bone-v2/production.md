@@ -13,6 +13,7 @@
 掌返し、おじぎ、左右の重心移動に[真横・斜め45°の原画とボーンの照合](motion-view-review.md)を追加した。
 確定した3D骨格に沿った[パーツの再切り出しと接続検証](bone-recut-review.md)を行った。
 再切り出しした袖・掌・指先に[左右の腕の独立操作と掌返しの調整](arm-articulation-review.md)を追加した。
+左右の手に[親指から小指までの独立操作](finger-articulation-review.md)を追加した。
 
 ## 新規原画と再計測
 

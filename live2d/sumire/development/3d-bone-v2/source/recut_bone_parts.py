@@ -8,6 +8,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 from palm_gesture import PalmPose, bind_arm, skeleton
+from finger_cutouts import FINGERS, LIMITS, split
 
 ROOT=Path(__file__).resolve().parents[1]
 PARTS=ROOT/"source/parts"
@@ -110,6 +111,7 @@ def recut():
     rows_out=[]
     guides=[]
     sampling=[]
+    digits=[]
     for row in rows:
         name,_,z,mode,*_=row
         im=canvas(row)
@@ -149,17 +151,28 @@ def recut():
             companion,reference="HairShell"+name,"eyeR+eyeL"
         elif name.startswith("Hand"):
             mask,point=fingers(row,im,xx,yy,palms)
-            companion,reference="Digits"+name,"wrist+middleMCP"
+            hands,paths=split(name,im,mask)
+            rows_out.append(save(row,hands[0],name,int(z)))
+            sampling.append((name,*row[4:8]))
+            side="L" if name=="HandL" else "R"
+            for i,(finger,limit,part,path) in enumerate(zip(FINGERS,LIMITS,hands[1:],paths)):
+                id="Finger"+finger+name
+                digit_row=save(row,part,id,int(z)+1)
+                digit_row[1]=("Hand" if i==0 else "Fingertip")+side
+                rows_out.append(digit_row)
+                sampling.append((id,*row[4:8]))
+                base,mid,tip=path
+                digits.append((id,"Param"+finger+"Bend"+side,side,limit,*base.round(5),*tip.round(5)))
+                guides.append((name,id,digit_row[1],"wrist+"+finger,*base.round(3)))
+            continue
         else:
             rows_out.append(row)
             continue
-        a,b=partition(im,mask,5 if companion.startswith(("ForearmSleeve","Digits")) else 2)
+        a,b=partition(im,mask,5 if companion.startswith("ForearmSleeve") else 2)
         rows_out.append(save(row,a,name,int(z)))
         companion_row=save(row,b,companion,int(z)-1)
         if companion.startswith("ForearmSleeve"):
             companion_row[1]="Forearm"+name[-1]
-        if companion.startswith("Digits"):
-            companion_row[1]="Fingertip"+("L" if name=="HandL" else "R")
         rows_out.append(companion_row)
         sampling.extend((cut,*row[4:8]) for cut in (name,companion))
         guides.append((name,companion,row[1],reference,*point.round(3)))
@@ -167,6 +180,8 @@ def recut():
         csv.writer(f,lineterminator="\n").writerows(rows_out)
     with (PARTS/"bone-recut-sampling.csv").open("w",newline="") as f:
         csv.writer(f,lineterminator="\n").writerows(sampling)
+    with (PARTS/"individual-fingers.csv").open("w",newline="") as f:
+        csv.writer(f,lineterminator="\n").writerows(digits)
     with (VERIFY/"bone-recut-guides.csv").open("w",newline="",encoding="utf-8") as f:
         writer=csv.writer(f,lineterminator="\n")
         writer.writerow(("main","companion","deformer","bone_reference","cut_x","cut_y"))

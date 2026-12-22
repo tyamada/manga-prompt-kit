@@ -37,6 +37,7 @@ public final class BuildFullBody {
     final Map<String,float[]> palmVisibility=new HashMap<>();
     final Map<String,int[]> recutSampling=new HashMap<>();
     final Map<String,JointControl> jointControls=new LinkedHashMap<>();
+    final Map<String,FingerShape> fingers=new HashMap<>();
     CParameterSource weight,bow,rise,present;
     int tx=2048,ty=2048,row=0;
     record Sprite(String name,float x,float y,float scale,int w,int h,int imageX,int imageY) {}
@@ -46,6 +47,7 @@ public final class BuildFullBody {
     record KeyIndex(int weight,int bow,int present) {}
     record Anchor(KeyIndex key,float x,float y,float localX,float localY) {}
     record JointControl(CDeformerGuid guid,Map<KeyIndex,Anchor> anchors) {}
+    record FingerShape(CParameterSource parameter,float degrees,float rootX,float rootY,float tipX,float tipY) {}
 
     CParameterSource parameter(String id,String label,float lo,float hi) {
         var set=model.getParameterSourceSet();
@@ -205,7 +207,29 @@ public final class BuildFullBody {
     String visibilityOwner(String id) {
         if(id.startsWith("HairShell"))return id.substring("HairShell".length());
         if(id.startsWith("Digits"))return id.substring("Digits".length());
+        if(id.startsWith("Finger")&&id.contains("Hand"))return id.substring(id.indexOf("Hand"));
         return id;
+    }
+    void fingerForms(CArtMeshSource mesh,KeyformGridSource grid,FingerShape digit,Warp warp,float[] neutral) {
+        for(float key:new float[]{-1f,0f,1f})grid.addKey(key,digit.parameter.getGuid());
+        double dx=digit.tipX-digit.rootX,dy=digit.tipY-digit.rootY,length=Math.hypot(dx,dy);
+        for(var cell:grid.getKeyformsOnGrid()) {
+            var coords=cell.a().a();
+            float value=coords.get(coords.size()-1).getValue();
+            if(value==0)continue;
+            float[] result=neutral.clone();
+            for(int i=0;i<result.length;i+=2) {
+                double x=neutral[i]*warp.w+warp.x-digit.rootX;
+                double y=neutral[i+1]*warp.h+warp.y-digit.rootY;
+                double progress=Math.min(1,Math.max(0,(x*dx+y*dy)/length/13));
+                double influence=progress*progress*(3-2*progress);
+                double a=Math.toRadians(digit.degrees*value*influence);
+                double c=Math.cos(a),s=Math.sin(a);
+                result[i]=(float)((digit.rootX+c*x-s*y-warp.x)/warp.w);
+                result[i+1]=(float)((digit.rootY+s*x+c*y-warp.y)/warp.h);
+            }
+            mesh.getKeyForm(cell.b()).setPositions(result);
+        }
     }
     void opacity(CArtMeshSource mesh,KeyformGridSource grid,String mode) {
         String id=visibilityOwner(mesh.getId().toString());
@@ -269,10 +293,13 @@ public final class BuildFullBody {
         var form=new CArtMeshForm(mesh,draw,1,xy,coord);
         mesh.getKeyforms().clear();mesh.getKeyforms().add(form);grid.setInitialKeyform(form.getGuid());
         opacity(mesh,grid,mode);
+        var finger=fingers.get(id);
+        if(finger!=null)fingerForms(mesh,grid,finger,Objects.requireNonNull(warp),xy);
         mesh.setMeshUpdatedFlag__testImpl();
         boolean direction=mode.equals("entry")||mode.equals("rise");
         String channel=visibilityOwner(id).equals("HandR")||mode.equals("palm")?"GesturePresent":
             mode.equals("normal")?"":"GestureBow"+(direction?"+BowRise":"");
+        if(finger!=null)channel=(channel.isEmpty()?"":channel+"+")+finger.parameter.getId();
         tree.add(id+",mesh,"+target+","+channel);
     }
     void readProjection(Path path,Map<String,List<Pose>> poses,boolean palms)throws Exception {
@@ -294,6 +321,14 @@ public final class BuildFullBody {
         rise=parameter("ParamBowRise","おじぎから起き上がる",0,1);
         present=parameter("ParamGesturePresent","右手で紹介",0,1);
         addArmControls(work.resolve("source/arm-joint-anchors.csv"));
+        var fingerParams=new HashMap<String,CParameterSource>();
+        for(String line:Files.readAllLines(artDirectory.resolve("individual-fingers.csv"))) {
+            String[] a=line.split(",");
+            var input=fingerParams.computeIfAbsent(a[1],k->parameter(k,k,-1,1));
+            float degrees=Float.parseFloat(a[3])*(a[2].equals("R")?-1:1);
+            fingers.put(a[0],new FingerShape(input,degrees,Float.parseFloat(a[4]),Float.parseFloat(a[5]),
+                                            Float.parseFloat(a[6]),Float.parseFloat(a[7])));
+        }
         var poses=new LinkedHashMap<String,List<Pose>>();
         readProjection(work.resolve("source/projection.csv"),poses,false);
         readProjection(work.resolve("source/palm-projection.csv"),poses,true);

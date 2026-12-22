@@ -7,6 +7,7 @@ import math
 import numpy as np
 from palm_gesture import ARM, PALM_GROUPS, PALM_KEYS, PalmPose, bind_arm, motion_views
 from arm_controls import CONTROLS, arm_anchors
+from finger_cutouts import FINGERS
 
 ROOT=Path(__file__).resolve().parents[1]
 VERIFY=ROOT/"verification"
@@ -40,6 +41,12 @@ PRESENT_JOINTS={
     "ParamForearmR":((0,0),(.63,0),(1.31,-.43),(1.95,.16),(2.44,.16),(2.91,-.43),(3.72,0),(4.5,0)),
     "ParamWristR":((0,0),(.63,0),(1.36,.36),(1.95,.17),(2.44,.17),(2.88,.31),(3.72,0),(4.5,0)),
     "ParamFingerCurlR":((0,0),(.78,0),(1.18,-.52),(1.78,.05),(2.42,.05),(2.98,-.50),(3.7,0),(4.5,0)),
+}
+PRESENT_DIGITS={
+    "Param"+finger+"BendR":((0,0),(.83,0),(1.14+i*.045,.46),
+                           (1.64+i*.035,-.07),(2.41+i*.027,-.07),
+                           (2.87+i*.041,.45),(3.59+i*.032,0),(4.5,0))
+    for i,finger in enumerate(FINGERS)
 }
 
 
@@ -316,12 +323,15 @@ def motion(refs=True):
     write_motion(RUN/"full-body-acceptance.motion3.json",{**CURVES,"ParamBowRise":RISE},8.5)
     write_motion(RUN/"palm-presentation.motion3.json",{"ParamGesturePresent":PRESENT},4.5)
     write_motion(RUN/"palm-articulation.motion3.json",{"ParamGesturePresent":PRESENT,**PRESENT_JOINTS},4.5)
+    write_motion(RUN/"palm-individual-fingers.motion3.json",
+                 {"ParamGesturePresent":PRESENT,**PRESENT_JOINTS,**PRESENT_DIGITS},4.5)
     if refs:
         pages=[p.name for p in sorted(RUN.glob("texture_*.png"))]
         if pages:
             json_write(RUN/(MODEL+".model3.json"),{"Version":3,"FileReferences":{"Moc":MODEL+".moc3","Textures":pages,
                "Motions":{"FullBody":[{"File":"full-body-acceptance.motion3.json","FadeInTime":0,"FadeOutTime":0}],
-                          "Present":[{"File":"palm-articulation.motion3.json","FadeInTime":0,"FadeOutTime":0}],
+                          "Present":[{"File":"palm-individual-fingers.motion3.json","FadeInTime":0,"FadeOutTime":0}],
+                          "PresentArticulated":[{"File":"palm-articulation.motion3.json","FadeInTime":0,"FadeOutTime":0}],
                           "PresentBase":[{"File":"palm-presentation.motion3.json","FadeInTime":0,"FadeOutTime":0}]}}})
 
 def main():
