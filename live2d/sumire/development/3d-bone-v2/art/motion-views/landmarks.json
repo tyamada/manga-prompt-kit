@@ -1,0 +1,37 @@
+{
+  "palm-turn": {
+    "sample": [566, 575],
+    "side": {"forward": 1, "floor": [134, 549], "knee": [123, 381], "ankle": [114, 516], "pelvis": [129, 263], "neck": [124, 112], "shoulder": [119, 140], "elbow": [142, 204], "wrist": [200, 193], "palm": [220, 194], "middle_tip": [249, 200]},
+    "45": {"forward": 1, "floor": [401, 552], "knee": [378, 378], "ankle": [378, 519], "pelvis": [406, 264], "neck": [397, 112], "shoulder": [373, 140], "elbow": [401, 201], "wrist": [457, 194], "palm": [478, 193], "middle_tip": [511, 201]}
+  },
+  "palm-present": {
+    "sample": [525, 575],
+    "side": {"forward": 1, "floor": [123, 551], "knee": [112, 379], "ankle": [103, 519], "pelvis": [117, 267], "neck": [109, 114], "shoulder": [103, 144], "elbow": [128, 204], "wrist": [179, 197], "palm": [200, 195], "middle_tip": [234, 198]},
+    "45": {"forward": 1, "floor": [374, 553], "knee": [347, 376], "ankle": [346, 518], "pelvis": [374, 267], "neck": [371, 114], "shoulder": [342, 142], "elbow": [369, 203], "wrist": [419, 197], "palm": [440, 196], "middle_tip": [482, 194]}
+  },
+  "bow-entry": {
+    "sample": [760, 507],
+    "side": {"forward": -1, "floor": [239, 488], "knee": [255, 330], "ankle": [251, 457], "pelvis": [258, 218], "neck": [187, 113], "shoulder": [214, 124], "elbow": [247, 183], "wrist": [268, 229]},
+    "45": {"forward": -1, "floor": [560, 488], "knee": [563, 332], "ankle": [558, 457], "pelvis": [570, 223], "neck": [522, 116], "shoulder": [573, 125], "elbow": [603, 184], "wrist": [612, 233]}
+  },
+  "bow-deep": {
+    "sample": [760, 507],
+    "side": {"forward": -1, "floor": [246, 488], "knee": [264, 330], "ankle": [260, 456], "pelvis": [268, 221], "neck": [171, 121], "shoulder": [196, 123], "elbow": [240, 177], "wrist": [273, 232]},
+    "45": {"forward": -1, "floor": [554, 488], "knee": [556, 334], "ankle": [551, 458], "pelvis": [565, 224], "neck": [493, 124], "shoulder": [550, 121], "elbow": [582, 178], "wrist": [604, 232]}
+  },
+  "bow-rise": {
+    "sample": [525, 575],
+    "side": {"forward": -1, "floor": [159, 545], "knee": [172, 366], "ankle": [177, 508], "pelvis": [173, 254], "neck": [111, 125], "shoulder": [138, 145], "elbow": [153, 212], "wrist": [164, 277]},
+    "45": {"forward": -1, "floor": [401, 545], "knee": [398, 369], "ankle": [407, 508], "pelvis": [406, 253], "neck": [351, 125], "shoulder": [401, 144], "elbow": [416, 214], "wrist": [427, 274]}
+  },
+  "shift-screen-left": {
+    "sample": [431, 575],
+    "side": {"forward": -1, "floor": [104, 539], "knee": [112, 372], "ankle": [117, 502], "pelvis": [109, 264], "neck": [110, 117], "shoulder": [121, 135], "elbow": [119, 196], "wrist": [111, 258]},
+    "45": {"forward": -1, "floor": [310, 540], "knee": [294, 369], "ankle": [298, 502], "pelvis": [309, 262], "neck": [313, 115], "shoulder": [345, 136], "elbow": [346, 197], "wrist": [357, 262]}
+  },
+  "shift-screen-right": {
+    "sample": [431, 575],
+    "side": {"forward": -1, "floor": [110, 540], "knee": [118, 373], "ankle": [123, 505], "pelvis": [115, 270], "neck": [119, 123], "shoulder": [127, 142], "elbow": [124, 207], "wrist": [117, 267]},
+    "45": {"forward": -1, "floor": [308, 542], "knee": [329, 372], "ankle": [331, 506], "pelvis": [311, 267], "neck": [310, 122], "shoulder": [344, 143], "elbow": [348, 206], "wrist": [356, 269]}
+  }
+}

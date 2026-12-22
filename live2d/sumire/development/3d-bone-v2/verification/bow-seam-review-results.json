@@ -1,0 +1,43 @@
+{
+  "baseline": "c3d851d6",
+  "comparison_fps": 24,
+  "frame_count": 205,
+  "peak_frame": 148,
+  "raw_reference_floor_registration_scale": 0.669856,
+  "peak_outline_step_px_before": [
+    9,
+    6
+  ],
+  "peak_outline_step_px_after": [
+    2,
+    1
+  ],
+  "bow_frames_max_outline_step_before": [
+    9,
+    6
+  ],
+  "bow_frames_max_outline_step_after": [
+    2,
+    2
+  ],
+  "max_upper_raster_difference_above_y400": 0,
+  "max_shoe_raster_difference_from_baseline": 0,
+  "after_start_end_raster_difference_px": 0,
+  "layer_color_check": [
+    [
+      "SkirtUnder",
+      2276,
+      0
+    ],
+    [
+      "ThighR",
+      6603,
+      0
+    ],
+    [
+      "ThighL",
+      6242,
+      0
+    ]
+  ]
+}

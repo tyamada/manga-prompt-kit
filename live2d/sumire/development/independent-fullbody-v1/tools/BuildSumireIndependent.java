@@ -97,6 +97,7 @@ public final class BuildSumireIndependent {
         geometry.setCoordType(CANVAS);
         geometry.setUseDelaunayTriangulation(false);
         var positions=new HashMap<Float,float[]>();
+        String shapeAxis="ParamSumireGesture";
         int columns=2,rows=2;
         var gridFile=folder.resolve(id+".grid");
         if(Files.exists(gridFile)) {
@@ -104,6 +105,7 @@ public final class BuildSumireIndependent {
             var dimensions=lines.get(0).split("\t");
             columns=Integer.parseInt(dimensions[0]);
             rows=Integer.parseInt(dimensions[1]);
+            if(dimensions.length>2)shapeAxis=dimensions[2];
             for(String line:lines.subList(1,lines.size())) {
                 var values=line.split("\t");
                 if(values.length!=columns*rows*2+1)throw new IllegalStateException(id);
@@ -145,6 +147,7 @@ public final class BuildSumireIndependent {
         mesh.setKeyformGridSource(grid);
         grid.setInitialKeyform(base.getGuid());
         var axes=new LinkedHashMap<CParameterGuid, Map<Float,Float>>();
+        var shapeParameter=positions.isEmpty()?null:Objects.requireNonNull(parameters.get(shapeAxis),shapeAxis);
         if (!specs.isBlank() && !specs.equals("-")) {
             for(String spec:specs.split(";")){
                 String[] axis=spec.split(":");
@@ -165,7 +168,7 @@ public final class BuildSumireIndependent {
                     opacity*=axes.get(key.getParameterGuid()).get(key.getValue());
                     if(rotation.length>0 && parameters.get(rotation[0]).getGuid().equals(key.getParameterGuid()))
                         bend=key.getValue();
-                    if(!positions.isEmpty() && parameters.get("ParamSumireGesture").getGuid().equals(key.getParameterGuid()))
+                    if(shapeParameter!=null && shapeParameter.getGuid().equals(key.getParameterGuid()))
                         pose=positions.get(key.getValue());
                 }
                 var form=mesh.getKeyForm(point.b());

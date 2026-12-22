@@ -1,0 +1,2797 @@
+{
+  "modelId": "sumire-3d-bone-v2",
+  "status": "design-only",
+  "reference": {
+    "character": "小坂こよみ",
+    "version": "3Dボーンv2 r22",
+    "commit": "c5ae78c474b038cddf0fddf530dd9e4ca51b0567",
+    "sumireApprovedArtCommit": "00ba26b8360f4df97db8f873e648a5063ae91d01"
+  },
+  "coordinates": {
+    "units": "height-normalized",
+    "heightCm": 162,
+    "axes": {
+      "X": "front-view screen right",
+      "Y": "up",
+      "Z": "toward front-view camera"
+    },
+    "floorY": 0,
+    "origin": "floor below the neutral pelvis center",
+    "bindStatus": "provisional estimates, not anatomical measurements"
+  },
+  "bones": [
+    {
+      "id": "world",
+      "parent": null,
+      "bind": [
+        0,
+        0,
+        0
+      ],
+      "role": "world"
+    },
+    {
+      "id": "pelvis",
+      "parent": "world",
+      "bind": [
+        0,
+        0.521,
+        -0.01
+      ],
+      "role": "root-motion",
+      "restLength": 0.521096
+    },
+    {
+      "id": "lumbar",
+      "parent": "pelvis",
+      "bind": [
+        0,
+        0.577,
+        -0.009
+      ],
+      "role": "spine",
+      "restLength": 0.056009
+    },
+    {
+      "id": "chest",
+      "parent": "lumbar",
+      "bind": [
+        0,
+        0.708,
+        -0.011
+      ],
+      "role": "spine",
+      "restLength": 0.131015
+    },
+    {
+      "id": "neck",
+      "parent": "chest",
+      "bind": [
+        0,
+        0.798,
+        -0.012
+      ],
+      "role": "neck",
+      "restLength": 0.090006
+    },
+    {
+      "id": "head",
+      "parent": "neck",
+      "bind": [
+        0,
+        0.875,
+        -0.012
+      ],
+      "role": "head",
+      "restLength": 0.077
+    },
+    {
+      "id": "jaw",
+      "parent": "head",
+      "bind": [
+        0,
+        0.854,
+        0.029
+      ],
+      "role": "jaw",
+      "restLength": 0.046065
+    },
+    {
+      "id": "eyeR",
+      "parent": "head",
+      "bind": [
+        -0.026,
+        0.889,
+        0.062
+      ],
+      "role": "gaze",
+      "restLength": 0.079674
+    },
+    {
+      "id": "clavicleR",
+      "parent": "chest",
+      "bind": [
+        -0.035,
+        0.765,
+        -0.01
+      ],
+      "role": "shoulder-girdle",
+      "restLength": 0.066895
+    },
+    {
+      "id": "shoulderR",
+      "parent": "clavicleR",
+      "bind": [
+        -0.08,
+        0.777,
+        -0.01
+      ],
+      "role": "upper-arm",
+      "restLength": 0.046573
+    },
+    {
+      "id": "elbowR",
+      "parent": "shoulderR",
+      "bind": [
+        -0.113,
+        0.655,
+        -0.016
+      ],
+      "role": "forearm",
+      "restLength": 0.126527
+    },
+    {
+      "id": "wristR",
+      "parent": "elbowR",
+      "bind": [
+        -0.165,
+        0.536,
+        0
+      ],
+      "role": "wrist",
+      "restLength": 0.130847
+    },
+    {
+      "id": "palmR",
+      "parent": "wristR",
+      "bind": [
+        -0.179,
+        0.502,
+        0.011
+      ],
+      "role": "palm",
+      "restLength": 0.03838
+    },
+    {
+      "id": "ThumbCMCR",
+      "parent": "wristR",
+      "bind": [
+        -0.177,
+        0.521,
+        0.023
+      ],
+      "role": "finger",
+      "restLength": 0.029967
+    },
+    {
+      "id": "ThumbMCPR",
+      "parent": "ThumbCMCR",
+      "bind": [
+        -0.189,
+        0.507,
+        0.027
+      ],
+      "role": "finger",
+      "restLength": 0.018868
+    },
+    {
+      "id": "ThumbIPR",
+      "parent": "ThumbMCPR",
+      "bind": [
+        -0.192,
+        0.497,
+        0.032
+      ],
+      "role": "finger",
+      "restLength": 0.011576
+    },
+    {
+      "id": "ThumbTipR",
+      "parent": "ThumbIPR",
+      "bind": [
+        -0.192,
+        0.489,
+        0.036
+      ],
+      "role": "tip",
+      "restLength": 0.008944
+    },
+    {
+      "id": "IndexMCPR",
+      "parent": "palmR",
+      "bind": [
+        -0.183,
+        0.502,
+        0.017
+      ],
+      "role": "finger",
+      "restLength": 0.007211
+    },
+    {
+      "id": "IndexPIPR",
+      "parent": "IndexMCPR",
+      "bind": [
+        -0.189,
+        0.487,
+        0.02
+      ],
+      "role": "finger",
+      "restLength": 0.016432
+    },
+    {
+      "id": "IndexDIPR",
+      "parent": "IndexPIPR",
+      "bind": [
+        -0.191,
+        0.477,
+        0.023
+      ],
+      "role": "finger",
+      "restLength": 0.01063
+    },
+    {
+      "id": "IndexTipR",
+      "parent": "IndexDIPR",
+      "bind": [
+        -0.192,
+        0.471,
+        0.026
+      ],
+      "role": "tip",
+      "restLength": 0.006782
+    },
+    {
+      "id": "MiddleMCPR",
+      "parent": "palmR",
+      "bind": [
+        -0.189,
+        0.499,
+        0.012
+      ],
+      "role": "finger",
+      "restLength": 0.010488
+    },
+    {
+      "id": "MiddlePIPR",
+      "parent": "MiddleMCPR",
+      "bind": [
+        -0.196,
+        0.483,
+        0.015
+      ],
+      "role": "finger",
+      "restLength": 0.01772
+    },
+    {
+      "id": "MiddleDIPR",
+      "parent": "MiddlePIPR",
+      "bind": [
+        -0.2,
+        0.473,
+        0.018
+      ],
+      "role": "finger",
+      "restLength": 0.01118
+    },
+    {
+      "id": "MiddleTipR",
+      "parent": "MiddleDIPR",
+      "bind": [
+        -0.2,
+        0.466,
+        0.021
+      ],
+      "role": "tip",
+      "restLength": 0.007616
+    },
+    {
+      "id": "RingMCPR",
+      "parent": "palmR",
+      "bind": [
+        -0.195,
+        0.5,
+        0.006
+      ],
+      "role": "finger",
+      "restLength": 0.016882
+    },
+    {
+      "id": "RingPIPR",
+      "parent": "RingMCPR",
+      "bind": [
+        -0.202,
+        0.486,
+        0.008
+      ],
+      "role": "finger",
+      "restLength": 0.01578
+    },
+    {
+      "id": "RingDIPR",
+      "parent": "RingPIPR",
+      "bind": [
+        -0.205,
+        0.476,
+        0.011
+      ],
+      "role": "finger",
+      "restLength": 0.010863
+    },
+    {
+      "id": "RingTipR",
+      "parent": "RingDIPR",
+      "bind": [
+        -0.205,
+        0.469,
+        0.014
+      ],
+      "role": "tip",
+      "restLength": 0.007616
+    },
+    {
+      "id": "LittleMCPR",
+      "parent": "palmR",
+      "bind": [
+        -0.2,
+        0.504,
+        0.001
+      ],
+      "role": "finger",
+      "restLength": 0.023345
+    },
+    {
+      "id": "LittlePIPR",
+      "parent": "LittleMCPR",
+      "bind": [
+        -0.206,
+        0.493,
+        0.003
+      ],
+      "role": "finger",
+      "restLength": 0.012689
+    },
+    {
+      "id": "LittleDIPR",
+      "parent": "LittlePIPR",
+      "bind": [
+        -0.209,
+        0.485,
+        0.005
+      ],
+      "role": "finger",
+      "restLength": 0.008775
+    },
+    {
+      "id": "LittleTipR",
+      "parent": "LittleDIPR",
+      "bind": [
+        -0.21,
+        0.479,
+        0.008
+      ],
+      "role": "tip",
+      "restLength": 0.006782
+    },
+    {
+      "id": "hipR",
+      "parent": "pelvis",
+      "bind": [
+        -0.043,
+        0.514,
+        -0.012
+      ],
+      "role": "thigh",
+      "restLength": 0.043612
+    },
+    {
+      "id": "kneeR",
+      "parent": "hipR",
+      "bind": [
+        -0.041,
+        0.325,
+        0.012
+      ],
+      "role": "shin",
+      "restLength": 0.190528
+    },
+    {
+      "id": "ankleR",
+      "parent": "kneeR",
+      "bind": [
+        -0.04,
+        0.068,
+        -0.007
+      ],
+      "role": "foot",
+      "restLength": 0.257703
+    },
+    {
+      "id": "footBallR",
+      "parent": "ankleR",
+      "bind": [
+        -0.041,
+        0.023,
+        0.046
+      ],
+      "role": "forefoot",
+      "restLength": 0.069534
+    },
+    {
+      "id": "toeR",
+      "parent": "footBallR",
+      "bind": [
+        -0.039,
+        0.013,
+        0.078
+      ],
+      "role": "toe",
+      "restLength": 0.033586
+    },
+    {
+      "id": "eyeL",
+      "parent": "head",
+      "bind": [
+        0.026,
+        0.889,
+        0.062
+      ],
+      "role": "gaze",
+      "restLength": 0.079674
+    },
+    {
+      "id": "clavicleL",
+      "parent": "chest",
+      "bind": [
+        0.035,
+        0.765,
+        -0.01
+      ],
+      "role": "shoulder-girdle",
+      "restLength": 0.066895
+    },
+    {
+      "id": "shoulderL",
+      "parent": "clavicleL",
+      "bind": [
+        0.08,
+        0.777,
+        -0.01
+      ],
+      "role": "upper-arm",
+      "restLength": 0.046573
+    },
+    {
+      "id": "elbowL",
+      "parent": "shoulderL",
+      "bind": [
+        0.113,
+        0.655,
+        -0.016
+      ],
+      "role": "forearm",
+      "restLength": 0.126527
+    },
+    {
+      "id": "wristL",
+      "parent": "elbowL",
+      "bind": [
+        0.165,
+        0.536,
+        0
+      ],
+      "role": "wrist",
+      "restLength": 0.130847
+    },
+    {
+      "id": "palmL",
+      "parent": "wristL",
+      "bind": [
+        0.179,
+        0.502,
+        0.011
+      ],
+      "role": "palm",
+      "restLength": 0.03838
+    },
+    {
+      "id": "ThumbCMCL",
+      "parent": "wristL",
+      "bind": [
+        0.177,
+        0.521,
+        0.023
+      ],
+      "role": "finger",
+      "restLength": 0.029967
+    },
+    {
+      "id": "ThumbMCPL",
+      "parent": "ThumbCMCL",
+      "bind": [
+        0.189,
+        0.507,
+        0.027
+      ],
+      "role": "finger",
+      "restLength": 0.018868
+    },
+    {
+      "id": "ThumbIPL",
+      "parent": "ThumbMCPL",
+      "bind": [
+        0.192,
+        0.497,
+        0.032
+      ],
+      "role": "finger",
+      "restLength": 0.011576
+    },
+    {
+      "id": "ThumbTipL",
+      "parent": "ThumbIPL",
+      "bind": [
+        0.192,
+        0.489,
+        0.036
+      ],
+      "role": "tip",
+      "restLength": 0.008944
+    },
+    {
+      "id": "IndexMCPL",
+      "parent": "palmL",
+      "bind": [
+        0.183,
+        0.502,
+        0.017
+      ],
+      "role": "finger",
+      "restLength": 0.007211
+    },
+    {
+      "id": "IndexPIPL",
+      "parent": "IndexMCPL",
+      "bind": [
+        0.189,
+        0.487,
+        0.02
+      ],
+      "role": "finger",
+      "restLength": 0.016432
+    },
+    {
+      "id": "IndexDIPL",
+      "parent": "IndexPIPL",
+      "bind": [
+        0.191,
+        0.477,
+        0.023
+      ],
+      "role": "finger",
+      "restLength": 0.01063
+    },
+    {
+      "id": "IndexTipL",
+      "parent": "IndexDIPL",
+      "bind": [
+        0.192,
+        0.471,
+        0.026
+      ],
+      "role": "tip",
+      "restLength": 0.006782
+    },
+    {
+      "id": "MiddleMCPL",
+      "parent": "palmL",
+      "bind": [
+        0.189,
+        0.499,
+        0.012
+      ],
+      "role": "finger",
+      "restLength": 0.010488
+    },
+    {
+      "id": "MiddlePIPL",
+      "parent": "MiddleMCPL",
+      "bind": [
+        0.196,
+        0.483,
+        0.015
+      ],
+      "role": "finger",
+      "restLength": 0.01772
+    },
+    {
+      "id": "MiddleDIPL",
+      "parent": "MiddlePIPL",
+      "bind": [
+        0.2,
+        0.473,
+        0.018
+      ],
+      "role": "finger",
+      "restLength": 0.01118
+    },
+    {
+      "id": "MiddleTipL",
+      "parent": "MiddleDIPL",
+      "bind": [
+        0.2,
+        0.466,
+        0.021
+      ],
+      "role": "tip",
+      "restLength": 0.007616
+    },
+    {
+      "id": "RingMCPL",
+      "parent": "palmL",
+      "bind": [
+        0.195,
+        0.5,
+        0.006
+      ],
+      "role": "finger",
+      "restLength": 0.016882
+    },
+    {
+      "id": "RingPIPL",
+      "parent": "RingMCPL",
+      "bind": [
+        0.202,
+        0.486,
+        0.008
+      ],
+      "role": "finger",
+      "restLength": 0.01578
+    },
+    {
+      "id": "RingDIPL",
+      "parent": "RingPIPL",
+      "bind": [
+        0.205,
+        0.476,
+        0.011
+      ],
+      "role": "finger",
+      "restLength": 0.010863
+    },
+    {
+      "id": "RingTipL",
+      "parent": "RingDIPL",
+      "bind": [
+        0.205,
+        0.469,
+        0.014
+      ],
+      "role": "tip",
+      "restLength": 0.007616
+    },
+    {
+      "id": "LittleMCPL",
+      "parent": "palmL",
+      "bind": [
+        0.2,
+        0.504,
+        0.001
+      ],
+      "role": "finger",
+      "restLength": 0.023345
+    },
+    {
+      "id": "LittlePIPL",
+      "parent": "LittleMCPL",
+      "bind": [
+        0.206,
+        0.493,
+        0.003
+      ],
+      "role": "finger",
+      "restLength": 0.012689
+    },
+    {
+      "id": "LittleDIPL",
+      "parent": "LittlePIPL",
+      "bind": [
+        0.209,
+        0.485,
+        0.005
+      ],
+      "role": "finger",
+      "restLength": 0.008775
+    },
+    {
+      "id": "LittleTipL",
+      "parent": "LittleDIPL",
+      "bind": [
+        0.21,
+        0.479,
+        0.008
+      ],
+      "role": "tip",
+      "restLength": 0.006782
+    },
+    {
+      "id": "hipL",
+      "parent": "pelvis",
+      "bind": [
+        0.043,
+        0.514,
+        -0.012
+      ],
+      "role": "thigh",
+      "restLength": 0.043612
+    },
+    {
+      "id": "kneeL",
+      "parent": "hipL",
+      "bind": [
+        0.041,
+        0.325,
+        0.012
+      ],
+      "role": "shin",
+      "restLength": 0.190528
+    },
+    {
+      "id": "ankleL",
+      "parent": "kneeL",
+      "bind": [
+        0.04,
+        0.068,
+        -0.007
+      ],
+      "role": "foot",
+      "restLength": 0.257703
+    },
+    {
+      "id": "footBallL",
+      "parent": "ankleL",
+      "bind": [
+        0.041,
+        0.023,
+        0.046
+      ],
+      "role": "forefoot",
+      "restLength": 0.069534
+    },
+    {
+      "id": "toeL",
+      "parent": "footBallL",
+      "bind": [
+        0.039,
+        0.013,
+        0.078
+      ],
+      "role": "toe",
+      "restLength": 0.033586
+    }
+  ],
+  "markers": [
+    {
+      "id": "crown",
+      "bone": "head",
+      "bind": [
+        0,
+        1,
+        -0.027
+      ]
+    },
+    {
+      "id": "chin",
+      "bone": "jaw",
+      "bind": [
+        0,
+        0.832,
+        0.054
+      ]
+    },
+    {
+      "id": "sternum",
+      "bone": "chest",
+      "bind": [
+        0,
+        0.727,
+        0.064
+      ]
+    },
+    {
+      "id": "heelSoleR",
+      "bone": "ankleR",
+      "bind": [
+        -0.04,
+        0,
+        -0.037
+      ]
+    },
+    {
+      "id": "frontSoleR",
+      "bone": "footBallR",
+      "bind": [
+        -0.041,
+        0,
+        0.063
+      ]
+    },
+    {
+      "id": "toeSoleR",
+      "bone": "toeR",
+      "bind": [
+        -0.039,
+        0,
+        0.081
+      ]
+    },
+    {
+      "id": "collarR",
+      "bone": "neck",
+      "bind": [
+        -0.028,
+        0.782,
+        0.047
+      ]
+    },
+    {
+      "id": "earR",
+      "bone": "head",
+      "bind": [
+        -0.048,
+        0.884,
+        0.007
+      ]
+    },
+    {
+      "id": "heelSoleL",
+      "bone": "ankleL",
+      "bind": [
+        0.04,
+        0,
+        -0.037
+      ]
+    },
+    {
+      "id": "frontSoleL",
+      "bone": "footBallL",
+      "bind": [
+        0.041,
+        0,
+        0.063
+      ]
+    },
+    {
+      "id": "toeSoleL",
+      "bone": "toeL",
+      "bind": [
+        0.039,
+        0,
+        0.081
+      ]
+    },
+    {
+      "id": "collarL",
+      "bone": "neck",
+      "bind": [
+        0.028,
+        0.782,
+        0.047
+      ]
+    },
+    {
+      "id": "earL",
+      "bone": "head",
+      "bind": [
+        0.048,
+        0.884,
+        0.007
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "id": "footContactR",
+      "space": "world",
+      "bone": "ankleR",
+      "constraints": [
+        "heelSoleR",
+        "frontSoleR"
+      ],
+      "releasedOnlyIfMotionRequiresLift": true,
+      "kneePole": [
+        -0.05,
+        0.37,
+        0.3
+      ]
+    },
+    {
+      "id": "footContactL",
+      "space": "world",
+      "bone": "ankleL",
+      "constraints": [
+        "heelSoleL",
+        "frontSoleL"
+      ],
+      "releasedOnlyIfMotionRequiresLift": true,
+      "kneePole": [
+        0.05,
+        0.37,
+        0.3
+      ]
+    }
+  ],
+  "deformers": [
+    {
+      "id": "ModelPlacement",
+      "parent": null,
+      "type": "rotation",
+      "driver": [
+        "world"
+      ],
+      "purpose": "画面内の配置"
+    },
+    {
+      "id": "PelvisTilt",
+      "parent": "ModelPlacement",
+      "type": "rotation",
+      "driver": [
+        "pelvis",
+        "ParamBodyAngleZ",
+        "ParamWeightShift"
+      ],
+      "purpose": "骨盤のスクリーン回転"
+    },
+    {
+      "id": "PelvisShape",
+      "parent": "PelvisTilt",
+      "type": "warp",
+      "driver": [
+        "pelvis",
+        "ParamBodyAngleX",
+        "ParamWeightShift"
+      ],
+      "purpose": "骨盤の奥行き投影"
+    },
+    {
+      "id": "SpineTilt",
+      "parent": "PelvisShape",
+      "type": "rotation",
+      "driver": [
+        "lumbar",
+        "ParamGestureBow"
+      ],
+      "purpose": "腰と脊柱の回転"
+    },
+    {
+      "id": "ChestShape",
+      "parent": "SpineTilt",
+      "type": "warp",
+      "driver": [
+        "chest",
+        "ParamBreath",
+        "ParamBodyAngleX",
+        "ParamBodyAngleY",
+        "ParamGestureBow"
+      ],
+      "purpose": "胸郭の投影と呼吸"
+    },
+    {
+      "id": "NeckTurn",
+      "parent": "ChestShape",
+      "type": "rotation",
+      "driver": [
+        "neck"
+      ],
+      "purpose": "胸に追従する首の支点"
+    },
+    {
+      "id": "NeckSkinShape",
+      "parent": "NeckTurn",
+      "type": "warp",
+      "driver": [
+        "neck",
+        "head"
+      ],
+      "purpose": "首から顎・襟へのつながり"
+    },
+    {
+      "id": "HeadTurn",
+      "parent": "NeckTurn",
+      "type": "rotation",
+      "driver": [
+        "head",
+        "ParamAngleZ"
+      ],
+      "purpose": "頭のスクリーン回転"
+    },
+    {
+      "id": "FaceSurface",
+      "parent": "HeadTurn",
+      "type": "warp",
+      "driver": [
+        "head",
+        "ParamAngleX",
+        "ParamAngleY"
+      ],
+      "purpose": "額・頬・耳の投影"
+    },
+    {
+      "id": "JawShape",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "jaw",
+        "ParamMouthOpenY"
+      ],
+      "purpose": "発話中の顎の形"
+    },
+    {
+      "id": "MouthShape",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "jaw",
+        "ParamMouthOpenY",
+        "ParamMouthForm"
+      ],
+      "purpose": "開閉と口形の独立入力"
+    },
+    {
+      "id": "HairBackShape",
+      "parent": "HeadTurn",
+      "type": "warp",
+      "driver": [
+        "head"
+      ],
+      "purpose": "後頭部の髪と内側の下地"
+    },
+    {
+      "id": "FringeShape",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "head"
+      ],
+      "purpose": "額に沿う前髪"
+    },
+    {
+      "id": "GlassesSeat",
+      "parent": "HeadTurn",
+      "type": "warp",
+      "driver": [
+        "head",
+        "ParamAngleX",
+        "ParamAngleY"
+      ],
+      "purpose": "鼻と耳に合わせて眼鏡を投影"
+    },
+    {
+      "id": "CollarShape",
+      "parent": "ChestShape",
+      "type": "warp",
+      "driver": [
+        "chest",
+        "neck"
+      ],
+      "purpose": "左右の首接点と結び目"
+    },
+    {
+      "id": "RibbonSwing",
+      "parent": "CollarShape",
+      "type": "rotation",
+      "driver": [
+        "chest"
+      ],
+      "purpose": "結び目の位置を支点にする"
+    },
+    {
+      "id": "SkirtBeltShape",
+      "parent": "PelvisShape",
+      "type": "warp",
+      "driver": [
+        "pelvis"
+      ],
+      "purpose": "腰帯とプリーツの上端"
+    },
+    {
+      "id": "SkirtDrape",
+      "parent": "SkirtBeltShape",
+      "type": "warp",
+      "driver": [
+        "pelvis",
+        "hipR",
+        "hipL",
+        "kneeR",
+        "kneeL"
+      ],
+      "purpose": "腰・脚との接触から裾とひだを補正"
+    },
+    {
+      "id": "PleatShape1",
+      "parent": "SkirtDrape",
+      "type": "warp",
+      "driver": [
+        "pelvis",
+        "kneeR",
+        "kneeL"
+      ],
+      "purpose": "ひだ上端を固定し、稜線と裾の前後を補正"
+    },
+    {
+      "id": "PleatShape2",
+      "parent": "SkirtDrape",
+      "type": "warp",
+      "driver": [
+        "pelvis",
+        "kneeR",
+        "kneeL"
+      ],
+      "purpose": "ひだ上端を固定し、稜線と裾の前後を補正"
+    },
+    {
+      "id": "PleatShape3",
+      "parent": "SkirtDrape",
+      "type": "warp",
+      "driver": [
+        "pelvis",
+        "kneeR",
+        "kneeL"
+      ],
+      "purpose": "ひだ上端を固定し、稜線と裾の前後を補正"
+    },
+    {
+      "id": "PleatShape4",
+      "parent": "SkirtDrape",
+      "type": "warp",
+      "driver": [
+        "pelvis",
+        "kneeR",
+        "kneeL"
+      ],
+      "purpose": "ひだ上端を固定し、稜線と裾の前後を補正"
+    },
+    {
+      "id": "PleatShape5",
+      "parent": "SkirtDrape",
+      "type": "warp",
+      "driver": [
+        "pelvis",
+        "kneeR",
+        "kneeL"
+      ],
+      "purpose": "ひだ上端を固定し、稜線と裾の前後を補正"
+    },
+    {
+      "id": "PleatShape6",
+      "parent": "SkirtDrape",
+      "type": "warp",
+      "driver": [
+        "pelvis",
+        "kneeR",
+        "kneeL"
+      ],
+      "purpose": "ひだ上端を固定し、稜線と裾の前後を補正"
+    },
+    {
+      "id": "PleatShape7",
+      "parent": "SkirtDrape",
+      "type": "warp",
+      "driver": [
+        "pelvis",
+        "kneeR",
+        "kneeL"
+      ],
+      "purpose": "ひだ上端を固定し、稜線と裾の前後を補正"
+    },
+    {
+      "id": "HairLockR",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "head",
+        "ParamHairSideR"
+      ],
+      "purpose": "横髪の付け根を固定し毛先を曲げる"
+    },
+    {
+      "id": "LidShapeR",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "ParamEyeROpen",
+        "ParamEyeRSmile"
+      ],
+      "purpose": "左右別の開口輪郭"
+    },
+    {
+      "id": "GazePlaneR",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "eyeR",
+        "ParamEyeBallX",
+        "ParamEyeBallY"
+      ],
+      "purpose": "虹彩と瞳孔の寸法を維持して視線を投影"
+    },
+    {
+      "id": "BrowShapeR",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "ParamBrowRY",
+        "ParamBrowRAngle",
+        "ParamBrowRForm"
+      ],
+      "purpose": "眉の位置・角度・眉頭の形"
+    },
+    {
+      "id": "GlassesRimShapeR",
+      "parent": "GlassesSeat",
+      "type": "warp",
+      "driver": [
+        "head"
+      ],
+      "purpose": "遠近でリムの幅とレンズ形状を変える"
+    },
+    {
+      "id": "GlassesTempleShapeR",
+      "parent": "GlassesSeat",
+      "type": "warp",
+      "driver": [
+        "head"
+      ],
+      "purpose": "蝶番と耳側接点をつなぐ"
+    },
+    {
+      "id": "ClavicleTurnR",
+      "parent": "ChestShape",
+      "type": "rotation",
+      "driver": [
+        "clavicleR"
+      ],
+      "purpose": "肩の昇降と回旋を胸から受ける"
+    },
+    {
+      "id": "UpperArmTurnR",
+      "parent": "ClavicleTurnR",
+      "type": "rotation",
+      "driver": [
+        "shoulderR",
+        "elbowR"
+      ],
+      "purpose": "投影した肩を支点にする"
+    },
+    {
+      "id": "ElbowTurnR",
+      "parent": "UpperArmTurnR",
+      "type": "rotation",
+      "driver": [
+        "elbowR",
+        "wristR"
+      ],
+      "purpose": "投影した肘を共通支点にする"
+    },
+    {
+      "id": "WristTurnR",
+      "parent": "ElbowTurnR",
+      "type": "rotation",
+      "driver": [
+        "wristR",
+        "palmR"
+      ],
+      "purpose": "投影した手首の位置と屈曲・回転"
+    },
+    {
+      "id": "SleeveShapeR",
+      "parent": "UpperArmTurnR",
+      "type": "warp",
+      "driver": [
+        "shoulderR",
+        "elbowR",
+        "wristR"
+      ],
+      "purpose": "上腕と前腕をまたぐ袖表を同じ投影で曲げる"
+    },
+    {
+      "id": "ArmholeShapeR",
+      "parent": "ChestShape",
+      "type": "warp",
+      "driver": [
+        "chest",
+        "shoulderR"
+      ],
+      "purpose": "片腕が動いて見える脇の下地"
+    },
+    {
+      "id": "CuffSeatR",
+      "parent": "ElbowTurnR",
+      "type": "rotation",
+      "driver": [
+        "elbowR",
+        "wristR"
+      ],
+      "purpose": "投影した手首中心を共有し、前腕の向きとひねりで袖口を支える"
+    },
+    {
+      "id": "CuffShapeR",
+      "parent": "CuffSeatR",
+      "type": "warp",
+      "driver": [
+        "elbowR",
+        "wristR"
+      ],
+      "purpose": "近縁・奥縁と厚みを投影し、掌の屈曲とは独立"
+    },
+    {
+      "id": "PalmShapeR",
+      "parent": "WristTurnR",
+      "type": "warp",
+      "driver": [
+        "palmR"
+      ],
+      "purpose": "掌・手の甲の投影と掌返し"
+    },
+    {
+      "id": "ThumbSpreadR",
+      "parent": "PalmShapeR",
+      "type": "rotation",
+      "driver": [
+        "ThumbCMCR"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "ThumbBendR",
+      "parent": "ThumbSpreadR",
+      "type": "warp",
+      "driver": [
+        "ThumbCMCR",
+        "ThumbMCPR",
+        "ThumbIPR",
+        "ThumbTipR"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "IndexSpreadR",
+      "parent": "PalmShapeR",
+      "type": "rotation",
+      "driver": [
+        "IndexMCPR"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "IndexBendR",
+      "parent": "IndexSpreadR",
+      "type": "warp",
+      "driver": [
+        "IndexMCPR",
+        "IndexPIPR",
+        "IndexDIPR",
+        "IndexTipR"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "MiddleSpreadR",
+      "parent": "PalmShapeR",
+      "type": "rotation",
+      "driver": [
+        "MiddleMCPR"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "MiddleBendR",
+      "parent": "MiddleSpreadR",
+      "type": "warp",
+      "driver": [
+        "MiddleMCPR",
+        "MiddlePIPR",
+        "MiddleDIPR",
+        "MiddleTipR"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "RingSpreadR",
+      "parent": "PalmShapeR",
+      "type": "rotation",
+      "driver": [
+        "RingMCPR"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "RingBendR",
+      "parent": "RingSpreadR",
+      "type": "warp",
+      "driver": [
+        "RingMCPR",
+        "RingPIPR",
+        "RingDIPR",
+        "RingTipR"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "LittleSpreadR",
+      "parent": "PalmShapeR",
+      "type": "rotation",
+      "driver": [
+        "LittleMCPR"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "LittleBendR",
+      "parent": "LittleSpreadR",
+      "type": "warp",
+      "driver": [
+        "LittleMCPR",
+        "LittlePIPR",
+        "LittleDIPR",
+        "LittleTipR"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "HipTurnR",
+      "parent": "PelvisShape",
+      "type": "rotation",
+      "driver": [
+        "hipR",
+        "kneeR"
+      ],
+      "purpose": "骨盤下で脚の解に合わせる"
+    },
+    {
+      "id": "KneeTurnR",
+      "parent": "HipTurnR",
+      "type": "rotation",
+      "driver": [
+        "kneeR",
+        "ankleR"
+      ],
+      "purpose": "接地から解いた膝と足首へ合わせる"
+    },
+    {
+      "id": "ThighShapeR",
+      "parent": "HipTurnR",
+      "type": "warp",
+      "driver": [
+        "hipR",
+        "kneeR"
+      ],
+      "purpose": "太腿の短縮とスカート裏の肌"
+    },
+    {
+      "id": "ShinShapeR",
+      "parent": "KneeTurnR",
+      "type": "warp",
+      "driver": [
+        "kneeR",
+        "ankleR"
+      ],
+      "purpose": "膝と下腿の輪郭。ハイソックスが追従"
+    },
+    {
+      "id": "FootPoseR",
+      "parent": "ModelPlacement",
+      "type": "rotation",
+      "driver": [
+        "ankleR",
+        "footBallR",
+        "toeR"
+      ],
+      "purpose": "床側で解いた足の位置・回転を直接受ける"
+    },
+    {
+      "id": "ToeShapeR",
+      "parent": "FootPoseR",
+      "type": "warp",
+      "driver": [
+        "footBallR",
+        "toeR"
+      ],
+      "purpose": "つま先を曲げる動作に限り靴先を変形"
+    },
+    {
+      "id": "HairLockL",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "head",
+        "ParamHairSideL"
+      ],
+      "purpose": "横髪の付け根を固定し毛先を曲げる"
+    },
+    {
+      "id": "LidShapeL",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "ParamEyeLOpen",
+        "ParamEyeLSmile"
+      ],
+      "purpose": "左右別の開口輪郭"
+    },
+    {
+      "id": "GazePlaneL",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "eyeL",
+        "ParamEyeBallX",
+        "ParamEyeBallY"
+      ],
+      "purpose": "虹彩と瞳孔の寸法を維持して視線を投影"
+    },
+    {
+      "id": "BrowShapeL",
+      "parent": "FaceSurface",
+      "type": "warp",
+      "driver": [
+        "ParamBrowLY",
+        "ParamBrowLAngle",
+        "ParamBrowLForm"
+      ],
+      "purpose": "眉の位置・角度・眉頭の形"
+    },
+    {
+      "id": "GlassesRimShapeL",
+      "parent": "GlassesSeat",
+      "type": "warp",
+      "driver": [
+        "head"
+      ],
+      "purpose": "遠近でリムの幅とレンズ形状を変える"
+    },
+    {
+      "id": "GlassesTempleShapeL",
+      "parent": "GlassesSeat",
+      "type": "warp",
+      "driver": [
+        "head"
+      ],
+      "purpose": "蝶番と耳側接点をつなぐ"
+    },
+    {
+      "id": "ClavicleTurnL",
+      "parent": "ChestShape",
+      "type": "rotation",
+      "driver": [
+        "clavicleL"
+      ],
+      "purpose": "肩の昇降と回旋を胸から受ける"
+    },
+    {
+      "id": "UpperArmTurnL",
+      "parent": "ClavicleTurnL",
+      "type": "rotation",
+      "driver": [
+        "shoulderL",
+        "elbowL"
+      ],
+      "purpose": "投影した肩を支点にする"
+    },
+    {
+      "id": "ElbowTurnL",
+      "parent": "UpperArmTurnL",
+      "type": "rotation",
+      "driver": [
+        "elbowL",
+        "wristL"
+      ],
+      "purpose": "投影した肘を共通支点にする"
+    },
+    {
+      "id": "WristTurnL",
+      "parent": "ElbowTurnL",
+      "type": "rotation",
+      "driver": [
+        "wristL",
+        "palmL"
+      ],
+      "purpose": "投影した手首の位置と屈曲・回転"
+    },
+    {
+      "id": "SleeveShapeL",
+      "parent": "UpperArmTurnL",
+      "type": "warp",
+      "driver": [
+        "shoulderL",
+        "elbowL",
+        "wristL"
+      ],
+      "purpose": "上腕と前腕をまたぐ袖表を同じ投影で曲げる"
+    },
+    {
+      "id": "ArmholeShapeL",
+      "parent": "ChestShape",
+      "type": "warp",
+      "driver": [
+        "chest",
+        "shoulderL"
+      ],
+      "purpose": "片腕が動いて見える脇の下地"
+    },
+    {
+      "id": "CuffSeatL",
+      "parent": "ElbowTurnL",
+      "type": "rotation",
+      "driver": [
+        "elbowL",
+        "wristL"
+      ],
+      "purpose": "投影した手首中心を共有し、前腕の向きとひねりで袖口を支える"
+    },
+    {
+      "id": "CuffShapeL",
+      "parent": "CuffSeatL",
+      "type": "warp",
+      "driver": [
+        "elbowL",
+        "wristL"
+      ],
+      "purpose": "近縁・奥縁と厚みを投影し、掌の屈曲とは独立"
+    },
+    {
+      "id": "PalmShapeL",
+      "parent": "WristTurnL",
+      "type": "warp",
+      "driver": [
+        "palmL"
+      ],
+      "purpose": "掌・手の甲の投影と掌返し"
+    },
+    {
+      "id": "ThumbSpreadL",
+      "parent": "PalmShapeL",
+      "type": "rotation",
+      "driver": [
+        "ThumbCMCL"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "ThumbBendL",
+      "parent": "ThumbSpreadL",
+      "type": "warp",
+      "driver": [
+        "ThumbCMCL",
+        "ThumbMCPL",
+        "ThumbIPL",
+        "ThumbTipL"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "IndexSpreadL",
+      "parent": "PalmShapeL",
+      "type": "rotation",
+      "driver": [
+        "IndexMCPL"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "IndexBendL",
+      "parent": "IndexSpreadL",
+      "type": "warp",
+      "driver": [
+        "IndexMCPL",
+        "IndexPIPL",
+        "IndexDIPL",
+        "IndexTipL"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "MiddleSpreadL",
+      "parent": "PalmShapeL",
+      "type": "rotation",
+      "driver": [
+        "MiddleMCPL"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "MiddleBendL",
+      "parent": "MiddleSpreadL",
+      "type": "warp",
+      "driver": [
+        "MiddleMCPL",
+        "MiddlePIPL",
+        "MiddleDIPL",
+        "MiddleTipL"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "RingSpreadL",
+      "parent": "PalmShapeL",
+      "type": "rotation",
+      "driver": [
+        "RingMCPL"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "RingBendL",
+      "parent": "RingSpreadL",
+      "type": "warp",
+      "driver": [
+        "RingMCPL",
+        "RingPIPL",
+        "RingDIPL",
+        "RingTipL"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "LittleSpreadL",
+      "parent": "PalmShapeL",
+      "type": "rotation",
+      "driver": [
+        "LittleMCPL"
+      ],
+      "purpose": "付け根からの開閉・指の横振り"
+    },
+    {
+      "id": "LittleBendL",
+      "parent": "LittleSpreadL",
+      "type": "warp",
+      "driver": [
+        "LittleMCPL",
+        "LittlePIPL",
+        "LittleDIPL",
+        "LittleTipL"
+      ],
+      "purpose": "指節の投影、短縮、輪郭の連続補正"
+    },
+    {
+      "id": "HipTurnL",
+      "parent": "PelvisShape",
+      "type": "rotation",
+      "driver": [
+        "hipL",
+        "kneeL"
+      ],
+      "purpose": "骨盤下で脚の解に合わせる"
+    },
+    {
+      "id": "KneeTurnL",
+      "parent": "HipTurnL",
+      "type": "rotation",
+      "driver": [
+        "kneeL",
+        "ankleL"
+      ],
+      "purpose": "接地から解いた膝と足首へ合わせる"
+    },
+    {
+      "id": "ThighShapeL",
+      "parent": "HipTurnL",
+      "type": "warp",
+      "driver": [
+        "hipL",
+        "kneeL"
+      ],
+      "purpose": "太腿の短縮とスカート裏の肌"
+    },
+    {
+      "id": "ShinShapeL",
+      "parent": "KneeTurnL",
+      "type": "warp",
+      "driver": [
+        "kneeL",
+        "ankleL"
+      ],
+      "purpose": "膝と下腿の輪郭。ハイソックスが追従"
+    },
+    {
+      "id": "FootPoseL",
+      "parent": "ModelPlacement",
+      "type": "rotation",
+      "driver": [
+        "ankleL",
+        "footBallL",
+        "toeL"
+      ],
+      "purpose": "床側で解いた足の位置・回転を直接受ける"
+    },
+    {
+      "id": "ToeShapeL",
+      "parent": "FootPoseL",
+      "type": "warp",
+      "driver": [
+        "footBallL",
+        "toeL"
+      ],
+      "purpose": "つま先を曲げる動作に限り靴先を変形"
+    }
+  ],
+  "artLayers": [
+    {
+      "id": "shirtUnderVest",
+      "parent": "ChestShape",
+      "newArt": "白シャツの胴とベストの下で見える補描"
+    },
+    {
+      "id": "vestFront",
+      "parent": "ChestShape",
+      "newArt": "Vネックの左右の編み地と前面"
+    },
+    {
+      "id": "vestBack",
+      "parent": "ChestShape",
+      "newArt": "背・脇の編み地下地"
+    },
+    {
+      "id": "vestRibHem",
+      "parent": "PelvisShape",
+      "newArt": "腰に接する裾リブ"
+    },
+    {
+      "id": "collarNear",
+      "parent": "CollarShape",
+      "newArt": "襟の表裏、シャツの前立て"
+    },
+    {
+      "id": "collarFar",
+      "parent": "CollarShape",
+      "newArt": "襟の表裏、シャツの前立て"
+    },
+    {
+      "id": "shirtPlacket",
+      "parent": "CollarShape",
+      "newArt": "襟の表裏、シャツの前立て"
+    },
+    {
+      "id": "ribbonKnot",
+      "parent": "RibbonSwing",
+      "newArt": "濃紫リボン、結び目とループ、垂れを個別作画"
+    },
+    {
+      "id": "ribbonLoopR",
+      "parent": "RibbonSwing",
+      "newArt": "濃紫リボン、結び目とループ、垂れを個別作画"
+    },
+    {
+      "id": "ribbonLoopL",
+      "parent": "RibbonSwing",
+      "newArt": "濃紫リボン、結び目とループ、垂れを個別作画"
+    },
+    {
+      "id": "ribbonTailR",
+      "parent": "RibbonSwing",
+      "newArt": "濃紫リボン、結び目とループ、垂れを個別作画"
+    },
+    {
+      "id": "ribbonTailL",
+      "parent": "RibbonSwing",
+      "newArt": "濃紫リボン、結び目とループ、垂れを個別作画"
+    },
+    {
+      "id": "neckFront",
+      "parent": "NeckSkinShape",
+      "newArt": "喉と顎下の陰影"
+    },
+    {
+      "id": "neckLining",
+      "parent": "NeckSkinShape",
+      "newArt": "耳側と襟下まで続く首の裏"
+    },
+    {
+      "id": "faceSkin",
+      "parent": "FaceSurface",
+      "newArt": "すみれの顔・鼻・鼻の影を新規作画"
+    },
+    {
+      "id": "nose",
+      "parent": "FaceSurface",
+      "newArt": "すみれの顔・鼻・鼻の影を新規作画"
+    },
+    {
+      "id": "noseShadow",
+      "parent": "FaceSurface",
+      "newArt": "すみれの顔・鼻・鼻の影を新規作画"
+    },
+    {
+      "id": "chinShadow",
+      "parent": "JawShape",
+      "newArt": "頬から自然につながる顎と影"
+    },
+    {
+      "id": "mouthCavity",
+      "parent": "MouthShape",
+      "newArt": "口内のクリッピング用開口",
+      "kind": "mask"
+    },
+    {
+      "id": "mouthDark",
+      "parent": "MouthShape",
+      "newArt": "開口内部",
+      "clip": "mouthCavity"
+    },
+    {
+      "id": "upperTeeth",
+      "parent": "MouthShape",
+      "newArt": "開口内部",
+      "clip": "mouthCavity"
+    },
+    {
+      "id": "tongue",
+      "parent": "MouthShape",
+      "newArt": "開口内部",
+      "clip": "mouthCavity"
+    },
+    {
+      "id": "upperLip",
+      "parent": "MouthShape",
+      "newArt": "唇と閉口線。無音時は閉口線に合成"
+    },
+    {
+      "id": "lowerLip",
+      "parent": "MouthShape",
+      "newArt": "唇と閉口線。無音時は閉口線に合成"
+    },
+    {
+      "id": "closedMouthLine",
+      "parent": "MouthShape",
+      "newArt": "唇と閉口線。無音時は閉口線に合成"
+    },
+    {
+      "id": "hairBackSilhouette",
+      "parent": "HairBackShape",
+      "newArt": "首や耳の奥に回る後ろ髪"
+    },
+    {
+      "id": "hairBehindNeck",
+      "parent": "HairBackShape",
+      "newArt": "首や耳の奥に回る後ろ髪"
+    },
+    {
+      "id": "fringeCenter",
+      "parent": "FringeShape",
+      "newArt": "前髪の束と隠れ額の下地"
+    },
+    {
+      "id": "fringePart",
+      "parent": "FringeShape",
+      "newArt": "前髪の束と隠れ額の下地"
+    },
+    {
+      "id": "fringeLining",
+      "parent": "FringeShape",
+      "newArt": "前髪の束と隠れ額の下地"
+    },
+    {
+      "id": "glassesBridge",
+      "parent": "GlassesSeat",
+      "newArt": "左右リムを連結する細いブリッジ"
+    },
+    {
+      "id": "waistband",
+      "parent": "SkirtBeltShape",
+      "newArt": "腰帯の表と折り返し"
+    },
+    {
+      "id": "skirtLining",
+      "parent": "SkirtDrape",
+      "newArt": "裾の奥で覗く裏地"
+    },
+    {
+      "id": "pleatFront1",
+      "parent": "PleatShape1",
+      "newArt": "紺の各ひだの表と稜線"
+    },
+    {
+      "id": "pleatUnder1",
+      "parent": "PleatShape1",
+      "newArt": "動くと現れるひだの谷と裏"
+    },
+    {
+      "id": "pleatFront2",
+      "parent": "PleatShape2",
+      "newArt": "紺の各ひだの表と稜線"
+    },
+    {
+      "id": "pleatUnder2",
+      "parent": "PleatShape2",
+      "newArt": "動くと現れるひだの谷と裏"
+    },
+    {
+      "id": "pleatFront3",
+      "parent": "PleatShape3",
+      "newArt": "紺の各ひだの表と稜線"
+    },
+    {
+      "id": "pleatUnder3",
+      "parent": "PleatShape3",
+      "newArt": "動くと現れるひだの谷と裏"
+    },
+    {
+      "id": "pleatFront4",
+      "parent": "PleatShape4",
+      "newArt": "紺の各ひだの表と稜線"
+    },
+    {
+      "id": "pleatUnder4",
+      "parent": "PleatShape4",
+      "newArt": "動くと現れるひだの谷と裏"
+    },
+    {
+      "id": "pleatFront5",
+      "parent": "PleatShape5",
+      "newArt": "紺の各ひだの表と稜線"
+    },
+    {
+      "id": "pleatUnder5",
+      "parent": "PleatShape5",
+      "newArt": "動くと現れるひだの谷と裏"
+    },
+    {
+      "id": "pleatFront6",
+      "parent": "PleatShape6",
+      "newArt": "紺の各ひだの表と稜線"
+    },
+    {
+      "id": "pleatUnder6",
+      "parent": "PleatShape6",
+      "newArt": "動くと現れるひだの谷と裏"
+    },
+    {
+      "id": "pleatFront7",
+      "parent": "PleatShape7",
+      "newArt": "紺の各ひだの表と稜線"
+    },
+    {
+      "id": "pleatUnder7",
+      "parent": "PleatShape7",
+      "newArt": "動くと現れるひだの谷と裏"
+    },
+    {
+      "id": "earFrontR",
+      "parent": "FaceSurface",
+      "newArt": "耳の表と耳輪"
+    },
+    {
+      "id": "earBackR",
+      "parent": "FaceSurface",
+      "newArt": "奥側に回る耳の下地"
+    },
+    {
+      "id": "hairSideOuterR",
+      "parent": "HairLockR",
+      "newArt": "波打つ横髪の表"
+    },
+    {
+      "id": "hairSideLiningR",
+      "parent": "HairLockR",
+      "newArt": "毛先が動いたときの奥側"
+    },
+    {
+      "id": "eyeOpeningR",
+      "parent": "LidShapeR",
+      "newArt": "閉眼で面積が0になる左右別の開口",
+      "kind": "mask"
+    },
+    {
+      "id": "eyeWhiteR",
+      "parent": "LidShapeR",
+      "newArt": "白目・まぶた内の色",
+      "clip": "eyeOpeningR"
+    },
+    {
+      "id": "irisR",
+      "parent": "GazePlaneR",
+      "newArt": "虹彩・瞳孔・ハイライトを独立レイヤーにする",
+      "clip": "eyeOpeningR"
+    },
+    {
+      "id": "pupilR",
+      "parent": "GazePlaneR",
+      "newArt": "虹彩・瞳孔・ハイライトを独立レイヤーにする",
+      "clip": "eyeOpeningR"
+    },
+    {
+      "id": "eyeHighlightR",
+      "parent": "GazePlaneR",
+      "newArt": "虹彩・瞳孔・ハイライトを独立レイヤーにする",
+      "clip": "eyeOpeningR"
+    },
+    {
+      "id": "upperLidR",
+      "parent": "LidShapeR",
+      "newArt": "まぶた、まつ毛、閉眼線"
+    },
+    {
+      "id": "lowerLidR",
+      "parent": "LidShapeR",
+      "newArt": "まぶた、まつ毛、閉眼線"
+    },
+    {
+      "id": "upperLashR",
+      "parent": "LidShapeR",
+      "newArt": "まぶた、まつ毛、閉眼線"
+    },
+    {
+      "id": "closedEyeLineR",
+      "parent": "LidShapeR",
+      "newArt": "まぶた、まつ毛、閉眼線"
+    },
+    {
+      "id": "browR",
+      "parent": "BrowShapeR",
+      "newArt": "眼鏡と前髪の奥に描く左右眉"
+    },
+    {
+      "id": "lensR",
+      "parent": "GlassesRimShapeR",
+      "newArt": "薄いレンズと独立した反射"
+    },
+    {
+      "id": "rimR",
+      "parent": "GlassesRimShapeR",
+      "newArt": "丸眼鏡の左右別リム"
+    },
+    {
+      "id": "lensGlintR",
+      "parent": "GlassesRimShapeR",
+      "newArt": "表情を覆い過ぎないレンズ反射"
+    },
+    {
+      "id": "templeR",
+      "parent": "GlassesTempleShapeR",
+      "newArt": "つると蝶番。耳・横髪で前後を切り替える"
+    },
+    {
+      "id": "armholeLiningR",
+      "parent": "ArmholeShapeR",
+      "newArt": "白シャツ脇の裏と肩の縫い代"
+    },
+    {
+      "id": "sleeveSurfaceR",
+      "parent": "SleeveShapeR",
+      "newArt": "上腕・肘・前腕に連続する袖表と肘の濃い縁"
+    },
+    {
+      "id": "sleeveFoldR",
+      "parent": "SleeveShapeR",
+      "newArt": "肘の縫い目と折り目の補正絵",
+      "clip": "sleeveSurfaceR"
+    },
+    {
+      "id": "sleeveInnerR",
+      "parent": "SleeveShapeR",
+      "newArt": "袖の奥側に見える裏地"
+    },
+    {
+      "id": "cuffNearR",
+      "parent": "CuffShapeR",
+      "newArt": "袖口の近側とボタン"
+    },
+    {
+      "id": "cuffFarR",
+      "parent": "CuffShapeR",
+      "newArt": "袖口の奥側と厚み"
+    },
+    {
+      "id": "wristSkinR",
+      "parent": "PalmShapeR",
+      "newArt": "共通の境界点まで描いたカフス内の肌"
+    },
+    {
+      "id": "palmSkinR",
+      "parent": "PalmShapeR",
+      "newArt": "掌・手の甲と指の付け根の補描",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "thumbSkinR",
+      "parent": "ThumbBendR",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "indexSkinR",
+      "parent": "IndexBendR",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "middleSkinR",
+      "parent": "MiddleBendR",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "ringSkinR",
+      "parent": "RingBendR",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "littleSkinR",
+      "parent": "LittleBendR",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "thighSkinR",
+      "parent": "ThighShapeR",
+      "newArt": "スカートに隠れる部分を含む太腿"
+    },
+    {
+      "id": "kneeLiningR",
+      "parent": "ShinShapeR",
+      "newArt": "膝を曲げたときに出る肌と重なり下地"
+    },
+    {
+      "id": "shinSkinR",
+      "parent": "ShinShapeR",
+      "newArt": "下腿の肌"
+    },
+    {
+      "id": "sockTopR",
+      "parent": "ShinShapeR",
+      "newArt": "紺の履き口と編み地"
+    },
+    {
+      "id": "sockBodyR",
+      "parent": "ShinShapeR",
+      "newArt": "足首までのハイソックス"
+    },
+    {
+      "id": "loaferUpperR",
+      "parent": "FootPoseR",
+      "newArt": "ローファーの甲から踵"
+    },
+    {
+      "id": "loaferSoleR",
+      "parent": "FootPoseR",
+      "newArt": "踵と前足部の接地点を含む靴底"
+    },
+    {
+      "id": "loaferToeR",
+      "parent": "ToeShapeR",
+      "newArt": "つま先の甲と靴底の前端"
+    },
+    {
+      "id": "earFrontL",
+      "parent": "FaceSurface",
+      "newArt": "耳の表と耳輪"
+    },
+    {
+      "id": "earBackL",
+      "parent": "FaceSurface",
+      "newArt": "奥側に回る耳の下地"
+    },
+    {
+      "id": "hairSideOuterL",
+      "parent": "HairLockL",
+      "newArt": "波打つ横髪の表"
+    },
+    {
+      "id": "hairSideLiningL",
+      "parent": "HairLockL",
+      "newArt": "毛先が動いたときの奥側"
+    },
+    {
+      "id": "eyeOpeningL",
+      "parent": "LidShapeL",
+      "newArt": "閉眼で面積が0になる左右別の開口",
+      "kind": "mask"
+    },
+    {
+      "id": "eyeWhiteL",
+      "parent": "LidShapeL",
+      "newArt": "白目・まぶた内の色",
+      "clip": "eyeOpeningL"
+    },
+    {
+      "id": "irisL",
+      "parent": "GazePlaneL",
+      "newArt": "虹彩・瞳孔・ハイライトを独立レイヤーにする",
+      "clip": "eyeOpeningL"
+    },
+    {
+      "id": "pupilL",
+      "parent": "GazePlaneL",
+      "newArt": "虹彩・瞳孔・ハイライトを独立レイヤーにする",
+      "clip": "eyeOpeningL"
+    },
+    {
+      "id": "eyeHighlightL",
+      "parent": "GazePlaneL",
+      "newArt": "虹彩・瞳孔・ハイライトを独立レイヤーにする",
+      "clip": "eyeOpeningL"
+    },
+    {
+      "id": "upperLidL",
+      "parent": "LidShapeL",
+      "newArt": "まぶた、まつ毛、閉眼線"
+    },
+    {
+      "id": "lowerLidL",
+      "parent": "LidShapeL",
+      "newArt": "まぶた、まつ毛、閉眼線"
+    },
+    {
+      "id": "upperLashL",
+      "parent": "LidShapeL",
+      "newArt": "まぶた、まつ毛、閉眼線"
+    },
+    {
+      "id": "closedEyeLineL",
+      "parent": "LidShapeL",
+      "newArt": "まぶた、まつ毛、閉眼線"
+    },
+    {
+      "id": "browL",
+      "parent": "BrowShapeL",
+      "newArt": "眼鏡と前髪の奥に描く左右眉"
+    },
+    {
+      "id": "lensL",
+      "parent": "GlassesRimShapeL",
+      "newArt": "薄いレンズと独立した反射"
+    },
+    {
+      "id": "rimL",
+      "parent": "GlassesRimShapeL",
+      "newArt": "丸眼鏡の左右別リム"
+    },
+    {
+      "id": "lensGlintL",
+      "parent": "GlassesRimShapeL",
+      "newArt": "表情を覆い過ぎないレンズ反射"
+    },
+    {
+      "id": "templeL",
+      "parent": "GlassesTempleShapeL",
+      "newArt": "つると蝶番。耳・横髪で前後を切り替える"
+    },
+    {
+      "id": "armholeLiningL",
+      "parent": "ArmholeShapeL",
+      "newArt": "白シャツ脇の裏と肩の縫い代"
+    },
+    {
+      "id": "sleeveSurfaceL",
+      "parent": "SleeveShapeL",
+      "newArt": "上腕・肘・前腕に連続する袖表と肘の濃い縁"
+    },
+    {
+      "id": "sleeveFoldL",
+      "parent": "SleeveShapeL",
+      "newArt": "肘の縫い目と折り目の補正絵",
+      "clip": "sleeveSurfaceL"
+    },
+    {
+      "id": "sleeveInnerL",
+      "parent": "SleeveShapeL",
+      "newArt": "袖の奥側に見える裏地"
+    },
+    {
+      "id": "cuffNearL",
+      "parent": "CuffShapeL",
+      "newArt": "袖口の近側とボタン"
+    },
+    {
+      "id": "cuffFarL",
+      "parent": "CuffShapeL",
+      "newArt": "袖口の奥側と厚み"
+    },
+    {
+      "id": "wristSkinL",
+      "parent": "PalmShapeL",
+      "newArt": "共通の境界点まで描いたカフス内の肌"
+    },
+    {
+      "id": "palmSkinL",
+      "parent": "PalmShapeL",
+      "newArt": "掌・手の甲と指の付け根の補描",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "thumbSkinL",
+      "parent": "ThumbBendL",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "indexSkinL",
+      "parent": "IndexBendL",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "middleSkinL",
+      "parent": "MiddleBendL",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "ringSkinL",
+      "parent": "RingBendL",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "littleSkinL",
+      "parent": "LittleBendL",
+      "newArt": "付け根と指節を含む新規の指素材",
+      "variants": [
+        "back",
+        "edge",
+        "palm",
+        "inbetween"
+      ]
+    },
+    {
+      "id": "thighSkinL",
+      "parent": "ThighShapeL",
+      "newArt": "スカートに隠れる部分を含む太腿"
+    },
+    {
+      "id": "kneeLiningL",
+      "parent": "ShinShapeL",
+      "newArt": "膝を曲げたときに出る肌と重なり下地"
+    },
+    {
+      "id": "shinSkinL",
+      "parent": "ShinShapeL",
+      "newArt": "下腿の肌"
+    },
+    {
+      "id": "sockTopL",
+      "parent": "ShinShapeL",
+      "newArt": "紺の履き口と編み地"
+    },
+    {
+      "id": "sockBodyL",
+      "parent": "ShinShapeL",
+      "newArt": "足首までのハイソックス"
+    },
+    {
+      "id": "loaferUpperL",
+      "parent": "FootPoseL",
+      "newArt": "ローファーの甲から踵"
+    },
+    {
+      "id": "loaferSoleL",
+      "parent": "FootPoseL",
+      "newArt": "踵と前足部の接地点を含む靴底"
+    },
+    {
+      "id": "loaferToeL",
+      "parent": "ToeShapeL",
+      "newArt": "つま先の甲と靴底の前端"
+    }
+  ],
+  "publicControls": [
+    {
+      "id": "ParamBodyAngleX",
+      "min": -8,
+      "default": 0,
+      "max": 8,
+      "source": "live"
+    },
+    {
+      "id": "ParamBodyAngleY",
+      "min": -8,
+      "default": 0,
+      "max": 8,
+      "source": "live"
+    },
+    {
+      "id": "ParamBodyAngleZ",
+      "min": -4,
+      "default": 0,
+      "max": 4,
+      "source": "live"
+    },
+    {
+      "id": "ParamAngleX",
+      "min": -25,
+      "default": 0,
+      "max": 25,
+      "source": "live"
+    },
+    {
+      "id": "ParamAngleY",
+      "min": -10,
+      "default": 0,
+      "max": 10,
+      "source": "live"
+    },
+    {
+      "id": "ParamAngleZ",
+      "min": -10,
+      "default": 0,
+      "max": 10,
+      "source": "live"
+    },
+    {
+      "id": "ParamBreath",
+      "min": 0,
+      "default": 0,
+      "max": 1,
+      "source": "live-or-idle"
+    },
+    {
+      "id": "ParamEyeBallX",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "live"
+    },
+    {
+      "id": "ParamEyeBallY",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "live"
+    },
+    {
+      "id": "ParamMouthOpenY",
+      "min": 0,
+      "default": 0,
+      "max": 1,
+      "source": "live"
+    },
+    {
+      "id": "ParamMouthForm",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "live"
+    },
+    {
+      "id": "ParamEyeROpen",
+      "min": 0,
+      "default": 1,
+      "max": 1,
+      "source": "live"
+    },
+    {
+      "id": "ParamEyeRSmile",
+      "min": 0,
+      "default": 0,
+      "max": 1,
+      "source": "live-or-expression"
+    },
+    {
+      "id": "ParamBrowRY",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "live-or-expression"
+    },
+    {
+      "id": "ParamBrowRAngle",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "live-or-expression"
+    },
+    {
+      "id": "ParamBrowRForm",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "live-or-expression"
+    },
+    {
+      "id": "ParamHairSideR",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "physics-or-motion"
+    },
+    {
+      "id": "ParamEyeLOpen",
+      "min": 0,
+      "default": 1,
+      "max": 1,
+      "source": "live"
+    },
+    {
+      "id": "ParamEyeLSmile",
+      "min": 0,
+      "default": 0,
+      "max": 1,
+      "source": "live-or-expression"
+    },
+    {
+      "id": "ParamBrowLY",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "live-or-expression"
+    },
+    {
+      "id": "ParamBrowLAngle",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "live-or-expression"
+    },
+    {
+      "id": "ParamBrowLForm",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "live-or-expression"
+    },
+    {
+      "id": "ParamHairSideL",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "physics-or-motion"
+    },
+    {
+      "id": "ParamGestureWave",
+      "min": 0,
+      "default": 0,
+      "max": 1,
+      "source": "motion"
+    },
+    {
+      "id": "ParamGesturePresent",
+      "min": 0,
+      "default": 0,
+      "max": 1,
+      "source": "motion"
+    },
+    {
+      "id": "ParamGestureBow",
+      "min": 0,
+      "default": 0,
+      "max": 1,
+      "source": "motion"
+    },
+    {
+      "id": "ParamWeightShift",
+      "min": -1,
+      "default": 0,
+      "max": 1,
+      "source": "motion"
+    }
+  ],
+  "renderRules": {
+    "depthConvention": "larger view-space Z is nearer",
+    "restOrder": [
+      "rear hair",
+      "rear skirt lining and legs",
+      "chest and neck",
+      "face details",
+      "glasses and bangs"
+    ],
+    "localOverrides": [
+      "far temple behind ear and near bangs",
+      "sleeve rim ahead of wrist where fabric covers skin",
+      "arms and skirt resolved by depth and pose keys",
+      "one visible hand state per side per sample"
+    ],
+    "skirtRules": [
+      "pleat waist anchors share belt positions",
+      "near hem and far hem use separate local occlusion keys"
+    ]
+  },
+  "validation": {
+    "projectionFullBody": [
+      1024,
+      1536
+    ],
+    "normalFps": 24,
+    "fastSubsamplesHz": 240,
+    "standardFaceX": [
+      -8,
+      0,
+      8
+    ],
+    "bodyTiltZ": [
+      -4,
+      0,
+      4
+    ],
+    "plantedSoleMaxMotionPx": 1,
+    "neutralStartEndRgbDeltaWithFixedFaceAndBreath": 0
+  },
+  "motionBake": {
+    "channels": [
+      "bodyRoot",
+      "spinePose",
+      "bilateralLimbPose",
+      "bilateralFingerPose",
+      "clothingAndOcclusion"
+    ],
+    "gestureDrivers": [
+      "ParamGestureWave",
+      "ParamGesturePresent",
+      "ParamGestureBow",
+      "ParamWeightShift"
+    ],
+    "returnToNeutral": true,
+    "breathCycleSeconds": 4.5,
+    "generates": [
+      "jointTransforms",
+      "projectedPivots",
+      "localDeformerKeys",
+      "motion3",
+      "poseComparisonRows"
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "frames": 109,
+  "fps": 24,
+  "missing_original_opaque_pixels_parts_before_after": [
+    88,
+    0
+  ],
+  "missing_original_opaque_pixels_core_before_after": [
+    88,
+    0
+  ],
+  "missing_original_dark_pixels_core_before_after": [
+    25,
+    0
+  ],
+  "after_start_end_rgb_difference": 0,
+  "shoe_max_rgb_difference": 0,
+  "max_changed_pixels_outside_right_sleeve_area": 0,
+  "max_hand_alpha_difference": 0,
+  "min_sleeve_cuff_overlap_before_after": [
+    191,
+    147
+  ],
+  "min_hand_cuff_overlap_before_after": [
+    109,
+    109
+  ],
+  "largest_disconnected_after_sleeve_island": 0,
+  "fixed_geometry_samples": 1001,
+  "max_fixed_geometry_vertex_delta": 0.0
+}

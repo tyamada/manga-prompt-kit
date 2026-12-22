@@ -1,0 +1,62 @@
+{
+  "before-palm": {
+    "capture_frames": 222,
+    "motion_start_s_approx": 1.58,
+    "shoe_bounds_unique": [
+      [
+        340,
+        395,
+        917,
+        408,
+        464,
+        917
+      ]
+    ],
+    "right_arm_idle_first_last_pixels_rgb28": 0
+  },
+  "after-palm": {
+    "capture_frames": 240,
+    "motion_start_s_approx": 1.58,
+    "shoe_bounds_unique": [
+      [
+        340,
+        395,
+        917,
+        408,
+        464,
+        917
+      ]
+    ],
+    "right_arm_idle_first_last_pixels_rgb28": 0
+  },
+  "before-digits": {
+    "capture_frames": 744,
+    "motion_start_s_approx": 1.633,
+    "shoe_bounds_unique": [
+      [
+        340,
+        395,
+        917,
+        408,
+        464,
+        917
+      ]
+    ],
+    "right_arm_idle_first_last_pixels_rgb28": 0
+  },
+  "after-digits": {
+    "capture_frames": 744,
+    "motion_start_s_approx": 1.662,
+    "shoe_bounds_unique": [
+      [
+        340,
+        395,
+        917,
+        408,
+        464,
+        917
+      ]
+    ],
+    "right_arm_idle_first_last_pixels_rgb28": 0
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "bow_key_columns": [
+    "bow",
+    "torso_pitch_deg",
+    "arm_back_deg",
+    "pelvis_depth_px"
+  ],
+  "bow_keys": [
+    [
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0.44,
+      20.4389,
+      15.9566,
+      -13.6296
+    ],
+    [
+      0.53,
+      24.6675,
+      21.9792,
+      -20.4526
+    ],
+    [
+      1.0,
+      41.9035,
+      38.2476,
+      -34.7595
+    ]
+  ],
+  "shift_pelvis_depth_px": [
+    4.9461,
+    4.9461
+  ],
+  "bow_measurements": [
+    {
+      "pose": "bow-rise",
+      "side_torso_deg": 25.669877466866915,
+      "oblique_torso_deg": 31.28579015415078,
+      "side_arm_back_deg": 11.142889858339318,
+      "pelvis_depth_from_ankle_px": 6.972067039106145
+    },
+    {
+      "pose": "bow-entry",
+      "side_torso_deg": 34.06618321424421,
+      "oblique_torso_deg": 32.39159577918269,
+      "side_arm_back_deg": 27.216111557307475,
+      "pelvis_depth_from_ankle_px": -13.822784810126583
+    },
+    {
+      "pose": "bow-deep",
+      "side_torso_deg": 44.127542877097966,
+      "oblique_torso_deg": 45.517625544326776,
+      "side_arm_back_deg": 35.23822522495775,
+      "pelvis_depth_from_ankle_px": -15.79746835443038
+    }
+  ],
+  "palm_measurements": [
+    {
+      "pose": "palm-turn",
+      "upper": {
+        "side_depth_px": 42.714285714285715,
+        "side_vertical_px": -118.85714285714286,
+        "oblique_axis_px": 50.20689655172414,
+        "oblique_vertical_px": -109.37931034482759
+      },
+      "forearm": {
+        "side_depth_px": 107.71428571428572,
+        "side_vertical_px": 20.42857142857143,
+        "oblique_axis_px": 100.41379310344828,
+        "oblique_vertical_px": 12.551724137931036
+      },
+      "hand": {
+        "side_depth_px": 37.142857142857146,
+        "side_vertical_px": -1.8571428571428572,
+        "oblique_axis_px": 37.6551724137931,
+        "oblique_vertical_px": 1.793103448275862
+      }
+    },
+    {
+      "pose": "palm-present",
+      "upper": {
+        "side_depth_px": 45.348837209302324,
+        "side_vertical_px": -108.83720930232558,
+        "oblique_axis_px": 47.59322033898305,
+        "oblique_vertical_px": -107.52542372881356
+      },
+      "forearm": {
+        "side_depth_px": 92.51162790697674,
+        "side_vertical_px": 12.69767441860465,
+        "oblique_axis_px": 88.13559322033898,
+        "oblique_vertical_px": 10.576271186440678
+      },
+      "hand": {
+        "side_depth_px": 38.093023255813954,
+        "side_vertical_px": 3.627906976744186,
+        "oblique_axis_px": 37.016949152542374,
+        "oblique_vertical_px": 1.7627118644067796
+      }
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "fps": 24,
+  "frames": 109,
+  "frames_changed": 50,
+  "max_changed_pixels_outside_hand_masks": 0,
+  "change_on_neutral_pixels": 0,
+  "change_on_peak_pixels": 0,
+  "change_on_final_pixels": 0,
+  "after_start_end_pixel_difference": 0,
+  "after_shoe_pixel_difference_max": 0,
+  "minimum_cuff_overlap_before": 112,
+  "minimum_cuff_overlap_after": 109,
+  "transition_frames_with_no_opaque_hand_pixels_before": 40,
+  "transition_frames_with_no_opaque_hand_pixels_after": 0,
+  "tested_parameter_inputs": 1469,
+  "maximum_fixed_drawable_vertex_delta": 8.940697e-08,
+  "lowest_max_hand_layer_opacity_before": 0.5,
+  "lowest_max_hand_layer_opacity_after": 1.0
+}

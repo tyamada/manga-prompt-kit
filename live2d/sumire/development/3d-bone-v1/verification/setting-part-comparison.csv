@@ -1,0 +1,13 @@
+feature,artmesh,parent_or_group,setting_left,setting_top,setting_right,setting_bottom,rig_left,rig_top,rig_right,rig_bottom,setting_scaled_width,setting_scaled_height,rig_width,rig_height,width_delta,height_delta,center_delta_x,center_delta_y
+hair_outline,HeadGlassesHair,combined,362,41,658,327,163,18,347,195,199.109,192.382,184,177,-15.109,-15.382,0.345,-7.018
+face_skin,HeadGlassesHair,combined,438,132,597,289,207,59,302,173,106.954,105.608,95,114,-11.954,8.392,-5.2,-15.344
+round_glasses,HeadGlassesHair,combined,432,180,587,237,211,105,301,144,104.263,38.342,90,39,-14.263,0.658,1.682,-5.499
+neck_visible,Neck,Throat,475,277,548,341,238,171,273,207,49.104,43.051,35,36,-14.104,-7.051,-0.164,-8.601
+collar_and_ribbon,ChestCloth,Chest,448,304,572,431,218,183,289,264,83.41,85.428,71,81,-12.41,-4.428,-1.155,-13.452
+vest,ChestCloth,Chest,389,331,638,676,175,204,332,421,167.493,232.069,157,217,-10.493,-15.069,-3.509,-15.935
+right_upper_sleeve,UpperSleeveR,UpperClothR,319,341,429,558,130,208,207,364,73.993,145.968,77,156,3.007,10.032,5.328,-6.111
+right_forearm_sleeve,ForeSleeveR,ForearmVolumeR,267,529,390,687,101,328,174,433,82.738,106.281,73,105,-9.738,-1.281,4.934,-18.228
+right_cuff,CuffR,ForearmVolumeR,254,665,320,724,93,418,137,457,44.396,39.687,44,39,-0.396,-0.687,10.349,-19.413
+right_hand_rest,HandRest,PalmPlaneR,222,705,287,829,71,443,122,529,43.723,83.41,51,86,7.277,2.59,13.711,-19.682
+skirt,Ground,fixed,337,654,690,859,140,414,370,547,237.451,137.896,230,133,-7.451,-4.896,-2.009,-18.119
+loafers,Ground,fixed,414,1388,611,1487,190,925,322,990,132.515,66.594,132,65,-0.515,-1.594,-0.336,0.797

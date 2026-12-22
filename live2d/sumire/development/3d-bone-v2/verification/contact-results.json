@@ -1,0 +1,56 @@
+{
+  "fps": 24,
+  "frames_including_end": 205,
+  "floor_raster_max_difference_px": 0,
+  "rgb_difference_at_neutral_checkframes": {
+    "0": 0,
+    "111": 0,
+    "115": 0,
+    "200": 0,
+    "204": 0
+  },
+  "max_ankle_toe_movement_projected_px": 0.0,
+  "max_parent_length_error_excluding_root_translation_px": 0.0,
+  "left_pelvis_shift_px": -32.0,
+  "right_pelvis_shift_px": 32.0,
+  "peak_bow_head_depth_change_px": 198.527,
+  "min_projected_knee_spacing_px": 53.676,
+  "measured_sole_contacts_px": {
+    "front": {
+      "floorContactR": [
+        221,
+        990
+      ],
+      "floorContactL": [
+        291,
+        990
+      ]
+    },
+    "oblique": {
+      "floorContactR": [
+        199,
+        989
+      ],
+      "floorContactL": [
+        277,
+        990
+      ]
+    },
+    "side": {
+      "floorContactL": [
+        214,
+        990
+      ]
+    }
+  },
+  "core_audit": {
+    "samples": 2041.0,
+    "sample_hz": 240.0,
+    "max_shoe_vertex_difference_px": 9.1552734e-05,
+    "min_max_head_opacity": 1.0,
+    "head_switch_overlap_samples": 7.0,
+    "head_switch_overlap_frames_24fps": 0.0,
+    "entry_cel_frames": 9.0,
+    "rise_cel_frames": 11.0
+  }
+}

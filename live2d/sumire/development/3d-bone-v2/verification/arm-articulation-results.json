@@ -1,0 +1,14 @@
+{
+  "body": {
+    "frames": 205,
+    "sole_difference": 0,
+    "idle_return_difference": 0
+  },
+  "palm": {
+    "frames": 109,
+    "sole_difference": 0,
+    "idle_return_difference": 0
+  },
+  "isolated_control_cases": 48,
+  "existing_body_max_frame_pixel_difference": 3
+}

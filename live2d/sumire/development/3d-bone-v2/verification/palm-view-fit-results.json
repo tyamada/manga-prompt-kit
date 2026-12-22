@@ -1,0 +1,20 @@
+{
+  "baseline": "16aabf75",
+  "fps": 24,
+  "frames": 109,
+  "idle_rgb_difference": 0,
+  "max_sole_rgb_difference": 0,
+  "max_lower_body_rgb_difference": 0,
+  "wrist_cuff_and_palm_key_error_px": 3.881279465116941e-06,
+  "max_bone_length_error_px": 1.0905724465715139e-06,
+  "oblique_horizontal_residual_px": [
+    [
+      71.762,
+      42.212
+    ],
+    [
+      65.681,
+      27.342
+    ]
+  ]
+}

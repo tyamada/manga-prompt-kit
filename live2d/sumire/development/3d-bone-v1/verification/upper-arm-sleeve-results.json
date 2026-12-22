@@ -1,0 +1,28 @@
+{
+  "luma_median_and_p10": {
+    "setting": [
+      224.2772,
+      165.25552
+    ],
+    "original": [
+      226.205,
+      167.21059999999997
+    ],
+    "core": [
+      225.9924,
+      168.355
+    ]
+  },
+  "inner_elbow_region": {
+    "box_xyxy": [
+      138,
+      322,
+      186,
+      384
+    ],
+    "original_opaque_pixels_absent_in_parts": 88,
+    "same_pixels_background_in_core": 88,
+    "dark_original_pixels_background_in_core": 25,
+    "largest_luma_increase_in_dark_original_pixels": 175.1
+  }
+}

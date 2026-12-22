@@ -5,7 +5,7 @@
   "FileReferences": {
     "Icon": "",
     "Model": "sumire-independent-fullbody-v1.model3.json",
-    "IdleAnimation": "",
+    "IdleAnimation": "breathing.motion3.json",
     "IdleAnimationWhenTrackingLost": ""
   },
   "ModelSaveMetadata": {},

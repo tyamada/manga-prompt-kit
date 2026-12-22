@@ -1,0 +1,25 @@
+bone,parent,rest_dx_px,rest_dy_up_px,rest_dz_toward_camera_px,rest_depth_inclination_deg,rest_length_px,basis
+shoulderR,clavicleR,-39.0,-13.0,-5.17,-7.168,41.433427,front marked + opposite-side depth estimate
+elbowR,shoulderR,-38.0,-118.0,-1.0,-0.4622,123.971771,front marked + opposite-side depth estimate
+wristR,elbowR,-40.0,-121.0,4.0,1.7978,127.502941,front marked + opposite-side depth estimate
+palmR,wristR,-15.0,-44.0,3.0,3.6925,46.583259,front marked + opposite-side depth estimate
+ThumbCMCR,wristR,-11.796,-14.745,22.609,50.1317,29.457215,provisional local offset
+ThumbMCPR,ThumbCMCR,-11.796,-13.762,3.932,12.2396,18.547207,provisional local offset
+ThumbIPR,ThumbMCPR,-2.949,-9.83,4.915,25.5904,11.379048,provisional local offset
+ThumbTipR,ThumbIPR,0.0,-7.864,3.932,26.5651,8.792219,provisional local offset
+IndexMCPR,palmR,-3.932,0.0,5.898,56.3099,7.088514,provisional local offset
+IndexPIPR,IndexMCPR,-5.898,-14.745,2.949,10.5197,16.152338,provisional local offset
+IndexDIPR,IndexPIPR,-1.966,-9.83,2.949,16.3925,10.449433,provisional local offset
+IndexTipR,IndexDIPR,-0.983,-5.898,2.949,26.2524,6.66703,provisional local offset
+MiddleMCPR,palmR,-9.83,-2.949,0.983,5.4712,10.309791,provisional local offset
+MiddlePIPR,MiddleMCPR,-6.881,-15.728,2.949,9.7471,17.418804,provisional local offset
+MiddleDIPR,MiddlePIPR,-3.932,-9.83,2.949,15.5648,10.990274,provisional local offset
+MiddleTipR,MiddleDIPR,0.0,-6.881,2.949,23.1986,7.486305,provisional local offset
+RingMCPR,palmR,-15.728,-1.966,-4.915,-17.228,16.59495,provisional local offset
+RingPIPR,RingMCPR,-6.881,-13.762,1.966,7.2815,15.511478,provisional local offset
+RingDIPR,RingPIPR,-2.949,-9.83,2.949,16.0319,10.678113,provisional local offset
+RingTipR,RingDIPR,0.0,-6.881,2.949,23.1986,7.486305,provisional local offset
+LittleMCPR,palmR,-20.643,1.966,-9.83,-25.3631,22.948366,provisional local offset
+LittlePIPR,LittleMCPR,-5.898,-10.813,1.966,9.0689,12.472872,provisional local offset
+LittleDIPR,LittlePIPR,-2.949,-7.864,1.966,13.1747,8.62579,provisional local offset
+LittleTipR,LittleDIPR,-0.983,-5.898,2.949,26.2524,6.66703,provisional local offset

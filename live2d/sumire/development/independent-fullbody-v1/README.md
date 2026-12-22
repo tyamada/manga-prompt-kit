@@ -30,6 +30,14 @@
 
 [全身原画の一覧](verification/fullbody-contact.jpg) · [採用正面との重ね合わせ](verification/fullbody-overlays.jpg) · [顔向き・表情一覧](verification/face-contact.jpg)
 
+## 待機時の呼吸
+
+`ParamBreath` は既定値0、範囲0〜1。0が息を吐き終えた位置、1が吸い切った位置。待機時に肩と胸元が小さく動く4.5秒のループを追加した。VTube Studio用ZIPには、このループを待機アニメーションに指定した設定を含む。[呼吸モーション](runtime/sumire-independent-fullbody-v1/motions/breathing.motion3.json)
+
+Cubism Coreで、吸い切ったコマの変形が肩と胸元に収まり、1周期の最初と最後が全画素で一致することを確認した。既存の `FullShowcase` と各動作のモーションデータを引き継いだ。
+
+Windows Steam版VTube Studio 1.35.10へZIPから展開して読み込み、待機画面で呼吸が自動再生されることを確認した。同じ画角で10秒間を収録し、肩と胸元の描画が108フレーム（24 fpsで4.5秒）間隔で繰り返された。
+
 ## 音声付き紹介動画
 
 モデルは指先調整後の `2efeea5`。全身原画版v14の採用台本と収録済み音声を引き継ぎ、現行の `FullShowcase` で描画した。画面の左は終始同じ全身画角。右は手元が入る上半身を映し、最後の台詞で顔の拡大に切り替える。[採用台本と合成クエリ](../illustration-fullbody-v14-motion-showcase/README.md) · [使用モーション](runtime/sumire-independent-fullbody-v1/motions/full-showcase.motion3.json)

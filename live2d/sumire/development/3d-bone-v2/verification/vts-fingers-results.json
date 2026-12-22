@@ -1,0 +1,97 @@
+{
+  "palm_capture": {
+    "decoded_frames": 352,
+    "first_pts_s": 0.0,
+    "last_pts_s": 8.979,
+    "distinct_shoe_bounds": [
+      [
+        340,
+        395,
+        835,
+        917,
+        408,
+        464,
+        835,
+        917
+      ]
+    ]
+  },
+  "isolated_capture": {
+    "decoded_frames": 1045,
+    "first_pts_s": 0.0,
+    "last_pts_s": 26.979,
+    "distinct_shoe_bounds": [
+      [
+        340,
+        395,
+        835,
+        917,
+        408,
+        464,
+        835,
+        917
+      ]
+    ]
+  },
+  "palm_motion_origin_approx_s": 1.38,
+  "isolation_motion_origin_approx_s": 1.54,
+  "version": "1.35.10",
+  "capture_size": [
+    800,
+    944
+  ],
+  "capture_request_fps": 48,
+  "delivery_fps": 24,
+  "neutral_return_changed_pixels_rgb28": {
+    "right": 0,
+    "left": 0,
+    "shoes": 35,
+    "cuff": 0
+  },
+  "isolated_cuff_changed_pixels_rgb28": {
+    "R": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "L": [
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ],
+      [
+        0,
+        0
+      ]
+    ]
+  }
+}
