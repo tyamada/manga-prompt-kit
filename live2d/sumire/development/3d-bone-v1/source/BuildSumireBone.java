@@ -29,6 +29,7 @@ public final class BuildSumireBone {
     final CModelSource model = new CModelSource(NAME, false);
     final Map<String,Joint> joints = new HashMap<>();
     final Map<Float,Bone> trajectory = new LinkedHashMap<>();
+    final Map<String,Visibility> visibility = new HashMap<>();
     final List<String> tree = new ArrayList<>(List.of("type,id,parent,input"));
     CParameterSource present;
     CTextureAtlas atlas;
@@ -37,6 +38,7 @@ public final class BuildSumireBone {
 
     record Joint(CDeformerGuid guid, float x, float y, float w, float h) {}
     record Bone(float shoulder,float elbow,float scale,float twist) {}
+    record Visibility(float enter,float exit) {}
     record Sprite(String name,float x,float y,float scale,int w,int h) {}
     record Transform(float x,float y,float angle) {}
     interface Motion { Transform at(float value); }
@@ -180,16 +182,22 @@ public final class BuildSumireBone {
         });
     }
 
-    float opacity(String name,float v){
-        var controls=List.of(0f,.26f,.52f,.78f,1f);
-        var sample=switch(name){
-            case "HandRest"->new float[]{1,1,0,0,0};
-            case "HandEdge"->new float[]{0,0,1,0,0};
-            case "HandTurn"->new float[]{0,0,0,1,0};
-            case "HandPalm"->new float[]{0,0,0,0,1};
-            default->throw new IllegalArgumentException(name);
-        };
-        return sample[controls.indexOf(v)];
+    void setHandVisibility(CArtMeshSource mesh,KeyformGridSource grid,Visibility pose) {
+        // Delay the outgoing fade until the entering drawing reaches full opacity.
+        final float edge=.004f;
+        var points=new TreeMap<Float,Float>();
+        points.put(0f,pose.enter==0?1f:0f);
+        points.put(1f,pose.exit==1?1f:0f);
+        if(pose.enter>0){
+            points.put(pose.enter-edge,0f);
+            points.put(pose.enter,1f);
+        }
+        if(pose.exit<1){
+            points.put(pose.exit,1f);
+            points.put(pose.exit+edge,0f);
+        }
+        for(float key:points.keySet())grid.addKey(key,present.getGuid());
+        for(var cell:grid.getKeyformsOnGrid())mesh.getKeyForm(cell.b()).setOpacity(points.get(value(cell)));
     }
     void layer(String[] row) throws Exception {
         String id=row[0],target=row[1];
@@ -210,10 +218,7 @@ public final class BuildSumireBone {
         var coord=target.equals("root")?CANVAS:LOCAL;
         var base=new CArtMeshForm(mesh,order,1,formPoints,coord);
         mesh.getKeyforms().clear();mesh.getKeyforms().add(base);grid.setInitialKeyform(base.getGuid());
-        if(id.startsWith("Hand")){
-            for(float v:List.of(0f,.26f,.52f,.78f,1f))grid.addKey(v,present.getGuid());
-            for(var cell:grid.getKeyformsOnGrid())mesh.getKeyForm(cell.b()).setOpacity(opacity(id,value(cell)));
-        }
+        if(id.startsWith("Hand"))setHandVisibility(mesh,grid,Objects.requireNonNull(visibility.get(id),id));
         mesh.setMeshUpdatedFlag__testImpl();
         tree.add("mesh,"+id+","+target+","+(id.startsWith("Hand")?present.getId():""));
     }
@@ -224,8 +229,12 @@ public final class BuildSumireBone {
         atlas=new CTextureAtlas(model,"Sumire original prototype",2048,2048);
         model.getTextureManager().addTextureAtlas(atlas,0);
         rig(work);
+        for(String line:Files.readAllLines(work.resolve("source/parts/hand-visibility.csv")).stream().skip(1).toList()){
+            String[] item=line.split(",");
+            visibility.put(item[0],new Visibility(Float.parseFloat(item[2]),Float.parseFloat(item[3])));
+        }
         for(String line:Files.readAllLines(work.resolve("source/parts/layers.csv")))layer(line.split(","));
-        Files.write(work.resolve("verification/deformer-tree.csv"),tree);
+        Files.writeString(work.resolve("verification/deformer-tree.csv"),String.join("\n",tree)+"\n");
         var progress=Class.forName("com.live2d.util.a.a");
         var neutral=progress.getMethod("e").invoke(null);
         atlas.getClass().getMethod("updateTexture",boolean.class,boolean.class,progress).invoke(atlas,true,true,neutral);
