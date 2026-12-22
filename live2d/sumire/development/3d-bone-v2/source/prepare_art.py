@@ -126,6 +126,42 @@ def cut_parts(front,offset,dy):
     pixels=np.asarray(front)
     yy,xx=np.indices(pixels.shape[:2])
     rr,gg,bb,aa=(pixels[:,:,i].astype(np.int16) for i in range(4))
+    # Trace the dark armhole edge on the registered front drawing.
+    armhole_y=(201,212,225,245,260,275,285,295,305,315,325,335,345)
+    vest_edge={
+        "R":np.interp(yy,armhole_y,(183,184,186,188,191,194,195,196,196,196,197,195,190)),
+        "L":np.interp(yy,armhole_y,(327,326,324,322,319,316,315,315,315,315,315,316,321)),
+    }
+    sleeve_inner={
+        "R":np.interp(yy,(295,305,315,325,335,345,355,375,395,416,449),
+                       (196,195,192,189,184,180,178,170,160,152,150)),
+        "L":np.interp(yy,(295,305,315,325,335,345,355,375,395,416,449),
+                       (315,316,318,322,326,330,332,341,351,359,364)),
+    }
+
+    def cut_vest(poly):
+        plate=np.asarray(cut(poly)).copy()
+        sleeve_owned=(yy>=201)&(yy<=345)&((xx<vest_edge["R"])|(xx>vest_edge["L"]))
+        plate[sleeve_owned,3]=0
+        return Image.fromarray(plate)
+
+    def cut_sleeve(poly,side):
+        plate=np.asarray(cut(poly)).copy()
+        sign=1 if side=="R" else -1
+        edge=vest_edge[side]
+        # Below the armhole, the transparent space between the arm and vest
+        # belongs to neither part. Keep only the actual arm on these rows.
+        discard=((yy<=295)&(sign*(xx-edge)>0))|((yy>295)&(sign*(xx-sleeve_inner[side])>0))
+        plate[discard,3]=0
+        # Continue the same cloth colour under the vest's dark edge.
+        overlap=np.clip((303-yy)*.6,0,9)
+        distance=sign*(xx-edge)
+        hidden=(yy>=202)&(distance>0)&(distance<=overlap)
+        donor=np.round(edge-sign*5).astype(int)
+        samples=pixels[yy[hidden],donor[hidden]]
+        plate[hidden]=samples
+        return Image.fromarray(plate)
+
     # The navy seam has a lower red channel than skin. Read the last skirt
     # pixel in each column so neither half of the seam drags the other material.
     navy=(aa>120)&(bb>=rr-7)&(rr<150)&(yy>=402)&(yy<=556)&(xx>=141)&(xx<=371)
@@ -196,9 +232,9 @@ def cut_parts(front,offset,dy):
         shape=[(top[0],419),(top[1],419),(b,556),(b,573),(a,573),(a,556)]
         layers.append(("SkirtPanel"+str(i+1),"Skirt",184+i,"normal",seam_layer(shape)))
     add("Belt","Belt",235,[(263,400),(422,399),(428,426),(414,436),(264,438),(254,427)])
-    add("TorsoVest","Torso",270,[(253,215),(287,211),(315,195),(369,193),(390,209),(430,219),(442,270),
-        (414,336),(408,369),(423,407),(422,434),(263,434),(258,401),(270,367),(273,331),(248,287)],
-        [([(266,232),(289,215),(396,214),(420,233),(411,346),(414,414),(268,414)],(174,123,172,255))])
+    vest=cut_vest([(253,215),(287,211),(315,195),(369,193),(390,209),(430,219),(442,270),
+        (414,336),(408,369),(423,407),(422,434),(263,434),(258,401),(270,367),(273,331),(248,287)])
+    layers.append(("TorsoVest","Torso",270,"normal",vest))
     add("Neck","Throat",301,[(321,167),(362,166),(370,194),(384,206),(359,219),(328,219),(303,209),(316,191)],
         [([(323,168),(362,167),(361,196),(368,209),(344,219),(321,207)],(243,186,156,255))])
     add("CollarR","Torso",311,[(306,195),(324,185),(344,215),(334,228),(306,220),(301,210)])
@@ -214,7 +250,7 @@ def cut_parts(front,offset,dy):
                [(469,442),(490,434),(507,432),(514,460),(504,468),(471,480),(462,461)],
                [(479,469),(508,462),(517,473),(535,504),(536,559),(503,568),(491,549),(491,517)]))):
         sleeve,cuff,hand=polys
-        add("Sleeve"+s,"Arm"+s,247,sleeve)
+        layers.append(("Sleeve"+s,"Arm"+s,247,"normal",cut_sleeve(sleeve,s)))
         add("Cuff"+s,"Cuff"+s,251,cuff)
         add("Hand"+s,"Hand"+s,252,hand)
     headpoly=[(239,10),(447,10),(453,192),(424,207),(381,212),(366,183),(352,175),(344,181),(332,178),

@@ -211,7 +211,12 @@ def mapping(group,v,rest,posed,core,hr,ar,hip_r,shift,w,b):
         u=segment_map(point,a,e,p,q)
         f=segment_map(point,e,k,q,r)
         t=smooth((point[1]-e[1]+21)/42)
-        return bow_shoulders(point,(1-t)*u+t*f,b)
+        arm=(1-t)*u+t*f
+        # Follow the vest at the armhole and hand motion back to the arm
+        # bones between the armpit and elbow.
+        attached=smooth(b*8)*smooth((344-point[1])/57)
+        chest=xy(core(coord(*point,rest["chest"][2]+18)))
+        return bow_shoulders(point,arm*(1-attached)+chest*attached,b)
     if kind in {"Hand","Cuff"}:
         a=rest["wrist"+s]
         q=posed["wrist"+s]
