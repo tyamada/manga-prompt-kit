@@ -47,7 +47,9 @@ public final class BuildFullBody {
     record KeyIndex(int weight,int bow,int present) {}
     record Anchor(KeyIndex key,float x,float y,float localX,float localY) {}
     record JointControl(CDeformerGuid guid,Map<KeyIndex,Anchor> anchors) {}
-    record FingerShape(CParameterSource parameter,float degrees,float rootX,float rootY,float tipX,float tipY) {}
+    record FingerKey(int draw,float[] xy) {}
+    record FingerShape(CParameterSource parameter,List<FingerKey> keys) {}
+    static final List<Float> BEND=List.of(-1f,-.5f,0f,.5f,1f);
 
     CParameterSource parameter(String id,String label,float lo,float hi) {
         var set=model.getParameterSourceSet();
@@ -207,28 +209,24 @@ public final class BuildFullBody {
     String visibilityOwner(String id) {
         if(id.startsWith("HairShell"))return id.substring("HairShell".length());
         if(id.startsWith("Digits"))return id.substring("Digits".length());
-        if(id.startsWith("Finger")&&id.contains("Hand"))return id.substring(id.indexOf("Hand"));
+        if(id.startsWith("Finger")&&id.contains("Hand"))return id.substring(id.indexOf("Hand")).split("Segment")[0];
         return id;
     }
     void fingerForms(CArtMeshSource mesh,KeyformGridSource grid,FingerShape digit,Warp warp,float[] neutral) {
-        for(float key:new float[]{-1f,0f,1f})grid.addKey(key,digit.parameter.getGuid());
-        double dx=digit.tipX-digit.rootX,dy=digit.tipY-digit.rootY,length=Math.hypot(dx,dy);
+        for(float key:BEND)grid.addKey(key,digit.parameter.getGuid());
         for(var cell:grid.getKeyformsOnGrid()) {
             var coords=cell.a().a();
-            float value=coords.get(coords.size()-1).getValue();
-            if(value==0)continue;
-            float[] result=neutral.clone();
+            int index=BEND.indexOf(coords.get(coords.size()-1).getValue());
+            var keyed=digit.keys.get(index);
+            float[] result=keyed.xy.clone();
+            if(result.length!=neutral.length)throw new IllegalStateException("Finger vertex count: "+mesh.getId());
             for(int i=0;i<result.length;i+=2) {
-                double x=neutral[i]*warp.w+warp.x-digit.rootX;
-                double y=neutral[i+1]*warp.h+warp.y-digit.rootY;
-                double progress=Math.min(1,Math.max(0,(x*dx+y*dy)/length/13));
-                double influence=progress*progress*(3-2*progress);
-                double a=Math.toRadians(digit.degrees*value*influence);
-                double c=Math.cos(a),s=Math.sin(a);
-                result[i]=(float)((digit.rootX+c*x-s*y-warp.x)/warp.w);
-                result[i+1]=(float)((digit.rootY+s*x+c*y-warp.y)/warp.h);
+                result[i]=(result[i]-warp.x)/warp.w;
+                result[i+1]=(result[i+1]-warp.y)/warp.h;
             }
-            mesh.getKeyForm(cell.b()).setPositions(result);
+            var form=mesh.getKeyForm(cell.b());
+            form.setPositions(result);
+            form.setDrawOrder(keyed.draw);
         }
     }
     void opacity(CArtMeshSource mesh,KeyformGridSource grid,String mode) {
@@ -322,12 +320,14 @@ public final class BuildFullBody {
         present=parameter("ParamGesturePresent","右手で紹介",0,1);
         addArmControls(work.resolve("source/arm-joint-anchors.csv"));
         var fingerParams=new HashMap<String,CParameterSource>();
-        for(String line:Files.readAllLines(artDirectory.resolve("individual-fingers.csv"))) {
+        for(String line:Files.readAllLines(artDirectory.resolve("finger-depth-forms.csv"))) {
             String[] a=line.split(",");
             var input=fingerParams.computeIfAbsent(a[1],k->parameter(k,k,-1,1));
-            float degrees=Float.parseFloat(a[3])*(a[2].equals("R")?-1:1);
-            fingers.put(a[0],new FingerShape(input,degrees,Float.parseFloat(a[4]),Float.parseFloat(a[5]),
-                                            Float.parseFloat(a[6]),Float.parseFloat(a[7])));
+            var finger=fingers.computeIfAbsent(a[0],k->new FingerShape(input,new ArrayList<>()));
+            if(finger.keys.size()!=Integer.parseInt(a[2]))throw new IllegalArgumentException(a[0]);
+            float[] xy=new float[a.length-4];
+            for(int i=0;i<xy.length;i++)xy[i]=Float.parseFloat(a[i+4]);
+            finger.keys.add(new FingerKey(Integer.parseInt(a[3]),xy));
         }
         var poses=new LinkedHashMap<String,List<Pose>>();
         readProjection(work.resolve("source/projection.csv"),poses,false);

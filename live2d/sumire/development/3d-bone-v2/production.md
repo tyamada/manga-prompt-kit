@@ -14,6 +14,7 @@
 確定した3D骨格に沿った[パーツの再切り出しと接続検証](bone-recut-review.md)を行った。
 再切り出しした袖・掌・指先に[左右の腕の独立操作と掌返しの調整](arm-articulation-review.md)を追加した。
 左右の手に[親指から小指までの独立操作](finger-articulation-review.md)を追加した。
+指の操作に[指節ごとの奥行き・描画順とVTube Studioでの修正前後の比較](finger-depth-review.md)を追加した。
 
 ## 新規原画と再計測
 
@@ -40,7 +41,7 @@
 ## 再生成
 
 1. [register_motion_views.py](source/register_motion_views.py)で動作の原画とボーンの照合値を登録する。[prepare_art.py](source/prepare_art.py)で原画を登録・分割し、[prepare_bow_head.py](source/prepare_bow_head.py)で頭部の中間画を作る。その後、[recut_bone_parts.py](source/recut_bone_parts.py)で関節に沿った切り出しと描画の共通基準を作る。必要なPythonライブラリはPillow、NumPy、OpenCV。分割PSDはpsd-toolsを使用する[layered_art.py](source/layered_art.py)で組み立てる。
-2. [project_bones.py](source/project_bones.py)で関節を再較正し、投影グリッド・動作JSONを作る。[BuildFullBody.java](source/BuildFullBody.java)をJDK 17以降とCubism Editor 5.3.05のライブラリでコンパイルし、Editor付属Javaで `sumire.v2.BuildFullBody` にこのモデルフォルダーを渡す。作業先は別の空フォルダーとし、クラスパスにEditorとJoglのJAR、ネイティブライブラリに `app/dll64` と `app/dll64/windows-amd64` を指定する。SDK 5.0形式を書き出したあと、投影スクリプトを再実行するとmodel3.jsonのテクスチャ参照が揃う。
+2. [project_bones.py](source/project_bones.py)で関節を再較正し、投影グリッド・動作JSONを作る。[bake_finger_depth.py](source/bake_finger_depth.py)に新規の作業フォルダーを渡し、指節の切り出し、頂点・描画順のキーを組み立てる。[BuildFullBody.java](source/BuildFullBody.java)をJDK 17以降とCubism Editor 5.3.05のライブラリでコンパイルし、Editor付属Javaで `sumire.v2.BuildFullBody` にその作業フォルダーを渡す。クラスパスにEditorとJoglのJAR、ネイティブライブラリに `app/dll64` と `app/dll64/windows-amd64` を指定する。書き出したあと、同じ作業フォルダーを `bake_finger_depth.py --refresh-runtime` に渡してテクスチャ参照を更新する。
 3. [既存のCore描画ツール](../independent-fullbody-v1/tools/RenderSumireCore.java)の作業用コピーを512×1024、テクスチャ参照をランタイム直下の `texture_%d.png` に設定して205コマ描く。同じ作業先で[AuditContacts.java](source/AuditContacts.java)を実行し、[review_contacts.py](source/review_contacts.py)にフレームフォルダーを渡す。
 
 すみれの既存の利用条件を参照。試写に音声素材は含めていない。[すみれの既存の利用条件](../independent-fullbody-v1/LICENSE.md)

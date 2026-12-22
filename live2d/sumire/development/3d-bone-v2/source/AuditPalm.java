@@ -26,7 +26,7 @@ public class AuditPalm {
             for(int i=0;i<draw.getCount();i++) {
                 String name=draw.getIds()[i];
                 if(name.startsWith("Finger")&&name.contains("Hand"))
-                    digitPairs.add(new int[]{i,id(draw.getIds(),name.substring(name.indexOf("Hand")))});
+                    digitPairs.add(new int[]{i,id(draw.getIds(),name.substring(name.indexOf("Hand")).split("Segment")[0])});
             }
             int[] fixed=Arrays.stream(new String[]{"LoaferR","LoaferL","SleeveL","TorsoVest"})
                 .mapToInt(name->id(draw.getIds(),name)).toArray();
@@ -61,7 +61,7 @@ public class AuditPalm {
             fixedMax*=model.getCanvasInfo().getPixelsPerUnit();
             if(fixedMax>.0001f || handMin<.998f || both24>0 || open24==0)
                 throw new IllegalStateException("Position or palm visibility regression");
-            String summary=args.length<2?"palm-core.csv":
+            String summary=args.length>2?args[2]:args.length<2?"palm-core.csv":
                 args[1].equals("palm-individual-fingers.motion3.json")?"finger-articulation-core.csv":"arm-articulation-core.csv";
             Files.writeString(modelPath.resolve("verification").resolve(summary),
                 "samples,sample_hz,max_fixed_drawable_delta_px,min_max_hand_opacity,overlap_samples,overlap_24fps,open_palm_frames\n"
