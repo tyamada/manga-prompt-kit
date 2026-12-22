@@ -35,11 +35,12 @@ def save(row,im,name,order):
     return [name,row[1],order,row[3],*box]
 
 
-def partition(im,owned):
+def partition(im,owned,overlap=2):
     original=np.asarray(im)
     alpha=original[:,:,3]
     back=(~owned).astype(np.uint8)
-    expanded=cv2.dilate(back,np.ones((5,5),np.uint8)).astype(bool)
+    size=2*overlap+1
+    expanded=cv2.dilate(back,np.ones((size,size),np.uint8)).astype(bool)
     solid=cv2.erode((alpha==255).astype(np.uint8),np.ones((3,3),np.uint8)).astype(bool)
     rgba_a=original.copy()
     rgba_b=original.copy()
@@ -152,9 +153,14 @@ def recut():
         else:
             rows_out.append(row)
             continue
-        a,b=partition(im,mask)
+        a,b=partition(im,mask,5 if companion.startswith(("ForearmSleeve","Digits")) else 2)
         rows_out.append(save(row,a,name,int(z)))
-        rows_out.append(save(row,b,companion,int(z)-1))
+        companion_row=save(row,b,companion,int(z)-1)
+        if companion.startswith("ForearmSleeve"):
+            companion_row[1]="Forearm"+name[-1]
+        if companion.startswith("Digits"):
+            companion_row[1]="Fingertip"+("L" if name=="HandL" else "R")
+        rows_out.append(companion_row)
         sampling.extend((cut,*row[4:8]) for cut in (name,companion))
         guides.append((name,companion,row[1],reference,*point.round(3)))
     with (PARTS/"layers.csv").open("w",newline="") as f:

@@ -36,12 +36,16 @@ public final class BuildFullBody {
     final Map<String,float[]> headVisibility=new HashMap<>();
     final Map<String,float[]> palmVisibility=new HashMap<>();
     final Map<String,int[]> recutSampling=new HashMap<>();
+    final Map<String,JointControl> jointControls=new LinkedHashMap<>();
     CParameterSource weight,bow,rise,present;
     int tx=2048,ty=2048,row=0;
     record Sprite(String name,float x,float y,float scale,int w,int h,int imageX,int imageY) {}
     record Warp(CDeformerGuid guid,float x,float y,float w,float h) {}
     record Pose(int weight,int bow,int present,float x,float y,float angle,float[] xy) {}
     record Group(String id,float x,float y,float w,float h,boolean pivot,int n,List<Pose> poses) {}
+    record KeyIndex(int weight,int bow,int present) {}
+    record Anchor(KeyIndex key,float x,float y,float localX,float localY) {}
+    record JointControl(CDeformerGuid guid,Map<KeyIndex,Anchor> anchors) {}
 
     CParameterSource parameter(String id,String label,float lo,float hi) {
         var set=model.getParameterSourceSet();
@@ -63,8 +67,63 @@ public final class BuildFullBody {
         if(p!=null)coords.add(new KeyOnParameter(p,pose.present));
         return new KeyformGridAccessKey(coords);
     }
-    void addGroup(Group group) {
+    void addJointControl(String side,String name,String parent,CParameterSource control,List<Anchor> anchors,float range) {
+        String id=name+side+"Joint";
+        var joint=new CRotationDeformerSource(model);
+        joint.setId(new CDeformerId(id));joint.setLocalName(id);joint.setVisible(true);
+        joint.setHandleLengthOnCanvas(32);joint.setCircleRadiusOnCanvas(6);
+        if(parent!=null)joint.setTargetDeformerGuid(jointControls.get(parent).guid);
+        var grid=new KeyformGridSource(joint);
+        joint.setKeyformGridSource(grid);
+        joint.getKeyforms().clear();
+        var wb=binding(grid,weight,WEIGHT);
+        var bb=binding(grid,bow,BOW);
+        var pb=side.equals("R")?binding(grid,present,PRESENT):null;
+        var rb=binding(grid,control,List.of(-1f,0f,1f));
+        var lookup=new HashMap<KeyIndex,Anchor>();
+        for(int i=0;i<3;i++)for(var a:anchors) {
+            var key=a.key;
+            var coords=new ArrayList<>(List.of(new KeyOnParameter(wb,key.weight),new KeyOnParameter(bb,key.bow)));
+            if(pb!=null)coords.add(new KeyOnParameter(pb,key.present));
+            coords.add(new KeyOnParameter(rb,i));
+            var form=new CRotationDeformerForm(joint,null,parent==null?CANVAS:LOCAL);
+            form.setOriginX(a.localX);form.setOriginY(a.localY);
+            form.setAngle(range*(i-1));form.setScale(1);
+            joint.getKeyforms().add(form);
+            grid.getKeyformsOnGrid().add(new KeyformOnGrid(new KeyformGridAccessKey(coords),form.getGuid()));
+            lookup.put(key,a);
+        }
         var root=model.getRootPart();
+        root.addChild(joint,root.getChildren().size());
+        joint.setUpdatedFlag();
+        jointControls.put(id,new JointControl(joint.getGuid(),lookup));
+        tree.add(id+",rotation,"+(parent==null?"root":parent)+","+control.getId());
+    }
+    void addArmControls(Path path)throws Exception {
+        var anchors=new HashMap<String,List<Anchor>>();
+        for(String row:Files.readAllLines(path)) {
+            String[] s=row.split(",");
+            var key=new KeyIndex(Integer.parseInt(s[1]),Integer.parseInt(s[2]),Integer.parseInt(s[3]));
+            anchors.computeIfAbsent(s[0],k->new ArrayList<>()).add(new Anchor(key,
+                Float.parseFloat(s[4]),Float.parseFloat(s[5]),Float.parseFloat(s[6]),Float.parseFloat(s[7])));
+        }
+        for(var list:anchors.values())list.sort(Comparator.comparingInt((Anchor a)->a.key.present)
+            .thenComparingInt(a->a.key.bow).thenComparingInt(a->a.key.weight));
+        for(String side:List.of("R","L")) {
+            String label=side.equals("R")?"右":"左";
+            addJointControl(side,"UpperArm",null,parameter("ParamUpperArm"+side,label+"上腕",-1,1),
+                            anchors.get("UpperArm"+side),7);
+            addJointControl(side,"Forearm","UpperArm"+side+"Joint",parameter("ParamForearm"+side,label+"前腕",-1,1),
+                            anchors.get("Forearm"+side),8);
+            addJointControl(side,"Wrist","Forearm"+side+"Joint",parameter("ParamWrist"+side,label+"手首",-1,1),
+                            anchors.get("Wrist"+side),10);
+            addJointControl(side,"Fingers","Wrist"+side+"Joint",parameter("ParamFingerCurl"+side,label+"指先",-1,1),
+                            anchors.get("Fingers"+side),8);
+        }
+    }
+    void addGroup(Group group,String parent) {
+        var root=model.getRootPart();
+        var joint=parent==null?null:jointControls.get(parent);
         boolean palms=group.poses.stream().anyMatch(p->p.present>0);
         String channels="WeightShift+GestureBow"+(palms?"+GesturePresent":"");
         CRotationDeformerSource pivot=null;
@@ -72,6 +131,7 @@ public final class BuildFullBody {
             String id=group.id+"Pivot";
             pivot=new CRotationDeformerSource(model);
             pivot.setId(new CDeformerId(id));pivot.setLocalName(id);pivot.setVisible(true);
+            if(joint!=null)pivot.setTargetDeformerGuid(joint.guid);
             pivot.setHandleLengthOnCanvas(36);pivot.setCircleRadiusOnCanvas(8);
             var grid=new KeyformGridSource(pivot);
             pivot.setKeyformGridSource(grid);pivot.getKeyforms().clear();
@@ -79,14 +139,17 @@ public final class BuildFullBody {
             var bb=binding(grid,bow,BOW);
             var pb=palms?binding(grid,present,PRESENT):null;
             for(var pose:group.poses) {
-                var form=new CRotationDeformerForm(pivot,null,pivot.getCoordType());
-                form.setOriginX(pose.x);form.setOriginY(pose.y);form.setAngle(pose.angle);form.setScale(1);
+                var form=new CRotationDeformerForm(pivot,null,joint==null?CANVAS:LOCAL);
+                var anchor=joint==null?null:joint.anchors.get(new KeyIndex(pose.weight,pose.bow,pose.present));
+                form.setOriginX(pose.x-(anchor==null?0:anchor.x));
+                form.setOriginY(pose.y-(anchor==null?0:anchor.y));
+                form.setAngle(pose.angle);form.setScale(1);
                 pivot.getKeyforms().add(form);
                 grid.getKeyformsOnGrid().add(new KeyformOnGrid(key(wb,bb,pb,pose),form.getGuid()));
             }
             root.addChild(pivot,root.getChildren().size());
             pivot.setUpdatedFlag();
-            tree.add(id+",rotation,root,"+channels);
+            tree.add(id+",rotation,"+(parent==null?"root":parent)+","+channels);
         }
         var d=new CWarpDeformerSource(model);
         d.setId(new CDeformerId(group.id));d.setLocalName(group.id);d.setRow(group.n);d.setCol(group.n);
@@ -115,6 +178,21 @@ public final class BuildFullBody {
         d.setUpdatedFlag();
         warps.put(group.id,new Warp(d.getGuid(),group.x,group.y,group.w,group.h));
         tree.add(group.id+",warp,"+(pivot==null?"root":group.id+"Pivot")+","+channels);
+    }
+    void addArmGroups(Group source) {
+        String id=source.id;
+        String side=id.substring(id.length()-1);
+        if(id.startsWith("Arm")) {
+            addGroup(source,"UpperArm"+side+"Joint");
+            addGroup(new Group("Forearm"+side,source.x,source.y,source.w,source.h,
+                source.pivot,source.n,source.poses),"Forearm"+side+"Joint");
+        } else if(id.startsWith("Cuff")) {
+            addGroup(source,"Forearm"+side+"Joint");
+        } else {
+            addGroup(source,"Wrist"+side+"Joint");
+            addGroup(new Group("Fingertip"+side,source.x,source.y,source.w,source.h,
+                source.pivot,source.n,source.poses),"Fingers"+side+"Joint");
+        }
     }
     float[] points(float l,float t,float w,float h,int rows,int cols) {
         float[] result=new float[2*(rows+1)*(cols+1)];
@@ -215,6 +293,7 @@ public final class BuildFullBody {
         bow=parameter("ParamGestureBow","腰からのおじぎ",0,1);
         rise=parameter("ParamBowRise","おじぎから起き上がる",0,1);
         present=parameter("ParamGesturePresent","右手で紹介",0,1);
+        addArmControls(work.resolve("source/arm-joint-anchors.csv"));
         var poses=new LinkedHashMap<String,List<Pose>>();
         readProjection(work.resolve("source/projection.csv"),poses,false);
         readProjection(work.resolve("source/palm-projection.csv"),poses,true);
@@ -222,8 +301,10 @@ public final class BuildFullBody {
         for(var keys:poses.values())keys.sort(keyOrder);
         for(String line:Files.readAllLines(work.resolve("source/groups.csv"))) {
             var a=line.split(",");
-            addGroup(new Group(a[0],Float.parseFloat(a[1]),Float.parseFloat(a[2]),
-                Float.parseFloat(a[3]),Float.parseFloat(a[4]),a[5].equals("1"),Integer.parseInt(a[6]),poses.get(a[0])));
+            var group=new Group(a[0],Float.parseFloat(a[1]),Float.parseFloat(a[2]),
+                Float.parseFloat(a[3]),Float.parseFloat(a[4]),a[5].equals("1"),Integer.parseInt(a[6]),poses.get(a[0]));
+            if(Set.of("ArmR","ArmL","CuffR","CuffL","HandR","HandL").contains(group.id))addArmGroups(group);
+            else addGroup(group,null);
         }
         for(String line:Files.readAllLines(artDirectory.resolve("bow-head-visibility.csv"))){
             String[] a=line.split(",");headVisibility.put(a[0],new float[]{Float.parseFloat(a[1]),Float.parseFloat(a[2])});

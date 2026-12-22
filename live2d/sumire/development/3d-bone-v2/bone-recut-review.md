@@ -16,6 +16,8 @@
 
 [編集用CMO3](source/sumire-3d-bone-v2.cmo3) ／ [分割PSD](source/sumire-3d-bone-v2.psd) ／ [透過パーツ一覧](source/parts/layers.csv) ／ [ランタイム](runtime/sumire-3d-bone-v2.model3.json)
 
+この再分割後、[上腕・前腕・手首・指先を独立に動かせるリグ](arm-articulation-review.md)へ接続した。
+
 ## 確認
 
 切り出し直した正面原画は、再合成時に修正前とRGB・アルファの差が0画素。Coreの24 fpsで、おじぎ・左右の重心移動205コマ、掌返し109コマを同じ全身画角で比較した。元の輪郭から2 px以上内側に新たに抜けた画素は0。靴底領域も全コマで修正前後の差0画素で、終了後の全身は冒頭の待機姿勢と一致した。モーションファイルと投影キーは前版と同一。顔と髪、掌と指先を対にして、不透明度の一致もCoreの240 Hzで確認した。EditorのライブラリでCMO3を再読み込みして、SDK 5.0で書き出した。Editor画面、Viewer、VTube Studioでの再生は未確認。

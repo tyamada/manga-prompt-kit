@@ -15,6 +15,13 @@
       ],
       "Present": [
         {
+          "File": "palm-articulation.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "PresentBase": [
+        {
           "File": "palm-presentation.motion3.json",
           "FadeInTime": 0,
           "FadeOutTime": 0

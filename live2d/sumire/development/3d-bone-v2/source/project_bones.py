@@ -6,6 +6,7 @@ import math
 
 import numpy as np
 from palm_gesture import ARM, PALM_GROUPS, PALM_KEYS, PalmPose, bind_arm, motion_views
+from arm_controls import CONTROLS, arm_anchors
 
 ROOT=Path(__file__).resolve().parents[1]
 VERIFY=ROOT/"verification"
@@ -34,6 +35,12 @@ CURVES={
 
 RISE=((0,0),(6.27,0),(6.51,1),(7.92,1),(8.12,0),(8.5,0))
 PRESENT=((0,0),(.42,0),(1.17,.42),(1.72,1),(2.42,1),(3.04,.46),(3.85,0),(4.5,0))
+PRESENT_JOINTS={
+    "ParamUpperArmR":((0,0),(.66,0),(1.32,.27),(1.94,.12),(2.48,.12),(3.08,.22),(3.72,0),(4.5,0)),
+    "ParamForearmR":((0,0),(.63,0),(1.31,-.43),(1.95,.16),(2.44,.16),(2.91,-.43),(3.72,0),(4.5,0)),
+    "ParamWristR":((0,0),(.63,0),(1.36,.36),(1.95,.17),(2.44,.17),(2.88,.31),(3.72,0),(4.5,0)),
+    "ParamFingerCurlR":((0,0),(.78,0),(1.18,-.52),(1.78,.05),(2.42,.05),(2.98,-.50),(3.7,0),(4.5,0)),
+}
 
 
 def json_write(path,data):
@@ -308,12 +315,14 @@ def write_motion(path,motion_curves,duration):
 def motion(refs=True):
     write_motion(RUN/"full-body-acceptance.motion3.json",{**CURVES,"ParamBowRise":RISE},8.5)
     write_motion(RUN/"palm-presentation.motion3.json",{"ParamGesturePresent":PRESENT},4.5)
+    write_motion(RUN/"palm-articulation.motion3.json",{"ParamGesturePresent":PRESENT,**PRESENT_JOINTS},4.5)
     if refs:
         pages=[p.name for p in sorted(RUN.glob("texture_*.png"))]
         if pages:
             json_write(RUN/(MODEL+".model3.json"),{"Version":3,"FileReferences":{"Moc":MODEL+".moc3","Textures":pages,
                "Motions":{"FullBody":[{"File":"full-body-acceptance.motion3.json","FadeInTime":0,"FadeOutTime":0}],
-                          "Present":[{"File":"palm-presentation.motion3.json","FadeInTime":0,"FadeOutTime":0}]}}})
+                          "Present":[{"File":"palm-articulation.motion3.json","FadeInTime":0,"FadeOutTime":0}],
+                          "PresentBase":[{"File":"palm-presentation.motion3.json","FadeInTime":0,"FadeOutTime":0}]}}})
 
 def main():
     calibrated,arch,anchors=calibrate()
@@ -324,6 +333,7 @@ def main():
     csv_write(SOURCE/"groups.csv",None,g)
     records=[]
     palm_records=[]
+    control_rows=[]
     palm=[PalmPose(bind_arm(),p) for p in PALM_KEYS[1:]]
     palm_bones=[]
     for key,pose in zip(PALM_KEYS,[PalmPose(bind_arm(),0),*palm]):
@@ -333,6 +343,16 @@ def main():
     for bi,b in enumerate(B):
         for wi,w in enumerate(W):
             posed,core,hr,ar,hip_r,shift=solve(rest,calibrated,w,b)
+            def project_arm(group,point):
+                return mapping(group,point,rest,posed,core,hr,ar,hip_r,shift,w,b)
+            for side in ("R","L"):
+                phases=[None,*palm] if side=="R" else [None]
+                for pi,phase in enumerate(phases):
+                    points=arm_anchors(rest,side,phase,project_arm)
+                    for j,(name,point) in enumerate(zip(CONTROLS,points)):
+                        # Store both absolute and parent-local anchor positions.
+                        local=point if j==0 else point-points[j-1]
+                        control_rows.append((name+side,wi,bi,pi,*point.round(6),*local.round(6)))
             for name,l,t,ww,hh,rot,n in g:
                 fn=lambda p:mapping(name,p,rest,posed,core,hr,ar,hip_r,shift,w,b)
                 points=[fn((l+ww*x/n,t+hh*y/n)) for y in range(n+1) for x in range(n+1)]
@@ -354,6 +374,7 @@ def main():
                                              *(round(value,5) for v in transformed for value in v)))
     csv_write(SOURCE/"projection.csv",None,records)
     csv_write(SOURCE/"palm-projection.csv",None,palm_records)
+    csv_write(SOURCE/"arm-joint-anchors.csv",None,control_rows)
     rows=[]
     for f in range(205):
         t=f/24;w,b=params_at(t)

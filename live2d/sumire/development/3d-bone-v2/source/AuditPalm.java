@@ -12,7 +12,7 @@ public class AuditPalm {
     public static void main(String[] args)throws Exception {
         Path modelPath=Path.of(args[0]);
         Path runtime=modelPath.resolve("runtime");
-        var curves=RenderSumireCore.readCurves(runtime.resolve("palm-presentation.motion3.json"));
+        var curves=RenderSumireCore.readCurves(runtime.resolve(args.length>1?args[1]:"palm-presentation.motion3.json"));
         try(var moc=CubismMoc.instantiate(Files.readAllBytes(runtime.resolve("sumire-3d-bone-v2.moc3")));
             var model=moc.instantiateModel()) {
             var draw=model.getDrawables();
@@ -60,7 +60,7 @@ public class AuditPalm {
             fixedMax*=model.getCanvasInfo().getPixelsPerUnit();
             if(fixedMax>.0001f || handMin<.998f || both24>0 || open24==0)
                 throw new IllegalStateException("Position or palm visibility regression");
-            Files.writeString(modelPath.resolve("verification/palm-core.csv"),
+            Files.writeString(modelPath.resolve(args.length>1?"verification/arm-articulation-core.csv":"verification/palm-core.csv"),
                 "samples,sample_hz,max_fixed_drawable_delta_px,min_max_hand_opacity,overlap_samples,overlap_24fps,open_palm_frames\n"
                  +"1081,240,"+fixedMax+","+handMin+","+both+","+both24+","+open24+"\n");
         }
