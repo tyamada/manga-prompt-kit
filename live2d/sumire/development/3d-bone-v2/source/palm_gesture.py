@@ -31,6 +31,40 @@ def ref_depth(part,value,neutral):
     return np.interp(value,(0,.60,1),(neutral,*(row[part]["side_depth_px"] for row in marks)))
 
 
+@lru_cache
+def front_palm_reference():
+    p=json.loads((ROOT/"art/motion-views/palm-front-landmarks.json").read_text(encoding="utf-8"))
+    scale=312/(p["floor"][1]-p["knee"][1])
+    return {part:(np.asarray(p[b])-p[a])*scale
+            for part,a,b in (("forearm","elbow","wrist"),("hand","wrist","palm"))}
+
+
+def fit_present_link(previous,value,part):
+    # Orthographic cameras share the vertical axis. The right-side view
+    # looks along X, while the 45-degree image shows (X + Z) / sqrt(2).
+    marks=motion_views()["palm_measurements"]
+    hold=smooth((value-.62)/.38)
+    near,far=(m[part] for m in marks)
+    side,oblique,side_y,oblique_y=(
+        near[key]*(1-hold)+far[key]*hold for key in
+        ("side_depth_px","oblique_axis_px","side_vertical_px","oblique_vertical_px"))
+    frontal=previous[:2]*(1-hold)+front_palm_reference()[part]*hold
+    diagonal=1/math.sqrt(2)
+    matrix=np.array(((1,0),(0,1),(diagonal,diagonal)))
+    weights=np.sqrt([1.15,1,2.25])
+    target=np.array([frontal[0],side,oblique])
+    x,z=np.linalg.lstsq(matrix*weights[:,None],target*weights,rcond=None)[0]
+    y=(frontal[1]-side_y-oblique_y)/3
+    desired=np.array([min(-12,x),y,z])
+    length=np.linalg.norm(previous)
+    desired*=length/np.linalg.norm(desired)
+    # Keep the prior route near rest, and fit the two visible gesture keys
+    # more strongly for the forearm than for the short palm segment.
+    amount=(.78 if part=="forearm" else .54)*smooth((value-.24)/.38)
+    blended=previous*(1-amount)+desired*amount
+    return blended*length/np.linalg.norm(blended)
+
+
 def link_3d(screen,neutral_length,neutral_depth,target_depth,amount):
     length=math.hypot(neutral_length,neutral_depth)
     prior=neutral_depth+math.sqrt(max(0,neutral_length**2-float(np.dot(screen,screen))))
@@ -87,18 +121,23 @@ class PalmPose:
             length=np.linalg.norm(forearm)
             forearm[:2]*=(left-self.elbow[0])/forearm[0]
             forearm[2]=math.sqrt(max(0,length**2-np.dot(forearm[:2],forearm[:2])))
+        forearm=fit_present_link(forearm,value,"forearm")
         self.wrist=self.elbow+forearm[:2]
         a=angle(wrist-elbow)
         self.cuff=basis(angle(self.wrist-self.elbow)-a)
         rest=angle(palm-wrist)
-        hand=basis(rest+(math.radians(171)-rest)*turning)
+        hand_angle=rest+(math.radians(171)-rest)*turning
         palm_offset=palm-wrist
         flat=np.linalg.norm(palm_offset)
         palm_z=hand_z+.5*(ref_depth("hand",value,hand_z)-hand_z)
         projected_length=math.sqrt(flat*flat+hand_z*hand_z-palm_z*palm_z)
+        hand_axis=fit_present_link(np.array([projected_length*math.cos(hand_angle),
+                                             projected_length*math.sin(hand_angle),palm_z]),value,"hand")
+        projected_length=np.linalg.norm(hand_axis[:2])
+        palm_z=hand_axis[2]
         # The drawn palm turns through an edge-on pose before showing its front.
         width=1-.49*math.exp(-((value-.62)/.19)**2)*smooth(value/.3)
-        self.hand=hand@np.diag([projected_length/flat,width])@basis(-rest)
+        self.hand=basis(angle(hand_axis))@np.diag([projected_length/flat,width])@basis(-rest)
         origin=np.array([shoulder[0],shoulder[1],rest_z[0]])
         self.bones_3d=np.array([origin,origin+upper,origin+upper+forearm,
                                 origin+upper+forearm+np.array([*(self.hand@palm_offset),palm_z])])

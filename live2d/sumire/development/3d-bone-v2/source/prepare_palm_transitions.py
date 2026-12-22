@@ -1,14 +1,17 @@
 """Make a single opaque silhouette between the two registered hand drawings."""
 import csv
+import math
 import sys
 from pathlib import Path
 
 import numpy as np
 from PIL import Image
 
+from palm_gesture import PalmPose, angle, basis, bind_arm
+
 ROOT = Path(__file__).resolve().parents[1]
 PARTS = ROOT / "source/parts"
-BOX = (60, 443, 125, 555)
+BOX = (56, 441, 130, 579)
 START, END, STEPS = .32, .89, 24
 # Shared wrist first, then the visible silhouette on the thumb and finger
 # sides. Hidden fingertips correspond to regions of the visible contour.
@@ -31,7 +34,18 @@ def load(name,row):
         canvas.paste(im,(int(row[4])-BOX[0],int(row[5])-BOX[1]))
     data=np.asarray(canvas)
     h,w=data.shape[:2]
-    points=np.asarray(MARKS[name],float)-BOX[:2]
+    points=np.asarray(MARKS[name],float)
+    if name=="HandRPresent":
+        # The authored landmarks were marked on the original registered
+        # palm. Carry them into the current inverse-projected texture.
+        bind=bind_arm()
+        wrist=bind[2]
+        rest=angle(bind[3]-wrist)
+        old_width=1-.49*math.exp(-((1-.62)/.19)**2)
+        old=basis(math.radians(171))@np.diag([1,old_width])@basis(-rest)
+        current=PalmPose(bind,1).hand
+        points=wrist+(np.linalg.solve(current,old)@(points-wrist).T).T
+    points=points-BOX[:2]
     pins=[(0,0),(w-1,0),(0,h-1),(w-1,h-1),(0,h/2),(w-1,h/2)]
     return np.vstack((points,pins)),nearest_colors(data),field(data[:,:,3]/255)
 
