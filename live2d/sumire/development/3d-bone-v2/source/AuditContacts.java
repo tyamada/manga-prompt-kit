@@ -22,6 +22,7 @@ public class AuditContacts {
             for(String id:FEET)initial.add(d.getVertexPositions()[index(d.getIds(),id)].clone());
             float max=0,minHead=1;
             int samples=0,doubleHeads=0,doubleHeadsAt24fps=0;
+            int entryFrames=0,riseFrames=0;
             for(int frame=0;frame<=2040;frame++) {
                 float t=frame/240f;
                 for(var curve:curves)
@@ -39,14 +40,23 @@ public class AuditContacts {
                     doubleHeads++;
                     if(frame%10==0)doubleHeadsAt24fps++;
                 }
+                if(frame%10==0) {
+                    for(int i=0;i<d.getCount();i++) {
+                        String id=d.getIds()[i];
+                        if(d.getOpacities()[i]<.999f)continue;
+                        if(id.matches("HeadMid0[3-6]"))entryFrames++;
+                        if(id.startsWith("HeadRise"))riseFrames++;
+                    }
+                }
                 minHead=Math.min(minHead,opacity);
                 samples++;
             }
             float pixels=max*canvas.getPixelsPerUnit();
             Files.writeString(work.resolve("verification/contacts-core.csv"),
-                "samples,sample_hz,max_shoe_vertex_difference_px,min_max_head_opacity,head_switch_overlap_samples,head_switch_overlap_frames_24fps\n"
-                +samples+",240,"+pixels+","+minHead+","+doubleHeads+","+doubleHeadsAt24fps+"\n");
+                "samples,sample_hz,max_shoe_vertex_difference_px,min_max_head_opacity,head_switch_overlap_samples,head_switch_overlap_frames_24fps,entry_cel_frames,rise_cel_frames\n"
+                +samples+",240,"+pixels+","+minHead+","+doubleHeads+","+doubleHeadsAt24fps+","+entryFrames+","+riseFrames+"\n");
             if(pixels>1e-4 || minHead<.998f)throw new IllegalStateException("Contact or head opacity regression "+pixels+" "+minHead);
+            if(entryFrames==0 || riseFrames==0)throw new IllegalStateException("A bow phase never shows its illustration");
             System.out.printf(Locale.ROOT,"%d subframes; shoe vertices max %.8f px; head opacity %.5f%n",samples,pixels,minHead);
         }
     }

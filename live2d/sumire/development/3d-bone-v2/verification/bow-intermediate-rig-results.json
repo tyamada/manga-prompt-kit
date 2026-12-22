@@ -1,0 +1,19 @@
+{
+  "baseline": "863570bc",
+  "frames": 205,
+  "fps": 24,
+  "body_projection_and_original_curves_unchanged": true,
+  "max_changed_pixels_y325_to_floor": 0,
+  "before_after_peak_pixel_difference": 0,
+  "idle_after_bow_pixel_difference": 0,
+  "core": {
+    "samples": 2041.0,
+    "sample_hz": 240.0,
+    "max_shoe_vertex_difference_px": 9.1552734e-05,
+    "min_max_head_opacity": 1.0,
+    "head_switch_overlap_samples": 7.0,
+    "head_switch_overlap_frames_24fps": 0.0,
+    "entry_cel_frames": 9.0,
+    "rise_cel_frames": 11.0
+  }
+}

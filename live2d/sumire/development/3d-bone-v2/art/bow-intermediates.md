@@ -20,4 +20,4 @@
 | 入り | (460.0, 1487) | (562.5, 1487) |
 | 起き上がり | (459.5, 1488) | (562.5, 1488) |
 
-追加画像は作画資料。足裏を合わせた後も靴の輪郭と膝の高さには作画差がある。CMO3への取り込みとCubismでの動作検証は次工程。[生成指示](prompts.md#おじぎの中間原画) ／ [登録手順](../source/register_bow_intermediates.py)
+足裏を合わせた後も靴の輪郭と膝の高さには作画差がある。頭部の切り出しとCMO3への組み込みは[リグの検証記録](../bow-intermediate-rig-review.md)を参照。[生成指示](prompts.md#おじぎの中間原画) ／ [登録手順](../source/register_bow_intermediates.py)

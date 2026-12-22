@@ -31,6 +31,9 @@ CURVES={
  "ParamGestureBow":[(0,0),(4.85,0),(5.55,.53),(6.12,1),(6.62,1),(7.38,.44),(8.12,0),(8.5,0)],
 }
 
+RISE=((0,0),(6.27,0),(6.51,1),(7.92,1),(8.12,0),(8.5,0))
+
+
 def json_write(path,data):
     path.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf8",newline="\n")
 
@@ -285,15 +288,16 @@ def params_at(time):
 
 def motion(refs=True):
     curves=[]
-    for name,knots in CURVES.items():
+    motion_curves={**CURVES,"ParamBowRise":RISE}
+    for name,knots in motion_curves.items():
         seg=list(knots[0])
         for (t,v),(u,w) in zip(knots,knots[1:]):
             gap=(u-t)/3
             seg.extend([1,round(t+gap,8),v,round(u-gap,8),w,u,w])
         curves.append({"Target":"Parameter","Id":name,"Segments":seg})
-    n=sum(len(k)-1 for k in CURVES.values())
+    n=sum(len(k)-1 for k in motion_curves.values())
     json_write(RUN/"full-body-acceptance.motion3.json",{"Version":3,"Meta":{"Duration":8.5,"Fps":24,"Loop":False,
-      "AreBeziersRestricted":True,"CurveCount":2,"TotalSegmentCount":n,"TotalPointCount":2+3*n,
+      "AreBeziersRestricted":True,"CurveCount":len(curves),"TotalSegmentCount":n,"TotalPointCount":len(curves)+3*n,
       "UserDataCount":0,"TotalUserDataSize":0},"Curves":curves})
     if refs:
         pages=[p.name for p in sorted(RUN.glob("texture_*.png"))]

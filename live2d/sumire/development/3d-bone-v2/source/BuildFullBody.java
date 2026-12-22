@@ -33,7 +33,7 @@ public final class BuildFullBody {
     final List<CTextureAtlas> pages=new ArrayList<>();
     final ArrayList<String> tree=new ArrayList<>(List.of("id,type,parent,channels"));
     final Map<String,float[]> headVisibility=new HashMap<>();
-    CParameterSource weight,bow;
+    CParameterSource weight,bow,rise;
     int tx=2048,ty=2048,row=0;
     record Sprite(String name,float x,float y,float scale,int w,int h) {}
     record Warp(CDeformerGuid guid,float x,float y,float w,float h) {}
@@ -134,8 +134,17 @@ public final class BuildFullBody {
         if(enter>0){keys.put(enter-edge,0f);keys.put(enter,1f);}
         if(exit<1){keys.put(exit,1f);keys.put(exit+edge,0f);}
         for(float k:keys.keySet())grid.addKey(k,bow.getGuid());
-        for(var cell:grid.getKeyformsOnGrid())
-            mesh.getKeyForm(cell.b()).setOpacity(keys.get(cell.a().a().get(0).getValue()));
+        boolean direction=mode.equals("entry")||mode.equals("rise");
+        if(direction) {
+            grid.addKey(0f,rise.getGuid());
+            grid.addKey(1f,rise.getGuid());
+        }
+        for(var cell:grid.getKeyformsOnGrid()) {
+            var coords=cell.a().a();
+            float alpha=keys.get(coords.get(0).getValue());
+            if(direction && (coords.get(1).getValue()==1f)!=mode.equals("rise"))alpha=0f;
+            mesh.getKeyForm(cell.b()).setOpacity(alpha);
+        }
     }
     void layer(String[] a)throws Exception {
         String id=a[0], target=a[1],mode=a[3];
@@ -163,13 +172,15 @@ public final class BuildFullBody {
         mesh.getKeyforms().clear();mesh.getKeyforms().add(form);grid.setInitialKeyform(form.getGuid());
         opacity(mesh,grid,mode);
         mesh.setMeshUpdatedFlag__testImpl();
-        tree.add(id+",mesh,"+target+(mode.equals("normal")?",":",GestureBow"));
+        boolean direction=mode.equals("entry")||mode.equals("rise");
+        tree.add(id+",mesh,"+target+(mode.equals("normal")?",":",GestureBow"+(direction?"+BowRise":"")));
     }
     void build(Path work)throws Exception {
         artDirectory=work.resolve("source/parts");
         model.getCanvas().setPixelSize(512,1024);
         weight=parameter("ParamWeightShift","左右重心",-1,1);
         bow=parameter("ParamGestureBow","腰からのおじぎ",0,1);
+        rise=parameter("ParamBowRise","おじぎから起き上がる",0,1);
         var poses=new LinkedHashMap<String,List<Pose>>();
         for(String line:Files.readAllLines(work.resolve("source/projection.csv"))) {
             String[] a=line.split(",");

@@ -5,7 +5,9 @@ import sys
 
 import cv2
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageChops, ImageDraw
+
+from prepare_art import ART, bg_cut
 
 ROOT=Path(__file__).resolve().parents[1]
 PARTS=ROOT/"source"/"parts"
@@ -88,21 +90,88 @@ def registered_drawing(a,b,t):
     rgba=np.concatenate((rgb,255*alpha[:,:,None]),axis=2).round().clip(0,255).astype(np.uint8)
     return Image.fromarray(rgba)
 
+INTERMEDIATE={
+    "entry": ((252,32),(256,264),230,[(129,17),(383,17),(382,206),(370,220),(349,232),
+        (333,245),(314,253),(294,258),(281,249),(274,255),(256,265),(243,260),(226,248),
+        (214,239),(216,252),(207,258),(189,256),(167,248),(148,236),(129,218)]),
+    "rise": ((254,17),(254,229),228,[(127,7),(382,7),(384,193),(371,206),(347,214),
+        (333,226),(316,234),(296,236),(284,228),(279,218),(273,223),(254,230),
+        (235,224),(221,215),(216,226),(210,234),(192,233),(169,221),(147,212),(127,199)]),
+}
+
+
+def original_intermediate(phase,t):
+    crown,chin,width,outline=INTERMEDIATE[phase]
+    art=bg_cut(Image.open(ART/f"bow-{phase}.png"))
+    mask=Image.new("L",art.size)
+    ImageDraw.Draw(mask).polygon(outline,fill=255)
+    art.putalpha(ImageChops.multiply(mask,art.getchannel("A")))
+    # Separate the lower hair from purple clothing along the hand-cut edge.
+    data=np.asarray(art).copy()
+    r,g,b=data[:,:,:3].astype(np.int16).transpose(2,0,1)
+    y,x=np.indices(r.shape)
+    lower=(y>chin[1]-80)&((x<225)|(x>281))
+    data[lower&(b>=r-13)&(b-g>11)&(r-g>9),3]=0
+    art=Image.fromarray(data)
+    targets=(1-t)*np.asarray(POINTS["HeadFront"])+t*np.asarray(POINTS["HeadBow"])
+    top,bottom=targets[0],targets[14]
+    scale_y=(bottom[1]-top[1])/(chin[1]-crown[1])
+    scale_x=(191+4*t)/width
+    offset_x=(crown[0]+chin[0])/2-(top[0]+bottom[0])/2/scale_x
+    offset_y=crown[1]-top[1]/scale_y
+    return art.transform((BOX[2]-BOX[0],BOX[3]-BOX[1]),Image.Transform.AFFINE,
+        (1/scale_x,0,offset_x+BOX[0]/scale_x,0,1/scale_y,offset_y+BOX[1]/scale_y),
+        Image.Resampling.BICUBIC)
+
+
+def save_cel(rows,name,image,mode):
+    box=image.getchannel("A").getbbox()
+    image.crop(box).save(PARTS/(name+".png"))
+    coords=tuple(x+o for x,o in zip(box,(*BOX[:2],*BOX[:2])))
+    rows.append([name,"Head",350,mode,*coords])
+
+
+def soften_hair_handoff(previous, authored, t, authored_face):
+    old=np.asarray(previous)
+    new=np.asarray(authored)
+    old_shape=field(old[:,:,3]/255)
+    new_shape=field(new[:,:,3]/255)
+    y,x=np.indices(old_shape.shape)
+    x=x+BOX[0]
+    y=y+BOX[1]
+    # Keep the entire eye and glasses area from a single drawing. The
+    # registration blends only along the outer hair at the boundary cels.
+    face=np.clip((x-183)/13,0,1)*np.clip((326-x)/13,0,1)
+    face=face*np.clip((y-75)/22,0,1)
+    mix=t*(1-face)+float(authored_face)*face
+    alpha=np.clip((1-mix)*old_shape+mix*new_shape+.5,0,1)
+    rgb=nearest_colors(old)*(1-mix[:,:,None])+nearest_colors(new)*mix[:,:,None]
+    return Image.fromarray(np.concatenate((rgb,255*alpha[:,:,None]),axis=2).round().astype(np.uint8))
+
+
 def generate():
     with (PARTS/"layers.csv").open() as f:
-        rows=[r for r in csv.reader(f) if not r[0].startswith("HeadMid")]
+        rows=[r for r in csv.reader(f) if not r[0].startswith(("HeadMid","HeadRise"))]
     lookup={r[0]:r for r in rows}
     a,b=(sample(name,lookup[name]) for name in ("HeadFront","HeadBow"))
     poses=[(.22,"HeadFront")]
     n=10
     for i in range(1,n):
         t=i/n
-        image=registered_drawing(a,b,t)
         name=f"HeadMid{i:02}"
-        box=image.getchannel("A").getbbox()
-        image.crop(box).save(PARTS/(name+".png"))
-        coords=tuple(x+o for x,o in zip(box,(*BOX[:2],*BOX[:2])))
-        rows.append([name,"Head",350,"pose",*coords])
+        original=registered_drawing(a,b,t)
+        if 3<=i<=6:
+            entry=original_intermediate("entry",t)
+            rise=original_intermediate("rise",t)
+            if i==3 or i==6:
+                entry=soften_hair_handoff(original,entry,.68,True)
+                rise=soften_hair_handoff(original,rise,.68,True)
+            save_cel(rows,name,entry,"entry")
+            save_cel(rows,f"HeadRise{i:02}",rise,"rise")
+        else:
+            if i in (2,7):
+                original=soften_hair_handoff(original,original_intermediate("entry",t),.30,False)
+            save_cel(rows,name,original,"pose")
         poses.append((.22+.60*t,name))
     # Save the cleaned bow drawing at the same registered coordinates.
     bow=Image.fromarray(b[3])
@@ -121,6 +190,8 @@ def generate():
             lo=(poses[i-1][0]+center)/2 if i else 0
             hi=(poses[i+1][0]+center)/2 if i+1<len(poses) else 1
             writer.writerow((name,f"{lo:.5f}",f"{hi:.5f}"))
+            if name.startswith("HeadMid") and 3<=int(name[-2:])<=6:
+                writer.writerow((name.replace("HeadMid","HeadRise"),f"{lo:.5f}",f"{hi:.5f}"))
 
 if __name__=="__main__":
     generate()
