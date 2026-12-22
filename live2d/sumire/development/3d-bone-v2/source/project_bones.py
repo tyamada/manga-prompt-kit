@@ -5,7 +5,7 @@ import json
 import math
 
 import numpy as np
-from palm_gesture import PALM_GROUPS, PALM_KEYS, PalmPose, bind_arm
+from palm_gesture import ARM, PALM_GROUPS, PALM_KEYS, PalmPose, bind_arm, motion_views
 
 ROOT=Path(__file__).resolve().parents[1]
 VERIFY=ROOT/"verification"
@@ -120,15 +120,18 @@ def knee_ik(h,a,L1,L2,preferred):
 
 def solve(rest,calibrated,w,b):
     posed={}
-    r=rz(-5*w)@rx(41*b)
+    config=motion_views()
+    keys=np.asarray(config["bow_keys"])
+    torso_pitch,arm_back,pelvis_depth=(float(np.interp(b,keys[:,0],column)) for column in keys[:,1:].T)
+    shift_depth=config["shift_pelvis_depth_px"][int(w>0)]*abs(w)
     head_r=rz(-5*w)@rx(53*b)
     # Positive pitch sends the hanging arm behind the advancing shoulder.
-    arm_r={s:rz(-4*w+sign*10*b)@rx(39*b) for s,sign in (("R",1),("L",-1))}
+    arm_r={s:rz(-4*w+sign*10*b)@rx(arm_back) for s,sign in (("R",1),("L",-1))}
     hip_r=rz(-5*w)
-    shift=np.array([32*w,-8*abs(w)-20*b,-37*b],float)
+    shift=np.array([32*w,-8*abs(w)-20*b,pelvis_depth+shift_depth],float)
     pivot=rest["pelvis"]
     def core(p,t=1):
-        rr=rz(-5*w*t)@rx(41*b*t)
+        rr=rz(-5*w*t)@rx(torso_pitch*t)
         return pivot+shift+rr@(p-pivot)
     for row in calibrated:
         name=row["id"]
@@ -322,6 +325,11 @@ def main():
     records=[]
     palm_records=[]
     palm=[PalmPose(bind_arm(),p) for p in PALM_KEYS[1:]]
+    palm_bones=[]
+    for key,pose in zip(PALM_KEYS,[PalmPose(bind_arm(),0),*palm]):
+        points={**dict(zip(ARM,pose.bones_3d)),**pose.posed_fingers()}
+        palm_bones.extend((key,name,*v.round(6)) for name,v in points.items())
+    csv_write(VERIFY/"palm-motion-bones-3d.csv",("present","joint","screen_x","screen_y","depth_toward_camera_px"),palm_bones)
     for bi,b in enumerate(B):
         for wi,w in enumerate(W):
             posed,core,hr,ar,hip_r,shift=solve(rest,calibrated,w,b)

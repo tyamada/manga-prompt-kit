@@ -10,6 +10,7 @@
 最深部の腕の後傾、胸の奥行き、カーディガンとスカートの曲線は[礼の全身シルエット比較](bow-silhouette-review.md)にまとめた。
 入りと起き上がりの[追加原画と登録座標](art/bow-intermediates.md)を用意し、[頭部を入れたリグとCoreの比較](bow-intermediate-rig-review.md)を記録した。
 次の動作は[右手を返して紹介するモーション](palm-presentation-review.md)。既存の全身確認モーションと別に再生できる。
+掌返し、おじぎ、左右の重心移動に[真横・斜め45°の原画とボーンの照合](motion-view-review.md)を追加した。
 
 ## 新規原画と再計測
 
@@ -35,7 +36,7 @@
 
 ## 再生成
 
-1. [prepare_art.py](source/prepare_art.py)で新規原画を登録・分割し、[prepare_bow_head.py](source/prepare_bow_head.py)で頭部の中間画を作る。必要なPythonライブラリはPillow、NumPy、OpenCV。分割PSDはpsd-toolsを使用する[layered_art.py](source/layered_art.py)で組み立てる。
+1. [register_motion_views.py](source/register_motion_views.py)で動作の原画とボーンの照合値を登録する。[prepare_art.py](source/prepare_art.py)で新規原画を登録・分割し、[prepare_bow_head.py](source/prepare_bow_head.py)で頭部の中間画を作る。必要なPythonライブラリはPillow、NumPy、OpenCV。分割PSDはpsd-toolsを使用する[layered_art.py](source/layered_art.py)で組み立てる。
 2. [project_bones.py](source/project_bones.py)で関節を再較正し、投影グリッド・動作JSONを作る。[BuildFullBody.java](source/BuildFullBody.java)をJDK 17以降とCubism Editor 5.3.05のライブラリでコンパイルし、Editor付属Javaで `sumire.v2.BuildFullBody` にこのモデルフォルダーを渡す。作業先は別の空フォルダーとし、クラスパスにEditorとJoglのJAR、ネイティブライブラリに `app/dll64` と `app/dll64/windows-amd64` を指定する。SDK 5.0形式を書き出したあと、投影スクリプトを再実行するとmodel3.jsonのテクスチャ参照が揃う。
 3. [既存のCore描画ツール](../independent-fullbody-v1/tools/RenderSumireCore.java)の作業用コピーを512×1024、テクスチャ参照をランタイム直下の `texture_%d.png` に設定して205コマ描く。同じ作業先で[AuditContacts.java](source/AuditContacts.java)を実行し、[review_contacts.py](source/review_contacts.py)にフレームフォルダーを渡す。
 

@@ -1,6 +1,7 @@
 """Project the right arm and an independently turning palm for the presentation."""
 import json
 import math
+from functools import lru_cache
 from pathlib import Path
 
 import numpy as np
@@ -9,6 +10,33 @@ from PIL import Image, ImageChops, ImageDraw, ImageFilter
 ROOT = Path(__file__).resolve().parents[1]
 PALM_KEYS = (0, .2, .4, .53, .62, .74, .86, 1)
 PALM_GROUPS = ("ArmR", "CuffR", "HandR", "ThighR")
+
+
+@lru_cache
+def motion_views():
+    return json.loads((ROOT/"source/motion-view-calibration.json").read_text(encoding="utf-8"))
+
+
+@lru_cache
+def skeleton():
+    rows=json.loads((ROOT/"verification/recalibrated-skeleton.json").read_text(encoding="utf-8"))["joints"]
+    return {row["id"]:np.asarray(row["bind_px"],float) for row in rows}
+
+
+ARM=("shoulderR","elbowR","wristR","palmR")
+
+
+def ref_depth(part,value,neutral):
+    marks=motion_views()["palm_measurements"]
+    return np.interp(value,(0,.60,1),(neutral,*(row[part]["side_depth_px"] for row in marks)))
+
+
+def link_3d(screen,neutral_length,neutral_depth,target_depth,amount):
+    length=math.hypot(neutral_length,neutral_depth)
+    prior=neutral_depth+math.sqrt(max(0,neutral_length**2-float(np.dot(screen,screen))))
+    z=float(np.clip(prior*(1-amount)+target_depth*amount,-length*.93,length*.93))
+    xy=screen/np.linalg.norm(screen)*math.sqrt(length*length-z*z)
+    return np.array([*xy,z])
 
 
 def smooth(t):
@@ -45,21 +73,55 @@ class PalmPose:
         reach=smooth(value/.8)
         turning=smooth((value-.21)/.79)
         shoulder,elbow,wrist,palm=bind
-        self.elbow=shoulder+projected_link(elbow-shoulder,102,19,reach)
-        forearm=projected_link(wrist-elbow,196,49,reach)
+        rest_z=[skeleton()[name][2] for name in ARM]
+        upper_z,forearm_z,hand_z=np.diff(rest_z)
+        upper=link_3d(projected_link(elbow-shoulder,102,19,reach),
+                      np.linalg.norm(elbow-shoulder),upper_z,ref_depth("upper",value,upper_z),.27*reach)
+        self.elbow=shoulder+upper[:2]
+        forearm=link_3d(projected_link(wrist-elbow,196,49,reach),
+                        np.linalg.norm(wrist-elbow),forearm_z,ref_depth("forearm",value,forearm_z),.27*reach)
         # Increase foreshortening when the hand approaches the frame edge.
         # The axis keeps its direction and the unprojected length is retained.
         left=wrist[0]-18*reach
         if self.elbow[0]+forearm[0]<left:
-            forearm*=(left-self.elbow[0])/forearm[0]
-        self.wrist=self.elbow+forearm
+            length=np.linalg.norm(forearm)
+            forearm[:2]*=(left-self.elbow[0])/forearm[0]
+            forearm[2]=math.sqrt(max(0,length**2-np.dot(forearm[:2],forearm[:2])))
+        self.wrist=self.elbow+forearm[:2]
         a=angle(wrist-elbow)
         self.cuff=basis(angle(self.wrist-self.elbow)-a)
         rest=angle(palm-wrist)
         hand=basis(rest+(math.radians(171)-rest)*turning)
+        palm_offset=palm-wrist
+        flat=np.linalg.norm(palm_offset)
+        palm_z=hand_z+.5*(ref_depth("hand",value,hand_z)-hand_z)
+        projected_length=math.sqrt(flat*flat+hand_z*hand_z-palm_z*palm_z)
         # The drawn palm turns through an edge-on pose before showing its front.
         width=1-.49*math.exp(-((value-.62)/.19)**2)*smooth(value/.3)
-        self.hand=hand@np.diag([1,width])@basis(-rest)
+        self.hand=hand@np.diag([projected_length/flat,width])@basis(-rest)
+        origin=np.array([shoulder[0],shoulder[1],rest_z[0]])
+        self.bones_3d=np.array([origin,origin+upper,origin+upper+forearm,
+                                origin+upper+forearm+np.array([*(self.hand@palm_offset),palm_z])])
+        self.palm_roll=math.radians(75*turning)
+
+    def posed_fingers(self):
+        # Carry the calibrated finger chain with the palm, preserving bind
+        # lengths. The profile drawing cannot resolve individual finger bends.
+        nodes=skeleton()
+        rest_wrist=nodes["wristR"]*[1,-1,1]
+        raw_axis=(nodes["palmR"]-nodes["wristR"])*[1,-1,1]
+        posed_axis=self.bones_3d[3]-self.bones_3d[2]
+        def frame(v,roll):
+            unit=v/np.linalg.norm(v)
+            normal=np.cross(unit,[0,0,1])
+            normal/=np.linalg.norm(normal)
+            up=np.cross(unit,normal)
+            return np.column_stack((unit,normal*math.cos(roll)+up*math.sin(roll),
+                                    up*math.cos(roll)-normal*math.sin(roll)))
+        carry=frame(posed_axis,self.palm_roll)@frame(raw_axis,0).T
+        return {name:self.bones_3d[2]+carry@(p*[1,-1,1]-rest_wrist)
+                for name,p in nodes.items() if name.endswith("R")
+                and name.startswith(("Thumb","Index","Middle","Ring","Little"))}
 
     def transform_sleeve(self, point, a, b, p, q):
         old=b-a
