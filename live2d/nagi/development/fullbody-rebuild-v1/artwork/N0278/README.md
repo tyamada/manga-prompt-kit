@@ -1,5 +1,7 @@
 # 瀬尾凪　待機姿 N0278 ／ 追加原画 v1
 
+[追加原画v4の再検査](v4/README.md) ／ [5方向の比較・拡大とv3切替](v4/audit/index.html)
+
 [追加原画v3の再検査](v3/README.md) ／ [5方向の比較とv2切替](v3/audit/index.html)
 
 [修正版v2と再検査](v2/README.md) ／ [修正前後の5視点比較](v2/audit/index.html)
