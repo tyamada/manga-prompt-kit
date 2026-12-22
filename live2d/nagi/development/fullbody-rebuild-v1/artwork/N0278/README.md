@@ -1,5 +1,7 @@
 # 瀬尾凪　待機姿 N0278 ／ 追加原画 v1
 
+[5視点の整合性検査](audit/README.md) ／ [高さと腕の比較図](audit/index.html) ／ [測定値](audit/measurements.csv)
+
 [5視点比較](index.html) ／ [正面原画](../../../nagi-fullbody-new-art-v3/art/idle.png) ／ [再制作計画](../../../../docs/fullbody-phase3-bone-rebuild-v1.md)
 
 本人の[右側90°](idle-right90.png)・[右前45°](idle-right45.png)・[左前45°](idle-left45.png)・[左側90°](idle-left90.png)。正面原画からカメラの位置を変えた4枚を画像生成で個別に描き起こした。透過PNG、各992×1586。既存骨格や旧モデルは使用していない。
