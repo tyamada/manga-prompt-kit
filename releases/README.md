@@ -1,12 +1,10 @@
 # GitHub Releasesの公開と移行計画
 
-## 2026年12月5日 第9話「セミ待ち、三秒」
+## 『ためし部』の最新版PDF
 
-[作品の公開元](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261205-ep9-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20261205-ep9-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20261205-ep9-v1) · [X公開案内](https://x.com/tyamada22/status/2128995271329853835)
+第1〜24話を各17言語・地域版、計408冊で配布しています。第1〜21話は着色修正版の配布分、第22〜24話は各話の最新採用版です。[共通カタログ](pdf-manifest.json) · [ダウンロード一覧](https://tyamada.github.io/manga-prompt-kit/samples/)
 
-各リポジトリで初版17言語・地域版を公開し、計51件を匿名で取得して容量とSHA-256を照合しました。共通カタログとGitHub Pagesには第1〜9話の計153冊を掲載しています。Androidの両アプリで第9話17版の一覧への反映、日本語・英語版の取得と表紙・本文の表示を確認しました。
-
-第9話の[ファイル一覧とSHA-256](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/manifest.json)・[SHA256SUMS](https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261205-ep9-v1/SHA256SUMS)。
+第9話「セミ待ち、三秒」は、第7〜9話の着色修正版Releaseに収録しています。第9話の更新内容は版表示です。[第7〜9話の配布先](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261220-ep7-9-color-v1)
 
 ## 画像配布とpixivの記録
 
@@ -22,7 +20,7 @@
 
 | 対象 | 新しい配布先の状態 | 内容 | タグ候補 |
 |---|---|---|---|
-| アプリ用公開版PDF | 公開済み | 第1〜9話、各17言語・地域版、計153冊 | [第9話の固定タグ](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261205-ep9-v1)・[全件の固定URL](pdf-manifest.json) |
+| アプリ用公開版PDF | 公開済み | 第1〜24話、各17言語・地域版、計408冊 | [第7〜9話の最新版Release](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20261220-ep7-9-color-v1)・[全件の固定URL](pdf-manifest.json) |
 | ためし部 pixiv本文 | 公開済み・全18添付検証済み | 11月11日採用版の表紙1枚と全13回、計14枚 | pixiv-tameshibu-ep01-20261111-v1 |
 | ためし部 人物紹介 | 公開済み | こよみv10、凪・くるみ・すみれv1、計4枚 | pixiv-tameshibu-characters-20261109-v1 |
 | 瀬尾家 pixiv本文 | 公開予定 | 三姉妹の中心v2、最後のアイスv2、お風呂の順番v6、宿題の先生v12、休日の予定v2、しっかり者のお願いv2、計6枚 | pixiv-seo-strips01-06-20261108-v1 |
@@ -42,7 +40,7 @@ Utility側はアプリ最新版との混同を避けるためプレリリース�
 
 [PDF一覧](pdf-manifest.json)には話数・言語・地域・ファイル名・ページ数・サイズ・SHA-256を、[移行対応表](pdf-migration.csv)には旧2配布先の102件から新しい51冊への対応を収録しています。リポジトリ名はtyamada/manga-prompt-kitで確定し、PDF Releaseの固定URLはJSONとCSVへ反映済みです。第1話本文画像と人物紹介のダウンロードURLは確定し、画像一覧に収録しています。瀬尾家の画像Releaseは未作成です。
 
-現在の全153冊は[ダウンロード一覧](https://tyamada.github.io/manga-prompt-kit/samples/)で確認できます。[68冊の一覧表](pdf-catalog.md)は第4話公開時点の記録です。
+最新版の全408冊は[ダウンロード一覧](https://tyamada.github.io/manga-prompt-kit/samples/)で確認できます。[68冊の一覧表](pdf-catalog.md)は第4話公開時点の記録です。
 
 全51冊のローカル原本を、両旧ReleaseのAPIメタデータにあるバイト数とSHA-256へ照合しました。PDF本体約1.25GBは確認用ZIPへ重複同梱していません。新しいReleaseには各PDFを個別添付済みです。公開後に全51冊と付属4件を匿名ダウンロードし、最終HTTP 200、HTTPS、サイズ、SHA-256、PDF実体と8ページ構成を確認しました。[全件検証記録](pdf-public-verification.json)を参照してください。
 
