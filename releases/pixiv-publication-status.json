@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "evidence": "user_report",
   "direct_pixiv_page_verified": false,
   "note": "投稿完了報告と提供URLによる確認。サイト制限を迂回しない。予約日時を公開完了の根拠にしない。",
@@ -1412,6 +1412,36 @@
       "x_verified_at": null,
       "x_announced_at": null,
       "github_image_release": "not_created"
+    },
+    {
+      "work_id": "tameshibu-ep04-03",
+      "series": "ためし部",
+      "episode": 4,
+      "strip": 3,
+      "title": "第4話「風と、なかよく。」第3回「四隅の担当」",
+      "filename": "ep04_03_strip.jpg",
+      "source_filename": "第03回_四隅の担当.jpg",
+      "version": "カラー清書v6",
+      "adopted_on": "2026-12-22",
+      "production_document": null,
+      "pixiv_url": "https://www.pixiv.net/artworks/153690234",
+      "sha256": "e79c0031177000fb637bef65930fcd44150b9e9724b596356def6caca1b3bb13",
+      "bytes": 1070672,
+      "width": 800,
+      "height": 2400,
+      "evidence": "user_report",
+      "direct_page_verified": false,
+      "reported_on": "2026-12-25",
+      "recorded_on": "2026-12-25",
+      "source_chat": "pixivマンガ投稿",
+      "scheduled_for": "2026-12-25T18:00:00+09:00",
+      "actual_publication_time": null,
+      "x_announcement": "unconfirmed",
+      "x_url": null,
+      "x_evidence": null,
+      "x_verified_at": null,
+      "x_announced_at": null,
+      "github_image_release": "not_created"
     }
   ],
   "reconciliation": {
@@ -1435,8 +1465,8 @@
     }
   ],
   "latest_reconciliation": {
-    "date": "2026-12-24",
-    "current_adopted_works": 57,
+    "date": "2026-12-25",
+    "current_adopted_works": 58,
     "confirmed_x_announcements": 47,
     "excluded": "第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
     "source_chat": "pixivマンガ投稿",
