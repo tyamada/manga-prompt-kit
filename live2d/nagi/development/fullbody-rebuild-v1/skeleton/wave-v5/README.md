@@ -22,3 +22,13 @@
 再現はPowerShell 7の split.ps1、Blender 5.3の audit.py、solve.py、audit.py、PowerShell 7の contact.ps1、Blenderの outline.py、Pythonの compare.py、PowerShell 7とNode.jsの gallery.ps1 の順。追加画の観測は600×400表示から原寸へ縦横別に換算。
 
 瀬尾凪 ／ © 2026 こまいろ日和・校内くらし試作部 ／ [CC BY 4.0](../../../../LICENSE.md)。あいさつ追加原画v1〜v4を参照し、生成AIで一部改稿。
+
+## 左右の腕の剛性検査 v5
+
+[時刻別の測定値](arm-check.csv) ／ [再検査用スクリプト](arm-check.py)
+
+Blender 5.3のバックグラウンド実行で arm-check.py を指定する。保存済みのWave-v5.blendを開き、F0〜81の各コマとその間の7点（1/240秒刻み、片腕649点）でワールド座標を測定。RとLは本人基準。
+
+- 上腕22.40190 cm、前腕24.23777 cm。共通v6との最大絶対誤差は掌・回内補助骨を含め0.00002386 cm未満。今回の判定許容差は0.0001 cm。各コマのmotion.jsonとの差は0.000000008 cm未満。
+- 上腕・前腕は各1区間。上腕から掌、回内補助骨まで親子の接続隙間は0、拡縮率は各軸1。前腕の回内補助点と肘・手首の中点のずれは最大0.00000667 cm未満。途中の折れ曲がりや伸縮を検出せず。
+- sumCmは上腕と前腕の長さの和、reachCmは肩から手首の直線距離。肘の屈曲で後者は変わる。frontForearmCmは奥行きを除いた正面投影長。右F37は投影5.50 cm、実長24.24 cm。検査範囲は3D骨格で、衣服やLive2Dの変形は含まない。
