@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25",
+  "as_of": "2026-12-26",
   "evidence": "user_report",
   "direct_pixiv_page_verified": false,
   "note": "投稿完了報告と提供URLによる確認。サイト制限を迂回しない。予約日時を公開完了の根拠にしない。",
@@ -1442,6 +1442,36 @@
       "x_verified_at": null,
       "x_announced_at": null,
       "github_image_release": "not_created"
+    },
+    {
+      "work_id": "tameshibu-ep04-04",
+      "series": "ためし部",
+      "episode": 4,
+      "strip": 4,
+      "title": "第4話「風と、なかよく。」第4回「しっかり留めました」",
+      "filename": "ep04_04_strip.jpg",
+      "source_filename": "第04回_しっかり留めました.jpg",
+      "version": "カラー清書v6",
+      "adopted_on": "2026-12-22",
+      "production_document": null,
+      "pixiv_url": "https://www.pixiv.net/artworks/153743291",
+      "sha256": "a6aa2850d33b4f77afd404810b26f39a19fef22fb8a70058f153d2f197fc32ba",
+      "bytes": 1005287,
+      "width": 800,
+      "height": 2400,
+      "evidence": "user_report",
+      "direct_page_verified": false,
+      "reported_on": "2026-12-26",
+      "recorded_on": "2026-12-26",
+      "source_chat": "pixivマンガ投稿",
+      "scheduled_for": "2026-12-26T18:00:00+09:00",
+      "actual_publication_time": null,
+      "x_announcement": "unconfirmed",
+      "x_url": null,
+      "x_evidence": null,
+      "x_verified_at": null,
+      "x_announced_at": null,
+      "github_image_release": "not_created"
     }
   ],
   "reconciliation": {
@@ -1465,8 +1495,8 @@
     }
   ],
   "latest_reconciliation": {
-    "date": "2026-12-25",
-    "current_adopted_works": 58,
+    "date": "2026-12-26",
+    "current_adopted_works": 59,
     "confirmed_x_announcements": 47,
     "excluded": "第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
     "source_chat": "pixivマンガ投稿",
