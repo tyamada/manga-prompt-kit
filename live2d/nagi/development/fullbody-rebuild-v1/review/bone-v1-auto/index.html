@@ -1,0 +1,38 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 3Dボーン版 v1　動作の診断</title>
+<style>body{max-width:1280px;background:#13283c;color:#f2f6fa;margin:20px auto;padding:0 16px;font:16px/1.6 "Yu Gothic UI",sans-serif}h1{font-size:23px}button,select{font:inherit;background:#21465c;color:white;border:1px solid #6291a7;padding:5px 12px;margin:2px;cursor:pointer;border-radius:6px}a,small{color:#a8e4e0}img{width:100%;margin-top:12px}video{width:100%;max-height:62vh}p{max-width:95ch}input{width:100%;accent-color:#51bdb9}output{margin:0 1em;font-variant-numeric:tabular-nums}button:hover{background:#076962}</style>
+<h1>瀬尾凪　3Dボーン版 v1　原画と動きの診断</h1>
+<select aria-label="診断箇所"></select><button id="before">前の図</button><button id="after">次の図</button>
+<img alt="原画、Live2D、ボーンとパーツ測定点の比較">
+<p id="note"></p>
+<small>本人の右は画面左。図は選択時刻で固定。下の動画で前後のつながりを確認できます。原画に読取点がない部位は四角を省略しています。</small>
+<h2>通し比較</h2>
+<video playsinline muted preload="auto" src="../../bone/v1-auto/comparison.mp4"></video>
+<input type="range" min="0" max="566" value="54" aria-label="通しコマ">
+<button id="prev">−1 コマ</button><button id="play">再生</button><button id="next">＋1 コマ</button><button id="reset">図の時刻に戻る</button><output></output>
+<p><a href="frames.csv">全コマ</a>　<a href="anchors.csv">関節と絵の座標</a>　<a href="overlap.csv">差し替え時の重なり</a>　<a href="clipping.csv">画面外の指</a></p>
+<script>
+const cases=[
+ [54,'あいさつ　1.300秒','本人右肘は推定位置より下にあり、原画からボーンまで42.6 px、絵の中心まで43.5 px。袖の継ぎ目には後ろ髪が見えます。'],
+ [61,'あいさつ　1.533秒','右肘は原画から31.5 px離れ、袖の内側に隙間があります。2.000秒以降は指先の画面切れも確認してください。'],
+ [130,'説明　0.833秒','親指のボーンは上を指していますが、絵は横向きです。水色の丸とオレンジの十字が31.8 px離れています。'],
+ [235,'お礼　1.233秒','首と頭の前傾に対して、鼻の絵はボーンより13.2 px上に残ります。肩の上端と前髪も確認してください。'],
+ [242,'お礼　1.467秒','両手首のボーンは原画から3 px以内。指の開き、手の長さ、袖口の角度に差が残ります。'],
+ [352,'左右の重心移動　2.167秒','画面右の手首は原画とボーンが5.0 px離れます。膝の絵の追従差は待機比0.1 px以内です。'],
+ [462,'顔の左右往復　2.133秒','鼻の絵では骨格のずれが一部相殺されています。画面左の耳の見える幅と、口の周囲の線を確認してください。'],
+ [470,'顔の左右往復　2.400秒','画面右の目のボーンは原画から12.7 px離れ、鼻はボーンから絵の段階で12.5 px離れます。'],
+ [517,'口の開閉　0.433秒','閉じたまぶたの太さと高さ、開き始めの口の横幅が原画と異なります。閉眼時の丸は眼球の中心、十字は閉眼線の中心です。'],
+ [535,'口の開閉　1.033秒','最大開口時の口角と下唇の形を確認できます。目と口の位置には原画の縮尺合わせの影響もあります。']]
+const $=q=>document.querySelector(q),v=$('video'),s=$('select'),bar=$('input')
+for(const [,title] of cases)s.add(new Option(title))
+const frame=()=>Math.min(566,Math.floor(v.currentTime*30+.0001))
+function sync(){let f=frame();bar.value=f;$('output').value='F'+f+'　'+(f/30).toFixed(3)+' 秒';$('#play').textContent=v.paused?'再生':'停止'}
+function seek(f){v.pause();v.currentTime=(Math.max(0,Math.min(566,f))+.1)/30;sync()}
+function choose(i){s.selectedIndex=(i+cases.length)%cases.length;const [t,title,note]=cases[s.selectedIndex];$('img').src='F'+t+'.png';$('#note').textContent=note;seek(t)}
+$('#prev').onclick=()=>seek(frame()-1);$('#next').onclick=()=>seek(frame()+1)
+$('#play').onclick=()=>v.paused?v.play():v.pause();bar.oninput=()=>seek(+bar.value)
+s.onchange=$('#reset').onclick=()=>choose(s.selectedIndex)
+$('#before').onclick=()=>choose(s.selectedIndex-1);$('#after').onclick=()=>choose(s.selectedIndex+1)
+v.ontimeupdate=v.onseeked=v.onpause=v.onplay=sync
+choose(0)
+</script></html>
