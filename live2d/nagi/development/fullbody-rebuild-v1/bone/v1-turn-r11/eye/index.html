@@ -1,0 +1,35 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>凪｜目の原画比較・改訂11</title>
+<style>body{font:15px/1.5 "Yu Gothic UI",sans-serif;max-width:1100px;margin:16px auto;color:#20334c;background:#f3f6fa;padding:0 10px}h1{font-size:20px}nav{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0}button,select{color:inherit;background:white;border:1px solid #a7bbc9;padding:6px;font:inherit;border-radius:5px}#bar{flex:1;min-width:125px}main{display:grid;grid-template-columns:1fr 1fr;gap:8px}section{min-width:0}article{display:grid;grid-template-columns:64px 1fr;align-items:center;background:#152d48;color:white;margin-bottom:4px;text-align:center;font-size:13px}img{width:100%;display:block}.art{overflow:hidden}.art img{margin-bottom:-16.6667%}table{font-variant-numeric:tabular-nums;width:100%;text-align:right;font-size:14px;border-collapse:collapse}td,th{padding:4px;border-bottom:1px solid #c7d1df}td:first-child,th:first-child{text-align:left}td:nth-child(4){background:#d9f4f1}a{color:#13578e}small{display:block}p{margin:8px 0}@media(max-width:820px){main{display:block}}</style>
+<h1>瀬尾凪　顔の左右往復　／　目の比較　改訂11</h1>
+<nav><button id="prev">←</button><input id="bar" aria-label="動画コマ" type="range" min="0" max="96"><button id="next">→</button><select id="jump" aria-label="原画"></select><label><input type="checkbox" id="only">同時刻のみ</label></nav>
+<p id="stamp"></p>
+<main><section>
+<article>待機<div class="art"><img src="../../v1-turn-r9/eye-art/N0278.png" alt="待機原画"></div></article>
+<article>参照原画<div class="art"><img id="ref" alt="各時刻の原画"></div></article>
+<article><div>改訂10<br>↓<br>改訂11</div><img id="pair" alt="改訂前後の目"></article>
+<p>上から待機、参照原画、改訂10、改訂11。画面左と右を切り替えると表の数値が変わります。</p>
+<a href="compare.mp4">拡大動画</a>　<a href="all.csv">全コマ</a>　<a href="summary.csv">集計</a>　<a href="../README.md">計測方法</a>
+</section><section>
+<nav><select id="side" aria-label="左右"><option value="0">画面左</option><option value="1">画面右</option></select><select id="against" aria-label="差の基準"><option value="art">参照原画との差</option><option value="idle">改訂11の待機との差</option><option value="step">直前の改訂11との差</option></select></nav>
+<table><thead><tr><th>全身換算 px</th><th>原画</th><th>改訂10</th><th>改訂11</th><th>差</th></tr></thead><tbody id="rows"></tbody></table>
+<small>右・下が正。位置と幅は待機原画の点を追跡。太さは描画上の黒い芯、下縁は黒線相当の濃さ。— は計測困難。投影はメッシュ上で待機の線幅がどう変形するかを示します。</small></section></main>
+<script src="data.js"></script><script>
+const g=id=>document.getElementById(id),keys={pupilX:'瞳 X',pupilY:'瞳 Y',upperY:'上線 Y',lowerY:'下縁 Y',lineGap:'上下間隔',upperSpan:'上線の幅',lowerSpan:'下縁の幅',upperOuter:'上線・目尻寄り',upperMiddle:'上線・中央',upperInner:'上線・目頭寄り',lowerOuterInk:'下縁・目尻寄り',lowerInk:'下縁・中央',lowerInnerInk:'下縁・目頭寄り',outerProjected:'投影・上線目尻寄り',midProjected:'投影・上線中央',innerProjected:'投影・上線目頭寄り',lowerProjected:'投影・下縁中央'}
+g('jump').innerHTML=frames.filter(r=>!r.offset).map(r=>'<option value="'+r.i+'">'+r.time.toFixed(3)+' 秒　'+r.id+'</option>').join('')
+let pos=0
+function show(i){
+ i=Math.max(0,Math.min(i,96));pos=i+(g('only').checked?frames[i].offset:0)
+ const r=frames[pos],j=+g('side').value,e=r.eyes[j],mode=g('against').value
+ g('bar').value=pos;g('jump').value=pos+r.offset
+ g('stamp').textContent=r.time.toFixed(3)+' 秒　'+(pos+1)+' / 97　'+r.id+'　'+(!r.offset?'同時刻':r.offset<0?'1コマ前の原画':'1コマ後の原画')
+ g('ref').src='../../v1-turn-r9/eye-art/'+r.id+'.png';g('pair').src='frames/'+pos+'.png'
+ const b=mode==='idle'?frames[0].eyes[j].now:mode==='step'?frames[pos-1]?.eyes[j].now:e.a
+ g('rows').innerHTML=Object.entries(keys).map(([k,l])=>'<tr><td>'+l+'</td>'+[e.a[k],e.old[k],e.now[k],b&&b[k]!==''&&e.now[k]!==''?e.now[k]-b[k]:''].map(v=>'<td>'+(v===''?'—':v.toFixed(2))+'</td>').join('')+'</tr>').join('')
+}
+function step(n){let i=pos+n;while(g('only').checked&&frames[i]?.offset)i+=n;show(i)}
+g('prev').onclick=()=>step(-1);g('next').onclick=()=>step(1)
+g('bar').oninput=g('jump').onchange=e=>show(+e.target.value)
+g('side').onchange=g('only').onchange=g('against').onchange=()=>show(pos)
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}}
+show(23)
+</script></html>
