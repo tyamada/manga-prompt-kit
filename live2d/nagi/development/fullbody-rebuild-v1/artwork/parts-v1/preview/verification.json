@@ -1,0 +1,58 @@
+{
+  "source": "f3a1c315a1001d30a47dcede052d930877a03a6e981f22d73bce2623d4f7cea4",
+  "files": [
+    {
+      "name": "Nagi-Original-v1.psd",
+      "sha256": "235e39d30154a370cb1974d41ca38cbcb786d1c76ec5f092d9573d177856431c",
+      "layers": 136,
+      "visiblePixels": 136582,
+      "overlap": 0,
+      "fillSamples": 0,
+      "activeUnderOpaque": 0,
+      "result": {
+        "rgb": 0,
+        "alpha": 0,
+        "max": 0,
+        "missing": 0,
+        "added": 0
+      },
+      "withoutMasks": {
+        "rgb": 0,
+        "alpha": 0,
+        "max": 0,
+        "missing": 0,
+        "added": 0
+      }
+    },
+    {
+      "name": "Nagi-Parts-v1.psd",
+      "sha256": "f87ebf510b4592dc26702d846fecda63aa0ea4c8baded9317507e83979530577",
+      "layers": 337,
+      "visiblePixels": 136582,
+      "overlap": 0,
+      "fillSamples": 136543,
+      "activeUnderOpaque": 167,
+      "result": {
+        "rgb": 0,
+        "alpha": 0,
+        "max": 0,
+        "missing": 0,
+        "added": 0
+      },
+      "withoutMasks": {
+        "rgb": 43180,
+        "alpha": 88122,
+        "max": 187,
+        "missing": 0,
+        "added": 0
+      }
+    }
+  ],
+  "png": {
+    "rgb": 0,
+    "alpha": 0,
+    "max": 0,
+    "missing": 0,
+    "added": 0
+  }
+}
