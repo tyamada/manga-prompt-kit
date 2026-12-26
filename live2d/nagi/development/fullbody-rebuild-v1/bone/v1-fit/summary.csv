@@ -1,0 +1,8 @@
+motion,frames,exact,near,medianMAE,exactMedianMAE,peakMAE,peakFrame,peakMatch,peakID,medianIoU,stepMAEmax,stepFrame
+idle,56,56,0,2.405,2.405,2.416,0,idle,N0278,0.9948,0.247,0
+wave-v5,82,39,43,10.606,10.638,15.725,46,exact,N0285,0.9312,1.003,72
+explain-v2,85,32,53,10.87,10.882,14.292,13,nearest,N0274,0.9443,1.007,8
+bow-v6,81,34,47,19.665,19.2515,26.815,29,nearest,N0218,0.9182,3.807,62
+shift-v5,103,37,66,11.385,11.457,14.655,18,nearest,N0142,0.9361,3.434,46
+turn-v3,97,35,62,21.868,21.855,35.227,65,nearest,N0147,0.9177,0.68,10
+mouth-v6,63,25,38,30.259,30.259,33.886,46,nearest,N0056,0.9645,0.103,15
