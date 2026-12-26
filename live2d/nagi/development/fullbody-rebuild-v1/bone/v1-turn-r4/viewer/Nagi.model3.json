@@ -1,0 +1,60 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "Nagi.moc3",
+    "Textures": [
+      "atlas.png"
+    ],
+    "Motions": {
+      "all": [
+        {
+          "File": "all.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "wave-v5": [
+        {
+          "File": "wave-v5.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "explain-v2": [
+        {
+          "File": "explain-v2.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "bow-v6": [
+        {
+          "File": "bow-v6.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "shift-v5": [
+        {
+          "File": "shift-v5.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "turn-v3": [
+        {
+          "File": "turn-v3.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ],
+      "mouth-v6": [
+        {
+          "File": "mouth-v6.motion3.json",
+          "FadeInTime": 0,
+          "FadeOutTime": 0
+        }
+      ]
+    }
+  }
+}
