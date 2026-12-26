@@ -1,0 +1,44 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>瀬尾凪｜原画の目の比較</title>
+<style>
+body{max-width:970px;margin:16px auto;padding:0 12px;background:#f2f5f9;color:#1a3349;font:15px/1.55 "Yu Gothic UI",sans-serif}h1{font-size:20px;margin:4px 0}button,select{padding:5px 9px;background:white;border:1px solid #9bafbf;border-radius:6px;font:inherit;color:inherit}nav{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin:8px 0}#bar{flex:1;min-width:140px}section{display:grid;grid-template-columns:1fr 1fr;gap:5px;text-align:center;color:white;background:#1a3349;padding:4px}img,svg{width:100%;display:block}table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums;text-align:right}td,th{border-bottom:1px solid #d4dee7;padding:3px 7px}th:first-child,td:first-child{text-align:left}p{margin:6px 0}a{color:#165b8a}small{display:block}svg{background:white;cursor:pointer}#alt[hidden]{display:none}#values tr:nth-child(odd){background:#fff}
+</style>
+<h1>瀬尾凪　顔の左右往復　／　正面原画の目</h1>
+<nav><button id="left">←</button><input type="range" min="0" max="96" id="bar" aria-label="動画のコマ"><button id="right">→</button><label><input type="checkbox" id="only">同時刻のみ</label><select id="jump" aria-label="代表時刻"></select></nav>
+<section><div>待機　N0278<img src="N0278.png" alt="待機と測定位置"></div><div><span id="time"></span><img id="main" alt="参照原画と測定位置"></div></section>
+<p>黄丸は瞳中心、水色と橙の横棒は上線と下縁の横幅と中央の高さ。緑の印は上線の太さを測った位置です。横棒は曲線を水平に投影しています。</p>
+<strong id="state"></strong>
+<table><thead><tr><th>全身換算 px</th><th>待機左</th><th>左</th><th>左の差</th><th>待機右</th><th>右</th><th>右の差</th></tr></thead><tbody id="values"></tbody></table>
+<small>画面基準で右・下が正。上線は黒い芯、下縁は濃さを黒線に換算した目安。下縁には虹彩の輪郭が重なります。空欄は判定困難。線の端は目視推定です。</small>
+<nav><select id="metric" aria-label="グラフ項目"></select> <b style="color:#1265ae">画面左</b> <b style="color:#c65021">画面右</b>　破線は待機値</nav>
+<svg id="chart" viewBox="0 0 960 170"></svg><small>点は同時刻の原画、縦線は動画の選択コマ。折れ線は点の間を結ぶ補助線です。</small>
+<details id="alt" hidden><summary>同時刻の別原画も見る</summary><img id="extra" alt="追加の正面原画"></details>
+<p><a href="frames.csv">全97コマ</a>　<a href="measure.csv">原画別</a>　<a href="README.md">結果と計測方法</a></p>
+<script src="data.js"></script><script>
+const el=k=>document.getElementById(k),keys={pupilY:'瞳の高さ Y',pupilX:'瞳の位置 X',upperY:'上線 Y',lowerY:'下縁 Y',lineGap:'上下の線の間隔',upperSpan:'上線の横幅',lowerSpan:'下縁の横幅',upperOuter:'上線の太さ・目尻寄り',upperMiddle:'上線の太さ・中央',upperInner:'上線の太さ・目頭寄り',lowerInk:'下縁の濃さ換算・中央',lowerOuterInk:'下縁・目尻寄り',lowerInnerInk:'下縁・目頭寄り'}
+const pick=data.filter(r=>!r.offset)
+el('jump').innerHTML=pick.map(r=>'<option value="'+r.i+'">'+r.time.toFixed(3)+' 秒　'+r.id+'</option>').join('')
+el('metric').innerHTML=Object.keys(keys).map(k=>'<option value="'+k+'">'+keys[k]+'</option>').join('')
+let pos=0
+function show(i){
+ const r0=data[Math.min(96,Math.max(0,i))],r=el('only').checked?data[r0.ref]:r0
+ pos=r.i;el('bar').value=pos;el('jump').value=r.ref;el('time').textContent=data[r.ref].time.toFixed(3)+' 秒　'+r.id
+ el('main').src=r.id+'.png';el('alt').hidden=!r.alt.length;if(r.alt.length)el('extra').src=r.alt[0].id+'.png'
+ el('state').textContent='動画 '+r.time.toFixed(3)+' 秒　'+(pos+1)+' / 97　'+(!r.offset?'同時刻の原画':(r.offset<0?'1コマ前':'1コマ後')+'の原画を参照')
+ const fmt=n=>n===''?'—':n.toFixed(2)
+ el('values').innerHTML=Object.entries(keys).map(([k,v])=>'<tr><td>'+v+'</td>'+r.eyes.map((m,j)=>{let a=data[0].eyes[j][k],b=m[k];return [a,b,b===''||a===''?'':b-a].map(n=>'<td>'+fmt(n)+'</td>').join('')}).join('')+'</tr>').join('')
+ const k=el('metric').value||'pupilY',all=pick.flatMap(p=>p.eyes.map(q=>q[k])).filter(v=>v!==''),min=Math.min(...all),max=Math.max(...all),x=i=>58+9*i,y=n=>137-116*(n-min)/(max-min||1)
+ let s='<text x="4" y="24">'+fmt(max)+'</text><text x="4" y="137">'+fmt(min)+'</text><path stroke="#728194" d="M'+x(pos)+' 5v140"/>'
+ for(let t=0;t<=96;t+=24)s+='<text x="'+(x(t)-12)+'" y="162">'+(t/30).toFixed(1)+'s</text>'
+ for(let j=0;j<2;j++){let c=j?'#c65021':'#1265ae',p=pick.filter(r=>r.eyes[j][k]!==''),yy=r=>y(r.eyes[j][k])
+ if(data[0].eyes[j][k]!=='')s+='<path d="M58 '+yy(data[0])+'h864" stroke="'+c+'" stroke-dasharray="4 5"/>'
+ s+='<polyline fill="none" stroke="'+c+'" points="'+p.map(r=>x(r.i)+','+yy(r)).join(' ')+'"/>'+p.map(r=>'<circle fill="'+c+'" cx="'+x(r.i)+'" cy="'+yy(r)+'" r="3"/>').join('')}
+ el('chart').innerHTML=s
+}
+function step(n){let k=pos+n;while(el('only').checked&&data[k]?.offset)k+=n;show(k)}
+el('chart').onclick=e=>show(Math.round((e.offsetX/el('chart').clientWidth*960-58)/9))
+el('bar').oninput=el('jump').onchange=e=>show(+e.target.value)
+el('only').onchange=el('metric').onchange=()=>show(pos)
+el('left').onclick=()=>step(-1);el('right').onclick=()=>step(1)
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}}
+show(3)
+</script></html>
