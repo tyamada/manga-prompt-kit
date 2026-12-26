@@ -1,0 +1,30 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>瀬尾凪　3Dボーン版 v1　原画比較</title>
+<style>
+body{background:#122638;color:#eef7fa;font:16px "Yu Gothic UI",sans-serif;max-width:1150px;margin:auto;padding:12px}
+h1{font-size:20px;margin:8px 0}nav,section{display:flex;gap:7px;flex-wrap:wrap;align-items:center;margin:9px 0}
+video{width:100%;max-height:69vh;background:#0f1f2e;display:block}
+button,select{padding:7px 12px;background:#264459;color:inherit;border:1px solid #527584;border-radius:6px;font:inherit;cursor:pointer}
+button:hover,button.on{color:#0b3033;background:#82ead9}input{width:100%;accent-color:#82ead9}a,output{color:#86eee2}output{font-variant-numeric:tabular-nums}small{color:#b9ccda}
+</style><h1>瀬尾凪　3Dボーン版 v1　原画とモデルの比較</h1>
+<nav id="list"></nav>
+<video id="movie" src="comparison.mp4" playsinline preload="auto" muted></video>
+<input type="range" aria-label="通しフレーム" min="0" max="566" value="0" id="bar">
+<section><button id="prev">−1コマ</button><button id="toggle">再生</button><button id="next">＋1コマ</button>
+<select id="speed" aria-label="速度"><option>1</option><option>0.5</option><option>0.25</option></select>倍　<output id="time"></output></section>
+<small>左右キーでコマ送り。近接原画は原画の時刻から動画の時刻を引いたコマ数を表示。　<a href="all.mp4">全身動画</a>　<a href="comparison.csv">全コマ比較</a>　<a href="areas.csv">部位別</a></small>
+<script>
+const v=document.querySelector('video'),steps=[0,15,105,198,287,398,504],titles=['待機','あいさつ','説明','お礼','左右の重心移動','顔の左右往復','口の開閉']
+const jump=n=>{v.pause();v.currentTime=(Math.max(0,Math.min(566,n))+.1)/30;sync()}
+const frame=()=>Math.min(566,Math.floor(v.currentTime*30+.0001))
+const buttons=steps.map((n,i)=>{let b=document.createElement('button');b.textContent=titles[i];b.onclick=()=>jump(n);document.querySelector('nav').append(b);return b})
+const bar=document.querySelector('input'),btn=document.querySelector('#toggle')
+function sync(){let n=frame();bar.value=n;btn.textContent=v.paused?'再生':'停止';document.querySelector('output').textContent='F'+String(n).padStart(3,'0')+'　'+(n/30).toFixed(3)+' 秒 ／ 18.900 秒';buttons.forEach((b,i)=>b.classList.toggle('on',n>=steps[i]&&n<(steps[i+1]??567)))}
+bar.oninput=()=>jump(+bar.value)
+btn.onclick=()=>v.paused?v.play():v.pause()
+document.querySelector('#prev').onclick=()=>jump(frame()-1)
+document.querySelector('#next').onclick=()=>jump(frame()+1)
+document.querySelector('select').onchange=e=>v.playbackRate=+e.target.value
+document.onkeydown=e=>{if(['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();jump(frame()+(e.key==='ArrowLeft'?-1:1))}}
+v.onpause=v.onseeked=v.ontimeupdate=sync;v.onplay=()=>{function loop(){sync();if(!v.paused)requestAnimationFrame(loop)}loop()};sync()
+</script></html>
