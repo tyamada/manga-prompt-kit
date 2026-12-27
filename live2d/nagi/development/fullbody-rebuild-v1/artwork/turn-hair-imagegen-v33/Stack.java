@@ -1,0 +1,1097 @@
+import java.io.*;
+import java.nio.file.*;
+import java.awt.image.*;
+import javax.imageio.ImageIO;
+import java.util.*;
+import static java.lang.Math.*;
+class Stack extends Plates{
+ static String v1="../turn-hair-imagegen-v1/";
+ static BufferedImage head,turns,near,rear;
+ static double[][] f=new double[33][7];
+ static double[] mid=new double[33];
+ static Audit.Pic[][] masks=new Audit.Pic[33][7];
+ static int[] baseLayer(int i){
+  double[] d=f[i];double yaw=(mid[i]-238.5)/51;
+  int key=yaw<-.7?0:yaw>.72?2:1;
+  double[] cx={390,1085,1781},ex={313,1086,1860},ey={254,256,252},width={98,124,105};
+  var original=masks[i][2];var uniform=masks[0][2];
+  boolean useKey=abs(yaw)>.85||abs(yaw)<.09;
+  int[] a=new int[N];
+  for(int j=0;j<N;j++){
+   int x=j%W,y=j/W;
+   double u=x*.6,v=y*561./H;
+   double amount=ease((v-45)/90)*ease((273-v)/58);
+   double offset=(u-mid[i])*width[key]/(d[1]-d[0]);
+   double sx=mix(cx[key]+(u-236)*1.49,ex[key]+offset,amount);
+   double sy=v<=d[2]?mix(21,ey[key],(v-12)/(d[2]-12)):mix(ey[key],394,(v-d[2])/(267-d[2]));
+   int c=sample(head,sx,sy);
+   if(!useKey){
+    double factor=(original.R.x()-original.L.x())/(d[1]-d[0]);
+    double slide=original.mid()-mid[i]+(u-mid[i])*(factor-1)*ease((107-abs(u-mid[i]))/55);
+    double q=(original.L.y()+original.R.y())*.5-d[2];
+    c=sample(original.im,u+slide*amount,v+amount*q);
+   }
+   if((i==6||i==22)&&v<278){
+    boolean left=i==6;
+    double center=left?361:1272.5;
+    double ex2=left?296.5:290.0;
+    double scale=(left?134.:133.)/(d[1]-d[0]);
+    double tx=center+(u-mid[i])*scale;
+    double gx=mix((left?424:1194)+(u-237)*1.79,tx,ease((v-54)/86));
+    gx=mix(gx,(left?437:1186)+(u-238)*1.86,ease((v-211)/65));
+    double gy=v<d[2]?mix(33,ex2,(v-12)/(d[2]-12)):mix(ex2,left?485:480,(v-d[2])/((left?273:264)-d[2]));
+    c=sample(turns,gx,gy);
+   }
+   if((i==12||i==27)&&v<279){
+    boolean left=i==12;
+    double center=left?411.5:1231.5;
+    double scale=(left?134.:125.)/(d[1]-d[0]);
+    double eyeY=left?275:276;
+    double gx=mix((left?440:1174)+(u-236)*1.7,center+(u-mid[i])*scale,ease((v-61)/78));
+    gx=mix(gx,(left?442:1184)+(u-237)*1.84,ease((v-213)/65));
+    double gy=v<d[2]?mix(27,eyeY,(v-12)/(d[2]-12)):mix(eyeY,left?452:449,(v-d[2])/((left?269:271)-d[2]));
+    double sideL=ease((mid[i]-u-43)/32);
+    if(left){
+     gx+=19*sideL*ease((v-118)/45)*ease((212-v)/27);
+     gx-=8*ease((u-277)/30)*ease((v-151)/32)*ease((225-v)/24);
+    }else{
+     gx-=14*sideL*ease((v-100)/53)*ease((268-v)/51);
+     gx-=9*ease((u-275)/34)*ease((v-191)/47)+18*ease((u-244)/37)*ease((v-242)/26);
+    }
+    c=sample(near,gx,gy);
+   }
+   if(v>265){
+    double su=u+uniform.rib.x()-d[3],sv=max(278,v+uniform.rib.y()-d[4]);
+    int blouse=sample(uniform.im,su,min(553,sv));
+    c=blend(c,blouse,ease((v-265)/16));
+   }
+   if(green(c)>230&&((c>>16)&255)<250)c=0xfff2f6fa;
+   a[j]=c;
+  }return a;}
+ static int green(int c){return c>>8&255;}
+ static boolean at(int i,int k,double x,double y){
+  int u=(int)round(x),v=(int)round(y);
+  return u>=0&&u<468&&v>=0&&v<561&&masks[i][k].m[v*468+u];}
+ static double vote(int i,int k,double x,double y){
+  double sum=0;
+  for(int n=max(0,i-1);n<=min(32,i+1);n++){
+   double dx=k==3||k==4?masks[n][k].mid()-mid[i]:masks[n][k].rib.x()-f[i][3];
+   double dy=k==3||k==4?(masks[n][k].L.y()+masks[n][k].R.y())*.5-f[i][2]:masks[n][k].rib.y()-f[i][4];
+   if(at(n,k,x+dx,y+dy))sum+=n==i?2:1;
+  }return sum;}
+ static int group2(int i,double x,double y){
+  double yaw=(mid[i]-238.5)/51;int s=x<mid[i]?-1:1;
+  double eye=s<0?f[i][0]:f[i][1];
+  double eased=(mid[max(i-1,0)]+2*mid[i]+mid[min(i+1,32)])/4.;
+  if(i>=9&&i<=14){
+   double[] arcX={192.6,199.6,209.8,218.0,225.3,230.0};
+   eased=arcX[i-9];
+  }
+  if(i>=24&&i<=30){
+   double[] arcX={289.0,286.0,278.0,267.6,258.0,251.4,248.5};
+   eased=arcX[i-24];
+  }
+  double lock=236+s*81+.67*(eased-238.5)+s*5*sin((y-81)/51.);
+  double tip=eye+s*(30-11*max(0,s*yaw));
+  if(i>=10&&i<=13||i>=25&&i<=29)tip+=.65*(eased-mid[i]);
+  lock=mix(lock,tip,ease((y-126)/105));
+  double dist=s*(x-lock);
+  double crown=236+yaw*18;
+  double arc=sqrt(max(0,1-pow((y-96)/102,2)));
+  double outer=mix(crown+s*99*arc,lock-s*9,ease((y-21)/129));
+  double wide=(i>=10&&i<=13||i>=25&&i<=29?18:16)*sqrt(ease((y-48)/76))*sqrt(ease((246-y)/66));
+  if(y<246&&y>48&&dist>=-wide&&dist<=wide&&abs(x-eye)>15)return 3;
+  if(y<185&&s*(x-outer)<0)return 2;
+  if(y<233&&y>139&&dist<0&&dist> -39&&s*(x-eye)>10&&vote(i,4,x,y)>=2)return 3;
+  double line=x<235?152:321;
+  double radius=15+16*ease((y-298)/90);
+  if(y>175&&y<550&&abs(x-line)<radius+6&&vote(i,5,x,y)>=2&&y>182+abs(x-line)*1.45)return 4;
+  if(y>198&&y<545&&abs(x-line)<radius*ease((y-198)/64))return 4;
+  return 5;}
+ static int region(int n,int j,int[] a,int[] base,boolean visible){
+  double x=j%W*.6,y=j/W*561./H;
+  int c=a[j];
+  if(y>310&&abs(x-238)<55)return 0;
+  if(y>250&&y<=310&&abs(x-238)<60)return Audit.hair(c)&&green(c)<117&&!Audit.skin(c)?5:0;
+  if(y>127&&y<198&&x>f[n][0]-24&&x<f[n][1]+24){
+   double dx=min(abs(x-f[n][0]),abs(x-f[n][1]));
+   if(dx<21&&y>f[n][2]-13&&y<f[n][2]+11&&(!at(n,0,x,y)||dx<15))return 0;
+   if(y<f[n][2]-5&&at(n,3,x,y)&&Audit.hair(c)&&at(n,0,x,y))return 2;
+  }
+  if(y>206&&y<269&&abs(x-mid[n])<35&&green(c)<40)return 0;
+  if(visible)return 0;
+  return group2(n,x,y);}
+ static void render(int n,int[] a,int[] bare,int[] part,int[][] layers){
+  boolean[] ext=new boolean[N];
+  for(int y=0;y<H;y++)for(int dir:new int[]{1,-1}){
+   int x=dir==1?0:W-1;
+   while(x>=0&&x<W&&green(bare[y*W+x])>=224){ext[y*W+x]=true;x+=dir;}
+  }
+  int[] nearby=part.clone(),srcIndex=new int[N];
+  for(int j=0;j<N;j++)srcIndex[j]=j;
+  for(int step=0;step<41;step++){
+   int[] next=nearby.clone();
+   for(int j=W;j<N-W;j++)if(nearby[j]==0&&ext[j]&&green(a[j])<225){
+    int s=nearby[j-W]!=0?j-W:nearby[j+W]!=0?j+W:nearby[j-1]!=0?j-1:nearby[j+1]!=0?j+1:-1;
+    if(s>=0){next[j]=nearby[s];srcIndex[j]=srcIndex[s];}
+   }
+   nearby=next;
+  }
+  for(int j=0;j<N;j++){
+   int k=part[j],x=j%W,y=j/W;double u=x*.6,v=y*561./H;
+      if(v<275&&green(a[j])>=224&&(a[j]&255)>=227)continue;
+   if(v<275){
+    int guide=masks[n][0].a[(int)v*468+(int)u];
+        if(green(guide)>=229&&(guide&255)>=232)continue;
+    int ix=(int)round((x+.5)*468/W-.5),iy=(int)round((y+.5)*561/H-.5);
+    int target=masks[n][0].a[iy*468+ix];
+    if(green(target)>=229&&(target&255)>=232)continue;
+   }
+   if((n==6||n==22||n==12&&u>284||n==27&&v>253)&&v>138&&v<278&&ext[j]&&Audit.skin(a[j])){
+    bare[j]=a[j];continue;
+   }
+   if(n>=29&&n<=31&&v>60&&v<275&&k==0&&Audit.hair(a[j])&&at(n,0,u,v)&&Audit.skin(bare[j])){
+    double gap=min(abs(u-f[n][0]),abs(u-f[n][1]));
+    if(v<148||v>194||gap>20)k=v<150?2:3;
+   }
+   if(n==12&&v>303){
+    if(v>490&&abs(u-238)>64&&k!=0&&!at(n,0,u,v)&&green(a[j])>97)continue;
+    if(k==0&&at(n,0,u,v)&&Audit.hair(a[j])&&abs(u-238)>56)k=abs(u-238)<115?4:5;
+    if(!at(n,0,u,v)&&!Audit.hair(a[j])&&ext[j])continue;
+   }
+   if(k==0){
+    if(nearby[j]!=0&&v>105&&v<396&&ext[j]&&green(a[j])<225)     {
+      int c=a[srcIndex[j]];
+      layers[5][j]=Audit.hair(c)&&green(c)<94?blend(c,0xff353249,.64):0xff353249;
+     }
+    continue;
+   }
+   layers[k][j]=a[j];
+   if(k==4&&v>170&&v<329&&Audit.skin(bare[j])){layers[k][j]=0;layers[5][j]=a[j];}
+      if(v>99&&v<344&&k!=5&&ext[j])layers[5][j]=a[j];
+   if(k==5&&v>115&&v<270&&!ext[j]&&!(n==12&&v>225&&at(n,0,u,v)&&Audit.hair(a[j]))&&!(n>=29&&n<=31&&v>225&&at(n,0,u,v)&&Audit.hair(a[j]))){
+    if(!at(n,0,u,v)||abs(u-mid[n])<53)layers[5][j]=0;
+    else if(abs(u-mid[n])<96&&v<239){layers[5][j]=0;layers[3][j]=a[j];}
+   }
+         if(v>181&&v<351&&ext[j]&&abs(u-236)>55){
+    double line=u<236?152:321;
+
+    double drift=(mid[n]-238)*.19*ease((326-v)/122);
+    double width=16*sqrt(ease((v-181)/40));
+    if(abs(u-line-drift)<width&&green(a[j])<162)layers[4][j]=a[j];
+   }
+      if(k==3&&v<180){
+    double yaw=(mid[n]-238.5)/51;
+    double width=100-39*ease((v-38)/118);
+    if(abs(u-236-yaw*mix(12,33,ease((v-20)/110)))<width)layers[2][j]=a[j];
+   }
+   if(n>=29&&n<=31&&v>224&&v<275&&at(n,0,u,v)&&Audit.hair(a[j])&&Audit.skin(bare[j]))layers[5][j]=a[j];
+   if(k==3&&v<152&&ext[j])layers[5][j]=a[j];
+   if(k==3&&v>171&&v<220&&abs(u-mid[n])>87&&!ext[j]&&abs(u-236)>81&&!at(n,0,u,v))layers[3][j]=0;
+  }
+ }
+ static void roots(int n,int[] a,int[] bare,int[][] layers){
+  // Return detached fragments under the ear to the back layer.
+  boolean[] seen=new boolean[N];int[] todo=new int[N];
+  for(int j=0;j<N;j++)if(!seen[j]&&layers[3][j]!=0){
+   int z=1;todo[0]=j;seen[j]=true;
+   for(int b=0;b<z;b++)for(int d:new int[]{1,-1,W,-W}){
+    int a0=todo[b]+d;
+    if(a0>=0&&a0<N&&!seen[a0]&&layers[3][a0]!=0){seen[a0]=true;todo[z++]=a0;}
+   }
+   if(z<750&&j/W>255)for(int b=0;b<z;b++){
+    int p=todo[b];layers[5][p]=layers[3][p];layers[3][p]=0;
+   }
+  }
+  for(int side:new int[]{-1,1}){
+   double dest=side<0?152:321;
+   int top=332;
+   int anchor=side<0?1:W-2;
+   while(anchor>0&&anchor<W-1&&green(bare[top*W+anchor])>=224)anchor-=side;
+   double root=anchor*.6+side*4;
+   for(int y=300;y<477;y++){
+    double v=y*561./H;
+    int edge=side<0?1:W-2;
+    while(edge>0&&edge<W-1&&green(bare[y*W+edge])>=224)edge-=side;
+    double line=mix(root,dest,ease((v-192)/43));
+    double radius=10*sqrt(ease((v-183)/20))*(1-ease((v-208)/39));
+    for(int x=max(0,(int)((dest-66)/.6));x<min(W,(int)((dest+66)/.6));x++){
+     int j=y*W+x;
+     double u=x*.6;
+     boolean inside=abs(u-line)<radius&&(side*(x-edge)>=0||v>270);
+     if(!inside&&v>221&&v<299&&abs(u-dest)<14&&side*(x-edge)>=0&&layers[5][j]!=0&&green(layers[5][j])<135)inside=true;
+     if(!inside)continue;
+     if(layers[5][j]!=0&&green(layers[5][j])<152)layers[4][j]=layers[5][j];
+     else if(layers[3][j]!=0&&green(layers[3][j])<144)layers[4][j]=layers[3][j];
+    }
+   }
+  }
+ }
+ static void soften(int[] bare,int[][] layers){
+  // Keep the visible union and smooth only the allocation between long and rear hair.
+  for(int s:new int[]{-1,1}){
+   int[] inner=new int[600],outer=new int[600];
+   for(int y=278;y<565;y++){
+    inner[y]=400;
+    for(int z=30;z<221;z++)if(layers[4][y*W+394+s*z]!=0){
+     inner[y]=min(inner[y],z);outer[y]=z;
+    }
+   }
+   for(int y=294;y<546;y++){
+    double lo=0,hi=0,wt=0;
+    for(int b=-16;b<=16;b++){
+     double w=17-abs(b);
+     if(outer[y+b]>0){lo+=w*inner[y+b];hi+=w*outer[y+b];wt+=w;}
+
+    }
+    if(wt==0||hi==0||outer[y]==0)continue;
+    lo/=wt;hi/=wt;
+    int edge=s<0?1:W-2;
+    while(edge>0&&edge<W-1&&green(bare[y*W+edge])>=224)edge-=s;
+    for(int z=35;z<204;z++){
+     int x=394+s*z,j=y*W+x;
+     if(x<0||x>=W)continue;
+     boolean contact=abs(x-edge)<=2&&y<375;
+     if(layers[4][j]!=0&&(z<lo||z>hi)&&!contact){
+      layers[5][j]=layers[4][j];layers[4][j]=0;
+     }else if(z>=lo&&z<=hi&&layers[4][j]==0&&layers[5][j]!=0&&s*(x-edge)>=0){
+      layers[4][j]=layers[5][j];
+     }
+    }
+   }
+  }
+ }
+ static void retouch(int n,int[] a,int[] bare,int[][] L)throws Exception{
+  if(n<25||n>29)return;
+
+    if(n==26){
+   int[] original=bare.clone();
+   for(int x=0;x<W;x++){
+    double u=(x+.5)*468/W;
+    if(abs(u-236)<58||abs(u-236)>157)continue;
+    int y=480;
+    while(y<603&&green(original[y*W+x])>=224)y++;
+    if(y>=603)continue;
+    double r=abs(u-236); int top=y-(int)round(9*min(1.,min((r-58)/27,(157-r)/19))); if(top==y)continue;
+    for(int b=top;b<y+26;b++){
+     int j=b*W+x;
+     bare[j]=original[(y+(b-top)*26/(y+26-top))*W+x];
+     if(b<=y+2&&green(a[j])>115&&r>75)L[5][j]=0;
+    }
+   }
+  }
+  String prefix="../turn-hair-imagegen-v4/layers/back/";
+  int[] prev=ImageIO.read(new File(prefix+String.format("f%03d.png",3*(n-1)))).getRGB(0,0,W,H,null,0,W);
+  int[] next=ImageIO.read(new File(prefix+String.format("f%03d.png",3*(n+1)))).getRGB(0,0,W,H,null,0,W);
+  for(int j=0;j<N;j++){
+   double u=(j%W+.5)*468/W,v=(j/W+.5)*561/H;
+   int c=a[j],q=(int)v*468+(int)u;
+   boolean guide=masks[n][0].m[q];
+   int ref=masks[n][0].a[q];
+   if(v<276&&((green(c)>=224&&(c&255)>=227)||(green(ref)>=229&&(ref&255)>=232)))continue;
+   boolean other=L[2][j]!=0||L[3][j]!=0||L[4][j]!=0;
+   if((n==26||n==27)&&v>309&&!other&&abs(u-238)<70&&Audit.bow(c)){L[5][j]=0;continue;}
+   if(n==26&&v>302&&!other){
+    if(!guide&&!Audit.hair(c)&&green(c)>135&&green(bare[j])<222)L[5][j]=0;
+    if(guide&&Audit.hair(c)&&abs(u-238)>116&&v<413)L[5][j]=c;
+   }
+   if(n==27&&v>105&&v<275&&guide&&Audit.hair(c)&&Audit.skin(bare[j])&&!other&&L[5][j]==0){
+    if(v>205||v<125)L[5][j]=c;
+   }
+   if(n==27&&v>300&&v<420&&!other&&green(bare[j])<222&&green(c)>150&&!guide&&!Audit.hair(c))L[5][j]=0;
+   // Extend only behind an opaque strand, keeping the visible silhouette fixed.
+   if(!other||!guide||!Audit.hair(c)||v<24||v>331||v>113&&v<210&&abs(u-mid[n])<65)continue;
+   boolean before=prev[j]!=0,after=next[j]!=0;
+   if(before&&after||((n==27||n==28)&&(before||after))){
+    int ink=sample(rear,u*rear.getWidth()/468.,v*rear.getHeight()/561.);
+    if(L[5][j]==0)L[5][j]=Audit.hair(ink)?blend(c,ink,.6):c;
+   }
+  }
+ }
+ static void align(int n,int[] a,int[] bare,int[][] L)throws Exception{
+  if(n==22||n==7||n==0||n==30||n==31){rightSleeve(n,a,bare,L);return;}
+  if(!Set.of(1,2,3,4,5,8,9,29,11,21,10,20,26,13,14,15,16,17,18,19,23,24,25,27,28).contains(n))return;
+  var neck=ImageIO.read(new File((n>=23&&n<=26)?"neck-turn.png":(n==11||n==21)?"chin-left.png":(n==10||n==9)?"neck-left.png":n==1?"neck-start.png":n==29?"neck-final.png":n==28?"neck-return.png":"neck.png"));
+  int[] prev=bare.clone();
+  for(int x=0;x<W;x++){
+   double u=(x+.5)*468/W,r=abs(u-236);
+   if(n!=3&&n!=4&&n!=5&&n!=2&&n!=8&&n!=26&&r>58&&r<160){
+    int y=480;
+    while(y<615&&green(prev[y*W+x])>=224)y++;
+    int shift=(int)round((n==27?10:n==24?8:n==16?7:n==15?7:n==17?5:n==11?8:n==21?6:n==10?6:n==29?6:n==1?3:n==9?4:n==28?3:n==25?8:n==23?6:3)*min(1.,min((r-58)/27,(160-r)/19)));
+    if(y<615&&shift>0){
+     for(int b=y-shift;b<y+32;b++){
+      int j=b*W+x;
+      bare[j]=prev[(y+(b-y+shift)*32/(32+shift))*W+x];
+      if(b<=y+3&&green(a[j])>115&&r>74)L[5][j]=0;
+     }
+    }
+   }
+   for(int y=0;y<H;y++){
+    int j=y*W+x,c=a[j];double v=(y+.5)*561/H;
+    if(n==16&&x>=325&&x<=467&&y>=414&&y<491){
+     double w=min(1.,min((491-y)/17.,(y-414)/12.));
+     if(y>444-abs(x-395)*.54+3){
+      int nc=sample(neck,x*neck.getWidth()/(double)W,y*neck.getHeight()/(double)H);
+      bare[j]=blend(bare[j],nc,w);
+     }
+    }
+    if(n>=23&&n<=26&&x>=318&&x<=470&&y>=386&&y<505&&y>409+.4*(x-370)){
+     double w=min(1.,min((505-y)/24.,(y-409-.4*(x-370))/12.));
+     if(y<472||abs(x-394)<57)
+      bare[j]=blend(bare[j],sample(neck,(x+(n>=23&&n<=26?3*min(1.,max(0.,(393-x)/50.)):0))*neck.getWidth()/(double)W,y*neck.getHeight()/(double)H),w);
+    }
+    if((n>=13&&n<=20||n==1||n==28||n==29)&&n!=16&&x>=318&&x<=470&&y>450-.44*abs(x-395)&&y<471){
+     double w=min(1.,min((471-y)/9.,(y-450+.44*abs(x-395))/12.));
+     bare[j]=blend(bare[j],sample(neck,(x+(n>=23&&n<=26?3*min(1.,max(0.,(393-x)/50.)):0))*neck.getWidth()/(double)W,y*neck.getHeight()/(double)H),w);
+    }
+    if((n==10||n==9&&x>=337&&x<455&&Audit.skin(bare[j]))&&x>=319&&x<483&&y>444-.36*(x-340)&&y<483){
+     double w=min(1.,min((483-y)/12.,(y-444+.36*(x-340))/12.));
+     bare[j]=blend(bare[j],sample(neck,x*neck.getWidth()/(double)W,y*neck.getHeight()/(double)H),w);
+    }
+    if((n==11||n==21)&&x>=225&&x<=550&&y>=352&&y<486){
+     double w=ease((y-352.)/23)*ease((486.-y)/15);
+     bare[j]=blend(bare[j],sample(neck,(n==21?W-x+7:x)*neck.getWidth()/(double)W,(n==21?y-3:y-6)*neck.getHeight()/(double)H),w);
+    }
+    if(L[2][j]!=0||L[3][j]!=0||L[4][j]!=0)continue;
+    if((n==11||n==21)&&x>231&&x<540&&y>373&&y<478){
+     if(Audit.skin(c)&&Audit.skin(bare[j]))L[5][j]=0;
+     if(green(bare[j])>222&&Audit.hair(c))L[5][j]=c;
+    }
+    if((n==25||n==26)&&v>277&&v<360&&r>40&&Audit.hair(c)&&green(c)<114&&!at(n==25?26:25,0,u,v))L[5][j]=c;
+
+    if(n==26&&v>245&&v<295&&r<58&&Audit.skin(c)&&Audit.skin(bare[j]))L[5][j]=0;
+    if((n==26||n==27)&&v>300&&v<402&&r>80&&!Audit.hair(c)&&green(c)>141&&green(bare[j])<222)L[5][j]=0;
+    if(n==10&&v>275&&v<324&&r>25&&r<76&&Audit.hair(c)&&green(c)<120)L[5][j]=c;
+    if((n>=23&&n<=26||(n>=13&&n<=20||n==1||n==28||n==29)&&n!=16)&&x>=318&&x<=466&&y>415&&y<469){
+     // Preserve the visible neck up to the ink contour, behind the front locks.
+
+     if(green(bare[j])>218&&green(c)<228&&(!Audit.skin(c)||n<23||n>26)){
+      int dir=x<390?-1:1;
+      for(int d=0;d<=18;d++){
+       int edge=a[j+d*dir];
+       if(Audit.hair(edge)&&green(edge)<103){L[5][j]=edge;break;}
+      }
+     }
+    }
+    if(n>=23&&n<=26&&x>319&&x<340&&y>409&&y<467&&Audit.skin(c)&&green(bare[j])>221)bare[j]=c;
+    if((n==15||n==17||n>=23&&n<=26||n==18||n==14||n==13||n==19||n==20||n==10||n==1||n==28||n==29)&&v>231&&v<282&&r<43){
+     if(Audit.hair(c)&&green(c)<128)L[5][j]=c;
+     if(Audit.skin(c)&&Audit.skin(bare[j]))L[5][j]=0;
+    }
+    if(n>=23&&n<=25&&x>=442&&x<=518&&y>421&&y<468){
+     // Back hair starts immediately behind the lower edge of the jaw.
+     if(x<464&&y>437&&y>438+.26*(x-450)&&Audit.skin(c)){bare[j]=blend(bare[j],c,min(1.,(x-442)/9.));L[5][j]=0;}
+     if(green(bare[j])>140&&!Audit.skin(bare[j])){
+      for(int d=0;d<=15;d++){
+       int ink=a[j+d*W+min(d,7)];
+       if(Audit.hair(ink)&&green(ink)<107){L[5][j]=ink;break;}
+      }
+     }
+    }
+    if(n==21&&x>411&&x<455&&y>426&&y<459&&Audit.skin(bare[j]))L[5][j]=0;
+    if((n==25||n==26)&&v>265&&v<370&&r>38&&!Audit.hair(c)&&green(c)>146&&at(n==25?26:25,0,u,v)&&L[5][j]!=0){
+     if(green(bare[j])<222)L[5][j]=0;
+    }
+    if((n==21||n==26)&&y>=414&&y<473&&x>424&&x<523&&!Audit.skin(bare[j])&&green(bare[j])>176){
+     for(int d=0;d<=22;d++){
+      int ink=a[j+d*W+min(d,10)];
+      if(Audit.hair(ink)&&green(ink)<112){L[5][j]=ink;break;}
+     }
+    }
+    if(n==26&&x>434&&x<466&&y>437&&y<468&&Audit.skin(c)){
+     bare[j]=blend(bare[j],c,ease((x-434)/13.));L[5][j]=0;
+    }
+    if((n==25||n==26)&&v>115&&v<551&&r>77){
+     boolean here=at(n,0,u,v),then=at(51-n,0,u,v);
+     if(here&&!then&&Audit.hair(c)&&green(c)<131&&green(bare[j])>=221)L[5][j]=c;
+     if(!here&&green(c)>=226&&green(bare[j])>224&&v>275)L[5][j]=0;
+    }
+    if((n==25||n==26)&&u>285&&v>118&&v<275){
+     if(Audit.skin(c)&&Audit.skin(bare[j]))L[5][j]=0;
+     if(Audit.hair(c)&&green(c)<115&&at(n,0,u,v)&&!at(51-n,0,u,v))L[5][j]=c;
+    }
+
+    if((n==24||n==25||n==26||n==29||n==1||n==9||n==28)&&(x>98&&x<183&&y>279&&y<563||x>586&&x<666&&y>361&&y<547)&&green(bare[j])>=224){
+     if(green(c)<220&&(c&255)>green(c)+7)L[5][j]=c;
+     if(green(c)>228)L[5][j]=0;
+    }
+    if((n==25||n==26)&&y>=465&&y<=610&&x>=145&&x<=332&&(x>=296||y>540)){
+     if(Audit.hair(c)&&green(c)<135)L[5][j]=c;
+     if(!Audit.hair(c)&&green(c)>139&&green(c)<225){
+      if(green(bare[j])<222)L[5][j]=0;
+     }
+    }
+    if(n==9&&x>275&&x<340&&y>422&&y<470&&green(bare[j])>207&&!Audit.skin(bare[j])){
+     for(int d=0;d<12;d++)if(Audit.hair(a[j+d*(W-1)])){L[5][j]=a[j+d*(W-1)];break;}
+    }
+    if(n==16&&v>235&&v<278&&r<42&&Audit.hair(c)&&green(c)<128)L[5][j]=c;
+
+   }
+  }
+  if(n==27||n==24){
+   int[] shirt=bare.clone();
+   for(int y=576;y<H;y++){
+    int x=0;
+    while(x<170&&green(shirt[y*W+x])>=224)x++;
+    if(x>=170)continue;
+    int dx=(int)round((n==24?.58:1)*(10+6*ease((y-610)/120.)-12*ease((y-735)/163.))*ease((y-576)/37.));
+    for(int b=x-dx;b<x+65;b++){
+     int j=y*W+b;
+     bare[j]=shirt[y*W+x+(b-x+dx)*65/(65+dx)];
+     if(b<=x+4&&y<665&&!Audit.hair(a[j]))L[5][j]=0;
+    }
+   }
+
+  }
+  rightSleeve(n,a,bare,L);
+ }
+ static void rightSleeve(int n,int[] a,int[] bare,int[][] L){
+  // Isolate the rear strand visible between sleeve and torso from the long side lock.
+  if(n>=17&&n<=22||n==7||n==0||n==25||n==26||n==30||n==31||n==1||n==24||n==2||n==23||n==3||n==4||n==5||n==14||n==15||n==16||n==8||n==10||n==9||n==28||n==29){
+   for(int y=814;y<H;y++){
+    int lo=590,hi=540;
+    int start=544;
+    for(int x=544;x<=588;x++){
+     if(x<588&&(n==8||n==9?green(a[y*W+x])<120:Audit.hair(a[y*W+x])&&green(a[y*W+x])<135))continue;
+     if(x>start&&x-start>hi-lo+1&&x>558){lo=start;hi=x-1;}
+     start=x+1;
+    }
+    for(int x=530;x<629;x++){
+     int j=y*W+x;
+     double limit=(n>=17&&n<=22||n==7||n==0||n==25||n==26||n==30||n==31||n==1||n==24||n==2||n==23||n==3||n==4||n==5)?max(533,560-(y-832)*.42):568-(y-832)*.35; if(n>=17&&n<=22)limit+=7; if(x<limit)continue;
+     L[4][j]=0;
+     boolean ink=y>=844&&x>=lo&&x<=hi;
+     L[5][j]=ink?a[j]:0;
+     if(ink){bare[j]=(x==lo||x==hi)?a[j]:0xfff1f6fa;}else{
+      double w=ease((y-814)/22.)*ease((629-x)/30.)*ease((x-limit)/8.);
+      if(green(bare[j])>222||x>lo-6&&x<hi+6&&y>844)w=1;
+      bare[j]=blend(bare[j],a[j],w);
+     }
+    }
+   }
+  }
+ }
+  static void finish(int n,int[] a,int[] bare,int[][] L)throws Exception{
+  if(!Set.of(1,2,4,5,8,9,10,14,15,16,28,29).contains(n))return;
+  var plate=ImageIO.read(new File("neck-collar.png"));
+  for(int j=0;j<N;j++){
+   int x=j%W,y=j/W;
+   if(n==9&&x>=310&&x<488&&y>=388&&y<540){
+    double w=ease((y-442+.42*(x-327))/11.)*ease((540.-y)/10)*ease((x-310.)/19)*ease((488.-x)/19);
+    bare[j]=blend(bare[j],sample(plate,x*plate.getWidth()/(double)W,y*plate.getHeight()/(double)H),w);
+    if(w>.8&&x>329&&x<465&&y<475){
+     if(Audit.skin(bare[j])&&Audit.skin(a[j]))L[5][j]=0;
+     else if(Audit.hair(a[j])&&green(a[j])<117&&y>418)L[5][j]=a[j];
+    }
+   }
+   if(y>695&&(x<114||x>683)&&green(bare[j])>196&&L[4][j]==0){
+    if(green(a[j])<148&&Audit.hair(a[j])){L[5][j]=a[j];if(n!=4&&n!=5&&n!=14&&n!=9&&n!=10&&n!=15&&n!=16)bare[j]=0xfff1f6fa;}
+    if(green(a[j])>=229&&green(bare[j])>222)L[5][j]=0;
+   }
+   if(L[2][j]!=0||L[3][j]!=0||L[4][j]!=0||L[5][j]!=0)continue;
+   double d=abs(x-400);
+   if((n>=28||n==16||n==15||n==14)&&y>695&&d<85+max(0,y-829)*(n==14||n==15||n==16?.19:.39)){
+    double w=ease((y-695.)/15)*ease((85+max(0,y-829)*(n==14||n==15||n==16?.19:.39)-d)/11);
+    bare[j]=blend(bare[j],a[j],w);
+   }
+   if((n>=28||n==16)&&y>712&&d>316){
+    double w=ease((y-712.)/22)*ease((d-316.)/24);
+    bare[j]=blend(bare[j],a[j],w);
+   }
+  }
+ }
+  static void hem(int n,int[] a,int[] bare,int[][] L){
+  if(n!=8&&(n<17||n>22)&&n!=7&&n!=0&&n!=25&&n!=26&&n!=30&&n!=31&&n!=1&&n!=24&&n!=2&&n!=23&&n!=3&&n!=4&&n!=9&&n!=10&&n!=5&&n!=14)return;
+  // Separate the dark rear lock between the left sleeve and bodice.
+  for(int y=805;y<H;y++){
+   int mid=212+(y-850)/26;
+   int left=mid,right=mid;
+   while(left>188&&green(a[y*W+left])<127)left--;
+   while(right<237&&green(a[y*W+right])<127)right++;
+   for(int x=165;x<236;x++){
+    int j=y*W+x;
+    if(x>217+(y-802)*.20)continue;
+    boolean ink=y>=835&&x>left&&x<right&&right-left>4;
+    L[4][j]=0;
+    L[5][j]=ink?a[j]:0;
+    double w=ease((y-805)/23.)*ease((x-165)/19.)*ease((217+(y-802)*.20-x)/6.);
+    if(ink)bare[j]=0xfff1f6fa;
+    else bare[j]=blend(bare[j],a[j],green(bare[j])>222?1:w);
+   }
+  }
+ }
+  static void refine(int n,int[] a,int[] bare,int[][] L){
+  if(n!=5&&n!=7&&n!=23&&n!=6&&n!=14&&n!=15)return;
+  for(int y=560;y<H;y++)for(int x=0;x<W;x++){
+   int j=y*W+x,c=a[j];
+   if(n==6){
+        double l=218+max(0,y-835)*.11,r=570-max(0,y-835)*.11;
+    boolean side=x<l||x>r;
+        if(y<645)continue;
+    if(y>708&&y<915&&abs(x-395)<64)
+     bare[j]=blend(bare[j],c,ease((y-708)/24.)*ease((64-abs(x-395))/14.));
+    if(y>=915){L[4][j]=L[5][j]=0;bare[j]=c;continue;}
+    if(x>=213&&x<312||x>=480&&x<=586){
+     if((y<835||x>227&&x<559)&&(y>=735||abs(x-395)>112)){
+      if(green(c)<158&&Audit.hair(c)){L[4][j]=c;L[5][j]=0;continue;}
+      if(y>=675&&green(c)>157){L[4][j]=0;continue;} if(y>=675&&x>563&&x<=586&&y<835)continue;
+     }
+    }
+    if(side){
+     boolean dark=green(c)<130&&Audit.hair(c);
+     boolean outer=(x<113||x>685)&&y>710;
+     boolean inner=y>850&&(x>188&&x<225||x>562&&x<591);
+
+          boolean back=(dark||green(c)<179&&outer)&&(outer||inner);
+     if(outer&&(x>=83&&x<113||x>685&&x<700)&&green(c)<95&&!Audit.hair(c))back=false;
+     double w=ease((y-645.)/44);
+     if(x>150&&x<290)w*=ease((l-x)/10.);
+     if(x>530&&x<630)w*=ease((x-r)/10.);
+     if(inner&&green(bare[j])>222)w=1;
+          if(outer&&y>730)w=1;
+     if(y>735&&(x<82||x>702)&&green(c)<215)back=true;
+     if(inner&&green(c)<110&&x>198&&x<218)back=true;
+     if(back)w=1;
+     if(w==0)continue;
+     L[4][j]=0;L[5][j]=back?c:0;
+     bare[j]=back?0xfff1f6fa:blend(bare[j],c,w);
+    }else if(L[4][j]==0&&L[5][j]==0&&abs(x-395)<85){
+     bare[j]=blend(bare[j],c,ease((y-790)/22.)*ease((85.-abs(x-395))/16));
+    }
+   }
+      if((n==5||n==7||n==14||n==15)&&y>=670&&L[4][j]==0&&L[5][j]==0){
+    double r=abs(x-394);
+    if(r>229&&r<286)bare[j]=blend(bare[j],c,ease((y-670)/41.)*ease((r-229)/14.)*ease((286-r)/13.));
+   }
+   if((n==14||n==15)&&y>=740&&y<=919&&(x>=239&&x<=322||x>=476&&x<=544)&&L[5][j]==0){
+    boolean strand=green(c)<124&&Audit.hair(c);
+    if(strand)L[4][j]=c;
+    else if(green(c)>158&&L[4][j]!=0){L[4][j]=0;bare[j]=c;}
+   }
+  }
+ }
+  static void sleeveDetail(int n,int[] a,int[] bare,int[][] L){
+  if(n!=25&&n!=27)return;
+  for(int y=740;y<H;y++)for(int x=0;x<W;x++){
+   int j=y*W+x,c=a[j];
+   if(n==25){
+    if(x>=594&&x<629&&y>=805&&y<902&&green(c)>=229&&(c&255)>=232&&Audit.hair(bare[j])&&L[4][j]==0&&L[5][j]==0){
+     bare[j]=c;
+    }
+    continue;
+   }
+      if(y>=915){bare[j]=c;L[4][j]=0;L[5][j]=0;continue;}
+      if(x<145||x>=650){
+    if(y>740&&(x>=76&&x<117||x>=672&&x<710)){
+     double w=ease((y-740.)/24.)*ease((x<145?117-x:x-672)/18.);
+     if((x>84&&x<692)||green(c)>=220){
+      L[5][j]=0;bare[j]=blend(bare[j],c,w);
+     }else {L[5][j]=c; if(x<80||x>696)bare[j]=0xfff1f6fa;}
+    }
+    continue;
+   }
+      // The long side lock crosses the sleeve mask before curving back inwards.
+   boolean lock=x>=551&&x<584&&y<845&&green(c)<144&&Audit.hair(c);
+   boolean left=x<230;
+   if(!left&&x<550)continue;
+   double edge=left?212+Math.max(0,y-824)*.18:574-Math.max(0,y-824)*.22;
+   double d=left?edge-x:x-edge;
+   if(d<0){if(lock)L[4][j]=c;continue;}
+   double w=ease((y-740.)/44)*ease(d/10.)*ease((left?x-145.:650.-x)/22);
+   boolean rear=y>855&&y<915&&green(c)<134&&Audit.hair(c)&&((x>192&&x<222)||(x>557&&x<590));
+   if(rear){L[4][j]=0;L[5][j]=c;bare[j]=0xfff1f6fa;}
+   else if(w>0){
+    if(y>865&&(L[5][j]!=0||green(bare[j])>223))w=1;
+    L[4][j]=0;L[5][j]=0;bare[j]=blend(bare[j],c,w);
+   }
+   if(lock)L[4][j]=c;
+  }
+ }
+  static boolean alignedShoulder(int n){return n==9||n==10||n>=19&&n<=21||n==23||n==24||n==28||n==31||n==25||n==29||n==26||n==30;}
+  static void registerEdges(int n,int[] a,int[] bare,int[][] L){
+  if(n==5||n==6||n>=2&&n<=4||n==7||n==8||n==12||n==13||alignedShoulder(n)){
+   int[] old=bare.clone();
+   for(int x=88;x<=682;x++){
+    if(x>289&&x<493)continue;
+    for(int y=475;y<709;y++){
+     if((n==23||n==0||n>=2&&n<=4)&&(y>=635||y>590&&green(a[y*W+x])>=229))continue;
+     int j=y*W+x,c=a[j];
+     if(x>=564&&x<=586&&y>=680)continue;
+     double taper=ease((x<300?289-x:x-493)/55.)*ease((x<300?x-118:661-x)/96.);
+     double lift=(n==5?10:n==6?17:0)*taper*ease((y-524.)/32)*ease((674.-y)/44);
+     int dy=(int)lift;
+     bare[j]=blend(old[j+dy*W],old[j+(dy+1)*W],lift-dy);
+     if(L[4][j]!=0)continue;
+     double w=ease((y-475.)/34)*ease((709.-y)/29)*ease((x<300?245-x:x-535)/14.);
+     if(w<=0)continue;
+     if(n==23||n==0||n>=2&&n<=4)w*=ease((635.-y)/43);
+     if((n>=2&&n<=4||n==7||n==8||n==12||n==13||alignedShoulder(n))&&y>=510&&green(c)>150){
+     L[5][j]=0;
+     bare[j]=blend(old[j],c,w*ease((y-510.)/16));
+     continue;
+    }
+    if((n>=2&&n<=4||n==7||n==8||n==12||n==13||alignedShoulder(n))&&y<579&&green(c)<=150&&Audit.hair(c)){L[5][j]=c;continue;}
+     if((Audit.hair(c)&&green(c)<145||green(c)<221&&green(old[j])>227&&y<560)&&y<612){
+      L[5][j]=c;
+
+     }else if(green(c)>165||y>=612){
+      L[5][j]=0;
+      if(y>=535&&green(c)<226)bare[j]=blend(bare[j],c,w*ease((y-535.)/20));
+      if(y>=612&&green(c)>=226&&green(bare[j])>225)bare[j]=blend(bare[j],c,w*ease((y-612.)/24)*ease((x<300?x-88:682-x)/18.));
+     }
+    }
+   }
+  }
+    if(n==22){
+   for(int y=475;y<H;y++)for(int x=14;x<=766;x++){
+    if(x>253&&x<532)continue;
+    int j=y*W+x,c=a[j];
+    boolean left=x<300;
+    double inside=left?x:780-x;
+    boolean between=y>=840&&((x>=193&&x<237)||(x>=555&&x<591));
+    boolean outer=inside<109&&y>=678;
+    boolean above=y<626&&inside<243;
+    if(L[4][j]!=0&&!between&&!outer)continue;
+    if(inside>218&&!between&&y>620&&y<835&&green(c)<125&&Audit.hair(c)){
+     L[4][j]=c;L[5][j]=0;continue;
+    }
+    double w=ease((y-475.)/34)*ease((left?254-x:x-531)/18.);
+    if(w<=0)continue;
+    boolean rear=(between||outer||above)&&(Audit.hair(c)&&green(c)<144||green(c)<218&&green(bare[j])>224||inside<86&&green(c)<225);
+    if(rear){
+     L[4][j]=0;L[5][j]=c;
+     if(between||outer||green(bare[j])>215)bare[j]=0xfff1f6fa;
+    }else if(y>534||green(c)>215){
+     if(between||outer)L[4][j]=0;
+     L[5][j]=0;
+     if(inside>220&&!between&&y>621)w*=ease((242.-inside)/18.);
+     if((above||outer)&&green(c)>225&&green(bare[j])>225)continue;
+     if(inside>218&&y<835&&green(c)<145)continue;
+     bare[j]=blend(bare[j],c,w);
+    }
+   }
+  }
+  if(n==0||n>=23&&n<=29||n>=5&&n<=8||n==12||n==13||alignedShoulder(n)){
+   for(int y=490;y<810;y++)for(int x=286;x<=512;x++){
+    int j=y*W+x,c=a[j];
+    if(L[4][j]!=0||L[5][j]!=0)continue;
+    if((n==22||n==0||n>=5&&n<=8||n==12||n==13||alignedShoulder(n)||n==23||n==24||n==25||n==29)&&Audit.hair(c)&&green(c)<130&&y<562&&(x<324||x>474))continue;
+    double w=ease((y-490.)/14)*ease((810.-y)/38)*ease((x-286.)/12)*ease((512.-x)/12);
+    bare[j]=blend(bare[j],c,w);
+   }
+  }
+ }
+  static void recoverShirt(int n,int[] a,int[] bare,int[][] L)throws Exception {
+  var shirt=ImageIO.read(new File(String.format("../turn-hair-imagegen-v21/bare/f%03d.png",n*3)));
+  for(int y=475;y<(n==5?709:H);y++)for(int x=0;x<W;x++){
+   if(x>289&&x<493)continue;
+   int j=y*W+x;
+   boolean left=x<300;
+   double d=left?x:780-x;
+   double shoulder=ease((d-101.)/47)*ease((left?285.-x:x-495.)/48);
+   double lift=(n==5?13:10)*shoulder*ease((y-491.)/38)*ease((670.-y)/56);
+   double side=ease((153.-d)/42.)*ease((y-573.)/86);
+   double dx=(n==5?(left?-2.:4.):(left?1.:0.))*side;
+   double w=max(ease((139.-d)/21.),ease((657.-y)/43.));
+   if(d>213&&y<834)w=max(w,ease((d-213)/13.)*ease((834.-y)/30));
+   w*=ease((left?287.-x:x-495.)/30.);
+   if(w<=0)continue;
+   int src=sample(shirt,max(0.,min(W-1.01,x+dx)),min(H-1.01,y+lift));
+      if(n==22&&left&&d<140&&y>580&&green(a[j])<165&&L[5][j]==0&&L[4][j]==0&&green(bare[j])<227)L[5][j]=bare[j];
+   if(L[5][j]==0&&L[4][j]==0){
+    if(green(a[j])>=229&&(a[j]&255)>=232){
+     if(green(bare[j])<210&&d<190)bare[j]=a[j];
+     continue;
+    }
+    if((n==5&&d<165&&green(a[j])<180&&(green(bare[j])<225||green(src)<180))||(n==22&&green(src)>226&&green(bare[j])<210&&d<155&&y<670&&green(a[j])<150)){
+     L[5][j]=bare[j];
+    }else continue;
+   }
+   bare[j]=blend(bare[j],src,w);
+  }
+ }
+  static void sleeveUnderHair(int[] a,int[] bare,int[][] L){
+   int[] old=bare.clone();
+   for(int y=535;y<910;y++)for(int x=55;x<W-55;x++){
+    int d=min(x,W-1-x),j=y*W+x;
+    if(d>=(y<615?230:145))continue;
+    int ink=0,deep=old[j];
+    for(int k=-1;k<=1;k++)for(int h=-1;h<=1;h++){
+     int p=old[j+k*W+h];
+     if(green(p)<160)ink++;
+     if(green(p)<green(deep))deep=p;
+    }
+    if(green(old[j])<160||green(old[j])>208||ink<1||ink>4)continue;
+    if(L[4][j]==0&&L[5][j]==0){
+     if(green(a[j])>=170||!Audit.hair(a[j]))continue;
+     L[5][j]=old[j];
+    }
+    bare[j]=blend(old[j],deep,.58);
+   }
+  }
+  static void shoulderGuide(int n,int[] a,int[] bare,int[][] L)throws Exception{
+   if(n!=2&&n!=3&&n!=4&&n!=7&&n!=8&&n!=12&&n!=13&&!alignedShoulder(n))return;
+   var donor=ImageIO.read(new File(String.format("../turn-hair-imagegen-v21/bare/f%03d.png",n*3)));
+   for(int y=476;y<821;y++)for(int x=76;x<703;x++){
+    int d=min(x,W-1-x),j=y*W+x,c=a[j];
+    if(d>239||L[4][j]!=0)continue;
+    if(y<600&&d>104&&d<235&&green(c)<155&&Audit.hair(c)){
+     L[5][j]=c;
+     if(n!=6&&green(donor.getRGB(x,y))>226)bare[j]=donor.getRGB(x,y);
+     continue;
+    }
+    if(n==23||n==0||n>=2&&n<=4||y<590||L[5][j]!=0||d<110||d>217)continue;
+    if(green(c)<135&&Audit.hair(c)&&green(bare[j])>221)continue;
+    double w=ease((d-110.)/15)*ease((218.-d)/18)*ease((y-590.)/24)*ease((821.-y)/29);
+    bare[j]=blend(bare[j],c,w);
+   }
+   for(int y=480;y<599;y++)for(int x=102;x<678;x++){
+    int j=y*W+x,d=min(x,W-1-x),base=donor.getRGB(x,y);
+    if(d>=266||green(base)<229)continue;
+    if(n>=2&&n<=4||n==12||alignedShoulder(n)){
+     if(L[4][j]!=0){bare[j]=base;continue;}
+     if(green(a[j])>=229){
+      L[5][j]=0;bare[j]=base;
+     }else if(Audit.hair(a[j])||green(a[j])<155||y<523||d<181&&y<599||green(base)>=232&&green(a[j])<210||L[5][j]!=0){
+      L[5][j]=a[j];bare[j]=base;
+     }else bare[j]=a[j];
+     continue;
+    }
+    if(L[4][j]==0&&L[5][j]==0&&green(a[j])<229&&green(bare[j])<238)L[5][j]=bare[j];
+    if(L[4][j]!=0||L[5][j]!=0||green(a[j])>228)bare[j]=base;
+   }
+   if(n==2||n==3||alignedShoulder(n)){
+    for(int x=122;x<658;x++){
+     int d=min(x,W-1-x);
+     if(d<159||d>275)continue;
+     int boundary=0;
+     for(int y=505;y<598;y++){
+      int j=y*W+x;
+      if(green(a[j])>=158&&green(a[j])<228&&green(a[j+W])>150&&green(a[j+W])<228&&green(a[j-W])<158){boundary=y;break;}
+     }
+     if(boundary==0)continue;
+     for(int y=boundary-19;y<boundary+24;y++){
+      int j=y*W+x;
+      if(y<boundary){
+       if(L[4][j]==0&&green(a[j])<158)L[5][j]=a[j];
+       if(L[4][j]!=0||L[5][j]!=0)bare[j]=donor.getRGB(x,y);
+      }else{
+       if(green(a[j])<150&&L[4][j]!=0)continue;
+       if(green(a[j])<150&&green(donor.getRGB(x,y))>228){L[5][j]=a[j];bare[j]=donor.getRGB(x,y);continue;}
+       if(y>boundary+12&&green(a[j])<125)continue;
+       L[4][j]=L[5][j]=0;
+       bare[j]=blend(bare[j],a[j],ease((boundary+24.-y)/9));
+      }
+     }
+    }
+   }
+   if(n==2||n==3||alignedShoulder(n))for(int y=476;y<598;y++)for(int x=105;x<675;x++){
+    int j=y*W+x,d=min(x,W-1-x),bg=donor.getRGB(x,y);
+    if(d>269||green(bg)<232||green(bare[j])>=229)continue;
+    if(L[4][j]==0&&L[5][j]==0&&green(a[j])<229)L[5][j]=a[j];
+    bare[j]=bg;
+   }
+   if(n>=2&&n<=4)return;
+   for(int y=757;y<H;y++)for(int x=319;x<=473;x++){
+    int j=y*W+x;
+    if(L[4][j]!=0||L[5][j]!=0)continue;
+    double w=ease((y-757.)/16)*ease((x-319.)/24)*ease((473.-x)/24);
+    bare[j]=blend(bare[j],a[j],w);
+   }
+  }
+  static void jacketEdge(int n,int[] a,int[] bare,int[][] L){
+   if(n!=12&&n!=13)return;
+   for(int y=710;y<H;y++)for(int x=534;x<640;x++){
+    int j=y*W+x,c=a[j];
+    if(L[4][j]!=0)continue;
+    double w=ease((x-534.)/22)*ease((640.-x)/25)*ease((y-710.)/65);
+    if(w<=0)continue;
+    if(y>=832&&x>=550&&x<601&&green(c)<130&&Audit.hair(c)){
+     L[5][j]=c;
+    }else if(L[5][j]==0||x>=550&&x<606&&y>802){
+     if(green(c)>144||x>=568)L[5][j]=0;
+     if(L[5][j]==0)bare[j]=blend(bare[j],c,w);
+    }
+   }
+  }
+  static void separateSleeve(int n,int[] a,int[] bare,int[][] L)throws Exception{
+   if(n!=12&&n!=13)return;
+   var donor=ImageIO.read(new File(String.format("../turn-hair-imagegen-v21/bare/f%03d.png",n*3)));
+   int peak=n==13?858:856;
+   double tip=n==13?571:570;
+   for(int y=790;y<H;y++){
+    double left=tip-(y-peak)*(y<peak?.315:.27);
+    double right=tip+max(0,y-peak)*.167;
+    for(int x=545;x<=605;x++){
+     int j=y*W+x;
+     if(y<=peak+5&&x<left-6&&(L[4][j]!=0||L[5][j]!=0||green(a[j])<150&&Audit.hair(a[j]))){
+      if(L[4][j]==0&&L[5][j]==0)L[5][j]=a[j];
+      bare[j]=donor.getRGB(x,y);continue;
+     }
+     if(L[4][j]!=0&&y<peak+5)continue;
+     if(y>peak+5&&x>left+1.7&&x<right-1.7&&green(a[j])<125){
+      bare[j]=0xfff1f6fa;if(L[4][j]==0)L[5][j]=a[j];continue;
+     }
+     if(abs(x-left)<7||y>peak&&abs(x-right)<6){
+      bare[j]=a[j];L[5][j]=0;
+     }
+    }
+   }
+  }
+  static void sleeveHighlight(int n,int[] a,int[] bare,int[][] L){
+   if(n!=4&&n!=21)return;
+   for(int y=729;y<=897;y++)for(int x=587;x<=667;x++){
+    int j=y*W+x;
+    if(L[4][j]!=0||L[5][j]!=0)continue;
+    double w=ease((x-587.)/19)*ease((667.-x)/19)*ease((y-729.)/44)*ease((897.-y)/42);
+    bare[j]=blend(bare[j],a[j],w);
+   }
+  }
+  static void outerSleeve(int n,int[] a,int[] bare,int[][] L){
+   if(n!=9&&n!=10&&n!=19&&n!=21&&n!=23&&n!=24&&n!=28&&n!=31&&n!=25&&n!=29&&n!=26&&n!=30)return;
+
+   for(int y=583;y<H;y++)for(int side=0;side<2;side++){
+    int edge=0,run=0;
+    for(int d=60;d<=169;d++){
+     int x=side==0?d:W-1-d;
+     int c=green(a[y*W+x]);
+     run=c>=149&&c<229?run+1:0;
+     if(run==5){edge=d-5;break;}
+    }
+    if(edge==0)continue;
+    for(int d=0;d<157;d++){
+     int x=side==0?d:W-1-d,j=y*W+x,c=a[j];
+     if(L[4][j]!=0)continue;
+     double w=ease((157.-d)/18)*ease((y-583.)/23);
+       if(n==23)w*=ease((edge+24.-d)/20);
+     if(d<edge&&green(c)<245){
+      L[5][j]=c;
+      bare[j]=0xfff1f6fa;
+     }else if(d<edge||y>=605||d<=edge+5){
+      L[5][j]=0;
+      bare[j]=d<=edge+2?c:blend(bare[j],c,w);
+     }
+    }
+   }
+  }
+  // Left jacket outline in the reference. Anchors every two rows from y=574 to 600.
+  static void shoulderJoin(int n,int[] a,int[] bare,int[][] L){
+   int[] anchors=switch(n){
+
+    case 9 -> new int[]{146,142,139,137,135,133,131,130,129,128,126,125,124,123};
+    case 10 -> new int[]{159,153,149,145,142,140,137,135,133,131,129,128,127,126};
+    case 19 -> new int[]{156,152,148,145,142,140,138,136,135,134,133,132,131,130};
+    case 21 -> new int[]{146,142,139,137,135,133,131,130,129,127,126,125,124,123};
+    case 23 -> new int[]{149,144,140,137,135,132,130,129,128,126,125,124,123,122};
+    case 31 -> new int[]{151,147,144,141,139,136,135,133,132,130,129,127,126,125};
+    default -> null;
+   };
+   if(anchors==null)return;
+
+   for(int y=574;y<600;y++){
+    int k=(y-574)/2,edge=(y%2==0)?anchors[k]:(anchors[k]+anchors[k+1])/2;
+    int best=edge;
+    for(int x=edge-1;x<=edge+1;x++)
+     if(green(a[y*W+x])<green(a[y*W+best]))best=x;
+    for(int x=111;x<177;x++){
+     int j=y*W+x;
+     if(x<best){bare[j]=green(a[j])>=245?a[j]:0xfff1f6fa;L[5][j]=green(a[j])<245?a[j]:0;}
+     else {bare[j]=a[j];L[5][j]=0;}
+
+    }
+   }
+  }
+  static void restingShoulder(int n,int[] a,int[] bare,int[][] L){
+   if(n!=0)return;
+   for(int y=476;y<H;y++)for(int x=0;x<W;x++){
+    int d=min(x,W-1-x),j=y*W+x;
+    if(d>262||L[4][j]!=0||y>=635&&d>119)continue;
+    int c=a[j];
+    if(y>=635){
+     if(green(bare[j])>=229||L[5][j]!=0||green(c)<145&&y>690){
+      if(green(c)<229)L[5][j]=c;
+      else if(green(bare[j])>=229)L[5][j]=0;
+     }
+    }else if(green(c)<144&&green(bare[j])>=205&&y<595){
+     L[5][j]=c;
+    }else if(green(c)>=152&&L[5][j]!=0){
+     if(green(c)>=229)L[5][j]=0;
+     else L[5][j]=c;
+    }
+   }
+  }
+  static void rightJoin(int n,int[] a,int[] bare,int[][] L){
+   if(n!=23&&n!=31)return;
+   int[] edge=n==23?new int[]{147,143,139,136,134,132,130,128,127,126,125,124,123,122}
+                   :new int[]{142,139,136,133,131,130,128,127,125,124,123,122,121,120};
+   for(int y=574;y<600;y++){
+    int k=(y-574)/2,d=y%2==0?edge[k]:(edge[k]+edge[k+1])/2;
+    int center=y*W+W-1-d;
+    int best=center;
+    for(int j=center-1;j<=center+1;j++)if(green(a[j])<green(a[best]))best=j;
+    for(int x=111;x<177;x++){
+     int j=y*W+W-1-x;
+     if(j>best&&green(a[j])<245){bare[j]=0xfff1f6fa;L[5][j]=a[j];}
+     else {bare[j]=a[j];L[5][j]=0;}
+    }
+   }
+  }
+  static void shoulderSeam(int n,int[] a,int[] bare,int[][] L){
+   if(n!=23&&n!=24&&n!=28&&n!=31&&n!=25&&n!=29&&n!=26&&n!=30)return;
+   for(int x=105;x<W-105;x++){
+    int d=min(x,W-1-x);
+    if(d>245)continue;
+    for(int y=513;y<=575;y++){
+     int j=y*W+x;
+     if(L[4][j]!=0||L[4][j-2*W]!=0)continue;
+     if(green(a[j])<158||green(a[j])>=229||green(a[j-W])>=158||green(a[j-2*W])>=130||green(a[j+W])<155)continue;
+     for(int k=-1;k<=7;k++){
+      int p=j+k*W;
+      if(L[4][p]==0){bare[p]=a[p];L[5][p]=0;}
+     }
+     break;
+    }
+    if(n==23&&d<177)for(int y=600;y<635;y++){
+     int j=y*W+x;
+     if(L[4][j]!=0||L[5][j]!=0)continue;
+     bare[j]=blend(bare[j],a[j],ease((635.-y)/21)*ease((177.-d)/14));
+    }
+   }
+  }
+  static void lowerShirt(int n,int[] a,int[] bare,int[][] L){
+   if(n!=22&&n!=23&&n!=24&&n!=28&&n!=25&&n!=29&&n!=26&&n!=30)return;
+   for(int y=641;y<H;y++)for(int x=130;x<650;x++){
+    int j=y*W+x,d=min(x,W-1-x);
+    if(L[4][j]!=0||L[5][j]!=0)continue;
+    boolean center=x>316&&x<472;
+    if(!center&&(d>221||n==22||n==24||n==28))continue;
+    if(!center&&green(a[j])<135&&Audit.hair(a[j])&&green(bare[j])>225)continue;
+    double w=center?ease((y-742.)/31)*ease((x-316.)/22)*ease((472.-x)/22)
+                   :ease((y-641.)/37)*ease((d-130.)/18)*ease((222.-d)/19);
+    bare[j]=blend(bare[j],a[j],w);
+   }
+  }
+  static void rejoin(int n,int[] a,int[] bare,int[][] L){
+   if(n==24||n==28||n==25||n==29||n==26||n==30){
+    for(int y=476;y<578;y++)for(int x=104;x<250;x++){
+     int j=y*W+x;
+     if(x<146+(576-y)*.37&&L[4][j]==0&&green(a[j])<245&&green(bare[j])<229){
+      L[5][j]=a[j];bare[j]=0xfff1f6fa;
+     }
+    }
+   }
+   if(n!=31)return;
+   // Follow the existing right jaw edge into the collar without moving the chin.
+   for(int y=438;y<512;y++)for(int x=335;x<472;x++){
+    int j=y*W+x,c=a[j];
+    if(L[4][j]!=0)continue;
+    double w=ease((y-449.)/17)*ease((512.-y)/23)*ease((x-335.)/13)*ease((472.-x)/12);
+    if(y<465&&x>426){
+     int edge=(int)round(441.+12*ease((y-443.)/22));
+     if(x>=edge&&x<458){
+      if(L[5][j]==0||green(L[5][j])>125)L[5][j]=a[y*W+458];
+      bare[j]=0xfff1f6fa;
+     }else if(x<edge&&y>=444){
+      L[5][j]=0;
+      double t=ease((y-444.)/14);
+      int shade=blend(bare[y*W+426],a[y*W+min(x,449)],t);
+      bare[j]=blend(bare[j],shade,ease((x-426.)/11)*ease((y-444.)/5));
+     }
+    }else if(w>0){
+     if((x<351||x>451)&&Audit.hair(c)&&green(c)<145)L[5][j]=c;
+     else if(x>=338&&x<467){
+      if(w>.5)L[5][j]=0;
+      if(L[5][j]==0)bare[j]=blend(bare[j],c,w);
+     }
+    }
+   }
+   // Anchor below the existing jaw. Match the collar at the lower end.
+   for(int y=418;y<475;y++){
+    int edge=(int)round(449+3*ease((y-418.)/23));
+    for(int x=427;x<465;x++){
+     int j=y*W+x;
+     if(L[4][j]!=0||x<447-(y-418)*1.27)continue;
+     if(x>=edge){
+      L[5][j]=a[y*W+max(y<435?467:455,x)];
+      bare[j]=0xfff1f6fa;
+     }else{
+      L[5][j]=0;
+      int shade=a[max(441,min(461,y+6))*W+min(450,x)];
+      double w=ease((x-427.)/10);
+      if(y<439)w*=ease((x-446+(y-418)*1.27)/3);
+      bare[j]=blend(bare[j],shade,w);
+      if(x==edge-1)bare[j]=blend(shade,a[y*W+467],.48);
+     }
+    }
+   }
+   for(int y=801;y<H;y++)for(int x=252;x<368;x++){
+    int j=y*W+x;
+    if(L[4][j]==0&&L[5][j]==0&&green(a[j])>=96)
+     bare[j]=blend(bare[j],a[j],ease((y-801.)/18)*ease((x-252.)/18)*ease((368.-x)/18));
+   }
+   // Keep the short lock fixed and continue the ear shadow under its tip.
+   for(int y=346;y<=355;y++)for(int x=506;x<521;x++){
+    int j=y*W+x;
+    if(L[4][j]!=0||L[3][j]!=0||L[2][j]!=0||L[5][j]!=0)continue;
+    double t=ease((y-346.)/6)*ease((x-506.)/3)*ease((521.-x)/4);
+    bare[j]=blend(bare[j],a[j],t);
+   }
+   // Preserve the jaw tip. Blend the reference contour into the existing neck.
+   for(int y=355;y<=419;y++){
+    int row=y*W, edge=447;
+    while(edge<515&&L[5][row+edge]==0)edge++;
+    if(edge>=515)continue;
+    int ref=edge-5;
+    while(ref<edge+12&&green(a[row+ref])>=135)ref++;
+    double w=ease((y-355.)/7)*ease((419.-y)/20);
+    if(ref>=edge+12||w==0)continue;
+    double shift=(ref-edge+1)*(1-w);
+    for(int x=edge-16;x<=max(edge,ref)+3;x++){
+     int j=row+x;
+     if(L[4][j]!=0||L[3][j]!=0||L[2][j]!=0)continue;
+     int sample=x+(int)floor(shift);
+     int c=blend(a[row+sample],a[row+sample+1],shift-floor(shift));
+     double t=min(1,w*5)*ease((x-edge+16.)/10);
+     c=blend(L[5][j]!=0?L[5][j]:bare[j],c,t);
+     if(x>=ref-shift-.5)L[5][j]=c;
+     else{bare[j]=c;L[5][j]=0;}
+    }
+   }
+
+  }
+ public static void main(String[] args)throws Exception{
+  rear=ImageIO.read(new File("rear.png"));near=ImageIO.read(new File("near.png"));turns=ImageIO.read(new File("turns.png"));head=ImageIO.read(new File("base.png"));
+  for(int i=0;i<33;i++){
+   String name=String.format("f%03d.png",i*3);
+   var p=masks[i];p[0]=new Audit.Pic("../turn-hair-v1/full/"+name,0);
+   for(int k=1;k<=6;k++)p[k]=new Audit.Pic(v1+Audit.dirs[k].substring(3)+"/"+name,k);
+   mid[i]=p[0].mid();
+   f[i]=new double[]{p[0].L.x(),p[0].R.x(),(p[0].L.y()+p[0].R.y())*.5,p[0].rib.x(),p[0].rib.y()};
+  }
+  try(var log=new PrintWriter("stack.csv")){
+   log.println("frame,bangs,short,long,back,changesVsGuide,stackRGBDiff");
+   for(int i=0;i<=32;i++){
+    int n=i==32?0:i;
+    String file=String.format("f%03d",i*3);if(args.length>0&&!Set.of(26,30,31).contains(i))continue;
+    var src=ImageIO.read(new File("../turn-hair-v1/full/"+file+".png"));int[] a=src.getRGB(0,0,W,H,null,0,W);
+    int[] bare=baseLayer(n),part=new int[N];int[][] layers=new int[6][N];int[] count=new int[6];
+    var old=ImageIO.read(new File("../turn-hair-v1/layers/visible/"+file+".png"));
+    for(int j=0;j<N;j++){
+     int x=j%W,y=j/W;double u=x*.6,v=y*561./H;
+     int k=region(n,j,a,bare,(old.getRGB(x,y)>>>24)!=0);
+     part[j]=k;count[k]++;
+    }
+    render(n,a,bare,part,layers);roots(n,a,bare,layers);soften(bare,layers);retouch(n,a,bare,layers);align(n,a,bare,layers);finish(n,a,bare,layers);hem(n,a,bare,layers);refine(n,a,bare,layers);sleeveDetail(n,a,bare,layers);registerEdges(n,a,bare,layers);if(n==5||n==22)recoverShirt(n,a,bare,layers);if(n==22)sleeveUnderHair(a,bare,layers);shoulderGuide(n,a,bare,layers);jacketEdge(n,a,bare,layers);separateSleeve(n,a,bare,layers);sleeveHighlight(n,a,bare,layers);outerSleeve(n,a,bare,layers);shoulderJoin(n,a,bare,layers);restingShoulder(n,a,bare,layers);rightJoin(n,a,bare,layers);shoulderSeam(n,a,bare,layers);lowerShirt(n,a,bare,layers);rejoin(n,a,bare,layers);save("full",file,a);save("bare",file,bare);
+    for(int k=2;k<=5;k++){save("layers/"+parts[k],file,layers[k]);
+     var solo=bare.clone();for(int j=0;j<N;j++)if(layers[k][j]!=0)solo[j]=layers[k][j];save(parts[k],file,solo);}
+    int[] stack=ImageIO.read(new File("bare/"+file+".png")).getRGB(0,0,W,H,null,0,W);
+    for(int k=5;k>=2;k--){var layer=ImageIO.read(new File("layers/"+parts[k]+"/"+file+".png")).getRGB(0,0,W,H,null,0,W);
+     for(int j=0;j<N;j++)if(layer[j]!=0)stack[j]=layer[j];}
+    save("composite",file,stack);int errors=0;for(int j=0;j<N;j++)if(stack[j]!=a[j])errors++;
+    for(int k=2;k<=5;k++){count[k]=0;for(int c:layers[k])if(c!=0)count[k]++;}
+    log.printf("%d,%d,%d,%d,%d,%d,%d%n",i*3,count[2],count[3],count[4],count[5],Arrays.equals(a,ImageIO.read(new File("full/"+file+".png")).getRGB(0,0,W,H,null,0,W))?0:1,errors);
+   }
+  }
+ }
+}

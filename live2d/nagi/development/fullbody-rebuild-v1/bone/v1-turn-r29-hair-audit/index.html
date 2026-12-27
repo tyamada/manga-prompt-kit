@@ -1,0 +1,45 @@
+<!doctype html><html lang="ja"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>凪 ｜ 改訂29　髪の原画比較</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;padding:18px;max-width:1280px;background:#101927;color:#e0eaf6;font:15px/1.65 system-ui,sans-serif}
+h1{font-size:23px;margin:0}small,p{color:#b6c9df}a{color:#7bded3}nav{display:flex;gap:9px;flex-wrap:wrap;align-items:center;margin:13px 0}button,select{background:#263851;color:white;border:1px solid #566986;padding:8px;border-radius:5px}button{cursor:pointer}input{accent-color:#68d7c9}#frames{flex:1;min-width:130px}
+canvas{width:100%;background:#eff5fa;display:block}section{display:grid;grid-template-columns:1fr 1fr;gap:6px;text-align:center}#stats{padding:12px;background:#1c2c43;margin:12px 0}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px}th,td{padding:6px 9px;border-bottom:1px solid #2b4059;white-space:nowrap}td:first-child,th:first-child{text-align:left}tbody tr:hover,.sel{background:#235659}tbody tr{cursor:pointer}.hot{color:#ffbf83}#scroll{overflow:auto}
+</style>
+<h1>瀬尾凪　髪の原画比較</h1>
+<small>顔の左右往復　／　改訂29　／　同時刻の原画35コマ　　<a href="README.md">測定方法</a>　<a href="measure.csv">全測定値</a></small>
+<nav><button id="prev">前</button><input id="frames" type="range" min="0" max="34"><button id="next">次</button><select id="time"></select></nav>
+<nav><select id="part"></select><label><input id="mark" type="checkbox" checked>選択範囲を表示</label><label><input id="zoom" type="checkbox" checked>拡大</label><span style="color:#75dcd2">■ 本体</span><span style="color:#ffb76f">■ 補完</span></nav>
+<section><div>正面原画<canvas id="art"></canvas></div><div>Cubism Editor<canvas id="live"></canvas></div></section>
+<div id="stats"></div>
+<p>左右は画面基準。行を選ぶとモデル上の可視範囲を両画像の同じ位置に表示します。原画に独立したパーツ境界はありません。待機両端は分割メッシュの投影による推定範囲です。</p>
+<div id="scroll"><table><thead><tr><th>パーツ</th><th>外縁差 px</th><th>内部線差 px</th><th>原画で髪以外 %</th><th>明度差</th><th>RGB差</th><th>近傍差</th><th>明部差 pt</th></tr></thead><tbody id="list"></tbody></table></div>
+<p>明度・明部差はモデルから原画を引いた値。近傍差は原画の半径2 px以内で最も近い色との比較。橙色の値は外縁・内部線2 px以上、髪以外20%以上、明度差8以上、RGB差15以上、近傍差6以上、明部差10ポイント以上を示す確認の目安です。欠測と少数標本は「—」。</p>
+<script src="data.js"></script><script src="masks.js"></script><script>
+const el=id=>document.getElementById(id),names={BackInner:'後ろ髪 内側',BackCore:'後ろ髪 中央',SideBack:'側面の後ろ髪',SideBackLow:'側面の後ろ髪 下部',BackWisp:'後ろ髪 外側の細束',BackWispLow:'後ろ髪 外側の毛先',LongRoot:'長い横髪 根元',LongSide:'長い横髪 本体',LongFork:'長い横髪 分岐',Crown:'頭頂',CrownTop:'つむじ',ShortRoot:'短い横髪 根元',ShortEar:'短い横髪 耳前',ShortSide:'短い横髪 本体',Temple:'こめかみ',BangOuter:'前髪 外側',BangTemple:'前髪 こめかみ側',BangSweep:'前髪 流し',BangNeedle:'前髪 細い毛先',BangFine:'前髪 細束',BangLong:'前髪 中央の長い束'}
+function name(p){let [,a,s]=p.split('_');return a?names[a]+({R:'・左',L:'・右',C:''}[s]):'共通の補完層'}
+const frames=Object.keys(masks).map(Number),pic=new Image(),overlay=document.createElement('canvas')
+overlay.width=960;overlay.height=1260
+summary.forEach((r,i)=>el('part').add(new Option(name(r.part)+'　'+r.part,i)))
+frames.forEach((f,i)=>el('time').add(new Option((f/30).toFixed(3)+' 秒　F'+f+'　'+rows[i*41].art,i)))
+let pos=frames.indexOf(64),part=8
+function render(){
+ let f=frames[pos],all=rows.slice(pos*41,pos*41+41),r=all[part]
+ el('part').value=part;el('time').value=el('frames').value=pos
+ let map=overlay.getContext('2d');map.clearRect(0,0,960,1260)
+ if(el('mark').checked)for(let a=masks[f],j=0;j<a.length;j+=3)if((a[j+2]&63)==part+1){map.fillStyle=a[j+2]>63?'#ff96299a':'#00dcca80';map.fillRect(a[j]%960,Math.floor(a[j]/960),a[j+1],1)}
+ let zoom=el('zoom').checked&&r.pixels,w=zoom?Math.min(960,Math.max(235,r.right-r.left+88,(r.bottom-r.top+65)*.88)):960,h=zoom?Math.min(1260,w/.88):1260
+ let x=zoom?Math.min(960-w,Math.max(0,(r.left+r.right-w)/2)):0,y=zoom?Math.min(1260-h,Math.max(0,(r.top+r.bottom-h)/2)):0
+ for(let [k,id] of ['art','live'].entries()){
+ let c=el(id);c.width=w;c.height=h;let g=c.getContext('2d');g.drawImage(pic,x+960*k,y,w,h,0,0,w,h);g.drawImage(overlay,x,y,w,h,0,0,w,h)
+ }
+ let values=r.commonN>=90?'明度 '+r.artY.toFixed(1)+' → '+r.modelY.toFixed(1)+'　RGBの変化 '+[r.dR,r.dG,r.dB].map(x=>x.toFixed(1)).join(' / '):'色の標本不足'
+ el('stats').textContent=name(r.part)+'　｜　'+values+'　｜　可視面積 '+(r.pixels/9).toFixed(1)+' px²　補完層 '+(r.fill/9).toFixed(1)+' px²'
+ el('list').innerHTML=all.map((v,i)=>'<tr class="'+(i==part?'sel':'')+'" onclick="choose('+i+')"><td>'+name(v.part)+'</td>'+[v.outerN>=12?v.outerPx:null,v.innerN>=12?v.innerPx:null,v.pixels>=90?v.nonHairPct:null,...['dY','rgbMAE','nearMAE','lightPctDiff'].map(k=>v.commonN>=90?v[k]:null)].map((x,j)=>'<td class="'+(Math.abs(x)>=[2,2,20,8,15,6,10][j]?'hot':'')+'">'+(x==null?'—':x.toFixed(2))+'</td>').join('')+'</tr>').join('')
+}
+function choose(i){part=i;render()}
+function load(i){pos=(i+35)%35;pic.src='views/'+frames[pos]+'.jpg'}
+pic.onload=render;el('prev').onclick=()=>load(pos-1);el('next').onclick=()=>load(pos+1)
+el('part').onchange=e=>choose(+e.target.value);el('time').onchange=el('frames').oninput=e=>load(+e.target.value)
+el('mark').onchange=el('zoom').onchange=render;load(pos)
+</script></html>

@@ -1,0 +1,43 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 顔の左右往復・分割原画の照合 v29</title>
+<style>
+body{margin:auto;padding:2vw;max-width:1480px;background:#f1f5fa;color:#1c2943;font:15px/1.6 system-ui,sans-serif}
+h1{font-size:24px;margin:0}nav,header{display:flex;align-items:center;gap:12px;flex-wrap:wrap}a{color:#036776}header{justify-content:space-between}
+button,select{font:inherit;color:inherit;border:1px solid #bed0dd;background:white;padding:5px 10px;border-radius:6px;cursor:pointer}
+#time{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;margin:12px 0}button.on{background:#136877;color:white}
+section{display:grid;gap:6px;grid-template-columns:repeat(6,1fr);margin-top:14px}figure{margin:0;background:white;padding:4px;border-radius:6px}img{display:block;width:100%;height:auto}figcaption{text-align:center}
+.face img{--half:1.37;aspect-ratio:1.37;object-fit:cover;object-position:top}article{overflow:auto}table{border-collapse:collapse;font-size:14px;width:100%;background:white;white-space:nowrap}td,th{padding:4px 6px;text-align:right;border:1px solid #dce3ee}th{background:#e2eaf3}strong{font-size:22px}#near{grid-template-columns:repeat(3,1fr)}@media(max-width:820px){section{grid-template-columns:repeat(3,1fr)}#time{grid-template-columns:repeat(6,1fr)}button{padding:6px 1px}}
+</style>
+<header><h1>瀬尾凪　顔の左右往復 ｜ 分割原画の照合 v29</h1><nav><a href="fine.csv">小面積を含む比較</a><a href="jaw.csv">顎下</a><a href="motion.csv">変化位置の照合</a><a href="README.md">判定方法</a><a href="timeline.csv">時刻別の変化</a><a href="curves.csv">外縁の折れ</a><a href="roots.csv">長い横髪の根元</a><a href="compare.csv">顔の比較</a><a href="audit-v29/overlap.csv">推定合成</a><a href="actual.csv">実合成</a><a href="audit-v29/features.csv">位置と色</a><a href="audit-v29/edges.csv">輪郭</a></nav></header>
+<div id="time"></div><nav><a href="fine.csv">小面積を含む比較</a><a href="jaw.csv">顎下</a><a href="motion.csv">変化位置の照合</a><button onclick="show(i-1)">← 前</button><strong id="clock"></strong><button onclick="show(i+1)">次 →</button><button onclick="document.body.classList.toggle('face')">顔拡大／全体</button><span id="info"></span></nav>
+<h3>修正前 v28</h3><section id="before"></section><h3>前後の原画と再合成</h3><section id="main"></section><p id="detail"></p><h3>修正版 v29</h3><section id="solo"></section><div id="layers"></div>
+<p>原画は髪ありに採用した基準図です。右端は従来方式の色抽出による推定差分です。髪ありに対し、<b style="color:#007ba2">青が合成で足りない髪</b>、<b style="color:#be3727">赤が余分な髪</b>。髪色による抽出のため、線や反射の一部も差に含みます。</p>
+<article id="result"></article>
+<h3>前後のつながり　<select id="part"></select></h3><section id="near"></section>
+<p>虹彩の中点とリボン中心は468×561換算。眉以降の数値は基準図との近傍の線の平均距離（px）。部位の移動量とは異なり、髪による遮蔽も含みます。各図をクリックすると元ファイルが開きます。</p>
+<script>
+const data=DATASET,$=id=>document.getElementById(id),labels=['基準図','髪あり','髪なし','前髪','短い横髪','長い横髪','後ろ髪','透過層の合成','抽出による差分']
+let i=0
+function file(d,j){let f=d.sheet.split('/').pop();return j===8?'audit-v29/check/'+f:j===7?'composite/'+f:j===0?'../turn-hair-v1/full/'+f:d.f[j].part+'/'+f}
+function fig(src,label,j){return '<figure><figcaption>'+label+'</figcaption><a href="'+src+'" target="_blank"><img style="'+(j===8?'aspect-ratio:var(--half,468/561);object-fit:cover;object-position:'+(j===7?'left':'right')+' top':'')+'" src="'+src+'" alt="'+label+'"></a></figure>'}
+function show(k){
+ i=Math.min(32,Math.max(0,k));let d=data[i],o=d.o
+ $('clock').textContent=d.seconds+' 秒'
+ $('info').textContent=d.reference_type==='original'?'同時刻の原画を髪ありに使用':'前後の原画から補間した基準図を髪ありに使用'
+ $('time').innerHTML=data.map((a,b)=>'<button class="'+(b===i?'on':'')+'" onclick="show('+b+')">'+a.seconds+'</button>').join('')
+ const orig=x=>fig('../../bone/v1-turn-r13/hair-art/'+x+'-plain.png',x)
+ const tile=j=>fig(file(d,j),labels[j],j)
+ $('before').innerHTML=[1,2,3,4,5,6].map(j=>fig('../turn-hair-imagegen-v28/'+file(d,j),'v28 '+labels[j])).join('')
+ $('main').innerHTML=orig(d.source_left)+tile(0)+orig(d.source_right)+tile(1)+tile(7)+tile(8)
+ $('layers').innerHTML='透過PNG　'+[3,4,5,6].map(j=>'<a href="layers/'+file(d,j)+'">'+labels[j]+'</a>').join('　')
+ $('solo').innerHTML=[1,2,3,4,5,6].map(tile).join('')
+ $('detail').textContent='実合成の髪の不一致率　v28 '+d.old.hairDiffPct+'% → v29 '+d.a.hairDiffPct+'% ｜ 肌の追加露出 '+d.old.extraSkin+' → '+d.a.extraSkin+' px² ｜ 色抽出での比較 v28 '+d.v.overlayVsFullPct+'% → v29 '+o.overlayVsFullPct+'%'
+ $('result').innerHTML='<table><tr>'+['図','両目中点X','リボンY','髪色','眉左','眉右','目左','目右','鼻','口','耳左','耳右','顎','首','襟','リボン','肩','頭部','側部','胸元'].map(x=>'<th>'+x+'</th>').join('')+'</tr>'+d.f.map((a,j)=>'<tr><td>'+labels[j]+'</td><td>'+a.eyeMid+'</td><td>'+a.bowY+'</td><td style="background:'+(a.hairRGB==='none'?'#555':a.hairRGB)+';color:white">'+a.hairRGB+'</td>'+ (d.e[a.part]||Array(16).fill('')).map(x=>'<td>'+(x||'—')+'</td>').join('')+'</tr>').join('')+'</table>'
+ let j=+$('part').value
+ $('near').innerHTML=[i-1,i,i+1].map(t=>data[t]?fig(file(data[t],j),data[t].seconds+' 秒',j):'<div></div>').join('')
+}
+$('part').innerHTML=labels.map((s,j)=>'<option value="'+j+'">'+s+'</option>').join('')
+$('part').value=1;$('part').onchange=()=>show(i)
+onkeydown=e=>{if(e.key==='ArrowLeft')show(i-1);if(e.key==='ArrowRight')show(i+1)}
+show(1)
+</script></html>

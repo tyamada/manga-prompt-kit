@@ -1,0 +1,18 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 待機姿・髪の8方向</title>
+<style>
+body{max-width:1440px;margin:18px auto;padding:0 14px;font:15px/1.65 "Yu Gothic UI",sans-serif;color:#233451;background:#f3f6fa}h1{font-size:23px}header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap}button,a{color:#205578}button{border:1px solid #c4cedc;background:white;padding:8px 13px;border-radius:6px;cursor:pointer}button[aria-pressed=true]{background:#164e64;color:white}main{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}main a{text-decoration:none;text-align:center;background:white;border-radius:8px;overflow:hidden;font-weight:bold;padding-top:9px}img{display:block;width:100%;margin-top:8px}.head img{width:240%;margin-left:-70%}.head div{overflow:hidden;aspect-ratio:1/1}body.dark main div{background:#25324a}nav{margin:14px 0}label{margin-left:8px}@media(max-width:700px){main{grid-template-columns:1fr 1fr}}
+</style>
+<h1>瀬尾凪　待機姿の髪　8方向比較 v1</h1><header><a href="heads.png">頭部一覧</a><a href="views.png">全身一覧</a><label><input type="checkbox" id="zoom" checked>頭部拡大</label><label><input id="bg" type="checkbox">暗い背景</label></header>
+<nav></nav><main></main><p>左右キーで向きを変更できます。各画像を選ぶと透過PNGが開きます。横髪は短い毛束と長い毛束を含みます。</p>
+<script>
+const dirs=['front','right45','right90','right135','back','left135','left90','left45'],names=['正面','右前45°','右側面','右後ろ45°','背面','左後ろ45°','左側面','左前45°'],layers=['bare','bangs','side','back'],labels=['髪なし','前髪のみ','横髪のみ','後ろ髪のみ']
+const nav=document.querySelector('nav'),grid=document.querySelector('main')
+let current=0
+names.forEach((name,i)=>{let b=document.createElement('button');b.textContent=name;b.onclick=()=>show(i);nav.appendChild(b)})
+function show(i){current=(i+8)%8;Array.from(nav.children).forEach((b,j)=>b.setAttribute('aria-pressed',j===current))
+grid.innerHTML=layers.map((key,j)=>{let path=key+'/'+dirs[current]+'.png';return '<a href="'+path+'">'+labels[j]+'<div><img src="'+path+'" alt="'+names[current]+labels[j]+'"></div></a>'}).join('')}
+onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();show(current+(e.key==='ArrowLeft'?-1:1))}}
+function update(){grid.classList.toggle('head',document.querySelector('#zoom').checked);document.body.classList.toggle('dark',document.querySelector('#bg').checked)}
+document.querySelectorAll('input').forEach(el=>el.onchange=update);update();show(0)
+</script></html>

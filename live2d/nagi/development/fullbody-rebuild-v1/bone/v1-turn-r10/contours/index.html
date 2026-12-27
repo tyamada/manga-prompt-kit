@@ -1,0 +1,38 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>凪｜輪郭と髪の比較</title>
+<style>
+body{font:15px/1.6 "Yu Gothic UI",sans-serif;margin:20px auto;padding:0 14px;max-width:1060px;color:#182e45;background:#f4f6fa}h1{font-size:21px;margin:0}header,nav{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin:10px 0}button,select{font:inherit;padding:5px 12px;border:1px solid #9baebd;border-radius:6px;background:white;color:#153f62;cursor:pointer}input{flex:1;min-width:100px}section{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;background:#153651;color:white;padding:5px}img{display:block;width:100%;image-rendering:pixelated}b{margin-right:14px}table{width:100%;border-collapse:collapse;text-align:right;font-variant-numeric:tabular-nums}td,th{padding:4px 9px;border-bottom:1px solid #d0dae3}th:first-child,td:first-child{text-align:left}p{margin:7px 0}a{color:#175988}
+</style>
+<h1>瀬尾凪　顔の左右往復　／　3Dボーン版 v1 改訂10</h1>
+<header><strong id="stamp"></strong><select id="pick" aria-label="代表時刻"></select><label><input style="min-width:0" type="checkbox" id="exact"> 同時刻のみ</label></header>
+<section><span>原画</span><span>Live2D</span><span>色の領域の違い</span></section>
+<img id="panel" alt="原画、改訂10、差分の順に並べた比較">
+<nav><button id="prev">← 前</button><input id="time" type="range" min="0" max="96" aria-label="フレーム"><button id="next">次 →</button></nav>
+<p><b style="color:#0968c0">青　原画のみ髪色</b><b style="color:#bf4110">橙　モデルのみ髪色</b><b style="color:#008978">緑　原画のみ肌色</b><b style="color:#bc258b">紫　モデルのみ肌色</b></p>
+<p id="pos"></p><table><thead><tr><th>画面から見た部位</th><th>領域差 (%)</th><th>直前との色差</th><th>位置・幅の差 (px)</th></tr></thead><tbody id="scores"></tbody></table>
+<p>差はモデルから原画を引いた値。横は右、縦は下が正。領域差は枠内の色分類が異なる割合。左右の値は画面左、右の順。髪色は眉や衣装の一部も拾います。顎先は設定点で、待機原画では基準が異なります。</p>
+<a href="all.csv">全コマの数値</a>　<a href="../comparison.mp4">比較動画</a>　<a href="README.md">計測方法</a>
+<script src="data.js"></script><script>
+const el=id=>document.getElementById(id)
+const points=[17,23,32,50,64,72,80,83,92,95]
+el('pick').innerHTML='<option value="">代表コマへ</option>'+points.map(i=>'<option value="'+i+'">'+rows[i].seconds.toFixed(3)+' 秒</option>').join('')
+let current=23
+const signed=x=>x>0?'+'+x:x
+function show(n){
+ current=Math.max(0,Math.min(96,n))
+ if(el('exact').checked&&rows[current].offset)current+=rows[current].offset
+ const r=rows[current];el('time').value=current
+ el('panel').src='frames/'+r.total+'.png'
+ el('stamp').textContent=r.seconds.toFixed(3)+' 秒　'+(current+1)+' / 97　原画 '+r.id+'　'+(r.offset?'近接 '+signed(r.offset)+' コマ':'同時刻')
+ el('pos').textContent='顎先の設定点　横 '+signed(r.dx)+' px　縦 '+signed(r.dy)+' px　／　直前からの移動 '+(r.chinStep===''?'—':r.chinStep+' px')
+ const pair=k=>signed(r[k+'L'])+' / '+signed(r[k+'R'])
+ el('scores').innerHTML=[['face','頬','左右端 '+pair('cheek')],['jaw','顎','左右端 '+pair('lower')],['bang','前髪','—'],['shortL','左こめかみ・短い横髪','—'],['shortR','右こめかみ・短い横髪','—'],['longL','左の長い横髪','内縁 '+signed(r.innerL)+'　幅 '+signed(r.widthL)],['longR','右の長い横髪','内縁 '+signed(r.innerR)+'　幅 '+signed(r.widthR)],['backL','左後ろ髪','外縁 '+signed(r.outerL)],['backR','右後ろ髪','外縁 '+signed(r.outerR)]].map(([k,l,v])=>'<tr><td>'+l+'</td><td>'+r[k+'Mismatch']+'</td><td>'+(r[k+'Step']===''?'—':r[k+'Step'])+'</td><td>'+v+'</td></tr>').join('')
+}
+function step(d){let i=current+d;while(rows[i]&&el('exact').checked&&rows[i].offset)i+=d;show(i)}
+el('time').oninput=e=>show(+e.target.value)
+el('pick').onchange=e=>{if(e.target.value)show(+e.target.value);e.target.value=''}
+el('exact').onchange=()=>show(current)
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1)
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}}
+show(23)
+</script></html>

@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>凪｜顔の左右往復・3Dボーン版 v1 改訂3</title>
+<style>
+body{background:#102238;color:#ecf5ff;font:16px "Yu Gothic UI",sans-serif;max-width:1280px;margin:auto;padding:14px}
+h1{font-size:21px}header,section,nav{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:10px 0}
+header{gap:0;text-align:center}header strong{width:25%}video,input{display:block;width:100%;accent-color:#68dfcc}
+button{padding:7px 12px;background:#243f5e;color:inherit;border:1px solid #7796ad;border-radius:5px;font:inherit;cursor:pointer}
+output,button:hover,a{color:#7fead6}output{font-variant-numeric:tabular-nums}i{display:inline-block;width:14px;height:14px;margin-right:4px}
+small{color:#b6cfe1}p{line-height:1.7}
+</style>
+<h1>瀬尾凪　顔の左右往復　3Dボーン版 v1 改訂3</h1>
+<nav></nav>
+<header><strong>正面原画</strong><strong>改訂2</strong><strong>改訂3</strong><strong>表示パーツの推定</strong></header>
+<video src="comparison.mp4" muted playsinline preload="auto"></video>
+<input type="range" min="0" max="96" value="0" aria-label="動作内のコマ">
+<section><button id="prev">−1コマ</button><button id="play">再生</button><button id="next">＋1コマ</button>
+<button id="slow">0.25倍</button><output></output></section>
+<section><span><i style="background:#9676d7"></i>前髪・頭頂</span><span><i style="background:#e77245"></i>短い横髪・こめかみ</span><span><i style="background:#1ba899"></i>長い横髪</span><span><i style="background:#364567"></i>後ろ髪</span><span><i style="background:#c12666"></i>眉</span><span><i style="background:#f3c14a"></i>首・顎の影</span></section>
+<small>左右キーでコマ送り。近接原画の符号は原画の時刻から表示時刻を引いたコマ数。色分けは中央240 × 320 pxの範囲。灰色は目・衣装など。原画の下端は資料ごとに異なります。</small>
+<p><a href="eyes.png">目・眉の拡大</a>　<a href="frames.csv">コマ別の差</a>　<a href="layers.csv">パーツ別の計測</a>　<a href="README.md">検査記録・出典</a></p>
+<script>
+const times=[["N0278",0],["N0278",-1],["N0151",1],["N0151",0],["N0151",-1],["N0152",1],["N0152",0],["N0152",-1],["N0153",1],["N0153",0],["N0153",-1],["N0154",1],["N0154",0],["N0154",-1],["N0155",1],["N0155",0],["N0155",-1],["N0145",0],["N0145",-1],["N0156",1],["N0156",0],["N0156",-1],["N0157",1],["N0157",0],["N0157",-1],["N0158",1],["N0158",0],["N0158",-1],["N0159",1],["N0159",0],["N0159",-1],["N0146",1],["N0146",0],["N0146",-1],["N0160",1],["N0160",0],["N0160",-1],["N0161",1],["N0161",0],["N0161",-1],["N0162",1],["N0162",0],["N0162",-1],["N0163",1],["N0163",0],["N0163",-1],["N0164",1],["N0164",0],["N0164",-1],["N0165",1],["N0165",0],["N0165",-1],["N0166",1],["N0166",0],["N0166",-1],["N0167",1],["N0167",0],["N0167",-1],["N0168",1],["N0168",0],["N0168",-1],["N0169",1],["N0169",0],["N0169",-1],["N0147",0],["N0147",-1],["N0170",1],["N0170",0],["N0170",-1],["N0171",1],["N0171",0],["N0171",-1],["N0172",0],["N0172",-1],["N0173",1],["N0173",0],["N0173",-1],["N0174",1],["N0174",0],["N0174",-1],["N0148",0],["N0148",-1],["N0175",1],["N0175",0],["N0175",-1],["N0176",1],["N0176",0],["N0176",-1],["N0177",0],["N0177",-1],["N0178",1],["N0178",0],["N0178",-1],["N0179",1],["N0179",0],["N0179",-1],["N0278",0]];
+const get=s=>document.querySelector(s),v=get('video'),bar=get('input'),button=get('#play');
+const frame=()=>Math.min(96,Math.floor(v.currentTime*30+.0001));
+function sync(){const n=frame(),[id,off]=times[n];bar.value=n;button.textContent=v.paused?'再生':'停止';get('output').textContent=(n/30).toFixed(3)+' 秒　F'+(398+n)+'　'+id+(off===0?' 同時刻':' 近接 '+(off>0?'+1':'−1')+' コマ')}
+function seek(n){v.pause();v.currentTime=(Math.max(0,Math.min(n,96))+.1)/30;sync()}
+for(const n of [0,17,23,48,64,72,80,95]){let b=document.createElement('button');b.textContent=(n/30).toFixed(3)+' 秒';b.onclick=()=>seek(n);get('nav').append(b)}
+bar.oninput=()=>seek(+bar.value);get('#prev').onclick=()=>seek(frame()-1);get('#next').onclick=()=>seek(frame()+1);
+button.onclick=()=>v.paused?v.play():v.pause();get('#slow').onclick=e=>{v.playbackRate=v.playbackRate===1?.25:1;e.target.textContent=v.playbackRate===1?'0.25倍':'1倍'};
+document.onkeydown=e=>{if(e.key==='ArrowLeft'||e.key==='ArrowRight'){e.preventDefault();seek(frame()+(e.key==='ArrowLeft'?-1:1))}};
+v.onpause=v.onseeked=v.ontimeupdate=sync;v.onplay=()=>{function loop(){sync();if(!v.paused)requestAnimationFrame(loop)}loop()};sync();
+</script></html>

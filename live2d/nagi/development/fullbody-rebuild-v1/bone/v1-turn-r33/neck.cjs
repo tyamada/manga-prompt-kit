@@ -1,0 +1,5 @@
+const fs=require('fs')
+const rows=fs.readFileSync('neck.csv','utf8').trim().split(/\r?\n/).slice(1).map(row=>row.split(',').map(Number))
+const necks=Array.from({length:97},(_,i)=>rows.slice(i*3,i*3+3).map(row=>[row[5],row[6],row[12]]))
+if(necks.flat(2).some(x=>!Number.isFinite(x))||rows.length!==291)throw Error('neck.csv')
+fs.writeFileSync('neck.js','const necks='+JSON.stringify(necks)+'\n')

@@ -1,0 +1,58 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>凪 ｜ 改訂17 髪の比較</title>
+<style>
+body{background:#f3f6fa;color:#20334b;max-width:1400px;margin:18px auto;padding:0 12px;font:15px/1.5 "Yu Gothic UI",sans-serif}h1{font-size:21px;margin:6px 0}nav{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:10px 0}button,select{background:white;border:1px solid #94a6bb;color:inherit;padding:5px 9px;font:inherit;border-radius:6px}main{display:grid;grid-template-columns:1fr;gap:12px}article{display:flex;gap:3px;text-align:center;color:white;background:#243554;padding:3px}article div{width:25%}article img{cursor:zoom-in}section:nth-child(2){display:grid;grid-template-columns:1fr 1fr;gap:12px}section:nth-child(2) nav,section:nth-child(2) p,section:nth-child(2) small{grid-column:1/-1}@media(max-width:780px){section:nth-child(2){display:block}article{flex-wrap:wrap}article div{width:49%}}img{display:block;width:100%}input[type=range]{flex:1;min-width:150px}table{font-size:13px;background:white;width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;text-align:right}td,th{padding:4px;border-bottom:1px solid #dce3ec}td:first-child,th:first-child{text-align:left}svg{background:white;width:100%;cursor:pointer}a{color:#155a8a}p{margin:5px 0}section{min-width:0;overflow:auto}small{display:block}#active{color:#076959;font-weight:bold}@media(max-width:780px){main{display:block}}
+</style>
+<h1>瀬尾凪　顔の左右往復 ／ 髪の比較　改訂17</h1>
+<nav><button id="prev">←</button><input type="range" id="bar" aria-label="コマ" min="0" max="96"><button id="next">→</button><select id="jump" aria-label="原画時刻"></select><label><input type="checkbox" id="only">同時刻のみ</label><a href="comparison.mp4">測定線なしの動画</a></nav>
+<p id="active"></p>
+<main><section><article><div>待機 N0278<img id="idle" alt="待機原画"></div><div id="current"><span id="stamp"></span><img id="ref" alt="各時刻の原画"></div><div>改訂16<img id="before" alt="改訂16"></div><div>改訂17<img id="after" alt="改訂17"></div></article>
+<p>水色は中央前髪、橙は短い横髪、緑は長い横髪、桃色は後ろ髪、薄紫は首横の髪全体です。丸は原画で推定した毛先とモデルの対応点、点は輪郭位置です。</p>
+<small>画像を押すと原寸の切り出しを開きます。重なりなどで毛束を分けられないときは幅を空欄にします。</small><h2 style="font-size:17px">眉の素材に含まれる肌色</h2>
+<table><thead><tr><th>画面側</th><th>見える肌色</th><th>うち髪の上</th><th>隠れた肌色</th><th>見える暗部</th></tr></thead><tbody id="brow"></tbody></table>
+<small>全身高930 px換算の面積（px²）。眉の素材に含まれる肌色を頂点・UV・描画順から推定。顔の肌や毛束の隙間は含めていません。<a href="brow-area.png">肌色の重なり図</a> ／ <a href="brows.csv">眉の推定値</a> ／ <a href="stack.csv">各層の表示状態</a></small></section>
+<section><nav><select id="part" aria-label="部位"></select><select id="metric" aria-label="グラフ項目"></select></nav>
+<svg id="chart" viewBox="0 0 510 165"></svg>
+<table><thead><tr><th>全身換算 px</th><th>原画</th><th>改訂16</th><th>改訂17</th><th>原画差</th><th>前コマ差</th><th>原画の変化</th><th>同区間の変化</th></tr></thead><tbody id="rows"></tbody></table>
+<p id="note"></p><small>橙の点は同時刻の原画、灰は改訂16、青緑は改訂17です。縦線は選択コマ。前コマ差は改訂17の隣接コマを比較します。右端2列は前の原画時刻からの変化量です。</small><small>右と下が正。輪郭の濃さ換算幅は境界の内側2 pxの暗さから求めた目安で、陰影も含みます。線の芯は元の解像度に左右されます。判別できない値は — です。</small>
+<p><a href="all.csv">全97コマ</a>　<a href="summary.csv">集計</a>　<a href="README.md">調査結果と測定方法</a></p></section></main>
+<script src="data.js"></script><script>
+const el=id=>document.getElementById(id),same=frames.filter(v=>!v.offset)
+const names={front:'中央前髪',shortL:'左の短い横髪',shortR:'右の短い横髪',longL:'左の長い横髪',longR:'右の長い横髪',backL:'左の後ろ髪',backR:'右の後ろ髪',mantleL:'左の首横全体',mantleR:'右の首横全体'}
+const keys={edge:'輪郭 X',x:'中心 X',width:'毛束の幅',shade:'輪郭の濃さ換算幅',ink:'線の芯',tipX:'毛先 X',tipY:'毛先 Y'}
+el('jump').innerHTML=same.map(v=>'<option value="'+v.i+'">'+v.seconds.toFixed(3)+' 秒 '+v.id+'</option>').join('')
+el('part').innerHTML=frames[0].rows.map((r,i)=>'<option value="'+i+'">'+names[r.art.part]+' Y'+r.art.y+'</option>').join('')
+el('metric').innerHTML=Object.entries(keys).map(([k,v])=>'<option value="'+k+'">'+v+'</option>').join('')
+let pos=0
+const fmt=n=>n===''?'—':n.toFixed(2),diff=(a,b)=>a===''||b===''||b==null?'':a-b
+function show(i){
+ let f=frames[Math.max(0,Math.min(96,i))];if(el('only').checked)f=frames[f.i+f.offset]
+ pos=f.i;let j=+el('part').value||0,k=el('metric').value||'edge',r=f.rows[j],idle=frames[0].rows[j],prior=same.filter(v=>v.i<f.i).at(-1),ref=frames[f.i+f.offset]
+ el('active').textContent='動画 '+f.seconds.toFixed(3)+' 秒　'+(pos+1)+' / 97　'+(f.offset?(f.offset<0?'1コマ前':'1コマ後')+'の原画を参照':'同時刻の原画')
+ el('bar').value=pos;el('jump').value=ref.i;el('stamp').textContent=ref.seconds.toFixed(3)+' 秒 '+f.id
+ let path='../v1-turn-r13/hair-art/'
+ el('idle').src=path+'N0278.png';el('ref').src=path+f.id+'.png';el('before').src='hair16/'+pos+'.png';el('after').src='hair17/'+pos+'.png'
+ el('brow').innerHTML=brows.filter(v=>v.frame===pos).map(v=>'<tr><td>'+v.revision+' '+(v.side==='left'?'左':'右')+'</td>'+[v.skinVisibleArea,v.overHairArea,v.skinHiddenArea,v.inkVisibleArea].map(n=>'<td>'+fmt(n)+'</td>').join('')+'</tr>').join('')
+ el('rows').innerHTML=Object.entries(keys).map(([t,label])=>'<tr><td>'+label+'</td>'+[r.art[t],r.old[t],r.now[t],diff(r.now[t],r.art[t]),diff(r.now[t],frames[pos-1]?.rows[j].now[t]),f.offset?"":r.art[t+"Step"],f.offset?"":diff(r.now[t],prior?.rows[j].now[t])].map(n=>'<td>'+fmt(n)+'</td>').join('')+'</tr>').join('')
+ el('note').textContent='待機原画の'+keys[k]+'　'+fmt(idle.art[k])+'　／　改訂17の待機との差　'+fmt(diff(r.now[k],idle.now[k]))
+ let series=['old','now','art'].map(t=>frames.map(v=>t==='art'&&v.offset?'':v.rows[j][t][k]))
+ let a=series.flat().filter(n=>n!=='')
+ if(!a.length){el('chart').innerHTML='<text x="50" y="80">この部位では測定していません</text>';return}
+ let min=Math.min(...a),max=Math.max(...a),x=i=>55+4.55*i,y=v=>130-110*(v-min)/(max-min||1)
+ let s='<text x="1" y="20">'+fmt(max)+'</text><text x="1" y="130">'+fmt(min)+'</text><path stroke="#a0a5ab" d="M'+x(pos)+' 5V140"/>'
+ for(let i=0;i<=96;i+=24)s+='<text x="'+(x(i)-14)+'" y="157">'+(i/30).toFixed(1)+'s</text>'
+ series.forEach((line,t)=>{let p=null;line.forEach((m,i)=>{
+ if(m===''){p=null;return}
+ let b=x(i)+' '+y(m);if(t===2)s+='<circle fill="#ce661c" cx="'+x(i)+'" cy="'+y(m)+'" r="3"/>'
+ else if(p)s+='<path stroke-width="2" stroke="'+(t?'#07757a':'#a5aeb8')+'" d="M'+p+'L'+b+'"/>'
+ p=b})})
+ el('chart').innerHTML=s
+}
+function step(n){let i=pos+n;while(el('only').checked&&frames[i]?.offset)i+=n;show(i)}
+for(let id of ['idle','ref','before','after'])el(id).onclick=()=>window.open(el(id).src,'_blank','noopener')
+el('bar').oninput=el('jump').onchange=e=>show(+e.target.value)
+for(let id of ['part','metric','only'])el(id).onchange=()=>show(pos)
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1)
+el('chart').onclick=e=>show(Math.round((510*e.offsetX/el('chart').clientWidth-55)/4.55))
+document.onkeydown=e=>{if(e.target.tagName!=='SELECT'&&['ArrowLeft','ArrowRight'].includes(e.key)){e.preventDefault();step(e.key==='ArrowLeft'?-1:1)}}
+show(23)
+</script></html>

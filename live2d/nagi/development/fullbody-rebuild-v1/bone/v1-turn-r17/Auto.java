@@ -1,0 +1,689 @@
+package fresh;import com.live2d.cubism.doc.model.deformer.rotation.*;
+import com.live2d.cubism.doc.model.*;
+import com.live2d.cubism.doc.model.id.*;
+import com.live2d.cubism.doc.model.param.*;
+import com.live2d.cubism.doc.model.drawable.artMesh.*;
+import com.live2d.cubism.doc.model.texture.modelImage.*;
+import com.live2d.cubism.doc.model.extension.textureInput.*;
+import com.live2d.graphics3d.type.GVector2;
+import com.live2d.graphics3d.editableMesh.GEditableMesh2;
+import com.live2d.graphics3d.rendering.RenderType;
+import com.live2d.type.*;
+import com.live2d.doc.CoordType;
+import com.live2d.graphics.CImageResource;
+import java.io.*;
+import java.util.*;
+import java.awt.image.BufferedImage;
+import javax.imageio.ImageIO;
+import java.nio.file.*;
+public class Auto {
+ static File root;
+ static File file(String path){return new File(root,path);}
+ public static void main(String[] args){
+  try{root=new File(args[0]);build();System.exit(0);}
+  catch(Throwable e){e.printStackTrace();System.exit(1);}
+ }
+ static void build()throws Exception{
+  learn();readHair();
+  readEyes();readFace();
+  var m=CModelSource.Companion.a(new File("NagiBoneMeshV1.cmo3"),false);
+  var src=CModelSource.Companion.a(new File("NagiBoneV1.cmo3"),false);
+  for(String row:Files.readAllLines(file("fit.csv").toPath()).subList(1,98)){
+   var f=row.split(",");
+   for(int k=0;k<3;k++)corrections.computeIfAbsent("align"+k,key->new HashMap<>()).put(Integer.parseInt(f[0]),new V(Double.parseDouble(f[1+k*2]),Double.parseDouble(f[2+k*2])));
+  }
+  Map<String,V> edges=new HashMap<>();
+  for(String line:Files.readAllLines(file("../v1-turn-r5/boundary.csv").toPath())){
+   var r=line.split(",",-1);
+   if(!Set.of("120","128","135","142").contains(r[2])||r[3].isBlank()||r[4].isBlank())continue;
+   String key=r[0]+"."+r[2];V edge=new V(Double.parseDouble(r[3]),Double.parseDouble(r[4]));
+   if(r[1].equals("art"))edges.put(key,edge);
+   else if(edges.containsKey(key)){
+    V diff=edges.get(key).sub(edge);
+    corrections.computeIfAbsent("align"+r[2],k->new HashMap<>()).put(Integer.parseInt(r[0]),new V(Math.max(-4,Math.min(4,diff.x)),Math.max(-4,Math.min(4,diff.y))));
+   }
+  }
+  for(var line:Files.readAllLines(file("residual.csv").toPath()).subList(1,98)){
+   String[] r=line.split(",");
+   for(int i=0;i<3;i++)corrections.computeIfAbsent("align"+(10+i),key->new HashMap<>()).put(Integer.parseInt(r[0]),new V(Double.parseDouble(r[1+2*i]),Double.parseDouble(r[2+2*i])));
+  }
+  var rows=Files.readAllLines(file("../v1-fit/inputs.csv").toPath());
+  var ids=rows.get(0).split(",");
+  var map=Files.readAllLines(file("meshes.csv").toPath());
+  List<Piece> pieces=new ArrayList<>();
+  for(String line:map.subList(1,map.size()))pieces.add(new Piece(m,line.split(",",-1)));
+  for(String line:Files.readAllLines(file("../../review/bone-v1-auto/anchors.csv").toPath()).subList(1,15877)){
+   String[] a=line.split(",",-1);
+   if(a[11].isEmpty()||!a[1].equals("turn-v3"))continue;
+   int t=Integer.parseInt(a[0]);
+   corrections.computeIfAbsent(a[4],k->new HashMap<>()).put(t,new V(Double.parseDouble(a[11])-Double.parseDouble(a[9]),Double.parseDouble(a[12])-Double.parseDouble(a[10])));
+  }
+  for(int t=0;t<567;t++){
+   frame=t;
+   var r=rows.get(t+1).split(",");
+   Map<String,Float> p=new HashMap<>();
+   for(int i=0;i<ids.length;i++)p.put(ids[i],Float.valueOf(r[i]));
+   for(var par:src.getAllParameters())if(par.getId().toString().equals("ParamBoneFrame"))par.setDefaultValue(p.get(par.getId().toString()));
+   var model=src.createModelInstance(RenderType.NORMAL);
+   cur=new HashMap<>();
+   for(var a:model.getAllDeformers())if(a instanceof com.live2d.cubism.doc.model.deformer.rotation.CRotationDeformer d){
+    var f=d.getCalculatedForm();cur.put(a.getId().toString(),new V(320+(f.getOriginX()-1024)/S,981+(f.getOriginY()-3900)/S));
+   }
+   if(t==0)rest=cur;
+   for(var a:pieces)a.key(t,p,model);
+   model.dispose();
+  }
+  var guid=m.getAllParameters().stream().filter(p->p.getId().toString().equals("ParamBoneFrame")).findFirst().get().getGuid();
+  try(var out=new PrintWriter(file("pivots.csv"))){out.println("mesh,deformer,parent,keys,peakDegrees,travelLocal");for(var a:pieces){a.bindHair(m,guid,out);a.finish(m,guid);}}
+  m.setup();
+  if(!m.saveModel(file("NagiBoneAutoV1.cmo3"),false))throw new IOException();
+  System.out.println("PASS saved");
+  var test=m.createModelInstance(RenderType.NORMAL);var ps=test.getParameterSet();
+  for(int t:new int[]{421,470,445,462,492,493,481}){
+   ps.setValue(new CParameterId("ParamBoneFrame"),t);
+   var im=m.getRenderedImage(1024,2048,ps,new CColor(.956f,.964f,.98f,1),z->kotlin.Unit.INSTANCE);
+   ImageIO.write(im.getJBufferedImage().getSubimage(272,74,480,600),"png",new File("p"+t+".png"));
+  }
+
+ }
+ static final double S=3718./930;
+ record V(double x,double y){
+  V plus(V q){return new V(x+q.x,y+q.y);}
+  V sub(V q){return new V(x-q.x,y-q.y);}
+  V mul(double k){return new V(x*k,y*k);}
+  V blend(V q,double k){return plus(q.sub(this).mul(Math.max(0,Math.min(1,k))));}
+  double len(){return Math.hypot(x,y);}
+ }
+ static int frame;
+ static double[][][] eyes=new double[495][2][4];
+ static double[][][] faceRef=new double[495][4][4];
+ static void readFace()throws Exception{
+  var rows=Files.readAllLines(file("../v1-turn-r10/face-art/frames.csv").toPath());
+  var h=Arrays.asList(rows.get(0).split(","));
+  String[] labels={"x","width","height","y"};
+  for(int t=398;t<=494;t++)for(int part=0;part<4;part++){
+   double n=0;
+   for(int i=1+part;i<rows.size();i+=4){
+    var row=rows.get(i).split(",",-1);if(!row[3].equals("0"))continue;
+    double d=398+Integer.parseInt(row[0])-t,k=Math.exp(-d*d/13.);
+    for(int j=0;j<4;j++)faceRef[t][part][j]+=k*Double.parseDouble(row[h.indexOf(labels[j])]);
+    n+=k;
+   }
+   for(int j=0;j<4;j++)faceRef[t][part][j]/=n;
+  }
+ }
+ static void readEyes()throws Exception{
+  var rows=Files.readAllLines(file("../v1-turn-r9/eye-art/frames.csv").toPath());
+  var h=Arrays.asList(rows.get(0).split(","));
+  String[] labels={"pupilX","upperSpan","lowerSpan","lineGap"};
+  for(int t=398;t<=494;t++)for(int side=0;side<2;side++){
+   double n=0;
+   for(int i=1+side;i<rows.size();i+=2){
+    var row=rows.get(i).split(",",-1);if(!row[3].equals("0"))continue;
+    double d=398+Integer.parseInt(row[0])-t;
+    double k=Math.exp(-d*d/11.);
+    for(int j=0;j<4;j++)eyes[t][side][j]+=k*Double.parseDouble(row[h.indexOf(labels[j])]);
+    n+=k;
+   }
+   for(int j=0;j<4;j++)eyes[t][side][j]/=n;
+  }
+ }
+ static double[][] bias=new double[495][9];
+ static void learn()throws Exception{
+  var lines=Files.readAllLines(file("../v1-turn-r8/contours/all.csv").toPath());
+  var h=Arrays.asList(lines.get(0).split(","));
+  String[] labels={"dx","cheekL","cheekR","outerL","outerR","innerL","innerR","widthL","widthR"};
+  for(int t=398;t<=494;t++){
+   double n=0;
+   for(String line:lines.subList(1,98)){
+    var row=line.split(",",-1);if(!row[3].equals("0"))continue;
+    double d=Integer.parseInt(row[0])-t,k=Math.exp(-d*d/15.);
+    for(int z=0;z<labels.length;z++)bias[t][z]-=k*Double.parseDouble(row[h.indexOf(labels[z])]);
+    n+=k;
+   }
+   for(int z=0;z<labels.length;z++)bias[t][z]/=n;
+  }
+ }
+ static double contour(double x,double y){
+  if(y<=101||y>=150)return 0;
+  V high=guide(120).blend(guide(128),Piece.smooth((y-120)/8));
+  V low=guide(135).blend(guide(142),Piece.smooth((y-135)/7));
+  V offset=high.blend(low,Piece.smooth((y-128)/7));
+  double horizontal=offset.x+(offset.y-offset.x)*Piece.smooth((x+12)/24);
+  return horizontal*Piece.smooth((y-101)/17)*Piece.smooth((150-y)/10)*Piece.smooth(Math.abs(x)/13);
+ }
+ static V guide(int k){
+  var m=corrections.get("align"+k);
+  V sum=new V(0,0);double n=0;
+  for(int j=-8;j<=8;j++){
+   V d=m.get(frame+j);if(d==null)continue;
+   double a=Math.exp(-j*j/14.);n+=a;sum=sum.plus(d.mul(a));
+  }
+  return sum.mul(1/n);
+ }
+ static Map<String,Map<Integer,V>> corrections=new HashMap<>();
+ static V adjust(String key){
+  V sum=new V(0,0);double w=0;
+  var map=corrections.get(key);
+  if(map==null)return sum;
+  for(int j=-6;j<=6;j++){
+   V d=map.get(frame+j);if(d==null)continue;
+   double a=Math.exp(-j*j/6.5);w+=a;sum=sum.plus(d.mul(a));
+  }
+  return sum.mul(.78/(w+1.8));
+ }
+ static double cap(double x){return Math.max(0,Math.min(1,x));}
+ static V rotate(V v,V center,double rad){
+  V d=v.sub(center);return center.plus(new V(d.x*Math.cos(rad)-d.y*Math.sin(rad),d.x*Math.sin(rad)+d.y*Math.cos(rad)));
+ }
+ static Map<String,V> rest,cur;
+ static V delta(String k){return cur.get(k).sub(rest.get(k));}
+ static V along(V v,String a,String b,double min){
+  V u=rest.get(b).sub(rest.get(a)),w=cur.get(b).sub(cur.get(a)),q=v.sub(rest.get(a));
+  double len=u.len(),z=w.len(),s=(q.x*u.x+q.y*u.y)/len,d=(q.x*u.y-q.y*u.x)/len;
+  return cur.get(a).plus(w.mul(s*Math.max(min,z/len)/z)).plus(new V(w.y,-w.x).mul(d/z));
+ }
+ static double fraction(float x,double start,double end){return Math.max(0,Math.min(1,(x-start)/(end-start)));}
+ static double[][][] hairFit=new double[495][9][4];
+ static void readHair()throws Exception{
+  var parts=List.of("shortL","shortR","longL","longR","front","backL","backR","mantleL","mantleR");
+  for(String row:Files.readAllLines(file("guides.csv").toPath()).subList(1,874)){
+   var v=row.split(",");
+   var p=hairFit[398+Integer.parseInt(v[0])][parts.indexOf(v[1])];
+   for(int j=0;j<4;j++)p[j]=Double.parseDouble(v[j+2]);
+  }
+ }
+
+ static class Piece{
+  String id,kind,target,control,side; CArtMeshSource d;float[] xy;
+  int order;boolean face,arm,extra;List<Integer> times=new ArrayList<>();List<float[]> coords=new ArrayList<>();List<Float> opacity=new ArrayList<>();
+  Piece(CModelSource m,String[] r){
+   id=r[0];kind=r[1];target=r[2];control=r[3];side=id.endsWith("_R")?"R":"L";
+   order=Integer.parseInt(r[5]);d=(CArtMeshSource)m.getArtMeshSource(new CDrawableId(id));
+   xy=d.getPositions();
+   if(id.equals("Under_Profile"))order=534;
+   face=id.contains("Hair")||id.matches("Under_(Back|SideBack|TempleBang)_.*")||order>=534&&order<=573||order>=412&&order<=417;
+   arm=id.contains("Pleat")||order>=346&&order<=397||order>=475&&order<=520||order>=574;
+   extra=id.matches("Under_(EarBowl|EarHairline|TempleSkin|BangBridge|ShortReverse|LongBehindEar|SideSleeve|WispSleeve)_.*");
+   if(extra)face=true;
+   id=id.replace("ShortRoot","ShortSide").replace("ShortEar","ShortSide").replace("BangTemple","BangOuter").replaceAll("BangFine_[RL]","BangLong_C").replace("LongRoot","LongSide").replace("LongFork","LongSide").replace("SideBackLow","SideBack").replace("BackWispLow","BackWisp").replace("CrownTop","Crown");
+   if(extra){
+    if(id.contains("ShortReverse"))id="Under_Edge_Hair_ShortSide_"+side;
+    if(id.contains("LongBehind"))id="Under_Edge_Hair_LongSide_"+side;
+    if(id.contains("Sleeve"))id="Under_Edge_Hair_BackWisp_"+side;
+    if(id.contains("EarBowl"))id="Ear_"+side;
+   }
+  }
+  float alpha(Map<String,Float> p){
+   if(extra){
+    if(frame<=398||frame>=494)return 0;
+    double near=smooth(((side.equals("R")?1:-1)*delta("Jnose").x-6)/28);
+    if(id.startsWith("Ear_")||id.contains("Hairline")||id.contains("TempleSkin"))return (float)(near*ease());
+    return (float)(ease()*smooth(Math.abs(delta("Jnose").x)/21));
+   }
+   if(frame>398&&frame<494){
+    if(frame>=487&&(id.startsWith("Under_Edge_Hair_Crown")||id.startsWith("Under_Edge_Hair_Back")||id.startsWith("Under_Edge_Hair_SideBack")))
+     return (float)Math.max(p.get(control),Math.min(1,(494-frame)*.43));
+    if(id.startsWith("Under_Edge_Hair_Bang")){
+     double cover=id.contains("Needle")?.93:1;
+     return (float)(cover*cap(Math.min(frame-398,494-frame)*.50));
+    }
+    if(id.equals("Hair_BangNeedle_R"))return (float)(1-.68*smooth((delta("Jnose").x/39-.36)/.43));
+    if(id.equals("JawLine"))return (float)(1-.91*ease());
+    if(id.equals("Under_Face")||id.startsWith("Under_Iris")||id.startsWith("Under_Brow")||id.startsWith("Under_Sclera"))return 0;
+    if(id.startsWith("Under_Edge_Hair_Bang")||id.startsWith("Under_Edge_Hair_Crown"))return (float)Math.max(p.get(control),ease());
+    if(id.equals("LidFold_R")||id.equals("LidFold_L"))return (float)(1-.65*ease());
+    if(id.equals("Under_Profile")&&frame>=489)return frame==493?.73f:frame==492?.91f:1f;
+    if(id.equals("Under_Profile"))return (float)cap(Math.max(ease(),Math.abs(delta("Jnose").x)/9));
+    if(id.startsWith("Ear_"))return (float)(1-smooth((side.equals("R")?-1:1)*delta("Jnose").x/30));
+   }
+   if(id.equals("Under_Profile"))return (float)cap(Math.max(Math.max(Math.abs(delta("Jnose").x)/9,delta("Jcrown").y/15),p.get("ParamMouthOpenY")*4));
+   if(control.isEmpty())return 1;
+   float x=p.get(control);
+   if(kind.equals("fill"))return x;
+   double a=control.contains("Eye")?1-fraction(x,.18,.24):control.contains("Mouth")?fraction(x,.25,.35):Math.abs(x);
+   if(id.startsWith("Swap_Dorsal")&&x>0||id.startsWith("Swap_Palm")&&x<0)return 0;
+   return (float)(kind.equals("original")?1-a:a);
+  }
+  V warp(V q,Map<String,Float> p){
+   if(face){
+    V eye=delta("JeyeR").blend(delta("JeyeL"),(q.x-301)/44);
+    V mid=eye.blend(delta("Jmouth"),(q.y-151)/32);
+    V head=delta("Jhead"),top=delta("Jcrown");
+    V offset=top.blend(mid,(q.y-55)/87).blend(delta("Jchin"),(q.y-183)/23);
+    offset=offset.blend(head,(Math.abs(q.x-323)-33)/48).blend(head,(q.y-205)/90);
+    double bow=cap(delta("Jcrown").y/67),turn=cap(Math.abs(delta("Jnose").x)/39);
+    double open=p.get("ParamMouthOpenY");
+    if(id.contains("Back")||id.contains("LongSide")){
+     double fall=cap((q.y-190)/198);
+     double dx=(q.x-323)*(id.contains("LongSide")?.48*fall:(.08-.36*fall)*fall);
+     offset=offset.plus(new V(dx*bow,-52*bow*fall));
+    }
+    if(id.equals("Chin")||id.equals("JawLine")||id.equals("Face")){
+     offset=offset.plus(new V(0,8*bow*cap((q.y-162)/35)));
+    }
+    if(id.equals("Under_Profile")){
+     double v=(q.y-147)/15;
+     double x=(q.x-323)*(.98-.44*v);
+     return new V(323+x,136+(57+5*bow)*v).plus(eye.blend(delta("Jmouth"),v));
+    }
+    if(id.equals("Nose"))return q.plus(delta("Jnose")).plus(new V(-1.6*open,0));
+    if(id.startsWith("Ear_"))offset=offset.blend(delta("Jear"+side),.84);
+    if(id.contains("Bang")||id.contains("Temple")||id.contains("ShortSide")){
+     double fringe=cap((q.y-75)/80);
+     offset=offset.plus(new V(-.055*delta("Jnose").x*fringe,21*bow*fringe));
+    }
+    if(id.startsWith("Brow")||id.startsWith("Under_Brow"))offset=offset.plus(adjust("eye."+side)).plus(new V(0,15*bow));
+    if(id.contains("Lip")||order>=570&&order<=573){
+     double scale=kind.equals("swap")?.20+.80*open:1;
+     return new V(q.x,183+(q.y-183)*scale).plus(delta("Jmouth")).plus(adjust("mouth")).plus(new V(-2*open,open));
+    }
+    if(id.matches("(Under_Iris|Under_Sclera|Iris|LidFold|Sclera|Glint|LashUpper|LashLower|Swap_ClosedLid)_[RL]")){
+     double scale=kind.equals("swap")?1:.25+.75*p.get("ParamEye"+side+"Open");
+     if(kind.equals("swap"))scale=.68;
+     q=new V(q.x,149+(q.y-149)*scale).plus(adjust("eye."+side)).plus(new V(-1.7*open,17*bow-1.9*open));
+    }
+    return q.plus(offset);
+   }
+   String a="Jshoulder"+side,b="Jelbow"+side,c="Jwrist"+side,e="JmiddleTip"+side;
+   V upper=along(q,a,b,.6),lower=along(q,b,c,.1),hand=along(q,c,e,.45);
+   double bow=cap(delta("Jcrown").y/67);
+   double sway=frame>=287&&frame<=389?delta("Jhead").x:0;
+   double depth=cap((114-cur.get(b).sub(cur.get(c)).len())/92);
+   double weight=cap(Math.abs(sway)/10);
+   double inward=side.equals("R")?1:-1;
+   V drift=new V(inward*weight*(side.equals("R")?4.8:3.1),-weight*2);
+   if(id.contains("Cuff")&&weight>0){
+    drift=drift.plus(new V(-inward*weight*4*cap((q.y-503)/20),0));
+   }
+   if(id.contains("Pleat")){
+    double f=cap((q.y-407)/173);
+    return q.plus(delta("Jskirt"+(q.x<320?"R":"L"))).plus(new V(.20*sway*f,-.22*sway*(q.x-320)/80*f));
+   }
+   if(id.contains("Shoulder"))return upper.plus(new V((side.equals("R")?1:-1)*bow*4,bow*12));
+   if(id.contains("UpperSleeve"))return upper.plus(new V((side.equals("R")?1:-1)*bow*4,bow*12).mul(cap((366-q.y)/84)));
+   if(id.contains("Finger")||id.contains("HandBack")||id.contains("Wrist")||id.startsWith("Swap_")){
+    if(id.startsWith("Swap_Palm")){
+     V axis=cur.get(e).sub(cur.get(c)),across=new V(axis.y,-axis.x).mul(1/axis.len()),rel=hand.sub(cur.get(c));
+     V palm=hand.plus(across.mul(.30*(rel.x*across.x+rel.y*across.y)));
+     if(side.equals("R")){
+      double explain=frame>=105&&frame<=189?cap((77-axis.len())/42):0;
+      double wave=frame>=15&&frame<=96?cap((rest.get(c).y-cur.get(c).y)/210):0;
+      palm=rotate(palm,cur.get(c),.20*wave+.22*explain);
+      for(String digit:new String[]{"thumb","index","middle","ring","little"})if(id.contains("_"+digit+"_")){
+       V start=new V(digit.equals("thumb")?187:202,digit.equals("thumb")?552:568);
+       V pivot=along(start,c,e,.45);
+       V r=pivot.sub(cur.get(c));
+       pivot=rotate(pivot.plus(across.mul(.30*(r.x*across.x+r.y*across.y))),cur.get(c),.20*wave+.22*explain);
+       double spread=switch(digit){case "thumb"->.75;case "index"->.22;case "ring"->-.09;case "little"->-.32;default->0;};
+       if(digit.equals("thumb")){
+        double mix=cap(explain+wave*.75);
+        if(mix>0){
+         V base=pivot.plus(cur.get("JpalmR").sub(pivot).mul(.34));
+         V dst=cur.get("JthumbTipR").sub(base);
+         V v=new V(dst.y,-dst.x).mul((q.x-186)*1.15/dst.len());
+         V tip=base.plus(dst.mul((q.y-551)/24)).plus(v);
+         return palm.blend(tip,mix);
+        }
+        return palm;
+       }
+       return rotate(palm,pivot,spread*wave);
+      }
+     }
+     return palm;
+    }
+    return hand.plus(drift).plus(new V(0,-weight*4*cap((q.y-520)/70))).plus(new V((side.equals("R")?1:-1)*bow*cap((q.y-518)/80)*8,-bow*cap((q.y-518)/80)*7));
+   }
+   if(id.contains("Elbow")){
+    V center=cur.get(b),u=upper.sub(center),v=lower.sub(center);
+    double reach=p.get("ParamFillSleeve"+side);
+    double flex=cap((rest.get(c).y-cur.get(c).y)/115);
+    V bend=u.mul(.95).plus(v.mul(.10)).mul(1+reach*.12);
+    V local=u;
+    double radius=local.len();
+    V round=local.mul(1.18/Math.sqrt(1+.55*Math.pow(radius/24,2)));
+    return center.plus(bend.blend(round,.72*flex)).plus(new V(inward*weight*2,0));
+   }
+   if(id.contains("Cuff")||id.contains("Forearm")){
+    V axis=cur.get(c).sub(cur.get(b)),normal=new V(axis.y,-axis.x).mul(1/axis.len());
+    V d=lower.sub(cur.get(c));
+    double cross=d.x*normal.x+d.y*normal.y;
+    double u=cap((q.y-390)/130);
+    double twist=cur.get("JindexMCP"+side).sub(cur.get("JlittleMCP"+side)).x;
+    double swell=depth*(.22+.16*Math.sin(Math.PI*u));
+    V out=lower.plus(normal.mul(swell*cross+.14*twist*depth*Math.sin(Math.PI*u))).plus(drift.mul(u)).plus(new V(inward*weight*2*(1-u),0));
+    if(id.contains("Cuff")){
+     double k=(d.x*axis.x+d.y*axis.y)/axis.len();
+     out=out.plus(axis.mul(depth*(1.6*k/axis.len()-1/axis.len())));
+    }else out=out.plus(axis.mul((.3-u)*depth*.32-.075*(1-u)*cap((rest.get(c).y-cur.get(c).y)/160)));
+    return out;
+   }
+   return upper;
+  }
+  boolean throat(){return id.equals("ChinShadow")||id.equals("Neck")||id.equals("Under_Neck");}
+  static double smooth(double k){k=cap(k);return k*k*(3-2*k);}
+  static double ease(){return smooth(Math.min(frame-398,494-frame)/5.);}
+  boolean feature(){return id.matches("Brow_[RL]|Nose|LipUpper|LipLower");}
+  V refine(V q,V v){
+   int i=side.equals("R")?0:1;
+   double sg=i==0?-1:1,x=q.x-320,y=q.y-51;
+   double f=smooth(Math.min(frame-398,494-frame)/5.);
+   var h=hairFit[frame];
+   String part=d.getId().toString();
+   double dx=0,dy=0;
+   if(part.contains("TempleSkin")){dx=.87*h[i][0];dy=-10*smooth((y-74)/41)*smooth(-sg*h[i][0]/10);}else if(id.contains("ShortSide")||id.contains("Hair_Temple")){
+    var a=h[i];double tip=smooth((y-103)/18);
+    double c=i==0?-41:45;
+    double follow=smooth((y-52)/52)*(.43+.57*smooth((c*sg+8-sg*x)/14));
+    dx=follow*(.87*a[0]+.42*tip*(a[3]-a[0])+.029*a[1]*(x-c));
+    dy=.84*a[2]*smooth((y-70)/49); if(part.contains("ShortReverse")){double pull=smooth(-sg*a[0]/12);dx=.56*a[0]+.49*pull*(x-(i==0?-40:44));dy*=.8;}
+   }else if(id.contains("BangLong_C")){
+    var a=h[4];double tip=smooth((y-82)/17);
+    dx=smooth((y-36)/46)*(.68*a[0]+.42*tip*(a[3]-a[0])+.046*a[1]*(x-4.5)*(1-tip));
+    dy=.50*a[2]*smooth((y-63)/37);
+   }else if(part.contains("BangTemple")||part.contains("BangBridge")){
+    dx=.34*h[i][0]*smooth((y-29)/54);
+   }else if(id.contains("Back")&&id.contains("Hair")){
+    double lower=smooth((y-179)/76);
+    dx=smooth((Math.abs(x)-39)/32)*(.62*smooth((y-65)/75)*(1-lower)*h[7+i][0]+.96*lower*h[5+i][0]*smooth((408-y)/79));
+   }else if(id.contains("LongSide")){
+    var a=h[2+i];
+    double reach=smooth((y-147)/65)*smooth((302-y)/47);
+    double c=i==0?-46:52;
+    double b=sg*(x-c);
+    double thick=(i==0?.31:.10)*Math.max(-2,Math.min(3,b+9))*smooth((3-b)/9);
+    dx=reach*(.62*a[0]+.027*a[1]*(x-c)+sg*thick);
+   }
+   double near=smooth(-sg*h[i][0]/11);
+   if(part.contains("ShortReverse")){
+    double mid=i==0?-40:44;
+    double support=smooth((y-80)/20)*smooth((127-y)/18);dx=h[i][0]*(.13+.54*support)+(x-mid)*(-.46+.32*support);
+    dy+=near*(1.5-5*smooth((y-106)/16));dx-=near*.2*(x-mid)*smooth((y-105)/13);
+   }else if(part.contains("ShortSide")||part.contains("ShortEar")||part.contains("Hair_Temple")){
+    double blend=smooth((y-64)/35);
+    double mid=i==0?-41:45;
+    dx+=blend*(.16*h[i][0]+near*.21*(x-mid)*smooth((y-96)/15));
+    dx-=near*.28*(x-mid)*smooth((y-107)/15);double trim=near*smooth((y-108)/14);dx-=trim*.36*(x-(i==0?-39:43));dy+=trim*(part.contains("Hair_Temple")?0:1.6);
+    dy-=.75*near*smooth((y-94)/21);
+   }else if(part.contains("BangTemple")||part.contains("BangBridge")){
+    dx+=.16*h[i][0]*smooth((y-39)/40);
+   }else if(part.startsWith("Under_Edge_Hair_BangFine")){
+    dx+=.14*(x-(i==0?-4:12))*smooth((y-33)/38);
+   }else if(part.contains("LongFork")){
+    double z=smooth((y-226)/10)*smooth((253-y)/10);
+    dx+=sg*z*.23*(sg*x-(i==0?37:43));
+   }
+
+   return v.plus(new V(f*dx,f*dy));
+  }
+  V turn(V q,V old){
+   double yaw=Math.max(-1,Math.min(1,delta("Jnose").x/39)),w=Math.abs(yaw),sg=side.equals("R")?-1:1;
+   double near=Math.max(0,-sg*yaw),far=Math.max(0,sg*yaw),x=q.x-323,y=q.y-51;
+   double dx=delta("Jchin").x;
+   double[] e=bias[frame];int lr=sg<0?0:1;
+   double fade=smooth((491-frame)/6.)*smooth((frame-398)/7.);
+   double jaw=e[0]*fade*(.48+.43*smooth((frame-468)/10.));
+   double clear=smooth((-yaw-.25)/.35);
+   if(id.equals("Nose")){
+    double[] f=faceRef[frame][2];
+    double profile=smooth((f[2]-3)/8.5);
+        // Keep the light above the ink compact. The bend is at the y=119 mesh row.
+    double z=y-119;
+    double lift=z<0?-4.65+1.97*Math.max(-3,z):-4.65+2.63*z;
+    double bend=Math.signum(yaw)*profile*(1.95-1.53*Math.min(3,Math.abs(z)));
+    // Slide the light toward the facial midline, tapering into the upper contour.
+    double light=profile*cap((-z-2.99)/3);
+    bend-=Math.signum(yaw)*light*(1.05+.34*Math.max(0,-z-6));
+        lift+=z< -2.9?.52+.55*Math.min(6,-z-3):0;
+    bend+=light*.82*(q.x-322.5);
+    return q.plus(new V(.88*(f[0]-2.839)+.12*delta("Jnose").x+bend-.12*w*(x-2.84),profile*lift));
+   }
+   if(id.equals("LipUpper")||id.equals("LipLower")){
+    double[] f=faceRef[frame][3];
+    double u=x-3;
+    double ratio=Math.max(.66,Math.min(1,.58*f[1]/14+.42*(1-.14*w)));
+    double gap=.32*w*Math.tanh(u/2);
+    return q.plus(new V(.87*(f[0]-3)+.13*delta("Jmouth").x+(ratio-1)*u-gap,.015*yaw*u-.78*Math.tanh((130.8-f[3])/2.8)-(.135+.055*w)*(y-130.8)));
+   }
+   if(throat()){
+    double high=cap((185-y)/26);
+    if(id.equals("ChinShadow"))return q.plus(new V(x*.23*w-2*w, -w*cap((164-y)/20)*(19-.46*x*yaw)));
+    return q.plus(new V((x*.2-1.5)*high*w,-w*high*4));
+   }
+   if(id.contains("LongSide")){
+    double root=cap((222-y)/112);
+    double u=smooth((y-123)/78)*smooth((302-y)/42)*fade;
+    double shrink=Math.min(.17,Math.max(0,-e[7+lr]/21));
+    double center=sg<0?-44:47;
+    return q.plus(new V(yaw*(3+6*root)-sg*near*root*2+u*(.84*e[5+lr]-shrink*(x-center+sg*9)),0));
+   }
+   if(id.equals("Chin")){
+    double d=q.x-322.5;
+    return old.plus(new V(jaw-yaw*(Math.hypot(d,2)-2)*.49*cap((196-q.y)/3),0));
+   }
+   if(id.equals("Face")||id.equals("JawLine")||id.equals("Under_Face")){
+    double width=Math.hypot(x,3)-3;
+    double h=smooth((y-50)/72);
+    double pull=delta("Jhead").x*(1-h)+dx*h;
+    V g=guide(2);double cheek=smooth((y-90)/28)*smooth((147-y)/16);
+    return q.plus(new V(jaw*smooth((y-116)/30)+fade*cheek*.70*(e[1]+(e[2]-e[1])*smooth((x+16)/32))+.82*Piece.smooth((494-frame)/5.)*contour(x,y)+.85*g.x*cheek+pull-yaw*width*(.24+.13*h-.22*smooth((y-132)/12)),.90*g.y*cheek-yaw*x*.015*h+(id.equals("Face")?.57:-.40)*smooth((y-119)/17)*smooth((149-y)/8)));
+   }
+   if(id.equals("Under_Profile")){
+    double v=(q.y-147)/15;v=v<.6?v*1.41:.846+(v-.6)*.385;double wide=1.08-.57*Math.pow(cap(v),6)-.36*Math.pow(1-cap(v),5);
+    return new V(323+jaw*smooth((q.y-160)/37)+dx*(.76+.24*v)+x*wide-.31*yaw*Math.abs(x)*wide,88+107.8*v-6.25*v*v*Math.pow(x/34,2));
+   }
+   if(id.startsWith("Ear_")){
+    return q.plus(new V((near*10+far*6)*-sg+(q.x-(side.equals("R")?270:374))*near*1.33,-2*near));
+   }
+   if(id.contains("Crown"))return q.plus(new V((4-3*smooth((y-25)/48))*yaw,0));
+   if(id.contains("Back")){
+    double root=smooth((y-53)/93);
+    return q.plus(new V(yaw*(2-8*root)+x*.012*w+.78*fade*e[3+lr]*smooth((y-38)/69)*smooth((272-y)/81)*smooth((Math.abs(x)-30)/28),0));
+   }
+   if(id.contains("ShortSide")||id.contains("Temple")){
+    double c=id.contains("ShortSide")?(sg<0?277:366):(sg<0?285:359);
+    double gain=id.contains("ShortSide")?(sg<0?.04:.12):-.06;
+    double u=smooth((y-44)/85);
+    return q.plus(new V(yaw*(13+5*u)+(q.x-c)*gain*near+sg*far*2+(sg<0?-near*(1+2.6*u)-far*2.8:sg*near*1.4*(1-u)),near*(sg<0?10:11)*u));
+   }
+
+   if(id.contains("Bang")){
+    double u=smooth((y-20)/77);
+    double across=1-.56*smooth(Math.abs(x)/55);
+    V flow=old.blend(q.plus(new V(yaw*(3+28*u*across)+x*.035*w,0)),.06+.80*w*w*w);
+    V g=guide(0);double weight=smooth((y-11)/31)*(.92-.74*smooth(Math.abs(x)/38));
+    weight*=1-clear*smooth((y-40)/23);
+    if(id.startsWith("Under_Edge_Hair_Bang"))flow=flow.plus(new V(-.006*x*smooth((74-y)/19),-.12*smooth((74-y)/17)));
+    if(id.contains("BangLong_C"))flow=flow.plus(new V(1.60*smooth((yaw-.49)/.36)*smooth((y-39)/24)*smooth((100-y)/20)*smooth((18-x)/15),0));
+    if(id.contains("BangLong_C"))flow=flow.plus(new V(.42*Math.max(0,yaw)*smooth((y-25)/22)*smooth((91-y)/19),0));
+    flow=flow.plus(new V(-3.7*clear*smooth((y-17)/27)*smooth((77-y)/25)*smooth((54-Math.abs(x))/27),0));
+    V drift=guide(10).blend(guide(11),smooth((y-45)/30)*smooth((14-x)/20));
+    double gain=smooth((494-frame)/6.)*smooth((y-12)/32)*(.53-.42*smooth(Math.abs(x)/39))*(1-.65*smooth((y-76)/19));
+    gain*=1-smooth((w-.40)/.26)*smooth((y-39)/23);
+    flow=flow.plus(new V(gain*drift.x,.58*gain*drift.y));
+    double tip=smooth((y-70)/22);
+    return flow.plus(new V(weight*g.x*(1-.45*tip),weight*Math.min(2.3,g.y)*(1-tip)-3.7*u*u-.025*yaw*x));
+   }
+   if(id.contains("Brow")||id.matches("(Under_Iris|Under_Sclera|Iris|LidFold|Sclera|Glint|LashUpper|LashLower)_[RL]")){
+    boolean brow=id.contains("Brow");
+    V d=delta("Jeye"+side),fit=adjust("eye."+side);
+    double u=q.x-(side.equals("R")?301:345);
+    double ex=d.x+fit.x*1.72+1.9*yaw;
+    if(brow){
+     var f=faceRef[frame][lr];
+     double center=lr==0?-15:27.5,span=lr==0?16:21;
+     double ratio=Math.max(.55,Math.min(1.26,.70*f[1]/span+.30*(1-.38*far+.12*near)));
+     double u0=x-center;
+     return q.plus(new V(.83*(f[0]-center)+.17*(ex-2*yaw)+u0*(ratio-1),.024*u0*yaw-(y-(lr==0?82.55:81.97))*((.04+.10*smooth(sg*u0/10))*w+(lr==0?.085+.072*far+.113*Math.exp(-Math.pow((frame-433)/1.36,2))*(1-.50*smooth(u0/6)):0))));
+    }
+    boolean left=side.equals("R");
+    var ref=eyes[frame][left?0:1];
+    double a=left?-18.907:25.094;
+    double up=ref[1]/(left?29.667:28),lo=ref[2]/(left?20.333:19.667);
+    double upper=Math.min(1.16,Math.max(.58,.89*up+.11*(1-.36*far+.06*near)));
+    double lower=Math.min(1.14,Math.max(.59,.77*lo+.23*upper));
+    double ht=cap((11-ref[3])/3.6);
+    double shift=.88*(ref[0]-a)+.12*(ex-.45*yaw);
+    double k=upper+(lower-upper)*smooth((y-94)/9);
+    double move=0;
+    double bend=yaw*.019*u;
+    if(id.contains("Iris")||id.startsWith("Glint")){
+     k=.48*k+.52;
+    }else if(id.startsWith("LashUpper")||id.startsWith("LidFold")){
+     k=upper;
+     move=.40*ht+bend+(y-93.5)*(.025*w-.045*smooth(Math.abs(u)/14));
+     if(id.startsWith("LashUpper")){
+      double center=1-smooth((Math.abs(x-a)-3)/5);
+      // Redistribute the inner lash without moving the measured endpoints.
+      double lob=left?(x< -17.5?0:x< -15?1.22:x< -12?1.10:-.88):(x>20.5?0:x>18?1.48:x>15?.44:0);
+      shift-=sg*lob*k;
+      double inner=smooth((-sg*(x-a)-2)/4);
+      double edge=(1-center)*(.80+.18*inner);
+      double endY=left?.26:.015;
+      move+=edge*(endY+(y-93.5)*(.07*inner-.012)-move);
+      move+=center*((left?.296:-.028)+(y-93.5)*(left?.015:.023)-move);
+      // Ease the line weight separately while the gaze settles at rest.
+      double finish=smooth((frame-489)/4.);
+      if(finish>0)move+=finish*(.105*(y-93.5)+.025)/Math.max(.1,ease());
+     }
+    }else if(id.startsWith("LashLower")){
+     k=lower;
+     move=-.62*ht+.58*bend+.12*ht*(y-104)*smooth(Math.abs(u)/10);
+    }else move=(.40-1.02*smooth((y-94)/9))*ht+.75*bend;
+    return q.plus(new V(shift+(q.x-320-a)*(k-1),move));
+   }
+   return old;
+  }
+  void key(int t,Map<String,Float> p,CModel model){
+   float a=alpha(p);
+   boolean still=!((t>15&&t<96)||(t>105&&t<189)||(t>198&&t<278)||(t>287&&t<389)||(t>398&&t<494)||(t>504&&t<566));
+   if(kind.equals("rest")){
+    times.add(t);opacity.add(still?1f:0f);coords.add(d.getDefaultKeyForm().getPositions().clone());return;
+   }
+   if(still&&id.startsWith("Hair_"))a=0;
+   boolean neckKey=throat()&&(t>=397&&t<=495||t==0||t==566);
+   if(neckKey){
+    // Keep a key on either side of the turn for neck layers with no other motion.
+   }else if(!face&&!arm){
+    if(control.isEmpty())return;
+    if((t<398||t>496)&&times.size()>1&&a==opacity.get(opacity.size()-1)&&a==opacity.get(opacity.size()-2)){
+     times.set(times.size()-1,t);return;
+    }
+   }else{
+    boolean moving=face?(t>=198&&t<=278||t>=287&&t<=389||t>=398&&t<=566||t>=15&&t<=96||t>=105&&t<=189):t>=15&&t<=389;
+    if(!moving&&t!=0&&t!=566&&t!=390&&t!=397&&t!=14)return;
+    if(!face&&t>390&&t!=566)return;
+
+   }
+   times.add(t);opacity.add(a);
+   float[] pos=d.getDefaultKeyForm().getPositions().clone();
+   if((throat()&&t>398&&t<494)||(face||arm)&&((t>15&&t<96)||(t>105&&t<189)||(t>198&&t<278)||(t>287&&t<389)||(t>398&&t<494)||(t>504&&t<566))){
+    var def=model.getDeformer(new CDeformerId(target));
+    for(int i=0;i<xy.length;i+=2){
+     V v=warp(new V(320+(xy[i]-1024)/S,981+(xy[i+1]-3900)/S),p);
+     if(id.equals("Face")||id.equals("Under_Face")||id.startsWith("Under_Edge_Forearm")){
+      var pt=def.transformLocalToCanvas(new GVector2(pos[i],pos[i+1]),new GVector2(),0);
+      double mix=id.contains("Forearm")?.10:.07*cap(Math.abs(delta("Jnose").x)/38)+.09*cap(delta("Jcrown").y/68);
+      v=v.blend(new V(320+(pt.getX()-1024)/S,981+(pt.getY()-3900)/S),mix);
+     }
+     if(t>398&&t<494){
+      V q=new V(320+(xy[i]-1024)/S,981+(xy[i+1]-3900)/S);
+      if(feature()||throat()||id.matches("(Under_Iris|Under_Sclera|Iris|LidFold|Sclera|Glint|LashUpper|LashLower)_[RL]"))v=q;
+      v=v.blend(turn(q,v),ease());
+      if(t>=489&&!feature()&&!id.matches("(Under_Iris|Under_Sclera|Iris|LidFold|Sclera|Glint|LashUpper|LashLower)_[RL]")&&!id.equals("Chin")&&!throat()&&!id.contains("LongSide")){
+       double end=(t-489)/5.;
+       if(id.equals("Under_Profile"))v=v.blend(turn(q,v),.82);
+       if(!id.equals("Under_Profile")){
+        double relax=id.contains("Bang")?.98*smooth(end):((id.contains("Hair")||id.contains("Ear")||id.contains("Temple"))?smooth(Math.min(1,(1.22-.29*smooth((.66-end)/.35))*end)):.80*smooth(end));
+        v=v.blend(q,relax);
+       }
+       if(id.contains("Back")&&id.contains("Hair"))v=v.plus(new V(-1.31*Math.tanh((q.x-323)/30),-.53).mul(Math.sin(Math.PI*end)*(1-.61*end)*smooth((q.y-65)/40)*smooth((251-q.y)/66)));
+       if(id.contains("Crown"))v=v.plus(new V(-.26*Math.tanh((q.x-323)/30),0).mul(Math.sin(Math.PI*end)*smooth((q.y-56)/38)));
+       if(id.equals("Face"))v=v.plus(new V(0,1.20*smooth((q.y-175)/11)*Math.sin(Math.PI*end)));
+       if(id.contains("Bang"))v=v.plus(new V(.29*Math.sin(Math.PI*end)*smooth((end-.1)/.45)*smooth((q.y-94)/23)*smooth((157-q.y)/17)*smooth((350-q.x)/21)+1.0*Math.sin(Math.PI*end)*(1-end)*smooth((q.y-82)/32),0));
+      }
+     }
+     if(t>398&&t<494&&(id.contains("Hair_")||id.contains("BangBridge")||id.contains("TempleSkin")))v=refine(new V(320+(xy[i]-1024)/S,981+(xy[i+1]-3900)/S),v);
+     var u=def.transformCanvasToLocal(new GVector2((float)(1024+(v.x-320)*S),(float)(3900+(v.y-981)*S)),new GVector2(),0);
+     pos[i]=u.getX();pos[i+1]=u.getY();
+    }
+   }
+   coords.add(pos);
+  }
+  void bindHair(CModelSource m,CParameterGuid guid,PrintWriter out)throws Exception{
+   String name=d.getId().toString();
+   if(!name.startsWith("Hair_"))return;
+   var rot=new CRotationDeformerSource(m);
+   String key="Pivot"+name;
+   rot.setId(new CDeformerId(key));rot.setLocalName(key);
+   rot.setTargetDeformerGuid(d.getTargetDeformerGuid());
+   rot.setCircleRadiusOnCanvas(13);rot.setHandleLengthOnCanvas(28);
+   int top=0,base=0;
+   for(int i=0;i<xy.length;i+=2){if(xy[i+1]<xy[top+1])top=i;if(xy[i+1]>xy[base+1])base=i;}
+   var forms=new ArrayList<CFormGuid>();float[] keys=new float[times.size()];
+   double restAngle=0,peak=0,travel=0;
+   float startX=0,startY=0;
+   for(int i=0;i<keys.length;i++){
+    keys[i]=times.get(i);
+    var p=coords.get(i);
+    float x=p[top],y=p[top+1];
+    double dir=Math.atan2(p[base+1]-y,p[base]-x);
+    if(i==0){restAngle=dir;startX=x;startY=y;}
+    float a=(float)(.65*Math.IEEEremainder(dir-restAngle,Math.PI*2));
+    peak=Math.max(peak,Math.abs(Math.toDegrees(a)));
+    travel=Math.max(travel,Math.hypot(x-startX,y-startY));
+    double c=Math.cos(a),s=Math.sin(a);
+    for(int j=0;j<p.length;j+=2){
+     double u=p[j]-x,v=p[j+1]-y;
+     p[j]=(float)(u*c+v*s);p[j+1]=(float)(v*c-u*s);
+    }
+    var f=new CRotationDeformerForm();f.setScale(1);f.setOriginX(x);f.setOriginY(y);f.setAngle((float)Math.toDegrees(a));
+    rot.getKeyforms().add(f);f.setGuid(new CFormGuid(UUID.randomUUID()));f.setup(m,rot);forms.add(f.getGuid());
+   }
+   var grid=rot.getKeyformGridSource();
+   grid.getClass().getMethod("import",CModelSource.class,List.class,List.class).invoke(grid,m,List.of(new kotlin.Pair<>(guid,keys)),forms);
+   m.getRootPart().addChild(rot,-1);d.setTargetDeformerGuid(rot.getGuid());
+   out.println(name+","+key+","+target+","+keys.length+","+peak+","+travel);
+  }
+
+  void finish(CModelSource m,CParameterGuid guid)throws Exception{
+   if(times.isEmpty())return;
+   // Spread the last turn correction over four intervals without changing endpoints.
+   if(face&&!id.matches("(Under_Iris|Under_Sclera|Iris|LidFold|Sclera|Glint|LashUpper|LashLower)_[RL]")&&!id.equals("Chin")&&!throat()&&!id.contains("LongSide")){
+    int first=times.indexOf(490),last=times.indexOf(494);
+    if(first>=0 && last==first+4){
+     float[] a=coords.get(first),b=coords.get(last);
+     for(int i=first+1;i<last;i++){
+      float f=(i-first)*.25f;
+      float[] p=coords.get(i);
+      float weight=id.contains("Bang")?.07f:0f;
+      for(int j=0;j<p.length;j++)p[j]+=weight*((1-f)*a[j]+f*b[j]-p[j]);
+     }
+    }
+   }
+   var ids=new ArrayList<CFormGuid>();float[] keys=new float[times.size()];
+   d.getKeyforms().clear();
+   for(int i=0;i<keys.length;i++){
+    keys[i]=times.get(i);
+    var f=new CArtMeshForm(d,(d.getId().toString().startsWith("Under_ShortReverse")&&keys[i]>398&&keys[i]<494)?540:(id.equals("Under_Profile")&&keys[i]>398&&keys[i]<494)?537:(id.startsWith("Under_Edge_Hair_Bang")&&keys[i]>398&&keys[i]<494)?(id.contains("Sweep")||id.contains("Needle")?541:555):(id.startsWith("Under_Edge_Hair_Crown")&&keys[i]>398&&keys[i]<494)?539:order,opacity.get(i),coords.get(i),CoordType.Companion.b());
+    if(keys[i]>398&&keys[i]<494){
+     String name=d.getId().toString();
+     double fade=smooth(Math.min(keys[i]-398,494-keys[i])/6.);
+     int lr=name.endsWith("_R")?0:1;
+     var h=hairFit[(int)keys[i]];
+     double k=0;
+     if(name.startsWith("Hair_LongFork"))k=lr==0?-.012:.092;
+     if(name.startsWith("Hair_LongSide"))k=lr==0?-.065:.074;
+     if(name.matches("Under_(WispSleeve|SideSleeve)_.*|Hair_BackWispLow_.*"))k=lr==0?.008:.047;
+     if(name.matches("Hair_(ShortSide|Temple)_.*"))k=lr==0?-.018:.035;
+     if(k<0){float v=(float)(1+fade*k);f.setMultiplyColor(new CFloatColor(v,v,v,1));}
+     if(k>0){float v=(float)(fade*k*.32);f.setScreenColor(new CFloatColor(v,v,v,0));}
+    }
+
+    f.setGuid(new CFormGuid(UUID.randomUUID()));d.getKeyforms().add(f);f.setup(m,d);ids.add(f.getGuid());
+   }
+   var grid=d.getKeyformGridSource();
+   grid.getClass().getMethod("import",CModelSource.class,List.class,List.class).invoke(grid,m,List.of(new kotlin.Pair<>(guid,keys)),ids);
+  }
+ }
+}

@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja"><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 顔の左右往復　髪の分割原画</title>
+<style>
+*{box-sizing:border-box}body{background:#f2f6fa;color:#1e2843;margin:0;font:15px/1.6 system-ui,sans-serif}main{max-width:1780px;margin:auto;padding:24px 3%}header,.row,nav{display:flex;align-items:center;gap:14px;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:clamp(20px,2.3vw,32px);margin:4px 0}p{margin:8px 0;color:#52647a}a,button{color:#095c72}button,select{border:1px solid #bdcbd8;border-radius:8px;padding:8px 12px;background:white;cursor:pointer;font:inherit}button:hover{border-color:#097c81}#clock{font-variant-numeric:tabular-nums;font-size:24px;font-weight:700}input{accent-color:#087c82;flex:1;min-width:130px}#views{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0}figure{margin:0;background:white;padding:6px;overflow:hidden;border-radius:10px}figure img{width:100%;display:block}figcaption{padding:3px 8px 8px;text-align:center;font-weight:650}#ticks{display:grid;grid-template-columns:repeat(11,1fr);gap:4px;margin:14px 0}#ticks button{padding:6px 0;font-size:14px;font-variant-numeric:tabular-nums}#ticks button.active,#play{background:#086872;color:white}#ticks button.orig{border-bottom:3px solid #14aca6}small{color:#56667e}#views.all{grid-template-columns:repeat(6,minmax(0,1fr))}#views.face img{aspect-ratio:1.33;object-fit:cover;object-position:top}#links a{margin-right:15px}@media(max-width:760px){#views,#views.all{grid-template-columns:repeat(2,minmax(0,1fr))}#ticks{grid-template-columns:repeat(6,1fr)}main{padding:12px}.row{gap:7px}}
+</style>
+<main>
+<header><h1>瀬尾凪　顔の左右往復</h1><nav><a href="times.csv">原画対応表</a><a href="README.md">作成方法</a></nav></header>
+<p>髪の分割原画 v1　／　0.00〜3.20秒　／　0.10秒間隔　／　33時刻</p>
+<div class="row"><span id="clock"></span><button id="back" aria-label="前へ">←</button><button id="play">再生</button><button id="next" aria-label="次へ">→</button><input aria-label="時刻" type="range" min="0" max="32" id="slide" value="0"><select id="layout" aria-label="表示"><option value="">全体</option><option value="face">頭部</option><option value="all">横一列</option></select></div>
+<p id="ref"></p>
+<div id="views"></div>
+<div id="ticks"></div><small>下線付きは髪ありに同時刻の正面原画を使った時刻です。ほかは補間です。左右キーで移動し、画像を選ぶと原寸で開きます。</small>
+<p>髪なしと各部のみの図では、原画で隠れている部分を推定しています。再合成用の透過層は次のリンクから開けます。</p>
+<div id="links"></div><p>© 2026 こまいろ日和・校内くらし試作部　<a href="../../../../LICENSE.md">CC BY 4.0</a></p>
+</main>
+<script>
+const $=id=>document.getElementById(id), data=DATA, parts=['full','bare','bangs','short','long','back'], labels=['髪あり','髪なし','前髪のみ','短い横髪のみ','長い横髪のみ','後ろ髪のみ']
+let i=0,timer
+$('views').innerHTML=labels.map((s,j)=>'<figure><figcaption>'+s+'</figcaption><a target="_blank"><img alt="'+s+'"></a></figure>').join('')
+const figs=[...document.querySelectorAll('figure a')]
+function show(k){
+ i=(k+33)%33
+ const d=data[i],file=d.file+'.png'
+ $('clock').textContent=d.seconds+' 秒'
+ $('slide').value=i
+ $('ref').textContent=d.frame+' コマ目　／　'+(d.type==='original'?'同時刻の原画 '+d.source:'補間　'+d.left+'（'+(+d.previous/30).toFixed(3)+'秒）〜 '+d.right+'（'+(+d.next/30).toFixed(3)+'秒）')
+ figs.forEach((a,j)=>{a.href=parts[j]+'/'+file;a.firstChild.src=a.href})
+ $('links').innerHTML=['visible',...parts.slice(2)].map((v,j)=>'<a href="layers/'+v+'/'+file+'">'+['髪以外の可視部','前髪','短い横髪','長い横髪','後ろ髪'][j]+'</a>').join('')
+ ticks.forEach((b,j)=>b.classList.toggle('active',i===j))
+}
+const ticks=data.map((d,j)=>{let b=document.createElement('button');b.textContent=d.seconds;b.onclick=()=>show(j);if(d.type==='original')b.className='orig';$('ticks').append(b);return b})
+$('slide').oninput=e=>show(+e.target.value)
+$('back').onclick=()=>show(i-1)
+$('next').onclick=()=>show(i+1)
+$('play').onclick=()=>{if(timer){clearInterval(timer);timer=null;$('play').textContent='再生'}else{timer=setInterval(()=>show(i+1),100);$('play').textContent='停止'}}
+$('layout').onchange=e=>$('views').className=e.target.value
+onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowLeft'){e.preventDefault();show(i+(e.key==='ArrowRight'?1:-1))}}
+show(0)
+</script></html>
