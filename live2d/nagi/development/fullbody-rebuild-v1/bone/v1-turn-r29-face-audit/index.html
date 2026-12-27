@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>凪 ｜ 顔・耳・首　改訂29</title>
+<style>
+body{margin:auto;padding:15px;max-width:1500px;background:#121d30;color:#e4efff;font:15px/1.65 system-ui,sans-serif}h1{font-size:22px;margin:0}small,a{color:#84ded7}nav{display:flex;flex-wrap:wrap;align-items:center;gap:10px;margin:12px 0}select,button{color:white;background:#263752;border:1px solid #65748c;border-radius:6px;padding:8px}input{accent-color:#60d4c6}#range{flex:1}section{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;text-align:center}canvas{width:100%;display:block}p{padding:10px;background:#20334e}table{width:100%;text-align:right;border-collapse:collapse;white-space:nowrap}td,th{padding:5px;border-bottom:1px solid #384963}td:first-child,th:first-child{text-align:left}tbody tr:hover,.on{background:#235858}tbody tr,button{cursor:pointer}
+</style>
+<h1>凪　顔・耳・首の原画比較</h1><small>改訂29　／　顔の左右往復　／　原画と同時刻の35コマ　　<a href="measure.csv">測定値</a>　<a href="README.md">読み方</a></small>
+<nav><button id="prev">前</button><input id="range" type="range" min="0" max="34"><button id="next">次</button><select id="time"></select><select id="region"><option>全体</option><option>画面左の耳</option><option>画面右の耳</option><option>眉と目</option><option>鼻と口</option><option>顎と首</option></select><select id="part"></select><label><input type="checkbox" id="mark">範囲を表示</label></nav>
+<section><div>原画<canvas id="a"></canvas></div><div>改訂29<canvas id="b"></canvas></div><div>改訂29　髪を非表示<canvas id="c"></canvas></div></section>
+<small>青緑は見える部分、橙は髪の下にある部分。市松模様は髪を外したときの透明部分です。原画にはモデルの範囲を重ねます。</small>
+<p id="stats"></p>
+<div style="overflow:auto"><table><thead><tr><th>モデルの層</th><th>可視 px²</th><th>髪の下 px²</th><th>線の差 px</th><th>平坦な肌の差 R / G / B</th><th>RGB差</th><th>近傍差</th></tr></thead><tbody id="list"></tbody></table></div>
+<small>行を選ぶと対応する層が強調されます。面積0は非表示または他の層に隠れた状態です。「—」は標本不足。末尾Rは主に画面左です。</small>
+<script src="data.js"></script><script src="mask.js"></script><script>
+const el=id=>document.getElementById(id),pic=new Image(),map=document.createElement('canvas')
+map.width=570;map.height=600
+let pos=frames.indexOf(50),part=parts.indexOf('ChinShadow')
+parts.forEach((s,j)=>el('part').add(new Option(s,j)))
+frames.forEach((t,i)=>el('time').add(new Option((t/30).toFixed(3)+'秒　F'+t+'　'+rows[i*45].art,i)))
+const fmt=x=>x==null?'—':x.toFixed(2)
+function render(){
+ const t=frames[pos],v=rows.slice(pos*45,pos*45+45),r=geom[pos],n=neck.slice(pos*2,pos*2+2)
+ el('part').value=part;el('time').value=el('range').value=pos
+ let g=map.getContext('2d');g.clearRect(0,0,570,600)
+ if(el('mark').checked)for(let m=mask[t],j=0;j<m.length;j+=3)if((m[j+2]&127)==part+1){g.fillStyle=m[j+2]>127?'#ff991ca6':'#00c6ab94';g.fillRect(m[j]%570,Math.floor(m[j]/570),m[j+1],1)}
+ const [x,y,w,h]=[[0,0,570,600],[55,190,246,225],[269,190,246,225],[65,179,440,166],[126,285,340,157],[95,345,380,232]][el('region').selectedIndex]
+ for(let j=0;j<3;j++){let c=el('abc'[j]);c.width=w;c.height=h;let ctx=c.getContext('2d');ctx.drawImage(pic,j*570+x,y,w,h,0,0,w,h);ctx.drawImage(map,x,y,w,h,0,0,w,h)}
+ el('stats').textContent='顎先のずれ X '+fmt(r.v29ChinX-r.artChinX)+' ／ Y '+fmt(r.v29ChinY-r.artChinY)+' px　　首幅 '+n[0].width+' → '+n[1].width+' px　　顎下の影 '+n[0].shadowArea+' → '+n[1].shadowArea+' px²　　通常表示で最大の透明領域　左 '+gaps[pos*2].largestPx2+' ／ 右 '+gaps[pos*2+1].largestPx2+' px²'
+ el('list').innerHTML=v.map((a,k)=>'<tr onclick="choose('+k+')" class="'+(part===k?'on':'')+'"><td>'+a.part+'</td><td>'+fmt(a.visible/9)+'</td><td>'+fmt(a.covered/9)+'</td><td>'+(a.edgeCount>=12?fmt(a.edgePx):'—')+'</td><td>'+(a.flatN>=90?[a.flatR,a.flatG,a.flatB].map(fmt).join(' / '):'—')+'</td><td>'+(a.visible>=36?fmt(a.allMAE):'—')+'</td><td>'+(a.visible>=36?fmt(a.nearMAE):'—')+'</td></tr>').join('')
+}
+function choose(i){part=i;el('mark').checked=true;render()}
+function load(i){pos=(i+35)%35;pic.src='views/'+frames[pos]+'.png'}
+pic.onload=render;el('prev').onclick=()=>load(pos-1);el('next').onclick=()=>load(pos+1);el('time').onchange=el('range').oninput=e=>load(+e.target.value);el('region').onchange=el('mark').onchange=render;el('part').onchange=e=>choose(+e.target.value);load(pos)
+</script></html>
