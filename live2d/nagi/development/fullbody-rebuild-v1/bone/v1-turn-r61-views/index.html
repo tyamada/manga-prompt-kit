@@ -1,0 +1,29 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪｜髪の立体構造</title>
+<style>
+body{max-width:1150px;margin:2vh auto;padding:0 2vw;background:#091524;color:#e6edf6;font:16px/1.7 system-ui,sans-serif}video{width:100%;display:block;max-height:69vh}button{font:inherit;background:#162941;color:inherit;border:1px solid #355273;padding:.35em .85em;border-radius:8px;cursor:pointer;margin:.25em}button:hover,button[aria-pressed=true]{color:#59e0cf;border-color:#59e0cf}output{font-variant-numeric:tabular-nums;color:#59e0cf}p{color:#bdd0e1}
+</style>
+<nav><button data-mode="orbit" aria-pressed="true">立体構造</button><button data-mode="compare">左右往復を比較</button></nav>
+<video src="orbit.mp4" controls muted playsinline preload="auto"></video>
+<div id="marks"></div>
+<button id="prev">前へ</button><button id="next">次へ</button>　<output></output>
+<p>水色は前髪、橙色は短い横髪。奥行きと幅方向の丸みは推定です。立体構造では右上が真上、右下が左の視点から水平に90°移動した位置です。比較では右側だけ補完層を含みます。</p>
+<script>
+const v=document.querySelector('video'),marks=document.querySelector('#marks'),o=document.querySelector('output')
+let fps=60,max=1079
+function seek(n){v.pause();v.currentTime=(Math.max(0,Math.min(max,n))+.05)/fps}
+function index(){return Math.min(max,Math.floor(v.currentTime*fps+.001))}
+function setup(mode){
+ const rot=mode==='orbit'
+ fps=rot?60:15;max=rot?1079:192
+ document.querySelectorAll('[data-mode]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.mode===mode))
+ marks.replaceChildren()
+ for(const [name,n] of rot?[['全18束',0],['前髪',360],['短い横髪',720],['約−45°',27],['−90°',64],['約＋45°',332],['＋90°',295]]:[['開始',0],['0.767秒',46],['1.117秒',67],['1.600秒',96],['2.400秒',144],['終了',192]]){
+ const b=document.createElement('button');b.textContent=name;b.onclick=()=>seek(rot&&name.includes('°')?360*Math.floor(index()/360)+n:n);marks.append(b)
+ }}
+document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>{v.pause();v.src=b.dataset.mode+'.mp4';setup(b.dataset.mode)})
+document.querySelector('#prev').onclick=()=>seek(index()-1)
+document.querySelector('#next').onclick=()=>seek(index()+1)
+function show(){o.value=fps===60?(index()/60).toFixed(3)+' 秒':'原尺 '+(index()/60).toFixed(3)+' 秒';requestAnimationFrame(show)}
+setup('orbit');show()
+</script></html>
