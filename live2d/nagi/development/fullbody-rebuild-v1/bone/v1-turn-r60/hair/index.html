@@ -1,0 +1,55 @@
+<!doctype html><html lang="ja"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪　改訂60 ｜ 毛束の比較</title>
+<style>
+body{font:16px/1.6 system-ui,sans-serif;background:#152132;color:#f4f6fa;max-width:1200px;margin:2vh auto;padding:0 2vw}
+h1{font-size:1.3rem}main{display:flex;gap:4px}article{flex:1;text-align:center;min-width:0}section{overflow:hidden;background:#f4f6fa;margin-top:.4em}video{width:100%;display:block;max-height:65vh}
+.zoom video{max-height:none}.zoom section{aspect-ratio:840/505}.zoom article:nth-child(3) section{aspect-ratio:840/735}.zoom article:nth-child(4) section{aspect-ratio:840/1344}.zoom article:nth-child(3) video{transform:translateY(-22%)} @media(max-width:680px){main{display:grid;grid-template-columns:1fr 1fr}video{max-height:34vh}}
+button,select{background:#28405c;color:white;border:1px solid #547596;border-radius:6px;padding:.45rem .75rem;cursor:pointer;font:inherit}input{width:100%;margin:1em 0;accent-color:#7fdec9}output{color:#7fdec9;font-variant-numeric:tabular-nums}a{color:#c6e3ff;text-decoration:none}
+</style>
+<h1>瀬尾凪　改訂60　顔の左右往復</h1>
+<p><select id="mode" aria-label="比較表示"><option value="">改訂60の4種類</option><option value="back">後ろ髪の新旧比較</option><option value="bangs">前髪の新旧比較</option><option value="short">短い横髪の新旧比較</option><option value="long">長い横髪の新旧比較</option></select>　<button onclick="go(0)">0秒</button> <button onclick="go(46)">0.767秒</button> <button onclick="go(96)">1.600秒</button> <button onclick="go(138)">2.300秒</button></p><main>
+<article><a href="bangs.mp4">前髪</a><section><video muted playsinline preload="auto" src="bangs.mp4"></video></section></article>
+<article><a href="short.mp4">短い横髪</a><section><video muted playsinline preload="auto" src="short.mp4"></video></section></article>
+<article><a href="long.mp4">長い横髪</a><section><video muted playsinline preload="auto" src="long.mp4"></video></section></article>
+<article><a href="back.mp4">後ろ髪</a><section><video muted playsinline preload="auto" src="back.mp4"></video></section></article></main>
+<input type="range" min="0" max="192" value="0" aria-label="時刻">
+<button id="play">再生</button> <button onclick="go(+bar.value-1)">前へ</button> <button onclick="go(+bar.value+1)">次へ</button>
+<select aria-label="再生速度"><option value="1">等速</option><option value=".5">1/2速</option><option value=".25" selected>1/4速</option></select>
+<button onclick="document.body.classList.toggle('zoom')">余白切替</button>　<output>0.000 秒</output>
+<script>
+let clips=[...document.querySelectorAll('video')],bar=document.querySelector('input'),button=document.querySelector('#play'),speed=document.querySelector('select[aria-label=再生速度]')
+let playing=false,token=0
+function show(k){bar.value=k;document.querySelector('output').value=(k/60).toFixed(3)+' 秒　'+k+' / 192'}
+function stop(){token++;playing=false;button.textContent='再生';clips.forEach(v=>v.pause())}
+function go(k){stop();k=Math.min(192,Math.max(0,k));clips.forEach(v=>v.currentTime=(k+.1)/60);show(k)}
+bar.oninput=()=>go(+bar.value)
+speed.onchange=()=>clips.forEach(v=>v.playbackRate=+speed.value)
+button.onclick=async()=>{
+ if(playing)return stop()
+ if(+bar.value>=192)go(0)
+ const current=++token
+ playing=true;button.textContent='停止';speed.onchange()
+ try{await Promise.all(clips.map(v=>v.play()))}catch(e){if(current===token)stop();return}
+ function tick(){
+ if(current!==token)return
+ const t=clips[0].currentTime
+ show(Math.min(192,Math.floor(t*60+.001)))
+ if(clips[0].ended)return go(192)
+ for(const v of clips.slice(1))if(Math.abs(v.currentTime-t)>.025&&!v.seeking)v.currentTime=t
+ requestAnimationFrame(tick)}
+ tick()
+}
+const panel=document.querySelector('main'),original=panel.innerHTML,mode=document.querySelector('#mode')
+mode.onchange=()=>{
+ stop()
+ const k=+bar.value
+ document.body.classList.remove('zoom')
+ panel.innerHTML=mode.value?[59,60].map(rev=>{
+ const path=(rev===59?'../../v1-turn-r59-hair/':'')+mode.value+'.mp4'
+ return '<article><a href="'+path+'">改訂'+rev+'</a><section><video muted playsinline preload="auto" src="'+path+'"></video></section></article>'
+ }).join(''):original
+ clips=[...panel.querySelectorAll('video')]
+ go(k)
+}
+</script></html>
