@@ -1,5 +1,8 @@
 # こよみ Live2Dモデル v38
 
+> **小坂こよみの公開先が変わりました。** [モデル紹介・動作比較](https://tyamada.github.io/koyomi-live2d/) · [新しいリポジトリ](https://github.com/tyamada/koyomi-live2d) · [通常版 v38](https://github.com/tyamada/koyomi-live2d/tree/main/runtime)
+> 以下は移行前の資料です。旧版と比較動画は引き続き参照できます。
+
 [Live2D制作依頼の原文と画像生成指示（Qiita「マンガ制作」第12回の参照資料）](handoff-prompts.md)
 
 **自己紹介 開発版v50（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v50-video) · [6.017秒以降の検証結果](development/phase-2-5/point-intro-v50/README.md#6017秒以降の追加確認) · [実機のコマ送り画像](development/phase-2-5/point-intro-v50/native-skirt-tail.jpg)
