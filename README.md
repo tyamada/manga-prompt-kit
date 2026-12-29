@@ -370,6 +370,8 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 ## 瀬尾凪Live2Dモデル
 
+> 瀬尾凪のLive2Dは[専用リポジトリ](https://github.com/tyamada/nagi-live2d)へ移行しました。[動作紹介](https://tyamada.github.io/nagi-live2d/)と[全版索引](https://tyamada.github.io/nagi-live2d/catalog.html)をご利用ください。以下は旧版の記録です。
+
 **3Dボーンv2（開発版）** · YouTube（各36.6秒、VOICEVOX：波音リツ） · [全身モーション紹介](https://www.youtube.com/watch?v=VTFXIWti9cU) · [3Dボーン・パーツ分割・完成表示の比較](https://www.youtube.com/watch?v=XgNwtm3Doa4) · [動画の見どころ](https://tyamada.github.io/manga-prompt-kit/#nagi-3d-bone-v2)
 
 **最新の全身トラッキング版 v17** · [モデル詳細](live2d/nagi/development/nagi-fullbody-temple-v17/README.md) · [配布ZIP](live2d/nagi/development/nagi-fullbody-temple-v17/nagi-v17-fullbody-vtube-studio-sdk50.zip) · [音声付き紹介動画（18.6秒）](https://tyamada.github.io/manga-prompt-kit/#nagi-v17-introduction) · [YouTubeで視聴](https://www.youtube.com/watch?v=HYbDvDUssds)

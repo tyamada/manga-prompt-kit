@@ -1,5 +1,7 @@
 # 瀬尾凪｜Live2D口パク・まばたき試作
 
+> 瀬尾凪のLive2Dは[専用リポジトリ](https://github.com/tyamada/nagi-live2d)へ移行しました。[動作紹介](https://tyamada.github.io/nagi-live2d/)と[全版索引](https://tyamada.github.io/nagi-live2d/catalog.html)をご利用ください。以下は旧版の記録です。
+
 ## 3Dボーンv2（開発版）
 
 YouTube（各36.6秒、VOICEVOX：波音リツ） · [全身モーション紹介](https://www.youtube.com/watch?v=VTFXIWti9cU) · [3Dボーン・パーツ分割・完成表示の比較](https://www.youtube.com/watch?v=XgNwtm3Doa4)
