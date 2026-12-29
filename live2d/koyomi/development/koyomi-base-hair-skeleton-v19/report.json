@@ -1,0 +1,29 @@
+{
+  "bones": [
+    2.624953609468043,
+    0.08192754484818732
+  ],
+  "surface": [
+    2.732978797711772,
+    0.44166022953051765
+  ],
+  "points": 1179,
+  "projection": 7.229980817415756e-11,
+  "outline_with_ink": 0.6250000000469922,
+  "normal": {
+    "primary_skin_pairs": 18,
+    "primary_coat_pairs": 0,
+    "between_pairs": 76
+  },
+  "lift": {
+    "primary_skin_pairs": 18,
+    "primary_coat_pairs": 10,
+    "between_pairs": 76
+  },
+  "max_errors": {
+    "length_error": 8.526512829121202e-14,
+    "spine_error": 0.0,
+    "root_seam": 0.0,
+    "socket_error": 0.0
+  }
+}
