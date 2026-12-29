@@ -1,0 +1,89 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小坂こよみ｜素体骨格 v2</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;background:#f0f3f4;color:#1b3347;font:15px/1.6 system-ui;max-width:1360px;padding:2vw}header,nav,footer{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}h1{font-size:24px;margin:0}h2{font-size:16px;margin:0 0 6px}small{letter-spacing:.08em}nav{margin:15px 0}button,select{color:inherit;border:1px solid #bfced6;border-radius:8px;background:white;font:inherit;cursor:pointer;padding:5px 11px}button[aria-pressed=true]{background:#153750;color:white}main{display:grid;grid-template-columns:1fr 1fr minmax(265px,.71fr);gap:14px}section,aside{padding:14px;border-radius:14px;background:white}section+section{background:#152d42;color:#fff}canvas{width:100%;display:block}input{accent-color:#098f89}input[type=range],select{width:100%}select{margin:6px auto}label{display:block}hr{border:0;border-top:1px solid #dfe5ec;margin:14px auto}td{padding:4px 3px;border-top:1px solid #e3eaed}table{width:100%;font-size:13px;text-align:right;border-collapse:collapse}td:first-child,th:first-child{text-align:left}p,footer{font-size:13px}output{float:right;font-weight:bold}strong{color:#007773}footer{margin-top:12px} @media(max-width:850px){main{grid-template-columns:1fr 1fr;gap:5px}section{padding:6px}aside{grid-column:1/-1}button{padding:4px 6px}}
+</style>
+<header><h1>小坂こよみ　素体骨格 v2</h1><small>77 点　/　76 接続　/　104 回転軸</small></header>
+<nav></nav><main>
+<section><h2>原画と腕の投影　<span id="ang"></span></h2><canvas id="art" width="1024" height="1536"></canvas><label><input type="checkbox" id="old" checked>修正前の位置を灰色で表示</label></section>
+<section><h2>3D骨格　<span id="deg"></span></h2><canvas id="sk" width="1024" height="1536"></canvas><input id="spin" type="range" min="0" max="360" aria-label="視点"><small style="color:#ff9976">● 本人の右　</small><small style="color:#53e3d2">● 本人の左　</small>黄色は選択軸</section>
+<aside><h2>目印までの距離　px</h2><table><thead><tr><th>部位</th><th>v1</th><th>v2</th></tr></thead><tbody></tbody></table>
+<p>白丸は原画、紫の十字は修正後の目印。肩の回転中心は袖の印より内側です。</p><hr>
+<h2>関節を動かす</h2><select id="joint" aria-label="関節"></select><select id="axis" aria-label="回転軸"></select>
+<label>角度 <output id="val"></output><input type="range" id="slider" step=".01"></label><small id="range"></small>
+<p><button id="reset">基準姿勢に戻す</button></p><p>角度の変更は右の骨格に反映します。下限・上限ボタンで端の姿勢を確認できます。</p>
+<button id="low">下限</button> <button id="high">上限</button>
+</aside></main><footer>上のボタンで原画を切り替え、骨格の下のスライダーで骨格の視点だけを変更できます。　© 2026 こまいろ日和／校内くらし試作部</footer>
+<script>
+const D=__DATA__,N=D.nodes,$=id=>document.getElementById(id), J=$('joint'),A=$('axis'),S=$('slider'),T=$('spin')
+let angle=225,img,pose,focus
+const I=[[1,0,0],[0,1,0],[0,0,1]], dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0),mv=(m,v)=>m.map(r=>dot(r,v)),mul=(m,n)=>m.map(r=>n[0].map((_,i)=>dot(r,n.map(q=>q[i])))),plus=(a,b)=>a.map((x,i)=>x+b[i])
+function rot([x,y,z],v){
+ let t=v*Math.PI/180,s=Math.sin(t),c=Math.cos(t),u=1-c
+ return [[c+x*x*u,x*y*u-z*s,x*z*u+y*s],[y*x*u+z*s,c+y*y*u,y*z*u-x*s],[z*x*u-y*s,z*y*u+x*s,c+z*z*u]]
+}
+function fk(){
+ let p={},R={}
+ for(let [k,n] of Object.entries(N)){
+ let m=R[n.parent]||I
+ p[k]=plus(p[n.parent]||[0,0,0],mv(m,n.local))
+ n.axes.forEach((ax,i)=>{if(k===J.value&&i===+A.value)focus=mv(m,ax.axis);m=mul(m,rot(ax.axis,pose[k][i]))})
+ R[k]=m
+ }
+ return {p,R}
+}
+function draw(left){
+ let c=$(left?'art':'sk').getContext('2d'),a=left?angle:+T.value,t=a*Math.PI/180,C=Math.cos(t),B=Math.sin(t)
+ let {p,R}=fk()
+ if(left)p=D.positions[angle]
+ let cam=left?D.cameras[a]:{cx:512,sole:1503,scale:1}
+ if(!left){
+ let ratio=1
+ for(let [x,y,z] of Object.values(p))ratio=Math.max(ratio,Math.abs(x*C-z*B)/476,Math.abs(y-736)/736)
+ cam.scale=1/ratio;cam.sole=768+736/ratio
+ }
+ function screen([x,y,z]){return [cam.cx+cam.scale*(C*x-B*z),cam.sole-cam.scale*y,B*x+C*z]}
+ function line([x,y],[u,v],color,w){c.beginPath();c.moveTo(x,y);c.lineTo(u,v);c.strokeStyle=color;c.lineWidth=w;c.stroke()}
+ c.clearRect(0,0,1024,1536)
+ if(left&&img.naturalWidth){c.globalAlpha=.8;c.drawImage(img,0,0);c.globalAlpha=1}
+ if(!left)for(let i=103;i<=1503;i+=100)line([60,i],[964,i],'#26445b',2)
+ let list=Object.keys(N).sort((x,y)=>screen(p[x])[2]-screen(p[y])[2])
+ for(let k of list){
+ let parent=N[k].parent;if(!parent)continue
+ if(left&&!/Shoulder|Elbow|Wrist|Palm|Clavicle/.test(k))continue
+ let from=screen(p[parent]),to=screen(p[k]),small=/Thumb|Index|Middle|Ring|Little/.test(k)
+ let color=k.endsWith('.R')?(left?'#a43122':'#ff9976'):k.endsWith('.L')?(left?'#005b59':'#53e3d2'):'#e3edf4'
+ line(from,to,left?'white':'#0c2030',small?6:14);line(from,to,color,small?3:8)
+ c.beginPath();c.arc(to[0],to[1],small?4:9,0,7);c.fillStyle=color;c.fill()
+ }
+ if(left){
+ for(let [v,k,x,y,ox,oy,old,u,w] of D.projection.filter(r=>r[0]===a)){
+ if($('old').checked){line([ox,oy],[x,y],'#545c70',4);c.strokeStyle='#545c70';c.lineWidth=5;c.beginPath();c.arc(ox,oy,12,0,7);c.stroke()}
+ line([u-11,w],[u+11,w],'#9221cc',5);line([u,w-11],[u,w+11],'#9221cc',5)
+ }
+ }else{
+ let k=J.value,origin=p[k],end=n=>screen(plus(origin,focus.map(x=>x*n)))
+ line(end(-60),end(60),'#ffdf50',6)
+ let [x,y]=screen(origin);c.strokeStyle='#ffdf50';c.lineWidth=4;c.beginPath();c.arc(x,y,17,0,7);c.stroke()
+ if(k.startsWith('Eye'))line([x,y],screen(plus(origin,mv(R[k],[0,0,65]))),'white',5)
+ $('deg').textContent=a+'°'
+ }
+}
+const names={Pelvis:'骨盤',Waist:'腰',Spine:'背骨',Chest:'胸部',Thorax:'胸郭上部',Neck:'首',Head:'頭',Jaw:'顎',Eye:'目',Clavicle:'鎖骨',Shoulder:'肩',Elbow:'肘',Wrist:'手首',Palm:'手のひら',Hip:'股関節',Knee:'膝',Ankle:'足首',Ball:'足指の付け根',Thumb:'親指',Index:'人差し指',Middle:'中指',Ring:'薬指',Little:'小指'}
+function label(k){let [part,s]=k.split('.'),j=part.match(/Base|Prox|Dist/)?.[0];return ({R:'右',L:'左'}[s]||'')+names[part.replace(/Base|Prox|Dist/,'')]+({Base:'付け根',Prox:'中間',Dist:'先端側'}[j]||'')}
+function refresh(){let ax=N[J.value].axes[+A.value];S.min=ax.min;S.max=ax.max;S.value=pose[J.value][+A.value];$('range').textContent=ax.min+'° 〜 '+ax.max+'°';$('val').textContent=Number(S.value).toFixed(2)+'°';draw(false)}
+function selectJoint(){A.innerHTML='';N[J.value].axes.forEach((r,i)=>A.add(new Option(r.label,i)));refresh()}
+function reset(){pose={};for(let [k,n] of Object.entries(N))pose[k]=D.poses[angle][k]?.slice()||n.axes.map(()=>0);refresh()}
+function choose(a){
+ angle=a;T.value=a;$('ang').textContent=a+'°'
+ document.querySelectorAll('nav button').forEach((b,i)=>b.setAttribute('aria-pressed',i*45===a))
+ document.querySelector('tbody').innerHTML=D.projection.filter(r=>r[0]===a).map(r=>'<tr><td>'+label(r[1])+'</td><td>'+r[6].toFixed(2)+'</td><td><strong>'+r[9].toFixed(2)+'</strong></td></tr>').join('')
+ reset();img=new Image();img.onload=()=>draw(true);img.src='../koyomi-base-art-v1/art/'+String(a).padStart(3,'0')+'.png'
+}
+for(let a=0;a<360;a+=45){let b=document.createElement('button');b.textContent=a+'°';b.onclick=()=>choose(a);document.querySelector('nav').append(b)}
+for(let [k,n] of Object.entries(N))if(n.axes.length)J.add(new Option(label(k),k))
+J.value='Elbow.R';J.onchange=selectJoint;A.onchange=refresh
+S.oninput=()=>{pose[J.value][+A.value]=Number(S.value);refresh()}
+$('low').onclick=()=>{S.value=S.min;S.oninput()};$('high').onclick=()=>{S.value=S.max;S.oninput()}
+$('reset').onclick=reset;T.oninput=()=>draw(false);$('old').onchange=()=>draw(true)
+choose(225);selectJoint()
+</script></html>
