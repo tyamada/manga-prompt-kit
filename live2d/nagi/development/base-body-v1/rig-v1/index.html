@@ -1,0 +1,61 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 素体リグ v1</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#18324a;background:#edf2f6;font:15px system-ui}
+main{display:grid;grid-template-columns:300px auto;max-width:1200px;margin:auto}aside{padding:24px}h1{font-size:23px;margin:0 0 8px}small{color:#346b74}section{padding:16px;border-radius:15px;background:white;margin:18px 0}button,select,input{font:inherit;accent-color:#096160}select,button{border:1px solid #cbd7e1;background:white;padding:8px;border-radius:8px;color:inherit;cursor:pointer}select,input[type=range]{width:100%}button:hover{background:#effafa}#play{background:#116b69;color:white;width:86px}nav{display:flex;justify-content:space-between;margin:10px 0}output{font:16px monospace}label{display:block;padding:6px 0}a{color:#006a70}canvas{width:100%;height:96vh;background:white;border-radius:16px;margin:2vh 0}p{line-height:1.7;font-size:13px}
+@media(max-width:720px){main{display:flex;flex-direction:column-reverse}canvas{height:55vh;margin:0}aside{padding:10px}section{margin:8px 0}h1{font-size:18px}}
+</style>
+<main><aside><small>瀬尾凪　／　素体リグ v1</small><h1>動作と関節の確認</h1>30 fps　・　身長169 cm
+<section><select id="motion" aria-label="動作"></select>
+<nav><button id="prev">−1</button><button id="play">再生</button><button id="next">＋1</button></nav>
+<input id="seek" type="range" min="0" value="0" aria-label="コマ"><output id="time"></output>
+<nav><button id="back">前の原画</button><button id="forth">次の原画</button></nav>
+<select id="focus" aria-label="範囲"><option>全身</option><option>右手を追う</option><option>顔を追う</option><option>足元</option></select>
+<label><input id="art" type="checkbox" checked> 同じコマの動作原画</label>
+<label><input id="bones" type="checkbox" checked> 関節と接続線</label>
+<label><input id="face" type="checkbox" checked> まぶた・鼻・口の範囲</label>
+<small id="note"></small></section>
+<p>青は本人の右、赤は左、緑は体軸。点と線は編集モデルを再読込して取得した位置です。原画があるコマでは停止中に背景を重ねます。</p>
+<a href="NagiBaseRig.cmo3">Cubism編集モデル</a>　<a href="README.md">検査記録</a></aside>
+<canvas id="c"></canvas></main>
+<script src="points.js"></script>
+<script>
+const $=id=>document.getElementById(id),c=$('c'),g=c.getContext('2d'),titles=['あいさつ','説明','お礼','左右の重心移動','顔の左右往復','口の開閉'],keys=Object.keys(rig.preview)
+keys.forEach((k,i)=>$('motion').add(new Option(titles[i],k)))
+let m,f,playing=false,start,offset,pic=new Image()
+function draw(){
+ const s=rig.preview[m][f],pair=i=>s.slice(i*2,i*2+2),pos=n=>pair(rig.names.indexOf(n))
+ let [x,y,h]=[[592,793,1586],[...pos('Palm.R'),300],[...pos('Head'),320],[592,1430,365]][$('focus').selectedIndex]
+ let scale=Math.min(c.width/(h===1586?1184:h*.9),c.height/h)
+ g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,c.width,c.height)
+ g.translate(c.width/2,c.height/2);g.scale(scale,scale);g.translate(-x,-y)
+ if(!playing&&$('art').checked&&pic.complete&&pic.naturalWidth){g.globalAlpha=.56;g.drawImage(pic,0,0);g.globalAlpha=1}
+ if($('bones').checked)for(let pass of [0,1])rig.names.forEach((n,i)=>{
+ let p=rig.parent[i],a=pair(i),color=n.endsWith('.R')?'#1263ce':n.endsWith('.L')?'#d03554':'#08786e'
+ g.lineWidth=(i>=35?1.6:3)/Math.max(1,scale/2);g.strokeStyle=color;g.beginPath()
+ if(!pass&&p>=0){g.moveTo(...pair(p));g.lineTo(...a)}
+ if(pass){g.arc(...a,(i>=35?2.7:5)/Math.max(1,scale/2),0,Math.PI*2);g.fillStyle='white';g.fill()}
+ g.stroke()
+ })
+ if($('face').checked){
+ let a=rig.faceRows[offset+f];g.lineWidth=1.6;g.strokeStyle='#934bc3'
+ for(let i=0;i<12;i+=3){g.beginPath();g.ellipse(a[i],a[i+1],[24,24,7,20][i/3],a[i+2],0,0,7);g.stroke()}
+ }
+}
+function frame(i){
+ f=Math.min(Math.max(i,0),rig.preview[m].length-1);$('seek').value=f;$('time').value='F'+f+'  /  '+(f/30).toFixed(3)+' 秒'
+ let ok=rig.art[m].slice(1).includes(f)
+ $('note').textContent=playing?'リグ再生中':ok?'同時刻の原画あり':'リグのみ'
+ if(!playing){pic=new Image();if(ok){pic.onload=draw;pic.src='../motion-v5/art/'+m+'-'+String(f).padStart(3,'0')+'-front.png'}}
+ draw()
+}
+function stop(){playing=false;$('play').textContent='再生'}
+function choose(){stop();m=$('motion').value;offset=keys.slice(0,keys.indexOf(m)).reduce((s,k)=>s+rig.preview[k].length,0);$('seek').max=rig.preview[m].length-1;frame(rig.art[m][1])}
+function tick(){if(!playing)return;let i=Math.floor((performance.now()-start)*.03);if(i>=rig.preview[m].length-1)stop();frame(i);if(playing)requestAnimationFrame(tick)}
+$('play').onclick=()=>{if(playing){stop();frame(f)}else{playing=true;$('play').textContent='停止';start=performance.now()-(f===+$('seek').max?0:f)*1000/30;tick()}}
+$('motion').onchange=choose;$('seek').oninput=()=>{stop();frame(+$('seek').value)}
+for(let id of ['prev','next','back','forth'])$(id).onclick=()=>{stop();let a=rig.art[m].slice(1);frame(id==='prev'?f-1:id==='next'?f+1:id==='back'?a.reverse().find(v=>v<f)??0:a.find(v=>v>f)??+$('seek').max)}
+for(let id of ['art','bones','face','focus'])$(id).onchange=draw
+window.onresize=()=>{c.width=c.clientWidth*devicePixelRatio;c.height=c.clientHeight*devicePixelRatio;draw()}
+choose();window.onresize()
+</script></html>
