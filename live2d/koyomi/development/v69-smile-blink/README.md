@@ -2,7 +2,7 @@
 
 v68を基に、左笑い目の専用線を閉眼付近だけで表示するよう調整しました。左目の開きが0.22以上では専用線を隠し、半目へ戻る途中で通常のまぶたの線と重なって見える時間を短くしました。閉眼かつ左笑い目1では専用線だけが表示されます。閉眼付近で左笑い目が中間値のときは、既存の閉眼線と専用線を短い範囲で補間します。
 
-[実行用モデル](runtime/koyomi-v69.model3.json) · [編集用CMO3](koyomi-v69.cmo3) · [同じ画角・音声の比較試写](preview/koyomi-v68-v69-comparison.mp4) · [正面と左右の比較画像](preview/combination-check.jpg) · [Coreの確認結果](verification.json)
+[実行用モデル](runtime/koyomi-v69.model3.json) · [編集用CMO3](koyomi-v69.cmo3) · [同じ画角・音声の比較試写](preview/koyomi-v68-v69-comparison.mp4) · [正面と左右の比較画像](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v69-smile-blink/preview/combination-check.jpg) · [Coreの確認結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v69-smile-blink/verification.json)
 
 Cubism Coreで顔X 0・±8度と両目の開閉、笑顔、視線、発話口、呼吸、体の傾きを重ねた540通りを確認しました。左目の完全閉眼時に白目・虹彩・瞳孔が非表示になります。右目、口、頭部輪郭、胴体のメッシュの頂点と不透明度は照合した組み合わせでv68と一致しました。右45度、中間、右80度の専用補正も頂点を比較しました。既存のパラメータID・既定値・範囲を維持しています。
 
