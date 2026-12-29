@@ -1,0 +1,107 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小坂こよみ｜素体骨格 v7</title>
+<style>
+*{box-sizing:border-box}body{background:#eef2f4;color:#172f43;font:14px system-ui;margin:0}main{margin:auto;max-width:1120px;padding:20px}h1{font-size:22px;margin:0}h2{font-size:16px;margin:0 0 10px}header,nav,footer,.row{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between;margin-bottom:16px}button,select{background:white;color:inherit;font:inherit;border:1px solid #cbdae0;padding:8px 12px;border-radius:9px;cursor:pointer}button:hover,button.on{background:#115c62;color:white}section{display:grid;grid-template-columns:1.28fr 1fr;gap:16px;margin:14px 0}article,aside{border-radius:16px;background:white;padding:16px}article{position:relative;background:radial-gradient(ellipse at 50% 43%,white,#e4edf1);overflow:hidden}aside{max-height:76vh;overflow-y:auto}canvas{display:block;width:100%;height:min(62vh,680px);object-fit:contain;touch-action:none;cursor:grab}small,footer{color:#486275}strong{color:#087773}input{accent-color:#147b78}input[type=range]{min-width:50px;flex:1}details{border-bottom:1px solid #e0e7eb;padding:9px 0}summary{cursor:pointer;font-weight:600}label.row{margin:10px 0}label.row span{width:92px}output{font-variant-numeric:tabular-nums;min-width:84px;text-align:right;font-size:13px}#status{font-weight:600;color:#097575}#bars{margin:10px 0}#bars button{padding:5px 9px;font-size:13px}.dim{font-size:12px;color:#486275}#meter{font-variant-numeric:tabular-nums}footer{line-height:1.8}#details{min-height:100px}#view{position:absolute;top:18px;left:20px;font-size:12px}#info{margin:12px 0;font-size:13px;min-height:20px}
+@media(max-width:750px){main{padding:10px}section{grid-template-columns:1fr}canvas{height:42vh}aside{max-height:43vh}button{font-size:13px;padding:6px}article,aside{padding:12px}}
+</style>
+<main><header><h1>小坂こよみ　素体骨格 <strong>v7</strong></h1><span id="meter"></span></header>
+<nav id="presets"><button id="reset">待機姿勢</button></nav>
+<section><article><div id="view">ドラッグで回転</div><canvas width="850" height="1080" id="screen"></canvas>
+<div class="row">視点<input id="angle" type="range" min="-180" max="180" value="0" aria-label="視点"><button id="front">正面</button><label><input type="checkbox" id="bones">骨格</label><label><input type="checkbox" id="wire">布の格子</label></div>
+<div id="info"><span id="status"></span></div></article>
+<aside><h2>関節の操作　<span class="dim">104軸</span></h2>
+<div id="bars" class="row"></div><small>スライダーは指定角度。右側は指定値 → 補正後の角度です。</small>
+<div id="details"></div><p><button id="clear">この部位を戻す</button> <button id="save">現在の姿勢を保存</button></p></aside></section>
+<footer>各部位の指定は切り替えても保持されます。複数の軸を同時に入力するには上の姿勢ボタンを使えます。赤は本人の右、青緑は左。表示は検証用の簡易形状です。接触直前には動きを抑えるため、指定角度まで届かない場合があります。</footer></main>
+<script>
+/*ENGINE*/
+const model=/*MODEL*/,presets=/*POSES*/,live=createKoyomi(model),$=id=>document.getElementById(id);
+const {axes,keys,parents,target}=live;
+const blocks=['胴・頭','右腕','左腕','右指','左指','右脚','左脚'];
+function group(a){return ({1:1,2:2,16:3,32:4,4:5,8:6})[a.bit]||0}
+const jp={Pelvis:'骨盤',Waist:'腰',Spine:'背骨',Chest:'胸',Thorax:'胸郭',Neck:'首',Head:'頭',Jaw:'顎',Eye:'目',Clavicle:'鎖骨',Shoulder:'肩',Elbow:'肘',Wrist:'手首',Palm:'手のひら',Hip:'股関節',Knee:'膝',Ankle:'足首',Ball:'足指',Thumb:'親指',Index:'人差し指',Middle:'中指',Ring:'薬指',Little:'小指'};
+function title(k){let [n,s]=k.split('.'),j=n.replace(/Base|Prox|Dist/,'');return (s==='R'?'右':s==='L'?'左':'')+jp[j]+(n===j?'':n.endsWith('Base')?' 付け根':n.endsWith('Prox')?' 中間':' 末端')}
+let active=1,rows=[],dirty=true;
+function choose(index){
+ active=index;rows=[];$('details').replaceChildren();
+ Array.from($('bars').children).forEach((b,i)=>b.classList.toggle('on',i===index));
+ let prev,box;
+ axes.forEach((a,i)=>{
+ if(group(a)!==index)return;
+ if(a.k!==prev){prev=a.k;box=document.createElement('details');box.open=true;box.innerHTML='<summary>'+title(a.k)+'</summary>';$('details').append(box)}
+ let label=document.createElement('label');label.className='row';label.innerHTML='<span>'+a.label+'</span><input type="range" step=".1" min="'+a.min+'" max="'+a.max+'"><output></output>';
+ let s=label.children[1];s.value=target[i];s.oninput=()=>{target[i]=+s.value;dirty=true};
+ box.append(label);rows.push([i,s,label.lastChild])
+ })
+}
+function button(where,name,fn){let b=document.createElement('button');b.textContent=name;b.onclick=fn;$(where).append(b)}
+blocks.forEach((n,i)=>button('bars',n,()=>choose(i)));choose(1);
+function apply(spec){target.fill(0);for(let [k,a] of Object.entries(spec))live.set(k,a);choose(active);dirty=true}
+for(let [k,v] of Object.entries(presets))button('presets',k,()=>apply(v));
+$('reset').onclick=()=>apply({});$('clear').onclick=()=>{for(let [i,s] of rows){s.value=target[i]=0}dirty=true};
+$('save').onclick=()=>{
+ const degrees={};axes.forEach((a,i)=>(degrees[a.k]??=[]).push(live.current.q[i]));
+ const link=document.createElement('a');link.download='koyomi-v7-pose.json';link.href=URL.createObjectURL(new Blob([JSON.stringify(degrees,null,2)],{type:'application/json'}));link.click();setTimeout(()=>URL.revokeObjectURL(link.href),2000)
+};
+const cv=$('screen'),c=cv.getContext('2d'),layout={top:20,belt:6,rs:8,rp:33,ls:8,lp:33};
+function draw(){
+ let a=+$('angle').value*Math.PI/180,co=Math.cos(a),si=Math.sin(a),points=[],obj={},queue=[];
+ let state=live.current;
+ function project([x,y,z]){points.push([425+.61*(x*co+z*si),1010-.61*y,z*co-x*si])}
+ keys.forEach(k=>project(state.p[k]));for(let panel of state.parts)for(let ring of panel)for(let j=0;j<20;j+=2)project(ring[j]);
+ keys.forEach((k,i)=>obj[k]=points[i]);c.clearRect(0,0,850,1080);c.lineCap='round';
+ function line(a,b,w,color){c.strokeStyle=color;c.lineWidth=w;c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke()}
+ function limb(a,b,w,color){
+ let x=obj[a],y=obj[b]
+ for(let i=0;i<8;i++){
+ let at=t=>x.map((v,k)=>v+(y[k]-v)*t/8),v=at(i),u=at(i+1)
+ queue.push([(u[2]+v[2])/2+w*.65,()=>line(v,u,w,color)])}}
+ let pos=keys.length
+ const colors=['#f5c051','#394867','#e77264','#cf574e','#37afa8','#27948f']
+ Object.entries(layout).forEach(([name,n],ix)=>{
+ for(let i=0;i<n-1;i++)for(let t=0;t<10;t++){
+ let k=pos+i*10,l=(t+1)%10,Q=[points[k+t],points[k+l],points[k+10+l],points[k+10+t]]
+ let z=Q.reduce((s,p)=>s+p[2],0)/4
+ queue.push([z,()=>{c.beginPath();c.moveTo(...Q[0]);Q.slice(1).forEach(p=>c.lineTo(...p));c.closePath()
+ c.fillStyle=ix===0&&i>=11?'#9174b7':colors[ix];c.fill();c.lineWidth=1.4;c.strokeStyle=$('wire').checked?'#19304b44':c.fillStyle;c.stroke()}])
+ }
+ pos+=n*10})
+ const skin='#e8b391'
+ limb('Neck','Head',35,skin);limb('Head','Skull',83,skin)
+ let h=obj.Skull;queue.push([h[2]+63,()=>{c.beginPath();c.ellipse(h[0],h[1],57,69,0,0,7);c.fillStyle=skin;c.fill()}])
+ for(let s of ['.R','.L']){
+ let eye=obj['Eye'+s],m=state.r['Eye'+s],facing=m[2]*si+m[8]*co;
+ if(facing>.28)queue.push([h[2]+98,()=>{c.fillStyle='#5b4235';c.beginPath();c.ellipse(eye[0]+6*(m[2]*co-m[8]*si),eye[1]-6*m[5],5,8,0,0,7);c.fill()}])
+
+ let col=s==='.R'?'#bd4946':'#197f80'
+ limb('Shoulder'+s,'Elbow'+s,31,skin);limb('Elbow'+s,'Wrist'+s,27,skin)
+ limb('Wrist'+s,'Palm'+s,28,col)
+ for(let b of ['Thumb','Index','Middle','Ring','Little']){
+ limb('Palm'+s,b+'Base'+s,12,col);limb(b+'Base'+s,b+'Prox'+s,9,col);limb(b+'Prox'+s,b+'Dist'+s,9,col);limb(b+'Dist'+s,b+'Tip'+s,9,col)}
+ limb('Ankle'+s,'Heel'+s,32,col);limb('Heel'+s,'Toe'+s,41,col)}
+ queue.sort((a,b)=>a[0]-b[0]).forEach(p=>p[1]())
+ if($('bones').checked)for(let k of keys)if(parents[k]){
+ line(obj[k],obj[parents[k]],3,'#192d47');line(obj[k],obj[k],8,'#ffffff')}
+
+}
+let startX,view;
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);startX=e.clientX;view=+$('angle').value};
+cv.onpointermove=e=>{if(cv.hasPointerCapture(e.pointerId)){$('angle').value=view+e.clientX-startX;dirty=true}};
+$('front').onclick=()=>{$('angle').value=0;dirty=true};
+for(let k of ['angle','bones','wire'])$(k).oninput=()=>dirty=true;
+let last=0,count=0,since=performance.now(),mean=0;
+function animate(now){
+ if(now-last>=15){
+ last=now;let old=live.current,t=performance.now(),state=live.tick();
+ mean+=performance.now()-t;count++;
+ if(now-since>=600&&count>=5){$('meter').textContent=Math.round(count*1000/(now-since))+' 更新/秒　補正 '+(mean/count).toFixed(1)+' ms';count=mean=0;since=now}
+ if(dirty||state.q.some((v,i)=>old.q[i]!==v)||state.lift.some((v,i)=>Math.abs(old.lift[i]-v)>1e-5)){
+ draw();dirty=false;
+ for(let [i,s,o] of rows)o.value=target[i].toFixed(1)+' → '+state.q[i].toFixed(1)+'°';
+ }
+ let warn=live.warning;
+ $('status').textContent=(live.phase?'両腕の前後を調整中　':'')+(warn?'補正中　'+blocks.filter((_,i)=>axes.some(a=>group(a)===i&&(a.bit&warn))).join('・'):'干渉チェック中')
+ }
+ requestAnimationFrame(animate)
+}
+requestAnimationFrame(animate)
+</script></html>
