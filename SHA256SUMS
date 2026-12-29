@@ -636,8 +636,6 @@ c63ed6839850da5b0abc11cc880748b2d93dc129f6744c341e821b051c80a66b  live2d/koyomi/
 4a1e5946a47edd09ed04799c168711d99da7f4e12ef27d2ac72c9e8a9b448b4f  live2d/koyomi/development/v39-right80-continuous/source/right80/parts.json
 eae8c05efe54b35880cc30d56e9ad4b040e5d12f562c99feeedf810327864302  live2d/koyomi/development/v39-right80-continuous/source/right80/right80-continuous-add.psd
 822166c8e25447194ab776b7b2dd7bb55b837e348296a5a64abcbe93e80e89c2  live2d/koyomi/development/v39-right80-continuous/verification/preservation.json
-afb87e15cd0a9a5a3edc2d0776e8f68b29c3d71aa566491df78e3739a06e6716  live2d/koyomi/development/v39-right80-continuous/verification/right80-turn-refined-audio.json
-c783e87ad1eeb9ccccbfb4193b9b2c67a51a08bddc1a486fd871d93b429f7372  live2d/koyomi/development/v39-right80-continuous/verification/right80-voice-audio.json
 1c7147a812089f60b1527f02a150853761d50adc9e0de9b0968df6eb290af960  live2d/koyomi/development/v40-right80-switching/.gitignore
 4071b5d759e66641d2d1f9ea6afcd6b4331588e4c4b3a608bc9420ec2d581810  live2d/koyomi/development/v40-right80-switching/CREDITS.md
 d39ae45363f17e18e66328dc3e19e119953a0241b91e3e20da63c58b4e1c9f73  live2d/koyomi/development/v40-right80-switching/LICENSE.md
@@ -704,11 +702,8 @@ c63ed6839850da5b0abc11cc880748b2d93dc129f6744c341e821b051c80a66b  live2d/koyomi/
 5f7924073082ef996306d0c1ccdf9afbc283352d057e974a61707c12d675c2a6  live2d/koyomi/development/v40-right80-switching/source/right80/R39_UpperLip.svg
 4a1e5946a47edd09ed04799c168711d99da7f4e12ef27d2ac72c9e8a9b448b4f  live2d/koyomi/development/v40-right80-switching/source/right80/parts.json
 eae8c05efe54b35880cc30d56e9ad4b040e5d12f562c99feeedf810327864302  live2d/koyomi/development/v40-right80-switching/source/right80/right80-continuous-add.psd
-47b5ec521ae9fbdee577a6219844c85b6d8a7cb24f56f27755f0fe8194662f9c  live2d/koyomi/development/v40-right80-switching/verification/capture-model.json
 aa1c90254fc98318995c26eba8556818075de1176e591edf24b4e8e30d7bb186  live2d/koyomi/development/v40-right80-switching/verification/exclusive-timeline.json
 d0fa3cd47db7f51d6c1b85769fcd5416a3ae0f2374b3fb6b1c1b993930d1962c  live2d/koyomi/development/v40-right80-switching/verification/model-preservation.json
-eb10a9892de21f431e240eee8c861a700486057754635be233c906508cca81b3  live2d/koyomi/development/v40-right80-switching/verification/right80-turn-audio.json
-13596211688772c9a25164bcf1bc11dbeb217b3205186c0633fabf60653276f7  live2d/koyomi/development/v40-right80-switching/verification/right80-voice-audio.json
 272e26a2a8064f2a98ccc63933c91771b845405ac2584bd4e51b3ccf48b52cba  live2d/koyomi/development/v40-right80-switching/verification/video-sync.json
 1c7147a812089f60b1527f02a150853761d50adc9e0de9b0968df6eb290af960  live2d/koyomi/development/v41-intermediate-art/.gitignore
 39fb3a55f8882d87e2040e753d6f3ca0af324a9d5764e1a72606d8110235931e  live2d/koyomi/development/v41-intermediate-art/CREDITS.md
@@ -731,7 +726,6 @@ f7d0b4f11c77a03b4de2f94675853870ddaa1628fae2b25c14938b9e517f20c2  live2d/koyomi/
 e15e87b4ad133bc80376e1fcb62f8070751d9ddf954197352bf15aab0bcfe5b0  live2d/koyomi/development/v41-intermediate-art/source/right60-parts-draft/R41_FrontHairClip.png
 92435631569699e3b8a427f10675668d1d82a9d308c738815b43316dc7377374  live2d/koyomi/development/v41-intermediate-art/source/right60-parts-draft/R41_MouthClosed.png
 ddb1cabdb08b7e5acdcb4222ca31c8eb444d307e7b00b83a4128f1ea2e0a2e38  live2d/koyomi/development/v41-intermediate-art/source/right60-parts-draft/R41_Underpaint_Hidden.png
-81d63e2480ee88d6fecd5313e8606dc947f70eae7ba5f6f10dc11a883aff56a9  live2d/koyomi/development/v41-intermediate-art/source/right60-parts-reconstructed.png
 a783a60ab5987e5b5cc0a70a5a97f8cc7b9450b5253abface5bbab001d5b32cd  live2d/koyomi/development/v41-intermediate-art/source/right60-underpaint.png
 6971cdc96322460ca2bdc2c3f1bb7876f78601e3a4e23dac79e29671391efbbe  live2d/koyomi/development/v41-intermediate-art/verification/source-check.json
 1c7147a812089f60b1527f02a150853761d50adc9e0de9b0968df6eb290af960  live2d/koyomi/development/v42-mid60-rig/.gitignore
@@ -743,7 +737,6 @@ b76cbc61061a402551d5445387d59576ff81e76218e64fa960929de6c0fb1bb5  live2d/koyomi/
 d128b92d57df4111ece1ff2ef52cce7f4dda10a049f3898a42c82612894162aa  live2d/koyomi/development/v42-mid60-rig/preview/mid60-states-12s.mp4
 4b539efddb6ad6a0f10ffeecfc969ef20d39cf32da211b73e325dc65dad05ddd  live2d/koyomi/development/v42-mid60-rig/preview/mid60-voice-30s-silent.mp4
 a8fb5d64090d9c427edcc5992ffc1d68b069ee70306548735e627f11c5763d4a  live2d/koyomi/development/v42-mid60-rig/preview/mid60-voice-30s.mp4
-69b1aa7424682765103556666b226bea759bf64fcbdfc6d5b01622412d01c176  live2d/koyomi/development/v42-mid60-rig/preview/voice-frame.jpg
 46f693beb7ea44d19af1f8152b36b2d21957c3127c11274ccc1dbdd53334a646  live2d/koyomi/development/v42-mid60-rig/runtime/koyomi.cdi3.json
 0de68f3eb5c536d30438962c18b9ef5377c54e2327e04dbd4740c66f2589cc1d  live2d/koyomi/development/v42-mid60-rig/runtime/koyomi.moc3
 30f758586d7cd073f5ae848eeba01fa386878a86c29206073bf69878caa6883b  live2d/koyomi/development/v42-mid60-rig/runtime/koyomi.model3.json
@@ -782,11 +775,9 @@ a3b9cdbf21a5f1a45247e47925953606daae7baab255bf82a3355936df4a4f78  live2d/koyomi/
 81f0feb4bfa9d11aa7db8e4a56165e34d2b42e2f15d58108894d0b34e84d2b2d  live2d/koyomi/development/v42-mid60-rig/source/R42_UpperLip.png
 9169824b6b12705f3c3c3a65be447524ee28e6dccb53f538dae8bd6d42030777  live2d/koyomi/development/v42-mid60-rig/source/R42_UpperLip.svg
 0c7b92e29c1a4217df4ba0c8868190a6f5ba75fe8cee24204f17a660f2a80da5  live2d/koyomi/development/v42-mid60-rig/source/koyomi-v42-mid60.cmo3
-6757ef921dcec60d23c16d5341ba87d23057e0f9c1d74fc7c470969c1171a081  live2d/koyomi/development/v42-mid60-rig/source/parts-open-preview.png
 140a2ba57a7c1e283c7f83ad834dff295401ab30fc5d455be7146b2bcf033a02  live2d/koyomi/development/v42-mid60-rig/source/parts.json
 9ce085e80f8e7c73f1adbec997d5cd0bc50fb3958f5cf049393e400dba55644e  live2d/koyomi/development/v42-mid60-rig/source/right60-rig-parts.psd
 7a50735b6721974272bf64acf22498bb853608950105e40a837798b3746727d6  live2d/koyomi/development/v42-mid60-rig/verification/audio-capture.json
-3c451154882fa17b4513b8bc4cb8826ce8e2749b1875dd22fb224163357426b2  live2d/koyomi/development/v42-mid60-rig/verification/capture-model.json
 ba028acda8eb95d5d21e311cb9096f2321131bb49d78d696659da449e338e97d  live2d/koyomi/development/v42-mid60-rig/verification/core-verification.json
 f61e9ecbbc2cc57a37a6dd9447ea56ef33d270a99672135cb0fb7b77cdaa26f1  live2d/koyomi/development/v42-mid60-rig/verification/video-sync.json
 1c7147a812089f60b1527f02a150853761d50adc9e0de9b0968df6eb290af960  live2d/koyomi/development/v43-face-turn-study/.gitignore
@@ -815,12 +806,8 @@ bf6cc727d70cea771a0eae5bb1293082c85b2a0346afc5f283f6a71ecc0da993  live2d/koyomi/
 69526087b8cedf5261b0b7f8d6fa0aa0a54891f42c329ecce753106310587e99  live2d/koyomi/development/v43-face-turn-study/runtime/textures/texture_00.png
 be30c0bc7112ec550d4e870f2d384826625d2d67317c5b2caebd498ebd875ed1  live2d/koyomi/development/v43-face-turn-study/source/editing-notes.json
 039bb73b418d961f596f606c3db77b256f7abc8291c9e0db237fada41d49d7ef  live2d/koyomi/development/v43-face-turn-study/source/koyomi-v43.cmo3
-da2774cc71ce1b78221eefefd4f04918f7b30b1108580f6c67575b0641f4cf46  live2d/koyomi/development/v43-face-turn-study/verification/capture-model.json
 d9bd73d8a3b89909c6c8457596c945474b122a54f09d76b09b0b579145598e04  live2d/koyomi/development/v43-face-turn-study/verification/core-verification.json
 6b779ffaf3bb22bb8c7658a4d1792da648ef45035bd9a744627d739999a4e05f  live2d/koyomi/development/v43-face-turn-study/verification/motion-preservation.json
-48523dc6dc4183254356c9cfa66c8a4d27052ab3b851efeec4856af06d7c9fce  live2d/koyomi/development/v43-face-turn-study/verification/study-turn-audio.json
-949dca9cf7bb99db1ea34c3e3302075a2d619bd16d9e86aec648ca60917e0643  live2d/koyomi/development/v43-face-turn-study/verification/study-voice-audio.json
-d2e2f14fe127c9f1a0bbba9c59923020494f7dc56a2a3ebafa49181aec5e312b  live2d/koyomi/development/v43-face-turn-study/verification/video-sync.json
 1c7147a812089f60b1527f02a150853761d50adc9e0de9b0968df6eb290af960  live2d/koyomi/development/v44-eye-skin-study/.gitignore
 b138e9b211c3fadd3a8ab46cb7af3cf22319f3dc9d5cd8ced3ad3a337e3e710d  live2d/koyomi/development/v44-eye-skin-study/CREDITS.md
 5aa25a95a221bba7c29ca6f72600e9bfd7c325313c2b41215f88af745b3ffcc4  live2d/koyomi/development/v44-eye-skin-study/LICENSE.md
@@ -853,11 +840,8 @@ fc1f203b0d3c54e2ffe1185bc1035697d6b73a21da86c1165d4e75d491581feb  live2d/koyomi/
 9fc637af20d0a68a937fc62118e8ea3f541b7b4e7e415f0e2db840e9212c9a67  live2d/koyomi/development/v44-eye-skin-study/source/skin-clean-add.psd
 8c54a8b639e624646b93a885b8bc7e960b4214829e133de9bef8befcc29145f0  live2d/koyomi/development/v44-eye-skin-study/source/skin-registration.json
 12ff05b5de019360d334544a22ebc41bfcf719de6d6c7479d83094476139b059  live2d/koyomi/development/v44-eye-skin-study/verification/atlas-verification.json
-4ff343dfd9c8946c3c6ee32fc2367ba7566e67c0d7a7581e78768cfe7be9bb93  live2d/koyomi/development/v44-eye-skin-study/verification/capture-model.json
 d295d3827fc9da8281b0c5d015f2c87126d7a61963e89804cd7ef086335cea10  live2d/koyomi/development/v44-eye-skin-study/verification/core-verification.json
 6b779ffaf3bb22bb8c7658a4d1792da648ef45035bd9a744627d739999a4e05f  live2d/koyomi/development/v44-eye-skin-study/verification/motion-preservation.json
-51e0914633a21c0dcab7a4b6122885b80c521262709cfe0885e2b6ed440b4376  live2d/koyomi/development/v44-eye-skin-study/verification/study-turn-audio.json
-73847abcf347e67fcc78a4b8e55ee9e8723714d9cd420cf6136cbe84338f0f57  live2d/koyomi/development/v44-eye-skin-study/verification/study-voice-audio.json
 6dd280e375d47f94677f6dae0681c4fa9410551b1f64d50b4c7ba3337d2be6ff  live2d/koyomi/development/v44-eye-skin-study/verification/video-sync.json
 e3756ab9d5d66596b7bf4b84edee9b60ea3c32440d153abb8d57ace92a9e6e29  live2d/koyomi/development/v44-eye-skin-study/verification/visibility-verification.json
 a7d2ea35e6f608a6576f73f67d4d46cf54edaa05df8a49bd8d4bf710f9f78517  live2d/koyomi/development/v45-nose-contour-study/CREDITS.md
@@ -958,8 +942,6 @@ bf6cc727d70cea771a0eae5bb1293082c85b2a0346afc5f283f6a71ecc0da993  live2d/koyomi/
 9446411ba487981e58662e8edeed3a69d060b81aa19a899ce6fbcd34079cc929  live2d/koyomi/development/v48-v42-rig-transfer-study/runtime/textures/texture_00.png
 0d531cdac1bf69050147a1e12053344b8abb3ed7e868e16822db8596e16437d4  live2d/koyomi/development/v48-v42-rig-transfer-study/source/koyomi-v48.cmo3
 6062813f436242a0ca56260849262ca313c6e1ab6ae27127adebb571d8911650  live2d/koyomi/development/v48-v42-rig-transfer-study/verification/rig-transfer-verification.json
-b65070cf1fec4f3fbf5908ff9e742464ef1bce5cebba8a8e8dad6c45d047ecc9  live2d/koyomi/development/v48-v42-rig-transfer-study/verification/study-turn-audio.json
-40d0783728588e4276f8f9727085b85d7ec45cac625dcb4dcee1f11a2ad76ab7  live2d/koyomi/development/v48-v42-rig-transfer-study/verification/study-voice-audio.json
 72d6a984d87b5a7d56a2b7a93ef65f92bb6ef4cfc4d6b9acf95341f3303643fa  live2d/koyomi/development/v48-v42-rig-transfer-study/verification/video-sync.json
 c767fd1e3aba869d9153078c3f980c0baa5ae0e9c155d8a827be950fc7fdbe6a  live2d/koyomi/development/v49-mid-rig-expression-study/CREDITS.md
 80de131fde11e3efcf0ed8f8d3462f8b4c5509f92d8001b3eab2420b3794813f  live2d/koyomi/development/v49-mid-rig-expression-study/LICENSE.md
@@ -982,14 +964,12 @@ bf6cc727d70cea771a0eae5bb1293082c85b2a0346afc5f283f6a71ecc0da993  live2d/koyomi/
 9446411ba487981e58662e8edeed3a69d060b81aa19a899ce6fbcd34079cc929  live2d/koyomi/development/v49-mid-rig-expression-study/runtime/textures/texture_00.png
 b5c80c652aaae544a1bee52e342ab1a415f0acd5f0bfcf21f9dec577a3e8d819  live2d/koyomi/development/v49-mid-rig-expression-study/source/koyomi-v49.cmo3
 13398d67ec13027738893bac20327539adb0fdc2f3b3927524efbbaa598da6f9  live2d/koyomi/development/v49-mid-rig-expression-study/verification/rig-transfer-verification.json
-5ba369e0aa7ec38c908de614c2fb98b09801d95f323a6520a949c8d52819c9d1  live2d/koyomi/development/v49-mid-rig-expression-study/verification/study-voice-audio.json
 2de33f62decca653a42a6aef16e1b3978caacc68db3ee1670fb3cbc8e9c3d6e1  live2d/koyomi/development/v49-mid-rig-expression-study/verification/video-sync.json
 08cc65a31fc1e7337fd4ea3f0a66595072b50f8f249e99253752e4bd6161fcbc  live2d/koyomi/development/v50-collar-clip-study/CREDITS.md
 67c9dc5dd8d71bae31a5b706067894c1ecbd5b0802d9874d1ef3f5c00e7423a5  live2d/koyomi/development/v50-collar-clip-study/LICENSE.md
 9d6543a63070441f2e3eb96ccfea356e472d26f2f034e6bc3cfb8cdfac690cc2  live2d/koyomi/development/v50-collar-clip-study/README.md
 c6017a94f400258cb3185d5fdfeb004d00277eb83baf1c887db017ff28690680  live2d/koyomi/development/v50-collar-clip-study/SHA256SUMS
 6fc22e179d3069e619223881ce27537f858dcef6176c3a3d5411eaba4ba1a43f  live2d/koyomi/development/v50-collar-clip-study/preview/study-turn-30s.mp4
-790c0cc46cf2bbb54ed3e29f1f06db2bc3fc693aa0a26dc8db774c9933315c38  live2d/koyomi/development/v50-collar-clip-study/preview/study-turn-six-expressions.jpg
 41f74762d7517609a867623dc19367c797fb12bc921d56ac676e26bb27695bbc  live2d/koyomi/development/v50-collar-clip-study/preview/study-voice-30s.mp4
 60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee  live2d/koyomi/development/v50-collar-clip-study/runtime/expressions/01_normal.exp3.json
 5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a  live2d/koyomi/development/v50-collar-clip-study/runtime/expressions/02_happy.exp3.json
@@ -1052,7 +1032,6 @@ b85ed46950e6dbc181ba6bca7e490b2123be12fc6037e1c6700a2367297fbc52  live2d/koyomi/
 3bcd2271dbb8929b466b03a1aab585b5572ecf512a3dae92fba2d8585917b6b2  live2d/koyomi/development/v67-breathing/runtime/koyomi-v67.moc3
 798afcc3bea80b09fb5140307a86aa52d37ce1d9e499c2a5e86e7892ec12537e  live2d/koyomi/development/v67-breathing/runtime/koyomi-v67.model3.json
 845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0  live2d/koyomi/development/v67-breathing/runtime/koyomi-v67.physics3.json
-70a122eae908565d3505ce28c4e9e9b6f8b1f08e16163314a80650e42de9df51  live2d/koyomi/development/v67-breathing/verification.json
 ed97d39d7c003c79c724ae6f05902320f0a45bf53c5b6e06244522bac0ab0419  live2d/koyomi/docs/credits.md
 47723d2ee55019a9579433484194de6ed9e947b294e74a9e74305467cfd4befd  live2d/koyomi/docs/production.md
 5a4c7b58a6609a706d0e234f85f23928f9fa2e6c7c3a76eaf77625868488c5de  live2d/koyomi/docs/roadmap.md
