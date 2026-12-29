@@ -6,22 +6,22 @@
 
 | 動作 | v6で反映した姿勢 | 同じ画角の比較 |
 | --- | --- | --- |
-| 手振り | 右ひじを体側へ寄せ、手を顔の近くで振る | [5姿勢](preview/comparisons/wave-comparison.jpg) |
-| 指立て | 上腕を体側へ寄せ、ひじを深く曲げて指を掲げる | [5姿勢](preview/comparisons/point-comparison.jpg) |
-| ガッツポーズ | ひじを外へ張りすぎず、こぶしを肩の近くに上げる | [5姿勢](preview/comparisons/fist-comparison.jpg) |
-| 説明 | 立ち絵から切り出した上向きの手のひらを使う。返す途中も不透明な手を残す | [5姿勢](preview/comparisons/gesture-present-comparison.jpg) |
-| お礼 | 下向きの目を使い、左右の手と袖口を太ももの前へ寄せる | [5姿勢](preview/comparisons/gesture-thanks-comparison.jpg) |
-| 待機時の重心移動 | 腰に連動して左右のひざを動かし、足元を固定する | [5姿勢](preview/comparisons/idle-weight-comparison.jpg) |
-| 自己紹介 | 手振り・指立て・ガッツポーズに同じ腕の変更を反映 | [5姿勢](preview/comparisons/introduction-comparison.jpg) |
-| 説明・お礼・待機の通し | 手の向き、視線、両手とひざの動きを通しに反映 | [5姿勢](preview/comparisons/gestures-showcase-comparison.jpg) |
+| 手振り | 右ひじを体側へ寄せ、手を顔の近くで振る | [5姿勢](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/wave-comparison.jpg) |
+| 指立て | 上腕を体側へ寄せ、ひじを深く曲げて指を掲げる | [5姿勢](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/point-comparison.jpg) |
+| ガッツポーズ | ひじを外へ張りすぎず、こぶしを肩の近くに上げる | [5姿勢](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/fist-comparison.jpg) |
+| 説明 | 立ち絵から切り出した上向きの手のひらを使う。返す途中も不透明な手を残す | [5姿勢](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/gesture-present-comparison.jpg) |
+| お礼 | 下向きの目を使い、左右の手と袖口を太ももの前へ寄せる | [5姿勢](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/gesture-thanks-comparison.jpg) |
+| 待機時の重心移動 | 腰に連動して左右のひざを動かし、足元を固定する | [5姿勢](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/idle-weight-comparison.jpg) |
+| 自己紹介 | 手振り・指立て・ガッツポーズに同じ腕の変更を反映 | [5姿勢](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/introduction-comparison.jpg) |
+| 説明・お礼・待機の通し | 手の向き、視線、両手とひざの動きを通しに反映 | [5姿勢](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/gestures-showcase-comparison.jpg) |
 
-[6動作のv5・v6比較動画（無音）](preview/koyomi-v5-v6-poses-comparison.mp4) · [比較一覧1](preview/comparisons/overview-1.jpg) · [比較一覧2](preview/comparisons/overview-2.jpg) · [Cubism Core測定](verification/verification-v6-geometry.json)
+[6動作のv5・v6比較動画（無音）](preview/koyomi-v5-v6-poses-comparison.mp4) · [比較一覧1](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/overview-1.jpg) · [比較一覧2](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/comparisons/overview-2.jpg) · [Cubism Core測定](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/verification/verification-v6-geometry.json)
 
 Cubism Coreでv5とv6を同じ固定画角・倍率・モーション時刻で描画しました。3つの身振りの代表姿勢では、右ひじの関節中心が原画座標で約64〜68px体側に寄りました。単独モーションのおじぎ・説明・3つの身振りで、左右の上腕・前腕の長さを維持しています。待機中にひざは最大約13.3原画px動き、靴周辺の頂点は固定されています（浮動小数点の差は0.001原画px未満）。
 
 ## Mac版VTube Studioでの確認
 
-[採用音声I付き実機動画](preview/koyomi-illustration-v6-native-voice-i.mp4) · [チャプター字幕](preview/koyomi-illustration-v6-native-voice-i.vtt) · [実機のコマ送り](preview/v6-native-frames.jpg) · [実機検証記録](verification/verification-v6-native.json)
+[採用音声I付き実機動画](preview/koyomi-illustration-v6-native-voice-i.mp4) · [チャプター字幕](preview/koyomi-illustration-v6-native-voice-i.vtt) · [実機のコマ送り](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/preview/v6-native-frames.jpg) · [実機検証記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v6/verification/verification-v6-native.json)
 
 | 時刻の目安 | 内容 |
 | --- | --- |

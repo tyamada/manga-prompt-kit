@@ -2,7 +2,7 @@
 
 全身原画修正版v23（`f27499a2d832b9bef87ef5809ade30ffe1bdd6e0`）のおじぎでは、`ParamRigBowTorso` の上限を1.5まで広げた際、両前腕袖・袖口・手の描画順のキーが1.0までのままでした。Mac版VTube Studioでは1.0を超える区間で、これらのパーツが胴体やスカートの裏に隠れました。
 
-v24では1.5にも1.0と同じ手前側の描画順キーを追加しました。モーションは8本すべてv23とバイト単位で一致します。Cubism Coreでおじぎ257点と他のモーション1,086点を比較し、頂点位置がv23とすべて一致しました。[Cubism Coreの検証結果](verification/core-continuity.json)
+v24では1.5にも1.0と同じ手前側の描画順キーを追加しました。モーションは8本すべてv23とバイト単位で一致します。Cubism Coreでおじぎ257点と他のモーション1,086点を比較し、頂点位置がv23とすべて一致しました。[Cubism Coreの検証結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/verification/core-continuity.json)
 
 [Mac版VTube Studioの比較動画](preview/koyomi-bow-v23-v24-vts-native-comparison.mp4)は左がv23、右がv24です。v23を確認したときと同じ固定画角で、等速と1/3倍速のおじぎを収録しました。動画は無音です。
 
@@ -13,7 +13,7 @@ v24では1.5にも1.0と同じ手前側の描画順キーを追加しました�
 | 約0.64〜1.27秒 | v23で前腕と手が隠れた区間です。v24では切り替えの前後を含むコマ送りで、両手が見えることを確認しました。 |
 | 1.43〜2.10秒 | 両手が太ももの前から体の脇へ戻り、待機姿勢に復帰しました。足裏下端の高さは全区間で一定でした。 |
 
-[コマ送り画像](preview/native-bow-contact.jpg) · [実機の測定結果](verification/native-bow/native-bow-verification.json) · [API測定ログ](verification/native-bow/api-log.json) · [利用条件](runtime/koyomi-art-revision-v24/LICENSE.md)
+[コマ送り画像](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/preview/native-bow-contact.jpg) · [実機の測定結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/verification/native-bow/native-bow-verification.json) · [API測定ログ](verification/native-bow/api-log.json) · [利用条件](runtime/koyomi-art-revision-v24/LICENSE.md)
 
 [Cubism編集用CMO3](koyomi-art-revision-v24.cmo3) · [SDK 5.0 model3.json](runtime/koyomi-art-revision-v24/koyomi-art-revision-v24.model3.json)
 

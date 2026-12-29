@@ -1,6 +1,6 @@
 # こよみ　動作の意図から作った全身立ち絵
 
-8モーションについて、始点・中間3点・終点の計40ポーズを、動作の意図から作画しました。生成に添付したのは[こよみの正面全身原画](../../full-body-hands/full-body-front-v1.png)だけです。v5の画像、関節座標、角度、画像から測った値は作画に使っていません。[画像生成に使用した指示全文](creation-prompts.json)
+8モーションについて、始点・中間3点・終点の計40ポーズを、動作の意図から作画しました。生成に添付したのは[こよみの正面全身原画](../../full-body-hands/full-body-front-v1.png)だけです。v5の画像、関節座標、角度、画像から測った値は作画に使っていません。[画像生成に使用した指示全文](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/creation-prompts.json)
 
 両足の接地と人物の大きさを保ち、全身が入る固定の正面画角を指定しました。右は本人から見た右です。各シートは左から始点・中間3点・終点です。
 
@@ -23,16 +23,16 @@
 
 | モーション | 立ち絵と比較資料 | v5で見えた違い |
 | --- | --- | --- |
-| 手振り | [立ち絵](illustrations/wave.png) · [比較](comparisons/wave-comparison.jpg) | 立ち絵は手が胸の前を通って頬の横へ上がる。v5は上げ下げの両方でひじが外へ出て、掲げた手も顔から離れる。 |
-| 指立て | [立ち絵](illustrations/point.png) · [比較](comparisons/point-comparison.jpg) | 立ち絵はひじを体側に残し、指先を頬の近くに置く。v5はひじと指先が外側へ出る。立ち絵の下ろし途中では指がゆるみ、v5はその時点で指立てを保つ。 |
-| ガッツポーズ | [立ち絵](illustrations/fist.png) · [比較](comparisons/fist-comparison.jpg) | 立ち絵のこぶしは肩に近く、小さく握る。v5はひじを外へ出し、こぶしを顔の外側で高く掲げる。 |
-| 手のひらを返して説明 | [立ち絵](illustrations/gesture-present.png) · [比較](comparisons/gesture-present-comparison.jpg) | 立ち絵はひじを少し体に寄せ、下胸から腰の高さで手のひらを上へ向ける。v5は腕を横へ長く差し出し、手のひらが正面寄りに見える。戻し途中も、立ち絵はv5より早くひじが体側へ戻る。 |
-| お礼のおじぎ | [立ち絵](illustrations/gesture-thanks.png) · [比較](comparisons/gesture-thanks-comparison.jpg) | 立ち絵では視線が下がり、両手が太ももの前に集まる。v5は頭の大きさを保って下がるものの、顔は正面寄りで、両手はスカートの脇に残る。 |
-| 待機中の重心移動 | [立ち絵](illustrations/idle-weight.png) · [比較](comparisons/idle-weight-comparison.jpg) | 立ち絵では腰の乗り方と肩・ひざに小さな左右差が出る。v5は上体が小さく横に移動し、両脚の形はほぼ同じに見える。 |
-| 自己紹介 | [立ち絵](illustrations/introduction.png) · [比較](comparisons/introduction-comparison.jpg) | 挨拶・指立て・こぶしの順序は一致。v5は右腕の動く範囲が広く、立ち絵は顔の近くに収めている。 |
-| 説明・お礼・重心移動の通し | [立ち絵](illustrations/gestures-showcase.png) · [比較](comparisons/gestures-showcase-comparison.jpg) | 順序は一致。立ち絵は上向きの手のひらと太もも前の手で、説明とお礼の違いがはっきりする。v5は説明で腕を横へ伸ばし、お礼では手が体側に残る。 |
+| 手振り | [立ち絵](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/illustrations/wave.png) · [比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/wave-comparison.jpg) | 立ち絵は手が胸の前を通って頬の横へ上がる。v5は上げ下げの両方でひじが外へ出て、掲げた手も顔から離れる。 |
+| 指立て | [立ち絵](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/illustrations/point.png) · [比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/point-comparison.jpg) | 立ち絵はひじを体側に残し、指先を頬の近くに置く。v5はひじと指先が外側へ出る。立ち絵の下ろし途中では指がゆるみ、v5はその時点で指立てを保つ。 |
+| ガッツポーズ | [立ち絵](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/illustrations/fist.png) · [比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/fist-comparison.jpg) | 立ち絵のこぶしは肩に近く、小さく握る。v5はひじを外へ出し、こぶしを顔の外側で高く掲げる。 |
+| 手のひらを返して説明 | [立ち絵](illustrations/gesture-present.png) · [比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/gesture-present-comparison.jpg) | 立ち絵はひじを少し体に寄せ、下胸から腰の高さで手のひらを上へ向ける。v5は腕を横へ長く差し出し、手のひらが正面寄りに見える。戻し途中も、立ち絵はv5より早くひじが体側へ戻る。 |
+| お礼のおじぎ | [立ち絵](illustrations/gesture-thanks.png) · [比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/gesture-thanks-comparison.jpg) | 立ち絵では視線が下がり、両手が太ももの前に集まる。v5は頭の大きさを保って下がるものの、顔は正面寄りで、両手はスカートの脇に残る。 |
+| 待機中の重心移動 | [立ち絵](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/illustrations/idle-weight.png) · [比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/idle-weight-comparison.jpg) | 立ち絵では腰の乗り方と肩・ひざに小さな左右差が出る。v5は上体が小さく横に移動し、両脚の形はほぼ同じに見える。 |
+| 自己紹介 | [立ち絵](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/illustrations/introduction.png) · [比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/introduction-comparison.jpg) | 挨拶・指立て・こぶしの順序は一致。v5は右腕の動く範囲が広く、立ち絵は顔の近くに収めている。 |
+| 説明・お礼・重心移動の通し | [立ち絵](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/illustrations/gestures-showcase.png) · [比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/gestures-showcase-comparison.jpg) | 順序は一致。立ち絵は上向きの手のひらと太もも前の手で、説明とお礼の違いがはっきりする。v5は説明で腕を横へ伸ばし、お礼では手が体側に残る。 |
 
-[比較一覧 1](comparisons/comparison-review-1.jpg) · [比較一覧 2](comparisons/comparison-review-2.jpg)
+[比較一覧 1](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/comparison-review-1.jpg) · [比較一覧 2](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/comparisons/comparison-review-2.jpg)
 
 比較したモデルは全身原画版v5（`be36b42`）です。立ち絵の作成には画像生成ツールを使用し、比較の下段はCubism Coreで表示しました。
 
