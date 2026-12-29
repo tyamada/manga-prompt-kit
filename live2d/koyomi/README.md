@@ -48,7 +48,7 @@
 1. Cubism Viewer（SDK5.3対応）で [runtime/koyomi.model3.json](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/runtime/koyomi.model3.json) を開きます。配布モデルは無音です。
 2. 自動目パチ・カーソル追従・呼吸・アイドリング・手動表情を解除し、パラメータを初期値へ戻します。髪の物理演算をオンにして `ShowcaseBoth`（左右連続）または `ShowcaseL45`（左斜め）を再生します。
 3. 手動表情は6種類。`HairStrandsCheck`の直接駆動検査では物理演算をオフにします。
-4. 編集原本は [CMO3](source/koyomi-v38.cmo3)、原画は [39層PSD](source/koyomi-v38.psd)。[層一覧](source/layers.json)も参照してください。分割素材を再編集する場合は、新公開元の[原画パーツ](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/parts)、[毛束](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands)、[鼻筋と耳の補完素材](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source)から必要なPNG・SVGを取得し、作業用コピーの `source/` 以下に同じ階層で配置してください。
+4. 編集原本は [CMO3](source/koyomi-v38.cmo3)、原画は新公開元の [39層PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd)。[層一覧](source/layers.json)も参照してください。分割素材を再編集する場合は、新公開元の[原画パーツ](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/parts)、[毛束](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands)、[鼻筋と耳の補完素材](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source)から必要なPNG・SVGを取得し、作業用コピーの `source/` 以下に同じ階層で配置してください。
 5. 自分の環境で音声を加える場合は [採用Iの調声JSONと手順](audio/README.md)を使用してください。単体WAVは同梱しません。
 
 ## 確認した範囲
@@ -113,3 +113,7 @@
 
 
 [v53の中間向きの奥目調整](development/v53-far-eye-study/README.md)に、Cubism編集データ、実行用モデル、採用音声I付き確認動画と6表情の比較を収録しました。
+
+## 統合原画と制作記録の取得
+
+旧版の統合PSDは新公開元の[v25](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v25.psd)・[v26](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v26.psd)・[v27](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v27.psd)から取得できます。[毛束の照合結果](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands-check.json)、[左向きの原画記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/left-overlap-source.json)、[v36の設定記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/rig-notes-v36.json)も参照できます。v38の39層PSDを含め、元の配置に戻す場合は作業用コピーの `source/` に同じファイル名で保存してください。

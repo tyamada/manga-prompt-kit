@@ -22,7 +22,7 @@ v31の目・眉・口・閉眼線・笑顔目・視線・6表情を横顔へ配�
 2. 自動目パチ・カーソル追従・呼吸・アイドリングモーション・手動表情は解除し、物理演算をオンにします。最初はパラメータをデフォルトに戻してください。
 3. `motions > ShowcaseR45` が右45度、`Showcase` が通常向きです。右45度から通常へ戻るときも、いったんパラメータをデフォルトに戻します。
 4. 配布モデルは無音です。音声付きの確認は上記動画を使います。音声を追加する場合は、安定版の音声追加手順を参照してください。WAVの相対参照は配布設定から除いています。
-5. 編集用は [`source/koyomi-v32.cmo3`](source/koyomi-v32.cmo3)。統合原画は [`source/koyomi-v32.psd`](source/koyomi-v32.psd)、追加分だけのPSDは [`source/profile-r45-add.psd`](source/profile-r45-add.psd) です。統合38層PSDを、旧26層のPSDに差し替えないでください。
+5. 編集用は [`source/koyomi-v32.cmo3`](source/koyomi-v32.cmo3)。統合原画は [`source/koyomi-v32.psd`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-rig/source/koyomi-v32.psd)、追加分だけのPSDは [`source/profile-r45-add.psd`](source/profile-r45-add.psd) です。統合38層PSDを、旧26層のPSDに差し替えないでください。
 
 `ParamProfileR45` は0が通常、1が右45度です。**途中の値は頭部が重なって見えるため、滑らかな顔向きの完成形として使えません。** 右45度用モーションでは1に固定しています。左向き・80度・途中角度の原画とリグは未完成です。
 
@@ -43,3 +43,5 @@ v31の目・眉・口・閉眼線・笑顔目・視線・6表情を横顔へ配�
 独自のモデル・原画・文書・動画の映像部分はCC BY 4.0です。AI生成・補完部分を含み、権利の存在と保有の範囲で提供します。合成音声は対象外で、VOICEVOX・春日部つむぎの規約に従います。音声付き2動画を映像も音声も一律にCC BY 4.0として再配布しないでください。無音版も同梱しています。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は含みません。
 
 元のv31モデルとReleasesの安定版ZIPは保持しています。次の工程は左向き・80度の原画整備、隠れ部分と毛束の最終分割、途中角度の連続変形です。
+
+新公開元の[v31との照合記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-rig/source/preservation.json)と統合PSDを復元する場合は、この版の作業用コピーの `source/` に元の名前で保存してください。照合の基準は[旧公開元のv31編集原本](../../source/koyomi-v31.cmo3)です。

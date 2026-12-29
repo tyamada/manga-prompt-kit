@@ -28,7 +28,9 @@
     {
       "base": "source/koyomi-v36.psd",
       "new": "source/koyomi-v38.psd",
-      "sha256": "752b277d21cf8f736772d89fca1591a9563b8792c877dedf12aa2429d7c5a890"
+      "sha256": "752b277d21cf8f736772d89fca1591a9563b8792c877dedf12aa2429d7c5a890",
+      "base_url": "https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source/koyomi-v36.psd",
+      "new_url": "https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd"
     },
     {
       "base": "head-turn-check.motion3.json",

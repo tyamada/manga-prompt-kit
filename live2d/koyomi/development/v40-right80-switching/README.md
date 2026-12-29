@@ -17,7 +17,7 @@ v38の正面〜45度の顔立ち・採用音声I・既存6表情と、v39で改�
 
 ## 実行と編集
 
-[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v40-right80-switching/runtime/koyomi.model3.json) が実行モデル、`source/koyomi-v40.cmo3` がCubism編集原本です。右80度の[追加PSD](source/right80/right80-continuous-add.psd)はこの版に収録しています。個別のPNG・SVGは[新公開元](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/source/right80)から取得できます。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照してください。
+[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v40-right80-switching/runtime/koyomi.model3.json) が実行モデル、`source/koyomi-v40.cmo3` がCubism編集原本です。右80度の[追加PSD](source/right80/right80-continuous-add.psd)はこの版に収録しています。個別のPNG・SVGと[パーツの配置記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v40-right80-switching/source/right80/parts.json)は[新公開元](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/source/right80)から取得できます。基礎の正面PSDは[通常配布の原画](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd)を参照してください。
 
 Viewerでは `Right80Turn` の `showcase-r80.motion3.json` を再生すると移行を確認できます。`Right80Voice` は右80度の音声確認、`Right80States` は低速の開閉確認です。動画の後半には既存の6表情が入っています。右80度専用の6表情を新たに完成させた版ではありません。
 

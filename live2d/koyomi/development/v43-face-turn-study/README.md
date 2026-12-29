@@ -11,7 +11,7 @@
 - [向きの途中フレーム](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v43-face-turn-study/preview/turn-states.jpg)／[6表情の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v43-face-turn-study/preview/study-turn-six-expressions.jpg)
 - Cubism編集原本：`source/koyomi-v43.cmo3`
 - 実行モデル：[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v43-face-turn-study/runtime/koyomi.model3.json)
-- [編集箇所・未合格理由](source/editing-notes.json)
+- [編集箇所・未合格理由](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v43-face-turn-study/source/editing-notes.json)
 
 音声：**VOICEVOX:春日部つむぎ**（採用音声I）。映像と音声を同じ時間だけ切り出し、音声単独の同期補正は行っていません。単体WAVとSound参照は公開物に含めません。音声の再生成・自分の環境での組み合わせは[採用音声Iの案内](../../audio/README.md)を参照してください。
 
@@ -21,7 +21,7 @@ Viewerの `StudyTurn` は最初の約10秒で45度基準と試作の終点を往
 
 変更したモーションは顔向き3曲線だけです。目・口・表情・傾き・髪の動作曲線、6表情JSON、髪物理JSON、採用音声Iを保持しました。[動作曲線の照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v43-face-turn-study/verification/motion-preservation.json)。顔向き追加を使わない通常状態・正面〜45度・閉眼・開口・6表情は、v38と頂点差1e-6未満でした。101段階×3通りの開閉で、既存状態に対する表示中の面の反転は0です。[Coreの検証](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v43-face-turn-study/verification/core-verification.json)。これらの検査を、80度の作画や自然さの合格根拠にはしていません。
 
-原画の再描画・新規画像生成はしていません。基礎PSDは[通常配布](../../source/koyomi-v38.psd)、中間原画と分割素材は[v42](../v42-mid60-rig/README.md)、右80度の素材は[v39](../v39-right80-continuous/README.md)を参照してください。首補正用の `R43_NeckFollow` は恒等変形の補助枠のみで、首の仕上げが完了したことを意味しません。
+原画の再描画・新規画像生成はしていません。基礎PSDは[通常配布](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd)、中間原画と分割素材は[v42](../v42-mid60-rig/README.md)、右80度の素材は[v39](../v39-right80-continuous/README.md)を参照してください。首補正用の `R43_NeckFollow` は恒等変形の補助枠のみで、首の仕上げが完了したことを意味しません。
 
 ## 残る作業
 

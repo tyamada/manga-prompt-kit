@@ -29,7 +29,7 @@ v34を基に左斜め向きの頭部・髪の追従を追加した開発版で�
 
 ## 編集原本と確認範囲
 
-[CMO3編集原本](source/koyomi-v35.cmo3)と[37層PSD](source/koyomi-v35.psd)を同梱。PSD・テクスチャ・6表情・物理演算設定はv34と同一です。[保持の照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/source/v35-preservation.json)・[制作設定](source/rig-notes-v35.json)。
+[CMO3編集原本](source/koyomi-v35.cmo3)はこの版に収録しています。[37層PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v35-left-turn-study/source/koyomi-v35.psd)は新公開元から取得してください。PSD・テクスチャ・6表情・物理演算設定はv34と同一です。[保持の照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/source/v35-preservation.json)・[制作設定](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v35-left-turn-study/source/rig-notes-v35.json)。
 
 正面・右向き2,160条件ではv34との形状差が最大約0.019原画px、表示率差0です。完全な形状一致とは扱いません。左向き2,160条件で表示中の三角形の反転0。非表示状態の三角形には符号変化12件があり、表示中の形状とは区別して記録しています。[実行モデル検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/verification/core.json)。視線・表情・髪・口線の追加検査と、保存したCMO3からの再出力照合も同梱しています。
 
