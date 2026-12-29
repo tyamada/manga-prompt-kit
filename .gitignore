@@ -9,3 +9,7 @@ __pycache__/
 .review.html
 .review-bundle.zip
 .pdf-release-staging/
+
+# Koyomi local audio and movie files
+/live2d/koyomi/**/*.wav
+/live2d/koyomi/**/*.mov
