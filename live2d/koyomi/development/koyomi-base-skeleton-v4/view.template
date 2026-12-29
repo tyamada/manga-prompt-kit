@@ -1,0 +1,66 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小坂こよみ｜素体骨格 v4</title>
+<style>
+body{background:#f2f5f8;color:#19304b;font:15px system-ui;margin:auto;max-width:1080px;padding:18px}h1{font-size:23px;margin:6px 0 16px}b{font-size:13px;color:#007772;letter-spacing:.1em}
+section,header{display:flex;gap:14px;align-items:center;justify-content:space-between}header{flex-wrap:wrap}article{width:50%;border-radius:16px;background:white;overflow:hidden;margin:18px 0}h2{font-size:16px;margin:15px 18px 0}canvas{width:100%;display:block}button,select{font:inherit;padding:8px 14px;border:1px solid #b7c5cf;background:white;color:inherit;border-radius:8px}button{background:#17455c;color:white;min-width:80px}input{accent-color:#007772;vertical-align:middle}#seek{flex:1;min-width:60px}p{line-height:1.8}small{color:#49647b}
+</style>
+<b>KOYOMI　/　04</b><h1>小坂こよみ　素体骨格の可動限界</h1>
+<header><select id="sel" aria-label="動作"></select><label>視点 <input type="range" min="-180" max="180" value="-70" id="angle"><output id="deg"></output></label><label><input type="checkbox" id="bones">骨格</label><label><input type="checkbox" id="wire" checked>布の格子</label></header>
+<section><article><h2>調整前　<span id="bad"></span></h2><canvas width="850" height="1080"></canvas></article><article><h2 style="color:#007772">修正後　<span id="good"></span></h2><canvas width="850" height="1080"></canvas></article></section>
+
+<p id="note"></p><small>新規検証用の簡易形状。衣服は20分割。指は簡略表示。骨格は/透過表示。奥行き順の描画で重なりがずれる場合があります。</small>
+<script>
+const [raw,parents,layout,names,tips]=/*DATA*/;
+const $=id=>document.getElementById(id),sel=$('sel'),keys=Object.keys(parents)
+Object.keys(raw).forEach((k,i)=>sel.add(new Option(names[i],k)))
+sel.value='370p'
+let data,playing=false,start
+function load(){
+ data=raw[sel.value].map(v=>new Int16Array(Uint8Array.from(atob(v),a=>a.charCodeAt(0)).buffer))
+ $('note').textContent=tips[sel.selectedIndex];draw()
+}
+function draw(){
+ let a=+$('angle').value*Math.PI/180,co=Math.cos(a),si=Math.sin(a)
+ $('deg').textContent=$('angle').value+'°'
+ document.querySelectorAll('canvas').forEach((cv,j)=>{
+ const c=cv.getContext('2d'),buf=data[j],size=buf.length,off=0
+ let points=[],obj={},queue=[]
+ for(let i=off;i<off+size;i+=3){
+ let x=buf[i]/8,y=buf[i+1]/8,z=buf[i+2]/8,d=z*co-x*si
+ points.push([425+.61*(x*co+z*si),1010-.61*y+.069*d,d])}
+ keys.forEach((k,i)=>obj[k]=points[i])
+ c.clearRect(0,0,850,1080);c.lineCap='round'
+ function line(a,b,w,color){c.strokeStyle=color;c.lineWidth=w;c.beginPath();c.moveTo(...a);c.lineTo(...b);c.stroke()}
+ function limb(a,b,w,color){
+ let x=obj[a],y=obj[b]
+ for(let i=0;i<8;i++){
+ let at=t=>x.map((v,k)=>v+(y[k]-v)*t/8),v=at(i),u=at(i+1)
+ queue.push([(u[2]+v[2])/2+w*.65,()=>line(v,u,w,color)])}}
+ let pos=keys.length
+ const colors=['#f5c051','#394867','#e77264','#cf574e','#37afa8','#27948f']
+ Object.entries(layout).forEach(([name,n],ix)=>{
+ for(let i=0;i<n-1;i++)for(let t=0;t<20;t++){
+ let k=pos+i*20,l=(t+1)%20,Q=[points[k+t],points[k+l],points[k+20+l],points[k+20+t]]
+ let z=Q.reduce((s,p)=>s+p[2],0)/4
+ queue.push([z,()=>{c.beginPath();c.moveTo(...Q[0]);Q.slice(1).forEach(p=>c.lineTo(...p));c.closePath()
+ c.fillStyle=ix===0&&i>=11?'#9174b7':colors[ix];c.fill();c.lineWidth=1.4;c.strokeStyle=$('wire').checked?'#19304b44':c.fillStyle;c.stroke()}])
+ }
+ pos+=n*20})
+ const skin='#e8b391'
+ limb('Neck','Head',35,skin);limb('Head','Skull',83,skin)
+ let h=obj.Skull;queue.push([h[2]+63,()=>{c.beginPath();c.ellipse(h[0],h[1],57,69,0,0,7);c.fillStyle=skin;c.fill()}])
+ for(let s of ['.R','.L']){
+ let col=s==='.R'?'#bd4946':'#197f80'
+ limb('Shoulder'+s,'Elbow'+s,31,skin);limb('Elbow'+s,'Wrist'+s,27,skin)
+ limb('Wrist'+s,'Palm'+s,28,col)
+ for(let b of ['Thumb','Index','Middle','Ring','Little']){
+ limb('Palm'+s,b+'Base'+s,12,col);limb(b+'Base'+s,b+'Tip'+s,9,col)}
+ limb('Ankle'+s,'Heel'+s,32,col);limb('Heel'+s,'Toe'+s,41,col)}
+ queue.sort((a,b)=>a[0]-b[0]).forEach(p=>p[1]())
+ if($('bones').checked)for(let k of keys)if(parents[k]){
+ line(obj[k],obj[parents[k]],3,'#192d47');line(obj[k],obj[k],8,'#ffffff')}
+ })
+}
+sel.onchange=load
+for(let id of ['angle','bones','wire'])$(id).oninput=draw
+load()
+</script></html>
