@@ -1,0 +1,9 @@
+view,count,mean_px,max_px,worst,angle_trial_deg,shift_px,trial_mean_px,trial_max_px
+front,14,4.23,6.85,Wrist.L,0,0,4.22,6.85
+right45,14,10.59,19.35,Wrist.L,39,0.59,5.8,11.05
+right90,7,3.07,4.01,Wrist.R,90,0,3.07,4.01
+right135,14,14.68,24.59,Wrist.R,143,0.79,8.55,27.9
+back,14,4.04,7.34,Knee.R,180,0,4.04,7.34
+left135,14,14.76,33.05,Palm.R,214,-0.24,7.62,18.32
+left90,7,3.54,5.42,Shoulder.L,270,0,3.54,5.42
+left45,14,12.9,27.43,Palm.R,325,-0.01,4.26,8.31
