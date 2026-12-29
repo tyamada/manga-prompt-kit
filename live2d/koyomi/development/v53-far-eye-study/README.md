@@ -12,4 +12,24 @@
 
 Cubism Viewerで実行用モデルを開くと、モーションと6表情を確認できます。音声は確認動画で聴けます。Viewerでも音を出す場合は[採用音声Iの再生成手順](../../audio/README.md)を参照し、再生成したWAVをローカルのみに保存して、発話モーションの `Sound` にその相対パスを設定してください。
 
-独自素材と動画の映像部分には、権利の存在と保有の範囲で[CC BY 4.0](LICENSE.md)を適用します。合成音声は適用範囲外です。[音声クレジットと利用条件](CREDITS.md)を確認してください。音声：VOICEVOX:春日部つむぎ。
+独自素材と動画の映像部分には、権利の存在と保有の範囲で[CC BY 4.0](LICENSE.md)を適用します。合成音声は適用範囲外です。[音声クレジットと利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v53-far-eye-study/CREDITS.md)を確認してください。音声：VOICEVOX:春日部つむぎ。
+
+## クレジット
+
+- キャラクター・作品：『ためし部』小坂こよみ／こまいろ日和（Komairo Hiyori）
+- 音声：**VOICEVOX:春日部つむぎ**
+- 制作・書き出し・実行確認：Live2D Cubism Editor / Viewer 5.3.05
+- v53は中間向きで奥側に見える目の大きさを調整した試作です。
+
+独自素材は[CC BY 4.0](LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
+
+- [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)
+- [VOICEVOX Q&A](https://voicevox.hiroshiba.jp/qa/)
+- [春日部つむぎ公式規約案内](https://tsumugi-official.studio.site/rule)
+
+音声を含む場合のクレジット例：`音声：VOICEVOX:春日部つむぎ`。音声を素材として取り出して配布する許可を、本ライセンスで与えるものではありません。独自映像の再利用には無音版も利用できます。
+
+Live2DのSDK・Core・Editor・Viewerおよび改変Viewerの実行ファイルは含みません。各ソフトウェアや商標にCC BY 4.0を適用するものではありません。こよみの外見は春日部つむぎの公式キャラクター画像ではありません。
+
+- [Cubism Editor使用許諾契約](https://www.live2d.com/eula/live2D-editor-software-license-agreement_jp.html)
+- [Cubism Core使用許諾契約](https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_jp.html)

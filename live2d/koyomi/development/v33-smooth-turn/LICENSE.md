@@ -12,6 +12,6 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ## 音声の例外
 
-`preview/showcase-turn-30s.mp4` と `preview/showcase-r45-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。単体WAVは配布しません。[クレジット](CREDITS.md)を確認してください。
+`preview/showcase-turn-30s.mp4` と `preview/showcase-r45-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/CREDITS.md)を確認してください。
 
 クレジット例：『ためし部』小坂こよみ Live2D v33連続右向き／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

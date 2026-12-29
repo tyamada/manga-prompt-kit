@@ -47,3 +47,25 @@ v31の目・眉・口・閉眼線・笑顔目・視線・6表情を横顔へ配�
 新公開元の[v31との照合記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-rig/source/preservation.json)と統合PSDを復元する場合は、この版の作業用コピーの `source/` に元の名前で保存してください。照合の基準は[旧公開元のv31編集原本](../../source/koyomi-v31.cmo3)です。
 
 再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/` に元の名前で保存してください。Cubism Editorでは、取得したPSDと同名の既存原画を選んで差し替えてください。
+
+[新公開元の制作記録](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v32-profile-rig/CREDITS.md)
+
+## クレジット
+
+- キャラクター・作品：『ためし部』小坂こよみ／こまいろ日和（Komairo Hiyori）
+- 音声：**VOICEVOX:春日部つむぎ**
+- モデル制作・実行確認：Live2D Cubism Editor / Viewer 5.3.05
+- v31の原画と目・眉・口を維持。右45度の頭部原画は元のデザインを参考に組み込みimage_genで生成・補完し、PSDの境界マスクと配置を調整しました。横顔の輪郭・髪・耳・鼻が元絵と画素単位で同じという意味ではありません。
+
+独自素材は[CC BY 4.0](LICENSE.md)、合成音声は例外です。VOICEVOX・春日部つむぎの規約を別途確認してください。
+
+- [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)
+- [VOICEVOX Q&A](https://voicevox.hiroshiba.jp/qa/)
+- [春日部つむぎ公式規約案内](https://tsumugi-official.studio.site/rule)
+
+音声付き動画から音声を素材として取り出して配布する許可を、本ライセンスで与えるものではありません。独自映像の再利用には無音版も利用できます。音声を使う場合のクレジット例：`音声：VOICEVOX:春日部つむぎ`。
+
+Live2DのSDK・Core・Editor・Viewerや改変Viewerの実行ファイルは同梱しません。Live2D社のソフトウェアや商標にCC BY 4.0を適用するものではありません。こよみの外見は春日部つむぎの公式キャラクター画像ではありません。
+
+- [Cubism Editor使用許諾契約](https://www.live2d.com/eula/live2D-editor-software-license-agreement_jp.html)
+- [Cubism Core使用許諾契約](https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_jp.html)

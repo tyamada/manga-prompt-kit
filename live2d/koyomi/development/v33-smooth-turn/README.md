@@ -49,7 +49,7 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 
 ## 利用条件
 
-独自のモデル・原画・文書・動画の映像部分は **CC BY 4.0**、合成音声は対象外です。[LICENSE.md](LICENSE.md)と[CREDITS.md](CREDITS.md)を確認してください。音声付き2動画を映像も音声も一律にCC BY 4.0として扱わないでください。無音版も同梱しています。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は含みません。
+独自のモデル・原画・文書・動画の映像部分は **CC BY 4.0**、合成音声は対象外です。[LICENSE.md](LICENSE.md)と[CREDITS.md](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/CREDITS.md)を確認してください。音声付き2動画を映像も音声も一律にCC BY 4.0として扱わないでください。無音版も同梱しています。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は含みません。
 
 ## 編集原本の保存差の修正（2026-11-24）
 
@@ -58,3 +58,23 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 新公開元の[v31との照合記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v33-smooth-turn/source/baseline.json)と統合PSDを復元する場合は、この版の作業用コピーの `source/` に元の名前で保存してください。照合の基準は[旧公開元のv31編集原本](../../source/koyomi-v31.cmo3)です。
 
 再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/` に元の名前で保存してください。Cubism Editorでは、取得したPSDと同名の既存原画を選んで差し替えてください。
+
+## クレジット
+
+- キャラクター・作品：『ためし部』小坂こよみ／こまいろ日和（Komairo Hiyori）
+- 音声：**VOICEVOX:春日部つむぎ**
+- 制作・書き出し・実行確認：Live2D Cubism Editor / Viewer 5.3.05
+- v33はv31の見える原画・目・眉・口・6表情を再利用し、既存の変形枠へ連続右向きを追加しました。今回の下描き補完は既存SVGの塗りと元の髪素材の再利用によるもので、新しい横顔画像の生成は行っていません。基礎素材には過去のAI生成・補完部分を含みます。
+
+独自素材は[CC BY 4.0](LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
+
+- [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)
+- [VOICEVOX Q&A](https://voicevox.hiroshiba.jp/qa/)
+- [春日部つむぎ公式規約案内](https://tsumugi-official.studio.site/rule)
+
+音声を含む場合のクレジット例：`音声：VOICEVOX:春日部つむぎ`。音声を素材として取り出して配布する許可を、本ライセンスで与えるものではありません。独自映像の再利用には無音版も利用できます。
+
+Live2DのSDK・Core・Editor・Viewerおよび改変Viewerの実行ファイルは含みません。各ソフトウェアや商標にCC BY 4.0を適用するものではありません。こよみの外見は春日部つむぎの公式キャラクター画像ではありません。
+
+- [Cubism Editor使用許諾契約](https://www.live2d.com/eula/live2D-editor-software-license-agreement_jp.html)
+- [Cubism Core使用許諾契約](https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_jp.html)
