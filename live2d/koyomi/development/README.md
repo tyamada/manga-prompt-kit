@@ -4,7 +4,7 @@
 
 安定配布は[v31](../README.md)です。以下は初期計画の残作業を進めるための試作・資料で、完成版の機能とは区別します。
 
-- [全体計画・完了条件](../docs/roadmap.md)
+- [全体計画・完了条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/guides/roadmap.md)
 - [v22：毛束・大きな横顔の素材と作業CMO3](v22-hair-profile/README.md)
 - [v23：6表情・30秒シーンの実機試作](v23-expression-study/README.md)
 - [v32：45〜80度の横顔専用原画候補（未分割・未リグ）](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-art/README.md) · [画像と確認資料](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-art)

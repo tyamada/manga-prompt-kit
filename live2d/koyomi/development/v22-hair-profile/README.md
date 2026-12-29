@@ -10,7 +10,7 @@
 
 毛束の再編集には新公開元の[分割PNGと境界SVG](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v22-hair-profile/source/hair-parts)を取得し、この版の作業用コピーの `source/hair-parts/` に配置してください。
 
-このPSDは頭部の髪だけの追加用で、全身PSDではありません。全体の[制作計画](../../docs/roadmap.md)を参照してください。独自部分は[CC BY 4.0](../../LICENSE.md)。
+このPSDは頭部の髪だけの追加用で、全身PSDではありません。全体の[制作計画](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/guides/roadmap.md)を参照してください。独自部分は[CC BY 4.0](../../LICENSE.md)。
 
 再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/` に元の名前で保存してください。Cubism Editorで `koyomi-v22-work.cmo3` を開き、`hair-seven-layers.psd` の差し替え先に `こよみ_毛束7枚_v22_追加用.psd` を選びます。
 

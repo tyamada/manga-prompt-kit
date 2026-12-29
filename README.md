@@ -227,7 +227,7 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 
 第2話第2回「もうひとつの新居」の制作資料・実使用プロンプトと、既存の夏服設定資料へpixiv公開URL・画像付きX告知URLを反映しました。[公開記録](releases/pixiv-publication-status.md)は23作品、X告知完了15件です。第2話第3〜13回・他の衣装・部室背景v2は公開済み扱いにせず、画像Releaseも追加していません。
 
-こよみLive2Dの[全体計画・残作業](live2d/koyomi/docs/roadmap.md)と[6表情・全身・手の開発資料](live2d/koyomi/development/README.md)を追加しました。安定配布はv31（斜め向き・閉眼中の口線表示を修正、左右独立の眉上下・角度・6毛束の物理演算・顔の6表情・専用笑顔目・視線）、全身や手などの開発資料は試作です。
+こよみLive2Dの[全体計画・残作業](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/guides/roadmap.md)と[6表情・全身・手の開発資料](live2d/koyomi/development/README.md)を追加しました。安定配布はv31（斜め向き・閉眼中の口線表示を修正、左右独立の眉上下・角度・6毛束の物理演算・顔の6表情・専用笑顔目・視線）、全身や手などの開発資料は試作です。
 
 ### 2026年11月23日 第3回と冬服の公開確認
 

@@ -10,4 +10,4 @@
 
 素材候補には組み込み画像生成ツールを使用。透過の腕試作に外側の光が残ったため採用せず、白背景の3ポーズ資料を保存しました。未完成素材を取り込み可能な完成スプライトとは扱っていません。
 
-独自部分は[CC BY 4.0](../../LICENSE.md)。[全体計画](../../docs/roadmap.md)。
+独自部分は[CC BY 4.0](../../LICENSE.md)。[全体計画](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/guides/roadmap.md)。
