@@ -16,7 +16,7 @@ v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動か�
 - 実行：`runtime/koyomi.model3.json`
 - Cubism編集原本：`source/koyomi-v42-mid60.cmo3`
 - 読み込み用PSD：`source/right60-rig-parts.psd`（17層）
-- 各パーツのPNG・作画用SVG・[素材情報](source/parts.json)
+- [各パーツのPNG・作画用SVG（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/source)・[素材情報](source/parts.json)
 
 Viewerで `Mid60States` を再生すると低速開閉、`Mid60Voice` を再生すると音声に合わせた開閉を確認できます。公開モデルは無音です。単体WAVとSound参照は含めません。手元で音声を組み合わせる場合は[採用音声Iの案内](../../audio/README.md)を参照してください。
 

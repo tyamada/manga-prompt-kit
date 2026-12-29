@@ -12,6 +12,7 @@
 - [目・眉・口を外した下塗り](source/right60-underpaint.png)
 - [仮分割PSD](source/right60-parts-draft.psd)：**8表示パーツ＋非表示の下塗り1層**。後ろ髪、顔・耳・首、前髪・髪留め、近い目、遠い目、近い眉、遠い眉、閉じ口を仮分割しています。
 - [パーツと確認結果](source/parts.json)・[仮分割マスク](source/extraction-masks.json)・[目鼻口等の仮対応点](source/landmarks-draft.json)
+- [仮分割した9枚のPNG（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v41-intermediate-art/source/right60-parts-draft)
 - [生成条件とプロンプト](source/generation-prompts.json)
 
 原画候補と下塗りは、既存画像を参照した画像生成で作成しました。分割では元の画素を抽出し、下塗りを別の非表示レイヤーに保管しています。通常の重ね合わせで原画を再構成したとき、PNGの差は0、PSDを開き直した差は色が最大1/255・透明度0でした。[検証記録](verification/source-check.json)。

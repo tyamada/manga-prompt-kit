@@ -8,7 +8,7 @@
 - [中間向きの音声同期・6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
 - [向きの途中フレーム](preview/turn-states.jpg)／[6表情比較](preview/study-turn-six-expressions.jpg)
 - 編集原本：`source/koyomi-v44.cmo3`、実行モデル：`runtime/koyomi.model3.json`
-- 横向き用の肌：`source/R44_SkinClean.png`、読み込みPSD：`source/skin-clean-add.psd`
+- [横向き用の肌のPNG（新公開元）](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/source/R44_SkinClean.png)・[読み込み用PSD](source/skin-clean-add.psd)
 - [編集箇所と残る作業](source/editing-notes.json)
 
 ## 今回の変更
