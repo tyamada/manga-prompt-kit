@@ -1,0 +1,108 @@
+{
+  "fit": {
+    "mean": 7.757415897507588,
+    "peak": [
+      270,
+      "B1",
+      0,
+      540.6,
+      42.0,
+      493.1409,
+      8.2,
+      12.92547,
+      58.26496
+    ],
+    "over50": 12,
+    "B6": [
+      24.569034161838985,
+      0.13708642481441213,
+      0.02375269478161901,
+      0.008575677093730794,
+      0.011333827964071536,
+      0.03667227029356056,
+      0.17453472125317318,
+      2.842170943040401e-14,
+      0.2686617543424259
+    ],
+    "B6mean": 2.803294614709112,
+    "excludingRoot": 5.392152948761739
+  },
+  "turn": {
+    "selfFrames": 370,
+    "selfAfter": 0,
+    "clothFrames": 0,
+    "clothAfter": 0,
+    "minLayer": 1.114250227764011,
+    "minOrder": 0.006180992688525666,
+    "minDescent": 0.19156518783672283,
+    "peakCompression": 0.0,
+    "maxMove": 3.1531328035755397,
+    "maxSecond": 0.10373071219276965,
+    "maxLengthRatio": 1.3080929324648134
+  },
+  "right": {
+    "selfFrames": 395,
+    "selfAfter": 0,
+    "clothFrames": 276,
+    "clothAfter": 0,
+    "minLayer": 1.1193832199471438,
+    "minOrder": 0.0062162293834895285,
+    "minDescent": 0.2661131810513808,
+    "peakCompression": 0.2973217759286863,
+    "maxMove": 6.776480652860991,
+    "maxSecond": 0.292586581417501,
+    "maxLengthRatio": 1.3131775039799867
+  },
+  "left": {
+    "selfFrames": 402,
+    "selfAfter": 0,
+    "clothFrames": 263,
+    "clothAfter": 0,
+    "minLayer": 1.1193901759301912,
+    "minOrder": 0.006216230150932062,
+    "minDescent": 0.26620274716349,
+    "peakCompression": 0.32328748996354784,
+    "maxMove": 6.771395771048472,
+    "maxSecond": 0.2921445552142104,
+    "maxLengthRatio": 1.2955557527783088
+  },
+  "both": {
+    "selfFrames": 395,
+    "selfAfter": 0,
+    "clothFrames": 330,
+    "clothAfter": 0,
+    "minLayer": 1.1193832199471438,
+    "minOrder": 0.0062162293834895285,
+    "minDescent": 0.2661131810513808,
+    "peakCompression": 0.36428198805809703,
+    "maxMove": 7.019696916642166,
+    "maxSecond": 0.38078230432649157,
+    "maxLengthRatio": 1.357618741139057
+  },
+  "switch": {
+    "selfFrames": 402,
+    "selfAfter": 0,
+    "clothFrames": 277,
+    "clothAfter": 0,
+    "minLayer": 1.1193901759301912,
+    "minOrder": 0.006216230150932062,
+    "minDescent": 0.26620274716349,
+    "peakCompression": 0.3369664408711016,
+    "maxMove": 6.907099548942546,
+    "maxSecond": 0.3660006060641192,
+    "maxLengthRatio": 1.2979426090460462
+  },
+  "stop": {
+    "selfFrames": 104,
+    "selfAfter": 0,
+    "clothFrames": 28,
+    "clothAfter": 0,
+    "minLayer": 1.1228652003451636,
+    "minOrder": 0.0062246972574665285,
+    "minDescent": 0.2643185759915241,
+    "peakCompression": 0.25876236227105914,
+    "maxMove": 18.438288917110484,
+    "maxSecond": 2.164253435924352,
+    "maxLengthRatio": 1.2809054218289861
+  }
+}
