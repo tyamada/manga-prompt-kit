@@ -1,0 +1,28 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小坂こよみ｜素体原画 v1</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1360px;padding:2.5vw;background:#f4f3ee;color:#202544;font:15px system-ui}header,nav,footer{display:flex;align-items:center;gap:12px;flex-wrap:wrap}h1{font-size:clamp(22px,3vw,36px);margin:0 auto 0 0}small{font:600 13px monospace;letter-spacing:.13em}nav{margin:18px 0}button,a{font:inherit;color:inherit;cursor:pointer}button{border:1px solid #d6d6d9;background:white;border-radius:6px;padding:7px 13px}button[aria-pressed=true],button:hover{background:#202544;color:white}main{display:grid;gap:12px;grid-template-columns:repeat(4,1fr)}main button{padding:0;overflow:hidden}img{display:block;width:100%;object-fit:contain;background:white}b{display:block;padding:9px;font-size:14px}footer{margin:16px 0;font-size:13px}section{text-align:center}section img{height:72vh}section a{display:block;margin:8px}i{display:inline-block;height:12px;width:25px;margin-right:5px;border-radius:3px} @media(max-width:740px){main{grid-template-columns:repeat(2,1fr)}}[hidden]{display:none}
+</style>
+<small>KOYOMI KOSAKA　 /　 01</small><header><h1>小坂こよみ　待機姿勢</h1><span><i style="background:linear-gradient(90deg,#ef6460 50%,#ff9c48 50%)"></i>本人の右</span><span><i style="background:linear-gradient(90deg,#2299ad 50%,#70dfc9 50%)"></i>本人の左</span><a href="markers.csv">関節座標 CSV</a></header>
+<nav><button id="all">8方向一覧</button><button id="prev">←</button><button id="next">→</button></nav>
+<main></main><section hidden><a><img></a><strong aria-live="polite"></strong></section>
+<footer>画像を選ぶと拡大。左右キーで45°ずつ切り替え、Escで一覧へ。　© 2026 こまいろ日和／校内くらし試作部</footer>
+<script>
+const names=['正面','左向き・斜め前','左向き・側面','左向き・斜め後ろ','背面','右向き・斜め後ろ','右向き・側面','右向き・斜め前']
+const el=s=>document.querySelector(s), grid=el('main'), detail=el('section'), file=i=>'art/'+String(i*45).padStart(3,'0')+'.png'
+let cur=-1
+function show(i){
+ cur=i;detail.hidden=i<0;grid.hidden=i>=0
+ document.querySelectorAll('nav button').forEach((b,j)=>b.setAttribute('aria-pressed',String(i<0?j===0:j===i+3)))
+ if(i<0)return
+ el('section a').href=el('section img').src=file(i)
+ el('section img').alt=el('strong').textContent=i*45+'°　'+names[i]
+}
+names.forEach((name,i)=>{
+ let b=document.createElement('button');b.textContent=i*45+'°';b.onclick=()=>show(i);el('nav').append(b)
+ let card=document.createElement('button');card.innerHTML='<img src="'+file(i)+'" alt=""><b>'+i*45+'°　'+name+'</b>';card.onclick=b.onclick;grid.append(card)
+})
+el('#all').onclick=()=>show(-1);el('#prev').onclick=()=>show(cur<0?7:(cur+7)%8);el('#next').onclick=()=>show((cur+1)%8)
+document.onkeydown=e=>{if(e.key==='ArrowLeft')el('#prev').click();if(e.key==='ArrowRight')el('#next').click();if(e.key==='Escape')show(-1)}
+show(-1)
+</script></html>
