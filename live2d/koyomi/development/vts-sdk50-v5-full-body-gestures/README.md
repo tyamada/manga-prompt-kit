@@ -3,7 +3,9 @@
 全身開発版v4（`4e13dba4aa6b54331985a2040957350423e10e52`）を基準に、小さなガッツポーズ、ひらめきの指立て、挨拶の手振りを追加しました。腕を上げるときは袖・手と脇の補正を同時に切り替えます。通常姿勢ではv4のテクスチャとメッシュを使います。
 
 - [VTube Studio用SDK 5.0 ZIP](koyomi-vts-v5-full-body-gestures-sdk50.zip)
-- [モデル入口](koyomi-vts-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures.model3.json) ・ [Cubism編集データ](koyomi-vts-v5.cmo3) ・ [配置済み作画PSD](source/koyomi-v5-gesture-parts.psd)
+- [モデル入口](koyomi-vts-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures.model3.json) ・ [Cubism編集データ](https://raw.githubusercontent.com/tyamada/koyomi-live2d/391e752ceae40c38a98fe2301a01b90523bf2bf8/development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5.cmo3) ・ [配置済み作画PSD](source/koyomi-v5-gesture-parts.psd)
+
+編集原本は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/391e752ceae40c38a98fe2301a01b90523bf2bf8/development/vts-sdk50-v5-full-body-gestures/README.md)に移行しました。Mac版Cubism Editor 5.3.05 FREE版でコピーを開いた際、右腕3ポーズと胴体の原画参照4件、右目の笑顔と体の傾きのパラメータ階層2件が自動復旧されました。FREE版の保存制限により、復旧後の保存と再読み込みは未検証です。制作素材一式は含まれません。原本のSHA-256は[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/391e752ceae40c38a98fe2301a01b90523bf2bf8/SHA256SUMS)で確認できます。
 
 ## 導入と操作
 

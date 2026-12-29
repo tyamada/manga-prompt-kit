@@ -15,7 +15,9 @@ v24では1.5にも1.0と同じ手前側の描画順キーを追加しました�
 
 [コマ送り画像](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/preview/native-bow-contact.jpg) · [実機の測定結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/verification/native-bow/native-bow-verification.json) · [API測定ログ](verification/native-bow/api-log.json) · [利用条件](runtime/koyomi-art-revision-v24/LICENSE.md)
 
-[Cubism編集用CMO3](koyomi-art-revision-v24.cmo3) · [SDK 5.0 model3.json](runtime/koyomi-art-revision-v24/koyomi-art-revision-v24.model3.json)
+[Cubism編集用CMO3](https://raw.githubusercontent.com/tyamada/koyomi-live2d/391e752ceae40c38a98fe2301a01b90523bf2bf8/development/art-revision-v24/koyomi-art-revision-v24.cmo3) · [SDK 5.0 model3.json](runtime/koyomi-art-revision-v24/koyomi-art-revision-v24.model3.json)
+
+編集原本は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/391e752ceae40c38a98fe2301a01b90523bf2bf8/development/art-revision-v24/README.md)に移行しました。Mac版Cubism Editor 5.3.05 FREE版でコピーを開いた際、全106メッシュの原画参照が自動復旧されました。FREE版の保存制限により、復旧後の保存と再読み込みは未検証です。制作素材一式は含まれません。原本のSHA-256は[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/391e752ceae40c38a98fe2301a01b90523bf2bf8/SHA256SUMS)で確認できます。
 
 [採用音声I付き紹介動画](introduction/README.md)では自己紹介、手のひら返し、おじぎを全身と手元の拡大で確認できます。
 
@@ -23,7 +25,7 @@ VTube Studioで使うには、`runtime/koyomi-art-revision-v24/` をフォルダ
 
 ## 再現
 
-以下の再生成・修正前比較には、制作作業で使用した旧版の原画・ランタイムと共通の補助スクリプトが必要です。公開するv24のランタイム、編集原本、収録済みの比較動画はそのまま利用できます。
+以下の再生成・修正前比較には、制作作業で使用した旧版の原画・ランタイムと共通の補助スクリプトが必要です。以下は制作時の手順です。
 
 1. `./build.sh /path/to/build` でCMO3とSDK 5.0ランタイムを書き出します。
 2. `python3 source/check_bow.py runtime/koyomi-art-revision-v24 /path/to/core-continuity.json` で既存モーションとメッシュの位置を照合します。
