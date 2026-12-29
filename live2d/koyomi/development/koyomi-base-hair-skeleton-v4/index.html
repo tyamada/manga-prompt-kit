@@ -1,0 +1,140 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小坂こよみ｜ヘアー骨格 v4</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:28px 20px;background:#f4f3f9;color:#312844;font:15px system-ui;font-variant-numeric:tabular-nums}
+small{color:#69558c;letter-spacing:.09em}h1{margin:4px 0 18px;font-size:26px}nav,header{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+button,select{background:white;color:inherit;font:inherit;border:1px solid #ded9e9;border-radius:10px;padding:9px 15px;cursor:pointer}
+.active,#play{color:white;background:#463366}section{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+article,aside{background:white;border-radius:18px;padding:16px;min-width:0}canvas{width:100%;display:block}
+input{accent-color:#7652a1;flex:1;min-width:120px}header{justify-content:space-between}footer{line-height:1.8;font-size:13px;color:#685e78}
+#readings{display:flex;gap:12px;margin:16px 0;flex-wrap:wrap}aside{flex:1;white-space:nowrap}strong{display:block;font-size:20px;margin-top:6px}
+@media(max-width:700px){section{grid-template-columns:1fr}body{padding:12px}}
+</style>
+<small>KOYOMI　 /　 MOTION STUDY　04</small><h1>小坂こよみ　ヘアー骨格 v4</h1>
+<nav id="menu"></nav><nav style="margin-top:10px" id="refs"><small>原画照合</small></nav>
+<section><article><header><b>描画幅と肩</b><span id="angles"></span></header><canvas width="960" height="910" id="front"></canvas><small id="stack">重なりを指すと手前からの順と補正後の深度を表示</small></article>
+<article><header><b>立体骨格・側面</b><select id="lock"><option value="">全21束</option></select></header><canvas width="960" height="910" id="side"></canvas></article></section>
+<nav><button id="play">再生</button><button id="prev">−1</button><button id="next">＋1</button><span id="time"></span><input type="range" min="0" max="180" id="seek" aria-label="時刻"><select id="speed"><option value=".25">0.25倍</option><option value=".5">0.5倍</option><option value="1" selected>等速</option></select></nav>
+<div id="readings"></div>
+<footer>左は毛束の幅を含む検査面、右は骨格中心線です。灰色は肩、薄紫は頭部の目安です。原画照合では白線が輪郭、紺の破線が骨格、赤線が補正後の主線です。<br>120Hzの検証結果を30fpsで表示。肩の間隔は安全側に広げた判定範囲に対する値で、マイナスが食い込みを示します。</footer>
+<script src="play.js"></script><script>
+const $=k=>document.getElementById(k),keys=Object.keys(colors)
+ // Front surface per strand, layered per orthographic column at 2x display resolution.
+const layer=document.createElement('canvas'),W=960,H=910,N=W*H
+layer.width=W;layer.height=H
+const ctx=layer.getContext('2d'),rgba=ctx.createImageData(W,H),pix=new Uint32Array(rgba.data.buffer)
+const zbuf=new Float32Array(N),owner=new Uint8Array(N),pending=new Int32Array(N),baseZ=new Float32Array(N)
+const columns=new Map()
+const ink=keys.map(k=>parseInt(colors[k].slice(1),16))
+function surfaces(c,strips){
+ columns.clear();zbuf.fill(-1000);owner.fill(255);pix.fill(0)
+ for(let [j,q] of strips){
+ let count=0
+ function tri(a,b,d){
+ let x0=a[0]*2+480,y0=a[1]*2+350,x1=b[0]*2+480,y1=b[1]*2+350,x2=d[0]*2+480,y2=d[1]*2+350
+ let dx=x1-x0,dy=y1-y0,ex=x2-x0,ey=y2-y0,det=dx*ey-dy*ex
+ if(Math.abs(det)<1e-8)return
+ let l=Math.max(0,Math.ceil(Math.min(x0,x1,x2))),r=Math.min(W-1,Math.floor(Math.max(x0,x1,x2)))
+ let t=Math.max(0,Math.ceil(Math.min(y0,y1,y2))),u=Math.min(H-1,Math.floor(Math.max(y0,y1,y2)))
+ for(let y=t;y<=u;y++)for(let x=l;x<=r;x++){
+ let s=((x-x0)*ey-(y-y0)*ex)/det,v=((y-y0)*dx-(x-x0)*dy)/det
+ if(s< -1e-7||v< -1e-7||s+v>1.0000001)continue
+ let z=a[2]+s*(b[2]-a[2])+v*(d[2]-a[2]),id=y*W+x
+ if(baseZ[id]===0){pending[count++]=id;baseZ[id]=z+500}
+ else baseZ[id]=Math.max(baseZ[id],z+500)
+ }}
+ for(let n=0;n<32;n++){tri(q[n],q[n+1],q[n+33]);tri(q[n+33],q[n+1],q[n+34])}
+ for(let h=0;h<count;h++){
+ let id=pending[h],z=baseZ[id]-500;baseZ[id]=0
+ if(owner[id]!==255){let col=columns.get(id);if(!col){col=[[owner[id],zbuf[id]]];columns.set(id,col)}col.push([j,z])}
+ if(z>zbuf[id]){zbuf[id]=z;owner[id]=j}
+ }}
+ for(let col of columns.values()){
+ col.sort((a,b)=>b[1]-a[1])
+ for(let n=1;n<col.length;n++)col[n][1]=Math.min(col[n][1],col[n-1][1]-1.25)
+ }
+ // Spacing moves hidden fragments away from the observer, leaving the foremost intact.
+ for(let i=0;i<N;i++){
+ let j=owner[i];if(j===255)continue
+ let col=ink[j],outline=owner[i-1]!==j||owner[i+1]!==j||owner[i-W]!==j||owner[i+W]!==j
+ let alpha=zbuf[i]<0?188:255
+ pix[i]=outline?0xff493044:(alpha<<24)|((col&255)<<16)|(col&65280)|(col>>16)
+ }
+ ctx.putImageData(rgba,0,0);c.save();c.resetTransform();c.drawImage(layer,0,0);c.restore()
+}
+const decode=s=>new Int16Array(Uint8Array.from(atob(s),v=>v.charCodeAt(0)).buffer)
+let f=0,clip,b,x,s,playing=false,time=0,ref=-1
+const photos=[511,490.5,507.5,503,510.5,497.5,483.75,486.5].map((cx,i)=>{
+ const im=new Image();im.onload=()=>{if(ref===i)draw()}
+ im.src='../koyomi-base-hair-art-v1/art/all/'+String(i*45).padStart(3,'0')+'.png'
+ return {im,cx,cy:115+[31,29,31,34,32,30,33,30][i]}
+})
+for(let k of keys)$('lock').add(new Option(k,k))
+function pause(){playing=false;$('play').textContent='再生'}
+for(let [k,t] of Object.entries({turn:'一周',normal:'前後傾',right:'右肩 ＋32',left:'左肩 ＋32',both:'両肩 ＋48',brake:'急停止'})){
+ let e=document.createElement('button');e.textContent=t;e.id=k;$('menu').append(e)
+ e.onclick=()=>{pause();ref=-1;for(let a of $('menu').children)a.className=a===e?'active':''
+ clip=clips[k];b=decode(clip.b);x=decode(clip.x);s=decode(clip.s)
+ f=k==='turn'?0:clip.v.findIndex(v=>v[7]===Math.min(...clip.v.map(z=>z[7])));draw()}
+}
+for(let i=0;i<8;i++){
+ let e=document.createElement('button');e.textContent=i*45+'°';$('refs').append(e)
+ e.onclick=()=>{$('turn').click();ref=i;f=i*22.5;draw()}
+}
+function point(arr,index){
+ let get=j=>arr[index+j]/16
+ return [get(0),-get(1),get(2)]
+}
+function line(c,v,col,w){
+ c.beginPath();for(let p of v)c.lineTo(p[0],p[1]);c.lineWidth=w;c.strokeStyle=col;c.stroke()
+}
+function draw(){
+ $('stack').textContent=ref>=0?'白は原画輪郭、赤は描画主線、紺は骨格':'重なりを指すと手前からの順と補正後の深度を表示'
+ let i=Math.round(f),[y,p,r,l,h,a,g,pre,post,over,old,now]=clip.v[i]
+ $('time').textContent=(f/30).toFixed(2)+' / 6 秒';$('seek').value=i
+ $('angles').textContent=ref<0?'回転 '+y.toFixed(1)+'°　前傾 '+p.toFixed(1)+'°':'原画 '+ref*45+'°'
+ $('readings').innerHTML=['肩・面補正前','肩・面補正後','骨格の束間','奥行き不足・補正前','補正後'].map((n,j)=>'<aside>'+n+'<strong style="color:'+(j===0&&pre<0?'#b63950':'#473466')+'">'+(j<3?[pre,post,g][j].toFixed(2)+' px':[old,now][j-3]+' 件')+'</strong></aside>').join('')
+ for(let side of [0,1]){
+ const c=$(side?'side':'front').getContext('2d')
+ c.setTransform(2,0,0,2,480,350);c.clearRect(-240,-175,480,455);c.lineJoin='round';c.lineCap='round'
+ for(let z of [-1,1]){let up=z<0?r:l;line(c,[[side?0:z*40,205-up],[side?0:z*114,222-up]],z<0?'#ded9ec':'#d1dce8',86)}
+ const head=()=>{c.beginPath();c.ellipse(0,4,side?107:98,119,side?-p*Math.PI/180:0,0,7);c.fillStyle='#eeeaf7';c.fill()}
+ if(!side&&ref>=0){let {im,cx,cy}=photos[ref];if(im.naturalWidth)c.drawImage(im,-cx,-cy)}
+ else head()
+ let pieces=[],strips=[]
+ for(let j=0;j<21;j++){
+ let k=keys[j];if($('lock').value&&$('lock').value!==k)continue
+ if(ref>=0&&!clips.visible[ref][j])continue
+ let pts=Array.from({length:9},(_,n)=>point(ref>=0?exact.x:x,((ref>=0?ref:i)*189+j*9+n)*3))
+ if(side){for(let n=1;n<9;n++)pieces.push({k,q:pts.slice(n-1,n+1).map(([a,b,d])=>[d,b]),depth:-pts[n][0]});continue}
+ let get=(obj,count,n)=>{let offset=(j*count+n)*3
+ if(ref<0)return point(obj,i*21*count*3+offset)
+ return point(exact[obj===b?'b':obj===x?'x':'s'],ref*21*count*3+offset)}
+ let band=Array.from({length:66},(_,n)=>get(b,66,n))
+ if(ref>=0){
+ c.globalAlpha=$('lock').value?1:.57
+ for(let start of [0,33])line(c,band.slice(start,start+33),'#fff',1)
+ c.setLineDash([3,3]);line(c,Array.from({length:9},(_,n)=>get(x,9,n)),'#101e43',1.4);c.setLineDash([])
+ line(c,Array.from({length:9},(_,n)=>get(s,9,n)),'#b91a4b',1.2);c.globalAlpha=1
+ }else strips.push([j,band])
+ }
+ if(!side&&ref<0)surfaces(c,strips)
+ pieces.sort((a,b)=>a.depth-b.depth)
+ for(let {q,k,depth} of pieces){
+ c.globalAlpha=depth<0?.56:1
+ line(c,q,'#372746',5.5);line(c,q,colors[k],3.5)
+ }c.globalAlpha=1
+ }}
+$('lock').onchange=draw
+$('seek').oninput=e=>{pause();ref=-1;f=+e.target.value;draw()}
+for(let [k,d] of [['prev',-1],['next',1]])$(k).onclick=()=>{pause();ref=-1;f=Math.max(0,Math.min(180,Math.round(f)+d));draw()}
+$('play').onclick=()=>{if(playing)return pause();ref=-1;if(f>=180)f=0;playing=true;time=performance.now();$('play').textContent='停止'}
+function tick(t){if(playing){f=Math.min(180,f+Math.max(0,t-time)*.03*+$('speed').value);time=t;draw();if(f===180)pause()}requestAnimationFrame(tick)}
+const exact=Object.fromEntries(Object.entries(clips.exact).map(([k,v])=>[k,decode(v)]))
+$('front').onpointermove=e=>{
+ const box=e.target.getBoundingClientRect(),id=Math.floor((e.clientX-box.left)*W/box.width)+W*Math.floor((e.clientY-box.top)*H/box.height)
+ let col=columns.get(id)
+ $('stack').textContent=ref>=0?'白は原画輪郭、赤は描画主線、紺は骨格':col?col.map(([j,z])=>keys[j]+' '+z.toFixed(1)).join(' → '):'重なりを指すと手前からの順と補正後の深度を表示'
+}
+$('both').click();requestAnimationFrame(tick)
+</script></html>
