@@ -1,0 +1,19 @@
+from dress import *
+def check():
+    q,l,h,patch,t=load_scene()
+    skin=V[F]
+    log=[['case','samples','F2_SR2','SL1_SL2','LL1_head','LL2_head','SL2_head','SL1_LL2','LL1_B8']]
+    for case in ['rest','half','lift','twice']:
+        g=np.full(N,{'rest':0.,'half':.5,'lift':1.,'twice':0.}[case])
+        if case=='twice':g=((1-np.cos(4*np.pi*np.arange(N)/N))/2)**1.4
+        m=rot(yaw,g*pitch)
+        rows=np.array([bend(h[i],g[i],m[i])[[1,6,7,8,11,12,20]] for i in range(N)])
+        counts=np.zeros(7,int)
+        for frame in (rows+np.roll(rows,-1,0))/2:
+            a,b,c,d,e,f,z=map(sheet,frame)
+            counts+=[contact(a,b),contact(c,d),contact(e,skin),contact(f,skin),contact(d,skin),contact(c,f),contact(e,z)]
+        log.append([case,N,*counts])
+        print(log[-1],flush=True)
+    write('midpoints.csv',log)
+    assert not any(sum(row[2:]) for row in log[1:])
+if __name__=='__main__':check()
