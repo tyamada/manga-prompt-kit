@@ -1,5 +1,8 @@
 # 折原すみれ Live2D
 
+> **折原すみれの公開先が変わりました。** [紹介映像と配布](https://tyamada.github.io/sumire-live2d/) · [新しいリポジトリ](https://github.com/tyamada/sumire-live2d)
+> このページでは移行前の資料と旧リンクを引き続き参照できます。
+
 [Live2Dの制作依頼原文（Qiita「マンガ制作シリーズ」第12回の参照資料）](handoff-prompts.md)
 
 **新規全身モデル v1**の音声付き動作紹介では、手振り、手のひらを返す説明、おじぎ、左右の重心移動を全身と上半身で見せます。終盤は顔の向き、視線、まばたきを拡大します。[GitHub Pages](https://tyamada.github.io/manga-prompt-kit/#sumire-independent-fullbody-v1-introduction) · [MP4](development/independent-fullbody-v1/preview/sumire-independent-fullbody-v1-introduction.mp4) · [VTube Studio用モデルZIP（SDK 5.0）](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/sumire/development/independent-fullbody-v1/sumire-independent-fullbody-v1-sdk50.zip) · [YouTubeで視聴](https://www.youtube.com/watch?v=V6-wctwDzqw) · [台本と実機検証](development/independent-fullbody-v1/README.md)
