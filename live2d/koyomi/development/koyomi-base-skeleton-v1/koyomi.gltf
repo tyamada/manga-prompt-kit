@@ -1,0 +1,1128 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Koyomi idle measurements v1"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "Pelvis",
+      "translation": [
+        0.0,
+        0.5411284,
+        0.0
+      ],
+      "extras": {
+        "source": "center",
+        "axis": "free"
+      },
+      "children": [
+        1,
+        37,
+        70
+      ]
+    },
+    {
+      "name": "Waist",
+      "translation": [
+        0.0,
+        0.03243614,
+        0.0
+      ],
+      "extras": {
+        "source": "center",
+        "axis": "free"
+      },
+      "children": [
+        2
+      ]
+    },
+    {
+      "name": "Spine",
+      "translation": [
+        0.0,
+        0.08404416,
+        0.00476223
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        3
+      ]
+    },
+    {
+      "name": "Chest",
+      "translation": [
+        0.0,
+        0.07404891,
+        0.00033899
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        4
+      ]
+    },
+    {
+      "name": "Thorax",
+      "translation": [
+        0.0,
+        0.0455163,
+        -0.01701155
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        5,
+        12,
+        45
+      ]
+    },
+    {
+      "name": "Neck",
+      "translation": [
+        0.0,
+        0.03328804,
+        -0.00374117
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        6
+      ]
+    },
+    {
+      "name": "Head",
+      "translation": [
+        0.0,
+        0.05434783,
+        0.02177582
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        7,
+        9,
+        10
+      ]
+    },
+    {
+      "name": "Skull",
+      "translation": [
+        0.0,
+        0.05774457,
+        -0.01939334
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        8,
+        11,
+        44
+      ]
+    },
+    {
+      "name": "Crown",
+      "translation": [
+        0.0,
+        0.07744565,
+        0.0
+      ],
+      "extras": {
+        "source": "outline",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "Chin",
+      "translation": [
+        0.0,
+        -0.03532609,
+        0.0305591
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "Jaw",
+      "translation": [
+        0.0,
+        -0.01154891,
+        0.02784171
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "X"
+      }
+    },
+    {
+      "name": "Eye.R",
+      "translation": [
+        -0.02717391,
+        -0.02513587,
+        0.06625679
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "free"
+      }
+    },
+    {
+      "name": "Clavicle.R",
+      "translation": [
+        -0.01902174,
+        0.01290761,
+        0.01190965
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "free"
+      },
+      "children": [
+        13
+      ]
+    },
+    {
+      "name": "Shoulder.R",
+      "translation": [
+        -0.05811685,
+        -0.01169429,
+        -0.0139409
+      ],
+      "extras": {
+        "source": "inset",
+        "axis": "free"
+      },
+      "children": [
+        14
+      ]
+    },
+    {
+      "name": "Elbow.R",
+      "translation": [
+        -0.02882065,
+        -0.13334647,
+        -0.00403125
+      ],
+      "extras": {
+        "source": "fit",
+        "axis": "local hinge"
+      },
+      "children": [
+        15
+      ]
+    },
+    {
+      "name": "Wrist.R",
+      "translation": [
+        -0.04352853,
+        -0.11175272,
+        -0.00098981
+      ],
+      "extras": {
+        "source": "fit",
+        "axis": "free"
+      },
+      "children": [
+        16
+      ]
+    },
+    {
+      "name": "Palm.R",
+      "translation": [
+        -0.00744158,
+        -0.03804348,
+        0.00401562
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "free"
+      },
+      "children": [
+        17,
+        21,
+        25,
+        29,
+        33
+      ]
+    },
+    {
+      "name": "ThumbBase.R",
+      "translation": [
+        0.01358696,
+        -0.00611413,
+        0.01766304
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        18
+      ]
+    },
+    {
+      "name": "ThumbProx.R",
+      "translation": [
+        -0.00091712,
+        -0.01589674,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        19
+      ]
+    },
+    {
+      "name": "ThumbDist.R",
+      "translation": [
+        -0.00063179,
+        -0.01095109,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        20
+      ]
+    },
+    {
+      "name": "ThumbTip.R",
+      "translation": [
+        -0.00048913,
+        -0.00847826,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "IndexBase.R",
+      "translation": [
+        0.0013587,
+        -0.0142663,
+        0.01154891
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        22
+      ]
+    },
+    {
+      "name": "IndexProx.R",
+      "translation": [
+        -0.00244565,
+        -0.02078804,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        23
+      ]
+    },
+    {
+      "name": "IndexDist.R",
+      "translation": [
+        -0.00168478,
+        -0.01432065,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        24
+      ]
+    },
+    {
+      "name": "IndexTip.R",
+      "translation": [
+        -0.00130435,
+        -0.01108696,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "MiddleBase.R",
+      "translation": [
+        -0.00543478,
+        -0.01494565,
+        0.00271739
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        26
+      ]
+    },
+    {
+      "name": "MiddleProx.R",
+      "translation": [
+        -0.0045856,
+        -0.02384511,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        27
+      ]
+    },
+    {
+      "name": "MiddleDist.R",
+      "translation": [
+        -0.00315897,
+        -0.01642663,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        28
+      ]
+    },
+    {
+      "name": "MiddleTip.R",
+      "translation": [
+        -0.00244565,
+        -0.01271739,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "RingBase.R",
+      "translation": [
+        -0.01290761,
+        -0.01358696,
+        -0.00543478
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        30
+      ]
+    },
+    {
+      "name": "RingProx.R",
+      "translation": [
+        -0.00427989,
+        -0.02415082,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        31
+      ]
+    },
+    {
+      "name": "RingDist.R",
+      "translation": [
+        -0.00294837,
+        -0.01663723,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        32
+      ]
+    },
+    {
+      "name": "RingTip.R",
+      "translation": [
+        -0.00228261,
+        -0.01288043,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "LittleBase.R",
+      "translation": [
+        -0.01902174,
+        -0.01086957,
+        -0.01290761
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        34
+      ]
+    },
+    {
+      "name": "LittleProx.R",
+      "translation": [
+        -0.00397418,
+        -0.02170516,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        35
+      ]
+    },
+    {
+      "name": "LittleDist.R",
+      "translation": [
+        -0.00273777,
+        -0.01495245,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        36
+      ]
+    },
+    {
+      "name": "LittleTip.R",
+      "translation": [
+        -0.00211957,
+        -0.01157609,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "Hip.R",
+      "translation": [
+        -0.04631182,
+        0.0,
+        -0.0069769
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        38
+      ]
+    },
+    {
+      "name": "Knee.R",
+      "translation": [
+        0.00344769,
+        -0.23388111,
+        -0.00340693
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "X"
+      },
+      "children": [
+        39
+      ]
+    },
+    {
+      "name": "Ankle.R",
+      "translation": [
+        -0.00890217,
+        -0.21773098,
+        -0.01140082
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        40,
+        41
+      ]
+    },
+    {
+      "name": "Heel.R",
+      "translation": [
+        0.00081522,
+        -0.0895163,
+        -0.02237296
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "Ball.R",
+      "translation": [
+        0.00013587,
+        -0.06777717,
+        0.07069769
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "X"
+      },
+      "children": [
+        42,
+        43
+      ]
+    },
+    {
+      "name": "Toe.R",
+      "translation": [
+        0.0,
+        -0.00679348,
+        0.03600543
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "Sole.R",
+      "translation": [
+        0.0,
+        -0.02173913,
+        0.0
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "Eye.L",
+      "translation": [
+        0.02717391,
+        -0.02513587,
+        0.06625679
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "free"
+      }
+    },
+    {
+      "name": "Clavicle.L",
+      "translation": [
+        0.01902174,
+        0.01290761,
+        0.01190965
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "free"
+      },
+      "children": [
+        46
+      ]
+    },
+    {
+      "name": "Shoulder.L",
+      "translation": [
+        0.05811685,
+        -0.01169429,
+        -0.0139409
+      ],
+      "extras": {
+        "source": "inset",
+        "axis": "free"
+      },
+      "children": [
+        47
+      ]
+    },
+    {
+      "name": "Elbow.L",
+      "translation": [
+        0.02882065,
+        -0.13334647,
+        -0.00403125
+      ],
+      "extras": {
+        "source": "fit",
+        "axis": "local hinge"
+      },
+      "children": [
+        48
+      ]
+    },
+    {
+      "name": "Wrist.L",
+      "translation": [
+        0.04352853,
+        -0.11175272,
+        -0.00098981
+      ],
+      "extras": {
+        "source": "fit",
+        "axis": "free"
+      },
+      "children": [
+        49
+      ]
+    },
+    {
+      "name": "Palm.L",
+      "translation": [
+        0.00744158,
+        -0.03804348,
+        0.00401562
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "free"
+      },
+      "children": [
+        50,
+        54,
+        58,
+        62,
+        66
+      ]
+    },
+    {
+      "name": "ThumbBase.L",
+      "translation": [
+        -0.01358696,
+        -0.00611413,
+        0.01766304
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        51
+      ]
+    },
+    {
+      "name": "ThumbProx.L",
+      "translation": [
+        0.00091712,
+        -0.01589674,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        52
+      ]
+    },
+    {
+      "name": "ThumbDist.L",
+      "translation": [
+        0.00063179,
+        -0.01095109,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        53
+      ]
+    },
+    {
+      "name": "ThumbTip.L",
+      "translation": [
+        0.00048913,
+        -0.00847826,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "IndexBase.L",
+      "translation": [
+        -0.0013587,
+        -0.0142663,
+        0.01154891
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        55
+      ]
+    },
+    {
+      "name": "IndexProx.L",
+      "translation": [
+        0.00244565,
+        -0.02078804,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        56
+      ]
+    },
+    {
+      "name": "IndexDist.L",
+      "translation": [
+        0.00168478,
+        -0.01432065,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        57
+      ]
+    },
+    {
+      "name": "IndexTip.L",
+      "translation": [
+        0.00130435,
+        -0.01108696,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "MiddleBase.L",
+      "translation": [
+        0.00543478,
+        -0.01494565,
+        0.00271739
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        59
+      ]
+    },
+    {
+      "name": "MiddleProx.L",
+      "translation": [
+        0.0045856,
+        -0.02384511,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        60
+      ]
+    },
+    {
+      "name": "MiddleDist.L",
+      "translation": [
+        0.00315897,
+        -0.01642663,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        61
+      ]
+    },
+    {
+      "name": "MiddleTip.L",
+      "translation": [
+        0.00244565,
+        -0.01271739,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "RingBase.L",
+      "translation": [
+        0.01290761,
+        -0.01358696,
+        -0.00543478
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        63
+      ]
+    },
+    {
+      "name": "RingProx.L",
+      "translation": [
+        0.00427989,
+        -0.02415082,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        64
+      ]
+    },
+    {
+      "name": "RingDist.L",
+      "translation": [
+        0.00294837,
+        -0.01663723,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        65
+      ]
+    },
+    {
+      "name": "RingTip.L",
+      "translation": [
+        0.00228261,
+        -0.01288043,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "LittleBase.L",
+      "translation": [
+        0.01902174,
+        -0.01086957,
+        -0.01290761
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        67
+      ]
+    },
+    {
+      "name": "LittleProx.L",
+      "translation": [
+        0.00397418,
+        -0.02170516,
+        0.00082541
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        68
+      ]
+    },
+    {
+      "name": "LittleDist.L",
+      "translation": [
+        0.00273777,
+        -0.01495245,
+        0.00152921
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "local curl"
+      },
+      "children": [
+        69
+      ]
+    },
+    {
+      "name": "LittleTip.L",
+      "translation": [
+        0.00211957,
+        -0.01157609,
+        0.00172147
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "Hip.L",
+      "translation": [
+        0.04631182,
+        0.0,
+        -0.0069769
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        71
+      ]
+    },
+    {
+      "name": "Knee.L",
+      "translation": [
+        -0.00344769,
+        -0.23388111,
+        -0.00340693
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "X"
+      },
+      "children": [
+        72
+      ]
+    },
+    {
+      "name": "Ankle.L",
+      "translation": [
+        0.00890217,
+        -0.21773098,
+        -0.01140082
+      ],
+      "extras": {
+        "source": "section",
+        "axis": "free"
+      },
+      "children": [
+        73,
+        74
+      ]
+    },
+    {
+      "name": "Heel.L",
+      "translation": [
+        -0.00081522,
+        -0.0895163,
+        -0.02237296
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "Ball.L",
+      "translation": [
+        -0.00013587,
+        -0.06777717,
+        0.07069769
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "X"
+      },
+      "children": [
+        75,
+        76
+      ]
+    },
+    {
+      "name": "Toe.L",
+      "translation": [
+        0.0,
+        -0.00679348,
+        0.03600543
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    },
+    {
+      "name": "Sole.L",
+      "translation": [
+        0.0,
+        -0.02173913,
+        0.0
+      ],
+      "extras": {
+        "source": "guide",
+        "axis": "end"
+      }
+    }
+  ]
+}

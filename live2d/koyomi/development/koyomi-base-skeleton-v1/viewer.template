@@ -1,0 +1,49 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小坂こよみ｜全身の採寸と3D骨格</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1200px;padding:20px;background:#eff3f4;color:#193047;font:15px/1.55 system-ui}header,nav,.row{display:flex;gap:9px;align-items:center;flex-wrap:wrap}h1{font-size:23px;margin:0 auto 0 0}small{letter-spacing:.12em;color:#516878}nav{margin:15px 0}button{font:inherit;cursor:pointer;border:1px solid #c3d2d8;color:inherit;background:white;border-radius:8px;padding:5px 12px}button[aria-pressed=true]{background:#203951;color:white}main{display:grid;grid-template-columns:1fr 1fr minmax(227px,0.62fr);gap:12px}section,aside{background:white;border-radius:14px;padding:14px}section:nth-child(2){background:#172d41;color:white}h2{font-size:15px;margin:0 0 10px}canvas{display:block;width:100%;touch-action:none;cursor:grab}input[type=range]{width:100%;accent-color:#00aaaa}strong{font-size:22px}p{margin:8px 0}hr{border:0;border-top:1px solid #dfe7eb;margin:15px auto}table{border-collapse:collapse;width:100%;font-size:13px}td{padding:3px 0;border-bottom:1px solid #eef2f4}td:last-child{text-align:right;font-variant-numeric:tabular-nums}footer{font-size:12px;margin-top:14px}label{white-space:nowrap} @media(max-width:870px){main{grid-template-columns:1fr 1fr}aside{grid-column:1/-1}section{padding:6px}body{padding:9px}button{padding:4px 7px}}
+</style>
+<header><h1>小坂こよみ　全身骨格 <small>v1</small></h1><small>KOYOMI　 /　 IDLE　 •　 77 POINTS</small></header>
+<nav></nav>
+<main>
+<section><h2>原画と投影　<span id="deg"></span></h2><canvas id="art" width="1024" height="1536"></canvas><div class="row"><label><input type="checkbox" checked id="bones">骨格</label><label><input type="checkbox" checked id="dots">目印のずれ</label></div></section>
+<section><h2>3D骨格　<span id="view"></span></h2><canvas id="model" width="1024" height="1536"></canvas><input id="spin" aria-label="骨格の角度" type="range" min="0" max="360" value="0"><div class="row"><span style="color:#ff9d7a">● 本人の右</span><span style="color:#53e2cc">● 本人の左</span>　ドラッグで回転</div></section>
+<aside><h2>原画の目印と推定位置</h2><div id="metric"></div><p>白丸が原画、紫の十字が表面の推定位置です。線の長さがずれを示します。</p><hr><h2>基準寸法　正面換算 px</h2><table id="values"></table><hr><p>骨盤と肩の中心は目印より内側に置いています。指先・顔・足先は設計用の推定点です。</p><small>正面 1,472 px ＝ 全高 100%</small></aside></main>
+<footer>上の角度ボタンで両画面を同期。右のスライダーは骨格のみ回転。各方向は原画の指定角度を使用。　© 2026 こまいろ日和／校内くらし試作部</footer>
+<script>
+const D=DATA, Q=id=>document.getElementById(id), nodes=Object.entries(D.nodes)
+let a=0,img=new Image(),spin=Q('spin')
+const names={Neck:'首元',Waist:'腰',Shoulder:'肩',Hip:'股関節',Knee:'膝',Ankle:'足首',Elbow:'肘',Wrist:'手首'}
+function render(id,ang){
+ const c=Q(id).getContext('2d'),left=id==='art',u=ang*Math.PI/180,C=Math.cos(u),S=Math.sin(u),cam=left?D.cameras[a]:{cx:512,scale:1,sole:1503}
+ c.clearRect(0,0,1024,1536)
+ if(left&&img.naturalWidth){c.globalAlpha=Q('bones').checked ? .62:1;c.drawImage(img,0,0);c.globalAlpha=1}
+ function line(x,y,h,v,color,w){c.beginPath();c.moveTo(x,y);c.lineTo(h,v);c.strokeStyle=color;c.lineWidth=w;c.stroke()}
+ let pts={}
+ for(let [k,n] of nodes){let [x,y,z]=n.xyz;pts[k]=[cam.cx+cam.scale*(C*x-S*z),cam.sole-y*cam.scale,S*x+C*z]}
+ if(!left)for(let y=103;y<=1503;y+=100)line(100,y,924,y,'#294257',2)
+ if(!left||Q('bones').checked)for(let [k,n] of [...nodes].sort((b,d)=>pts[b[0]][2]-pts[d[0]][2])){
+ if(!n.parent)continue
+ const [x,y]=pts[k],[h,v]=pts[n.parent],small=/Thumb|Index|Middle|Ring|Little/.test(k),color=k.endsWith('.R')?(left?'#b33717':'#ff966f'):k.endsWith('.L')?(left?'#006965':'#55dfd1'):(left?'#213b56':'#ffe09c')
+ line(h,v,x,y,left?'white':'#102130',small?6:14);line(h,v,x,y,color,small?3:9)
+ c.beginPath();c.arc(x,y,small?4:10,0,7);c.fillStyle=color;c.fill();c.lineWidth=2;c.strokeStyle=left?'#fff':'#122335';c.stroke()
+ }
+ if(left&&Q('dots').checked)for(let [ang,k,x,y,u,v] of D.observations)if(ang===a){
+ line(x,y,u,v,'#7d28bb',4);line(u-10,v,u+10,v,'#7d28bb',4);line(u,v-10,u,v+10,'#7d28bb',4)}
+}
+function right(){Q('view').textContent=spin.value+'°';render('model',Number(spin.value))}
+function choose(ang){
+ a=ang;spin.value=a;right();Q('deg').textContent=a+'°'
+ document.querySelectorAll('button').forEach((b,i)=>b.setAttribute('aria-pressed',i*45===a))
+ const rows=D.observations.filter(r=>r[0]===a).sort((x,y)=>y[6]-x[6]),bad=rows[0],k=bad[1].split('.')
+ Q('metric').innerHTML='<strong>'+(rows.reduce((x,y)=>x+y[6],0)/rows.length).toFixed(1)+' px</strong>　平均 '+rows.length+'点<br>最大 '+bad[6]+' px　'+({R:'右',L:'左'}[k[1]]||'')+names[k[0]]
+ img=new Image();img.onload=()=>render('art',a);img.src=IMAGES[a]
+}
+for(let i=0;i<360;i+=45){let b=document.createElement('button');b.textContent=i+'°';b.onclick=()=>choose(i);document.querySelector('nav').append(b)}
+for(let [key,val] of Object.entries(VALUES))Q('values').innerHTML+='<tr><td>'+key+'</td><td>'+val+'</td></tr>'
+spin.oninput=right
+for(let id of ['bones','dots'])Q(id).onchange=()=>render('art',a)
+let x0,base
+Q('model').onpointerdown=e=>{x0=e.clientX;base=Number(spin.value);e.target.setPointerCapture(e.pointerId)}
+Q('model').onpointermove=e=>{if(e.target.hasPointerCapture(e.pointerId)){spin.value=(base+Math.round((e.clientX-x0)*.7)+720)%360;right()}}
+choose(0)
+</script></html>

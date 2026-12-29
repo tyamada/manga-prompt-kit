@@ -1,0 +1,77 @@
+﻿parent,child,dx,dy,dz,length_px,height_pct,source,axis
+Pelvis,Waist,0.0,47.746,0.0,47.75,3.244,center,free
+Waist,Spine,0.0,123.713,7.01,123.91,8.418,section,free
+Spine,Chest,0.0,109.0,0.499,109.0,7.405,section,free
+Chest,Thorax,0.0,67.0,-25.041,71.53,4.859,section,free
+Thorax,Neck,0.0,49.0,-5.507,49.31,3.35,section,free
+Neck,Head,0.0,80.0,32.054,86.18,5.855,section,free
+Head,Skull,0.0,85.0,-28.547,89.67,6.091,section,free
+Skull,Crown,0.0,114.0,0.0,114.0,7.745,outline,end
+Head,Chin,0.0,-52.0,44.983,68.76,4.671,guide,end
+Head,Jaw,0.0,-17.0,40.983,44.37,3.014,guide,X
+Skull,Eye.R,-40.0,-37.0,97.53,111.72,7.59,guide,free
+Thorax,Clavicle.R,-28.0,19.0,17.531,38.11,2.589,guide,free
+Clavicle.R,Shoulder.R,-85.548,-17.214,-20.521,89.64,6.09,inset,free
+Shoulder.R,Elbow.R,-42.424,-196.286,-5.934,200.91,13.649,fit,local hinge
+Elbow.R,Wrist.R,-64.074,-164.5,-1.457,176.54,11.993,fit,free
+Wrist.R,Palm.R,-10.954,-56.0,5.911,57.37,3.897,guide,free
+Palm.R,ThumbBase.R,20.0,-9.0,26.0,34.01,2.311,guide,local curl
+ThumbBase.R,ThumbProx.R,-1.35,-23.4,1.215,23.47,1.594,guide,local curl
+ThumbProx.R,ThumbDist.R,-0.93,-16.12,2.251,16.3,1.108,guide,local curl
+ThumbDist.R,ThumbTip.R,-0.72,-12.48,2.534,12.76,0.867,guide,end
+Palm.R,IndexBase.R,2.0,-21.0,17.0,27.09,1.841,guide,local curl
+IndexBase.R,IndexProx.R,-3.6,-30.6,1.215,30.83,2.095,guide,local curl
+IndexProx.R,IndexDist.R,-2.48,-21.08,2.251,21.34,1.45,guide,local curl
+IndexDist.R,IndexTip.R,-1.92,-16.32,2.534,16.63,1.13,guide,end
+Palm.R,MiddleBase.R,-8.0,-22.0,4.0,23.75,1.613,guide,local curl
+MiddleBase.R,MiddleProx.R,-6.75,-35.1,1.215,35.76,2.43,guide,local curl
+MiddleProx.R,MiddleDist.R,-4.65,-24.18,2.251,24.73,1.68,guide,local curl
+MiddleDist.R,MiddleTip.R,-3.6,-18.72,2.534,19.23,1.306,guide,end
+Palm.R,RingBase.R,-19.0,-20.0,-8.0,28.72,1.951,guide,local curl
+RingBase.R,RingProx.R,-6.3,-35.55,1.215,36.12,2.454,guide,local curl
+RingProx.R,RingDist.R,-4.34,-24.49,2.251,24.97,1.697,guide,local curl
+RingDist.R,RingTip.R,-3.36,-18.96,2.534,19.42,1.319,guide,end
+Palm.R,LittleBase.R,-28.0,-16.0,-19.0,37.43,2.543,guide,local curl
+LittleBase.R,LittleProx.R,-5.85,-31.95,1.215,32.5,2.208,guide,local curl
+LittleProx.R,LittleDist.R,-4.03,-22.01,2.251,22.49,1.528,guide,local curl
+LittleDist.R,LittleTip.R,-3.12,-17.04,2.534,17.51,1.189,guide,end
+Pelvis,Hip.R,-68.171,0.0,-10.27,68.94,4.683,section,free
+Hip.R,Knee.R,5.075,-344.273,-5.015,344.35,23.393,section,X
+Knee.R,Ankle.R,-13.104,-320.5,-16.782,321.21,21.821,section,free
+Ankle.R,Heel.R,1.2,-131.768,-32.933,135.83,9.227,guide,end
+Ankle.R,Ball.R,0.2,-99.768,104.067,144.17,9.794,guide,X
+Ball.R,Toe.R,0.0,-10.0,53.0,53.94,3.664,guide,end
+Ball.R,Sole.R,0.0,-32.0,0.0,32.0,2.174,guide,end
+Skull,Eye.L,40.0,-37.0,97.53,111.72,7.59,guide,free
+Thorax,Clavicle.L,28.0,19.0,17.531,38.11,2.589,guide,free
+Clavicle.L,Shoulder.L,85.548,-17.214,-20.521,89.64,6.09,inset,free
+Shoulder.L,Elbow.L,42.424,-196.286,-5.934,200.91,13.649,fit,local hinge
+Elbow.L,Wrist.L,64.074,-164.5,-1.457,176.54,11.993,fit,free
+Wrist.L,Palm.L,10.954,-56.0,5.911,57.37,3.897,guide,free
+Palm.L,ThumbBase.L,-20.0,-9.0,26.0,34.01,2.311,guide,local curl
+ThumbBase.L,ThumbProx.L,1.35,-23.4,1.215,23.47,1.594,guide,local curl
+ThumbProx.L,ThumbDist.L,0.93,-16.12,2.251,16.3,1.108,guide,local curl
+ThumbDist.L,ThumbTip.L,0.72,-12.48,2.534,12.76,0.867,guide,end
+Palm.L,IndexBase.L,-2.0,-21.0,17.0,27.09,1.841,guide,local curl
+IndexBase.L,IndexProx.L,3.6,-30.6,1.215,30.83,2.095,guide,local curl
+IndexProx.L,IndexDist.L,2.48,-21.08,2.251,21.34,1.45,guide,local curl
+IndexDist.L,IndexTip.L,1.92,-16.32,2.534,16.63,1.13,guide,end
+Palm.L,MiddleBase.L,8.0,-22.0,4.0,23.75,1.613,guide,local curl
+MiddleBase.L,MiddleProx.L,6.75,-35.1,1.215,35.76,2.43,guide,local curl
+MiddleProx.L,MiddleDist.L,4.65,-24.18,2.251,24.73,1.68,guide,local curl
+MiddleDist.L,MiddleTip.L,3.6,-18.72,2.534,19.23,1.306,guide,end
+Palm.L,RingBase.L,19.0,-20.0,-8.0,28.72,1.951,guide,local curl
+RingBase.L,RingProx.L,6.3,-35.55,1.215,36.12,2.454,guide,local curl
+RingProx.L,RingDist.L,4.34,-24.49,2.251,24.97,1.697,guide,local curl
+RingDist.L,RingTip.L,3.36,-18.96,2.534,19.42,1.319,guide,end
+Palm.L,LittleBase.L,28.0,-16.0,-19.0,37.43,2.543,guide,local curl
+LittleBase.L,LittleProx.L,5.85,-31.95,1.215,32.5,2.208,guide,local curl
+LittleProx.L,LittleDist.L,4.03,-22.01,2.251,22.49,1.528,guide,local curl
+LittleDist.L,LittleTip.L,3.12,-17.04,2.534,17.51,1.189,guide,end
+Pelvis,Hip.L,68.171,0.0,-10.27,68.94,4.683,section,free
+Hip.L,Knee.L,-5.075,-344.273,-5.015,344.35,23.393,section,X
+Knee.L,Ankle.L,13.104,-320.5,-16.782,321.21,21.821,section,free
+Ankle.L,Heel.L,-1.2,-131.768,-32.933,135.83,9.227,guide,end
+Ankle.L,Ball.L,-0.2,-99.768,104.067,144.17,9.794,guide,X
+Ball.L,Toe.L,0.0,-10.0,53.0,53.94,3.664,guide,end
+Ball.L,Sole.L,0.0,-32.0,0.0,32.0,2.174,guide,end
