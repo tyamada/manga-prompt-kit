@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "evidence": "user_report",
   "direct_pixiv_page_verified": false,
   "note": "投稿完了報告と提供URLによる確認。サイト制限を迂回しない。予約日時を公開完了の根拠にしない。",
@@ -1532,6 +1532,36 @@
       "x_verified_at": "2026-12-28T18:22:40+09:00",
       "x_announced_at": null,
       "github_image_release": "not_created"
+    },
+    {
+      "work_id": "tameshibu-ep04-07",
+      "series": "ためし部",
+      "episode": 4,
+      "strip": 7,
+      "title": "第4話「風と、なかよく。」第7回「角だけ、おじゃまします」",
+      "filename": "ep04_07_strip.jpg",
+      "source_filename": "第07回_角だけ、おじゃまします.jpg",
+      "version": "カラー清書v6",
+      "adopted_on": "2026-12-22",
+      "production_document": null,
+      "pixiv_url": "https://www.pixiv.net/artworks/153876425",
+      "sha256": "9d790560b60e4a83ecb0ed35e5741b73973f3c643d835209d7fe434a4e8b6dd8",
+      "bytes": 861320,
+      "width": 800,
+      "height": 2400,
+      "evidence": "user_report",
+      "direct_page_verified": false,
+      "reported_on": "2026-12-29",
+      "recorded_on": "2026-12-29",
+      "source_chat": "pixivマンガ投稿",
+      "scheduled_for": "2026-12-29T18:00:00+09:00",
+      "actual_publication_time": null,
+      "x_announcement": "unconfirmed",
+      "x_url": null,
+      "x_evidence": null,
+      "x_verified_at": null,
+      "x_announced_at": null,
+      "github_image_release": "not_created"
     }
   ],
   "reconciliation": {
@@ -1555,8 +1585,8 @@
     }
   ],
   "latest_reconciliation": {
-    "date": "2026-12-28",
-    "current_adopted_works": 61,
+    "date": "2026-12-29",
+    "current_adopted_works": 62,
     "confirmed_x_announcements": 52,
     "excluded": "第3話の未公開素材・部室背景v2・非公開正月所沢版は公開済み一覧の対象外。",
     "source_chat": "pixivマンガ投稿",
