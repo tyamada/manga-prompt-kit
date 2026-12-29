@@ -1,0 +1,71 @@
+{
+  "normal": {
+    "step": 2.6224543792197634,
+    "second": 0.0815350786264069,
+    "travel": 0.0
+  },
+  "lift": {
+    "step": 2.6224543792197634,
+    "second": 0.11521620984562968,
+    "travel": 101.55821910312645
+  },
+  "full": {
+    "step": 2.8762875296493213,
+    "second": 0.13088819503868968,
+    "travel": 144.28080166743266
+  },
+  "v21_1": {
+    "count": 216,
+    "pixels": 702,
+    "dark": 523,
+    "peak": 83
+  },
+  "v22_1": {
+    "count": 216,
+    "pixels": 0,
+    "dark": 0,
+    "peak": 1
+  },
+  "v21_2": {
+    "count": 3,
+    "pixels": 66,
+    "dark": 62,
+    "peak": 75
+  },
+  "v22_2": {
+    "count": 3,
+    "pixels": 0,
+    "dark": 0,
+    "peak": 0
+  },
+  "v21_4": {
+    "count": 3,
+    "pixels": 151,
+    "dark": 142,
+    "peak": 68
+  },
+  "v22_4": {
+    "count": 3,
+    "pixels": 0,
+    "dark": 0,
+    "peak": 0
+  },
+  "v21_8": {
+    "count": 3,
+    "pixels": 247,
+    "dark": 243,
+    "peak": 80
+  },
+  "v22_8": {
+    "count": 3,
+    "pixels": 0,
+    "dark": 0,
+    "peak": 0
+  },
+  "mac": {
+    "dark_before": 253,
+    "dark_after": 0,
+    "visible": 27,
+    "max_abs_after": 2
+  }
+}
