@@ -4,7 +4,7 @@
 
 v24では1.5にも1.0と同じ手前側の描画順キーを追加しました。モーションは8本すべてv23とバイト単位で一致します。Cubism Coreでおじぎ257点と他のモーション1,086点を比較し、頂点位置がv23とすべて一致しました。[Cubism Coreの検証結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/verification/core-continuity.json)
 
-[Mac版VTube Studioの比較動画](preview/koyomi-bow-v23-v24-vts-native-comparison.mp4)は左がv23、右がv24です。v23を確認したときと同じ固定画角で、等速と1/3倍速のおじぎを収録しました。動画は無音です。
+[Mac版VTube Studioの比較動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/art-revision-v24/preview/koyomi-bow-v23-v24-vts-native-comparison.mp4)は左がv23、右がv24です。v23を確認したときと同じ固定画角で、等速と1/3倍速のおじぎを収録しました。動画は無音です。
 
 | 動作時間 | 実機での確認結果 |
 | --- | --- |

@@ -13,7 +13,7 @@
 
 ## 同じ角度での比較
 
-[比較動画](preview/koyomi-sleeve-v2-v3-comparison.mp4) · [右腕の比較](preview/sleeve-comparison-R.jpg) · [左腕の比較](preview/sleeve-comparison-L.jpg) · [袖幅の測定図](preview/upper-sleeve-width-v2-v3.jpg) · [肩とひじの拡大](preview/sleeve-joint-detail.jpg)
+[比較動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v3/preview/koyomi-sleeve-v2-v3-comparison.mp4) · [右腕の比較](preview/sleeve-comparison-R.jpg) · [左腕の比較](preview/sleeve-comparison-L.jpg) · [袖幅の測定図](preview/upper-sleeve-width-v2-v3.jpg) · [肩とひじの拡大](preview/sleeve-joint-detail.jpg)
 
 Cubism Coreで左右とも肩40°・ひじ95°まで動かし、同じ画角で描画しました。待機姿勢からひじ108°までの12姿勢で、肩・ひじ・手首の中心を含む7×7原画pxがすべて不透明でした。既存演技を含む123姿勢でも、関節の中心と袖口から手首への中心線に背景の抜けがありませんでした。
 
@@ -21,7 +21,7 @@ Cubism Coreで左右とも肩40°・ひじ95°まで動かし、同じ画角で�
 
 ## Mac版VTube Studioの実機録画
 
-[採用音声I付きの実機動画](preview/koyomi-illustration-v3-native-voice-i.mp4) · [右腕のv2・v3比較](preview/v2-v3-native-matched-R.jpg) · [左腕のv2・v3比較](preview/v2-v3-native-matched-L.jpg) · [右腕の連続コマ](preview/v2-v3-native-release-R.jpg) · [左腕の連続コマ](preview/v2-v3-native-release-L.jpg)
+[採用音声I付きの実機動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.mp4) · [右腕のv2・v3比較](preview/v2-v3-native-matched-R.jpg) · [左腕のv2・v3比較](preview/v2-v3-native-matched-L.jpg) · [右腕の連続コマ](preview/v2-v3-native-release-R.jpg) · [左腕の連続コマ](preview/v2-v3-native-release-L.jpg)
 
 Steam版VTube Studio 1.35.10で採用音声I付きの自己紹介を再生し、続けて[v2の角度確認モーション](verification/native-sleeve-angle-check.motion3.json)をそのまま再生しました。公式APIで左右の肩40°・ひじ95°を確認し、手の画面上の位置を照合してv2の録画と並べました。
 
@@ -32,7 +32,7 @@ Steam版VTube Studio 1.35.10で採用音声I付きの自己紹介を再生し、
 
 上げ始めから下ろす途中まで、v3ではv2より肩寄りの袖の太さが保たれました。保持から下ろし始めまでの連続コマで、ひじの継ぎ目に目立つ隙間や急なずれは見当たりませんでした。両腕が待機姿勢へ戻ることも確認しました。
 
-採用音声Iは **VOICEVOX:春日部つむぎ** です。アプリのウィンドウと音声を同時に収録し、映像と音声の時刻を補正せず録画ファイルを保存しました。[音声クレジット字幕](preview/koyomi-illustration-v3-native-voice-i.vtt) · [角度と音声照合の記録](verification/verification-native-sleeve.json) · [比較に使ったコマの時刻](verification/v2-v3-native-comparison.json)
+採用音声Iは **VOICEVOX:春日部つむぎ** です。アプリのウィンドウと音声を同時に収録し、映像と音声の時刻を補正せず録画ファイルを保存しました。[音声クレジット字幕](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.vtt) · [角度と音声照合の記録](verification/verification-native-sleeve.json) · [比較に使ったコマの時刻](verification/v2-v3-native-comparison.json)
 
 独自の立ち絵、モデル、モーションと映像部分は権利を有する範囲で[CC BY 4.0](../../LICENSE.md)です。Cubism Coreの比較動画と配布ZIPは無音です。
 

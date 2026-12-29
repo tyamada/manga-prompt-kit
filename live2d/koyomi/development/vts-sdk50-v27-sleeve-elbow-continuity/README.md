@@ -12,7 +12,7 @@ MacのSteam版VTube Studioで採用音声I付きの紹介モーションを再�
 
 発話の3区間で測定した描画上の口の遅れは14〜20 msでした。実カメラや実マイクへの追従は今回の確認範囲外です。
 
-[採用音声I付き実機動画](preview/koyomi-v27-vtube-studio-voice-i.mp4) · [v26とのコマ送り比較](preview/v26-v27-native-matched-frames.jpg) · [実機のコマと測定値](verification-native-elbow-comparison.json) · [音声同期の測定](verification-vts-voice-i.json)
+[採用音声I付き実機動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/vts-sdk50-v27-sleeve-elbow-continuity/preview/koyomi-v27-vtube-studio-voice-i.mp4) · [v26とのコマ送り比較](preview/v26-v27-native-matched-frames.jpg) · [実機のコマと測定値](verification-native-elbow-comparison.json) · [音声同期の測定](verification-vts-voice-i.json)
 
 ## モデルと利用条件
 

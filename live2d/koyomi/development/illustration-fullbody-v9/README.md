@@ -6,7 +6,7 @@
 
 ## Mac版VTube Studioでの確認
 
-[採用音声I付き実機録画](preview/koyomi-v9-vts-native-voice-i.mp4) · [字幕](preview/koyomi-v9-vts-native-voice-i.vtt) · [実機の検証記録](verification/verification-v9-native.json)
+[採用音声I付き実機録画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/preview/koyomi-v9-vts-native-voice-i.mp4) · [字幕](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/preview/koyomi-v9-vts-native-voice-i.vtt) · [実機の検証記録](verification/verification-v9-native.json)
 
 | 確認箇所 | v9の録画 | 結果 |
 | --- | --- | --- |
@@ -39,7 +39,7 @@
 
 ## 音声付き紹介動画
 
-[v9の紹介動画（19.4秒）](introduction/koyomi-v9-introduction-tsumugi.mp4) · [字幕](introduction/koyomi-v9-introduction-tsumugi.vtt) · [音声と描画の確認結果](verification/verification-introduction.json)
+[v9の紹介動画（19.4秒）](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [字幕](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.vtt) · [音声と描画の確認結果](verification/verification-introduction.json)
 
 全身と上半身を並べ、手振り、手のひらを返して説明する動き、お礼のおじぎ、まばたきと重心移動を紹介します。公開済みのv9ランタイムをCubism Coreで描画し、v8の紹介動画と同じナレーション、字幕、発話のタイミングを使いました。
 

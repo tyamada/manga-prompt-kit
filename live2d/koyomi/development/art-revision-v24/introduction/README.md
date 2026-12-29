@@ -1,6 +1,6 @@
 # 小坂こよみ Live2D 音声付き紹介動画 v24
 
-[紹介動画](koyomi-v24-introduction-voice-i.mp4)は15.7秒、1280×720、60 fpsです。『ためし部』の発案係・小坂こよみの全身と、表情や手元の拡大を並べました。日本語字幕を画面内に表示します。
+[紹介動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/art-revision-v24/introduction/koyomi-v24-introduction-voice-i.mp4)は15.7秒、1280×720、60 fpsです。『ためし部』の発案係・小坂こよみの全身と、表情や手元の拡大を並べました。日本語字幕を画面内に表示します。
 
 | 時刻 | 内容 |
 | --- | --- |
