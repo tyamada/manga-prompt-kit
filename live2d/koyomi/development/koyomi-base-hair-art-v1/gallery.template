@@ -1,0 +1,40 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>小坂こよみ｜ヘアー原画 v1</title>
+<style>
+body{margin:0;background:#f2f3f7;font:14px system-ui;color:#2d263e}main{max-width:1180px;padding:20px;margin:auto}h1{font-size:24px;margin:0 0 16px}small{font-size:13px;color:#62587b}nav,header,footer{display:flex;gap:7px;flex-wrap:wrap;align-items:center}button,a{background:#fff;border:1px solid #dedce9;padding:8px 14px;border-radius:10px;color:inherit;font:inherit;cursor:pointer;text-decoration:none}button.on,button:hover{color:white;background:#3c315c}section{display:grid;grid-template-columns:42fr 58fr;gap:18px;margin:16px 0}article,aside{background:white;border-radius:15px;padding:16px}#body{width:min(100%,42vh);margin:auto;position:relative}img{width:100%;display:block}#names{position:absolute;inset:0}svg{display:block;width:100%;height:auto}span{font-weight:600}header{justify-content:space-between}#head{position:relative;margin:10px auto;width:90%;aspect-ratio:450/310;overflow:hidden}#head img,#head svg{position:absolute;width:227.5556%;left:-63.7778%;top:0}#ids button{font-size:12px;padding:5px 8px;display:flex;gap:6px;align-items:center}i{height:16px;width:16px;border-radius:50%;display:inline-block}footer{margin:12px 0}p{line-height:1.8;color:#62587b}nav{margin-bottom:8px}#strip{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}#strip button{padding:3px;border-radius:6px;overflow:hidden}#strip img{aspect-ratio:1/1;object-fit:cover;object-position:center top;width:100%}#strip div{position:relative;width:100%;aspect-ratio:1.23;overflow:hidden}#strip div img{position:absolute;width:249%;left:-74.5%;aspect-ratio:auto}
+@media(max-width:780px){section{grid-template-columns:1fr}#body{max-width:320px}main{padding:10px}#strip{grid-template-columns:repeat(4,1fr)}}
+</style>
+<main><small>KOYOMI　/　HAIR STUDY　01</small><h1>小坂こよみ　ヘアー原画</h1>
+<nav id="modes"></nav><div id="strip"></div>
+<section><article><header><span id="label"></span><label><input type="checkbox" id="show" checked>関節名</label></header><div id="body"><img id="full" alt="全身原画"><svg id="names" viewBox="0 0 1024 1536"></svg></div></article>
+<aside><header><span>頭部の拡大</span><button id="reset">束の選択を解除</button></header>
+<div id="head"><img id="face" alt="頭部"><div id="overlay"></div></div>
+<footer id="ids"></footer><p id="tip"></p><footer><a id="png">全身PNG</a><a id="svg">髪のSVG</a><a href="verification.csv">検査記録</a></footer>
+<small>角度は本人の右回り。左右キーで向き、上下キーで髪の種類を切り替えます。</small></aside></section></main>
+<script>
+const [layers,marks,colors]=/*DATA*/,modes={all:'髪あり',bangs:'前髪のみ',short:'短い横髪のみ',long:'長い横髪のみ',back:'後ろ髪のみ'}
+let mode='all',index=0,choice='', $=id=>document.getElementById(id)
+const angles=['000','045','090','135','180','225','270','315'],titles=['正面','左斜め前','左向き','左斜め後ろ','背面','右斜め後ろ','右向き','右斜め前']
+function btn(id,html,on,cb){let b=document.createElement('button');b.innerHTML=html;b.className=on?'on':'';b.onclick=cb;$(id).append(b)}
+function render(){
+ const k=angles[index],src='art/'+mode+'/'+k+'.png'
+ for(let id of ['modes','strip','ids'])$(id).replaceChildren()
+ for(let m in modes)btn('modes',modes[m],m===mode,()=>{mode=m;choice='';render()})
+ angles.forEach((v,i)=>btn('strip','<div><img src="art/'+mode+'/'+v+'.png" alt="'+titles[i]+'"></div>'+Number(v)+'°',index===i,()=>{index=i;render()}))
+ $('full').src=src;$('label').textContent=titles[index]+'　'+marks[k].length+'点'
+ $('names').innerHTML=marks[k].map(([s,n,x,y])=>{
+ let side=x<500?-1:1,xx=side<0?148:876,yy=({首元:278,肩:373,肘:534,腰:605,股関節:682,手首:762})[n]||y
+ return '<path d="M'+(x+side*12)+' '+y+' L'+xx+' '+yy+'" stroke="#493e65" fill="none" stroke-width="2"/><text x="'+(xx+side*10)+'" y="'+(yy+10)+'" text-anchor="'+(side<0?'end':'start')+'" font-size="32" fill="#352855">'+(s==='中'?'':s)+n+'</text>'
+ }).join('')
+ $('names').style.display=$('show').checked?'block':'none'
+ $('png').href=src;$('svg').href='locks/'+mode+'/'+k+'.svg'
+ $('face').src=choice?'../koyomi-base-art-v1/art/'+k+'.png':src
+ $('overlay').innerHTML=choice?layers[k][mode]:''
+ for(let g of $('overlay').querySelectorAll('[data-lock]'))if(g.dataset.lock!==choice)g.style.opacity='.1'
+ const ids=Object.keys(colors).filter(id=>mode==='all'||id[0]==={short:'S',long:'L',bangs:'F',back:'B'}[mode])
+ for(let id of ids)btn('ids','<i style="background:'+colors[id]+'"></i>'+id,id===choice,()=>{choice=choice===id?'':id;render()})
+ $('tip').textContent=choice?choice+'　'+colors[choice]+(layers[k][mode].includes('data-lock="'+choice+'"')?'　他の束を薄く表示中。':'　この方向では隠れます。'):k==='180'&&['short','bangs'].includes(mode)?'真後ろからは頭部に隠れるため、表示される毛束はありません。':'色を選ぶと対応する束を強調します。F は前髪、S は短い横髪、L は長い横髪、B は後ろ髪。横髪の2文字目は本人の右 R・左 L です。'
+}
+$('show').onchange=render;$('reset').onclick=()=>{choice='';render()}
+onkeydown=e=>{if(!e.key.startsWith('Arrow'))return;e.preventDefault();if(['ArrowLeft','ArrowRight'].includes(e.key))index=(index+(e.key==='ArrowLeft'?7:1))%8;else{let a=Object.keys(modes);mode=a[(a.indexOf(mode)+(e.key==='ArrowUp'?4:1))%5];choice=''}render()}
+render()
+</script></html>
