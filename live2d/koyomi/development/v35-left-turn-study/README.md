@@ -37,7 +37,7 @@ v34を基に左斜め向きの頭部・髪の追従を追加した開発版で�
 
 ## 利用条件
 
-独自のモデル・原画・文書・映像部分は **CC BY 4.0**、合成音声は例外です。[利用条件](LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v35-left-turn-study/CREDITS.md)。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は公開対象から除外しています。
+独自のモデル・原画・文書・映像部分は **CC BY 4.0**、合成音声は例外です。[利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v35-left-turn-study/LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v35-left-turn-study/CREDITS.md)。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は公開対象から除外しています。
 
 制作時に参照した機能：[Live2D公式・動きの反転](https://docs.live2d.com/cubism-editor-manual/motion-mirroring/)。反転後に親子の追従と実行モデルの表示を確認しています。
 
@@ -48,7 +48,7 @@ v34を基に左斜め向きの頭部・髪の追従を追加した開発版で�
 - 制作・書き出し・実行確認：Live2D Cubism Editor / Viewer 5.3.05
 - v35はv34の原画を保持し、頭部と髪の左向き変形を追加した土台版です。新規画像生成はありません。基礎素材には過去のAI生成・補完部分を含みます。
 
-独自素材は[CC BY 4.0](LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
+独自素材は[CC BY 4.0](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v35-left-turn-study/LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
 
 - [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)
 - [VOICEVOX Q&A](https://voicevox.hiroshiba.jp/qa/)
@@ -60,3 +60,21 @@ Live2DのSDK・Core・Editor・Viewerおよび改変Viewerの実行ファイル�
 
 - [Cubism Editor使用許諾契約](https://www.live2d.com/eula/live2D-editor-software-license-agreement_jp.html)
 - [Cubism Core使用許諾契約](https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_jp.html)
+
+## Creative Commons Attribution 4.0 International
+
+SPDX-License-Identifier: CC-BY-4.0
+
+© 2026 こまいろ日和（Komairo Hiyori）／校内くらし試作部
+
+この配布物の独自のモデル、編集素材、画像、モーション、文書、検証記録、動画の映像部分を、権利の存在と保有の範囲でCC BY 4.0により提供します。商用利用・改変・再配布ができます。作者・出典・ライセンスへのリンクと、改変した場合はその旨を示してください。追加の用途制限・再配布禁止は設けません。
+
+[ライセンスの説明](https://creativecommons.org/licenses/by/4.0/deed.ja) · [正式なリーガルコード](https://creativecommons.org/licenses/by/4.0/legalcode.ja)
+
+既存素材のAI生成・補完部分を含みます。著作権が成立しない部分について排他的な権利を主張せず、第三者の商標・ソフトウェア・音声ライブラリの権利を許諾するものではありません。
+
+### 音声の例外
+
+`preview/showcase-both-30s.mp4` と `preview/showcase-l45-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v35-left-turn-study/CREDITS.md)を確認してください。
+
+クレジット例：『ためし部』小坂こよみ Live2D v35左右向き／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

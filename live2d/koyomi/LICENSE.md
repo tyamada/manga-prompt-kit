@@ -37,7 +37,7 @@ AI生成・補完部分を含みます。著作権が成立しない部分につ
 
 音声にはVOICEVOXおよび春日部つむぎの規約が適用されます。音声を含めた動画全体をCC BY 4.0のみで再利用できると解釈しないでください。映像部分と各フォルダーの無音版は上記のCC BY 4.0で利用できます。音声単体のWAVは配布していません。
 
-[第三者クレジットと規約](docs/credits.md)および[v32横顔試作の個別クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v32-profile-rig/CREDITS.md)、[v33のクレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/CREDITS.md)、[v34のクレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v34-depth-study/CREDITS.md)、[v35のクレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v35-left-turn-study/CREDITS.md)、[v36のクレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v36-left-depth-study/CREDITS.md)も確認してください。
+[第三者クレジットと規約](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/guides/credits.md)と[旧版のクレジットと利用条件](CREDITS.md#旧版のクレジットと利用条件)および[v32横顔試作の個別クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v32-profile-rig/CREDITS.md)、[v33のクレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/CREDITS.md)、[v34のクレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v34-depth-study/CREDITS.md)、[v35のクレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v35-left-turn-study/CREDITS.md)、[v36のクレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v36-left-depth-study/CREDITS.md)も確認してください。
 
 ## クレジット例
 
@@ -53,37 +53,37 @@ CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 v38の現在の音声付き動画2本は採用音声Iです。個別の適用範囲は現在版の[CREDITS.md](CREDITS.md)も参照してください。過去の動画の音声例外も引き続き維持します。
 
 
-v39開発版の `development/v39-right80-continuous/preview/right80-voice-30s.mp4` と `development/v39-right80-continuous/preview/right80-turn-refined-30s.mp4` も、合成音声はCC BY 4.0対象外です。[開発版の利用条件](development/v39-right80-continuous/LICENSE.md)。過去の音声例外は維持します。
+v39開発版の `development/v39-right80-continuous/preview/right80-voice-30s.mp4` と `development/v39-right80-continuous/preview/right80-turn-refined-30s.mp4` も、合成音声はCC BY 4.0対象外です。[開発版の利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v39-right80-continuous/LICENSE.md)。過去の音声例外は維持します。
 
 
-v40の `development/v40-right80-switching/preview/right80-turn-30s.mp4` と `development/v40-right80-switching/preview/right80-voice-30s.mp4` の合成音声もCC BY 4.0対象外です。[v40の利用条件](development/v40-right80-switching/LICENSE.md)と[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v40-right80-switching/CREDITS.md)を確認してください。既存版の音声例外も維持します。
+v40の `development/v40-right80-switching/preview/right80-turn-30s.mp4` と `development/v40-right80-switching/preview/right80-voice-30s.mp4` の合成音声もCC BY 4.0対象外です。[v40の利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v40-right80-switching/LICENSE.md)と[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v40-right80-switching/CREDITS.md)を確認してください。既存版の音声例外も維持します。
 
 
-v42の `development/v42-mid60-rig/preview/mid60-voice-30s.mp4` の合成音声もCC BY 4.0対象外です。[v42の利用条件](development/v42-mid60-rig/LICENSE.md)と[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v42-mid60-rig/CREDITS.md)を確認してください。既存版の音声例外を維持します。
+v42の `development/v42-mid60-rig/preview/mid60-voice-30s.mp4` の合成音声もCC BY 4.0対象外です。[v42の利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v42-mid60-rig/LICENSE.md)と[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v42-mid60-rig/CREDITS.md)を確認してください。既存版の音声例外を維持します。
 
 
-v43の `development/v43-face-turn-study/preview/study-turn-30s.mp4` と `development/v43-face-turn-study/preview/study-voice-30s.mp4` の合成音声もCC BY 4.0対象外です。[v43の利用条件](development/v43-face-turn-study/LICENSE.md)と[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v43-face-turn-study/CREDITS.md)を確認してください。既存版の音声例外を維持します。
+v43の `development/v43-face-turn-study/preview/study-turn-30s.mp4` と `development/v43-face-turn-study/preview/study-voice-30s.mp4` の合成音声もCC BY 4.0対象外です。[v43の利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v43-face-turn-study/LICENSE.md)と[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v43-face-turn-study/CREDITS.md)を確認してください。既存版の音声例外を維持します。
 
 
-v44の `development/v44-eye-skin-study/preview/study-turn-30s.mp4` と `development/v44-eye-skin-study/preview/study-voice-30s.mp4` の合成音声もCC BY 4.0対象外です。[v44利用条件](development/v44-eye-skin-study/LICENSE.md)と[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v44-eye-skin-study/CREDITS.md)を参照してください。独自の肌下塗り素材は権利の存在・保有の範囲でCC BY 4.0とし、既存の音声例外を維持します。
+v44の `development/v44-eye-skin-study/preview/study-turn-30s.mp4` と `development/v44-eye-skin-study/preview/study-voice-30s.mp4` の合成音声もCC BY 4.0対象外です。[v44利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v44-eye-skin-study/LICENSE.md)と[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v44-eye-skin-study/CREDITS.md)を参照してください。独自の肌下塗り素材は権利の存在・保有の範囲でCC BY 4.0とし、既存の音声例外を維持します。
 
 
-v45の確認動画の合成音声にも、[v45利用条件](development/v45-nose-contour-study/LICENSE.md)に記載の音声例外を適用します。
+v45の確認動画の合成音声にも、[v45利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v45-nose-contour-study/LICENSE.md)に記載の音声例外を適用します。
 
 
-v46の確認動画の合成音声にも、[v46利用条件](development/v46-side-hair-study/LICENSE.md)に記載の音声例外を適用します。
+v46の確認動画の合成音声にも、[v46利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v46-side-hair-study/LICENSE.md)に記載の音声例外を適用します。
 
 
-v47と組み合わせる採用音声Iには[音声の例外](development/v47-intermediate-contour-study/LICENSE.md)を適用します。
+v47と組み合わせる採用音声Iには[音声の例外](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v47-intermediate-contour-study/LICENSE.md)を適用します。
 
 
-v48と組み合わせる採用音声Iには[音声の例外](development/v48-v42-rig-transfer-study/LICENSE.md)を適用します。
+v48と組み合わせる採用音声Iには[音声の例外](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v48-v42-rig-transfer-study/LICENSE.md)を適用します。
 
 
-v49と組み合わせる採用音声Iには[音声の例外](development/v49-mid-rig-expression-study/LICENSE.md)を適用します。
+v49と組み合わせる採用音声Iには[音声の例外](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v49-mid-rig-expression-study/LICENSE.md)を適用します。
 
 
-v50と組み合わせる採用音声Iには[音声の例外](development/v50-collar-clip-study/LICENSE.md)を適用します。
+v50と組み合わせる採用音声Iには[音声の例外](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v50-collar-clip-study/LICENSE.md)を適用します。
 
 
 v53の独自素材と動画の映像部分には[個別の利用条件](development/v53-far-eye-study/LICENSE.md)が適用されます。v53の確認動画に含まれる合成音声はCC BY 4.0の対象外です。

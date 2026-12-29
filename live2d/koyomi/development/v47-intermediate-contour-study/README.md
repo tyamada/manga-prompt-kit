@@ -15,7 +15,7 @@ v46を基に、既存の肌パーツにv42の中間向きの輪郭を参照し�
 
 音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。Bluetooth出力での録画では発話途中に約0.32秒のずれが再現しました。ViewerだけをMacの内蔵スピーカー経由に設定すると、収録音の途中でのずれは観測されず、音声と口の動きの測定差は約0.014秒でした（30fps）。映像と音声は同じ位置で切り出し、音声単独の補正は行っていません。[出力経路の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v47-intermediate-contour-study/verification/audio-route-comparison.json)・[同期測定](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v47-intermediate-contour-study/verification/video-sync-speaker.json)・[採用音声Iの案内](../../audio/README.md)
 
-独自モデル・素材・モーション・文書・映像部分には権利の保有範囲でCC BY 4.0を適用します。合成音声は対象外で、VOICEVOXと春日部つむぎの利用条件に従います。単体WAVと全画面録画は公開物から除外しています。[利用条件](LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v47-intermediate-contour-study/CREDITS.md)
+独自モデル・素材・モーション・文書・映像部分には権利の保有範囲でCC BY 4.0を適用します。合成音声は対象外で、VOICEVOXと春日部つむぎの利用条件に従います。単体WAVと全画面録画は公開物から除外しています。[利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v47-intermediate-contour-study/LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v47-intermediate-contour-study/CREDITS.md)
 
 ## クレジット
 
@@ -24,7 +24,7 @@ v46を基に、既存の肌パーツにv42の中間向きの輪郭を参照し�
 - 制作・書き出し・実行確認：Live2D Cubism Editor / Viewer 5.3.05
 - v47はv44の肌と目を継承し、v42の輪郭を参照し既存の肌に中間キーを追加した試作です。
 
-独自素材は[CC BY 4.0](LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
+独自素材は[CC BY 4.0](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v47-intermediate-contour-study/LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
 
 - [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)
 - [VOICEVOX Q&A](https://voicevox.hiroshiba.jp/qa/)
@@ -36,3 +36,21 @@ Live2DのSDK・Core・Editor・Viewerおよび改変Viewerの実行ファイル�
 
 - [Cubism Editor使用許諾契約](https://www.live2d.com/eula/live2D-editor-software-license-agreement_jp.html)
 - [Cubism Core使用許諾契約](https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_jp.html)
+
+## Creative Commons Attribution 4.0 International
+
+SPDX-License-Identifier: CC-BY-4.0
+
+© 2026 こまいろ日和（Komairo Hiyori）／校内くらし試作部
+
+この配布物の独自のモデル、編集素材、画像、モーション、文書、検証記録、動画の映像部分を、権利の存在と保有の範囲でCC BY 4.0により提供します。商用利用・改変・再配布ができます。作者・出典・ライセンスへのリンクと、改変した場合はその旨を示してください。追加の用途制限・再配布禁止は設けません。
+
+[ライセンスの説明](https://creativecommons.org/licenses/by/4.0/deed.ja) · [正式なリーガルコード](https://creativecommons.org/licenses/by/4.0/legalcode.ja)
+
+既存素材のAI生成・補完部分を含みます。著作権が成立しない部分について排他的な権利を主張せず、第三者の商標・ソフトウェア・音声ライブラリの権利を許諾するものではありません。
+
+### 音声の例外
+
+採用音声Iなどの合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。採用音声I付き動画の合成音声にもこの例外が適用されます。この公開用配布物には単体WAVを含みません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v47-intermediate-contour-study/CREDITS.md)を確認してください。
+
+クレジット例：『ためし部』小坂こよみ Live2D v47開発試作・採用音声I／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

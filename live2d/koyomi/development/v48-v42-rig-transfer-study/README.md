@@ -14,7 +14,7 @@ v47のCubismモデルへ、v42の頭部、両目、眉、口の17描画パーツ
 
 音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。Viewerを内蔵スピーカー経由で再生し、収録した音声と映像を同じ時刻で切り出しています。音声単独の同期補正はありません。[同期測定](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v48-v42-rig-transfer-study/verification/video-sync.json)・[採用音声Iの利用案内](../../audio/README.md)
 
-独自モデル・編集素材・モーション・文書・映像部分は権利の保有範囲でCC BY 4.0です。合成音声は対象外で、VOICEVOXと春日部つむぎの利用条件に従います。単体WAVと全画面録画は公開物から除外しています。[利用条件](LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v48-v42-rig-transfer-study/CREDITS.md)
+独自モデル・編集素材・モーション・文書・映像部分は権利の保有範囲でCC BY 4.0です。合成音声は対象外で、VOICEVOXと春日部つむぎの利用条件に従います。単体WAVと全画面録画は公開物から除外しています。[利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v48-v42-rig-transfer-study/LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v48-v42-rig-transfer-study/CREDITS.md)
 
 ## クレジット
 
@@ -23,7 +23,7 @@ v47のCubismモデルへ、v42の頭部、両目、眉、口の17描画パーツ
 - 制作・書き出し・実行確認：Live2D Cubism Editor / Viewer 5.3.05
 - v48はv44の肌と目を継承し、v42の目・口のリグと頭部素材を移植した試作です。
 
-独自素材は[CC BY 4.0](LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
+独自素材は[CC BY 4.0](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v48-v42-rig-transfer-study/LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
 
 - [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)
 - [VOICEVOX Q&A](https://voicevox.hiroshiba.jp/qa/)
@@ -35,3 +35,21 @@ Live2DのSDK・Core・Editor・Viewerおよび改変Viewerの実行ファイル�
 
 - [Cubism Editor使用許諾契約](https://www.live2d.com/eula/live2D-editor-software-license-agreement_jp.html)
 - [Cubism Core使用許諾契約](https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_jp.html)
+
+## Creative Commons Attribution 4.0 International
+
+SPDX-License-Identifier: CC-BY-4.0
+
+© 2026 こまいろ日和（Komairo Hiyori）／校内くらし試作部
+
+この配布物の独自のモデル、編集素材、画像、モーション、文書、検証記録、動画の映像部分を、権利の存在と保有の範囲でCC BY 4.0により提供します。商用利用・改変・再配布ができます。作者・出典・ライセンスへのリンクと、改変した場合はその旨を示してください。追加の用途制限・再配布禁止は設けません。
+
+[ライセンスの説明](https://creativecommons.org/licenses/by/4.0/deed.ja) · [正式なリーガルコード](https://creativecommons.org/licenses/by/4.0/legalcode.ja)
+
+既存素材のAI生成・補完部分を含みます。著作権が成立しない部分について排他的な権利を主張せず、第三者の商標・ソフトウェア・音声ライブラリの権利を許諾するものではありません。
+
+### 音声の例外
+
+採用音声Iなどの合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。採用音声I付き動画の合成音声にも同じ例外が適用されます。この公開用配布物には単体WAVを含みません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v48-v42-rig-transfer-study/CREDITS.md)を確認してください。
+
+クレジット例：『ためし部』小坂こよみ Live2D v48開発試作・採用音声I／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

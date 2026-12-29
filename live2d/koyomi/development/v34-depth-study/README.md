@@ -49,7 +49,7 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 
 この版は正面原画を使った右斜めの遠近調整です。鼻の描線は元のこよみの小さな表現を保ち、鼻筋側の覆いで遠い目の鼻側を隠します。左向き・80度、VTube Studio追従、全身・手の演技も別の残作業です。v31安定版、v32試作、v33は保持します。
 
-独自のモデル・原画・文書・映像部分は **CC BY 4.0**、合成音声は例外です。[利用条件](LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v34-depth-study/CREDITS.md)を確認してください。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は含みません。
+独自のモデル・原画・文書・映像部分は **CC BY 4.0**、合成音声は例外です。[利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v34-depth-study/LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v34-depth-study/CREDITS.md)を確認してください。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は含みません。
 
 新公開元の[v31との照合記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v34-depth-study/source/baseline.json)、[追加原画の記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v34-depth-study/source/overlap-source.json)、[制作設定](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v34-depth-study/source/rig-notes.json)と統合PSDを復元する場合は、この版の作業用コピーの `source/` に元の名前で保存してください。照合の基準は[旧公開元のv31編集原本](../../source/koyomi-v31.cmo3)です。
 
@@ -62,7 +62,7 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 - 制作・書き出し・実行確認：Live2D Cubism Editor / Viewer 5.3.05
 - v34はv33の原画と連続向きを基に、遠い目・鼻の変形と、元の肌・髪を切り出した2層による局所的な覆いを追加しました。今回の新規画像生成はありません。基礎素材には過去のAI生成・補完部分を含みます。
 
-独自素材は[CC BY 4.0](LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
+独自素材は[CC BY 4.0](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v34-depth-study/LICENSE.md)、合成音声は例外です。VOICEVOXと春日部つむぎの規約を別途確認してください。
 
 - [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)
 - [VOICEVOX Q&A](https://voicevox.hiroshiba.jp/qa/)
@@ -76,3 +76,21 @@ Live2DのSDK・Core・Editor・Viewerおよび改変Viewerの実行ファイル�
 - [Cubism Core使用許諾契約](https://www.live2d.com/eula/live2d-proprietary-software-license-agreement_jp.html)
 
 今回のv34はv33の原画を保持した遠近変形と口の表示切替の調整です。新規画像生成は行っていません。
+
+## Creative Commons Attribution 4.0 International
+
+SPDX-License-Identifier: CC-BY-4.0
+
+© 2026 こまいろ日和（Komairo Hiyori）／校内くらし試作部
+
+この配布物の独自のモデル、編集素材、画像、モーション、文書、検証記録、動画の映像部分を、権利の存在と保有の範囲でCC BY 4.0により提供します。商用利用・改変・再配布ができます。作者・出典・ライセンスへのリンクと、改変した場合はその旨を示してください。追加の用途制限・再配布禁止は設けません。
+
+[ライセンスの説明](https://creativecommons.org/licenses/by/4.0/deed.ja) · [正式なリーガルコード](https://creativecommons.org/licenses/by/4.0/legalcode.ja)
+
+既存素材のAI生成・補完部分を含みます。著作権が成立しない部分について排他的な権利を主張せず、第三者の商標・ソフトウェア・音声ライブラリの権利を許諾するものではありません。
+
+### 音声の例外
+
+`preview/showcase-turn-30s.mp4` と `preview/showcase-r45-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v34-depth-study/CREDITS.md)を確認してください。
+
+クレジット例：『ためし部』小坂こよみ Live2D v33連続右向き／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。
