@@ -1,0 +1,36 @@
+{
+  "points": 1179,
+  "peak": 2.2994919457247215e-11,
+  "step_v7": 3.0495089467361662,
+  "second_v7": 0.11359738675576214,
+  "step": 2.624953609468043,
+  "second": 0.08192754484818732,
+  "third": 0.003886375054361272,
+  "attachment": {
+    "anchor_error": 7.588599744428075e-15,
+    "socket_gap": 3.426112997215453e-14,
+    "link_error": 3.552713678800501e-14,
+    "pierce": 0.0,
+    "segment_error": 4.973799150320701e-14
+  },
+  "self": {
+    "times": 159,
+    "pairs": 7
+  },
+  "between": {
+    "times": 1440,
+    "pairs": 89
+  },
+  "scalp": {
+    "times": 1440,
+    "pairs": 19
+  },
+  "coat": {
+    "times": 1,
+    "pairs": 1
+  },
+  "raised": {
+    "times": 1371,
+    "pairs": 12
+  }
+}
