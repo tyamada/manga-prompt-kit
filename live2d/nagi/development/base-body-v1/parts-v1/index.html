@@ -1,0 +1,32 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 素体パーツ v1</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#192f43;background:#eaf0f4;font:15px system-ui}main{display:grid;grid-template-columns:320px 1fr;max-width:1200px;margin:auto}aside{padding:20px}section{background:white;border-radius:13px;padding:16px;margin:18px 0}h1{font-size:22px;margin:6px 0}small,a{color:#15677a}button,select{border:1px solid #c6d6df;background:white;color:inherit;padding:9px;border-radius:8px;font:inherit;cursor:pointer}select{width:100%;margin:6px 0}nav{display:flex;gap:5px}button:hover{background:#dceff0}p{line-height:1.7;font-size:14px}svg{width:100%;height:96vh;background:#fff;border-radius:16px;margin:2vh 0}#stats{font:14px monospace}label{display:block;padding:6px 0}input{accent-color:#006e76}
+@media(max-width:680px){main{display:flex;flex-direction:column-reverse}svg{height:51vh;margin:0}aside{padding:12px}section{margin:6px 0;padding:8px}}
+</style>
+<main><aside><small>瀬尾凪　／　素体パーツ v1</small><h1>待機正面の分割と再合成</h1>
+<section><select id="mode"><option>再合成</option><option>正面原画</option><option>パーツの色分け</option><option>単独表示</option><option>補完候補のみ</option></select>
+<nav><button id="prev">←</button><select id="pick"></select><button id="next">→</button></nav>
+<label><input type="checkbox" id="zoom">選択範囲を拡大</label><label><input type="checkbox" id="box">選択枠</label>
+<p id="stats"></p><small>各パーツを選ぶと単独表示に切り替わります。座標は原寸版の左上基準です。</small></section>
+<p>待機時の96層と、動作時に使う補完候補48層を別々に表示します。補完候補は待機合成に含みません。</p>
+<a href="NagiBaseRig.psd">リグ用PSD</a>　<a href="README.md">検査記録</a></aside>
+<svg id="canvas" viewBox="0 0 992 1586"></svg></main>
+<script src="data.js"></script><script>
+const $=id=>document.getElementById(id),m=$('mode'),p=$('pick'),c=$('canvas')
+let folder
+function update(){
+ let key=m.selectedIndex===4?'reserve':'layers'
+ if(folder!==key){folder=key;p.length=0;sets[folder].forEach(r=>p.add(new Option(r.name)))}
+ let i=p.selectedIndex,r=sets[folder][i],pad=Math.max(4,Math.max(r.w,r.h)*.16)
+ c.setAttribute('viewBox',$('zoom').checked?[r.x-pad,r.y-pad,r.w+pad*2,r.h+pad*2].join(' '):'0 0 992 1586')
+ let src=['reassembled.png','../front-v1/idle.png','regions.png'][m.selectedIndex]
+ let body=src?'<image width="992" height="1586" href="'+src+'"/>':'<image x="'+r.x+'" y="'+r.y+'" width="'+r.w+'" height="'+r.h+'" href="'+folder+'/'+r.name+'.png"/>'
+ if($('box').checked)body+='<rect x="'+r.x+'" y="'+r.y+'" width="'+r.w+'" height="'+r.h+'" stroke="#058494" fill="none" vector-effect="non-scaling-stroke"/>'
+ c.innerHTML=body
+ $('stats').textContent=(i+1)+' / '+sets[folder].length+'　'+r.target+'　('+r.x+', '+r.y+')　'+r.w+' × '+r.h+' px'
+}
+p.onchange=()=>{if(m.selectedIndex!==4)m.selectedIndex=3;update()}
+for(let [key,n] of [['prev',-1],['next',1]])$(key).onclick=()=>{p.selectedIndex=(p.selectedIndex+n+p.length)%p.length;p.onchange()}
+m.onchange=$('zoom').onchange=$('box').onchange=update;update()
+</script></html>
