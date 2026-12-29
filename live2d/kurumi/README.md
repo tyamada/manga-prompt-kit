@@ -1,5 +1,7 @@
 # 三輪くるみ Live2D
 
+公開先を [tyamada/kurumi-live2d](https://github.com/tyamada/kurumi-live2d) に移行しました。[三輪くるみ Live2D 公開ページ](https://tyamada.github.io/kurumi-live2d/)からモデル、制作記録、音声クレジットを参照できます。
+
 『ためし部』三輪くるみのLive2Dモデルを制作中です。
 
 - [3Dボーン版 v1・おじぎ原画合わせ（実機確認済みの開発版）](development/3d-bone-v1-bow-art-aligned/README.md)
