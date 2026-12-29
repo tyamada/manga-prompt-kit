@@ -5,16 +5,37 @@ from importlib.util import module_from_spec, spec_from_file_location
 import json
 from pathlib import Path
 import subprocess
-import sys
+import argparse
 
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
 
 root = Path(__file__).resolve().parents[1]
-voice, output = map(Path, sys.argv[1:])
+# https://github.com/tyamada/koyomi-live2d/blob/79a12364f3b2d14fdf6253e7085890a4f116deb3/verification/v38-adoption.json
+revision = "79a12364f3b2d14fdf6253e7085890a4f116deb3"
+expected_record = "724b9cafb93c76222f6d1e56c83917313683f10d15060b18addfce034f1a49bb"
+parser = argparse.ArgumentParser(description=__doc__)
+parser.add_argument("voice", type=Path)
+parser.add_argument("output", type=Path)
+parser.add_argument("--adoption", type=Path, help="Pinned v38-adoption.json from koyomi-live2d")
+args = parser.parse_args()
+voice, output = args.voice, args.output
+if args.adoption is not None:
+    record = args.adoption.read_bytes()
+else:
+    repo = root.parents[4] / "koyomi-live2d"
+    try:
+        record = subprocess.check_output([
+            "git", "-C", str(repo), "show", revision + ":verification/v38-adoption.json"
+        ])
+    except (FileNotFoundError, subprocess.CalledProcessError):
+        parser.error("Fetch the pinned koyomi-live2d revision or pass --adoption FILE")
+if sha256(record).hexdigest() != expected_record:
+    parser.error("Unexpected v38-adoption.json SHA-256")
+approval = json.loads(record)
+if sha256(voice.read_bytes()).hexdigest() != approval["wave_sha256"]:
+    parser.error("Voice file does not match adopted voice I")
 output.mkdir(parents=True, exist_ok=True)
-approval = json.loads((root.parents[1] / "verification/v38-adoption.json").read_text())
-assert sha256(voice.read_bytes()).hexdigest() == approval["wave_sha256"]
 runtime = root / "runtime/koyomi-art-revision-v24"
 adapter = root.parent / "art-revision-v1/source/check_core.py"
 spec = spec_from_file_location("core", adapter)
