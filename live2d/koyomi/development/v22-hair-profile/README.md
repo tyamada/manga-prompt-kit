@@ -6,6 +6,8 @@
 
 素材の正面再合成は元の髪と色・透明度が一致しています。動かした際の境界露出は未検証です。固定領域に残る毛先断片、根元と隠れ領域を仕上げてから、メッシュ・個別変形・位相差を設定します。
 
-`reference/profile-drawing-draft.png` は左右45度・80度を想定した**作画候補**です。顔立ちと途中角度・肩と首の接続を追加調整する資料で、既存モデルへの実装はまだありません。髪留めは本人の右側1個を基準にし、単純な左右反転で流用しません。
+[横顔の下絵](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v22-hair-profile/reference/profile-drawing-draft.png) は左右45度・80度を想定した**作画候補**です。顔立ちと途中角度・肩と首の接続を追加調整する資料で、既存モデルへの実装はまだありません。髪留めは本人の右側1個を基準にし、単純な左右反転で流用しません。
+
+毛束の再編集には新公開元の[分割PNGと境界SVG](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v22-hair-profile/source/hair-parts)を取得し、この版の作業用コピーの `source/hair-parts/` に配置してください。
 
 このPSDは頭部の髪だけの追加用で、全身PSDではありません。全体の[制作計画](../../docs/roadmap.md)を参照してください。独自部分は[CC BY 4.0](../../LICENSE.md)。

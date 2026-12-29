@@ -35,6 +35,8 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 
 ## 編集原本と検証
 
+再編集するときは新公開元の[鼻筋・耳・首・肌の原画と比較記録](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v34-depth-study/source)から必要なファイルを取得し、この版の作業用コピーの `source/` 以下に同じ階層で配置してください。
+
 [`source/koyomi-v34.cmo3`](source/koyomi-v34.cmo3) が編集原本、[`source/koyomi-v34.psd`](source/koyomi-v34.psd) が37層PSDです。元の35層は同一、追加2層は初期非表示で、正面の合成画素はv33と同一です。追加用の2層PSDは `depth-overlap-add.psd` です。`neck-update-original-layers.psd` は元の26層PSDへ差し替える専用素材で、37層PSDとは用途を区別してください。[設定記録](source/rig-notes.json)。
 
 正面の通常顔の形状差はv33に対して約0.00017原画px。追加した目の親変形の補間により、元の30秒901フレームでは最大約2.17原画px、顔X±30等の360条件では最大約4.66原画pxの差があります。完全な形状一致とは扱いません。通常シーンの肌・輪郭・髪の形状差は0です。開き始めの口の表示率は上記の不具合修正のため変更しています。

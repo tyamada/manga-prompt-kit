@@ -33,7 +33,9 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 
 ## 編集データ
 
-[`source/koyomi-v33.cmo3`](source/koyomi-v33.cmo3) がCubism編集原本、[`source/koyomi-v33.psd`](source/koyomi-v33.psd) が35層の統合原画です。首・肌の補完は同フォルダーのSVG/PNG、構成は [rig-notes.json](source/rig-notes.json) に記録しました。
+再編集するときは新公開元の[首と肌のSVG・PNGと比較記録](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v33-smooth-turn/source)から必要なファイルを取得し、この版の作業用コピーの `source/` 以下に同じ階層で配置してください。
+
+[`source/koyomi-v33.cmo3`](source/koyomi-v33.cmo3) がCubism編集原本、[`source/koyomi-v33.psd`](source/koyomi-v33.psd) が35層の統合原画です。首・肌の補完は新公開元のSVG・PNG、構成は [rig-notes.json](source/rig-notes.json) に記録しました。
 
 `neck-update-original-layers.psd` は首・肌の補完を含む**元の26層PSDへの差し替え専用**です。35層の統合PSDを元の26層PSDへ差し替えると、別PSDで追加した毛束や笑顔目を重複させる可能性があるため、用途を区別してください。
 

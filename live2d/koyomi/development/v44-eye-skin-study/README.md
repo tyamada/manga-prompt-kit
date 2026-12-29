@@ -6,6 +6,8 @@
 
 ## 保存物
 
+肌の編集元は新公開元の[v34の頭部PNG](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v34-depth-study/source/03_Skin_Head.png)です。`source/skin-registration.json` の `source_sha256` と照合できます。[生成条件](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v44-eye-skin-study/source/generation.json)と[生成指示](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v44-eye-skin-study/source/generation-prompt.txt)も新公開元にあります。生成直後の `skin-underpaint-generated.png` は同梱していません。
+
 - [向きの往復・採用音声I・開閉・6表情（30秒）](preview/study-turn-30s.mp4)／[無音版](preview/study-turn-30s-silent.mp4)
 - [中間向きの音声同期・6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
 - [向きの途中フレーム](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/preview/turn-states.jpg)／[6表情比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/preview/study-turn-six-expressions.jpg)

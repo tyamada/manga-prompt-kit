@@ -63,7 +63,7 @@ Viewer実再生から音声を含めて録画し、モデル範囲だけを切�
 
 ## v26：前髪・横髪の6毛束（2026-11-23）
 
-v25を複製し、頭頂部を固定領域、前髪・横髪を可動6領域に分割。固定領域に残っていた下側の断片を可動側へ戻し、8pxの重なりを用意しました。分割PNGの正面再合成は元の見える色と透明度に一致します。今回の最終境界はsource/strandsのPNGと35層PSDを基準にします。developmentのv22境界SVGは以前の試作です。
+v25を複製し、頭頂部を固定領域、前髪・横髪を可動6領域に分割。固定領域に残っていた下側の断片を可動側へ戻し、8pxの重なりを用意しました。分割PNGの正面再合成は元の見える色と透明度に一致します。今回の最終境界は[新公開元の毛束PNG](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands)と35層PSDを基準にします。[v22の境界SVG](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v22-hair-profile/source/hair-parts)は以前の試作です。
 
 Cubismで7メッシュを生成し、6毛束に専用の親ワープと-1/0/1のキーを作成。頭部XYZと既存の全体髪揺れの下へ接続しました。固定頭頂部に個別揺れは付けていません。6毛束はモーションで別の位相を持たせています。physics3によるリアルタイム応答は含みません。
 

@@ -6,14 +6,16 @@
 
 45度側と右80度側の間をつなぐため、遠い目と頬が少し見える中間原画候補Cを作成しました。「約60度」は作画上の呼称で、物理角度の計測値ではありません。髪留め1個・栗色のボブ・茶色の瞳・丸い顔立ちを参照しています。頭の大きさ・首位置・細部の顔立ちはモデルへ合わせる調整が必要です。
 
-## 保存したデータ
+## 新公開元の制作資料
 
-- [中間原画候補C](source/right60-candidate-C.png)
-- [目・眉・口を外した下塗り](source/right60-underpaint.png)
-- [仮分割PSD](source/right60-parts-draft.psd)：**8表示パーツ＋非表示の下塗り1層**。後ろ髪、顔・耳・首、前髪・髪留め、近い目、遠い目、近い眉、遠い眉、閉じ口を仮分割しています。
-- [パーツと確認結果](source/parts.json)・[仮分割マスク](source/extraction-masks.json)・[目鼻口等の仮対応点](source/landmarks-draft.json)
+[原画・仮分割PSD・配置記録](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source)をまとめて使う場合は、作業用コピーの `source/` に元のファイル名で配置してください。
+
+- [中間原画候補C](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source/right60-candidate-C.png)
+- [目・眉・口を外した下塗り](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source/right60-underpaint.png)
+- [仮分割PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source/right60-parts-draft.psd)：**8表示パーツ＋非表示の下塗り1層**。後ろ髪、顔・耳・首、前髪・髪留め、近い目、遠い目、近い眉、遠い眉、閉じ口を仮分割しています。
+- [パーツと確認結果](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source/parts.json)・[仮分割マスク](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source/extraction-masks.json)・[目鼻口等の仮対応点](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source/landmarks-draft.json)
 - [仮分割した9枚のPNG（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v41-intermediate-art/source/right60-parts-draft)
-- [生成条件とプロンプト](source/generation-prompts.json)
+- [生成条件とプロンプト](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source/generation-prompts.json)
 
 原画候補と下塗りは、既存画像を参照した画像生成で作成しました。分割では元の画素を抽出し、下塗りを別の非表示レイヤーに保管しています。通常の重ね合わせで原画を再構成したとき、PNGの差は0、PSDを開き直した差は色が最大1/255・透明度0でした。[検証記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v41-intermediate-art/verification/source-check.json)。
 

@@ -48,7 +48,7 @@
 1. Cubism Viewer（SDK5.3対応）で [runtime/koyomi.model3.json](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/runtime/koyomi.model3.json) を開きます。配布モデルは無音です。
 2. 自動目パチ・カーソル追従・呼吸・アイドリング・手動表情を解除し、パラメータを初期値へ戻します。髪の物理演算をオンにして `ShowcaseBoth`（左右連続）または `ShowcaseL45`（左斜め）を再生します。
 3. 手動表情は6種類。`HairStrandsCheck`の直接駆動検査では物理演算をオフにします。
-4. 編集原本は [CMO3](source/koyomi-v38.cmo3)、原画は [39層PSD](source/koyomi-v38.psd)。[層一覧](source/layers.json)と追加用素材も同梱しています。
+4. 編集原本は [CMO3](source/koyomi-v38.cmo3)、原画は [39層PSD](source/koyomi-v38.psd)。[層一覧](source/layers.json)も参照してください。分割素材を再編集する場合は、新公開元の[原画パーツ](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/parts)、[毛束](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands)、[鼻筋と耳の補完素材](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source)から必要なPNG・SVGを取得し、作業用コピーの `source/` 以下に同じ階層で配置してください。
 5. 自分の環境で音声を加える場合は [採用Iの調声JSONと手順](audio/README.md)を使用してください。単体WAVは同梱しません。
 
 ## 確認した範囲

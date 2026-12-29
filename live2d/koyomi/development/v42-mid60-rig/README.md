@@ -15,6 +15,8 @@ v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動か�
 
 ## モデルと編集素材
 
+分割前の画像はv41の[中間原画候補C](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source/right60-candidate-C.png)と[下塗り](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v41-intermediate-art/source/right60-underpaint.png)です。新公開元から取得し、`source/parts.json` の照合値で確認してください。
+
 - 実行：[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v42-mid60-rig/runtime/koyomi.model3.json)
 - Cubism編集原本：`source/koyomi-v42-mid60.cmo3`
 - 読み込み用PSD：`source/right60-rig-parts.psd`（17層）

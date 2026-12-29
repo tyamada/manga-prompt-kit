@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 13934,
-      "sha256": "d738859c3132182377919f21be75ccc35be406fb15cf9622668eb31f1623179c"
+      "bytes": 14457,
+      "sha256": "bf1f2732fc4296012d166a6025217ac11927f9b27ba8dc545851701a65be145b"
     },
     {
       "path": "audio/README.md",
@@ -38,78 +38,8 @@
     },
     {
       "path": "development/v22-hair-profile/README.md",
-      "bytes": 1259,
-      "sha256": "8534497214cc97aac0a30c47486fbaa51b86dd5242abc31a04ffdf1111695fdf"
-    },
-    {
-      "path": "development/v22-hair-profile/reference/profile-drawing-draft.png",
-      "bytes": 2101899,
-      "sha256": "f02e20e538ab51c3efb82476894d3352460bb8d95ce724ad4d441d055c35dceb"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/60_Hair_Crown_Fixed.png",
-      "bytes": 219178,
-      "sha256": "1dad6b2dc5bacc6ffc41b357380bd85826f8e63ebe265f013aa26968fe6f036f"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/61_Hair_Outer_R.png",
-      "bytes": 100374,
-      "sha256": "b6b61337d71f4fdf16cfb0f6c633e0c47098c4ab6506ac5717072852f49b8d4f"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/61_Hair_Outer_R_境界.svg",
-      "bytes": 172,
-      "sha256": "99dcca57acf9ffcb166d15872076d3265421728122d57e18215a5ac1d24375bf"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/62_Hair_Side_R.png",
-      "bytes": 145791,
-      "sha256": "7e94eea99fed1aa1ec88205ead8bb2f78a0bd4fdce4c986e4523b5caa1294f07"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/62_Hair_Side_R_境界.svg",
-      "bytes": 200,
-      "sha256": "0f62e3ee6ce60f965eee34d0df5ffa3a3efe9dd78431a37e350265356ebab8ed"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/63_Hair_Bang_R.png",
-      "bytes": 76007,
-      "sha256": "9448918752d0f17bb8de54e74acd58a0e04159741808b4b44b4d8f96be31f121"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/63_Hair_Bang_R_境界.svg",
-      "bytes": 201,
-      "sha256": "8b547d105f290d51e481afc78316ee8ee1545964ea7f2f7675bf30cf56456385"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/64_Hair_Bang_C.png",
-      "bytes": 92153,
-      "sha256": "20b4c08433235b62d258c2c50f475ec6b121e5138460a2a1df2d44539fa28d99"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/64_Hair_Bang_C_境界.svg",
-      "bytes": 242,
-      "sha256": "f0f57ba110e963afd6f2731c77a05ca8bbfd70a9127983d6f9d30a3b6f0528e9"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/65_Hair_Side_L.png",
-      "bytes": 117682,
-      "sha256": "ee047503edfe311ca8efdbb8bbd07817d6a5dee6337732466933ad50a3d6c619"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/65_Hair_Side_L_境界.svg",
-      "bytes": 226,
-      "sha256": "c450f133817713107a2b3b046eea72c14238d3ea9b3350e2a14d852e76bbda85"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/66_Hair_Outer_L.png",
-      "bytes": 102181,
-      "sha256": "8a88a2207a7ce89a425cb5b94183d7a969f131a6d74b67624df6bc6dc4bb905a"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-parts/66_Hair_Outer_L_境界.svg",
-      "bytes": 187,
-      "sha256": "d62b7990942334eddbc3e35be172b6a3825406bae82e6eec05f81b7fd0804867"
+      "bytes": 1691,
+      "sha256": "55db32379bde9fd55ad6c479a976b6624299ef2234017e449fb81a69e251ce1a"
     },
     {
       "path": "development/v22-hair-profile/source/hair-seven-layers.psd",
@@ -153,8 +83,8 @@
     },
     {
       "path": "development/v32-profile-rig/README.md",
-      "bytes": 5996,
-      "sha256": "66a0adb6e37484d37bc6121ccd3b756b1b058d870e18edd9eaad9450b4e49d8b"
+      "bytes": 6539,
+      "sha256": "6280399eff03b25962fb6b1baf29b7ae26609866cbeb2d24322de6628aeda1dc"
     },
     {
       "path": "development/v32-profile-rig/preview/showcase-30s-silent.mp4",
@@ -177,11 +107,6 @@
       "sha256": "1bc8dd0fa12d2f466e30223d6cda1cc8b01dbe23f8d131a8c2ae469ec27792ca"
     },
     {
-      "path": "development/v32-profile-rig/source/generation.json",
-      "bytes": 2434,
-      "sha256": "1944434260f2e9e28f0b5e790a4ac487478979e509d3d36b40f726472995d506"
-    },
-    {
       "path": "development/v32-profile-rig/source/koyomi-v32.cmo3",
       "bytes": 14480654,
       "sha256": "c30bcbe8aadb6da374f37f0fa41ca2054353b315687ff1b4fd6b3995e7a3395e"
@@ -197,44 +122,14 @@
       "sha256": "bf974c7e945027c1703ce6b669ada4df66f63b0934da4765fff4abc5a91241aa"
     },
     {
-      "path": "development/v32-profile-rig/source/profile-r45/P32_R45_Back.png",
-      "bytes": 407302,
-      "sha256": "b4bd1b01143bb80530cbeb19906b2938315bcaa41909e747c9a1ec7da5393202"
-    },
-    {
-      "path": "development/v32-profile-rig/source/profile-r45/P32_R45_Face.png",
-      "bytes": 275128,
-      "sha256": "e4a71e9f5bfd2bf110a8aa6e4afc55d6e130c9be0efecf1704a2b07b6e0bede4"
-    },
-    {
-      "path": "development/v32-profile-rig/source/profile-r45/P32_R45_Front.png",
-      "bytes": 318880,
-      "sha256": "641c247253bd778d0dbcc664ebbf8f10f39b668d326a5c5f304bb1d52336ec00"
-    },
-    {
       "path": "development/v32-profile-rig/source/profile-r45-add.psd",
       "bytes": 5979490,
       "sha256": "8ab0239c4d689a543ec9f098862f7fb2a2c0a2976cb669cd0d908930d0896c6d"
     },
     {
-      "path": "development/v32-profile-rig/source/profile-r45-composite.png",
-      "bytes": 914521,
-      "sha256": "4c1e55c26e28cd27108e9339a800493c7c78e8b47d7a59017fc4ef49b761e028"
-    },
-    {
       "path": "development/v32-profile-rig/source/profile-source.json",
       "bytes": 1493,
       "sha256": "ec35704261bb6a38e5f665943d21559b87bd04765790b1d408d8e408768c3272"
-    },
-    {
-      "path": "development/v32-profile-rig/source/right45-refined.png",
-      "bytes": 1371032,
-      "sha256": "6df1f24a75d758e7143e0713fbd1edfe124bcd1eff506153268737144c54b31a"
-    },
-    {
-      "path": "development/v32-profile-rig/source/right45-underpaint.png",
-      "bytes": 1363614,
-      "sha256": "6415d631b666ffa31f01178f09bddde55eebdc68e2649a649a97297fca00f83d"
     },
     {
       "path": "development/v33-smooth-turn/CREDITS.md",
@@ -248,8 +143,8 @@
     },
     {
       "path": "development/v33-smooth-turn/README.md",
-      "bytes": 7030,
-      "sha256": "6dba40565a8b548809ca8728108b0e8998cf7219c175f1ce4f886573f5833235"
+      "bytes": 7365,
+      "sha256": "f397eb5842b712f2a7fa48638e1d4a7bc5a8751626311cf1de17d188277104c5"
     },
     {
       "path": "development/v33-smooth-turn/preview/showcase-r45-30s-silent.mp4",
@@ -277,26 +172,6 @@
       "sha256": "1ce9b8cd2253d1f604b63a70f8a7a7c42dc06859d7177fabd097deafa226bbd8"
     },
     {
-      "path": "development/v33-smooth-turn/source/02_Body_Neck.png",
-      "bytes": 102439,
-      "sha256": "a8d62d18d933d4f147454bc8b83580810b2760c54f11bc405bd82b6bda54e54b"
-    },
-    {
-      "path": "development/v33-smooth-turn/source/02_Body_Neck.svg",
-      "bytes": 1833074,
-      "sha256": "32b2aa9c853647ed9bcc94e95dc69783cce269cff7021e6b15f31576ab9fb86e"
-    },
-    {
-      "path": "development/v33-smooth-turn/source/03_Skin_Head.png",
-      "bytes": 307632,
-      "sha256": "e6bd655e428d99f1b509047710248eba11e53fa93f912b181091d709b057d39d"
-    },
-    {
-      "path": "development/v33-smooth-turn/source/03_Skin_Head.svg",
-      "bytes": 3027433,
-      "sha256": "fa9a5da2c57ee704dbf7ef3c691bd3350e27793301b5baa14407122931901918"
-    },
-    {
       "path": "development/v33-smooth-turn/source/baseline.json",
       "bytes": 395,
       "sha256": "4aeeb058bee1a09ba6f276a37fb30af59de89f67a2be192f294b9bbd938df251"
@@ -322,11 +197,6 @@
       "sha256": "b51d307bd0b20b4a47bfeda9f0ffbf1b3059cdf7f2c9b719d71b4fc7355927e7"
     },
     {
-      "path": "development/v33-smooth-turn/source/source-preservation.json",
-      "bytes": 573,
-      "sha256": "3f3f6cecae3f37b49f3011023e12c08cf9292cf89ae4968a29056fd1fb991c19"
-    },
-    {
       "path": "development/v34-depth-study/CREDITS.md",
       "bytes": 1806,
       "sha256": "b90c615ca38f1376189ac577ae42bf581d7b9c816ab7b92eee7290ba74320016"
@@ -338,8 +208,8 @@
     },
     {
       "path": "development/v34-depth-study/README.md",
-      "bytes": 6737,
-      "sha256": "1c478400bb8ff3330a74a6a080405e1d23bb5026f248a1cc0d62458e3d252d66"
+      "bytes": 7088,
+      "sha256": "8a0d772f5bae4598208f1fd45534961e4bc84cf4fa49c7f3201565479fbdae00"
     },
     {
       "path": "development/v34-depth-study/preview/showcase-r45-30s-silent.mp4",
@@ -365,46 +235,6 @@
       "path": "development/v34-depth-study/preview/smooth-turn-check.mp4",
       "bytes": 1387121,
       "sha256": "47eef335c0636fd1c1fafb4a5492bba47c0f5267da01c5f37bba8d7bead1ed42"
-    },
-    {
-      "path": "development/v34-depth-study/source/02_Body_Neck.png",
-      "bytes": 102439,
-      "sha256": "a8d62d18d933d4f147454bc8b83580810b2760c54f11bc405bd82b6bda54e54b"
-    },
-    {
-      "path": "development/v34-depth-study/source/02_Body_Neck.svg",
-      "bytes": 1833074,
-      "sha256": "32b2aa9c853647ed9bcc94e95dc69783cce269cff7021e6b15f31576ab9fb86e"
-    },
-    {
-      "path": "development/v34-depth-study/source/03_Skin_Head.png",
-      "bytes": 307632,
-      "sha256": "e6bd655e428d99f1b509047710248eba11e53fa93f912b181091d709b057d39d"
-    },
-    {
-      "path": "development/v34-depth-study/source/03_Skin_Head.svg",
-      "bytes": 3027433,
-      "sha256": "fa9a5da2c57ee704dbf7ef3c691bd3350e27793301b5baa14407122931901918"
-    },
-    {
-      "path": "development/v34-depth-study/source/H34_FarEarCover.png",
-      "bytes": 18735,
-      "sha256": "18dcf0373da0f0992cc5676eb2a886c5e7bd4e79eb83e6b375cf7203c5442331"
-    },
-    {
-      "path": "development/v34-depth-study/source/H34_FarEarCover.svg",
-      "bytes": 293938,
-      "sha256": "e4ee79e9157e761fe2c2c47d376024b9e8d03c5ee281ebb98e3334451b745ed8"
-    },
-    {
-      "path": "development/v34-depth-study/source/N34_BridgeMask.png",
-      "bytes": 8085,
-      "sha256": "f0ab382be76c480ff73fdc91f8f92af403d030c8213b19e6c3965df17d2b11e4"
-    },
-    {
-      "path": "development/v34-depth-study/source/N34_BridgeMask.svg",
-      "bytes": 410496,
-      "sha256": "8620f81e53122e9485e4c439f2d7a59c523f68b6a9bfd523acf9a5c59ecce7d6"
     },
     {
       "path": "development/v34-depth-study/source/baseline.json",
@@ -440,16 +270,6 @@
       "path": "development/v34-depth-study/source/rig-notes.json",
       "bytes": 1629,
       "sha256": "6e9111434405aa263ca408900c4ad490a95d8c3fc98e41db916c7413d51533cd"
-    },
-    {
-      "path": "development/v34-depth-study/source/source-preservation.json",
-      "bytes": 149,
-      "sha256": "13aacc5db412d90709848273ee1ff85cf9aa5dc1ee730b61ce390e1734b55012"
-    },
-    {
-      "path": "development/v34-depth-study/source/v34-hair-reference.png",
-      "bytes": 110073,
-      "sha256": "ad1d2dcaab7eeffe4e2b140aa547af84c239fe4d44ca35bf58341b48d5332b6a"
     },
     {
       "path": "development/v35-left-turn-study/CREDITS.md",
@@ -518,8 +338,8 @@
     },
     {
       "path": "development/v36-left-depth-study/README.md",
-      "bytes": 7903,
-      "sha256": "6ce6e7f1c1467c2c4420c43cfa0747e8b173b51c10d0201c80cf510439050a4e"
+      "bytes": 8247,
+      "sha256": "bac7cc0490703aae031ceab475dc597affae5b31c57820b9096f1e171f671954"
     },
     {
       "path": "development/v36-left-depth-study/preview/showcase-both-30s-silent.mp4",
@@ -545,26 +365,6 @@
       "path": "development/v36-left-depth-study/preview/smooth-left-check.mp4",
       "bytes": 1396578,
       "sha256": "ad1a0c4e791e67486db25600703d6e062b8825176621387ba4f779e71f7976fb"
-    },
-    {
-      "path": "development/v36-left-depth-study/source/H36_LeftEarCover.png",
-      "bytes": 19141,
-      "sha256": "0c06e2850b9f0fe44db0797713276a5f0d4b13cb9da96306fe918a873e84fe3e"
-    },
-    {
-      "path": "development/v36-left-depth-study/source/H36_LeftEarCover.svg",
-      "bytes": 371234,
-      "sha256": "4fe892b5c2df91b9b69d991784b99a2b86efe65c9c07fbf521c02d0feae394ac"
-    },
-    {
-      "path": "development/v36-left-depth-study/source/N36_LeftBridge.png",
-      "bytes": 7846,
-      "sha256": "92863e9b48e620840ab8cb8e83948db7819cbc5ec19508e53b4c5720e76c905f"
-    },
-    {
-      "path": "development/v36-left-depth-study/source/N36_LeftBridge.svg",
-      "bytes": 408779,
-      "sha256": "7d9f8fbfb152cf603ddcb46cd9e60441926eb90cff9d28adc7c82097be31f603"
     },
     {
       "path": "development/v36-left-depth-study/source/koyomi-v36.cmo3",
@@ -598,8 +398,8 @@
     },
     {
       "path": "development/v37-right80-study/README.md",
-      "bytes": 3686,
-      "sha256": "87e09d85f0a91925e1e05cb738e4011abf1de7c5303eadc96d4b28dd24c31839"
+      "bytes": 4302,
+      "sha256": "201dbdddd4764be130ca89354b5c62b82f53cb2d7e4d76026e32c7fcf54eee7d"
     },
     {
       "path": "development/v37-right80-study/generation-notes.md",
@@ -622,69 +422,14 @@
       "sha256": "8c6251b31aaf746c1515dc2f60f26cea3e40d5a36a5f2a1af40ad31deba032ef"
     },
     {
-      "path": "development/v37-right80-study/source/right80-blink-speaking.png",
-      "bytes": 1222732,
-      "sha256": "39163849bd7de67c75b34ce5def4f71d03f83f0aea5dc6a460f7fb709e85526b"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-neutral.png",
-      "bytes": 1126175,
-      "sha256": "2a65543a1de035fb69f2471325e74eea7d2aad77ff0b6c77c592583e400223c4"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-parts/R80_BackHair.png",
-      "bytes": 610556,
-      "sha256": "216bb262253d108669975e071f598aefd4f5edb3a6269b100a211db7bfaf60e6"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-parts/R80_Brow_Normal.png",
-      "bytes": 1013619,
-      "sha256": "25515095e8e04833607c32ad86f60142232fde2aecfeb351da90a9d36608861d"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-parts/R80_Eye_Closed.png",
-      "bytes": 1080217,
-      "sha256": "b410d1640e5f6bfaa7d732c2a8b60a331456c8c6545aa1dc612b15093f50fda3"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-parts/R80_Eye_Open.png",
-      "bytes": 1015598,
-      "sha256": "61e6f7928357072caf1ca75f6357f5332885ba28c97d265b087237c189dea711"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-parts/R80_FaceEarNeck.png",
-      "bytes": 241860,
-      "sha256": "110d66ac80c671518b2b300c348853acb213d033c0877ad65cf4c6351cd7c007"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-parts/R80_FrontHairClip.png",
-      "bytes": 287453,
-      "sha256": "852ed410338c03f086c53a851e991c637b8bb9631f06984618ca924e553b6431"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-parts/R80_Mouth_Closed.png",
-      "bytes": 1012270,
-      "sha256": "4d114c23f69fef5a082567c223dd50293e1bf6044426965a4fae75f4a30b0470"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-parts/R80_Mouth_Open.png",
-      "bytes": 1076353,
-      "sha256": "45ed032a19139b71c5f59c3730dc75d36cd1b9ac57677f6e2312524abcde7c04"
-    },
-    {
-      "path": "development/v37-right80-study/source/right80-underpaint.png",
-      "bytes": 1141229,
-      "sha256": "edf7427089cc5b56463f19d66cc70577483c2813e1dc46ab89d6df310d37236a"
-    },
-    {
       "path": "docs/credits.md",
       "bytes": 4424,
       "sha256": "ed97d39d7c003c79c724ae6f05902320f0a45bf53c5b6e06244522bac0ab0419"
     },
     {
       "path": "docs/production.md",
-      "bytes": 29609,
-      "sha256": "b4d6a729e7c254f1334e31c2060e926bc3c0746d52e684aefb9a9b73139dfc64"
+      "bytes": 29844,
+      "sha256": "cd5dab272bf9a5629cdf34de044bb3325b3f559552272cf3931bc2f550b7dff8"
     },
     {
       "path": "docs/roadmap.md",
@@ -770,26 +515,6 @@
       "path": "preview/showcase-l45-30s.mp4",
       "bytes": 1809136,
       "sha256": "806ce9e1232c0b1780b9d1d378cdbefe4808f3958014c4801799935cdb727a4d"
-    },
-    {
-      "path": "source/H36_LeftEarCover.png",
-      "bytes": 19141,
-      "sha256": "0c06e2850b9f0fe44db0797713276a5f0d4b13cb9da96306fe918a873e84fe3e"
-    },
-    {
-      "path": "source/H36_LeftEarCover.svg",
-      "bytes": 371234,
-      "sha256": "4fe892b5c2df91b9b69d991784b99a2b86efe65c9c07fbf521c02d0feae394ac"
-    },
-    {
-      "path": "source/N36_LeftBridge.png",
-      "bytes": 7846,
-      "sha256": "92863e9b48e620840ab8cb8e83948db7819cbc5ec19508e53b4c5720e76c905f"
-    },
-    {
-      "path": "source/N36_LeftBridge.svg",
-      "bytes": 408779,
-      "sha256": "7d9f8fbfb152cf603ddcb46cd9e60441926eb90cff9d28adc7c82097be31f603"
     },
     {
       "path": "source/hair-strands-add.psd",
@@ -892,214 +617,9 @@
       "sha256": "6be8e0ad534a5780a87a801fa059e56593bb3849c89ab9f3fa7e7ebdb51457f2"
     },
     {
-      "path": "source/parts/01_Hair_Back.png",
-      "bytes": 869993,
-      "sha256": "05016cfd00fcf54717bcda22df404930648119aac38f200ccebb32635dea2d93"
-    },
-    {
-      "path": "source/parts/01_Hair_Back.svg",
-      "bytes": 2434739,
-      "sha256": "f8765c2162f4dd8ec5f4e9b2e9e0b64c644a34990e51c9f4d5c7cead3b0b6ec3"
-    },
-    {
-      "path": "source/parts/02_Body_Neck.png",
-      "bytes": 107860,
-      "sha256": "54784a34a829f3dec40e0b86b5daf976e97f38d99627895fc4c09454419beea0"
-    },
-    {
-      "path": "source/parts/02_Body_Neck.svg",
-      "bytes": 1421758,
-      "sha256": "6e4b7d5542d920ed20da796d2c1fda3d8905930e1416c6c6acbcd2188564659b"
-    },
-    {
-      "path": "source/parts/03_Skin_Head.png",
-      "bytes": 307827,
-      "sha256": "2f46f1bf2bd1be9ab7d3b5371abe0583cbb0b29af99615d7680d0353a47ad2b6"
-    },
-    {
-      "path": "source/parts/03_Skin_Head.svg",
-      "bytes": 1753740,
-      "sha256": "1b6597e0adc6a7a94eae6e11bcd0c936bcc607fab50cb61eb774bce6b1f26635"
-    },
-    {
-      "path": "source/parts/04_Nose.png",
-      "bytes": 8198,
-      "sha256": "f5da5874fd5ffab6f838b7a7fba8bf38ebee003a04d662139c299d5f20280342"
-    },
-    {
-      "path": "source/parts/04_Nose.svg",
-      "bytes": 1248782,
-      "sha256": "1e5bfb6d4146d89956c6fb1949080cd5ae46834bf70fd7f06c7cceb630804757"
-    },
-    {
-      "path": "source/parts/10_Brow_R.png",
-      "bytes": 7369,
-      "sha256": "c8fd7e1f4533e4e47790cf51f905c5e0c118130d20d36a8c9c7e5a540e74b736"
-    },
-    {
-      "path": "source/parts/11_Brow_L.png",
-      "bytes": 7358,
-      "sha256": "3e80cec21bde900f92226512bdca828136851869f2694394bd2bb6d7e3881729"
-    },
-    {
-      "path": "source/parts/20_Eye_R_Sclera.png",
-      "bytes": 8652,
-      "sha256": "ba4e1a269897335f5cb190de596d859b6c89b9c015e78dd8e737999351f16b87"
-    },
-    {
-      "path": "source/parts/21_Eye_R_Iris.png",
-      "bytes": 18084,
-      "sha256": "6cb73c9dde31c70af10d23b126e608be90f70c0d6b57768e8847d768acb5829a"
-    },
-    {
-      "path": "source/parts/22_Eye_R_Pupil.png",
-      "bytes": 10860,
-      "sha256": "1611e6493414b661a28408e23dccb83b9337a61d1abe5b1494622454c04ee49f"
-    },
-    {
-      "path": "source/parts/23_Eye_R_Highlight.png",
-      "bytes": 8852,
-      "sha256": "cef6416c9a3d1c74f2ee52e492f9bcf3d0f3e79f46fad8ffb1a08245c822f244"
-    },
-    {
-      "path": "source/parts/24_Eye_R_UpperLid.png",
-      "bytes": 8341,
-      "sha256": "b6d0147eaf5de128083b207732f41084f00ed89ab8b9b79f749e297ce71e104d"
-    },
-    {
-      "path": "source/parts/25_Eye_R_LowerLid.png",
-      "bytes": 7422,
-      "sha256": "b8e9c574feb20f6bac3e35bf116cf10990c1af08c78072618e77326940884f08"
-    },
-    {
-      "path": "source/parts/30_Eye_L_Sclera.png",
-      "bytes": 8610,
-      "sha256": "535ba9f5ee259711fce998a9069bbbc6e2517558210986b56e467f377ae2486d"
-    },
-    {
-      "path": "source/parts/31_Eye_L_Iris.png",
-      "bytes": 18118,
-      "sha256": "9d82f7db862594a18244607f2229f10839c0d0e090b96f05ecf573e608696fe5"
-    },
-    {
-      "path": "source/parts/32_Eye_L_Pupil.png",
-      "bytes": 10682,
-      "sha256": "ddc1dc918b074f42032d7d3ece5c7af54625cc871d8bcdeef8fe6c7dad2ac0e6"
-    },
-    {
-      "path": "source/parts/33_Eye_L_Highlight.png",
-      "bytes": 8824,
-      "sha256": "e6474db1c7b3b7d7bcb70938439d8a62f249f94eb10db535331e29e48099b0e6"
-    },
-    {
-      "path": "source/parts/34_Eye_L_UpperLid.png",
-      "bytes": 8367,
-      "sha256": "7e205ff750c5257a2be048bec3427a4128e92d5c8324303f36e79c3b986640ba"
-    },
-    {
-      "path": "source/parts/35_Eye_L_LowerLid.png",
-      "bytes": 7422,
-      "sha256": "9c25adaf8f0eb6ed3159f2250671c7070ade9a1fac4f47e35d8156499e55a7ee"
-    },
-    {
-      "path": "source/parts/40_Mouth_Closed.png",
-      "bytes": 7207,
-      "sha256": "fb5edd9ff0cd337cc5c4e24c0c99f05eb8aa741e898f77542d56dbb2a384d6d0"
-    },
-    {
-      "path": "source/parts/41_Mouth_Inside.png",
-      "bytes": 9065,
-      "sha256": "7db9a5dc5217ed621ea4b7c8cbbe65a388d58450ecc22d774b8cc5b2168d0c91"
-    },
-    {
-      "path": "source/parts/42_Mouth_Teeth.png",
-      "bytes": 7166,
-      "sha256": "7901e895305f8782e12f4a312bc62cd27a2c76ab2c17190efcdd02e26ad86ddb"
-    },
-    {
-      "path": "source/parts/43_Mouth_Tongue.png",
-      "bytes": 7159,
-      "sha256": "0bcba13814c287aec386b41608c7113eaed09f6686932858fb6edd02b7f95c4f"
-    },
-    {
-      "path": "source/parts/50_Eye_R_Closed.png",
-      "bytes": 7554,
-      "sha256": "a4c4e7b7377e4bde9681f88e39d1ba330d3826d323b02e701088b080df214d80"
-    },
-    {
-      "path": "source/parts/51_Eye_L_Closed.png",
-      "bytes": 7490,
-      "sha256": "427196e9241ebbb95f161acea4a489afd21c1c482369022c9ce2ca88de25a981"
-    },
-    {
-      "path": "source/parts/52_Eye_R_Happy.png",
-      "bytes": 5796,
-      "sha256": "bf2e0d34ffbba733dc0c7262d355cdad90077f8632ea7bd11d80625321da3520"
-    },
-    {
-      "path": "source/parts/52_Eye_R_Happy.svg",
-      "bytes": 263,
-      "sha256": "1a447ac5da6dc322b899c5d18cad1d0f734616f07b1f12f436a34cad0bfe1ec6"
-    },
-    {
-      "path": "source/parts/53_Eye_L_Happy.png",
-      "bytes": 5801,
-      "sha256": "46f9fb3e8f7586366780f3470337cba08e4ec640a820394bff7d889556bd6b70"
-    },
-    {
-      "path": "source/parts/53_Eye_L_Happy.svg",
-      "bytes": 312,
-      "sha256": "6836cdde8199ad2d0b8a1aab6e421821a96aded6fe2db7ccd2cd3da73d08d7ea"
-    },
-    {
-      "path": "source/parts/60_Hair_Front.png",
-      "bytes": 646640,
-      "sha256": "44526aa84441bf0a78b74d1942a43a91eedee61d1208d326c162d9dfd94ccc79"
-    },
-    {
-      "path": "source/parts/60_Hair_Front.svg",
-      "bytes": 1249612,
-      "sha256": "8ef97822f05586467501c867e925b35cf5bf5c568b6463d26bae8efade198fe7"
-    },
-    {
       "path": "source/rig-notes-v36.json",
       "bytes": 2387,
       "sha256": "e6ee203e74039a1347580ffe96aa6b3e017ebbf88777c682fd25954e5c29c8c2"
-    },
-    {
-      "path": "source/strands/60_Hair_Crown_Fixed.png",
-      "bytes": 134290,
-      "sha256": "007b182489bca0b2b0f692584ed40555231c52c641444509ebfe62485e8c44a8"
-    },
-    {
-      "path": "source/strands/61_Hair_Outer_R.png",
-      "bytes": 102367,
-      "sha256": "25e7971ab5b8f444c2c9bf97bbea8d2287fa1be37ccc6dc1480d7a49a2a09455"
-    },
-    {
-      "path": "source/strands/62_Hair_Side_R.png",
-      "bytes": 160640,
-      "sha256": "a15fe3aeb384a27d20d50f3902af028f413d429ac98fd27810ccd3ca80365ac6"
-    },
-    {
-      "path": "source/strands/63_Hair_Bang_R.png",
-      "bytes": 81864,
-      "sha256": "4d7d50b19a236248e654c999803acc801b85158c0d20434727a7c7b8b35f3069"
-    },
-    {
-      "path": "source/strands/64_Hair_Bang_C.png",
-      "bytes": 95521,
-      "sha256": "5da2d100f3754a58788d7c037295ad966d8bc709f214680bb84c09265ba60823"
-    },
-    {
-      "path": "source/strands/65_Hair_Side_L.png",
-      "bytes": 132664,
-      "sha256": "73d8f7f9dd289ef4b5003c03b22a0cc323f61cb37dcce38977f05a07b778c4bf"
-    },
-    {
-      "path": "source/strands/66_Hair_Outer_L.png",
-      "bytes": 118551,
-      "sha256": "304ed9e7474dd720a8d9be23b5c0fe5c0b332bc80b0adbf48d4a6a76eea5fbfb"
     },
     {
       "path": "source/strands-check.json",
