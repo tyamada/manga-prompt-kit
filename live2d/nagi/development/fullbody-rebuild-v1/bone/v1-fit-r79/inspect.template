@@ -1,0 +1,52 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪｜説明・原画と改訂78／79</title>
+<style>
+body{margin:auto;max-width:1080px;font:15px/1.5 system-ui,sans-serif;color:#162d40;background:#f3f6fa;padding:12px}
+h1{font-size:21px;margin:4px 0 12px}video{display:block;width:100%;max-height:52vh;background:#142739;border-radius:9px}
+section{background:white;padding:12px 16px;margin:10px 0;border-radius:12px}button,select{border:1px solid #bed0df;background:white;color:#132a42;border-radius:6px;padding:6px 11px;font:inherit;cursor:pointer}
+button:hover{background:#d9f5f1}button:first-child{background:#126d69;color:white}div{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+input,svg{width:100%;accent-color:#08766e}svg{display:block;height:90px;cursor:pointer}
+table{width:100%;text-align:right;border-collapse:collapse;font-variant-numeric:tabular-nums}td,th{padding:4px;border-bottom:1px solid #e4ecf0}td:first-child,th:first-child{text-align:left}
+small{color:#4d6479}b{color:#08766e}a{color:#156671}
+</style>
+<h1>瀬尾凪　「説明」　改訂79</h1>
+<video id="film" src="comparison.mp4" muted playsinline preload="auto"></video>
+<section>
+<div><button id="play">再生</button><button id="back">− 1/60秒</button><button id="next">＋ 1/60秒</button><button id="hand">1.200秒へ</button><strong id="time"></strong></div>
+<input id="seek" aria-label="時刻" type="range" min="0" max="168" value="72">
+<small id="ref"></small>
+</section>
+<section>
+<div><select id="part" aria-label="部位"></select>
+<select id="metric" aria-label="測定値"><option>形状の一致度</option><option>中心差 px</option><option>主軸の角度差 °</option><option>輪郭の不一致率</option></select>
+<span style="color:#aa5825">━ 改訂78</span><b>━ 改訂79</b><small id="scale"></small></div>
+<svg id="plot" viewBox="0 0 1008 90" preserveAspectRatio="none"></svg>
+<table><thead><tr><th>比較</th><th>中心 X</th><th>中心 Y</th><th>主軸 °</th><th>幅 px</th><th>一致度</th></tr></thead><tbody id="values"></tbody></table>
+<small>本人の右腕は画面左。形状の一致度は重なり面積を合計領域で割った値。色で抽出した領域の主軸と幅は目安です。原画が切り替わると差のグラフも変わります。下段の拡大表示は手首を追尾します。</small>
+</section>
+<a href="explain.mp4">通常速度の全身動画</a>　<a href="regions.csv">169時点の測定値</a>　<a href="intervals.csv">84区間の変化</a>
+<script>
+const rows=/*DATA*/,el=id=>document.getElementById(id),v=el('film'),p=el('part'),m=el('metric'),seek=el('seek')
+for(const side of ['右','左'])for(const part of ['肩','上腕','前腕','袖口','手'])p.add(new Option(side+part))
+p.selectedIndex=4
+function row(i,z){return rows[i*30+p.selectedIndex*3+z]}
+function show(i){
+ seek.value=i
+ const r=row(i,0),key=m.selectedIndex+2
+ el('time').textContent=(i/60).toFixed(3)+' 秒　'+(i%2?'中間':'F'+(i/2))
+ el('ref').textContent='原画 '+r[0]+'　'+(r[1]?'最寄り '+((i+r[1])/60).toFixed(3)+' 秒':'同時刻')+'　比較は半速で再生'
+ const pts=[1,2].map(z=>Array.from({length:169},(_,j)=>row(j,z)[key]))
+ const max=key===2||key===5?1:Math.ceil(Math.max(...pts.flat()))||1
+ el('scale').textContent='縦軸 0〜'+max
+ el('plot').innerHTML=pts.map((a,z)=>'<polyline fill="none" stroke="'+(z?'#08766e':'#aa5825')+'" stroke-width="2" points="'+a.map((y,j)=>j*6+','+(87-y*84/max)).join(' ')+'"/>').join('')+'<path stroke="#19314b" d="M'+6*i+' 0v90"/>'
+ el('values').innerHTML=['原画','改訂78','改訂79'].map((name,z)=>'<tr><td>'+name+'</td>'+[6,7,8,9,2].map(k=>'<td>'+(z===0&&k===2?'—':row(i,z)[k].toFixed(k===2?3:2))+'</td>').join('')+'</tr>').join('')
+}
+function go(j){v.pause();const i=Math.max(0,Math.min(168,Math.round(j)));v.currentTime=(i+.25)/30;show(i)}
+el('back').onclick=()=>go(+seek.value-1);el('next').onclick=()=>go(+seek.value+1);el('hand').onclick=()=>go(72)
+seek.oninput=()=>go(+seek.value);p.onchange=m.onchange=()=>show(+seek.value)
+el('plot').onclick=e=>go(e.offsetX*168/el('plot').clientWidth)
+el('play').onclick=()=>{if(v.paused){if(+seek.value===168)go(0);v.play()}else v.pause()}
+function tick(){show(Math.min(168,Math.floor(v.currentTime*30)));if(!v.paused)requestAnimationFrame(tick)}
+v.onplay=()=>{el('play').textContent='停止';tick()};v.onpause=()=>el('play').textContent='再生'
+if(v.readyState)go(72);else v.onloadedmetadata=()=>go(72)
+</script></html>

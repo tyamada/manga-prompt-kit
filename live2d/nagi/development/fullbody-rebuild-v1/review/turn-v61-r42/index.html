@@ -1,0 +1,15 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>凪 ｜ 分割原画v61と改訂42</title>
+<style>
+body{font:16px/1.6 system-ui;color:#243048;background:#f7f8fa;margin:2% auto;width:96%;max-width:1420px}h1{font-size:1.3em;margin:0}button,select{font:inherit;padding:5px 12px;border:1px solid #bec7dd;background:white;border-radius:6px;color:inherit;cursor:pointer}nav{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:12px 0}input{flex:1;min-width:130px;accent-color:#33638a}main{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}article{background:#e6ebf2;text-align:center}img{width:100%;display:block}b{font-variant-numeric:tabular-nums}a{color:#145084}small{display:block;margin-top:10px}span{padding:1px 6px;color:white;border-radius:4px} @media(max-width:680px){main{display:flex;overflow:auto;scroll-snap-type:x mandatory}article{min-width:82%;scroll-snap-align:start}}
+</style>
+<h1>瀬尾凪　顔の左右往復 ｜ 分割原画 v61 × 改訂42</h1>
+<nav><button id="prev">←</button><b id="time"></b><button id="next">→</button><input type="range" min="0" max="32" value="21" id="seek" aria-label="時刻"><select id="part" aria-label="原画の表示"><option value="composite">再合成</option><option value="full">髪ありの基準</option><option value="bare">髪なし</option><option value="bangs">前髪のみ</option><option value="short">短い横髪のみ</option><option value="long">長い横髪のみ</option><option value="back">後ろ髪のみ</option></select></nav>
+<main><article>分割原画 v61<img id="art" alt="分割原画"></article><article>Live2D 改訂42<img id="live" alt="改訂42の描画"></article><article>再合成と改訂42の差<img id="map" alt="髪色の差"></article></main>
+<small><span style="background:#bd411c">赤</span> 原画の髪に対してモデルが肌色　<span style="background:#a86c00">黄</span> 原画の髪に対してモデルがその他の色　<span style="background:#007ac4">青</span> モデル側だけが髪色</small>
+<small>左の表示だけを切り替えます。差分は常に再合成が基準です。青には瞳や衣装の線も含まれます。各画像をクリックすると原寸で開きます。</small>
+<p><a href="layers.csv">毛束別</a>　<a href="frames.csv">33時刻</a>　<a href="flow.csv">97コマの前後差</a>　<a href="README.md">判定方法</a></p>
+<script>
+const $=x=>document.getElementById(x), seek=$('seek'), part=$('part'), types=["original","original","original","original","original","original","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","interpolated","original","original","original","interpolated","interpolated","interpolated","interpolated","interpolated","original"];
+function show(i){i=Math.max(0,Math.min(32,i));seek.value=i;let file='/f'+String(i*3).padStart(3,'0')+'.png';$('time').textContent=(i/10).toFixed(2)+' 秒　'+(types[i]=='original'?'正面原画':'補間下絵');$('art').src='../../artwork/turn-hair-imagegen-v61/'+part.value+file;for(let id of ['live','map'])$(id).src=id+file}
+seek.oninput=part.onchange=()=>show(+seek.value);$('prev').onclick=()=>show(+seek.value-1);$('next').onclick=()=>show(+seek.value+1);for(let id of ['art','live','map'])$(id).onclick=()=>window.open($(id).src,'_blank','noopener');show(21)
+</script></html>

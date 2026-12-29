@@ -1,0 +1,22 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪　改訂63 ｜ 待機姿の8方向</title>
+<style>body{margin:3%;background:#081525;color:#e5eefa;font:16px/1.7 Meiryo,sans-serif}button{font:inherit;color:white;background:#203953;border:none;border-radius:6px;padding:.45em 1em;margin:.2em;cursor:pointer}button:hover,button.on{background:#6ee3cf;color:#081525}img{width:100%;margin-top:1em}a{color:#80e8e1}output{display:block;color:#ffd491;font-variant-numeric:tabular-nums}h1{font-size:clamp(22px,3vw,36px)}</style>
+<h1>後ろ髪と長い横髪　/　待機姿の8方向</h1>
+<p>後ろ髪は肩の高さで奥行きを増やし、長い横髪は耳の下から毛先まで断面の厚みを変えた場合の推定図。実際のモデルで回せる範囲は「顔の左右往復」の動画で確認できます。</p>
+<nav></nav><img alt="8方向の投影比較"><output></output>
+<p>数値は分割原画との面積一致率。横髪の原画は短い束を含みます。モデル側の人物に隠れる面も比較対象です。</p>
+<a href="hair/index.html">単独表示と動画比較</a>　<a href="audit/views.csv">数値表</a>　<a href="README.md">検査方法</a>
+<script>
+const rows={"left135":[67.45,8.15,65.86,11.09],"left45":[33.98,14.36,33.83,18.1],"right135":[62.97,4.6,64.24,5.4],"front":[31.22,62.41,31.22,62.41],"left90":[45.31,11.14,50.28,19.32],"back":[77.5,44.22,77.5,44.22],"right90":[46.78,20.41,52.94,37.88],"right45":[31.5,34.91,32.3,38.15]}
+'front right45 right90 right135 back left135 left90 left45'.split(' ').forEach((id,i)=>{
+ const b=document.createElement('button')
+ b.textContent='正面 右前45° 右側面 右後ろ45° 後ろ 左後ろ45° 左側面 左前45°'.split(' ')[i]
+ b.onclick=()=>{
+ for(const n of document.querySelectorAll('button'))n.classList.toggle('on',n===b)
+ document.querySelector('img').src='views/'+id+'.png'
+ let [a,b1,c,d]=rows[id]
+ document.querySelector('output').textContent='後ろ髪　'+a+'% → '+c+'%　　 長い横髪　'+b1+'% → '+d+'%'
+ }
+ document.querySelector('nav').append(b);if(!i)b.click()
+})
+</script></html>

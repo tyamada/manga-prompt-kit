@@ -1,0 +1,69 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪　改訂65｜顔の左右往復</title>
+<style>
+body{margin:0 auto;max-width:1540px;background:#101b2a;color:#eaf1fa;font:16px/1.65 Meiryo,sans-serif;padding:2vw}
+h1{font-size:clamp(21px,2vw,30px);margin:0}header,nav,section{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{justify-content:space-between}a,strong{color:#82e8d0}p{margin:.65em 0}video{width:100%;display:block}
+button,select{font:inherit;color:inherit;background:#243951;border:1px solid #3b536d;border-radius:6px;padding:4px 12px;cursor:pointer}
+button:hover,button:focus-visible,#play{background:#89e6d4;color:#102339}
+input{accent-color:#89e6d4;flex:1;min-width:100px}output,span{font-variant-numeric:tabular-nums}
+article{flex:1;min-width:215px;background:#1b2c40;padding:12px 16px;border-radius:8px}
+span{display:block;color:#ffdb9c;font-size:20px}nav{margin:12px 0}small{color:#bfd1e1}
+</style>
+<header><h1>瀬尾凪　顔の左右往復　／　改訂65</h1><a href="README.md">検査記録</a></header>
+<p>左から正面原画、改訂64、改訂65。原画には最寄りの時刻を表示します。</p>
+<video muted playsinline preload="auto" src="reference.mp4"></video>
+<nav><button id="play">再生</button><button onclick="go(k-1)">前へ</button><button onclick="go(k+1)">次へ</button>
+<select aria-label="速度"><option value=".25">¼速</option><option value=".5">½速</option><option value="1">等速</option></select>
+<input type="range" min="0" max="192" value="0" aria-label="時刻"><output></output></nav>
+<nav id="seek"></nav>
+<section><article>額の分け目の移動量<span></span></article><article>顎線の上下移動の中央値<span></span></article>
+<article>首幅　顎下<span></span></article><article>首幅　襟寄り<span></span></article></section>
+<p><strong>時間ごとの変化</strong>　<select id="field" aria-label="グラフの項目"><option>分け目の移動量</option><option>顎線の上下移動</option><option>顎下の首幅</option><option>襟寄りの首幅</option></select>　<small style="color:#ffbd80">● 改訂64</small>　<small style="color:#82e8d0">● 改訂65</small>　<small>○ 同時刻の原画（首幅）</small></p>
+<svg id="graph" viewBox="0 0 1060 150" style="width:100%;background:#19283b;cursor:crosshair" aria-label="0秒から3.2秒までの測定値。クリックで移動"></svg>
+<p><small>単位は拡大画像のpx。移動量は直前の検査時点からの差。額は肌色が最初に横5px続く点を追跡するため、細い隙間の開閉も値に含まれます。首幅は原画の値を併記しています。</small></p>
+<a href="reference.mp4">比較動画</a>　<a href="turn.mp4">全身表示</a>　<a href="lines.csv">各時点の測定値</a>　<a href="compare.csv">原画との差</a>
+<script>
+const data=METRICS
+const v=document.querySelector('video'),bar=document.querySelector('input'),speed=document.querySelector('select'),play=document.querySelector('#play'),out=document.querySelector('output'),cells=document.querySelectorAll('span')
+let k=0
+const graph=document.querySelector('#graph'),field=document.querySelector('#field'),same=TIMES
+function plot(){
+ const n=field.selectedIndex,lo=n<2?0:90,hi=[25,5,125,125][n]
+ const X=i=>52+5*i,Y=v=>122-104*(v-lo)/(hi-lo)
+ let s=''
+ for(let j=0;j<=5;j++){
+ const v=lo+j*(hi-lo)/5,y=Y(v)
+ s+='<path stroke="#39495f" d="M52 '+y+'h960"/><text fill="#c5d3e5" x="13" y="'+(y+4)+'">'+v+'</text>'
+ }
+ for(let j=0;j<=192;j+=24)s+='<text fill="#c5d3e5" x="'+X(j)+'" y="143" text-anchor="middle">'+(j/60).toFixed(1)+'</text>'
+ for(let j=0;j<2;j++)s+='<polyline fill="none" stroke="'+['#ffbd80','#82e8d0'][j]+'" stroke-width="2" points="'+data.map((r,i)=>X(i)+','+Y(r[n][j])).join(' ')+'"/>'
+ if(n>=2)for(let i of same)s+='<circle fill="none" stroke="#fff" cx="'+X(i)+'" cy="'+Y(data[i][n][2])+'" r="3"/>'
+ graph.innerHTML=s+'<path id="marker" d="M0 5v120" stroke="#fff" stroke-dasharray="4 3" transform="translate('+X(k)+' 0)"/>'
+}
+field.onchange=plot
+graph.onclick=e=>go(Math.round(((e.clientX-graph.getBoundingClientRect().left)*1060/graph.clientWidth-52)/5))
+plot()
+function show(i){
+ k=Math.min(192,Math.max(0,i))
+ bar.value=k;document.getElementById('marker').setAttribute('transform','translate('+(52+k*5)+' 0)')
+ out.value=(k/60).toFixed(3)+'秒　'+(k%2?'中間':'本コマ')+'　'+k+'/192'
+ const r=data[k]
+ cells.forEach((el,j)=>el.textContent=(k===0&&j<2)?'—':r[j][0]+' → '+r[j][1]+(j>=2?'　原画 '+r[j][2]:''))
+}
+function go(i){v.pause();show(i);v.currentTime=(k+.1)/60}
+function tick(){if(v.paused)return;show(Math.floor(v.currentTime*60));requestAnimationFrame(tick)}
+play.onclick=()=>{if(!v.paused)return v.pause();if(k>=192)go(0);v.playbackRate=+speed.value;v.play()}
+v.onplaying=()=>{play.textContent='停止';tick()}
+v.onpause=()=>play.textContent='再生'
+v.onended=()=>show(192)
+bar.oninput=()=>go(+bar.value)
+speed.onchange=()=>v.playbackRate=+speed.value
+for(const [i,label] of [[0,'待機'],[33,'耳下'],[67,'額'],[97,'正面通過'],[126,'頬'],[131,'分け目・顎'],[140,'首'],[144,'襟'],[159,'耳下'],[185,'分け目'],[189,'復帰']]){
+ const b=document.createElement('button')
+ b.textContent=label+' '+(i/60).toFixed(3)
+ b.onclick=()=>go(i)
+ document.getElementById('seek').append(b)
+}
+show(0)
+</script></html>

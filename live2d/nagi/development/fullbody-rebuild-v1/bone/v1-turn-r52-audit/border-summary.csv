@@ -1,0 +1,13 @@
+region,sample,source,n,roughness,kinkPercent,matchedPercent,distance,step
+forehead,exact,0,22976,0.1,1.38,81.354,1.898,
+forehead,exact,1,17377,0.163,2.141,98.089,1.572,1.821
+forehead,all,0,128136,0.099,1.406,77.216,3.665,
+forehead,all,1,88915,0.158,2.093,97.793,3.33,1.792
+leftCheek,exact,0,8287,0.153,2.184,86.678,3.806,
+leftCheek,exact,1,6790,0.361,7.246,94.153,3.367,0.973
+leftCheek,all,0,45748,0.15,2.182,82.543,4.237,
+leftCheek,all,1,34993,0.358,7.516,93.339,3.757,0.97
+rightCheek,exact,0,7917,0.146,2.046,81.394,3.228,
+rightCheek,exact,1,5984,0.317,6.049,93.015,2.834,1.007
+rightCheek,all,0,44637,0.145,2.016,77.261,3.821,
+rightCheek,all,1,31035,0.323,6.615,92.167,3.391,0.972

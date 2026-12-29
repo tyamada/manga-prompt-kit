@@ -1,0 +1,51 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>凪｜毛束の設計研究</title>
+<style>
+body{background:#10192a;color:#ecf2fc;font:15px/1.7 system-ui,sans-serif;margin:3vh auto;padding:0 4%;max-width:1120px}
+h1{font-size:clamp(20px,3vw,29px);margin:4px 0}small,p{color:#b8c8db}small{letter-spacing:.12em}
+main{display:grid;grid-template-columns:minmax(260px,1fr) 2fr;gap:25px}section,aside{background:#19263c;padding:18px;border-radius:16px}
+select,button{background:#243653;border:1px solid #647998;color:white;border-radius:6px;padding:7px;margin:3px 0;font:inherit}select,input[type=range]{width:100%;accent-color:#59e2cd}
+button{cursor:pointer}label{display:block;margin:12px 0}output{float:right;color:#64efda}svg{width:100%;height:54vh;display:block}b{color:#ffd483}em{color:#55e6cc;font-style:normal}
+@media(max-width:710px){main{grid-template-columns:1fr}aside{padding:12px}svg{height:44vh}}
+</style>
+<small>瀬尾凪　／　改訂58　　設計研究 v1</small>
+<h1>代表毛から毛束の輪郭を作る</h1>
+<p>「顔の左右往復」のメッシュから推定した断面を使った試作です。モデル本体は変更しません。</p>
+<main><aside><select id="strand" aria-label="毛束"></select><p id="note"></p>
+<label>時刻 <output id="sec"></output><input type="range" id="frame" min="0" max="192" value="46"></label>
+<div id="jump"></div>
+<label>代表毛の本数<select id="number"><option value="3">3本</option><option value="5">5本</option></select></label>
+<label>中間の膨らみ <output id="ratio"></output><input type="range" id="width" min="60" max="145" value="100"></label>
+<label>中間の左右移動 <output id="delta"></output><input type="range" id="bend" min="-25" max="25" value="0"></label>
+<label><input type="checkbox" id="samples" checked> 断面の測定点を表示</label><button id="reset">この束の初期案に戻す</button></aside>
+<section><div><b>● 中心の毛</b>　<em>● 両端の毛</em>　紫は内側の毛　白は輪郭案</div>
+<svg id="view" role="img" aria-label="左に代表毛、右に合成輪郭"></svg>
+<div id="status"></div><p>左が代表毛、右が輪郭案。表示倍率は束ごとに固定。3本と5本で両端は共通です。灰色の点は元の断面の端で、毛の実測位置ではありません。</p></section></main>
+<script src="samples.js"></script><script src="guide.js"></script><script>
+const el=id=>document.getElementById(id),sel=el('strand'),frame=el('frame')
+for(const id of Object.keys(scans).sort())sel.add(new Option(spec(id)[0]+'  /  '+id.slice(5),id))
+sel.value='Hair_ShortEar_L'
+function reset(){el('number').value=spec(sel.value)[1];el('width').value=100;el('bend').value=0;draw()}
+function draw(){
+ const id=sel.value,k=+frame.value,n=+el('number').value,b=+el('bend').value,w=+el('width').value
+ const {raw,paths}=build(id,k,n,w/100,b)
+ el('sec').textContent=(k/60).toFixed(3)+' 秒'
+ el('note').textContent=spec(id)[2]
+ el('ratio').textContent=w+'%'
+ el('delta').textContent=b+' px'
+ el('status').textContent=raw.length+' 断面　／　本体の不透明度 '+(scans[id][k][0]/10).toFixed(1)+'%　／　隠れた部分も表示'
+ const bounds=scans[id].flatMap(a=>[...a[1],...a[2]]),xx=bounds.flatMap(p=>[p[0]/10,p[4]/10]),yy=bounds.map(p=>p[3]/10)
+ const x=Math.min(...xx)-32,y=Math.min(...yy)-15,dx=Math.max(...xx)-x+32,dy=Math.max(...yy)-y+15
+ el('view').setAttribute('viewBox',[x,y,2*dx,dy].join(' '))
+ const unit=Math.max(dx*2/640,dy/480)
+ const path=p=>'M'+p[0]+spline(p).map(v=>' C'+v.slice(1).join(' ')).join('')
+ const line=(d,c,f='none',s=1.4)=>'<path d="'+d+'" stroke="'+c+'" fill="'+f+'" stroke-width="'+unit*s+'"/>'
+ const dots=el('samples').checked?raw.flatMap(r=>[0,4].map(i=>'<circle cx="'+r[i]+'" cy="'+r[i+1]+'" r="'+unit*1.6+'" fill="#a4b3cd"/>')).join(''):''
+ const outline=path(paths[0])+path([...paths.at(-1)].reverse()).replace('M',' L')+'Z'
+ el('view').innerHTML=dots+paths.slice(1,-1).map((p,i)=>line(path(p),i===(n-1)/2?'#ffd483':i===0||i===n-1?'#55e6cc':'#b494ef')).join('')+'<g transform="translate('+dx+' 0)">'+line(outline,'#ecf2fc','#53527b')+dots+'</g>'
+}
+for(const k of [-1,1,28,30,46,144,188]){
+ const btn=document.createElement('button');btn.textContent=k===-1?'前へ':k===1?'次へ':(k/60).toFixed(3)
+ btn.onclick=()=>{frame.value=k<2?+frame.value+k:k;draw()};el('jump').append(btn)
+}
+sel.onchange=reset;el('reset').onclick=reset;document.querySelectorAll('input,#number').forEach(v=>v.oninput=draw);reset()
+</script></html>

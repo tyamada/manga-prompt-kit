@@ -1,0 +1,72 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪　改訂76｜顔の左右往復</title>
+<style>
+body{margin:0 auto;max-width:1540px;background:#101b2a;color:#eaf1fa;font:16px/1.66 Meiryo,sans-serif;padding:2vw}
+h1{font-size:clamp(21px,2vw,30px);margin:0}header,nav,section{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+header{justify-content:space-between}a,strong{color:#82e8d0}p{margin:.66em 0}video{width:100%;display:block}
+button,select{font:inherit;color:inherit;background:#243951;border:1px solid #3b536d;border-radius:6px;padding:4px 12px;cursor:pointer}
+button:hover,button:focus-visible,#play{background:#89e6d4;color:#102339}
+input{accent-color:#89e6d4;flex:1;min-width:100px}output,span{font-variant-numeric:tabular-nums}
+article{flex:1;min-width:215px;background:#1b2c40;padding:12px 16px;border-radius:8px}
+span{display:block;color:#ffdb9c;font-size:20px}nav{margin:12px 0}small{color:#bfd1e1}
+</style>
+<header><h1>瀬尾凪　顔の左右往復　／　改訂76</h1><a href="intervals.csv">96区間</a><a href="prior-openings.csv">毛束間の7箇所</a><a href="tracked.csv">改訂75の5箇所</a><a href="common-jaw.csv">顎線の共通測定列</a><a href="background.png">背景別の比較</a><a href="README.md">検査記録</a><a href="evidence.png">部位別の比較</a></header>
+<p>左から正面原画、改訂75、改訂76。左の時刻は参照原画の時刻です。グラフをクリックするとその時刻へ移動します。</p>
+<video muted playsinline preload="auto" src="reference.mp4"></video>
+<nav><button id="play">再生</button><button onclick="go(k-1)">前へ</button><button onclick="go(k+1)">次へ</button>
+<select aria-label="速度"><option value=".25">¼速</option><option value=".5">½速</option><option value="1">等速</option></select>
+<input type="range" min="0" max="192" value="0" aria-label="時刻"><output></output></nav>
+<nav id="seek"></nav>
+<section><article>額の分け目の移動量<span></span></article><article>顎線の上下移動の中央値<span></span></article>
+<article>首幅　顎下<span></span></article><article>首幅　襟寄り<span></span></article></section><p id="detail" style="font-variant-numeric:tabular-nums"></p>
+<p><strong>時間ごとの変化</strong>　<select id="field" aria-label="グラフの項目"><option>分け目の移動量</option><option>顎線の上下移動</option><option>顎下の首幅</option><option>襟寄りの首幅</option><option>画面右の耳下の明暗変化（画素数）</option><option>顎先周辺の明暗変化（画素数）</option><option>分け目の横位置</option><option>分け目の縦位置</option><option>鼻の外周の明暗差（濃紺）</option><option>口の外周の明暗差（濃紺）</option><option>眉周辺の肌色不一致（画素数）</option><option>額の肌色不一致（画素数）</option><option>画面左の頬下の赤成分の平均誤差</option><option>分け目下部の肌色の幅（左向き用）</option><option>画面左の頬下の外縁の平均位置誤差</option></select>　<small style="color:#ffbd80">● 改訂75</small>　<small style="color:#82e8d0">● 改訂76</small>　<small>○ 同時刻の原画（位置・幅・外周の明暗差）</small></p>
+<svg id="graph" viewBox="0 0 1060 150" style="width:100%;background:#19283b;cursor:crosshair" aria-label="0秒から3.2秒までの測定値。クリックで移動"></svg>
+<p><small>位置と幅は拡大画像のpx。鼻と口は各パーツの外接矩形をまたぐ赤成分の差の合計。分け目下部の幅は0.833秒付近の比較に使用。移動量は直前の検査時点からの差。額は肌色が最初に横5px続く点を追跡するため、細い隙間の開閉も値に含まれます。縦位置は下向きが正です。白丸は原画がある35時点を示します。明暗変化は直前から赤成分が45を超えて変わった画素数です。耳下の測定範囲には短い横髪が含まれます。</small></p>
+<a href="reference.mp4">比較動画</a>　<a href="turn.mp4">全身表示</a>　<a href="lines.csv">各時点の測定値</a>　<a href="compare.csv">原画との差</a>　<a href="trajectory.csv">各コマの移動量と原画間の線形補間値</a>
+<script>
+const detail=DETAILS
+const data=METRICS
+const v=document.querySelector('video'),bar=document.querySelector('input'),speed=document.querySelector('select'),play=document.querySelector('#play'),out=document.querySelector('output'),cells=document.querySelectorAll('span')
+let k=0
+const graph=document.querySelector('#graph'),field=document.querySelector('#field'),same=TIMES
+function plot(){
+ const n=field.selectedIndex,lo=n===6?350:n===7?130:n===2||n===3?90:0,hi=n===6?550:n===7?180:n<4?[25,5,125,125][n]:Math.ceil(Math.max(...data.flatMap(r=>r[n]))/50)*50
+ const X=i=>52+5*i,Y=v=>122-104*(v-lo)/(hi-lo)
+ let s=''
+ for(let j=0;j<=5;j++){
+ const v=lo+j*(hi-lo)/5,y=Y(v)
+ s+='<path stroke="#39495f" d="M52 '+y+'h960"/><text fill="#c5d3e5" x="13" y="'+(y+4)+'">'+v+'</text>'
+ }
+ for(let j=0;j<=192;j+=24)s+='<text fill="#c5d3e5" x="'+X(j)+'" y="143" text-anchor="middle">'+(j/60).toFixed(1)+'</text>'
+ for(let j=0;j<2;j++)s+='<polyline fill="none" stroke="'+['#ffbd80','#82e8d0'][j]+'" stroke-width="2" points="'+data.map((r,i)=>X(i)+','+Y(r[n][j])).join(' ')+'"/>'
+ if([2,3,6,7,8,9,13].includes(n))for(let i of same)s+='<circle fill="none" stroke="#fff" cx="'+X(i)+'" cy="'+Y(data[i][n][2])+'" r="3"/>'
+ graph.innerHTML=s+'<path id="marker" d="M0 5v120" stroke="#fff" stroke-dasharray="4 3" transform="translate('+X(k)+' 0)"/>'
+}
+field.onchange=plot
+graph.onclick=e=>go(Math.round(((e.clientX-graph.getBoundingClientRect().left)*1060/graph.clientWidth-52)/5))
+plot()
+function show(i){
+ k=Math.min(192,Math.max(0,i))
+ bar.value=k;document.getElementById('marker').setAttribute('transform','translate('+(52+k*5)+' 0)')
+ out.value=(k/60).toFixed(3)+'秒　'+(k%2?'中間':'本コマ')+'　'+k+'/192'
+ const r=data[k]
+ const z=detail[k],pair=(a,b)=>a+" → "+b
+ document.querySelector("#detail").textContent="分け目の位置（横、縦）　"+pair(z[0],z[1])+"　　画面右の耳下の明暗変化　"+(k?pair(z[2],z[3])+" 画素":"—")+"　　顎の中央の暗線幅　"+pair(z[4],z[5])+" px"
+ cells.forEach((el,j)=>el.textContent=(k===0&&j<2)?'—':r[j][0]+' → '+r[j][1]+(j>=2?'　原画 '+r[j][2]:''))
+}
+function go(i){v.pause();show(i);v.currentTime=(k+.1)/60}
+function tick(){if(v.paused)return;show(Math.floor(v.currentTime*60));requestAnimationFrame(tick)}
+play.onclick=()=>{if(!v.paused)return v.pause();if(k>=192)go(0);v.playbackRate=+speed.value;v.play()}
+v.onplaying=()=>{play.textContent='停止';tick()}
+v.onpause=()=>play.textContent='再生'
+v.onended=()=>show(192)
+bar.oninput=()=>go(+bar.value)
+speed.onchange=()=>v.playbackRate=+speed.value
+for(const [i,label] of [[0,'待機'],[1,'鼻・口'],[33,'耳下'],[35,'頬'],[50,'分け目'],[55,'毛束'],[64,'頬'],[66,'分け目'],[67,'分け目'],[69,'額'],[97,'正面通過'],[102,'分け目'],[103,'分け目'],[104,'分け目'],[105,'分け目'],[115,'分け目'],[126,'頬'],[130,'露出'],[131,'分け目・顎'],[137,'額'],[140,'首'],[144,'襟'],[159,'耳下'],[163,'分け目'],[164,'分け目'],[185,'分け目'],[189,'復帰'],[190,'顎中央'],[191,'顎線・鼻・口'],[192,'待機']]){
+ const b=document.createElement('button')
+ b.textContent=label+' '+(i/60).toFixed(3)
+ b.onclick=()=>go(i)
+ document.getElementById('seek').append(b)
+}
+show(0)
+</script></html>

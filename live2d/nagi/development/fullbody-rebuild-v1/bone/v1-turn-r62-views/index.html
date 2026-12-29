@@ -1,0 +1,33 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪 ｜ 横髪と後ろ髪の立体比較</title>
+<style>
+body{background:#081525;color:#edf5ff;font:16px/1.6 Meiryo,sans-serif;max-width:1500px;margin:auto;padding:2vw}h1{font-size:clamp(21px,3vw,36px)}small,a,output{color:#8ce3d8}video,img{width:100%;display:block}button,select{font:inherit;color:white;background:#1a344b;padding:.35em .8em;border:none;border-radius:7px;margin:.2em;cursor:pointer}button:hover,button.on{background:#8ce3d8;color:#071829}input{width:100%;accent-color:#70dbca}section{border-top:1px solid #38526a;margin:2em 0;padding-top:1em}output{font-variant-numeric:tabular-nums}p{color:#bfd1e6}table{border-collapse:collapse;width:100%;text-align:center}td,th{padding:6px;border-bottom:1px solid #38526a}td:last-child{color:#ffbc6a}
+</style>
+<small>瀬尾 凪　 /　改訂62　形状の検証 v1</small>
+<h1>後ろ髪と長い横髪を立体で見る</h1>
+<p>最初の8秒は待機形状を一周。続く4秒は顔の動きに合わせて長い横髪の曲がり方を比較。奥行きは推定値です。</p>
+<video src="orbit.mp4" muted playsinline controls loop></video>
+<section><h2>8方向の待機原画と照合</h2><div id="views"></div><img id="picture" alt="待機原画と各毛束の投影"></section>
+<section><h2>顔の左右往復　97コマと中間96時点</h2>
+<video src="compare.mp4" id="movie" controls muted playsinline preload="auto"></video>
+<input id="bar" type="range" value="0" min="0" max="192" aria-label="時刻">
+<div id="keys"></div><output id="stamp"></output>
+<table><thead><tr><th>分割原画との面積一致率</th><th>固定</th><th>横髪変形</th><th>改訂62</th></tr></thead><tbody id="stats"></tbody></table>
+<p>分割原画は0.10秒ごとに最も近いものを使用。単独表示で見える補完面も集計に含みます。白は2群の重なりです。側面と背面では手前の束に隠れる部分も集計します。</p></section>
+<a href="README.md">検査方法と結果</a>　<a href="pieces.csv">38メッシュの投影</a>　<a href="motion.csv">原画比較</a>　<a href="whole.csv">毛先までの比較</a>
+<script src="data.js"></script><script>
+const el=x=>document.getElementById(x),v=el('movie'),bar=el('bar')
+function button(box,s,act){let b=document.createElement('button');b.textContent=s;b.onclick=act;el(box).append(b);return b}
+'front right45 right90 right135 back left135 left90 left45'.split(' ').forEach((n,i)=>{
+let b=button('views','正面 右前45° 右側面 右後ろ45° 後ろ 左後ろ45° 左側面 左前45°'.split(' ')[i],()=>{el('picture').src='views/'+n+'.png';for(let x of el('views').children)x.classList.toggle('on',x===b)})
+if(!i)b.click()})
+function show(k){bar.value=k;el('stamp').textContent=(k/60).toFixed(3)+' 秒　'+(k%2?'中間':'本コマ')+'　'+k+' / 192'
+el('stats').innerHTML=['後ろ髪','長い横髪'].map((t,i)=>'<tr><th>'+t+'</th>'+[0,2,4].map(j=>'<td>'+data[k][i+j].toFixed(2)+'%</td>').join('')+'</tr>').join('')}
+function seek(k){k=Math.max(0,Math.min(192,k));v.pause();v.currentTime=(k+.12)/60;show(k)}
+bar.oninput=()=>seek(+bar.value)
+button('keys','◀',()=>seek(+bar.value-1))
+for(let k of [0,46,96,144,190,192])button('keys',(k/60).toFixed(3)+'秒',()=>seek(k))
+button('keys','▶',()=>seek(+bar.value+1))
+v.onplay=function tick(){show(Math.min(192,Math.floor(v.currentTime*60)));if(!v.paused)requestAnimationFrame(tick)}
+v.onseeked=()=>show(Math.min(192,Math.floor(v.currentTime*60)));show(0)
+</script></html>
