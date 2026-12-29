@@ -1,6 +1,8 @@
 # 小坂こよみ 全身原画版 v3
 
-[分割PSD](source/koyomi-illustration-v3-parts.psd) · [Cubism編集データ](koyomi-illustration-v3.cmo3) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip.sha256) · [model3.json](runtime/koyomi-illustration-v3/koyomi-illustration-v3.model3.json)
+[分割PSD](source/koyomi-illustration-v3-parts.psd) · [Cubism編集データ](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/development/illustration-fullbody-v3/koyomi-illustration-v3.cmo3) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip.sha256) · [model3.json](runtime/koyomi-illustration-v3/koyomi-illustration-v3.model3.json)
+
+編集原本は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/development/illustration-fullbody-v3/README.md)に移行しました。Mac版Cubism Editor 5.3.05 FREE版でコピーを開いた際、全29メッシュの原画参照が自動復旧されました。FREE版の保存制限により、復旧後の保存と再読み込みは未検証です。原本のSHA-256は[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/SHA256SUMS)で確認できます。
 
 新公開元の改訂版（migration-r1）は、旧ZIP内の `LICENSE.md` を更新したものです。モデルとモーションは同じです。照合には改訂版のSHA-256を使用してください。
 

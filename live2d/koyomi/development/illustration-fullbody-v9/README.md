@@ -2,7 +2,9 @@
 
 開発版v8（`ce1a3c3be2dffbbeea9cdc668b0c0d91e93ae3d6`）を基に、説明で手のひらを返すときの指先の二重線を修正しました。二枚が同時に見えていた区間に途中形状を二枚描き足し、上を向いた手の線も整理しました。手は一枚ずつ表示し、腕の動きと袖口の位置、発話のカーブは引き継いでいます。
 
-[編集用CMO3](koyomi-illustration-v9.cmo3) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) · [ランタイム入口](runtime/koyomi-illustration-v9/koyomi-illustration-v9.model3.json) · [導入手順](runtime/koyomi-illustration-v9/INSTALL.md)
+[編集用CMO3](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/development/illustration-fullbody-v9/koyomi-illustration-v9.cmo3) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) · [ランタイム入口](runtime/koyomi-illustration-v9/koyomi-illustration-v9.model3.json) · [導入手順](runtime/koyomi-illustration-v9/INSTALL.md)
+
+編集原本は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/development/illustration-fullbody-v9/README.md)に移行しました。Mac版Cubism Editor 5.3.05 FREE版でコピーを開いた際、全37メッシュの原画参照が自動復旧されました。FREE版の保存制限により、復旧後の保存と再読み込みは未検証です。原本のSHA-256は[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/SHA256SUMS)で確認できます。
 
 新公開元の改訂版（migration-r1）は、旧ZIP内の `LICENSE.md` を更新したものです。モデルとモーションは同じです。照合には改訂版のSHA-256を使用してください。
 
