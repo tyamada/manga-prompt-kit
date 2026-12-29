@@ -7,7 +7,7 @@ v45を基に、画面右の横髪の内縁を、横を向くにつれて外へ�
 - [Cubism編集データ](source/koyomi-v46.cmo3)
 - [Viewer用モデル](runtime/koyomi.model3.json)
 
-101段階の向きと3通りの開閉で新たな表示面の反転は0件でした。v45との比較で、位置が変わる描画パーツは対象の横髪1点です。モーション・表情・髪の物理設定は同一です。[検証記録](verification/)
+101段階の向きと3通りの開閉で新たな表示面の反転は0件でした。v45との比較で、位置が変わる描画パーツは対象の横髪1点です。モーション・表情・髪の物理設定は同一です。[検証記録（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v46-side-hair-study/verification)
 
 確認動画の音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。映像と音声はViewerで同時に収録し、同じ時刻で切り出しました。再生環境で音声と組み合わせる方法は[採用音声Iの案内](../../audio/README.md)を参照してください。
 

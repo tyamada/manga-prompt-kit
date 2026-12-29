@@ -7,7 +7,7 @@ v46を基に、既存の肌パーツにv42の中間向きの輪郭を参照し�
 - [6表情の比較](preview/study-turn-six-expressions.jpg)
 - [Cubism編集データ](source/koyomi-v47.cmo3)
 - [実行用モデル](runtime/koyomi.model3.json)
-- [検証記録](verification/)
+- [検証記録（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v47-intermediate-contour-study/verification)
 
 45度では元の形を保ち、その先で中間の形を経由します。101段階の向きと3通りの開閉で新しい面の反転はありませんでした。モーション、6表情、髪の物理設定はv46と同一です。
 
