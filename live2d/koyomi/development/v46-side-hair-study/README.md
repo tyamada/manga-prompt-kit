@@ -3,7 +3,7 @@
 v45を基に、画面右の横髪の内縁を、横を向くにつれて外へ移動するよう調整しました。45度の位置で頂点の差はなく、既存の髪揺れ設定を保っています。右80度の鼻・顎・首の形状とv42中間向きリグの組み込みは制作中です。
 
 - [採用音声I・顔向き・開閉・6表情のViewer確認動画](preview/study-turn-30s.mp4)
-- [6表情の比較](preview/study-turn-six-expressions.jpg)
+- [6表情の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v46-side-hair-study/preview/study-turn-six-expressions.jpg)
 - [Cubism編集データ](source/koyomi-v46.cmo3)
 - [Viewer用モデル](runtime/koyomi.model3.json)
 

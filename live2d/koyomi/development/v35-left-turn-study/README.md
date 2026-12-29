@@ -2,15 +2,15 @@
 
 v34を基に左斜め向きの頭部・髪の追従を追加した開発版です。正面・右向きは保持し、音声同期・まばたき・口・6表情と一緒にViewerで確認しました。左側専用の鼻筋・遠い目・耳の細かな隠れ方は、右側v34より未完成です。左右80度までの完成横顔とは区別してください。
 
-![左向きの5段階](preview/smooth-left-comparison.jpg)
+![左向きの5段階](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/preview/smooth-left-comparison.jpg)
 
 [左右を行き来する音声付き30秒](preview/showcase-both-30s.mp4) · [無音版](preview/showcase-both-30s-silent.mp4) · [左向きの低速確認](preview/smooth-left-check.mp4)
 
-![左向きでの6表情](preview/profile-l45-six-expressions.jpg)
+![左向きでの6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/preview/profile-l45-six-expressions.jpg)
 
 [左斜め終点・音声付き30秒](preview/showcase-l45-30s.mp4) · [無音版](preview/showcase-l45-30s-silent.mp4)
 
-音声：**VOICEVOX:春日部つむぎ**。Viewerの実再生を録画しています。動画と音声を別々にずらす補正、収録後の音声差し替えは行っていません。待ち時間は映像と音声を一緒にカットしています。録画中は重い動画変換を止め、確認用Viewerを1画面だけ動かしました。測定結果は[連続向き](verification/both-video-verification.json)・[左終点](verification/l45-video-verification.json)に記録しています。今回の測定では、音声に対する口の遅れは左右の連続向き約0.020秒、左終点約0.012秒でした。30fpsの測定分解能は約0.033秒です。
+音声：**VOICEVOX:春日部つむぎ**。Viewerの実再生を録画しています。動画と音声を別々にずらす補正、収録後の音声差し替えは行っていません。待ち時間は映像と音声を一緒にカットしています。録画中は重い動画変換を止め、確認用Viewerを1画面だけ動かしました。測定結果は[連続向き](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/verification/both-video-verification.json)・[左終点](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/verification/l45-video-verification.json)に記録しています。今回の測定では、音声に対する口の遅れは左右の連続向き約0.020秒、左終点約0.012秒でした。30fpsの測定分解能は約0.033秒です。
 
 ## 変更内容と再生
 
@@ -27,9 +27,9 @@ v34を基に左斜め向きの頭部・髪の追従を追加した開発版で�
 
 ## 編集原本と確認範囲
 
-[CMO3編集原本](source/koyomi-v35.cmo3)と[37層PSD](source/koyomi-v35.psd)を同梱。PSD・テクスチャ・6表情・物理演算設定はv34と同一です。[保持の照合](source/v35-preservation.json)・[制作設定](source/rig-notes-v35.json)。
+[CMO3編集原本](source/koyomi-v35.cmo3)と[37層PSD](source/koyomi-v35.psd)を同梱。PSD・テクスチャ・6表情・物理演算設定はv34と同一です。[保持の照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/source/v35-preservation.json)・[制作設定](source/rig-notes-v35.json)。
 
-正面・右向き2,160条件ではv34との形状差が最大約0.019原画px、表示率差0です。完全な形状一致とは扱いません。左向き2,160条件で表示中の三角形の反転0。非表示状態の三角形には符号変化12件があり、表示中の形状とは区別して記録しています。[実行モデル検査](verification/core.json)。視線・表情・髪・口線の追加検査と、保存したCMO3からの再出力照合も同梱しています。
+正面・右向き2,160条件ではv34との形状差が最大約0.019原画px、表示率差0です。完全な形状一致とは扱いません。左向き2,160条件で表示中の三角形の反転0。非表示状態の三角形には符号変化12件があり、表示中の形状とは区別して記録しています。[実行モデル検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/verification/core.json)。視線・表情・髪・口線の追加検査と、保存したCMO3からの再出力照合も同梱しています。
 
 この版は左斜めの土台です。左側専用の鼻筋・遠い目・耳の隠れ方、左右80度の専用横顔、全身・手、VTube Studio追従は残作業です。安定版とReleasesはv31を維持します。
 

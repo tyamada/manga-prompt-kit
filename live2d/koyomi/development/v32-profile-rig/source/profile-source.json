@@ -46,6 +46,6 @@
     "3-way partition for display switching, not final independent hair/skin masks or strand physics",
     "Only right45 integrated. Left45/80 and right80 remain art candidates",
     "ParamProfileR45 0 and1 endpoints only; intermediate values crossfade overlapping heads and are not production-ready",
-    "Additional feature parent changes oblique feature geometry slightly: see motion-preservation.json"
+    "Additional feature parent changes oblique feature geometry slightly: see motion-preservation.json (https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v32-profile-rig/verification/motion-preservation.json)"
   ]
 }

@@ -8,8 +8,8 @@ v38のモデルへ、v37の右80度素材から分割した13パーツを追加�
 
 - [右80度で音声・開閉を確認、後半に既存6表情](preview/right80-voice-30s.mp4)／[無音版](preview/right80-voice-30s-silent.mp4)
 - [45度→80度の接続試行：二重輪郭が残る](preview/right80-turn-refined-30s.mp4)／[無音版](preview/right80-turn-refined-30s-silent.mp4)
-- [開眼・半眼・閉眼と口の途中形状](preview/blink-mouth-states.jpg)
-- [6表情](preview/right80-turn-refined-six-expressions.jpg)／[接続の未解決フレーム](preview/transition-known-issue.jpg)
+- [開眼・半眼・閉眼と口の途中形状](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v39-right80-continuous/preview/blink-mouth-states.jpg)
+- [6表情](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v39-right80-continuous/preview/right80-turn-refined-six-expressions.jpg)／[接続の未解決フレーム](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v39-right80-continuous/preview/transition-known-issue.jpg)
 
 音声：VOICEVOX:春日部つむぎ。採用音声Iの元データは変更していません。収録映像と音声を同じ時間だけ切り出し、音声単独の時間補正は行っていません。元音声との録音相関は約0.994です。この数値は口との遅延測定ではありません。
 
@@ -23,7 +23,7 @@ v38のモデルへ、v37の右80度素材から分割した13パーツを追加�
 
 45度と80度は顔・髪の投影が異なり、中間角度で輪郭や目・口が二重に見えます。表示率の調整だけでは自然な接続にならず、55〜70度の形状・隠れ方を作り直す必要があります。右80度専用の6表情は未完成です。既存6表情は正面〜45度側で保持しています。正面〜45度の既存37描画パーツは検証条件下でv38と頂点差1e-6未満。既存の補完4パーツはアトラスの格納密度が65%になっており、完全な画素同一ではありません。
 
-この版を安定版の置き換えや、自然な移行の完成確認として扱わないでください。[照合記録](verification/preservation.json)。
+この版を安定版の置き換えや、自然な移行の完成確認として扱わないでください。[照合記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v39-right80-continuous/verification/preservation.json)。
 
 ## 利用条件
 

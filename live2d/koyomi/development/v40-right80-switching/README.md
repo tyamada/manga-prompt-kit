@@ -8,10 +8,10 @@ v38の正面〜45度の顔立ち・採用音声I・既存6表情と、v39で改�
 
 - [45度→右80度の切り替え・音声・まばたき・口・後半の6表情](preview/right80-turn-30s.mp4)／[無音版](preview/right80-turn-30s-silent.mp4)
 - [右80度を保持した音声同期確認・後半の既存6表情](preview/right80-voice-30s.mp4)／[無音版](preview/right80-voice-30s-silent.mp4)
-- [4回の切り替え前後のフレーム](preview/transition-frames.jpg)／[6表情](preview/right80-turn-six-expressions.jpg)
-- [v39から保持した開閉形状](preview/blink-mouth-states.jpg)
+- [4回の切り替え前後のフレーム](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/preview/transition-frames.jpg)／[6表情](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/preview/right80-turn-six-expressions.jpg)
+- [v39から保持した開閉形状](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/preview/blink-mouth-states.jpg)
 
-音声：**VOICEVOX:春日部つむぎ**（採用音声I）。音声付き動画では、映像と音声を同じ時間だけ切り出しており、音声単独の時間補正はありません。口内面積と動作曲線を合わせた測定では、音声に対する口の差は約12ms（30fps・面積測定の限界あり）、肩4領域の移動は0pxでした。[同期の測定](verification/video-sync.json)。
+音声：**VOICEVOX:春日部つむぎ**（採用音声I）。音声付き動画では、映像と音声を同じ時間だけ切り出しており、音声単独の時間補正はありません。口内面積と動作曲線を合わせた測定では、音声に対する口の差は約12ms（30fps・面積測定の限界あり）、肩4領域の移動は0pxでした。[同期の測定](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/verification/video-sync.json)。
 
 ## 実行と編集
 
@@ -30,7 +30,7 @@ Viewerでは `Right80Turn` の `showcase-r80.motion3.json` を再生すると移
 
 ## 確認範囲と今後
 
-2本の確認モーションを各120Hz・3,601時点で照合し、従来側と右80度側の顔が同時に表示される状態・両方消える状態は0でした。[照合記録](verification/exclusive-timeline.json)。顔の既存37描画パーツはv38と頂点差1e-6未満、右80度の見える形状はv39と126通りの開閉・傾きで保持を確認。6表情JSON・髪物理JSON・口の動作曲線・採用音声Iも保持しました。[モデル保持の記録](verification/model-preservation.json)。
+2本の確認モーションを各120Hz・3,601時点で照合し、従来側と右80度側の顔が同時に表示される状態・両方消える状態は0でした。[照合記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/verification/exclusive-timeline.json)。顔の既存37描画パーツはv38と頂点差1e-6未満、右80度の見える形状はv39と126通りの開閉・傾きで保持を確認。6表情JSON・髪物理JSON・口の動作曲線・採用音声Iも保持しました。[モデル保持の記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/verification/model-preservation.json)。
 
 切り替え時には投影と口幅の変化が残ります。55〜70度の専用形状を作って全角度を連続変形させる作業、右80度専用6表情、全身・手・実際の顔追跡は今後の課題です。v39からの既存4補完パーツのアトラス密度65%は継続しています。
 

@@ -2,19 +2,19 @@
 
 v35の左右向きを基に、左向きで遠くなる目の幅、鼻筋側の隠れ方、耳を覆う髪を追加調整した開発版です。元の顔立ち・音声の発話曲線・6表情・毛束物理演算を保ちながら、Viewerで実再生を確認しました。
 
-![左向き5段階](preview/smooth-left-comparison.jpg)
+![左向き5段階](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/preview/smooth-left-comparison.jpg)
 
 [左右連続・音声付き30秒](preview/showcase-both-30s.mp4) · [無音版](preview/showcase-both-30s-silent.mp4) · [途中角度の低速確認](preview/smooth-left-check.mp4)
 
-![v35との比較](preview/v35-v36-left-comparison.jpg)
+![v35との比較](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/preview/v35-v36-left-comparison.jpg)
 
-![左向きの6表情](preview/profile-l45-six-expressions.jpg)
+![左向きの6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/preview/profile-l45-six-expressions.jpg)
 
 [左終点・音声付き30秒](preview/showcase-l45-30s.mp4) · [無音版](preview/showcase-l45-30s-silent.mp4)
 
-![閉眼と口の確認](preview/blink-mouth-check.jpg)
+![閉眼と口の確認](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/preview/blink-mouth-check.jpg)
 
-音声：**VOICEVOX:春日部つむぎ**。Viewerでの実再生を録画し、動画と音声を別々にずらす補正・収録後の音声差し替えは使っていません。待ち時間は映像と音声を一緒にカットしています。口の遅れは測定上、左右連続約0.008秒、左終点約0.014秒（30fpsの測定分解能は約0.033秒）。[連続向き](verification/both-video-verification.json)・[左終点](verification/l45-video-verification.json)。録画中はViewerを1画面だけ動かし、重い動画変換を止めています。
+音声：**VOICEVOX:春日部つむぎ**。Viewerでの実再生を録画し、動画と音声を別々にずらす補正・収録後の音声差し替えは使っていません。待ち時間は映像と音声を一緒にカットしています。口の遅れは測定上、左右連続約0.008秒、左終点約0.014秒（30fpsの測定分解能は約0.033秒）。[連続向き](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/verification/both-video-verification.json)・[左終点](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/verification/l45-video-verification.json)。録画中はViewerを1画面だけ動かし、重い動画変換を止めています。
 
 ## 調整内容
 
@@ -38,11 +38,11 @@ v35の左右向きを基に、左向きで遠くなる目の幅、鼻筋側の�
 
 [CMO3](source/koyomi-v36.cmo3)と[39層PSD](source/koyomi-v36.psd)を同梱。元の37層は画素・位置・表示状態を保持し、新しい2層は初期非表示です。正面のPSD合成画素はv35と同一。[原画の照合](source/left-overlap-source.json)・[設定記録](source/rig-notes-v36.json)。追加用2層PSDは `left-overlap-add.psd` です。
 
-正面・右向き2,160条件では、頂点数の変わらないパーツの最大形状差は約4.052原画px、表示率差0。元の30秒901フレームでは最大約0.353原画px、通常の正面は約0.046原画pxです。完全な形状一致とは扱いません。閉じ目は頂点数が変わるため点ごとの比較から除外し、画像の被覆と録画で確認しています。[形状照合](verification/motion-preservation.json)。
+正面・右向き2,160条件では、頂点数の変わらないパーツの最大形状差は約4.052原画px、表示率差0。元の30秒901フレームでは最大約0.353原画px、通常の正面は約0.046原画pxです。完全な形状一致とは扱いません。閉じ目は頂点数が変わるため点ごとの比較から除外し、画像の被覆と録画で確認しています。[形状照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/verification/motion-preservation.json)。
 
-左向き2,160条件と、表情・視線・髪1,620条件で表示中の三角形反転0。非表示状態の三角形の符号変化は96件で、表示中の形状と区別して記録。口切替は2,000条件で確認しました。[実行モデル](verification/core.json)・[組合せ検査](verification/invariants.json)。
+左向き2,160条件と、表情・視線・髪1,620条件で表示中の三角形反転0。非表示状態の三角形の符号変化は96件で、表示中の形状と区別して記録。口切替は2,000条件で確認しました。[実行モデル](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/verification/core.json)・[組合せ検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/verification/invariants.json)。
 
-追加素材は100%で空き領域へ配置。既存の見える画素と透明度は保持し、透明部分のRGBの変化は別記録しています。[アトラス照合](verification/atlas-preservation.json)。閉じ目の被覆では画素境界の丸めによる6画素が1テクスチャpx以内にあり、それを超える欠けは0。[閉じ目の検査](verification/closed-mesh-coverage.json)。保存した編集原本を開き直し、同一のMOC3・テクスチャ・物理JSONを再出力できることも確認しています。[再出力照合](verification/editor-roundtrip.json)。
+追加素材は100%で空き領域へ配置。既存の見える画素と透明度は保持し、透明部分のRGBの変化は別記録しています。[アトラス照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/verification/atlas-preservation.json)。閉じ目の被覆では画素境界の丸めによる6画素が1テクスチャpx以内にあり、それを超える欠けは0。[閉じ目の検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/verification/closed-mesh-coverage.json)。保存した編集原本を開き直し、同一のMOC3・テクスチャ・物理JSONを再出力できることも確認しています。[再出力照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/verification/editor-roundtrip.json)。
 
 左右80度の専用横顔、全身・手の演技、VTube Studio追従は残作業です。安定版とReleasesはv31を維持し、この版は開発版として追加しています。
 

@@ -2,13 +2,13 @@
 
 v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・幅、鼻筋側の目の隠れ方と耳が髪から出る範囲を調整した開発版です。頭部画像の切替は使いません。45度は作画上の目標で、実角度を測定したものではありません。
 
-![5段階の顔向き](preview/smooth-turn-comparison.jpg)
+![5段階の顔向き](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v34-depth-study/preview/smooth-turn-comparison.jpg)
 
 [音声付き・連続向き30秒](preview/showcase-turn-30s.mp4) · [無音版](preview/showcase-turn-30s-silent.mp4) · [途中角度の低速確認](preview/smooth-turn-check.mp4)
 
-![v33との右向き比較](preview/v33-v34-right-comparison.jpg)
+![v33との右向き比較](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v34-depth-study/preview/v33-v34-right-comparison.jpg)
 
-![右向きの6表情](preview/profile-r45-six-expressions.jpg)
+![右向きの6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v34-depth-study/preview/profile-r45-six-expressions.jpg)
 
 [音声付き・右向き終点30秒](preview/showcase-r45-30s.mp4) · [無音版](preview/showcase-r45-30s-silent.mp4)
 
@@ -39,7 +39,7 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 
 追加した覆いは135条件で形状反転0。肌の再配置ではUVが最大約0.45テクスチャpx調整され、肌のアトラスを再描画しています。他の既存素材の画素は保持しています。保存済みCMO3を開き直し、同一のMOC3・テクスチャを再現できることも確認しました。
 
-途中値を含む1,800条件で新たな三角形反転0、1,000段階の連続性、6表情と口の24条件、髪揺れ56条件を確認。口の切替は2,000条件で確認しました。[検証記録](verification/runtime.json)。
+途中値を含む1,800条件で新たな三角形反転0、1,000段階の連続性、6表情と口の24条件、髪揺れ56条件を確認。口の切替は2,000条件で確認しました。[検証記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v34-depth-study/verification/runtime.json)。
 
 ## 範囲と利用条件
 

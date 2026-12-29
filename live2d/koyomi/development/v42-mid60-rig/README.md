@@ -2,14 +2,14 @@
 
 v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動かせる単独モデルにしました。**向きは約60度の固定です。45度から80度への連続モーフ、および既存6表情・顔向き・髪揺れの統合は未完了です。** 約60度は作画上の呼称で、物理角度の計測値ではありません。通常配布[v38](../../README.md)と[v40](../v40-right80-switching/README.md)は保全しています。
 
-![開閉の確認](preview/blink-mouth-states.jpg)
+![開閉の確認](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/preview/blink-mouth-states.jpg)
 
 ## 確認動画
 
 - [採用音声I・まばたき・口の同期確認（30秒）](preview/mid60-voice-30s.mp4)／[無音版](preview/mid60-voice-30s-silent.mp4)
 - [目と口の低速開閉・途中形状（12秒・無音）](preview/mid60-states-12s.mp4)
 
-音声：**VOICEVOX:春日部つむぎ**。既存v40の両目開閉と口開閉の動作曲線3本を、時刻・値・補間ごと変更せず使用しました。音声は採用音声Iです。動画は映像と音声を同じ時間だけ切り出し、音声単独の同期補正はしていません。収録音声と原音の相関は0.996、口内面積と動作曲線から求めた音声に対する口の差は約12msでした。30fpsと面積測定による限界があります。[同期測定](verification/video-sync.json)・[収録記録](verification/audio-capture.json)。
+音声：**VOICEVOX:春日部つむぎ**。既存v40の両目開閉と口開閉の動作曲線3本を、時刻・値・補間ごと変更せず使用しました。音声は採用音声Iです。動画は映像と音声を同じ時間だけ切り出し、音声単独の同期補正はしていません。収録音声と原音の相関は0.996、口内面積と動作曲線から求めた音声に対する口の差は約12msでした。30fpsと面積測定による限界があります。[同期測定](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/verification/video-sync.json)・[収録記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/verification/audio-capture.json)。
 
 ## モデルと編集素材
 
@@ -20,7 +20,7 @@ v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動か�
 
 Viewerで `Mid60States` を再生すると低速開閉、`Mid60Voice` を再生すると音声に合わせた開閉を確認できます。公開モデルは無音です。単体WAVとSound参照は含めません。手元で音声を組み合わせる場合は[採用音声Iの案内](../../audio/README.md)を参照してください。
 
-原画内部の透明度と微小な独立画素は、元画像を保持した別コピーで調整しました。残した画素のRGBは変更していません。白目・虹彩の画像は固定し、変形する開口マスクで隠します。上下まぶたと閉じ線は別パーツです。両目の開度0で虹彩と開口の不透明度が0、専用閉じ線が1になること、途中形状で開口が単調に広がることを実行用Coreで確認しました。口内・舌・上下唇は一つのワープで開閉し、閉じ口が消えない厚さに調整しました。開閉中も頭部の頂点は変わりません。[検証記録](verification/core-verification.json)。
+原画内部の透明度と微小な独立画素は、元画像を保持した別コピーで調整しました。残した画素のRGBは変更していません。白目・虹彩の画像は固定し、変形する開口マスクで隠します。上下まぶたと閉じ線は別パーツです。両目の開度0で虹彩と開口の不透明度が0、専用閉じ線が1になること、途中形状で開口が単調に広がることを実行用Coreで確認しました。口内・舌・上下唇は一つのワープで開閉し、閉じ口が消えない厚さに調整しました。開閉中も頭部の頂点は変わりません。[検証記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/verification/core-verification.json)。
 
 ## 残る作業
 

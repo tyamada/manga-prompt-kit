@@ -2,7 +2,7 @@
 
 **これは原画と仮分割PSDの準備版です。Cubismへの組み込み、まばたき・口のリグ、連続モーフの実行確認は未完了です。実行モデルの完成版ではありません。** [v40の確認モデル](../v40-right80-switching/README.md)と[通常配布v38](../../README.md)は変更していません。
 
-![向きの比較](preview/angle-reference-sheet.jpg)
+![向きの比較](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v41-intermediate-art/preview/angle-reference-sheet.jpg)
 
 45度側と右80度側の間をつなぐため、遠い目と頬が少し見える中間原画候補Cを作成しました。「約60度」は作画上の呼称で、物理角度の計測値ではありません。髪留め1個・栗色のボブ・茶色の瞳・丸い顔立ちを参照しています。頭の大きさ・首位置・細部の顔立ちはモデルへ合わせる調整が必要です。
 
@@ -15,7 +15,7 @@
 - [仮分割した9枚のPNG（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v41-intermediate-art/source/right60-parts-draft)
 - [生成条件とプロンプト](source/generation-prompts.json)
 
-原画候補と下塗りは、既存画像を参照した画像生成で作成しました。分割では元の画素を抽出し、下塗りを別の非表示レイヤーに保管しています。通常の重ね合わせで原画を再構成したとき、PNGの差は0、PSDを開き直した差は色が最大1/255・透明度0でした。[検証記録](verification/source-check.json)。
+原画候補と下塗りは、既存画像を参照した画像生成で作成しました。分割では元の画素を抽出し、下塗りを別の非表示レイヤーに保管しています。通常の重ね合わせで原画を再構成したとき、PNGの差は0、PSDを開き直した差は色が最大1/255・透明度0でした。[検証記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v41-intermediate-art/verification/source-check.json)。
 
 ## 未完了事項
 

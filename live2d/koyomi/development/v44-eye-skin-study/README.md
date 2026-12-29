@@ -6,7 +6,7 @@
 
 - [向きの往復・採用音声I・開閉・6表情（30秒）](preview/study-turn-30s.mp4)／[無音版](preview/study-turn-30s-silent.mp4)
 - [中間向きの音声同期・6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
-- [向きの途中フレーム](preview/turn-states.jpg)／[6表情比較](preview/study-turn-six-expressions.jpg)
+- [向きの途中フレーム](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/preview/turn-states.jpg)／[6表情比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/preview/study-turn-six-expressions.jpg)
 - 編集原本：`source/koyomi-v44.cmo3`、実行モデル：`runtime/koyomi.model3.json`
 - [横向き用の肌のPNG（新公開元）](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/source/R44_SkinClean.png)・[読み込み用PSD](source/skin-clean-add.psd)
 - [編集箇所と残る作業](source/editing-notes.json)
@@ -17,13 +17,13 @@
 
 肌に描き込まれていた前髪の線を除いた下塗り画像を用意し、元の193頂点の肌を複製して適用しました。通常は元画像、横向きでは新画像を表示します。新画像が十分に表示されてから元画像を隠し、肌に穴が空かない順序にしています。肌の追加親枠で形状差が出た試行は不採用とし、元メッシュを復元したうえで透明度を直接設定しました。
 
-元の50パーツのUVとテクスチャ参照は完全一致、既存の参照画像領域の変更は0画素です。[画像参照の照合](verification/atlas-verification.json)。通常状態・正面〜45度・閉眼・開口・6表情の頂点位置はv38との差1e-6未満、101段階×3通りの開閉で新たな表示面の反転は0でした。[Core検証](verification/core-verification.json)。[肌と奥側の目の切り替え](verification/visibility-verification.json)。これらは右80度の作画・自然さの合格を意味しません。
+元の50パーツのUVとテクスチャ参照は完全一致、既存の参照画像領域の変更は0画素です。[画像参照の照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/verification/atlas-verification.json)。通常状態・正面〜45度・閉眼・開口・6表情の頂点位置はv38との差1e-6未満、101段階×3通りの開閉で新たな表示面の反転は0でした。[Core検証](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/verification/core-verification.json)。[肌と奥側の目の切り替え](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/verification/visibility-verification.json)。これらは右80度の作画・自然さの合格を意味しません。
 
 ## 再生と音声
 
 Viewerの `StudyTurn` は最初の約10秒で往復し、後半で中間形状の6表情を表示します。`StudyVoice` は中間形状を保持します。`ParamProfileR45=1`、`ParamProfileR80Visible=0` を保ち、`ParamProfileR80` を0〜1へ動かす試作です。値1を右80度の完成形として扱わないでください。
 
-**音声：VOICEVOX:春日部つむぎ**（採用音声I）。既存の目・口・表情・傾き・髪の動作曲線と6表情JSON・髪物理を保持しています。[動作曲線照合](verification/motion-preservation.json)。映像と音声を同じ時間だけ切り出し、音声単独の同期補正は行っていません。[録画の同期測定](verification/video-sync.json)。30fpsでの測定限界があります。
+**音声：VOICEVOX:春日部つむぎ**（採用音声I）。既存の目・口・表情・傾き・髪の動作曲線と6表情JSON・髪物理を保持しています。[動作曲線照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/verification/motion-preservation.json)。映像と音声を同じ時間だけ切り出し、音声単独の同期補正は行っていません。[録画の同期測定](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/verification/video-sync.json)。30fpsでの測定限界があります。
 
 公開モデルには単体WAVとSound参照を含めません。[音声の利用案内](../../audio/README.md)に従って各自の環境で組み合わせてください。個人パスが映る全画面・ウィンドウ録画、アプリ・SDKも公開物に含めません。
 

@@ -2,7 +2,7 @@
 
 **開発版です。安定配布のv31を置き換えるものではありません。** 右45度は作画上の目安で、パラメータ値から実角度を測定したものではありません。
 
-![右45度の6表情](preview/profile-r45-six-expressions.jpg)
+![右45度の6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v32-profile-rig/preview/profile-r45-six-expressions.jpg)
 
 [右45度・音声付き30秒](preview/showcase-r45-30s.mp4) · [右45度・無音](preview/showcase-r45-30s-silent.mp4) · [通常向き・音声付き30秒](preview/showcase-30s.mp4) · [通常向き・無音](preview/showcase-30s-silent.mp4)
 
@@ -32,7 +32,7 @@ v31の目・眉・口・閉眼線・笑顔目・視線・6表情を横顔へ配�
 
 通常360条件と横顔・途中値720条件で、表示中のパーツに新たな三角形の反転はなく、口開閉0.1以上では閉眼中も閉じ口線は非表示でした。非表示の閉眼パーツには縮退三角形の符号変化がありますが、表示中の反転とは区別して記録しています。
 
-動画から測った口の遅れは、通常約16ms、右45度約38ms（30fpsの測定誤差約33ms）。肩4領域の移動は両動画で0pxでした。これは口面積と曲線の対応による推定で、音素単位の一致を保証するものではありません。[実行確認記録](verification/runtime.json)と[形状差の記録](verification/motion-preservation.json)を参照してください。
+動画から測った口の遅れは、通常約16ms、右45度約38ms（30fpsの測定誤差約33ms）。肩4領域の移動は両動画で0pxでした。これは口面積と曲線の対応による推定で、音素単位の一致を保証するものではありません。[実行確認記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v32-profile-rig/verification/runtime.json)と[形状差の記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v32-profile-rig/verification/motion-preservation.json)を参照してください。
 
 ## 利用条件
 

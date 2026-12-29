@@ -2,16 +2,16 @@
 
 **制作途中の独立試作です。v36への接続や、自然なまばたき・音声同期・6表情が完成した80度モデルではありません。** v36の編集原本・実行モデル・発話データは変更していません。
 
-![Viewerの4状態](viewer-states.jpg)
+![Viewerの4状態](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v37-right80-study/viewer-states.jpg)
 
-[Viewer確認動画（無音）](right80-states-check.mp4)・[原画の4状態](right80-states.jpg)
+[Viewer確認動画（無音）](right80-states-check.mp4)・[原画の4状態](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v37-right80-study/right80-states.jpg)
 
 元の正面デザインを参照し、画面右へ大きく向いた頭部、顔の下塗り、閉眼・発話口を作成。後髪／顔・耳・首／前髪・髪留め／眉／開眼／閉じ口／閉眼／開き口の8層へ分けました。角度は作画上の目安で計測値ではありません。
 
 - [Cubism編集原本](source/koyomi-v37-right80-study.cmo3)
 - [8層PSD](source/koyomi-v37-right80-study.psd)
 - [実行用試作](runtime/koyomi-v37-right80-study.model3.json)
-- [素材の検査](source-verification.json)・[実行モデルの検査](runtime-verification.json)
+- [素材の検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v37-right80-study/source-verification.json)・[実行モデルの検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v37-right80-study/runtime-verification.json)
 
 Cubism Editorで取り込み、2048×2048の1枚へ100%で配置してMOC3を書き出しました。Viewerの`StateCheck`は通常→閉眼→発話口→閉眼＋発話口を各3秒表示します。これは0/1の終点だけを切り替える検査で、滑らかなまばたきの実演とは扱いません。
 

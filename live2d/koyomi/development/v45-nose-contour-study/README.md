@@ -3,7 +3,7 @@
 v44を基に、横向きの終点で肌の輪郭を作る4頂点を調整しました。45度とそこから少し進んだ位置までは同じ形を保ち、その先で少しずつ輪郭を変えます。右80度の顔としては鼻先が髪に隠れる部分があり、顎と首の形状調整、v42中間向きリグの統合が残っています。通常配布版はv38です。
 
 - [採用音声Iと顔向き・開閉・6表情の確認動画](preview/study-turn-30s.mp4)
-- [6表情の比較](preview/study-turn-six-expressions.jpg)
+- [6表情の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v45-nose-contour-study/preview/study-turn-six-expressions.jpg)
 - [Cubism編集データ](source/koyomi-v45.cmo3)
 - [Viewer用モデル](runtime/koyomi.model3.json)
 

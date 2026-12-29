@@ -1,6 +1,6 @@
 # 小坂こよみ v66 分割頭部の実行用試作
 
-[編集用CMO3](koyomi-v66-editor.cmo3) · [実行用モデル](runtime/koyomi-v65.model3.json) · [6状態の比較画像](runtime-check.jpg) · [Coreの確認結果](runtime-check.json)
+[編集用CMO3](koyomi-v66-editor.cmo3) · [実行用モデル](runtime/koyomi-v65.model3.json) · [6状態の比較画像](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v66-profile-runtime/runtime-check.jpg) · [Coreの確認結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v66-profile-runtime/runtime-check.json)
 
 v65から分割頭部3枚の描画順を499に調整し、Cubismでテクスチャアトラスに配置して書き出した。実行用ファイル名にはCubismで書き出した際の名前を使用している。
 

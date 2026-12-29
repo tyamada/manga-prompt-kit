@@ -33,7 +33,7 @@
 
 『ためし部』小坂こよみの**採用音声Iを反映したv38**です。確認済みv36の顔立ち・左右上下の顔向き・傾き・まばたき・口・6表情・髪揺れを保持しています。右80度の独立試作v37は統合していません。
 
-![6表情](preview/six-expressions.jpg)
+![6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/preview/six-expressions.jpg)
 
 [採用音声I付き30秒](preview/showcase-30s.mp4) · [無音版](preview/showcase-30s-silent.mp4) · [左斜め・音声付き](preview/showcase-l45-30s.mp4) · [左斜め・無音版](preview/showcase-l45-30s-silent.mp4)
 
@@ -51,11 +51,11 @@
 
 ## 確認した範囲
 
-![まばたきと口](preview/blink-mouth-check.jpg)
+![まばたきと口](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/preview/blink-mouth-check.jpg)
 
-口と音声の測定差は左右連続・左斜めとも約0.012秒（30fpsの1フレーム約0.033秒以内）。肩4領域の移動0px。採用Iの録音との相関は0.997／0.994。[連続シーン検査](verification/both-video-verification.json)・[左斜め検査](verification/l45-video-verification.json)。
+口と音声の測定差は左右連続・左斜めとも約0.012秒（30fpsの1フレーム約0.033秒以内）。肩4領域の移動0px。採用Iの録音との相関は0.997／0.994。[連続シーン検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/verification/both-video-verification.json)・[左斜め検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/verification/l45-video-verification.json)。
 
-採用Iは元の音声と音素長・間・総サンプル数が同一で、既存の動作曲線を維持しました。アトラス配置済みの確認済み編集原本から再出力し、MOC3・PNG・物理JSONの完全一致も確認しています。[編集原本の再出力](verification/editor-roundtrip.json)・[採用と保持の記録](verification/v38-adoption.json)。測定には録画フレーム間隔などの限界があります。
+採用Iは元の音声と音素長・間・総サンプル数が同一で、既存の動作曲線を維持しました。アトラス配置済みの確認済み編集原本から再出力し、MOC3・PNG・物理JSONの完全一致も確認しています。[編集原本の再出力](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/verification/editor-roundtrip.json)・[採用と保持の記録](verification/v38-adoption.json)。測定には録画フレーム間隔などの限界があります。
 
 45度は作画上の目安で、物理角度の計測値ではありません。80度への移行と同角度での自然な開閉・6表情、全身・手・VTube Studio追従は残作業です。旧版はリポジトリ履歴と過去Releasesに保持しています。
 

@@ -2,11 +2,11 @@
 
 v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の切替を作り直した検証版です。**同じ原画を連続して変形し、頭部画像の半透明切替を使いません。** 右45度は作画上の目標で、実際の角度を測定したものではありません。
 
-![連続右向きの5段階](preview/smooth-turn-comparison.jpg)
+![連続右向きの5段階](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v33-smooth-turn/preview/smooth-turn-comparison.jpg)
 
 [音声付き・連続右向き30秒](preview/showcase-turn-30s.mp4) · [同じ動画の無音版](preview/showcase-turn-30s-silent.mp4) · [途中の口・閉眼を低速確認](preview/smooth-turn-check.mp4)
 
-![右向きの6表情](preview/profile-r45-six-expressions.jpg)
+![右向きの6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v33-smooth-turn/preview/profile-r45-six-expressions.jpg)
 
 [音声付き・右向き終点の6表情30秒](preview/showcase-r45-30s.mp4) · [終点の無音版](preview/showcase-r45-30s-silent.mp4)
 
@@ -39,7 +39,7 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 
 途中値を含む1,800条件で表示中パーツの新たな三角形反転は0。0〜1を1,000段階に分けた検査でも形状は連続し、表示率は変わりません。口開閉0.1以上では閉眼中も閉じ口線は非表示です。6表情と口の24条件、髪揺れ56条件も確認しています。
 
-音声付き2動画では口の遅れをいずれも約16msと推定しました（30fps測定の誤差約33ms）。肩4領域の移動は0pxでした。口面積と曲線の対応による推定で、音素単位の一致を保証するものではありません。[実行記録](verification/runtime.json)と[元のモーションの比較](verification/motion-preservation.json)を参照してください。
+音声付き2動画では口の遅れをいずれも約16msと推定しました（30fps測定の誤差約33ms）。肩4領域の移動は0pxでした。口面積と曲線の対応による推定で、音素単位の一致を保証するものではありません。[実行記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v33-smooth-turn/verification/runtime.json)と[元のモーションの比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v33-smooth-turn/verification/motion-preservation.json)を参照してください。
 
 この版は正面原画を使った右斜め向きの連続変形です。専用の鼻・耳・遠い目の隠れ方まで完成させた横顔輪郭、左向き・80度、VTube Studio追従、全身・手の演技は別の残作業です。v32の専用原画・固定角度試作と、安定配布v31は保全しています。
 
@@ -49,4 +49,4 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 
 ## 編集原本の保存差の修正（2026-11-24）
 
-公開当初のCMO3が最終の実行モデルより前の保存状態だったため、最終編集状態へ更新しました。開き直して書き出したMOC3・テクスチャが、確認済みv33とバイト単位で一致しています。実行モデルと確認動画は変更していません。[照合記録](verification/editor-recovery.json)。
+公開当初のCMO3が最終の実行モデルより前の保存状態だったため、最終編集状態へ更新しました。開き直して書き出したMOC3・テクスチャが、確認済みv33とバイト単位で一致しています。実行モデルと確認動画は変更していません。[照合記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v33-smooth-turn/verification/editor-recovery.json)。
