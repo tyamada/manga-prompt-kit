@@ -1,0 +1,48 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪　素体原画｜8方向</title>
+<style>
+*{box-sizing:border-box}body{background:#f1f3f6;color:#182b44;font:15px/1.6 system-ui,sans-serif;margin:0}main{max-width:1340px;padding:18px;margin:auto}h1{font-size:22px;margin:0}header,nav,section{display:flex;align-items:center;flex-wrap:wrap;gap:8px}header{justify-content:space-between}nav{margin:14px 0}button,select{font:inherit;color:inherit;border:1px solid #bfcbd5;background:white;border-radius:7px;padding:5px 12px;cursor:pointer}button.on{background:#194d62;color:white}a{color:#07566a}label{margin-left:10px}input{accent-color:teal}article{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}figure{margin:0;background:white;border-radius:10px;overflow:hidden;position:relative;text-align:center}figure span{background:#f3f7fb;padding:2px 7px;border-radius:5px;position:absolute;left:8px;top:7px;font-size:13px;font-weight:bold}svg{width:100%;max-height:40vh;display:block}p{color:#48596a;margin:8px 0}article.big{grid-template-columns:repeat(2,1fr)}article.big svg{max-height:none}figure:hover{box-shadow:0 0 0 2px #36897e}@media(max-width:750px){article{grid-template-columns:1fr 1fr}article.big{grid-template-columns:1fr}main{padding:10px}figure span{font-size:11px}}
+</style>
+<main><header><h1>瀬尾凪　素体原画　／　8方向</h1><div><a href="../front-v1/index.html">正面の部位色</a>　<a href="manifest.csv">全344枚の一覧</a></div></header>
+<nav id="nav"></nav><section><button id="prev">前</button><select id="time" aria-label="動作点"></select><button id="next">次</button>
+<label><input type="checkbox" id="bone">関節・軸</label><label><input type="checkbox" id="seam">接続範囲</label><label><input type="checkbox" id="zoom">拡大</label></section>
+<p id="note"></p><article id="gallery"></article>
+<p>向きは画面基準。本人右が青袖・青緑の脚、本人左が朱袖・紫の脚です。画像を選ぶと透過PNGが開きます。</p>
+<p>白丸は支点、緑は補助点、灰色は末端、黄色は仮の接続範囲。ガイドは共通骨格v6の投影で、隠れた側も表示します。あいさつの1.567秒は作画上で指を開いたため軸との差があります。</p>
+</main><script src="data.js"></script>
+<script>
+const el=k=>document.getElementById(k),time=el('time'),nav=el('nav')
+let mode='idle'
+function show(){
+ const f=poses[mode].frames[+time.value]
+ el('gallery').className=el('zoom').checked?'big':''
+ el('note').textContent=mode==='idle'?'待機原画　992 × 1586 px　／　関節位置は比較用の推定です。':'動作確認用の3D投影原画　640 × 1024 px　／　30 fpsのモーション内時刻'
+ el('gallery').innerHTML=f.paths.map((path,i)=>{
+ let ang=i*Math.PI/4,k=930/169
+ let p=f.points.map(([x,y,z])=>[320+k*(-Math.cos(ang)*x+Math.sin(ang)*z),981-k*y])
+ let areas='',lines='',dots=''
+ joints.forEach(([name,parent,,,type,r],j)=>{
+ const [x,y]=p[j],u=joints.findIndex(a=>a[0]===parent),small=r==='1.65'||name.includes('Tip')
+ if(el('seam').checked&&+r)areas+='<circle cx="'+x+'" cy="'+y+'" r="'+r+'" fill="#ffd400" fill-opacity=".44" stroke="#b67b00"/>'
+ if(!el('bone').checked)return
+ if(u>=0&&!/pronation|Floor/.test(name))lines+='<line x1="'+x+'" y1="'+y+'" x2="'+p[u][0]+'" y2="'+p[u][1]+'" stroke="'+(name.endsWith('.R')?'#024b84':name.endsWith('.L')?'#ae3224':'#412065')+'" stroke-width="'+(small?.9:2.4)+'"/>'
+ dots+='<circle cx="'+x+'" cy="'+y+'" r="'+(small?1:3.4)+'" stroke="#182539" fill="'+({pivot:'white',helper:'#35e3c4',landmark:'#abc0d6'})[type]+'"><title>'+name+'</title></circle>'
+ })
+ return '<figure><a href="'+path+'"><span>'+labels[i]+'</span><svg viewBox="0 0 640 1024" aria-label="'+labels[i]+'"><image href="'+path+'" width="640" height="1024" preserveAspectRatio="none"/>'+areas+lines+dots+'</svg></a></figure>'
+ }).join('')
+}
+function setMode(m){
+ mode=m
+ const list=poses[m].frames
+ time.innerHTML=list.map(({t},i)=>'<option value="'+i+'">'+(t/30).toFixed(3)+' 秒　F'+t+'</option>').join('')
+ time.value=list.findIndex(f=>f.t===({idle:0,wave:47,explain:25,bow:40,shift:28,turn:72,mouth:28})[m])
+ for(let b of nav.children)b.className=b.value===m?'on':''
+ el('prev').disabled=el('next').disabled=list.length===1
+ show()
+}
+for(const [id,d] of Object.entries(poses)){let b=document.createElement('button');b.textContent=d.name;b.value=id;b.onclick=()=>setMode(id);nav.append(b)}
+for(let k of ['bone','seam','zoom','time'])el(k).onchange=show
+function step(v){time.selectedIndex=(time.selectedIndex+v+time.length)%time.length;show()}
+el('prev').onclick=()=>step(-1);el('next').onclick=()=>step(1)
+setMode('idle')
+</script></html>
