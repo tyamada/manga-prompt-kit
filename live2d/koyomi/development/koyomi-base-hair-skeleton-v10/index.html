@@ -1,0 +1,115 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>こよみ｜回転と交差の検証</title>
+<style>
+body{background:#f5f5fa;color:#29243e;font:14px system-ui;margin:3% auto;max-width:1080px;padding:0 16px}h1{font-size:24px;margin:6px 0 16px}small{letter-spacing:3px;color:#7758a1}button,select{border:1px solid #d3cce3;border-radius:8px;padding:8px 12px;color:inherit;background:white;font:inherit;cursor:pointer}button:hover,button:first-child{background:#503c75;color:white}section{display:grid;grid-template-columns:3fr 2fr;gap:14px}article{background:white;border-radius:16px;padding:16px;min-width:0}canvas{width:100%;background:linear-gradient(white,#f9f8fc);border-radius:12px}nav{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:12px 0}input{flex:auto;accent-color:#7453ac}p{line-height:1.7}strong{font-size:19px}#rows{max-height:250px;overflow:auto}#rows button{margin:3px;background:#f4effb;color:#43316a;font-size:13px}#rows .on{background:#bb2653;color:white}footer{color:#605673;line-height:1.8;margin-top:14px}@media(max-width:680px){section{display:block}article{margin-bottom:10px}}
+</style><small>KOYOMI　 /　 HAIR　10</small><h1>小坂こよみ　回転と交差の検証</h1>
+<nav><button id="play">再生</button><button id="prev">−1</button><button id="next">＋1</button><input id="time" type="range" min="0" max="1439" value="1080"><strong id="deg"></strong><select id="speed"><option value="1">等速</option><option value=".25">¼速</option></select></nav>
+<section><article><nav><select id="lock"></select><button id="root">B1 接続</button><button id="problem">B4・B6</button><button id="b6">B6 奥行き 225°</button><button id="lr">F1・LR1</button><button id="pair5">B5・B6</button><button id="pair7">B6・B7</button><label><input type="checkbox" id="all">全束</label></nav><canvas id="cv" width="960" height="800"></canvas>
+<nav>視点<input type="range" id="view" min="-180" max="180" value="0"><button id="reset">正対</button></nav>
+緑は頭皮の固定点、橙はB1の支持節。赤い面は選択した交差の一例。</article>
+<article><strong>120 Hz の一周回転</strong><p>最大移動量　<b>2.625 px</b><br>最大二階差分　<b>0.0819 px</b><br>B4・B6、B5・B6、B6・B7、肩上げ時のF1・LR1 は各0件<br>原画 1,179 点・固定長 168 節　誤差 0.001 px 未満</p>
+<hr><nav><select id="lift"><option value="0">肩を下げる</option><option value="1">肩上げ・前後傾</option><option value="2">肩の上げ下げ 1往復</option><option value="3">肩の上げ下げ 2往復</option></select><b id="cnt"></b></nav>
+<div id="rows"></div><p id="detail"></p>
+<p>交差の組を選ぶと該当する2面を強調します。肩上げではLR1の姿勢も変わります。B6の追加面は225°専用です。</p></article></section>
+<footer>検査は0.25°刻み。原画の追加輪郭は該当角度のみ表示します。奥行きと衣服形状は推定値です。面の交差と完成画面での見え方は異なります。</footer>
+<script src="viewer.js"></script><script>
+const $=id=>document.getElementById(id),xyz=new Float32Array(Uint8Array.from(atob(D.xyz),c=>c.charCodeAt(0)).buffer)
+const back=new Float32Array(Uint8Array.from(atob(D.back),c=>c.charCodeAt(0)).buffer)
+const unpack=x=>new Float32Array(Uint8Array.from(atob(x),c=>c.charCodeAt(0)).buffer),local=unpack(D.local),offset=unpack(D.offset)
+const add=(a,b)=>a.map((x,i)=>x+b[i]),sub=(a,b)=>a.map((x,i)=>x-b[i]),mul=(a,k)=>a.map(x=>x*k),mix=(a,b,t)=>add(mul(a,1-t),mul(b,t)),len=a=>Math.hypot(...a),unit=a=>mul(a,1/(len(a)||1))
+const ctx=$('cv').getContext('2d'),pi=Math.PI
+let chosen=null,playing=false,start,base
+D.names.slice(0,21).forEach((n,j)=>$('lock').add(new Option(n,j)))
+$('lock').value=13
+function draw(){
+ let f=+$('time').value,j=+$('lock').value,mode=+$('lift').value,y=f*pi/720,l=mode<2?mode:((1-Math.cos((mode-1)*y))/2)**(mode==2?1:1.4),ang=y+ +$('view').value*pi/180,p=l*32*pi/180*Math.sin(2*y)
+ $('deg').textContent=(f/4).toFixed(2)+'°'
+ let rows=mode>1?[]:D.records[f].filter(r=>!(r[1]==22||r[0]==9||r[1]==9)||r[4]==l)
+ $('cnt').textContent=mode>1?'肩の高さ '+Math.round(100*l)+'%':rows.length+' 組'
+ if(!rows.includes(chosen))chosen=null
+ $('rows').replaceChildren()
+ for(let r of rows){
+  let el=document.createElement('button');el.textContent=r.slice(0,2).map(v=>D.names[v].replace('scalp','頭皮').replace('shoulders_collar','肩・襟')).join(' × ')
+  if(r==chosen)el.className='on'
+  el.onclick=()=>{pause();chosen=r;$('lock').value=r[0];draw()};$('rows').append(el)
+ }
+ $('detail').textContent=chosen?'三角形番号　'+chosen[2]+' / '+chosen[3]:'選択中の毛束　'+D.names[j]
+ const project=([x,h,z])=>[480+2.03*(x*Math.cos(ang)-z*Math.sin(ang)),340-2.03*h]
+ const inv=([x,h,z])=>{let t=z*Math.cos(p)-h*Math.sin(p);return [x*Math.cos(y)+t*Math.sin(y),h*Math.cos(p)+z*Math.sin(p),t*Math.cos(y)-x*Math.sin(y)]}
+ ctx.clearRect(0,0,960,800)
+ function line(ps,color,w,fill=false){
+  ctx.beginPath();ps.forEach((pt,i)=>ctx[i?'lineTo':'moveTo'](...project(pt)))
+  if(fill){ctx.closePath();ctx.fillStyle=color;ctx.fill()}
+  ctx.lineWidth=w;ctx.strokeStyle=color;ctx.stroke()
+ }
+ for(let i=1;i<2881;i+=144){let ring=D.skin.slice(i,i+48);line([...ring,ring[0]],'#d9d5e5',1.6)}
+ for(let i=1;i<=48;i+=3)line(Array.from({length:60},(_,k)=>D.skin[i+48*k]),'#dedbe9',1)
+ if(mode>1)$('detail').textContent='連続試験の交差一覧は ramp.csv に収録。通常・肩上げの固定姿勢に戻すと面を選べます。'
+ let coat=mode<2?D.coat[l]:D.coat[0].map((tri,i)=>tri.map((pt,k)=>mix(pt,D.coat[1][i][k],l)));for(let i=0;i<coat.length;i+=2)line(coat[i].map(inv),'#ccc6d885',1)
+ const faces={21:i=>D.faces[i].map(v=>D.skin[v]),22:i=>coat[i].map(inv)}
+ for(let k of new Set([...($('all').checked?Array.from({length:21},(_,i)=>i):[]),j,...(j==9?[0]:[16,17,19].includes(j)?[18]:[]),...(chosen?chosen.slice(0,2):[])])){
+  if(k>=21)continue
+  let pts=[],axis=[],tris=[]
+  for(let i=0;i<=8;i++){
+   const at=t=>{let a=((t%720)*189+k*9+i)*3;return Array.from(xyz.subarray(a,a+3))}
+   pts.push(mix(at(f>>1),at((f>>1)+1),f%2/2))
+   axis.push(i?add(axis[i-1],mul(unit(sub(pts[i],pts[i-1])),D.rest[k][i-1])):pts[i])
+  }
+  const swing=(pt,w)=>{
+   let [a,b,z]=sub(pt,axis[1]),weight=Math.exp(-((Math.min(f,1440-f)/185)**4)),u=w*D.lift[f]*(1-(1-l)**3*(1-weight)-weight*(1-l)**6.5),c=Math.cos(u),s=Math.sin(u),d=-.8*a+.6*z,m=(c-1)*d-b*s
+   return add(axis[1],[a-.8*m,b*c+d*s,z+.6*m])
+  }
+  function strip(extra,id){
+   let prev
+   for(let b=0;b<33;b++){
+    let u=Math.min(7,b>>2),mid=mix(axis[u],axis[u+1],b/4-u)
+    const sides=i=>{
+      let a=Math.floor(f/180),at=t=>D.angleOffsets[t%8][k][i][b],d=extra?extra[i][b]:mix(at(a),at(a+1),f/180-a)
+      return extra?invFlat(d[0],d[1],mid[0]*Math.sin(y)+mid[2]*Math.cos(y)):add(mid,invFlat(...d,0))
+    }
+    function invFlat(x,h,z){return [x*Math.cos(y)+z*Math.sin(y),h,z*Math.cos(y)-x*Math.sin(y)]}
+    let a=sides(0),c=sides(1),dir=sub(a,c)
+    if(b==0||b==32){let save=b;b=b==0?1:31;dir=sub(sides(0),sides(1));b=save}
+    let d=mul(unit(dir),.625),cur=[add(a,d),mix(a,c,.5),sub(c,d)]
+    if(extra)cur=D.newPatches[id][b]
+    else if(k===18){let offset=3*(f*33+b);cur=cur.map(pt=>add(pt,back.subarray(offset,offset+3)))}
+    else if(k===9&&l){let g=Math.min(1,b/8);cur=cur.map(pt=>swing(pt,g*g*(3-2*g)))}
+    if(!extra){
+      let start=(f*21+k)*3,delta=Array.from(offset.subarray(start,start+3))
+      if(k===0||k===19){start=((f*2+(k===19?1:0))*33+b)*3;delta=add(delta,local.subarray(start,start+3))}
+      cur=cur.map(pt=>add(pt,delta))
+    }
+    if(prev)for(let m=0;m<2;m++){
+     let x=prev[m],z=cur[m],s=prev[m+1],t=cur[m+1]
+     tris.push([x,z,s],[z,t,s]);line([x,z,t,s],D.colors[D.names[k]]+'72',1,true)
+    }
+    prev=cur
+   }
+  }
+  strip();D.patches.forEach(([a,n,e],id)=>{if(a*180==f&&n==k)strip(e,id)})
+  if(k===9&&l)axis=axis.map((pt,i)=>i<2?pt:swing(pt,1))
+  faces[k]=i=>tris[i];line(axis,k==j?'#32234a':'#53406455',k==j?3:1)
+  if(k==13){
+   let a=mul(faces[21](3960).reduce(add),1/3),b=axis[0],u=unit(sub(b,a)),bend=unit(sub([0,1,0],mul(u,u[1]))),h=add(mix(a,b,.5),mul(bend,Math.sqrt(39**2-(len(sub(a,b))/2)**2)))
+   line([a,h,b],'#ee9229',7)
+   for(let v of [a,h,b]){ctx.beginPath();ctx.arc(...project(v),9,0,2*pi);ctx.fillStyle=v==a?'#008377':v==h?'#ee9229':'#342242';ctx.fill()}
+  }
+ }
+ if(chosen)for(let r=0;r<2;r++)line(faces[chosen[r]](chosen[r+2]),'#ec1849bd',5,true)
+}
+function pause(){playing=false;$('play').textContent='再生'}
+function set(f,j){pause();chosen=null;$('time').value=(f+1440)%1440;if(j!=null)$('lock').value=j;draw()}
+$('prev').onclick=()=>set(+$('time').value-1);$('next').onclick=()=>set(+$('time').value+1)
+$('reset').onclick=()=>{$('view').value=0;draw()}
+$('root').onclick=()=>{$('view').value=120;$('all').checked=false;set(1080,13)}
+function focusLock(l,f,j,angle){$('lift').value=l;$('view').value=angle;$('all').checked=false;set(f,j)}
+$('problem').onclick=()=>focusLock(0,1260,16,60)
+$('b6').onclick=()=>focusLock(0,900,18,35)
+$('lr').onclick=()=>focusLock(1,1200,9,-30)
+$('pair5').onclick=()=>focusLock(0,850,17,30)
+$('pair7').onclick=()=>focusLock(0,350,19,30)
+for(let id of ['time','lock','lift','all','speed'])$(id).oninput=()=>set(+$('time').value)
+$('view').oninput=draw
+$('play').onclick=()=>{if(playing)return pause();chosen=null;playing=true;start=performance.now();base=+$('time').value;$('play').textContent='停止';requestAnimationFrame(tick)}
+function tick(t){if(!playing)return;$('time').value=(base+Math.floor((t-start)*.24*+$('speed').value))%1440;draw();requestAnimationFrame(tick)}
+focusLock(0,850,17,30)
+</script></html>
