@@ -688,23 +688,11 @@ VTube Studio用開発版 v4は、SDK 5.0対応です。左右の眉と胴体X・
 
 ## 折原すみれLive2Dモデル
 
-> **折原すみれの公開先が変わりました。** [紹介映像と配布](https://tyamada.github.io/sumire-live2d/) · [新しいリポジトリ](https://github.com/tyamada/sumire-live2d)
-> このページでは移行前の資料と旧リンクを引き続き参照できます。
+折原すみれのモデル配布、紹介映像、検証資料は新しい公開先に移行しました。[GitHub Pages](https://tyamada.github.io/sumire-live2d/) · [リポジトリ](https://github.com/tyamada/sumire-live2d) · [制作依頼原文](https://github.com/tyamada/sumire-live2d/blob/main/handoff-prompts.md)
 
-**新規全身モデル v1** · [音声付き動作紹介（26.3秒）](https://tyamada.github.io/manga-prompt-kit/#sumire-independent-fullbody-v1-introduction) · [MP4](live2d/sumire/development/independent-fullbody-v1/preview/sumire-independent-fullbody-v1-introduction.mp4) · [VTube Studio用モデルZIP（SDK 5.0）](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/sumire/development/independent-fullbody-v1/sumire-independent-fullbody-v1-sdk50.zip) · [YouTubeで視聴](https://www.youtube.com/watch?v=V6-wctwDzqw) · [台本と実機検証](live2d/sumire/development/independent-fullbody-v1/README.md)
+[新規全身モデル v1の紹介](https://tyamada.github.io/sumire-live2d/#sumire-independent-fullbody-v1-introduction) · [全身原画版 v14の紹介](https://tyamada.github.io/sumire-live2d/#sumire-v14-motion-showcase) · [VTube Studio用開発版 v12の検証](https://tyamada.github.io/sumire-live2d/#sumire-v12-tracking) · [v12の音声付き紹介](https://tyamada.github.io/sumire-live2d/#sumire-v12-introduction) · [v11・v12の比較試写](https://tyamada.github.io/sumire-live2d/#sumire-v12-comparison)
 
-**全身原画版 v14** · [VTube Studio用モデルZIP（SDK 5.0）](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/sumire/development/illustration-fullbody-v14/sumire-illustration-v14-sdk50.zip) · [音声付き動作紹介（21.8秒）](https://tyamada.github.io/manga-prompt-kit/#sumire-v14-motion-showcase) · [MP4](live2d/sumire/development/illustration-fullbody-v14-motion-showcase/sumire-v14-motion-showcase.mp4) · [YouTubeで視聴](https://www.youtube.com/watch?v=OaK0H5299e0) · [台本と制作記録](live2d/sumire/development/illustration-fullbody-v14-motion-showcase/README.md)
-
-**VTube Studio公開開発版 v12** · [モデル詳細](live2d/sumire/v12-vts-tracking/README.md) · [配布ZIP](live2d/sumire/v12-vts-tracking/sumire-v12-vtube-studio-sdk50.zip) · [音声付き紹介動画](https://tyamada.github.io/manga-prompt-kit/#sumire-v12-introduction)
-
-<details>
-<summary>過去版と開発履歴</summary>
-
-[v11 VTube Studio開発版](live2d/sumire/v11-vtube-studio/README.md)を用意しました。SDK 5.0で書き出し、WindowsのSteam版で読み込み・紹介モーション再生・公式APIによる合成入力を確認しました。調整済み設定を収録し、両目・片目の短いまばたきの測定結果を公開しています。カメラ・マイクによる追従は未検証です。[モデルZIP](live2d/sumire/v11-vtube-studio/sumire-v11-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v11-vtube-studio/VTube-Studio.md) · [音声付き比較試写](live2d/sumire/v11-vtube-studio/sumire-v10-v11-comparison.mp4)
-
-[v12 VTube Studio開発版](live2d/sumire/v12-vts-tracking/README.md)では左右の眉入力を分け、胸元に小さな胴体X・Yの動きを追加しました。WindowsのSteam版で公式APIによる追従と紹介モーションの再生を確認しました。実カメラ・実マイクは未検証です。[モデルZIP](live2d/sumire/v12-vts-tracking/sumire-v12-vtube-studio-sdk50.zip) · [導入手順](live2d/sumire/v12-vts-tracking/VTube-Studio.md) · [比較と音声付き紹介](https://tyamada.github.io/manga-prompt-kit/#sumire-v12-tracking)
-
-</details>
+[3Dボーン版 v2の編集原本・配布ZIP](https://tyamada.github.io/sumire-live2d/#sumire-finger-depth)
 
 ## 制作資料
 
