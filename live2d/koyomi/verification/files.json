@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 17397,
-      "sha256": "87519c1271a86b764fe83dcd8184dfb2a56d0a4e072f6d2e75c9ccf91d0820ce"
+      "bytes": 17526,
+      "sha256": "ded32c4ce964229348d819ae449b434e348042c67132a1da1dfe5ec3707b692b"
     },
     {
       "path": "audio/README.md",
@@ -450,11 +450,6 @@
       "path": "source/koyomi-v38.cmo3",
       "bytes": 22512525,
       "sha256": "4263c1ef4c6f4526810d204f9f97ce25641bfd32703a0a598b80701a3cc16fc2"
-    },
-    {
-      "path": "source/layers.json",
-      "bytes": 1188,
-      "sha256": "6b786cf81bd725cd25d6b87c0b1e3913c1815500514ffc021c829fd4ca691a21"
     },
     {
       "path": "verification/v38-adoption.json",
