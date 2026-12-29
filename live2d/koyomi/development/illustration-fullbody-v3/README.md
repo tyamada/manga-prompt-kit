@@ -1,6 +1,8 @@
 # 小坂こよみ 全身原画版 v3
 
-[分割PSD](source/koyomi-illustration-v3-parts.psd) · [Cubism編集データ](koyomi-illustration-v3.cmo3) · [VTube Studio用 SDK 5.0 ZIP](koyomi-illustration-v3-vts-sdk50.zip) · [model3.json](runtime/koyomi-illustration-v3/koyomi-illustration-v3.model3.json)
+[分割PSD](source/koyomi-illustration-v3-parts.psd) · [Cubism編集データ](koyomi-illustration-v3.cmo3) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v3/koyomi-illustration-v3-vts-sdk50-migration-r1.zip.sha256) · [model3.json](runtime/koyomi-illustration-v3/koyomi-illustration-v3.model3.json)
+
+新公開元の改訂版（migration-r1）は、旧ZIP内の `LICENSE.md` を更新したものです。モデルとモーションは同じです。照合には改訂版のSHA-256を使用してください。
 
 比較基準のv2（実機確認時のコミット `e4a32be`）の左右の上腕袖を、[両腕を広げた新しい正面立ち絵](../full-body-hands/arms-open-upper-sleeve-reference/README.md)から切り出し直しました。肩とひじの軸の位置を合わせ、肩口の丸みと上腕の太さを保ちました。肩口の縫い目と前腕に隠れるひじ側の端は、v2の素材を短い範囲でなじませています。その他のパーツ、表情とモーションはv2と同じです。
 
