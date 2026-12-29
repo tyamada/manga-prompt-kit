@@ -1,10 +1,20 @@
 # Cubism Viewer 5.3.05 音声同期の確認
 
-既存のv70に付属する12秒の `SmileBlinkCheck` と、そのモーション作成に使った春日部つむぎの音声を再生します。次のコマンドをこのフォルダーで実行し、開いたViewerで `motions → SmileBlinkCheck → smile-blink-check.motion3.json` を再生してください。
+[新公開元のv70実行用モデル](https://github.com/tyamada/koyomi-live2d/tree/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v70-single-left-eyelid/runtime)を、テクスチャのサブフォルダーを含めて7件すべて取得してください。旧公開元には実行用モデルを同梱していません。音声は12秒の `SmileBlinkCheck` の制作に使用したもの（VOICEVOX:春日部つむぎ）を別途用意します。
+
+このフォルダーで次のコマンドを実行します。両リポジトリが同じ親フォルダーにあり、新公開元の名前が `koyomi-live2d` の場合は、隣のリポジトリの `development/v70-single-left-eyelid/runtime` を自動で参照します。
 
 ```bash
 bash start-viewer.sh /path/to/narration.wav
 ```
+
+別の場所に取得した場合は、モデル定義があるフォルダーを直接指定してください。
+
+```bash
+KOYOMI_V70_RUNTIME="/path/to/v70-single-left-eyelid/runtime" bash start-viewer.sh /path/to/narration.wav
+```
+
+7件の不足やSHA-256の不一致があれば、Viewerを起動せずに停止します。上記リンクの固定版とフォルダーの階層を確認してください。起動後は `motions → SmileBlinkCheck → smile-blink-check.motion3.json` を再生します。Viewerを閉じた後は、起動時に表示された一時フォルダーを削除できます。
 
 起動にはCubism Viewer 5.3.05、Java 17以降のJDK、FFmpeg、Python 3が必要です。スクリプトはv70のモデルを一時フォルダーへコピーし、指定した音声の最初の12秒を関連付けます。同じ音声が必要です。録画後に音声を差し替えると同期の検証には使えません。
 
