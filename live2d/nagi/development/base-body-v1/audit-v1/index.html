@@ -1,0 +1,39 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>瀬尾凪｜素体 v1　8方向の検査</title>
+<style>
+*{box-sizing:border-box}body{background:#eef2f5;color:#173449;margin:0;font:15px/1.55 system-ui,sans-serif}main{max-width:1420px;margin:auto;padding:18px}h1{font-size:22px;margin:0}header,section{display:flex;flex-wrap:wrap;gap:12px;align-items:center}header{justify-content:space-between;margin-bottom:12px}button,select{padding:6px 10px;font:inherit;color:inherit;background:white;border:1px solid #a9bbc9;border-radius:6px}button,a{cursor:pointer;color:#07596a}article{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}figure{margin:0;padding:9px;border-radius:10px;background:white}svg{width:100%;max-height:39vh;display:block}small{display:block;font-size:13px}p{margin:10px 0}.warn{color:#ac3232}strong{color:#057874}#summary{background:#e0e9ef;padding:9px}a{text-decoration:none} @media(max-width:900px){article{grid-template-columns:1fr 1fr}main{padding:10px}figure{font-size:13px}}
+</style>
+<main><header><h1>瀬尾凪　素体 v1　／　8方向の検査</h1><a href="../motion-v1/index.html">原画と全関節の表示へ</a></header>
+<section><button id="prev">前へ</button><select id="pick" aria-label="時刻"></select><button id="next">次へ</button>
+<select id="zone" aria-label="部位"><option value="all">全身</option><option value="head">頭部</option><option value="palm.R">本人右手</option><option value="palm.L">本人左手</option><option value="ankle.R">本人右足</option><option value="ankle.L">本人左足</option><option value="pelvis">腰</option></select>
+<label><input type="checkbox" id="mark" checked>位置候補</label><label><input type="checkbox" id="all">全75点</label><label><input type="checkbox" id="ghost">直前の原画を重ねる</label></section>
+<p><b class="warn">赤</b>　輪郭の外まで2.5px超　　<b style="color:#a75800">橙</b>　該当部位から2.5px超　　<strong>緑</strong>　範囲内　　灰　他部位の背後</p>
+<p id="summary"></p><article id="grid"></article>
+<p>単位は640×1024換算。待機の頭身は頭皮から顎またはうなじまでの概算。斜めや背面で顎が見えない場合は値が大きくなります。待機の一致度は同じ姿勢を動作用の形状で投影した場合との輪郭面積の比較です。</p>
+<p>直前の原画は同じ動作の前の主要点です。先頭は待機姿との比較です。原画間隔は一定ではありません。骨格の最大移動量は間の全コマを30fpsで確認した値です。</p>
+<a href="points.csv">位置の記録</a>　<a href="joins.csv">接続部</a>　<a href="extremities.csv">手足</a>　<a href="intervals.csv">区間別</a>　<a href="bones.csv">骨長</a>
+</main><script src="audit.js"></script>
+<script>
+const $=k=>document.getElementById(k),pick=$('pick'),labels=['正面','右前45°','右側面','右後ろ45°','背面','左後ろ45°','左側面','左前45°']
+pick.innerHTML=poses.map((x,i)=>'<option value="'+i+'">'+x.n+'　'+(x.f/30).toFixed(3)+'秒　F'+x.f+'</option>').join('')
+const src=(p,r)=>p.id==='idle'?(r.view==='front'?'../front-v1/idle.png':'../idle-v1/'+r.view+'.png'):'../motion-v1/'+p.id+'/'+p.id+'-'+String(p.f).padStart(3,'0')+'-'+r.view+'.png'
+function render(){
+ let i=+pick.value,p=poses[i],old=i&&poses[i-1].id===p.id?poses[i-1]:poses[0],s=p.summary,z=$('zone').value
+ $('summary').textContent='輪郭外の候補　'+s[7]+' / 600点　　'+(i?'直前の区間で最大の移動　'+s[11].toFixed(2)+' px / コマ　'+(s[13]||'')+(s[12]?'　F'+s[12]:''):'動作用の待機投影と照合。赤はずれの候補で、関節が外れていると断定できません。')
+ $('grid').innerHTML=p.rows.map((r,k)=>{
+ let v='0 0 640 1024',path=src(p,r)
+ if(z!=='all'){let [,x,y]=r.pts.find(q=>q[0]===z),w=z==='head'||z==='pelvis'?220:160
+ v=[x-w/2,y-w*.8+(z.startsWith('ankle')?12:0),w,w*1.6].join(' ')}
+ let dots=r.pts.map(([id,x,y,d,a,b])=>{
+ let flag=d>2.5||a===0
+ if(!$('mark').checked||!flag&&!$('all').checked)return ''
+ return '<circle cx="'+x+'" cy="'+y+'" r="'+(flag?3.6:1.75)+'" fill="'+(d>2.5?'#d51531':a===0?'#f59b0a':b===0?'#617687':'#008f80')+'" stroke="white" stroke-width=".7"><title>'+id+'　最寄りの人物画素 '+d.toFixed(2)+'px</title></circle>'
+ }).join('')
+ return '<figure><a href="'+path+'"><b>'+labels[k]+'</b>　'+r.ratio.toFixed(2)+' 頭身</a><svg viewBox="'+v+'"><image href="'+path+'" width="640" height="1024" preserveAspectRatio="none"/>'+($('ghost').checked&&i?'<image href="'+src(old,old.rows[k])+'" width="640" height="1024" opacity=".39" preserveAspectRatio="none"/>':'')+dots+'</svg><small>頭頂 '+r.top+'　足裏 '+r.bottom+'　輪郭外 '+r.outside+'点</small><small>'+(i?r.parts.map(o=>(o.side==='R'?'右':'左')+'手 '+Math.round(100*o.handVisiblePx/o.handPx)+'%・足 '+Math.round(100*o.footVisiblePx/o.footPx)+'%').join('　')+' 可視':'全身一致度 '+(r.projectedIoU*100).toFixed(1)+'%')+'</small></figure>'
+ }).join('')
+}
+for(let id of ['pick','mark','all','zone','ghost'])$(id).onchange=render
+$('prev').onclick=()=>{pick.value=(+pick.value+poses.length-1)%poses.length;render()}
+$('next').onclick=()=>{pick.value=(+pick.value+1)%poses.length;render()}
+render()
+</script></html>
