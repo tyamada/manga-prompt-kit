@@ -1,0 +1,46 @@
+{
+  "points": 1179,
+  "peak": 2.2994919457247215e-11,
+  "step_v17": 2.624953609468043,
+  "second_v17": 0.08192754484818732,
+  "step": 2.624953609468043,
+  "raised_LR1_step": 1.9109821655917074,
+  "second": 0.08192754484818732,
+  "raised_LR1_second": 0.04336125697168448,
+  "third": 0.003886375054361272,
+  "attachment": {
+    "anchor_error": 7.588599744428075e-15,
+    "socket_gap": 3.426112997215453e-14,
+    "link_error": 3.552713678800501e-14,
+    "pierce": 0.0,
+    "segment_error": 8.526512829121202e-14
+  },
+  "self": {
+    "times": 9,
+    "pairs": 7
+  },
+  "between": {
+    "times": 1440,
+    "pairs": 36
+  },
+  "scalp": {
+    "times": 1308,
+    "pairs": 6
+  },
+  "coat": {
+    "times": 0,
+    "pairs": 0
+  },
+  "raised": {
+    "times": 0,
+    "pairs": 0
+  },
+  "lift_max_degrees": 52.37521368563924,
+  "b6_main_max_shift": 25.27212450326921,
+  "b6_cover_max_shift": 169.61566200572142,
+  "primary": [
+    2.732978797711772,
+    1.7816047359085085
+  ],
+  "cover_inward_clearance": 1.2499999999999944
+}
