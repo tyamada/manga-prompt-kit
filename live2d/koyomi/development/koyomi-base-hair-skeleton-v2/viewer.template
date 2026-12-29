@@ -1,0 +1,124 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>小坂こよみ ｜ ヘアー骨格 v2</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f2f7;color:#2a243e;font:14px system-ui}main{max-width:1190px;margin:auto;padding:22px}h1{font-size:24px;margin:3px 0 16px}small{color:#685883}h2{font-size:16px;margin:0}button,select,a{padding:8px 12px;color:inherit;background:white;border:1px solid #d9d6e2;font:inherit;border-radius:9px;cursor:pointer;text-decoration:none}nav,header,footer{display:flex;flex-wrap:wrap;align-items:center;gap:7px}header{justify-content:space-between}button.on,button:hover{background:#40345a;color:white}section{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}article{background:white;border-radius:18px;padding:15px;min-width:0}canvas{display:block;width:100%;height:auto;touch-action:none}#space{cursor:grab;background:radial-gradient(#fff,#f4f2f7);border-radius:12px}p{line-height:1.7;margin:10px 0}#swatches button{display:flex;align-items:center;gap:6px;padding:6px 10px;font-size:13px}i{display:inline-block;width:14px;height:14px;border-radius:50%;border:1px solid #1112}label{display:flex;align-items:center;gap:5px}input{accent-color:#745898}#angle{flex:1;min-width:80px}#summary{font-variant-numeric:tabular-nums}#hint{font-size:13px;color:#614d74}footer{margin:16px 0}#bar{margin-bottom:10px}#focus{margin-top:12px}#reset{font-size:13px}
+@media(max-width:730px){section{grid-template-columns:1fr}main{padding:12px}article{padding:10px}}
+</style>
+<main><small>KOYOMI　 /　 HAIR STUDY　 03</small><h1>小坂こよみ　ヘアー骨格 v2</h1>
+<nav id="bar"></nav><nav id="swatches"></nav>
+<nav style="margin-top:12px"><select id="shape"><option value="key">方向別補正あり</option><option value="base">共通骨格</option></select><select id="joint"><option value="0">節 0 → 1</option><option value="1">節 1 → 2</option><option value="2">節 2 → 3</option><option value="3">節 3 → 4</option><option value="4">節 4 → 5</option><option value="5">節 5 → 6</option><option value="6">節 6 → 7</option><option value="7">節 7 → 8</option></select><button id="zero">回転を戻す</button><span id="state"></span></nav><nav id="ranges" style="margin-top:10px;justify-content:space-between"></nav><section>
+<article><header><h2>頭部基準の3D骨格</h2><button id="reset">原画の向きに戻す</button></header>
+<canvas id="space" width="960" height="800"></canvas>
+<nav><span id="deg"></span><input id="angle" aria-label="回転" type="range" min="0" max="359" value="0"><label><input checked id="through" type="checkbox">透過</label></nav>
+<p id="summary"></p><small>ドラッグで回転と俯仰。白丸は根元、濃色の丸は毛先。灰色の楕円体は頭の大きさの目安です。</small></article>
+<article><header><h2>原画との照合</h2><select id="view"><option value="both">両方の線</option><option value="raw">3D投影のみ</option><option value="art">原画の線のみ</option><option value="none">原画のみ</option></select></header>
+<canvas id="overlay" width="960" height="800"></canvas>
+<nav><label><input checked id="solo" type="checkbox">選択した髪種の原画</label><label><input id="supported" type="checkbox">色を確認できた点のみ</label></nav>
+<p id="hint"></p><small>紺の破線は現在の投影、白縁の実線は原画の主線です。支持点の判定は色の近さによる概算です。</small></article>
+</section>
+<nav><button id="worst">315° B6へ</button><a href="axes.csv">回転軸・可動域</a><a href="projection.csv">全点の比較</a><a href="hair.gltf">glTF</a><a href="hair.json">骨格JSON</a></nav>
+<footer>小坂こよみ ヘアー原画 v1　／　静止設計　・　座標の単位は正面原画px</footer></main>
+<script>
+const [m,obs]=/*DATA*/;
+const $=id=>document.getElementById(id),keys=Object.keys(m.locks),angles=['000','045','090','135','180','225','270','315'];
+let yaw=315,pitch=0,angle='315',pick='B6',source=new Image(),group='all';
+let moved;
+const rest=k=>m.locks[k].rests[$('shape').value==='base'?'base':angle]||m.locks[k].rests.base
+const nodes=k=>k===pick?moved:rest(k).xyz,rad=d=>d*Math.PI/180;
+function pos([x,y,z],d,e=0){let t=rad(d),h=rad(e),v=x*Math.sin(t)+z*Math.cos(t);return [x*Math.cos(t)-z*Math.sin(t),-y*Math.cos(h)+v*Math.sin(h),v*Math.cos(h)+y*Math.sin(h)]}
+function dot(c,p,r,color,edge){c.fillStyle=color;c.strokeStyle=edge;c.lineWidth=1.2;c.beginPath();c.arc(p[0],p[1],r,0,7);c.fill();c.stroke()}
+function line(c,p,q,w,col){c.strokeStyle=col;c.lineWidth=w;c.beginPath();c.moveTo(p[0],p[1]);c.lineTo(q[0],q[1]);c.stroke()}
+function draw(){
+ const c=$('space').getContext('2d');c.setTransform(2,0,0,2,480,375);c.clearRect(-240,-190,480,400);c.lineCap='round';
+ for(let j=-200;j<=200;j+=40){line(c,[j,-187],[j,213],.5,'#e9e6ed');line(c,[-240,j],[240,j],.5,'#e9e6ed')}
+ let queue=[];
+ for(let k of keys){
+ let pts=nodes(k).map(p=>pos(p,yaw,pitch));
+ pts.forEach((p,i)=>{if(i)queue.push({p,q:pts[i-1],k,i,z:(p[2]+pts[i-1][2])/2})})
+ }
+ queue.sort((a,b)=>a.z-b.z);
+ function segment({p,q,k,i}){
+ let f=!pick||pick===k;c.globalAlpha=f?1:.3;
+ line(c,p,q,f?5:2.6,'#34233e');line(c,p,q,f?3.3:1.6,m.locks[k].color);
+ if(!pick||f){dot(c,p,i===8?3.6:1.9,i===8?'#352842':m.locks[k].color,'#fff');if(i===1)dot(c,q,3.6,'white','#33243a')}
+ c.globalAlpha=1}
+ for(let item of queue)if(item.z<0)segment(item)
+ const [x,y]=pos(m.head.center,yaw,pitch);
+ const g=c.createRadialGradient(x-35,y-43,22,x,y,125);g.addColorStop(0,'#f7f5fc');g.addColorStop(1,'#c9c5d4')
+ c.fillStyle=g;c.globalAlpha=$('through').checked?.24:.90;c.beginPath();
+ let [a,b,d]=m.head.radii,t=rad(yaw),h=rad(pitch);
+ c.ellipse(x,y,Math.hypot(a*Math.cos(t),d*Math.sin(t)),Math.hypot(b*Math.cos(h),d*Math.sin(h)),0,0,7);c.fill();c.globalAlpha=1;
+ let nose=pos([0,-26,107],yaw,pitch);if(nose[2]>0)dot(c,nose,3,'#938aa5','#fff')
+ for(let item of queue)if(item.z>=0)segment(item)
+ if(pick&&$('through').checked)for(let item of queue)if(item.k===pick)segment(item)
+ if(pick)dot(c,pos(moved[+$('joint').value],yaw,pitch),4.5,'#ffdc55','#372548')
+ $('angle').value=Math.round(yaw);$('deg').textContent=Math.round(yaw)+'° / '+Math.round(pitch)+'°'
+ $('summary').textContent=pick?pick+'　長さ '+rest(pick).lengths.reduce((s,n)=>s+n,0).toFixed(1)+' px　｜　原画 '+Object.keys(obs[pick]).length+' 方向':'21束　｜　189点　｜　168区間'
+}
+function overlay(){
+ let c=$('overlay').getContext('2d');c.setTransform(2,0,0,2,0,0);c.clearRect(0,0,480,400);
+ if(!source.naturalWidth)return;
+ let cam=m.cameras[angle],cx=cam.cx,top=cam.top;
+ c.drawImage(source,240-cx,70-top);c.translate(240,185);
+ let vals=[],mode=$('view').value;
+ for(let k of pick?[pick]:keys){
+ let o=obs[k][angle];if(!o)continue;
+ let pts=nodes(k).map(p=>pos(p,+angle)),screen=o.line.map(([x,y])=>[x-cx,y-top-115]);
+ let mask=o[$('solo').checked&&pick?'solo':'full'].map(ok=>ok||!$('supported').checked)
+ for(let i=0;i<9;i++)if(mask[i]){
+ let p=pts[i],q=screen[i];vals.push(Math.hypot(p[0]-q[0],p[1]-q[1]))
+ if(mode==='both'&&pick)line(c,p,q,.8,'#72344099')
+ if(mode==='both'||mode==='raw'){c.setLineDash([4,3]);if(i&&mask[i-1])line(c,p,pts[i-1],1.8,'#172a51');c.setLineDash([]);dot(c,p,2,'#182b54','#fff')}
+ if(mode==='both'||mode==='art'){if(i&&mask[i-1]){line(c,q,screen[i-1],4,'#fff');line(c,q,screen[i-1],2,'#bd2453')}dot(c,q,2.3,'#be2852','white')}
+ }
+ }
+ $('hint').textContent=vals.length?Number(angle)+'°　'+vals.length+'点の平均差 '+(vals.reduce((a,b)=>a+b,0)/vals.length).toFixed(1)+'px　最大 '+Math.max(...vals).toFixed(1)+'px':'この条件では比較対象の点がありません。'
+}
+function button(id,k,html,active,fn){let b=document.createElement('button');b.innerHTML=html;b.className=active?'on':'';b.onclick=fn;$(id).append(b)}
+const sub=(a,b)=>a.map((v,i)=>v-b[i]),add=(a,b)=>a.map((v,i)=>v+b[i]),scale=(a,s)=>a.map(v=>v*s),mul=(a,b)=>a.reduce((s,v,i)=>s+v*b[i],0)
+function rotate(p,u,d){
+ let t=rad(d),c=Math.cos(t),s=Math.sin(t)
+ return p.map((x,i)=>c*x+u[i]*mul(p,u)*(1-c)+s*(u[(i+1)%3]*p[(i+2)%3]-u[(i+2)%3]*p[(i+1)%3]))
+}
+function safe(points){
+ let p=points.map(v=>sub(v,m.head.center).map((x,i)=>x/m.head.radii[i]))
+ return p.slice(1).every((v,i)=>{let u=p[i],w=sub(v,u);return Math.hypot(...add(u,scale(w,Math.max(0,Math.min(1,-mul(u,w)/mul(w,w))))) )>=1.01})
+}
+function apply(){
+ if(!pick){$('state').textContent='毛束を選んで回転';draw();overlay();return}
+ let r=rest(pick),j=+$('joint').value,p=r.xyz[j],f=1
+ do{
+ moved=r.xyz.map((v,i)=>{if(i<=j)return v
+ let w=sub(v,p)
+ for(let a of [2,1,0])w=rotate(w,r.axes[j][a],f*+$('q'+a).value)
+ return add(p,w)})
+ if(safe(moved))break
+ f*=.75
+ }while(f>.001)
+ for(let a=0;a<3;a++)$('d'+a).textContent=(f*+$('q'+a).value).toFixed(1)+'°'
+ $('state').textContent=pick+'　'+(r===m.locks[pick].rests.base?'共通':'補正済み')+(f<1?'　頭部保護 '+Math.round(f*100)+'%':'')
+ draw();overlay()
+}
+function controls(){
+ $('ranges').replaceChildren()
+ if(pick)m.locks[pick].limits[+$('joint').value].forEach(([lo,hi],a)=>{
+ let l=document.createElement('label');l.innerHTML=['浮き','横振り','ねじり'][a]+' '+lo+'° <input type="range" step=".1" value="0" min="'+lo+'" max="'+hi+'" id="q'+a+'"> '+hi+'° <b id="d'+a+'"></b>'
+ $('ranges').append(l);$('q'+a).oninput=apply})
+ apply()
+}
+$('zero').onclick=$('shape').onchange=$('joint').onchange=controls
+function update(){
+ $('bar').replaceChildren();$('swatches').replaceChildren()
+ for(let a of angles)button('bar',a,Number(a)+'°',a===angle,()=>{angle=a;pitch=0;yaw=+a;update()})
+ for(let k of ['',...keys])button('swatches',k,k?'<i style="background:'+m.locks[k].color+'"></i>'+k:'全束',k===pick,()=>{pick=k;update()})
+ let mode=$('solo').checked&&pick?({F:'bangs',S:'short',L:'long',B:'back'})[pick[0]]:'all'
+ source=new Image();source.onload=overlay;source.src='../koyomi-base-hair-art-v1/art/'+mode+'/'+angle+'.png';controls()
+}
+$('view').onchange=overlay;$('supported').onchange=overlay;$('solo').onchange=update;
+$('worst').onclick=()=>{angle='315';yaw=315;pitch=0;pick='B6';$('view').value='both';$('supported').checked=false;update()}
+$('through').onchange=draw;$('reset').onclick=()=>{yaw=+angle;pitch=0;draw()}
+$('angle').oninput=e=>{yaw=+e.target.value;draw()}
+let prev;
+$('space').onpointerdown=e=>{prev=[e.clientX,e.clientY];$('space').setPointerCapture(e.pointerId)}
+$('space').onpointermove=e=>{if(!$('space').hasPointerCapture(e.pointerId))return;yaw=(yaw+prev[0]-e.clientX+360)%360;pitch=Math.min(89,Math.max(-89,pitch+e.clientY-prev[1]));prev=[e.clientX,e.clientY];draw()}
+update()
+</script></html>
