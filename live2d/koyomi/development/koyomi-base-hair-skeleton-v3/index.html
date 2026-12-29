@@ -1,0 +1,64 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小坂こよみ｜ヘアー骨格 v3</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1120px;padding:28px 20px;background:#f4f3f9;color:#312844;font:15px system-ui;font-variant-numeric:tabular-nums}
+small{color:#69558c;letter-spacing:.09em}h1{margin:4px 0 18px;font-size:26px}nav,header{display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+button,select{background:white;color:inherit;font:inherit;border:1px solid #ded9e9;border-radius:10px;padding:9px 15px;cursor:pointer}
+.active,#play{color:white;background:#463366}section{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+article,aside{background:white;border-radius:18px;padding:16px;min-width:0}canvas{width:100%;display:block}
+input{accent-color:#7652a1;flex:1;min-width:120px}header{justify-content:space-between}footer{line-height:1.8;font-size:13px;color:#685e78}
+#readings{display:flex;gap:12px;margin:16px 0;flex-wrap:wrap}aside{flex:1;white-space:nowrap}strong{display:block;font-size:20px;margin-top:6px}
+@media(max-width:700px){section{grid-template-columns:1fr}body{padding:12px}}
+</style>
+<small>KOYOMI　 /　 MOTION STUDY　03</small><h1>小坂こよみ　ヘアー骨格 v3</h1>
+<nav id="menu"></nav><p id="option" hidden><label><input style="min-width:0" id="art" type="checkbox"> 正面図に原画合わせの補助線を表示（赤い破線・非表示方向は推定・干渉判定外）</label></p>
+<section><article><header><b>正面から</b><span id="angles"></span></header><canvas width="960" height="910" id="front"></canvas></article>
+<article><header><b>側面から</b><select id="lock"><option value="">全21束</option></select></header><canvas width="960" height="910" id="side"></canvas></article></section>
+<nav><button id="play">再生</button><button id="prev">−1</button><button id="next">＋1</button><span id="time"></span><input type="range" min="0" max="360" id="seek" aria-label="時刻"><select id="speed"><option value=".25">0.25倍</option><option value=".5">0.5倍</option><option value="1" selected>等速</option></select></nav>
+<div id="readings"></div>
+<footer>淡紫の楕円は頭部、灰色は肩の判定範囲。線は毛束の中心、丸は毛先。間隔は毛束の判定半径を引いた値です。<br>120Hzの計算結果を60fpsで表示。前傾時は補正前の肩の値が負になる区間で毛先の動きを確認できます。</footer>
+<script src="guide.js"></script><script src="clips.js"></script><script>
+const $=s=>document.getElementById(s),keys=Object.keys(palette)
+const guide=new Int16Array(Uint8Array.from(atob(guideData),s=>s.charCodeAt(0)).buffer)
+let clip,frame=0,playing=false,last=0,pts
+for(let k of keys)$('lock').add(new Option(k,k))
+function stop(){playing=false;$('play').textContent='再生'}
+for(let [k,n] of Object.entries({turn:'一周回転',reverse:'左右の切り返し',bow:'前傾と回転',brake:'急停止'})){
+ let el=document.createElement('button');el.textContent=n;el.id=k;$('menu').append(el)
+ el.onclick=()=>{stop();for(let b of $('menu').children)b.className=b===el?'active':''
+ $('option').hidden=k!=='turn';clip=clips[k];pts=new Int16Array(Uint8Array.from(atob(clip.frames),s=>s.charCodeAt(0)).buffer)
+ frame=k==='bow'?clip.data.findIndex(d=>d[2]===Math.min(...clip.data.map(r=>r[2]))):0;draw()}
+}
+function draw(){
+ let i=Math.round(frame),[y,p,b,h,s,g,l]=clip.data[i]
+ $('time').textContent=(i/60).toFixed(2)+' / 6.00 秒';$('seek').value=i
+ $('angles').textContent='回転 '+y.toFixed(1)+'°　前傾 '+p.toFixed(1)+'°'
+ $('readings').innerHTML=['肩・補正前','肩・補正後','頭部との間隔','毛束間の間隔','揺れ角の最大値'].map((n,j)=>'<aside>'+n+'<strong style="color:'+(j===0&&b<0?'#bd3954':'#473466')+'">'+[b,s,h,g,l][j].toFixed(2)+(j===4?'°':' px')+'</strong></aside>').join('')
+ for(let side of [false,true]){
+ let c=$(side?'side':'front').getContext('2d')
+ c.setTransform(2,0,0,2,480,347);c.clearRect(-240,-175,480,455)
+ c.lineCap='round';c.strokeStyle='#dadbe7';c.lineWidth=86
+ for(let z of [-1,1]){c.beginPath();c.moveTo(side?0:40*z,205);c.lineTo(side?0:114*z,222);c.stroke()}
+ let a=y*Math.PI/180,t=p*Math.PI/180,rx=Math.hypot(94*Math.cos(a),107*Math.sin(a)),rz=Math.hypot(94*Math.sin(a),107*Math.cos(a))
+ c.beginPath();c.ellipse(side?-4*Math.sin(t):0,4*Math.cos(t),side?rz:rx,side?119:Math.hypot(119*Math.cos(t),rz*Math.sin(t)),side?-t:0,0,7);c.fillStyle='#eeeaf7';c.fill()
+ let segments=[]
+ keys.forEach((k,j)=>{let prev
+ for(let n=0;n<9;n++){
+ let u=i*567+j*27+n*3,x=pts[u]/16,v=-pts[u+1]/16,z=pts[u+2]/16,q=side?[z,v,-x]:[x,v,z]
+ if(n)segments.push([prev,q,k,n]);prev=q}})
+ segments.sort((a,b)=>a[1][2]-b[1][2])
+ for(let [u,v,k,n] of segments){
+ c.globalAlpha=$('lock').value&&$('lock').value!==k?.09:v[2]<0?.5:1
+ c.beginPath();c.moveTo(...u.slice(0,2));c.lineTo(...v.slice(0,2));c.strokeStyle='#3c2b49';c.lineWidth=6;c.stroke();c.strokeStyle=palette[k];c.lineWidth=4;c.stroke()
+ if(n===8){c.beginPath();c.arc(v[0],v[1],4,0,7);c.fillStyle=palette[k];c.fill();c.lineWidth=1;c.strokeStyle='#32213c';c.stroke()}
+ }c.globalAlpha=1
+ if(!side&&clip===clips.turn&&$('art').checked){c.save();c.setLineDash([4,4]);c.strokeStyle='#b12a50';c.lineWidth=1.7;keys.forEach((k,j)=>{if($('lock').value&&$('lock').value!==k)return;c.beginPath();for(let n=0;n<9;n++){let o=i*378+j*18+n*2;c.lineTo(guide[o]/16,-guide[o+1]/16)}c.stroke()});c.restore()}
+ }}
+$('art').onchange=$('lock').onchange=draw
+$('seek').oninput=e=>{stop();frame=+e.target.value;draw()}
+$('prev').onclick=()=>{stop();frame=Math.max(0,Math.round(frame)-1);draw()}
+$('next').onclick=()=>{stop();frame=Math.min(360,Math.round(frame)+1);draw()}
+$('play').onclick=()=>{if(playing)return stop();if(frame>=360)frame=0;playing=true;last=performance.now();$('play').textContent='停止'}
+function tick(t){if(playing){frame=Math.min(360,frame+Math.max(0,t-last)*.06*+$('speed').value);last=t;draw();if(frame===360)stop()}requestAnimationFrame(tick)}
+$('bow').click();requestAnimationFrame(tick)
+</script></html>
