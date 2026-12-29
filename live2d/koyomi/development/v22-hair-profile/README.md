@@ -13,3 +13,7 @@
 このPSDは頭部の髪だけの追加用で、全身PSDではありません。全体の[制作計画](../../docs/roadmap.md)を参照してください。独自部分は[CC BY 4.0](../../LICENSE.md)。
 
 再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/` に元の名前で保存してください。Cubism Editorで `koyomi-v22-work.cmo3` を開き、`hair-seven-layers.psd` の差し替え先に `こよみ_毛束7枚_v22_追加用.psd` を選びます。
+
+## 毛束の検証記録
+
+新公開元の[検証記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v22-hair-profile/source-check.json)に、7層の範囲、毛束の根元、初期の表示設定を記載しています。復元する場合は、このREADMEと同じ階層に `source-check.json` を保存し、[v22の編集原本](source/koyomi-v22-work.cmo3)を `source/koyomi-v22-work.cmo3` に置いてください。JSONの `native_model` はこの相対パスを参照します。

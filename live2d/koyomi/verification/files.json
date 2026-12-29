@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16906,
-      "sha256": "490d6b60ac00276066b47d4daf48f383588564f31ce2c13d4b714c2f5f84b32e"
+      "bytes": 17397,
+      "sha256": "87519c1271a86b764fe83dcd8184dfb2a56d0a4e072f6d2e75c9ccf91d0820ce"
     },
     {
       "path": "audio/README.md",
@@ -38,18 +38,13 @@
     },
     {
       "path": "development/v22-hair-profile/README.md",
-      "bytes": 2174,
-      "sha256": "76697b7cf33b7eb3a23c6a304ca7ca2637fce868341bf3f3854786886e2ac6ec"
+      "bytes": 2719,
+      "sha256": "bb303d66113b64e8c36ca4458253ab2823c65c5fbaa92e19dd5bc88abc95f329"
     },
     {
       "path": "development/v22-hair-profile/source/koyomi-v22-work.cmo3",
       "bytes": 7540387,
       "sha256": "c3ab16f27107d852dd64b1799998c2a825dda5bb7f8557de4934892cd4b58169"
-    },
-    {
-      "path": "development/v22-hair-profile/source-check.json",
-      "bytes": 2137,
-      "sha256": "d100403c351253f12d5997bf5a14fd6512829095309439275698d12d2b5e654e"
     },
     {
       "path": "development/v23-expression-study/README.md",
@@ -450,11 +445,6 @@
       "path": "source/koyomi-v31.cmo3",
       "bytes": 12914546,
       "sha256": "4ff8ed362fbe9fc8d7b915f6766c423a5c7502b493e390012a8c8573f887ea76"
-    },
-    {
-      "path": "source/koyomi-v31.psd",
-      "bytes": 13276062,
-      "sha256": "df90c94cc08465ff26b0a939ad85e0a7e3c5e10b810ab688054d24ce30095ff9"
     },
     {
       "path": "source/koyomi-v38.cmo3",

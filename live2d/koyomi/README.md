@@ -118,6 +118,8 @@
 
 旧版の統合PSDは新公開元の[v25](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v25.psd)・[v26](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v26.psd)・[v27](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v27.psd)から取得できます。[毛束の照合結果](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands-check.json)、[左向きの原画記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/left-overlap-source.json)、[v36の設定記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/rig-notes-v36.json)も参照できます。v38の39層PSDを含め、元の配置に戻す場合は作業用コピーの `source/` に同じファイル名で保存してください。
 
+v31の[35層の統合PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v31.psd)は、新公開元から取得し、[編集原本](source/koyomi-v31.cmo3)と同じ `source/` フォルダーに `koyomi-v31.psd` として保存してください。このPSDは原画の比較用です。編集原本では首・肌、毛束、笑顔の目を別々に管理しているため、35層を一括で差し替えることはできません。
+
 ### 差し替え用の原画
 
 新公開元から必要なPSDを取得し、作業用コピーの下表の位置に保存してください。Cubism Editorで対応するCMO3を開き、再インポート時に表の原画名を選びます。アートメッシュを追加すると描画が重複することがあります。
