@@ -12,7 +12,7 @@
 - [中間向きの音声同期・6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
 - [向きの途中フレーム](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/preview/turn-states.jpg)／[6表情比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/preview/study-turn-six-expressions.jpg)
 - 編集原本：`source/koyomi-v44.cmo3`、実行モデル：[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v44-eye-skin-study/runtime/koyomi.model3.json)
-- [横向き用の肌のPNG（新公開元）](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/source/R44_SkinClean.png)・[読み込み用PSD](source/skin-clean-add.psd)
+- [横向き用の肌のPNG（新公開元）](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/source/R44_SkinClean.png)・[読み込み用PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v44-eye-skin-study/source/skin-clean-add.psd)
 - [編集箇所と残る作業](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v44-eye-skin-study/source/editing-notes.json)
 
 ## 今回の変更
@@ -34,3 +34,5 @@ Viewerの `StudyTurn` は最初の約10秒で往復し、後半で中間形状�
 ## 利用条件
 
 独自モデル・素材・モーション・文書・検証記録・映像部分は、権利の存在と保有の範囲で **CC BY 4.0**。**合成音声は適用対象外**で、VOICEVOXと春日部つむぎの利用条件に従います。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)。AIで編集した肌の下塗りも、権利の存在と保有の範囲で同じ条件とします。第三者の権利を許諾するものではありません。
+
+再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/` に元の名前で保存してください。Cubism Editorでは、取得したPSDと同名の既存原画を選んで差し替えてください。

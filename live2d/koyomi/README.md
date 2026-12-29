@@ -117,3 +117,14 @@
 ## 統合原画と制作記録の取得
 
 旧版の統合PSDは新公開元の[v25](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v25.psd)・[v26](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v26.psd)・[v27](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v27.psd)から取得できます。[毛束の照合結果](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands-check.json)、[左向きの原画記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/left-overlap-source.json)、[v36の設定記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/rig-notes-v36.json)も参照できます。v38の39層PSDを含め、元の配置に戻す場合は作業用コピーの `source/` に同じファイル名で保存してください。
+
+### 差し替え用の原画
+
+新公開元から必要なPSDを取得し、作業用コピーの下表の位置に保存してください。Cubism Editorで対応するCMO3を開き、再インポート時に表の原画名を選びます。アートメッシュを追加すると描画が重複することがあります。
+
+| 取得先と復元先 | 確認した編集原本 | 差し替える原画名 |
+|---|---|---|
+| [`source/hair-strands-add.psd`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/hair-strands-add.psd) | [`koyomi-v26.cmo3`](source/koyomi-v26.cmo3) | `hair-strands-add.psd` |
+| [`source/happy-eyes.psd`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/happy-eyes.psd) | [`koyomi-v25.cmo3`](source/koyomi-v25.cmo3) | `happy-eyes.psd` |
+| [`source/koyomi-v17.psd`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v17.psd) | [`koyomi-v21.cmo3`](source/koyomi-v21.cmo3) | `こよみ_元絵境界分割_v17.psd` |
+| [`source/left-overlap-add.psd`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/left-overlap-add.psd) | [`koyomi-v38.cmo3`](source/koyomi-v38.cmo3) | `left-overlap-add.psd` |

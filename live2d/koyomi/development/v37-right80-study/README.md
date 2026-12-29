@@ -11,7 +11,7 @@
 元の正面デザインを参照し、画面右へ大きく向いた頭部、顔の下塗り、閉眼・発話口を作成。後髪／顔・耳・首／前髪・髪留め／眉／開眼／閉じ口／閉眼／開き口の8層へ分けました。角度は作画上の目安で計測値ではありません。
 
 - [Cubism編集原本](source/koyomi-v37-right80-study.cmo3)
-- [8層PSD](source/koyomi-v37-right80-study.psd)
+- [8層PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v37-right80-study/source/koyomi-v37-right80-study.psd)
 - [実行用試作](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v37-right80-study/runtime/koyomi-v37-right80-study.model3.json)
 - [素材の検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v37-right80-study/source-verification.json)・[実行モデルの検査](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v37-right80-study/runtime-verification.json)
 
@@ -30,3 +30,5 @@ Cubism Editorで取り込み、2048×2048の1枚へ100%で配置してMOC3を書
 ## 利用条件
 
 独自画像・モデル・文書は、権利の存在と保有の範囲でCC BY 4.0です。[利用条件](LICENSE.md)・[生成方針とクレジット](generation-notes.md)。音声は同梱しません。既存のVOICEVOX:春日部つむぎ音声の例外は継続し、単体WAVや個人パスのある全画面録画は公開しません。SDK・アプリ本体は含みません。
+
+再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/` に元の名前で保存してください。Cubism Editorでは、取得したPSDと同名の既存原画を選んで差し替えてください。

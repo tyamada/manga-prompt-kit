@@ -2,7 +2,7 @@
 
 **未完成です。実行用モデルの更新ではありません。**
 
-元の髪を固定領域1枚と可動候補6枚に分割し、7層PSDをCubismの別名CMO3へ追加しました。新規髪フォルダーは非表示、描画順600、親は「顔の傾き_肩固定」です。旧60_Hair_FrontとHair_Sway_v20は保持しています。両方を同時表示すると二重描画になります。
+元の髪を固定領域1枚と可動候補6枚に分割し、[7層PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v22-hair-profile/source/hair-seven-layers.psd)をCubismの別名CMO3へ追加しました。新規髪フォルダーは非表示、描画順600、親は「顔の傾き_肩固定」です。旧60_Hair_FrontとHair_Sway_v20は保持しています。両方を同時表示すると二重描画になります。
 
 素材の正面再合成は元の髪と色・透明度が一致しています。動かした際の境界露出は未検証です。固定領域に残る毛先断片、根元と隠れ領域を仕上げてから、メッシュ・個別変形・位相差を設定します。
 
@@ -11,3 +11,5 @@
 毛束の再編集には新公開元の[分割PNGと境界SVG](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v22-hair-profile/source/hair-parts)を取得し、この版の作業用コピーの `source/hair-parts/` に配置してください。
 
 このPSDは頭部の髪だけの追加用で、全身PSDではありません。全体の[制作計画](../../docs/roadmap.md)を参照してください。独自部分は[CC BY 4.0](../../LICENSE.md)。
+
+再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/` に元の名前で保存してください。Cubism Editorで `koyomi-v22-work.cmo3` を開き、`hair-seven-layers.psd` の差し替え先に `こよみ_毛束7枚_v22_追加用.psd` を選びます。

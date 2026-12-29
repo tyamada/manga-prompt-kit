@@ -18,8 +18,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 15605,
-      "sha256": "1f85576216df258db4106fd0edc7714462bd50cb5a382462bdc811b85d276bfe"
+      "bytes": 16906,
+      "sha256": "490d6b60ac00276066b47d4daf48f383588564f31ce2c13d4b714c2f5f84b32e"
     },
     {
       "path": "audio/README.md",
@@ -38,13 +38,8 @@
     },
     {
       "path": "development/v22-hair-profile/README.md",
-      "bytes": 1691,
-      "sha256": "55db32379bde9fd55ad6c479a976b6624299ef2234017e449fb81a69e251ce1a"
-    },
-    {
-      "path": "development/v22-hair-profile/source/hair-seven-layers.psd",
-      "bytes": 6098642,
-      "sha256": "5bfc4562d044e13ae5d605c2071d1e173ff4e2636e95de5b36cd50d92513aedd"
+      "bytes": 2174,
+      "sha256": "76697b7cf33b7eb3a23c6a304ca7ca2637fce868341bf3f3854786886e2ac6ec"
     },
     {
       "path": "development/v22-hair-profile/source/koyomi-v22-work.cmo3",
@@ -83,8 +78,8 @@
     },
     {
       "path": "development/v32-profile-rig/README.md",
-      "bytes": 7052,
-      "sha256": "4640e38f6a5eb53d93a04956e18ce3e5340a85b09e1933ea49898c6a87cf52cf"
+      "bytes": 7448,
+      "sha256": "0c92b1839da03d7351f5286de203745f716d551bff363711598741ae606fd30e"
     },
     {
       "path": "development/v32-profile-rig/preview/showcase-30s-silent.mp4",
@@ -112,11 +107,6 @@
       "sha256": "c30bcbe8aadb6da374f37f0fa41ca2054353b315687ff1b4fd6b3995e7a3395e"
     },
     {
-      "path": "development/v32-profile-rig/source/profile-r45-add.psd",
-      "bytes": 5979490,
-      "sha256": "8ab0239c4d689a543ec9f098862f7fb2a2c0a2976cb669cd0d908930d0896c6d"
-    },
-    {
       "path": "development/v32-profile-rig/source/profile-source.json",
       "bytes": 1493,
       "sha256": "ec35704261bb6a38e5f665943d21559b87bd04765790b1d408d8e408768c3272"
@@ -133,8 +123,8 @@
     },
     {
       "path": "development/v33-smooth-turn/README.md",
-      "bytes": 7989,
-      "sha256": "0e94e4fd3cd528e7d9a6386b8db585db362d15c2c00cea867b3907c22c376e02"
+      "bytes": 8427,
+      "sha256": "d86c9e9e69dc28deeb134df1dc8df1be8f71479bc0fcbe036f23b95792cfacdf"
     },
     {
       "path": "development/v33-smooth-turn/preview/showcase-r45-30s-silent.mp4",
@@ -167,11 +157,6 @@
       "sha256": "c2afbb176421012bce1bd406f81b073db08d9ecf45f5ed4f8120d08fee3dbdc7"
     },
     {
-      "path": "development/v33-smooth-turn/source/neck-update-original-layers.psd",
-      "bytes": 11808530,
-      "sha256": "6a4cea7767a772f22ccfcff5763d72a4928cb1e9e36600b0b202eaa2d40d2079"
-    },
-    {
       "path": "development/v34-depth-study/CREDITS.md",
       "bytes": 1806,
       "sha256": "b90c615ca38f1376189ac577ae42bf581d7b9c816ab7b92eee7290ba74320016"
@@ -183,8 +168,8 @@
     },
     {
       "path": "development/v34-depth-study/README.md",
-      "bytes": 8036,
-      "sha256": "e3165027873d58e404443c8e35dbc1f6c00596bcc512de803d08b9f07cd206d6"
+      "bytes": 8621,
+      "sha256": "03315b9c7bf05c371d644fedefd3172969af54825b8e57951c2f12dd14cf6458"
     },
     {
       "path": "development/v34-depth-study/preview/showcase-r45-30s-silent.mp4",
@@ -212,19 +197,9 @@
       "sha256": "47eef335c0636fd1c1fafb4a5492bba47c0f5267da01c5f37bba8d7bead1ed42"
     },
     {
-      "path": "development/v34-depth-study/source/depth-overlap-add.psd",
-      "bytes": 4227518,
-      "sha256": "809b95f32c94c454daa0236e20026885d0f5c5953f68c8050b70ecc5e3834a93"
-    },
-    {
       "path": "development/v34-depth-study/source/koyomi-v34.cmo3",
       "bytes": 22445153,
       "sha256": "937b188cf35eeedb63fa4a23b7747116e023726709c64248c096f6fe81fa2b8e"
-    },
-    {
-      "path": "development/v34-depth-study/source/neck-update-original-layers.psd",
-      "bytes": 11808530,
-      "sha256": "6a4cea7767a772f22ccfcff5763d72a4928cb1e9e36600b0b202eaa2d40d2079"
     },
     {
       "path": "development/v35-left-turn-study/CREDITS.md",
@@ -283,8 +258,8 @@
     },
     {
       "path": "development/v36-left-depth-study/README.md",
-      "bytes": 8679,
-      "sha256": "a0c04de1d7aff8ba1025463e7dfba4b514ea819939a32e4b6773bbe6a13b1034"
+      "bytes": 9111,
+      "sha256": "a34adfb9fd0f2273f4828825892009cc14bb3c3de11f3b847a02933c79373399"
     },
     {
       "path": "development/v36-left-depth-study/preview/showcase-both-30s-silent.mp4",
@@ -317,19 +292,14 @@
       "sha256": "4263c1ef4c6f4526810d204f9f97ce25641bfd32703a0a598b80701a3cc16fc2"
     },
     {
-      "path": "development/v36-left-depth-study/source/left-overlap-add.psd",
-      "bytes": 4226602,
-      "sha256": "cb61590afec10fb2d7f8996a1635640027322c9aeeb156893b360897a8eb6202"
-    },
-    {
       "path": "development/v37-right80-study/LICENSE.md",
       "bytes": 1678,
       "sha256": "47381eed4b3d78e15815e4f413f7853cd4814a3d6428f87e04ceb3aa82ff0bc4"
     },
     {
       "path": "development/v37-right80-study/README.md",
-      "bytes": 4302,
-      "sha256": "201dbdddd4764be130ca89354b5c62b82f53cb2d7e4d76026e32c7fcf54eee7d"
+      "bytes": 4700,
+      "sha256": "da6d56c0b51caf5233df42c56619f3b86336b9baaf3ed7160a76d2c6fb224f8a"
     },
     {
       "path": "development/v37-right80-study/generation-notes.md",
@@ -345,11 +315,6 @@
       "path": "development/v37-right80-study/source/koyomi-v37-right80-study.cmo3",
       "bytes": 6410211,
       "sha256": "c5275d45fb9c75345ce62c80a64df69fbc1bc9dc84882c154b3643a9fb97c6d6"
-    },
-    {
-      "path": "development/v37-right80-study/source/koyomi-v37-right80-study.psd",
-      "bytes": 8674210,
-      "sha256": "8c6251b31aaf746c1515dc2f60f26cea3e40d5a36a5f2a1af40ad31deba032ef"
     },
     {
       "path": "docs/credits.md",
@@ -447,21 +412,6 @@
       "sha256": "806ce9e1232c0b1780b9d1d378cdbefe4808f3958014c4801799935cdb727a4d"
     },
     {
-      "path": "source/hair-strands-add.psd",
-      "bytes": 5645038,
-      "sha256": "2d1c16cc518f81999555269e8fc37a4ddee68c321c9446f480fee538e479c560"
-    },
-    {
-      "path": "source/happy-eyes.psd",
-      "bytes": 4201426,
-      "sha256": "630eca76a3fc70f8d14763aa3ff39e6c137ee4405cb51ad6891b88b3d5a8f206"
-    },
-    {
-      "path": "source/koyomi-v17.psd",
-      "bytes": 11825246,
-      "sha256": "5d2d0f73a9d254029fda6867915e8d10ab7f6329fb91d8902a6dfb69466f885b"
-    },
-    {
       "path": "source/koyomi-v21.cmo3",
       "bytes": 8015757,
       "sha256": "02e04fab1c1fdab92235c6e7c58f0bc5fdb3347d0e9657edbf1323f66dcabd38"
@@ -515,11 +465,6 @@
       "path": "source/layers.json",
       "bytes": 1188,
       "sha256": "6b786cf81bd725cd25d6b87c0b1e3913c1815500514ffc021c829fd4ca691a21"
-    },
-    {
-      "path": "source/left-overlap-add.psd",
-      "bytes": 4226602,
-      "sha256": "cb61590afec10fb2d7f8996a1635640027322c9aeeb156893b360897a8eb6202"
     },
     {
       "path": "verification/v38-adoption.json",

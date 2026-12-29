@@ -40,7 +40,7 @@ v35の左右向きを基に、左向きで遠くなる目の幅、鼻筋側の�
 
 再編集するときは新公開元の[左向きの鼻筋と耳のPNG・SVG](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source)から必要なファイルを取得し、この版の作業用コピーの `source/` 以下に同じ階層で配置してください。
 
-[CMO3](source/koyomi-v36.cmo3)はこの版に収録しています。[39層PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source/koyomi-v36.psd)は新公開元から取得してください。元の37層は画素・位置・表示状態を保持し、新しい2層は初期非表示です。正面のPSD合成画素はv35と同一。[原画の照合](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source/left-overlap-source.json)・[設定記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source/rig-notes-v36.json)。追加用2層PSDは `left-overlap-add.psd` です。
+[CMO3](source/koyomi-v36.cmo3)はこの版に収録しています。[39層PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source/koyomi-v36.psd)は新公開元から取得してください。元の37層は画素・位置・表示状態を保持し、新しい2層は初期非表示です。正面のPSD合成画素はv35と同一。[原画の照合](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source/left-overlap-source.json)・[設定記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source/rig-notes-v36.json)。追加用2層PSDは [`left-overlap-add.psd`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/source/left-overlap-add.psd) です。
 
 正面・右向き2,160条件では、頂点数の変わらないパーツの最大形状差は約4.052原画px、表示率差0。元の30秒901フレームでは最大約0.353原画px、通常の正面は約0.046原画pxです。完全な形状一致とは扱いません。閉じ目は頂点数が変わるため点ごとの比較から除外し、画像の被覆と録画で確認しています。[形状照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/verification/motion-preservation.json)。
 
@@ -55,3 +55,5 @@ v35の左右向きを基に、左向きで遠くなる目の幅、鼻筋側の�
 独自のモデル・原画・文書・映像部分は **CC BY 4.0**、合成音声は例外です。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は配布しません。
 
 制作時の機能参照：[Live2D公式・ワープデフォーマ](https://docs.live2d.com/cubism-editor-manual/making-and-placement-of-warp-deformer/)。
+
+再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/` に元の名前で保存してください。Cubism Editorでは、取得したPSDと同名の既存原画を選んで差し替えてください。

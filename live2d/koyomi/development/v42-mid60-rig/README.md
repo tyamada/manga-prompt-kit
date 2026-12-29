@@ -19,7 +19,7 @@ v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動か�
 
 - 実行：[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v42-mid60-rig/runtime/koyomi.model3.json)
 - Cubism編集原本：`source/koyomi-v42-mid60.cmo3`
-- 読み込み用PSD：`source/right60-rig-parts.psd`（17層）
+- 読み込み用PSD：[`source/right60-rig-parts.psd`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v42-mid60-rig/source/right60-rig-parts.psd)（17層）
 - [各パーツのPNG・作画用SVG（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/source)・[素材情報](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v42-mid60-rig/source/parts.json)
 
 Viewerで `Mid60States` を再生すると低速開閉、`Mid60Voice` を再生すると音声に合わせた開閉を確認できます。公開モデルは無音です。単体WAVとSound参照は含めません。手元で音声を組み合わせる場合は[採用音声Iの案内](../../audio/README.md)を参照してください。
@@ -33,3 +33,5 @@ Viewerで `Mid60States` を再生すると低速開閉、`Mid60Voice` を再生�
 ## 利用条件
 
 独自モデル・編集素材・画像・モーション・文書・検証記録・映像部分は、権利の存在と保有の範囲で **CC BY 4.0**。**合成音声は対象外**で、VOICEVOXと春日部つむぎの規約に従います。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)。単体WAV、全画面録画、アプリ・SDKは含みません。
+
+再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/` に元の名前で保存してください。Cubism Editorでは、取得したPSDと同名の既存原画を選んで差し替えてください。
