@@ -1,0 +1,123 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>小坂こよみ ｜ ヘアー骨格 v7</title>
+<style>
+*{box-sizing:border-box}body{max-width:1160px;margin:auto;padding:24px;background:#f3f3f8;color:#29253e;font:14px system-ui;font-variant-numeric:tabular-nums}
+small{color:#765b90;letter-spacing:.1em}h1{font-size:25px;margin:4px 0 16px}nav,header{display:flex;align-items:center;gap:8px;flex-wrap:wrap}header{justify-content:space-between}
+button,select{border:1px solid #d9d5e4;border-radius:9px;padding:8px 13px;font:inherit;color:inherit;background:white;cursor:pointer}
+.active,#play{background:#473664;color:white}section{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}article,aside{background:white;border-radius:17px;padding:15px;min-width:0}
+canvas{width:100%;display:block}input{flex:1;min-width:60px;accent-color:#684e98}footer,p{line-height:1.7;margin:8px 0;color:#625a77}aside{flex:1;white-space:nowrap;min-width:150px}strong{display:block;font-size:20px;margin-top:6px}#stats{margin:16px 0}#space{cursor:grab;touch-action:none;background:linear-gradient(#faf9fe,#f5f4fa);border-radius:14px}#tabs{margin-bottom:10px}label{display:flex;align-items:center;gap:5px}label input{min-width:12px}
+@media(max-width:740px){body{padding:10px}section{grid-template-columns:1fr}}
+</style>
+<header><div><small>KOYOMI　 /　 HAIR LAB　07</small><h1>小坂こよみ　ヘアー骨格 v7</h1></div><select id="lock"></select></header>
+<nav id="tabs"></nav><nav id="keys"><small>原画照合</small></nav>
+<nav style="margin-top:12px"><button id="socket">B1 固定接続</button><button id="wrist">LL1 末端の節</button><select id="target" style="max-width:100%"><option value="">修正対象387点を選ぶ</option></select></nav><section><article><header><b id="heading">原画と物理骨格</b><span id="angle"></span></header>
+<canvas id="art" width="960" height="860"></canvas><p id="desc"></p></article>
+<article><header><b>頭皮と毛束の骨格</b><button id="home">視点を戻す</button></header>
+<canvas id="space" width="960" height="860"></canvas><nav><span id="deg"></span><input id="yaw" aria-label="観察角度" type="range" min="0" max="359" value="132"><label><input type="checkbox" id="free">接続部を拡大</label></nav></article></section>
+<nav><button id="play">再生</button><button id="prev">−1</button><button id="next">＋1</button><span id="time"></span><input id="seek" type="range" min="0" max="720" step="1" aria-label="時刻"><select id="speed"><option value=".25">0.25倍</option><option value=".5">0.5倍</option><option value="1" selected>等速</option></select></nav>
+<nav id="stats"></nav><article><header><b id="len"></b><span>節長　/　原画px換算</span></header><nav id="bars" style="margin-top:12px"></nav></article>
+<footer>緑は頭皮の固定点、金色はB1の接続部。右の図をドラッグして回転できます。原画照合は一周回転の45°ごと。<br>長さは丸め前の3D座標から計測。表示は約30fps、検査は120Hzと各区間の中間時刻です。</footer>
+<script src="viewer.js"></script><script>
+const $=k=>document.getElementById(k),names=Object.keys(palette),radY=Math.PI/180
+for(let k of ['',...names])$('lock').add(new Option(k||'全21束',k))
+let mode,frame,clip,playing=false,start=0,angle=132,mark=-1
+const photos=Object.keys(cameras).reduce((o,k)=>{let im=new Image();im.onload=()=>{if(clip)draw()};im.src='../koyomi-base-hair-art-v1/art/all/'+k+'.png';o[k]=im;return o},{})
+function pause(){playing=false;$('play').textContent='再生'}
+function use(k,n){
+ pause();mark=-1;$('target').value='';mode=k;clip=clips[k]
+ for(let key of ['coord','connector','cloth'])if(typeof clip[key]==='string')clip[key]=new Int16Array(Uint8Array.from(atob(clip[key]),c=>c.charCodeAt(0)).buffer)
+ frame=n??0
+ $('free').checked=false;draw()
+}
+for(let [k,v] of Object.entries({turn:'一周回転',right:'右肩',left:'左肩',both:'両肩',switch:'左右交互',stop:'急停止'})){
+ let b=document.createElement('button');b.textContent=v;b.id=k;b.onclick=()=>{use(k)};$('tabs').append(b)
+}
+for(let i=0;i<8;i++){let b=document.createElement('button');b.textContent=i*45+'°';b.onclick=()=>use('turn',i*90);$('keys').append(b)}
+function line(c,a,col,size){c.beginPath();for(let p of a)c.lineTo(p[0],p[1]);c.strokeStyle=col;c.lineWidth=size;c.stroke()}
+function dot(c,p,col,size){c.beginPath();c.arc(p[0],p[1],size,0,7);c.fillStyle=col;c.fill();c.strokeStyle='#fff';c.lineWidth=1;c.stroke()}
+function draw(){
+ let i=clip.t.findIndex(t=>t>=frame);if(i<0)i=clip.t.length-1
+ let n=clip.t[i],v=clip.angles[i],y=v[0]*radY,p=v[1]*radY,pick=$('lock').value,ref=mode==='turn'&&n%90===0,key=String((n/2)%360).padStart(3,'0')
+ for(let el of $('tabs').children)el.className=el.id===mode?'active':''
+ Array.from($('keys').children).slice(1).forEach((el,j)=>el.className=ref&&j===+key/45?'active':'')
+ $('seek').value=n;$('time').textContent=(n/120).toFixed(2)+' / 6 秒'
+ $('angle').textContent='回転 '+v[0].toFixed(1)+'°　前傾 '+v[1].toFixed(1)+'°'
+ $('deg').textContent=Math.round(angle)+'°';$('yaw').value=angle
+ let cam=cameras[key],matrix=([x,h,z])=>{let d=x*Math.sin(y)+z*Math.cos(y);return [x*Math.cos(y)-z*Math.sin(y),h*Math.cos(p)-d*Math.sin(p),d*Math.cos(p)+h*Math.sin(p)]}
+ function point(a,o){return [0,1,2].map(j=>a[o*3+j]/64)}
+ let drawn=false
+ for(let side of [0,1]){
+ let c=$(side?'space':'art').getContext('2d'),theta=side?angle*radY:0
+ let view=([x,h,z])=>[x*Math.cos(theta)-z*Math.sin(theta),-h,x*Math.sin(theta)+z*Math.cos(theta)]
+ let local=q=>view(matrix(q))
+ let b=[0,1,2].map(j=>local(point(clip.connector,i*3+j)))
+ c.resetTransform();c.clearRect(0,0,960,860);let zoom=side&&$('free').checked
+ if(zoom)c.setTransform(4.5,0,0,4.5,480-4.5*b[0][0],430-4.5*b[0][1])
+ else c.setTransform(2,0,0,2,480,342)
+ c.lineJoin='round';c.lineCap='round'
+ if(!side&&ref){if(photos[key].naturalWidth)c.drawImage(photos[key],-cam.cx,-cam.top-115)}
+ else{
+ let offset=590*i
+ for(let [h,w] of [[10,13],[10,13],[5,33],[5,33]]){
+ let prev
+ for(let l=0;l<h;l++){
+ let pts=Array.from({length:w},()=>view(point(clip.cloth,offset++)))
+ if(prev)for(let t=1;t<w;t++){
+ let q=[prev[t-1],prev[t],pts[t],pts[t-1],prev[t-1]]
+ line(c,q,'#9ba7c1',.55);c.fillStyle='#d3daeb';c.fill()}
+ prev=pts}}
+ for(let f=0;f<2;f++)for(let j=0;j<13;j++){
+ let path=[]
+ for(let t=0;t<=64;t++){let a=f?j*Math.PI/13:t*Math.PI/32,h=f?t*Math.PI/32:(j-6)*Math.PI/12
+ path.push(local([92*Math.cos(h)*Math.sin(a),115*Math.sin(h),100*Math.cos(h)*Math.cos(a)]))}
+ line(c,path,'#cdc4e3',.6)}
+ }
+ for(let index of names.map((k,j)=>j).sort((a,b)=>(names[a]===pick)-(names[b]===pick))){
+ let k=names[index],focus=!pick||k===pick
+ let pts=Array.from({length:9},(_,j)=>local(point(clip.coord,i*189+9*index+j)))
+ if(!side&&ref){
+ if(!focus||!original[k][key])continue
+ drawn=true
+ let q=original[k][key].line.map(([x,h])=>[x-cam.cx,h-cam.top-115])
+ line(c,q,'white',4.8);line(c,q,'#d82558',3)
+ c.setLineDash([4,3]);line(c,pts,'#212647',1.65);c.setLineDash([])
+ pts.forEach((pt,j)=>dot(c,pt,'#272448',pick?2.6:1.4))
+ let sel=targets[mark]
+ let pin=sel&&sel[0]===k&&sel[1]===v[0]?sel[2]:k==='B1'&&key==='270'?0:k==='B6'&&key==='315'?7:-1
+ if(pin>=0&&pick){c.beginPath();c.arc(pts[pin][0],pts[pin][1],8,0,7);c.strokeStyle='#00836b';c.lineWidth=2;c.stroke()}
+ }else{
+ c.globalAlpha=focus?1:.13
+ line(c,pts,'#372a45',focus?5:2);line(c,pts,palette[k],focus?3.6:1.2)
+ if(focus)pts.forEach((pt,j)=>dot(c,pt,j===0?'#362340':palette[k],pick?3.2:1.9))
+ c.globalAlpha=1
+ }}
+ if(side&&(pick==='B1'||!pick)){
+ line(c,b,'#673707',4.8);line(c,b,'#ffb538',3)
+ b.forEach((pt,j)=>dot(c,pt,['#00836b','#ffa814','#433653'][j],4.5))
+ }}
+ $('heading').textContent=ref?'原画と骨格の投影':'正面からの動き'
+ $('desc').textContent=ref?(drawn?'赤は原画の採寸線、紺は物理骨格。採寸点の差は0.001px未満。':'この方向には選択した束の採寸記録がありません。'):'灰色は試験用の襟と袖。点は各節の端です。'
+ let j=pick?names.indexOf(pick):13
+ $('len').textContent=names[j]+'　8節の長さ'
+ $('bars').innerHTML=lengths[j].map((a,l)=>'<div style="flex:1;min-width:70px">点 '+l+' → '+(l+1)+'<b style="display:block;margin-top:4px">'+a.toFixed(3)+'</b><div style="border-radius:3px;height:5px;margin-top:6px;background:'+palette[names[j]]+';width:'+a*2+'%"></div></div>').join('')
+ let choice=targets[mark]
+ $('stats').innerHTML=['修正対象','節長の最大誤差','頭皮固定点のずれ','B1 接続の隙間'].map((q,j)=>'<aside>'+q+'<strong>'+[choice?choice[3].toFixed(3)+' → 0.000 px':'387 / 387 点',...['segError','fixDrift','joinGap'].map(k=>(report[mode][k]<.001?'0.001 px未満':report[mode][k].toFixed(3)+' px'))][j]+'</strong></aside>').join('')
+}
+targets.forEach(([k,a,n,e],i)=>$('target').add(new Option(k+'　'+a+'°　点'+n+'　v6 '+e.toFixed(3)+' px',i)))
+$('target').onchange=()=>{if($('target').value===''){clearMark();draw();return};let j=+$('target').value;let [k,a]=targets[j];$('lock').value=k;use('turn',a*2);mark=j;$('target').value=j;draw()}
+$('socket').onclick=()=>{$('lock').value='B1';use('turn',540);$('free').checked=true;draw()}
+$('wrist').onclick=()=>{$('lock').value='LL1';use('both',180)}
+function clearMark(){mark=-1;$('target').value=''}
+$('prev').onclick=()=>{pause();clearMark();frame=clip.t.filter(x=>x<frame).pop()??0;draw()}
+$('next').onclick=()=>{pause();clearMark();frame=clip.t.find(x=>x>frame)??720;draw()}
+$('seek').oninput=e=>{pause();clearMark();frame=+e.target.value;draw()}
+$('yaw').oninput=e=>{angle=+e.target.value;draw()}
+$('home').onclick=()=>{angle=132;draw()}
+$('lock').onchange=()=>{mark=-1;$('target').value='';$('free').checked=false;draw()};$('free').onchange=draw
+let drag
+$('space').onpointerdown=e=>{drag=e.clientX;$('space').setPointerCapture(e.pointerId)}
+$('space').onpointermove=e=>{if($('space').hasPointerCapture(e.pointerId)){angle=(angle+drag-e.clientX+720)%360;drag=e.clientX;draw()}}
+$('play').onclick=()=>{if(playing)return pause();clearMark();if(frame>=720)frame=0;start=performance.now();playing=true;$('play').textContent='停止'}
+function tick(t){if(playing){frame=Math.min(720,frame+Math.max(0,t-start)*.12*+$('speed').value);start=t;draw();if(frame===720)pause()}requestAnimationFrame(tick)}
+$('lock').value='B1';use('turn',540);requestAnimationFrame(tick)
+</script></html>
