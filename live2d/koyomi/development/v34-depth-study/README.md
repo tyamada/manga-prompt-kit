@@ -1,5 +1,7 @@
 # こよみ v34：右斜め向きの遠近調整
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v34-depth-study/runtime)をフォルダー構成を保ったまま取得し、`koyomi-v34.model3.json` を開いてください。 [モーションの維持を確認した記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v34-depth-study/verification/motion-preservation.json)
+
 v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・幅、鼻筋側の目の隠れ方と耳が髪から出る範囲を調整した開発版です。頭部画像の切替は使いません。45度は作画上の目標で、実角度を測定したものではありません。
 
 ![5段階の顔向き](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v34-depth-study/preview/smooth-turn-comparison.jpg)
@@ -23,7 +25,7 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 
 ## 開く・再生する
 
-1. Cubism Viewerで [`runtime/koyomi-v34.model3.json`](runtime/koyomi-v34.model3.json) を開きます（SDK5.3対応）。
+1. Cubism Viewerで [`runtime/koyomi-v34.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v34-depth-study/runtime/koyomi-v34.model3.json) を開きます（SDK5.3対応）。
 2. 自動目パチ・カーソル追従・呼吸・アイドリングモーション・手動表情を解除し、パラメータをデフォルトへ戻します。
 3. `ShowcaseTurn` は連続向き、`ShowcaseR45` は終点、`Showcase` は通常向きの30秒シーンです。元の毛束物理演算も使うため、物理演算をオンにします。
 4. `SmoothTurnCheck` は途中の5段階で口・閉眼を確認する20秒シーンです。この比較動画は物理演算オフです。

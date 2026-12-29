@@ -43,7 +43,9 @@
 
 ## 再生・編集
 
-1. Cubism Viewer（SDK5.3対応）で [runtime/koyomi.model3.json](runtime/koyomi.model3.json) を開きます。配布モデルは無音です。
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/runtime)をフォルダー構成を保ったまま取得し、`koyomi.model3.json` を開いてください。
+
+1. Cubism Viewer（SDK5.3対応）で [runtime/koyomi.model3.json](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/runtime/koyomi.model3.json) を開きます。配布モデルは無音です。
 2. 自動目パチ・カーソル追従・呼吸・アイドリング・手動表情を解除し、パラメータを初期値へ戻します。髪の物理演算をオンにして `ShowcaseBoth`（左右連続）または `ShowcaseL45`（左斜め）を再生します。
 3. 手動表情は6種類。`HairStrandsCheck`の直接駆動検査では物理演算をオフにします。
 4. 編集原本は [CMO3](source/koyomi-v38.cmo3)、原画は [39層PSD](source/koyomi-v38.psd)。[層一覧](source/layers.json)と追加用素材も同梱しています。
@@ -66,7 +68,7 @@
 
 ## 右80度の開発版 v39
 
-[右80度のまばたき・口の途中形状を改善した開発版](development/v39-right80-continuous/README.md)を保存しました。採用音声Iと既存6表情を保持していますが、45度→80度の接続中に二重輪郭が残るため、通常配布のv38は維持します。確認動画・編集原本・実行モデルと未解決フレームを同梱。単体WAV・全画面録画は含みません。
+[右80度のまばたき・口の途中形状を改善した開発版](development/v39-right80-continuous/README.md)を保存しました。採用音声Iと既存6表情を保持していますが、45度→80度の接続中に二重輪郭が残るため、通常配布のv38は維持します。確認動画・編集原本・実行モデルと未解決フレームはリンク先から取得できます。単体WAV・全画面録画は含みません。
 
 
 ## v40：右80度への表示切り替え

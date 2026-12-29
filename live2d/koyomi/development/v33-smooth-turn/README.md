@@ -1,5 +1,7 @@
 # こよみ v33：正面から右斜めへの連続向き
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v33-smooth-turn/runtime)をフォルダー構成を保ったまま取得し、`koyomi-v33.model3.json` を開いてください。
+
 v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の切替を作り直した検証版です。**同じ原画を連続して変形し、頭部画像の半透明切替を使いません。** 右45度は作画上の目標で、実際の角度を測定したものではありません。
 
 ![連続右向きの5段階](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v33-smooth-turn/preview/smooth-turn-comparison.jpg)
@@ -20,7 +22,7 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 
 ## 開く・再生する
 
-1. Cubism Viewerで [`runtime/koyomi-v33.model3.json`](runtime/koyomi-v33.model3.json) を開きます（SDK 5.3対応）。
+1. Cubism Viewerで [`runtime/koyomi-v33.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v33-smooth-turn/runtime/koyomi-v33.model3.json) を開きます（SDK 5.3対応）。
 2. 自動目パチ・カーソル追従・呼吸・アイドリングモーション・手動表情は解除し、最初にパラメータをデフォルト値へ戻します。
 3. `motions > ShowcaseTurn` は正面と右斜めを滑らかに往復する30秒シーンです。口・まばたき・6表情・小さな顔の傾きと、元の髪物理演算を併用するため、**物理演算をオン**にします。
 4. `ShowcaseR45` は右向きの終点で同じ音声と6表情を確認します。`Showcase` は通常向きです。各シーンには連続向きの値も含めています。

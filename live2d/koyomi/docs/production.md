@@ -39,13 +39,13 @@ v21はこの髪揺れ構造と元絵の顔立ち・肩固定を継承してい�
 
 Viewerでは対象モデル1つだけを開いて再生してください。旧版の同時描画は遅延の原因になります。未保存の他作業を閉じたり破棄したりしないでください。確認したMacには既存v12のViewer音声開始順序修正があります。今回アプリ本体に追加変更はしていません。他環境・音声機器で同じ開始精度を保証するものではありません。
 
-`verification/history/v19/` は以前の同期調査を保持した履歴です。v20の髪だけの確認は `verification/hair-isolation-check.json` に保持しています。v21の確認結果は `verification/runtime-check.json` と `verification/expression-check.json` です。
+[v19の同期調査](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/verification/history/v19) は以前の同期調査を保持した履歴です。v20の髪だけの確認は [`verification/hair-isolation-check.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/verification/hair-isolation-check.json) に保持しています。v21の確認結果は [`verification/runtime-check.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/verification/runtime-check.json) と [`verification/expression-check.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/verification/expression-check.json) です。
 
 ## 公開範囲
 
 単体WAVと個人パスが映る全画面録画は含めていません。配布モデル設定のSound参照を外し、無音で再生できます。利用者自身の音声生成・追加手順は `audio/README.md` にあります。ソフトウェア・SDK・音声ライブラリ本体も含みません。
 
-独自部分のCC BY 4.0と合成音声の例外は[LICENSE.md](../LICENSE.md)を参照してください。旧v17・v19・v20 Releaseは履歴として保持しています。ファイルの照合には `verification/files.json` と `verification/SHA256SUMS` を使います。台帳自身は循環参照を避けるため照合対象外です。
+独自部分のCC BY 4.0と合成音声の例外は[LICENSE.md](../LICENSE.md)を参照してください。旧v17・v19・v20 Releaseは履歴として保持しています。ファイルの照合には `verification/files.json` と `verification/SHA256SUMS` を使います。移行したファイルは[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/SHA256SUMS)で確認できます。台帳自身は循環参照を避けるため照合対象外です。
 
 ## 次版の拡張
 
@@ -110,6 +110,8 @@ v29の口修正済みCMO3を複製し、左右の眉それぞれに約±6度の�
 
 ## v31：斜め向きと目パチ・口の分離（2026-11-24）
 
+[原画レイヤーの変更記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/verification/v31-source-change.json)
+
 v30を複製し、左右向きの端点の中央列6点を段階的に調整しました。正面は同一で、髪留めを反転流用せず、肩を固定したまま目鼻口の中心を移しています。首素材に残った旧顎線をSVGで塗り直してPSDとテクスチャを更新しました。他34層の描画内容・位置・可視状態は同一です。髪物理演算・音声・6表情・既存モーションは変更していません。
 
 検証中、閉じ口ArtMesh4に左目開閉のキーが入り、閉眼時だけ口開閉に関係なく線が表示される既存不具合を発見。閉じ口から目パチのキーを削除し、口開閉へ制御を限定しました。360組合せで開閉0.1以上の線非表示、他パーツの表示率保持、新規の三角形反転なしを確認。修正後の実行モデルを開き直して、音声付きShowcaseとHeadTurnCheckを収録しました。測定値・精度・限界は[実行検証](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/verification/v31-runtime.json)を参照してください。
@@ -165,7 +167,7 @@ Viewerの音声付き録画で口の遅れは約8ms・14ms（30fps、分解能�
 
 ## v38：採用音声Iを反映（2026-11-25）
 
-採用IのWAVは元と音素長・間・398429サンプルが同一で、確認済みv36の顔立ち・動作・髪物理・6表情を保持しました。ローカル直下の旧ドラフト編集原本は使わず、再出力照合済み保存版を採用し、MOC3・PNG・物理JSONの再出力一致を確認。Viewerの左右連続／左斜めを音声付き録画し、口の遅れ約12ms、肩4領域0px。映像と音声の個別補正はありません。音声単体は公開せず、調声JSONを同梱。[現在版](../README.md)。v37右80度試作は未統合です。
+採用IのWAVは元と音素長・間・398429サンプルが同一で、確認済みv36の顔立ち・動作・髪物理・6表情を保持しました。ローカル直下の旧ドラフト編集原本は使わず、再出力照合済み保存版を採用し、MOC3・PNG・物理JSONの再出力一致を確認。Viewerの左右連続／左斜めを音声付き録画し、口の遅れ約12ms、肩4領域0px。映像と音声の個別補正はありません。音声単体は公開せず、調声JSONは[新公開元](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/audio/self-introduction.audio-query.json)から取得できます。[現在版](../README.md)。v37右80度試作は未統合です。
 
 
 ## v40（2026-11-25）

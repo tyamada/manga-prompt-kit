@@ -1,5 +1,7 @@
 # v44：奥側の目と肌の下塗りの修正試作
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v44-eye-skin-study/runtime)をフォルダー構成を保ったまま取得し、`koyomi.model3.json` を開いてください。
+
 **右80度の完成版ではありません。** v43の連続変形試作を基に、奥側の目の表示切り替えと肌の下塗りを修正しました。v42の中間向きのリグは未統合です。鼻の突出・近い目と口の配置・顎と首・遠い耳と輪郭の仕上げが残っています。通常配布とReleasesは[v38](../../README.md)を維持します。
 
 ## 保存物
@@ -7,7 +9,7 @@
 - [向きの往復・採用音声I・開閉・6表情（30秒）](preview/study-turn-30s.mp4)／[無音版](preview/study-turn-30s-silent.mp4)
 - [中間向きの音声同期・6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
 - [向きの途中フレーム](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/preview/turn-states.jpg)／[6表情比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/preview/study-turn-six-expressions.jpg)
-- 編集原本：`source/koyomi-v44.cmo3`、実行モデル：`runtime/koyomi.model3.json`
+- 編集原本：`source/koyomi-v44.cmo3`、実行モデル：[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v44-eye-skin-study/runtime/koyomi.model3.json)
 - [横向き用の肌のPNG（新公開元）](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/source/R44_SkinClean.png)・[読み込み用PSD](source/skin-clean-add.psd)
 - [編集箇所と残る作業](source/editing-notes.json)
 

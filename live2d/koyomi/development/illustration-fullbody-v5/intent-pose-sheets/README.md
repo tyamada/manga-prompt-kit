@@ -1,6 +1,6 @@
 # こよみ　動作の意図から作った全身立ち絵
 
-8モーションについて、始点・中間3点・終点の計40ポーズを、動作の意図から作画しました。生成に添付したのは[こよみの正面全身原画](../../full-body-hands/full-body-front-v1.png)だけです。v5の画像、関節座標、角度、画像から測った値は作画に使っていません。[画像生成に使用した指示全文](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/creation-prompts.json)
+8モーションについて、始点・中間3点・終点の計40ポーズを、動作の意図から作画しました。生成に添付したのは[こよみの正面全身原画](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/full-body-hands/full-body-front-v1.png)だけです。v5の画像、関節座標、角度、画像から測った値は作画に使っていません。[画像生成に使用した指示全文](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/illustration-fullbody-v5/intent-pose-sheets/creation-prompts.json)
 
 両足の接地と人物の大きさを保ち、全身が入る固定の正面画角を指定しました。右は本人から見た右です。各シートは左から始点・中間3点・終点です。
 

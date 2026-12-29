@@ -1,5 +1,7 @@
 # こよみ v35：左右の顔向きの土台
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v35-left-turn-study/runtime)をフォルダー構成を保ったまま取得し、`koyomi-v35.model3.json` を開いてください。
+
 v34を基に左斜め向きの頭部・髪の追従を追加した開発版です。正面・右向きは保持し、音声同期・まばたき・口・6表情と一緒にViewerで確認しました。左側専用の鼻筋・遠い目・耳の細かな隠れ方は、右側v34より未完成です。左右80度までの完成横顔とは区別してください。
 
 ![左向きの5段階](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/preview/smooth-left-comparison.jpg)
@@ -19,7 +21,7 @@ v34を基に左斜め向きの頭部・髪の追従を追加した開発版で�
 - 右向き専用の目・鼻・耳の局所調整は左側で正面基準へ戻します。右用の覆いを左側に誤表示しません。左専用の細部の作り込みは次の工程です。
 - v34の口の表示切替（閉口0.049まで、0.05以上で閉じ口線を非表示）、元WAV、元の発話曲線、6表情、物理設定を保持しました。
 
-1. Cubism Viewer（SDK5.3対応）で [`runtime/koyomi-v35.model3.json`](runtime/koyomi-v35.model3.json) を開きます。
+1. Cubism Viewer（SDK5.3対応）で [`runtime/koyomi-v35.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v35-left-turn-study/runtime/koyomi-v35.model3.json) を開きます。
 2. 自動目パチ・カーソル追従・呼吸・アイドリング・手動表情をオフにして、パラメータを初期値へ戻します。
 3. `ShowcaseBoth` が左右の連続向き、`ShowcaseL45` が左終点です。髪の物理演算をオンにして再生します。`ShowcaseTurn`・`ShowcaseR45` は従来の右向きシーンです。
 4. `SmoothLeftCheck` は物理演算オフで、5段階の向きで口と閉眼を確認します。

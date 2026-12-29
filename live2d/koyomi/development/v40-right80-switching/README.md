@@ -1,5 +1,7 @@
 # こよみ v40：まばたき中に切り替える右80度モデル
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v40-right80-switching/runtime)をフォルダー構成を保ったまま取得し、`koyomi.model3.json` を開いてください。
+
 v39で発生していた、45度側と右80度側が半透明で重なる二重輪郭を、**表示する側を一つに限定する方式**で解消しました。形状を動かすパラメータと表示の切り替えを分離し、閉眼中に切り替えます。**全角度を一続きに変形する連続モーフではありません。** 通常配布の[v38](../../README.md)は維持します。
 
 v38の正面〜45度の顔立ち・採用音声I・既存6表情と、v39で改善した右80度のクリッピングによるまばたき・口の連続開閉を保持しています。
@@ -15,7 +17,7 @@ v38の正面〜45度の顔立ち・採用音声I・既存6表情と、v39で改�
 
 ## 実行と編集
 
-`runtime/koyomi.model3.json` が実行モデル、`source/koyomi-v40.cmo3` がCubism編集原本です。右80度の[追加PSD](source/right80/right80-continuous-add.psd)はこの版に収録しています。個別のPNG・SVGは[新公開元](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/source/right80)から取得できます。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照してください。
+[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v40-right80-switching/runtime/koyomi.model3.json) が実行モデル、`source/koyomi-v40.cmo3` がCubism編集原本です。右80度の[追加PSD](source/right80/right80-continuous-add.psd)はこの版に収録しています。個別のPNG・SVGは[新公開元](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/source/right80)から取得できます。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照してください。
 
 Viewerでは `Right80Turn` の `showcase-r80.motion3.json` を再生すると移行を確認できます。`Right80Voice` は右80度の音声確認、`Right80States` は低速の開閉確認です。動画の後半には既存の6表情が入っています。右80度専用の6表情を新たに完成させた版ではありません。
 
@@ -25,7 +27,7 @@ Viewerでは `Right80Turn` の `showcase-r80.motion3.json` を再生すると移
 
 - `ParamProfileR45=1` と `ParamProfileR80` で右向きの形状を操作します。
 - `ParamProfileR80Visible` は **0または1だけ**を設定します。0は従来側、1は右80度側です。0.5などの中間値にすると再び半透明で重なるため、スライダーによる連続補間やフェードに使わないでください。
-- 同梱モーションは表示パラメータにステップ補間を使用し、フェードを0に設定しています。独自の実行環境でも、他のモーションを混ぜた後に0/1を直接設定し、切り替えは閉眼中に行ってください。[設定値](runtime/switching-guide.json)。
+- 同梱モーションは表示パラメータにステップ補間を使用し、フェードを0に設定しています。独自の実行環境でも、他のモーションを混ぜた後に0/1を直接設定し、切り替えは閉眼中に行ってください。[設定値](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v40-right80-switching/runtime/switching-guide.json)。
 - 通常側の既定状態は `ParamProfileR80=0, ParamProfileR80Visible=0`、右80度の終点は `ParamProfileR45=1, ParamProfileR80=1, ParamProfileR80Visible=1` です。
 
 ## 確認範囲と今後

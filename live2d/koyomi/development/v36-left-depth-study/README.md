@@ -1,5 +1,7 @@
 # こよみ v36：左斜めの目・鼻・耳の調整
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/runtime)をフォルダー構成を保ったまま取得し、`koyomi-v36.model3.json` を開いてください。
+
 v35の左右向きを基に、左向きで遠くなる目の幅、鼻筋側の隠れ方、耳を覆う髪を追加調整した開発版です。元の顔立ち・音声の発話曲線・6表情・毛束物理演算を保ちながら、Viewerで実再生を確認しました。
 
 ![左向き5段階](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/preview/smooth-left-comparison.jpg)
@@ -26,7 +28,7 @@ v35の左右向きを基に、左向きで遠くなる目の幅、鼻筋側の�
 
 ## 開く・再生する
 
-1. Cubism Viewer（SDK5.3対応）で [`runtime/koyomi-v36.model3.json`](runtime/koyomi-v36.model3.json) を開きます。
+1. Cubism Viewer（SDK5.3対応）で [`runtime/koyomi-v36.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v36-left-depth-study/runtime/koyomi-v36.model3.json) を開きます。
 2. 自動目パチ・カーソル追従・呼吸・アイドリング・手動表情をオフにし、パラメータを初期値に戻します。
 3. `ShowcaseBoth` が左右連続、`ShowcaseL45` が左終点です。髪の物理演算はオンで再生します。
 4. `SmoothLeftCheck` は物理演算オフで、途中5段階の口とまばたきを確認します。`ShowcaseTurn`・`ShowcaseR45` は従来の右向きシーンです。

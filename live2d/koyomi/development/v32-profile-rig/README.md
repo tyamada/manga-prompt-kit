@@ -1,5 +1,7 @@
 # v32 右45度の横顔組込み試作
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-rig/runtime)をフォルダー構成を保ったまま取得し、`koyomi-v32.model3.json` を開いてください。
+
 **開発版です。安定配布のv31を置き換えるものではありません。** 右45度は作画上の目安で、パラメータ値から実角度を測定したものではありません。
 
 ![右45度の6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v32-profile-rig/preview/profile-r45-six-expressions.jpg)
@@ -16,7 +18,7 @@ v31の目・眉・口・閉眼線・笑顔目・視線・6表情を横顔へ配�
 
 ## 開く・再生する
 
-1. Cubism Viewerで [`runtime/koyomi-v32.model3.json`](runtime/koyomi-v32.model3.json) を開きます（SDK 5.3対応）。
+1. Cubism Viewerで [`runtime/koyomi-v32.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-rig/runtime/koyomi-v32.model3.json) を開きます（SDK 5.3対応）。
 2. 自動目パチ・カーソル追従・呼吸・アイドリングモーション・手動表情は解除し、物理演算をオンにします。最初はパラメータをデフォルトに戻してください。
 3. `motions > ShowcaseR45` が右45度、`Showcase` が通常向きです。右45度から通常へ戻るときも、いったんパラメータをデフォルトに戻します。
 4. 配布モデルは無音です。音声付きの確認は上記動画を使います。音声を追加する場合は、安定版の音声追加手順を参照してください。WAVの相対参照は配布設定から除いています。

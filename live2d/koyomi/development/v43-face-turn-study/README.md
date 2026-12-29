@@ -1,5 +1,7 @@
 # v43：v38の顔を使う連続変形の検証試作（80度は未完成）
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v43-face-turn-study/runtime)をフォルダー構成を保ったまま取得し、`koyomi.model3.json` を開いてください。
+
 **45度から右80度までを完成させたモデルではありません。** v38の顔と既存の開閉・6表情の階層を使い、v42の中間向きの比率を参考に、同じ描画パーツを連続変形させる試作を行いました。v42の17パーツのリグそのものは未統合です。鼻の突出・遠い目の隠れ方・顎と首の接続が右80度の条件を満たさず、終点は未合格です。通常配布[v38](../../README.md)・[v40](../v40-right80-switching/README.md)・[v42](../v42-mid60-rig/README.md)は保持します。完成版のReleaseは更新していません。
 
 ## 確認動画と編集原本
@@ -8,7 +10,7 @@
 - [中間形状の音声同期確認・後半の6表情（30秒）](preview/study-voice-30s.mp4)／[無音版](preview/study-voice-30s-silent.mp4)
 - [向きの途中フレーム](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v43-face-turn-study/preview/turn-states.jpg)／[6表情の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v43-face-turn-study/preview/study-turn-six-expressions.jpg)
 - Cubism編集原本：`source/koyomi-v43.cmo3`
-- 実行モデル：`runtime/koyomi.model3.json`
+- 実行モデル：[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v43-face-turn-study/runtime/koyomi.model3.json)
 - [編集箇所・未合格理由](source/editing-notes.json)
 
 音声：**VOICEVOX:春日部つむぎ**（採用音声I）。映像と音声を同じ時間だけ切り出し、音声単独の同期補正は行っていません。単体WAVとSound参照は公開物に含めません。音声の再生成・自分の環境での組み合わせは[採用音声Iの案内](../../audio/README.md)を参照してください。

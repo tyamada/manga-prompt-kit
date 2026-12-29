@@ -1,5 +1,7 @@
 # v42：中間向きのまばたき・口開閉の実行試作
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v42-mid60-rig/runtime)をフォルダー構成を保ったまま取得し、`koyomi.model3.json` を開いてください。
+
 v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動かせる単独モデルにしました。**向きは約60度の固定です。45度から80度への連続モーフ、および既存6表情・顔向き・髪揺れの統合は未完了です。** 約60度は作画上の呼称で、物理角度の計測値ではありません。通常配布[v38](../../README.md)と[v40](../v40-right80-switching/README.md)は保全しています。
 
 ![開閉の確認](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/preview/blink-mouth-states.jpg)
@@ -13,7 +15,7 @@ v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動か�
 
 ## モデルと編集素材
 
-- 実行：`runtime/koyomi.model3.json`
+- 実行：[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v42-mid60-rig/runtime/koyomi.model3.json)
 - Cubism編集原本：`source/koyomi-v42-mid60.cmo3`
 - 読み込み用PSD：`source/right60-rig-parts.psd`（17層）
 - [各パーツのPNG・作画用SVG（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/source)・[素材情報](source/parts.json)

@@ -13,53 +13,28 @@
     },
     {
       "path": "LICENSE.md",
-      "bytes": 3320,
-      "sha256": "8267de325e3aedad08b425555388db10f650c56bb1b220dc9c0b6add9cb6ab3d"
+      "bytes": 10129,
+      "sha256": "4b056b19ea77cbe8dbd2512c715b491a8a2b688234cb2fb220337012f6fa5a58"
     },
     {
       "path": "README.md",
-      "bytes": 13132,
-      "sha256": "1c90450171b35803e7b707011af4fe61ce832503e3504f16b548da07b8f47a1d"
+      "bytes": 13934,
+      "sha256": "d738859c3132182377919f21be75ccc35be406fb15cf9622668eb31f1623179c"
     },
     {
       "path": "audio/README.md",
-      "bytes": 1423,
-      "sha256": "3d45d8e4ed9cccccc7c1fec2c58aeab5fa46e4699fee16cee60e6f29a02b34d9"
-    },
-    {
-      "path": "audio/script.txt",
-      "bytes": 162,
-      "sha256": "fac7510a8be06db1be56216b3a0574602bb49c3fee69818409e6cd04e9ba5979"
-    },
-    {
-      "path": "audio/self-introduction.audio-query.json",
-      "bytes": 14274,
-      "sha256": "7b294450812b3d1b15b131bcc2365aefd1784cd9e216a3731a029e71d6df5e69"
+      "bytes": 1900,
+      "sha256": "81629afadc51741dab647fa7ce425a8a19d6361a5a9ed4077e37e75d7f9f3960"
     },
     {
       "path": "development/README.md",
-      "bytes": 1408,
-      "sha256": "4b713fe10d11df56ac4d988365515b5ca6acb3bd476274d12a3ee942b1f3023e"
+      "bytes": 3019,
+      "sha256": "75664055c2ff46212bf0de5b41a287e150fe00ff4b3c814f60703ed4ccfa1467"
     },
     {
       "path": "development/full-body-hands/README.md",
-      "bytes": 1333,
-      "sha256": "ee93bc588e34483c49cbe5b16b06d2cc7543f110ddd7f230845f7136ceecea89"
-    },
-    {
-      "path": "development/full-body-hands/full-body-front-v1.png",
-      "bytes": 1257007,
-      "sha256": "0e35840326a57b73f8ae0a9956ab4b401ea8bd44893c176bd00aa490d4c1c443"
-    },
-    {
-      "path": "development/full-body-hands/generation.json",
-      "bytes": 823,
-      "sha256": "0afc707a7b48511104e8dfbc02cafa799b716dc8406e39029501b7c6ac61e43e"
-    },
-    {
-      "path": "development/full-body-hands/hand-pose-guide.png",
-      "bytes": 1316595,
-      "sha256": "e48ed1b0f6851e532441519d0300cc369cc8e963bd88603b8ef2929036ab815f"
+      "bytes": 1713,
+      "sha256": "7292e4bb3a3321b00ec1a44f22b451f6860a87ea51937b6c729b458769bcfe6a"
     },
     {
       "path": "development/v22-hair-profile/README.md",
@@ -153,8 +128,8 @@
     },
     {
       "path": "development/v23-expression-study/README.md",
-      "bytes": 3026,
-      "sha256": "3ea638dd63c8e5f2ce9a5abf8251d68d7afcf6e31c8a0aaca21354833aa3512d"
+      "bytes": 3822,
+      "sha256": "f13ef17b5e24db0867d2228361547b6708de8709535fa3e22c66560ce66d3841"
     },
     {
       "path": "development/v23-expression-study/preview/showcase-30s-silent.mp4",
@@ -165,96 +140,6 @@
       "path": "development/v23-expression-study/preview/showcase-30s.mp4",
       "bytes": 1506973,
       "sha256": "8b2a641df0f36970af7b2424d5566e15787c913288e5f64ce5a506ec426b29a0"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/expressions/01_normal.exp3.json",
-      "bytes": 446,
-      "sha256": "4623ba9783324b4953c6cb4692dd8a734f7fe8437ffeb33a0ab9b0b155c20b26"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/expressions/02_happy.exp3.json",
-      "bytes": 451,
-      "sha256": "557c2e9eb9366241849736d7852004f517c847be75292626a3621499cb642502"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/expressions/03_surprised.exp3.json",
-      "bytes": 452,
-      "sha256": "686180f8411d03efcb7f5fc29dd2af5af7ffb9d9a9728cee6dd38122c00c82d8"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/expressions/04_idea.exp3.json",
-      "bytes": 451,
-      "sha256": "a8469a1ae92a7293e6375ad31af0eb0cb578ee42c7ae76356a145d00c86c99e9"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/expressions/05_lets_try.exp3.json",
-      "bytes": 448,
-      "sha256": "83e6d1a172ac1948b59758e0343ae82edb340846127216f7ca2dc034bbb78219"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/expressions/06_noticed.exp3.json",
-      "bytes": 459,
-      "sha256": "a27d9c6351aaffbe2a2cef529fedc7032df6cfac97cdfb9e34e9f7cd385d0fe8"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/koyomi.cdi3.json",
-      "bytes": 2321,
-      "sha256": "723800e151a95ccf1056a4c113a77a5cca62b34589419f30c8cf6c63750de764"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/koyomi.moc3",
-      "bytes": 69056,
-      "sha256": "7e3b8cf4cce09a636635caad4a7ca0a76d7c43f7d1ba1234668189cf67a6e380"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/koyomi.model3.json",
-      "bytes": 1252,
-      "sha256": "87df11ebcac87b910a5136892ad35032f898ebaab3bfa0b70f7f3eb583ce2243"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/motions/showcase-30s.motion3.json",
-      "bytes": 25339,
-      "sha256": "6f966625907f36421d7bf1850bc7e249572ec39823d9ef98ae97cc60a8802ccf"
-    },
-    {
-      "path": "development/v23-expression-study/runtime/textures/texture_00.png",
-      "bytes": 1480695,
-      "sha256": "d42e49cc4fc35f248dbb21946a18f2faff353bfc787f570290d5254939f9a6aa"
-    },
-    {
-      "path": "development/v23-expression-study/scene.json",
-      "bytes": 1444,
-      "sha256": "4413ff30527ac83dcb09a2683309116855976afe4dd41536b0d16a4672b53610"
-    },
-    {
-      "path": "development/v23-expression-study/verification.json",
-      "bytes": 2921,
-      "sha256": "53552353da678cfd5bb196f22b910d5b1bae59c104cf9f2d3b399decc44273ea"
-    },
-    {
-      "path": "development/v32-profile-art/README.md",
-      "bytes": 2006,
-      "sha256": "21939976e671d29dc958c116392966f4bc090f3665ff048452cc644c3ecce7b8"
-    },
-    {
-      "path": "development/v32-profile-art/generation-notes.md",
-      "bytes": 1404,
-      "sha256": "aa69b75fe31e68216e72bcba4793ec78bfcd280df5ac664528e2d40fade97e92"
-    },
-    {
-      "path": "development/v32-profile-art/left45-left80-right80-candidates.png",
-      "bytes": 1491368,
-      "sha256": "56c9479b51d21b19e3e21ba93f0f191fcf5b576d6c4f8803ed33011c2d13b337"
-    },
-    {
-      "path": "development/v32-profile-art/right45-head-candidate.png",
-      "bytes": 1437958,
-      "sha256": "4687940f605a79614a24c45c04eaf96b5c36a43e899bc78aaa3af19e17b84586"
-    },
-    {
-      "path": "development/v32-profile-art/verification.json",
-      "bytes": 1157,
-      "sha256": "55ddd84ae7cc2b46130ff6feb46ec987e2d042a9f8465a762b45d219fc513354"
     },
     {
       "path": "development/v32-profile-rig/CREDITS.md",
@@ -268,8 +153,8 @@
     },
     {
       "path": "development/v32-profile-rig/README.md",
-      "bytes": 5590,
-      "sha256": "39a989005c0b9a96da3d2bd0b2a7b99e77578eda63b2f03bb821e5ff56d4db9f"
+      "bytes": 5996,
+      "sha256": "66a0adb6e37484d37bc6121ccd3b756b1b058d870e18edd9eaad9450b4e49d8b"
     },
     {
       "path": "development/v32-profile-rig/preview/showcase-30s-silent.mp4",
@@ -290,106 +175,6 @@
       "path": "development/v32-profile-rig/preview/showcase-r45-30s.mp4",
       "bytes": 1875933,
       "sha256": "1bc8dd0fa12d2f466e30223d6cda1cc8b01dbe23f8d131a8c2ae469ec27792ca"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/expressions/01_normal.exp3.json",
-      "bytes": 1066,
-      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/expressions/02_happy.exp3.json",
-      "bytes": 1082,
-      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/expressions/03_surprised.exp3.json",
-      "bytes": 1076,
-      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/expressions/04_idea.exp3.json",
-      "bytes": 1086,
-      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/expressions/05_lets_try.exp3.json",
-      "bytes": 1088,
-      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/expressions/06_noticed.exp3.json",
-      "bytes": 1095,
-      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/koyomi-v32.cdi3.json",
-      "bytes": 2230,
-      "sha256": "2a9806c3013483261c491a44556df0ac36b8f8f76e9af9d747922ec642472dd8"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/koyomi-v32.moc3",
-      "bytes": 96832,
-      "sha256": "f91968a407d4703697f2fc734d91f674b8614bca6ab08ed7bc9430507d0816ee"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/koyomi-v32.model3.json",
-      "bytes": 2606,
-      "sha256": "b58e6d908b1311acdbc667c2aec255106deb79c769e3ccbddb3a191e4ae029d7"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/koyomi-v32.physics3.json",
-      "bytes": 8243,
-      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/motions/brow-angle-check.motion3.json",
-      "bytes": 1484,
-      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/motions/brow-check.motion3.json",
-      "bytes": 1301,
-      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/motions/gaze-check.motion3.json",
-      "bytes": 2775,
-      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/motions/hair-strands-check.motion3.json",
-      "bytes": 130594,
-      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/motions/head-turn-check.motion3.json",
-      "bytes": 4000,
-      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/motions/mouth-check.motion3.json",
-      "bytes": 1374,
-      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/motions/physics-check.motion3.json",
-      "bytes": 1472,
-      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/motions/showcase-30s.motion3.json",
-      "bytes": 30028,
-      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/motions/showcase-r45.motion3.json",
-      "bytes": 30184,
-      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
-    },
-    {
-      "path": "development/v32-profile-rig/runtime/textures/texture_00.png",
-      "bytes": 2507835,
-      "sha256": "f976db08f1775be222bcd849264d6de0f1db7c9fa87c6f430d4bb2c1c3ad5ceb"
     },
     {
       "path": "development/v32-profile-rig/source/generation.json",
@@ -463,8 +248,8 @@
     },
     {
       "path": "development/v33-smooth-turn/README.md",
-      "bytes": 6624,
-      "sha256": "3fe57a802903baf61701b331b2a4e9b00735a4c02c4d7b6b4b11575a22ab4967"
+      "bytes": 7030,
+      "sha256": "6dba40565a8b548809ca8728108b0e8998cf7219c175f1ce4f886573f5833235"
     },
     {
       "path": "development/v33-smooth-turn/preview/showcase-r45-30s-silent.mp4",
@@ -490,121 +275,6 @@
       "path": "development/v33-smooth-turn/preview/smooth-turn-check.mp4",
       "bytes": 1384933,
       "sha256": "1ce9b8cd2253d1f604b63a70f8a7a7c42dc06859d7177fabd097deafa226bbd8"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/expressions/01_normal.exp3.json",
-      "bytes": 1066,
-      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/expressions/02_happy.exp3.json",
-      "bytes": 1082,
-      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/expressions/03_surprised.exp3.json",
-      "bytes": 1076,
-      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/expressions/04_idea.exp3.json",
-      "bytes": 1086,
-      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/expressions/05_lets_try.exp3.json",
-      "bytes": 1088,
-      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/expressions/06_noticed.exp3.json",
-      "bytes": 1095,
-      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/koyomi-v33.cdi3.json",
-      "bytes": 2177,
-      "sha256": "dc8365a4adc391d704d111e6a729191b5267794df1d97dcfab29242f7dde8ae5"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/koyomi-v33.moc3",
-      "bytes": 84736,
-      "sha256": "8b480f9efbf88fb71581108dfc4e10b63df03e72337525a5be5af0dfe26a8f99"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/koyomi-v33.model3.json",
-      "bytes": 2941,
-      "sha256": "9f1faefdfbe6905d91854493ae714482449976c09ae8b344b59378973b189faf"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/koyomi-v33.physics3.json",
-      "bytes": 8243,
-      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/brow-angle-check.motion3.json",
-      "bytes": 1484,
-      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/brow-check.motion3.json",
-      "bytes": 1301,
-      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/gaze-check.motion3.json",
-      "bytes": 2775,
-      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/hair-strands-check.motion3.json",
-      "bytes": 130594,
-      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/head-turn-check.motion3.json",
-      "bytes": 4000,
-      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/mouth-check.motion3.json",
-      "bytes": 1374,
-      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/physics-check.motion3.json",
-      "bytes": 1472,
-      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/showcase-30s.motion3.json",
-      "bytes": 30028,
-      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/showcase-front.motion3.json",
-      "bytes": 30184,
-      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/showcase-r45.motion3.json",
-      "bytes": 30184,
-      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/showcase-turn.motion3.json",
-      "bytes": 30985,
-      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/motions/smooth-turn-check.motion3.json",
-      "bytes": 3689,
-      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
-    },
-    {
-      "path": "development/v33-smooth-turn/runtime/textures/texture_00.png",
-      "bytes": 2150398,
-      "sha256": "0126892e75aece8838ef0ed5046011b44a4cd64cbc28456e97c4fc9ecf15e0fa"
     },
     {
       "path": "development/v33-smooth-turn/source/02_Body_Neck.png",
@@ -668,8 +338,8 @@
     },
     {
       "path": "development/v34-depth-study/README.md",
-      "bytes": 6129,
-      "sha256": "e2506a091c802052b72255e798f8621d13b25b947d5a2e1706b8c63e58b92870"
+      "bytes": 6737,
+      "sha256": "1c478400bb8ff3330a74a6a080405e1d23bb5026f248a1cc0d62458e3d252d66"
     },
     {
       "path": "development/v34-depth-study/preview/showcase-r45-30s-silent.mp4",
@@ -695,121 +365,6 @@
       "path": "development/v34-depth-study/preview/smooth-turn-check.mp4",
       "bytes": 1387121,
       "sha256": "47eef335c0636fd1c1fafb4a5492bba47c0f5267da01c5f37bba8d7bead1ed42"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/expressions/01_normal.exp3.json",
-      "bytes": 1066,
-      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/expressions/02_happy.exp3.json",
-      "bytes": 1082,
-      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/expressions/03_surprised.exp3.json",
-      "bytes": 1076,
-      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/expressions/04_idea.exp3.json",
-      "bytes": 1086,
-      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/expressions/05_lets_try.exp3.json",
-      "bytes": 1088,
-      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/expressions/06_noticed.exp3.json",
-      "bytes": 1095,
-      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/koyomi-v34.cdi3.json",
-      "bytes": 2239,
-      "sha256": "344f1d9b56d09ffab5a50a84c3f63950bf68b5778ecc40c75a824f2f52df0b13"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/koyomi-v34.moc3",
-      "bytes": 93056,
-      "sha256": "70a1b027b1c186f92570b0c9fbe7c82308e288e71d6a71b061cceae94a62830e"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/koyomi-v34.model3.json",
-      "bytes": 2941,
-      "sha256": "89520d213f0599e1452c7f3de005575acecc9843eefbc726966915590971c399"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/koyomi-v34.physics3.json",
-      "bytes": 8243,
-      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/brow-angle-check.motion3.json",
-      "bytes": 1484,
-      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/brow-check.motion3.json",
-      "bytes": 1301,
-      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/gaze-check.motion3.json",
-      "bytes": 2775,
-      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/hair-strands-check.motion3.json",
-      "bytes": 130594,
-      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/head-turn-check.motion3.json",
-      "bytes": 4000,
-      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/mouth-check.motion3.json",
-      "bytes": 1374,
-      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/physics-check.motion3.json",
-      "bytes": 1472,
-      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/showcase-30s.motion3.json",
-      "bytes": 30028,
-      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/showcase-front.motion3.json",
-      "bytes": 30184,
-      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/showcase-r45.motion3.json",
-      "bytes": 30184,
-      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/showcase-turn.motion3.json",
-      "bytes": 30985,
-      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/motions/smooth-turn-check.motion3.json",
-      "bytes": 3689,
-      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
-    },
-    {
-      "path": "development/v34-depth-study/runtime/textures/texture_00.png",
-      "bytes": 2166731,
-      "sha256": "5fd394a524f460e23feebd7c6bcf949706cbd769541eefaf8cd923a4be4b2178"
     },
     {
       "path": "development/v34-depth-study/source/02_Body_Neck.png",
@@ -897,11 +452,6 @@
       "sha256": "ad1d2dcaab7eeffe4e2b140aa547af84c239fe4d44ca35bf58341b48d5332b6a"
     },
     {
-      "path": "development/v34-depth-study/verification/motion-preservation.json",
-      "bytes": 1361,
-      "sha256": "d0b88247c8a9843e74bb3e392c6b04ab7fecc10ef0dfb72d8a98be4c97a7f508"
-    },
-    {
       "path": "development/v35-left-turn-study/CREDITS.md",
       "bytes": 1590,
       "sha256": "01b0672588ce266b61416f516b7c07c0c7ee37a2d928aca16a98586969a37b4e"
@@ -913,8 +463,8 @@
     },
     {
       "path": "development/v35-left-turn-study/README.md",
-      "bytes": 5379,
-      "sha256": "7bcd574599f18005e2e7619ff9bc74b208579d5555f0f6945a7c95a5be2751d5"
+      "bytes": 5793,
+      "sha256": "5bfba96af4f5da80e3871131621f13fe5e9a20bce5275359b2e9aaddc82c12e4"
     },
     {
       "path": "development/v35-left-turn-study/preview/showcase-both-30s-silent.mp4",
@@ -940,136 +490,6 @@
       "path": "development/v35-left-turn-study/preview/smooth-left-check.mp4",
       "bytes": 1383150,
       "sha256": "ec0eb427299db700638553172b97bd02f1862496edc3a6df11da71171564374a"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/expressions/01_normal.exp3.json",
-      "bytes": 1066,
-      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/expressions/02_happy.exp3.json",
-      "bytes": 1082,
-      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/expressions/03_surprised.exp3.json",
-      "bytes": 1076,
-      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/expressions/04_idea.exp3.json",
-      "bytes": 1086,
-      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/expressions/05_lets_try.exp3.json",
-      "bytes": 1088,
-      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/expressions/06_noticed.exp3.json",
-      "bytes": 1095,
-      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/koyomi-v35.cdi3.json",
-      "bytes": 2239,
-      "sha256": "344f1d9b56d09ffab5a50a84c3f63950bf68b5778ecc40c75a824f2f52df0b13"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/koyomi-v35.moc3",
-      "bytes": 97600,
-      "sha256": "691edada03b3dab04cda2c0cd2a1cc39c476806cb79b44e6b612c9d2120cbc88"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/koyomi-v35.model3.json",
-      "bytes": 3435,
-      "sha256": "0fd979fafa1088ae0f5d9c8ed1e1ce3ec58cdebff0b5a2777015ec8bf1ff1529"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/koyomi-v35.physics3.json",
-      "bytes": 8243,
-      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/brow-angle-check.motion3.json",
-      "bytes": 1484,
-      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/brow-check.motion3.json",
-      "bytes": 1301,
-      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/gaze-check.motion3.json",
-      "bytes": 2775,
-      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/hair-strands-check.motion3.json",
-      "bytes": 130594,
-      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/head-turn-check.motion3.json",
-      "bytes": 4000,
-      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/mouth-check.motion3.json",
-      "bytes": 1374,
-      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/physics-check.motion3.json",
-      "bytes": 1472,
-      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/showcase-30s.motion3.json",
-      "bytes": 30028,
-      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/showcase-both.motion3.json",
-      "bytes": 31437,
-      "sha256": "6e6ed2e88cf4e918de9ea775f492fd52291ff3d2dc7126298dad13586befd5aa"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/showcase-front.motion3.json",
-      "bytes": 30184,
-      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/showcase-l45.motion3.json",
-      "bytes": 30186,
-      "sha256": "53cff57237c2d3f1f863701eda2c5a49f383e38b14dcbd93f905f932b1919b63"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/showcase-r45.motion3.json",
-      "bytes": 30184,
-      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/showcase-turn.motion3.json",
-      "bytes": 30985,
-      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/smooth-left-check.motion3.json",
-      "bytes": 3697,
-      "sha256": "c795716b113443d83f57ea70a1eaade315c4ffbffceb2ad359568efdc97938bb"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/motions/smooth-turn-check.motion3.json",
-      "bytes": 3689,
-      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
-    },
-    {
-      "path": "development/v35-left-turn-study/runtime/textures/texture_00.png",
-      "bytes": 2166731,
-      "sha256": "5fd394a524f460e23feebd7c6bcf949706cbd769541eefaf8cd923a4be4b2178"
     },
     {
       "path": "development/v35-left-turn-study/source/koyomi-v35.cmo3",
@@ -1098,8 +518,8 @@
     },
     {
       "path": "development/v36-left-depth-study/README.md",
-      "bytes": 7487,
-      "sha256": "59539401f7ccb8286b3cf5acdd51d88d4837a3afe1bbf64a1b47f537c8d15699"
+      "bytes": 7903,
+      "sha256": "6ce6e7f1c1467c2c4420c43cfa0747e8b173b51c10d0201c80cf510439050a4e"
     },
     {
       "path": "development/v36-left-depth-study/preview/showcase-both-30s-silent.mp4",
@@ -1125,136 +545,6 @@
       "path": "development/v36-left-depth-study/preview/smooth-left-check.mp4",
       "bytes": 1396578,
       "sha256": "ad1a0c4e791e67486db25600703d6e062b8825176621387ba4f779e71f7976fb"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/expressions/01_normal.exp3.json",
-      "bytes": 1066,
-      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/expressions/02_happy.exp3.json",
-      "bytes": 1082,
-      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/expressions/03_surprised.exp3.json",
-      "bytes": 1076,
-      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/expressions/04_idea.exp3.json",
-      "bytes": 1086,
-      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/expressions/05_lets_try.exp3.json",
-      "bytes": 1088,
-      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/expressions/06_noticed.exp3.json",
-      "bytes": 1095,
-      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/koyomi-v36.cdi3.json",
-      "bytes": 2300,
-      "sha256": "d9dacf003b8ae77d0f4b99d320762aae092f7858b0e38d6aee1d59c03f4e605c"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/koyomi-v36.moc3",
-      "bytes": 105536,
-      "sha256": "9157554ee946b60a2a4c56449352c5518a2fe9f9f4f3d183fa78e1d24bec6d2c"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/koyomi-v36.model3.json",
-      "bytes": 3435,
-      "sha256": "2194608e87a30aca01a4721eb879af82d232d0e2d768ae0d3f12bc72c53e63dd"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/koyomi-v36.physics3.json",
-      "bytes": 8243,
-      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/brow-angle-check.motion3.json",
-      "bytes": 1484,
-      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/brow-check.motion3.json",
-      "bytes": 1301,
-      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/gaze-check.motion3.json",
-      "bytes": 2775,
-      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/hair-strands-check.motion3.json",
-      "bytes": 130594,
-      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/head-turn-check.motion3.json",
-      "bytes": 4000,
-      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/mouth-check.motion3.json",
-      "bytes": 1374,
-      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/physics-check.motion3.json",
-      "bytes": 1472,
-      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/showcase-30s.motion3.json",
-      "bytes": 30028,
-      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/showcase-both.motion3.json",
-      "bytes": 31437,
-      "sha256": "6e6ed2e88cf4e918de9ea775f492fd52291ff3d2dc7126298dad13586befd5aa"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/showcase-front.motion3.json",
-      "bytes": 30184,
-      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/showcase-l45.motion3.json",
-      "bytes": 30186,
-      "sha256": "53cff57237c2d3f1f863701eda2c5a49f383e38b14dcbd93f905f932b1919b63"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/showcase-r45.motion3.json",
-      "bytes": 30184,
-      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/showcase-turn.motion3.json",
-      "bytes": 30985,
-      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/smooth-left-check.motion3.json",
-      "bytes": 3697,
-      "sha256": "c795716b113443d83f57ea70a1eaade315c4ffbffceb2ad359568efdc97938bb"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/motions/smooth-turn-check.motion3.json",
-      "bytes": 3689,
-      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
-    },
-    {
-      "path": "development/v36-left-depth-study/runtime/textures/texture_00.png",
-      "bytes": 2185439,
-      "sha256": "f1321069d8c991c27eb635331d0568eb63650aa2d56e544a218b0766d59af0a6"
     },
     {
       "path": "development/v36-left-depth-study/source/H36_LeftEarCover.png",
@@ -1308,8 +598,8 @@
     },
     {
       "path": "development/v37-right80-study/README.md",
-      "bytes": 3262,
-      "sha256": "e67932461666630fe9724fcd7a44fb44e9668e4fde8c3e53785e9b7cc5d13ad1"
+      "bytes": 3686,
+      "sha256": "87e09d85f0a91925e1e05cb738e4011abf1de7c5303eadc96d4b28dd24c31839"
     },
     {
       "path": "development/v37-right80-study/generation-notes.md",
@@ -1320,31 +610,6 @@
       "path": "development/v37-right80-study/right80-states-check.mp4",
       "bytes": 168511,
       "sha256": "8302a4cd993e19e2680444879d12274895b1a98ea6341c34f232f81890727238"
-    },
-    {
-      "path": "development/v37-right80-study/runtime/koyomi-v37-right80-study.2048/texture_00.png",
-      "bytes": 1676029,
-      "sha256": "4a48eca729a81835c2cad8d3bab48b53f55fa06743ec6b51e4c8c2504a70f50a"
-    },
-    {
-      "path": "development/v37-right80-study/runtime/koyomi-v37-right80-study.cdi3.json",
-      "bytes": 2226,
-      "sha256": "46f693beb7ea44d19af1f8152b36b2d21957c3127c11274ccc1dbdd53334a646"
-    },
-    {
-      "path": "development/v37-right80-study/runtime/koyomi-v37-right80-study.moc3",
-      "bytes": 14528,
-      "sha256": "8013d1443fb5ba95d15c0d886b1d9f47424b6ecd77c5813df70b782292d22d5b"
-    },
-    {
-      "path": "development/v37-right80-study/runtime/koyomi-v37-right80-study.model3.json",
-      "bytes": 534,
-      "sha256": "0bf0d044cdb0ace39a194b7f4ca12f41ed634cca64a798a35b7a17c441079478"
-    },
-    {
-      "path": "development/v37-right80-study/runtime/right80-states.motion3.json",
-      "bytes": 795,
-      "sha256": "bb5ca7fbf86fb0327fea39896bb492f04f0093528f384058c84447423916d08e"
     },
     {
       "path": "development/v37-right80-study/source/koyomi-v37-right80-study.cmo3",
@@ -1418,13 +683,13 @@
     },
     {
       "path": "docs/production.md",
-      "bytes": 28629,
-      "sha256": "7f32dec0f2d4a91e63d529622c8cce0ffbb7d45774a1bdbc9714f85158deb42d"
+      "bytes": 29609,
+      "sha256": "b4d6a729e7c254f1334e31c2060e926bc3c0746d52e684aefb9a9b73139dfc64"
     },
     {
       "path": "docs/roadmap.md",
-      "bytes": 12843,
-      "sha256": "4720648362e47b3ed609de00130611adab03a170ec340685b9cc7ec7835cf530"
+      "bytes": 17315,
+      "sha256": "964255d5b68bb864448c6c6e2e57bb8eca2aca96f3d4c217354508df20b7a120"
     },
     {
       "path": "preview/brow-angle-check.mp4",
@@ -1505,171 +770,6 @@
       "path": "preview/showcase-l45-30s.mp4",
       "bytes": 1809136,
       "sha256": "806ce9e1232c0b1780b9d1d378cdbefe4808f3958014c4801799935cdb727a4d"
-    },
-    {
-      "path": "runtime/expressions/01_normal.exp3.json",
-      "bytes": 1066,
-      "sha256": "60df07353446c4f4fe2348e17f6ebfdac755366d22c2ade1013d9e4f8b2717ee"
-    },
-    {
-      "path": "runtime/expressions/02_happy.exp3.json",
-      "bytes": 1082,
-      "sha256": "5c2dc0d4a137376f01048eba7a3c2c02f26452768875af45831d22cf87d2461a"
-    },
-    {
-      "path": "runtime/expressions/03_surprised.exp3.json",
-      "bytes": 1076,
-      "sha256": "cd35fb24cd70ee978cf8dd063f1f274a2c04195c8b2da734301833f60981bb09"
-    },
-    {
-      "path": "runtime/expressions/04_idea.exp3.json",
-      "bytes": 1086,
-      "sha256": "4f7402d5becf909c6f754a771641f99507c7024a41aa5eed87a4b9eef9c5a281"
-    },
-    {
-      "path": "runtime/expressions/05_lets_try.exp3.json",
-      "bytes": 1088,
-      "sha256": "c499a7f1c61d6dd76cc56b4c20f5eafe9e86bf58974fae088a3ca198032afee5"
-    },
-    {
-      "path": "runtime/expressions/06_noticed.exp3.json",
-      "bytes": 1095,
-      "sha256": "f3069b2d68767c558a8ad78ab027f17a9fa3dda12a9dd40d881b0b60a357bd8e"
-    },
-    {
-      "path": "runtime/expressions/笑顔.exp3.json",
-      "bytes": 711,
-      "sha256": "e3bcc8cd6e36e92109487b9eedc99583307fed277e2ea8c593ef5fc6876e8571"
-    },
-    {
-      "path": "runtime/expressions/通常.exp3.json",
-      "bytes": 706,
-      "sha256": "3780bf5de50f37756977dc620439fe9c8da7762ec1233e9b97d40832f67088b4"
-    },
-    {
-      "path": "runtime/expressions/驚き.exp3.json",
-      "bytes": 710,
-      "sha256": "d6fc5d85b7b52c413b2f5891ec78794c03d355d0c170436a2eeeb9e61d059946"
-    },
-    {
-      "path": "runtime/koyomi.cdi3.json",
-      "bytes": 2300,
-      "sha256": "d9dacf003b8ae77d0f4b99d320762aae092f7858b0e38d6aee1d59c03f4e605c"
-    },
-    {
-      "path": "runtime/koyomi.moc3",
-      "bytes": 105536,
-      "sha256": "9157554ee946b60a2a4c56449352c5518a2fe9f9f4f3d183fa78e1d24bec6d2c"
-    },
-    {
-      "path": "runtime/koyomi.model3.json",
-      "bytes": 3423,
-      "sha256": "abb4d6c2af4bbc634f290e7548121bac015d7a633f5e37a7787bac3113ac2c0b"
-    },
-    {
-      "path": "runtime/koyomi.physics3.json",
-      "bytes": 8243,
-      "sha256": "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
-    },
-    {
-      "path": "runtime/motions/brow-angle-check.motion3.json",
-      "bytes": 1484,
-      "sha256": "ba1c8758270af7f98739b12a64afb67a360200315ba71a09210b50dfa908e16d"
-    },
-    {
-      "path": "runtime/motions/brow-check.motion3.json",
-      "bytes": 1301,
-      "sha256": "e5e32dd1c70efe520dfff1cd3e77f92af1801c5d73cf0a3f2f88c071142b038e"
-    },
-    {
-      "path": "runtime/motions/expression-test.motion3.json",
-      "bytes": 1142,
-      "sha256": "d2c84b4f367a6ee49714db8d4ad274f092d817c35e8ba4d72d2796f880a65527"
-    },
-    {
-      "path": "runtime/motions/gaze-check.motion3.json",
-      "bytes": 2775,
-      "sha256": "63e1326959b50bd3edead07b3aee91622fad181ab020ec07e0129631e3c44cb5"
-    },
-    {
-      "path": "runtime/motions/hair-strands-check.motion3.json",
-      "bytes": 130594,
-      "sha256": "6879c296f288e4915e5077e211cfdeeaae0e4ffa2193d0f0b1601a984094ebec"
-    },
-    {
-      "path": "runtime/motions/hair-test.motion3.json",
-      "bytes": 577,
-      "sha256": "0aa54fa23e45d5a130412b3f55304d0b3883d9977de9596b346171f71222f287"
-    },
-    {
-      "path": "runtime/motions/head-turn-check.motion3.json",
-      "bytes": 4000,
-      "sha256": "a98ab5970429924944784540a3a6be1f9410cb0d6c4ae1b74246c243d5bb6d3d"
-    },
-    {
-      "path": "runtime/motions/mouth-check.motion3.json",
-      "bytes": 1374,
-      "sha256": "f1c910cf6f37aad459ec7813e7d5158429c4d1b82033d9f744328b00468241f5"
-    },
-    {
-      "path": "runtime/motions/physics-check.motion3.json",
-      "bytes": 1472,
-      "sha256": "633841e3bbd84fa4d9bd00d2f8e21a4d9d000396ed710fac03e087011fd0dd2a"
-    },
-    {
-      "path": "runtime/motions/self-introduction.motion3.json",
-      "bytes": 22463,
-      "sha256": "425265b540deb73281f2bab1c1166799fa73ffdfa28b599d70f241b7edc71992"
-    },
-    {
-      "path": "runtime/motions/showcase-30s.motion3.json",
-      "bytes": 30028,
-      "sha256": "c5164b80d0863e4859d8964206444108b730fe00db54f54c93463b4e20aff560"
-    },
-    {
-      "path": "runtime/motions/showcase-both.motion3.json",
-      "bytes": 31437,
-      "sha256": "6e6ed2e88cf4e918de9ea775f492fd52291ff3d2dc7126298dad13586befd5aa"
-    },
-    {
-      "path": "runtime/motions/showcase-front.motion3.json",
-      "bytes": 30184,
-      "sha256": "48ec6b27232d880b8fae6c17e6db186746133c9bb63dc2a406c0805eb9fa07a3"
-    },
-    {
-      "path": "runtime/motions/showcase-l45.motion3.json",
-      "bytes": 30186,
-      "sha256": "53cff57237c2d3f1f863701eda2c5a49f383e38b14dcbd93f905f932b1919b63"
-    },
-    {
-      "path": "runtime/motions/showcase-r45.motion3.json",
-      "bytes": 30184,
-      "sha256": "513913e3a6915f0d89b754853d1ac9075fbde2ad1bbc9c7c6b798ce8fb501cb4"
-    },
-    {
-      "path": "runtime/motions/showcase-turn.motion3.json",
-      "bytes": 30985,
-      "sha256": "f8f1c9447f4f4839583d5f712acc291b90f92757d2f56368eb4953e1213004cf"
-    },
-    {
-      "path": "runtime/motions/smooth-left-check.motion3.json",
-      "bytes": 3697,
-      "sha256": "c795716b113443d83f57ea70a1eaade315c4ffbffceb2ad359568efdc97938bb"
-    },
-    {
-      "path": "runtime/motions/smooth-turn-check.motion3.json",
-      "bytes": 3689,
-      "sha256": "801b9eeace0e3581172fe34de1b5f0e3d6ef3e6ced27576b7ae33a0a97a13f3b"
-    },
-    {
-      "path": "runtime/sounds/README.md",
-      "bytes": 193,
-      "sha256": "72d86b82c6b413b9b1369168b5f32c345b284a3946db50887c2d983f68840ef4"
-    },
-    {
-      "path": "runtime/textures/texture_00.png",
-      "bytes": 2185439,
-      "sha256": "f1321069d8c991c27eb635331d0568eb63650aa2d56e544a218b0766d59af0a6"
     },
     {
       "path": "source/H36_LeftEarCover.png",
@@ -2005,36 +1105,6 @@
       "path": "source/strands-check.json",
       "bytes": 1169,
       "sha256": "1d22e727229faf889efba092572ab71519ddca1d7ae9a86b147366b7b50d5d44"
-    },
-    {
-      "path": "verification/expression-check.json",
-      "bytes": 457,
-      "sha256": "960566f7047756e72337cb57b99e8f8dcf36399790ba4cad61cf34ebcd193646"
-    },
-    {
-      "path": "verification/hair-isolation-check.json",
-      "bytes": 360,
-      "sha256": "dbad8962c92c84451d2598630e149315a0bdedddbbbcd9e2520d3208046d3cf9"
-    },
-    {
-      "path": "verification/history/v19/sync-diagnosis.json",
-      "bytes": 1133,
-      "sha256": "e2b962577ed30b90753e32110c9ed68857e0116db38f7b5addffe87c4d829815"
-    },
-    {
-      "path": "verification/history/v19/sync-trial-1.json",
-      "bytes": 1198,
-      "sha256": "f3852da947d1296450e9fc12df2b78dd8154e599b5ff7acb060517927bd961ff"
-    },
-    {
-      "path": "verification/runtime-check.json",
-      "bytes": 1199,
-      "sha256": "f3c6c67170d50a13102c08542b7f0c7af3e608bca3f445134b25331d3fda2280"
-    },
-    {
-      "path": "verification/v31-source-change.json",
-      "bytes": 227,
-      "sha256": "0ba4b62e312241f771dc1f0a2d5c218127937faaf18aba55afcae972b86d1cd6"
     },
     {
       "path": "verification/v38-adoption.json",

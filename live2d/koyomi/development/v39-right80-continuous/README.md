@@ -1,5 +1,7 @@
 # こよみ v39：右80度の開閉改善・開発版
 
+再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v39-right80-continuous/runtime)をフォルダー構成を保ったまま取得し、`koyomi.model3.json` を開いてください。
+
 **45度→80度の自然な移行は未完成です。** 通常配布は[v38](../../README.md)を維持します。
 
 v38のモデルへ、v37の右80度素材から分割した13パーツを追加しました。目は虹彩を薄くする方式から、まぶたとマスクを動かして虹彩を隠す方式へ変更。口は上下の唇・口内・舌を分けて連続変形させ、開きかけで閉じ口の線が残らない構成にしました。顔の傾きにも追従します。
@@ -15,7 +17,7 @@ v38のモデルへ、v37の右80度素材から分割した13パーツを追加�
 
 ## 編集と実行
 
-`source/koyomi-v39.cmo3` はCubism編集原本、`runtime/koyomi.model3.json` は実行用モデルです。右80度の[追加PSD](source/right80/right80-continuous-add.psd)はこの版に収録しています。個別のPNG・SVGは[新公開元](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v39-right80-continuous/source/right80)から取得できます。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照します。追加素材のPSDだけで全モデル原画を置換しないでください。
+`source/koyomi-v39.cmo3` はCubism編集原本、[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v39-right80-continuous/runtime/koyomi.model3.json) は実行用モデルです。右80度の[追加PSD](source/right80/right80-continuous-add.psd)はこの版に収録しています。個別のPNG・SVGは[新公開元](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v39-right80-continuous/source/right80)から取得できます。基礎の正面PSDは[通常配布の原画](../../source/koyomi-v38.psd)を参照します。追加素材のPSDだけで全モデル原画を置換しないでください。
 
 `ParamProfileR45=1` を保持し、`ParamProfileR80` を0→1へ動かすと、45度→右80度の試行を確認できます。まばたきは `ParamEyeROpen`、口開閉は `ParamMouthOpenY`。`Right80States` は開閉の低速確認、`Right80Voice` は80度を保持した音声想定、`Right80Turn` は未完成の移行確認です。配布データにWAVとSound参照は含みません。音声再生成と再生設定は[採用音声Iの案内](../../audio/README.md)を参照してください。
 

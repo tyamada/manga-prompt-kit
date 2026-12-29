@@ -2,7 +2,7 @@
 
 **全身の原画PNGと右腕の作画資料です。パーツ分け済みPSD、実行用モデル、手のアニメーションではありません。**
 
-[全身原画 v1](full-body-front-v1.png) · [右腕3ポーズの作画候補](hand-pose-guide.png)
+[全身原画 v1](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/full-body-hands/full-body-front-v1.png) · [右腕3ポーズの作画候補](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/full-body-hands/hand-pose-guide.png) · [生成記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/full-body-hands/generation.json)
 
 右腕の候補は、左から小さなガッツポーズ、ひらめきの指立て、挨拶の手振りです。1枚の白背景の資料で、肩位置・手の大きさ・衣装の色・原画との線幅を調整し、個別に素材化してから取り込みます。肩の接続部・袖と胴の隠れ領域は未検証です。
 
