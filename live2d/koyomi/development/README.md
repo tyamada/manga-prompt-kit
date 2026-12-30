@@ -5,7 +5,9 @@
 安定配布は[v31](../README.md)です。以下は初期計画の残作業を進めるための試作・資料で、完成版の機能とは区別します。
 
 - [全体計画・完了条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/guides/roadmap.md)
-- [v22：毛束・大きな横顔の素材と作業CMO3](v22-hair-profile/README.md)
+- [v22 毛束と横顔の作業資料・再インポート手順](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v22-hair-profile/README.md) · [横顔の下絵](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v22-hair-profile/reference/profile-drawing-draft.png)
+  - 復元先は作業用コピーの `v22-hair-profile/` です。[検証記録](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v22-hair-profile/source-check.json)を直下に `source-check.json` として保存し、`native_model` が指す `source/koyomi-v22-work.cmo3` に[旧版の編集原本](v22-hair-profile/source/koyomi-v22-work.cmo3)のコピーを置きます。
+  - [7層PSD](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v22-hair-profile/source/hair-seven-layers.psd)は `source/hair-seven-layers.psd` に、[分割PNGと境界SVG](https://github.com/tyamada/koyomi-live2d/tree/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v22-hair-profile/source/hair-parts)は `source/hair-parts/` に配置します。Cubism Editorで再インポートするときは、既存の原画 `こよみ_毛束7枚_v22_追加用.psd` を選んで差し替えてください。
 - [v23：6表情・30秒シーンの実機試作](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/v23-expression-study/README.md)。再生には[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/b6579a6473d4221860dbc00c72d5c66301212275/development/v23-expression-study/runtime)をフォルダー構成ごと取得し、`koyomi.model3.json` を開きます。編集する場合は[旧版のv21編集原本](../source/koyomi-v21.cmo3)を基に、v23の表情とモーションを再設定してください。
 - [v32：45〜80度の横顔専用原画候補（未分割・未リグ）](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-art/README.md) · [画像と確認資料](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-art)
 - [v32：右45度のCubism組込み試作・音声付き確認動画](v32-profile-rig/README.md)
