@@ -1,8 +1,8 @@
-現在の配布は[v38](../README.md)です。以下は各試作時点の履歴です。
+現在の配布は[通常版 v38](https://github.com/tyamada/koyomi-live2d)です。[開発版一覧](https://github.com/tyamada/koyomi-live2d/blob/main/development/README.md)から各版のモデルと検証記録を参照できます。以下は各試作時点の履歴です。
 
 # こよみLive2D 開発中の資料
 
-安定配布は[v31](../README.md)です。以下は初期計画の残作業を進めるための試作・資料で、完成版の機能とは区別します。
+v31は当時の安定配布版です。以下は初期計画の残作業を進めるための試作・資料で、完成版の機能とは区別します。
 
 - [全体計画・完了条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/guides/roadmap.md)
 - [v22 毛束と横顔の作業資料・再インポート手順](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v22-hair-profile/README.md) · [横顔の下絵](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v22-hair-profile/reference/profile-drawing-draft.png)

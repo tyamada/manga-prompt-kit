@@ -1,6 +1,6 @@
 # こよみ Live2Dモデル v38
 
-> **小坂こよみの公開先が変わりました。** [モデル紹介・動作比較](https://tyamada.github.io/koyomi-live2d/) · [新しいリポジトリ](https://github.com/tyamada/koyomi-live2d) · [通常版 v38](https://github.com/tyamada/koyomi-live2d/tree/main/runtime)
+> **小坂こよみの公開先が変わりました。** [モデル紹介・動作比較](https://tyamada.github.io/koyomi-live2d/) · [新しいリポジトリ](https://github.com/tyamada/koyomi-live2d) · [通常版 v38](https://github.com/tyamada/koyomi-live2d/tree/main/runtime) · [開発版一覧](https://github.com/tyamada/koyomi-live2d/blob/main/development/README.md)
 > 以下は移行前の資料です。旧版と比較動画は引き続き参照できます。
 
 [Live2D制作依頼の原文と画像生成指示（Qiita「マンガ制作」第12回の参照資料）](handoff-prompts.md)
@@ -11,23 +11,23 @@
 
 モデル・素材・検証資料・動画の映像部分には、権利を有する範囲で [CC BY 4.0](LICENSE.md) を適用します。動画の **VOICEVOX:春日部つむぎ（採用音声I）** の音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用されます。
 
-**指立てをほどく手の動き 開発版v23（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23) · [導入手順と検証結果](development/phase-2-5/point-intro-v23/README.md)
+**指立てをほどく手の動き 開発版v23（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/phase-2-5/point-intro-v23/README.md)
 
 自己紹介の4.50〜4.52秒で、指の内側の線を調整しました。v22とv23をMac版VTube Studioの同じ画角で比較できます。修正後の該当箇所は動画の約16秒です。
 
 モデル・原画・動画の映像部分には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。**VOICEVOX:春日部つむぎ（採用音声I）** の音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用されます。
 
-**おじぎの影の濃さを調整した開発版（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](development/phase-2-5/showcase-shadow-density/runtime/koyomi-phase25-shadow-density/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-showcase-shadow-density) · [導入手順と検証結果](development/phase-2-5/showcase-shadow-density/README.md)
+**おじぎの影の濃さを調整した開発版（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](development/phase-2-5/showcase-shadow-density/runtime/koyomi-phase25-shadow-density/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-showcase-shadow-density) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/phase-2-5/showcase-shadow-density/README.md)
 
 「説明・お礼の通し」の胸元の影を採用原画に近づけました。動画の20.73秒から修正後、35.29秒付近が最も深いおじぎです。モデルと映像には権利を有する範囲でCC BY 4.0を適用し、音声の **VOICEVOX:春日部つむぎ（採用音声I）** は適用範囲外です。
 
-**全身原画修正版 v24（開発版）** · [音声付き紹介動画（YouTube、15.7秒）](https://www.youtube.com/watch?v=9oYV-6olwFk) · [編集データ・VTube Studio用モデル・検証結果](development/art-revision-v24/README.md)
+**全身原画修正版 v24（開発版）** · [音声付き紹介動画（YouTube、15.7秒）](https://www.youtube.com/watch?v=9oYV-6olwFk) · [編集データ・VTube Studio用モデル・検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/art-revision-v24/README.md)
 
 紹介動画の映像部分には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。**VOICEVOX:春日部つむぎ（採用音声I）** の合成音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) に従います。
 
-**VTube Studio用 全身原画版 v9** · [モデル詳細](development/illustration-fullbody-v9/README.md) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) · [音声付き紹介動画（19.4秒）](https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction) · [MP4](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [実機確認動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video)
+**VTube Studio用 全身原画版 v9** · [モデル詳細](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/illustration-fullbody-v9/README.md) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) · [音声付き紹介動画（19.4秒）](https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction) · [MP4](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [実機確認動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video)
 
-[VTube Studio用 v3（左右の眉・胴体・呼吸）](development/vts-sdk50-v3-tracking/README.md) · [比較動画と採用音声Iの通し再生](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)
+[VTube Studio用 v3（左右の眉・胴体・呼吸）](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/vts-sdk50-v3-tracking/README.md) · [比較動画と採用音声Iの通し再生](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)
 
 [MacのVTube Studio用 SDK 5.0開発版v1](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md)に、導入用ZIP、割り当て表、採用音声Iの比較動画と追従確認の計測CSVをまとめています。[v2の短いまばたき修正版](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/development/vts-sdk50-v2-short-blink/README.md)では、130 msの閉眼を修正しています。
 
@@ -140,7 +140,7 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 ### v68　紹介用の表情と体の傾き
 
-[v67](development/v67-breathing/README.md)（`fc06d69`）を基に、右の笑い目を独立して操作できるようにし、浅い笑顔では開口を少し狭めました。体の傾きは肩と胸元を中心に反映し、頭と首の上端を固定しました。
+[v67](https://github.com/tyamada/koyomi-live2d/blob/cb010fedd45a5180eb126c175fa0d7342cc95815/development/v67-breathing/README.md)（`fc06d69`）を基に、右の笑い目を独立して操作できるようにし、浅い笑顔では開口を少し狭めました。体の傾きは肩と胸元を中心に反映し、頭と首の上端を固定しました。
 
 - **制作時の確認**　Cubism Coreで顔の向き、目や口の動き、呼吸などを組み合わせて360通りを確認しました。体を傾けたときの頭部の頂点移動は0ピクセルでした。実行用6件を復元後、Cubism Viewer 5.3.05で呼吸の再生を確認しました。v67との12秒の比較試写では、同じ音声から求めた開口値を両版に適用しています。
 - **制限と未検証範囲**　閉眼直前に左目の開閉線と笑い目の線が重なる場合があります。配信アプリでの再生、体の傾きが推奨範囲（−2.5〜+2.5）を外れる組み合わせ、大きく横を向いたときの専用の目への右笑い目の追加は未検証です。[制作時の詳細](https://github.com/tyamada/manga-prompt-kit/blob/c686cb983281b3f36c4fdd05476c9d69db45899a/live2d/koyomi/development/v68-introduction-rig/README.md)
@@ -151,7 +151,7 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 - **設定**　MacのSteam版VTube Studio 1.35.10で表示を確認し、Auto-Setupの11項目を設定付き版では10項目に整理しました。表情04〜06は視線指定を外し、表情中も視線入力を優先します。通常版と設定付き版は別フォルダーに展開してください。
 - **実機確認**　公式APIから検証入力を送り、67条件で1,026サンプルを記録しました。各条件の末尾4点の中央値で定常状態を判定しました。正面と左右8度で6表情を試した計18条件で、閉眼・視線・開口への応答を確認しました。自己紹介はボタンで再生でき、終了後に開口が0に戻りました。
-- **未検証範囲**　実際の顔・声への追従と、VTube Studio内での採用音声Iとの同期は未計測です。[制作時の詳細](https://github.com/tyamada/manga-prompt-kit/blob/c686cb983281b3f36c4fdd05476c9d69db45899a/live2d/koyomi/development/vts-sdk50-v1/README.md)
+- **未検証範囲**　この時点では実際の顔・声への追従と、VTube Studio内での採用音声Iとの同期は未計測でした。[後日の固定画角での試験記録](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/vts-sdk50-v1/verification/vts-window-qa.md)も参照してください。[制作時の詳細](https://github.com/tyamada/manga-prompt-kit/blob/c686cb983281b3f36c4fdd05476c9d69db45899a/live2d/koyomi/development/vts-sdk50-v1/README.md)
 
 両版の独自素材と比較動画の映像は、権利を保有する範囲で[CC BY 4.0](LICENSE.md)を適用します。比較動画の採用音声I（**VOICEVOX:春日部つむぎ**、ノーマル）はCC BY 4.0の対象外です。[音声の出典と利用条件](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/VOICE.md)
 
