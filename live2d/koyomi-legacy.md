@@ -5,7 +5,7 @@
 
 [旧版の利用条件](#license) · [クレジットと出典](#credits) · [移設前の公開資料](https://github.com/tyamada/manga-prompt-kit/tree/4cd9e5b923c6b30a191c07febb7ff30bf9df1097/live2d/koyomi)
 
-[Live2D制作依頼の原文と画像生成指示（Qiita「マンガ制作」第12回の参照資料）](koyomi/handoff-prompts.md)
+[Live2D制作依頼の原文と画像生成指示（Qiita「マンガ制作」第12回の参照資料）](https://github.com/tyamada/koyomi-live2d/blob/e526b3da3492f903f4ceac4ec48ce14a1b8094e3/handoff-prompts.md)
 
 **自己紹介 開発版v50（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50) · [採用音声I付きの実機比較動画](https://github.com/tyamada/koyomi-live2d/blob/e526b3da3492f903f4ceac4ec48ce14a1b8094e3/development/phase-2-5/point-intro-v50/koyomi-point-intro-v50-vts-comparison-voice-i.mp4) · [6.017秒以降の検証結果](https://github.com/tyamada/koyomi-live2d/blob/e526b3da3492f903f4ceac4ec48ce14a1b8094e3/development/phase-2-5/point-intro-v50/README.md#6017秒以降の追加確認) · [実機のコマ送り画像](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50/native-skirt-tail.jpg)
 
@@ -519,10 +519,8 @@ print('復元・照合完了', len(original), '新公開元から', moved)
 
 制作・検証処理29件と版別照合表4件は保管済みです。[削除直前の固定版](https://github.com/tyamada/manga-prompt-kit/tree/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development)では、688件を移行した後の版別照合表を確認できます。上の復元コードで得られる移行前の版には、その時点の照合表を使用してください。
 
-現在の旧公開元に残る6件は[ルート照合表](../SHA256SUMS)にまとめました。リポジトリ直下で次のコマンドを実行し、6件がすべて OK になることを確認してください。
+最後の6件は[削除直前のルート照合表](https://github.com/tyamada/manga-prompt-kit/blob/993c5de922f6645d3421269684d0564bd07879b2/SHA256SUMS)で照合できます。制作依頼の原文と画像生成指示は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/e526b3da3492f903f4ceac4ec48ce14a1b8094e3/handoff-prompts.md)を参照してください。
 
-```sh
-grep '  live2d/koyomi/' SHA256SUMS | shasum -a 256 -c -
-```
+3Dボーンv2のr13・r22、VTS版v3、表情の中間形状の編集原本4件（分割ZIPを含む5ファイル）は非公開で保管しています。旧公開元の現行版から削除した後も、過去の公開コミットから取得できる場合があります。
 
 分割ZIPは各断片のままで照合します。結合・展開したCMO3は[展開後の照合表](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/editable/SHA256SUMS)を使います。
