@@ -155,6 +155,18 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 両版の独自素材と比較動画の映像は、権利を保有する範囲で[CC BY 4.0](LICENSE.md)を適用します。比較動画の採用音声I（**VOICEVOX:春日部つむぎ**、ノーマル）はCC BY 4.0の対象外です。[音声の出典と利用条件](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/VOICE.md)
 
+<a id="editor-v69-v72"></a>
+
+## v69〜v72の編集原本
+
+[v69](development/v69-smile-blink/koyomi-v69.cmo3) · [v70](development/v70-single-left-eyelid/koyomi-v70.cmo3) · [v71](development/v71-left-eyelid-curve/koyomi-v71.cmo3) · [v72](development/v72-half-open-smile/koyomi-v72.cmo3)
+
+各版のPSD参照13件を番号付きの相対パスに変更し、個人パスと一時フォルダーの記録を除きました。各版の埋め込みPNG 638枚は変更前と同一です。外部PSD一式は同梱していません。原本を複製してから開いてください。
+
+**2026年12月30日の確認**　Mac版 Cubism Editor 5.3.05 FREEで、修正前、修正版、修正版を閉じて開き直した後の初期表示を比較しました。キャンバスの同じ領域（1650 × 1210画素）で差は0画素でした。原画参照の自動復旧は修正前後とも0件でした。全モーションや外部PSDの再インポートは試していません。
+
+**保存と再出力**　ワープデフォーマの変換の分割数が9×9の上限を超えるため、FREE版が保存とMOC3書き出しをキャンセルしました。Editorで保存したファイルの再読み込みと再出力結果の照合は未検証です。モデルの構造は維持しています。
+
 ## 統合原画と制作記録の取得
 
 旧版の統合PSDは新公開元の[v25](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v25.psd)・[v26](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v26.psd)・[v27](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v27.psd)から取得できます。[毛束の照合結果](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands-check.json)、[左向きの原画記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/left-overlap-source.json)、[v36の設定記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/rig-notes-v36.json)も参照できます。v38の39層PSDを含め、元の配置に戻す場合は作業用コピーの `source/` に同じファイル名で保存してください。

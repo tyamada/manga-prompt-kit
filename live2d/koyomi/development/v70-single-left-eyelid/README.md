@@ -10,6 +10,8 @@ Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左
 
 独自素材と映像は権利の存在と保有の範囲で [CC BY 4.0](../../LICENSE.md) を適用します。試写の音声は **VOICEVOX:春日部つむぎ**（ノーマル）で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)・[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
 
+編集原本のPSD参照は相対パスに変更しました。[保存・表示・再出力の確認結果](../../README.md#editor-v69-v72)を参照してください。
+
 ## Viewerでの音声同期
 
 新公開元の `runtime` を階層ごと取得してください。単体で開く場合は `koyomi-v70.model3.json` を選びます。音声付きで再生する場合は[起動手順](#音声付きの起動手順)に従ってください。
