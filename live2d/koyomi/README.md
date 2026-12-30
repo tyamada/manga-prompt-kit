@@ -29,9 +29,9 @@
 
 [VTube Studio用 v3（左右の眉・胴体・呼吸）](development/vts-sdk50-v3-tracking/README.md) · [比較動画と採用音声Iの通し再生](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)
 
-[MacのVTube Studio用 SDK 5.0開発版](development/vts-sdk50-v1/README.md)の導入用ZIP・採用音声Iの比較動画・割り当て表は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v1/README.md)に移行しました。MacのSteam版で読み込みと公式API入力による追従を確認し、計測CSVも新公開元に収録しています。 [v2の短いまばたき修正版](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/development/vts-sdk50-v2-short-blink/README.md)では、130 msの閉眼を修正しています。
+[MacのVTube Studio用 SDK 5.0開発版v1](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md)に、導入用ZIP、割り当て表、採用音声Iの比較動画と追従確認の計測CSVをまとめています。[v2の短いまばたき修正版](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/development/vts-sdk50-v2-short-blink/README.md)では、130 msの閉眼を修正しています。
 
-[制作・確認記録（v21〜v44）](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/guides/production.md)は新公開元に統合しました。[v68](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/README.md)・[v70](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v70-single-left-eyelid/README.md)・[VTS版v1](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v1/README.md)・[VTS版v2](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/README.md)の移行資料は、[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/SHA256SUMS)で確認できます。
+[制作・確認記録（v21〜v44）](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/guides/production.md)は新公開元に統合しました。[v68](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/v68-introduction-rig/README.md)・[v70](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v70-single-left-eyelid/README.md)・[VTS版v1](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md)・[VTS版v2](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/README.md)の移行資料は、[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/SHA256SUMS)で確認できます。
 
 『ためし部』小坂こよみの**採用音声Iを反映したv38**です。確認済みv36の顔立ち・左右上下の顔向き・傾き・まばたき・口・6表情・髪揺れを保持しています。右80度の独立試作v37は統合していません。
 
@@ -128,6 +128,32 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 
 [v53の中間向きの奥目調整](development/v53-far-eye-study/README.md)に、Cubism編集データ、実行用モデル、採用音声I付き確認動画と6表情の比較を収録しました。
+
+## v68とVTube Studio版v1の制作・確認記録
+
+編集原本は制作環境の `live2d/koyomi/` 以下に保管しています。下表は手元での相対パスです。両版のCMO3は公開用の実行データに含まれません。
+
+| 版と新公開元の手順 | 編集原本の保管場所 |
+|---|---|
+| [v68の復元・起動と10件の照合](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/v68-introduction-rig/README.md) | `development/v68-introduction-rig/koyomi-v68.cmo3` |
+| [VTS版v1の導入と13件の照合](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md) | `development/vts-sdk50-v1/koyomi-vts-v1.cmo3` |
+
+### v68　紹介用の表情と体の傾き
+
+[v67](development/v67-breathing/README.md)（`fc06d69`）を基に、右の笑い目を独立して操作できるようにし、浅い笑顔では開口を少し狭めました。体の傾きは肩と胸元を中心に反映し、頭と首の上端を固定しました。
+
+- **制作時の確認**　Cubism Coreで顔の向き、目や口の動き、呼吸などを組み合わせて360通りを確認しました。体を傾けたときの頭部の頂点移動は0ピクセルでした。実行用6件を復元後、Cubism Viewer 5.3.05で呼吸の再生を確認しました。v67との12秒の比較試写では、同じ音声から求めた開口値を両版に適用しています。
+- **制限と未検証範囲**　閉眼直前に左目の開閉線と笑い目の線が重なる場合があります。配信アプリでの再生、体の傾きが推奨範囲（−2.5〜+2.5）を外れる組み合わせ、大きく横を向いたときの専用の目への右笑い目の追加は未検証です。[制作時の詳細](https://github.com/tyamada/manga-prompt-kit/blob/c686cb983281b3f36c4fdd05476c9d69db45899a/live2d/koyomi/development/v68-introduction-rig/README.md)
+
+### VTS版v1　SDK 5.0向けの書き出しと追従確認
+
+制作時のmain（`f7889fe`）と履歴を確認し、顔向き・まばたき・口パク・6表情・髪揺れと採用音声Iをまとめて検証した通常配布版v38（`5577dae`）を基にしました。Cubism Editor 5.3.05でSDK 5.0／Cubism 5.0対応を選んで書き出し、Cubism Coreの864通りの比較で頂点と不透明度がv38と一致しました。
+
+- **設定**　MacのSteam版VTube Studio 1.35.10で表示を確認し、Auto-Setupの11項目を設定付き版では10項目に整理しました。表情04〜06は視線指定を外し、表情中も視線入力を優先します。通常版と設定付き版は別フォルダーに展開してください。
+- **実機確認**　公式APIから検証入力を送り、67条件で1,026サンプルを記録しました。各条件の末尾4点の中央値で定常状態を判定しました。正面と左右8度で6表情を試した計18条件で、閉眼・視線・開口への応答を確認しました。自己紹介はボタンで再生でき、終了後に開口が0に戻りました。
+- **未検証範囲**　実際の顔・声への追従と、VTube Studio内での採用音声Iとの同期は未計測です。[制作時の詳細](https://github.com/tyamada/manga-prompt-kit/blob/c686cb983281b3f36c4fdd05476c9d69db45899a/live2d/koyomi/development/vts-sdk50-v1/README.md)
+
+両版の独自素材と比較動画の映像は、権利を保有する範囲で[CC BY 4.0](LICENSE.md)を適用します。比較動画の採用音声I（**VOICEVOX:春日部つむぎ**、ノーマル）はCC BY 4.0の対象外です。[音声の出典と利用条件](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/VOICE.md)
 
 ## 統合原画と制作記録の取得
 

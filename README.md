@@ -327,6 +327,7 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 
 MacのSteam版向けの開発版です。130 msの短いまばたきで白目と虹彩が残る問題を修正し、公式APIで正面と左右8度の両目・片目の閉眼、採用音声Iの口パク同期を確認しました。
 
+- [VTS版v1の導入用ZIP・割り当て表・採用音声Iの比較動画](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md)
 - [v2のRelease](https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-vts-v2-short-blink) · [SDK 5.0対応モデルZIP](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/koyomi-vts-v2-short-blink.zip)
 - [導入手順](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/development/vts-sdk50-v2-short-blink/README.md) · [測定結果（JSON）](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/verification.json) · [修正前後のAPI出力（CSV）](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/blink-api-comparison.csv)
 
