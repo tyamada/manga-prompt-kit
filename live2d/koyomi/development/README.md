@@ -6,10 +6,10 @@
 
 - [全体計画・完了条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/guides/roadmap.md)
 - [v22：毛束・大きな横顔の素材と作業CMO3](v22-hair-profile/README.md)
-- [v23：6表情・30秒シーンの実機試作](v23-expression-study/README.md)
+- [v23：6表情・30秒シーンの実機試作](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/v23-expression-study/README.md)。再生には[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/b6579a6473d4221860dbc00c72d5c66301212275/development/v23-expression-study/runtime)をフォルダー構成ごと取得し、`koyomi.model3.json` を開きます。編集する場合は[旧版のv21編集原本](../source/koyomi-v21.cmo3)を基に、v23の表情とモーションを再設定してください。
 - [v32：45〜80度の横顔専用原画候補（未分割・未リグ）](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-art/README.md) · [画像と確認資料](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-art)
 - [v32：右45度のCubism組込み試作・音声付き確認動画](v32-profile-rig/README.md)
-- [全身・手3ポーズの作画資料](full-body-hands/README.md)
+- [全身・手3ポーズの作画資料](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/full-body-hands/README.md)
 
 単体WAV・個人パスが映る全画面録画は含めません。[CC BY 4.0の範囲と音声の例外](../LICENSE.md)を維持します。
 

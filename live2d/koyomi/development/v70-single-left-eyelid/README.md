@@ -18,7 +18,7 @@ Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左
 
 Cubism Viewer 5.3.05で、作業用のv70に春日部つむぎの音声を関連付け、まばたき・呼吸・体の傾き・口の動きを同時に再生しました。口の動きは発話より冒頭で約0.93秒、その後は約1.26秒先行しました。録画音声を元の波形と照合すると、音声側の遅れが途中で約0.33秒増えていました。映像はモデル部分に切り出し、映像・音声に同じトリミングを適用しました。個別のタイミング補正や音声の差し替えは行っていません。
 
-[起動順を修正したViewerでの実録画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v70-single-left-eyelid/preview/viewer-v70-synchronized.mp4) · [再現手順](viewer-sync/README.md) · [修正後の測定結果](viewer-sync-fixed.json)
+[起動順を修正したViewerでの実録画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v70-single-left-eyelid/preview/viewer-v70-synchronized.mp4) · [再現手順](viewer-sync/README.md) · [修正後の測定結果](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/v70-single-left-eyelid/viewer-sync-fixed.json)
 
 Viewer 5.3.05の音声スレッドが再生状態の確定より先に動くと、最大1秒の待機に入る経路を確認しました。今回のViewerプロセスでだけ、この起動順を修正しました。音声に対する口の遅れは独立した2回の試験で約0.056秒と約0.036秒でした。標準版で見られた途中の約0.33秒の増加は再現しませんでしたが、その増加の発生箇所は個別に特定できていません。確認動画には2回目のViewer実録画を使用し、映像と音声の間の時間補正や音声差し替えは行っていません。
 
