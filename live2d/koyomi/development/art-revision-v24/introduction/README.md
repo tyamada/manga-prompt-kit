@@ -10,7 +10,7 @@
 
 [全身原画修正版v24](../README.md)（`2211796b132cb0fd81a9b266e74dfa9991908464`）をCubism Coreで描画しています。モーションファイルの曲線をそのまま再生し、採用音声Iと口パクを同じ時刻0秒から開始しました。音声に時間補正を加えていません。書き出し後の音声を3区間で原音と照合し、いずれも時間差は0 msでした。口の開閉入力と描画した口の高さの相関は、同じフレームで最大でした。[検証結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/introduction/verification.json)
 
-再生成には旧開発版のCubism Core描画スクリプトと採用音声Iの原本が必要です。ローカルの制作環境で `python3 render.py APPROVED_VOICE_I_WAV OUTPUT_DIR` を実行してください。
+[v24の紹介動画の再生成手順](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/art-revision-v24/introduction/README.md#制作環境で紹介動画を再生成する)に、旧公開元の固定版から描画スクリプトを取得する方法と、採用記録・音声の照合方法をまとめています。再生成には別途、制作時の `art-revision-v1/source/check_core.py`、採用音声Iの単体WAV、Cubism Coreなどが必要です。
 
 © 2026 こまいろ日和／校内くらし試作部。映像部分には権利を有する範囲でCC BY 4.0を適用します。音声クレジットは **VOICEVOX:春日部つむぎ** です。音声はCC BY 4.0の適用範囲外で、音声提供元の規約が適用されます。[モデルと映像の利用条件](../runtime/koyomi-art-revision-v24/LICENSE.md) · [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
 

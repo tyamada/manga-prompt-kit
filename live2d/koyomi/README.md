@@ -72,7 +72,7 @@
 
 採用Iは元の音声と音素長・間・総サンプル数が同一で、既存の動作曲線を維持しました。アトラス配置済みの確認済み編集原本から再出力し、MOC3・PNG・物理JSONの完全一致も確認しています。[編集原本の再出力](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/verification/editor-roundtrip.json)・[採用と保持の記録](https://github.com/tyamada/koyomi-live2d/blob/79a12364f3b2d14fdf6253e7085890a4f116deb3/verification/v38-adoption.json)。測定には録画フレーム間隔などの限界があります。
 
-v24の紹介動画を再生成する場合、`development/art-revision-v24/introduction/render.py` は旧公開元と同じ親フォルダーにある `koyomi-live2d` の固定コミットから採用記録を読みます。別の場所で使う場合は、上記の「採用と保持の記録」からJSONの原本を取得し、従来の音声・出力先の引数に `--adoption /path/to/v38-adoption.json` を追加してください。採用記録と音声のSHA-256を照合し、不一致なら停止します。制作には別途、v24の実行モデル、制作時の `art-revision-v1/source/check_core.py`、Cubism Coreと採用音声Iが必要です。
+[v24の紹介動画の再生成手順](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/art-revision-v24/introduction/README.md#制作環境で紹介動画を再生成する)に、旧公開元の固定版から描画スクリプトを取得する方法と、採用記録・音声の照合方法をまとめています。再生成には別途、制作時の `art-revision-v1/source/check_core.py`、採用音声Iの単体WAV、Cubism Coreなどが必要です。
 
 45度は作画上の目安で、物理角度の計測値ではありません。80度への移行と同角度での自然な開閉・6表情、全身・手・VTube Studio追従は残作業です。旧版はリポジトリ履歴と過去Releasesに保持しています。
 
