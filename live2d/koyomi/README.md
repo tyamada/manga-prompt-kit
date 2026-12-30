@@ -98,7 +98,7 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 ## v43：顔立ちを保つ連続変形の検証試作
 
-[v43の編集原本・実行モデル・採用音声I付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v43-face-turn-study/README.md)を保存しました。v38の顔と開閉・6表情の階層を使い、同じパーツの連続変形を検証しています。**右80度の輪郭は未合格、v42のリグは未統合です。** 通常配布とReleasesはv38を維持します。
+[v43の編集原本・実行モデル・採用音声I付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/873fec964f6649a83d6ac357025384ccaa1ae4f9/development/v43-face-turn-study/README.md)を保存しました。v38の顔と開閉・6表情の階層を使い、同じパーツの連続変形を検証しています。**右80度の輪郭は未合格、v42のリグは未統合です。** 通常配布とReleasesはv38を維持します。
 
 
 ## v44：奥側の目と肌の下塗りの修正試作
@@ -158,6 +158,8 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 ## 統合原画と制作記録の取得
 
 旧版の統合PSDは新公開元の[v25](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v25.psd)・[v26](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v26.psd)・[v27](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v27.psd)から取得できます。[毛束の照合結果](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands-check.json)、[左向きの原画記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/left-overlap-source.json)、[v36の設定記録](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/rig-notes-v36.json)も参照できます。v38の39層PSDを含め、元の配置に戻す場合は作業用コピーの `source/` に同じファイル名で保存してください。
+
+編集原本 [v27](https://github.com/tyamada/koyomi-live2d/blob/873fec964f6649a83d6ac357025384ccaa1ae4f9/source/koyomi-v27.cmo3)・[v28](https://github.com/tyamada/koyomi-live2d/blob/873fec964f6649a83d6ac357025384ccaa1ae4f9/source/koyomi-v28.cmo3)・[v29](https://github.com/tyamada/koyomi-live2d/blob/873fec964f6649a83d6ac357025384ccaa1ae4f9/source/koyomi-v29.cmo3)・[v30](https://github.com/tyamada/koyomi-live2d/blob/873fec964f6649a83d6ac357025384ccaa1ae4f9/source/koyomi-v30.cmo3) は新公開元から取得し、作業用コピーの `source/` に元のファイル名で保存してください。[版別の制作記録と照合値](https://github.com/tyamada/koyomi-live2d/blob/873fec964f6649a83d6ac357025384ccaa1ae4f9/README.md)で確認できます。v29の記録名 `koyomi-v29-mouth.cmo3` は配布名 `koyomi-v29.cmo3` と同じ内容です。この4版について、原画の再インポート後の保存・再読み込みは未検証です。
 
 v31の[35層の統合PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v31.psd)は、新公開元から取得し、[編集原本](source/koyomi-v31.cmo3)と同じ `source/` フォルダーに `koyomi-v31.psd` として保存してください。このPSDは原画の比較用です。編集原本では首・肌、毛束、笑顔の目を別々に管理しているため、35層を一括で差し替えることはできません。
 
