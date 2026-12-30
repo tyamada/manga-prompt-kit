@@ -10,8 +10,8 @@
 
 - **こよみv33**では正面から右斜めまで、同じ原画を連続変形させ、首・肌の隠れる部分を描き足しました。正面合成は元の版と画素単位で一致しています。[v33の比較と編集データ](../../../koyomi/development/v33-smooth-turn/README.md)
 - **こよみv50**ではさらに深い中間向きの頭部下塗りに反転マスクを追加し、下端を徐々に透過させて衣装側の首になじませました。首を横切る線は弱まりましたが、襟端の短い線や頭部の二重輪郭は開発中です。[v50とマスク素材](../../../koyomi/development/v50-collar-clip-study/README.md)
-- **くるみの全身原画版v15・v17**では襟を基準に正面・±8°・±15°の5姿勢を照合し、首の顎側を頭に追従させ、襟に向かって追加移動をゼロにしました。襟と肩は胴体側に置き、v17は同じ頭部アートメッシュを連続変形させています。[v15の首と襟](../../../kurumi/development/illustration-fullbody-v15/README.md) · [v17の5方向](../../../kurumi/development/illustration-fullbody-v17/README.md)
-- **くるみの全身原画版v6**では角度ごとに顔から襟・リボンまでを一続きで切り出し、旧首と胴の下地を隠しました。原画切り替えを使う場合の別方式で、胴体を大きく傾けると布のしわが残る場合があります。[v6の比較](../../../kurumi/development/illustration-fullbody-v6/README.md)
+- **くるみの全身原画版v15・v17**では襟を基準に正面・±8°・±15°の5姿勢を照合し、首の顎側を頭に追従させ、襟に向かって追加移動をゼロにしました。襟と肩は胴体側に置き、v17は同じ頭部アートメッシュを連続変形させています。[v15の首と襟](https://github.com/tyamada/kurumi-live2d/blob/main/development/illustration-fullbody-v15/README.md) · [v17の5方向](https://github.com/tyamada/kurumi-live2d/blob/main/development/illustration-fullbody-v17/README.md)
+- **くるみの全身原画版v6**では角度ごとに顔から襟・リボンまでを一続きで切り出し、旧首と胴の下地を隠しました。原画切り替えを使う場合の別方式で、胴体を大きく傾けると布のしわが残る場合があります。[v6の比較](https://github.com/tyamada/kurumi-live2d/blob/main/development/illustration-fullbody-v6/README.md)
 
 ## 凪への反映と確認
 

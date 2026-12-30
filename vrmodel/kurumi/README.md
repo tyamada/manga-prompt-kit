@@ -19,10 +19,13 @@
 - [口同期の30秒試写](kurumi-vr-v01-alpha02-lipsync.mp4)は、同一のVRMを書き出せる生成コードで映像を描画し、Live2D v03の採用済み音声を使いました。保存されたAudioQueryの母音・子音の長さを7区間の実尺に合わせて伸縮し、音量を使って無音時の母音ウェイトをゼロにしています。900フレーム中265フレームで、5種類すべての母音を使いました。映像と音声はいずれも0秒開始・30秒で、復号後の音声は元動画とSHA-256が一致しました。母音ごとの時刻は推定です。音声は **VOICEVOX:四国めたん**（ノーマル）で、CC BY 4.0の対象外です。
 - VRM対応アプリ内でのリアルタイム口同期、髪の衝突判定、VRChat・Questでの動作は未検証です。
 
-Python 3.10以降とFFmpeg（libx264・libass対応）で試写を再生成できます。
+Python 3.10以降とFFmpeg（libx264・libass対応）で試写を再生成できます。次の2件をこのフォルダーに保存してください。別の場所に保存する場合は各引数にそのパスを指定します。
+
+- [音声用JSON](https://raw.githubusercontent.com/tyamada/kurumi-live2d/main/development/v01/audio/kurumi-v01-audio-queries.json) を `kurumi-v01-audio-queries.json` として保存
+- [音声入りMP4](https://github.com/tyamada/kurumi-live2d/releases/download/migration-2026-12-29/v03--preview--kurumi-v03-front-speech.mp4) を `kurumi-v03-front-speech.mp4` として保存
 
 ```sh
-python verify_lipsync.py kurumi-vr-v01-alpha02-lipsync.mp4
+python verify_lipsync.py kurumi-vr-v01-alpha02-lipsync.mp4 --queries kurumi-v01-audio-queries.json --narration kurumi-v03-front-speech.mp4
 ```
 
 ## 開発版 v01-alpha01
@@ -59,14 +62,14 @@ VRM対応アプリでの読込、髪と衣装の実動作・貫通、母音の�
 | 小物 | 黄色い腕時計は本人の左腕。採用絵の段ボール箱はポーズ確認後に独立した小物として検討 |
 | 側面・背面 | 右向きの作画ラフで前髪・顎・首を確認する。後頭部の毛流れ、ポニーテールの奥行き、背面の衣装は既存案と整合するよう仮造形し、三面図で確認する |
 
-[採用プロフィール](../../examples/published/kurumi-profile/README.md) · [採用原画の正面と全身](../../live2d/kurumi/development/v01/preview/kurumi-v01-adopted-reference.jpg) · [本人右向きの作画ラフ](../../live2d/kurumi/development/v01/preview/kurumi-v01-right-turn-study.png)
+[採用プロフィール](../../examples/published/kurumi-profile/README.md) · [採用原画の正面と全身](https://raw.githubusercontent.com/tyamada/kurumi-live2d/main/development/v01/preview/kurumi-v01-adopted-reference.jpg) · [本人右向きの作画ラフ](https://raw.githubusercontent.com/tyamada/kurumi-live2d/main/development/v01/preview/kurumi-v01-right-turn-study.png)
 
 ## 作り方
 
 1. **VRoid Studioで素体を作る。** 目・顔・体型、ブラウス、スカート、靴を合わせ、本人左寄りの結び位置と顔まわりの束を作る。足裏から頭頂までを157 cmの基準とし、高い結び髪の先端は計測から除く。編集用の `.vroid` を保存し、VRM 1.0を書き出す。[動作環境](https://vroid.com/studio) · [VRM書き出し](https://vroid.pixiv.help/hc/en-us/articles/15760756822297)
 2. **Blenderで固有形状とリグを調整する。** VRM Add-onで読み込み、シュシュ、ポニーテールの立体形状、巻き袖、胸リボン、左腕の時計を整える。肩・肘・手首と指を曲げ、袖や時計の追従を確認する。ポニーテールにSpring Boneを設定し、頭・肩のコライダーで貫通を確認する。編集用の `.blend` を保存し、配布候補の `.vrm` を書き出す。[Blender対応環境](https://www.blender.org/download/) · [VRM Add-on](https://vrm-addon-for-blender.info/ja-jp/)
-3. **Live2Dの演技を3Dで作り直す。** まぶた・口・視線は3Dのシェイプキーやボーンで組む。通常・嬉しい・驚き・ひらめき・意気込み・気づきを既存の演技資料と照合する。VRMの `neutral`・`happy`・`surprised` を対応させ、残る3表情はカスタム表情とする。まばたきと母音5種（`aa`・`ih`・`ou`・`ee`・`oh`）を別に割り当て、笑顔と発話が重なった状態も確認する。[表情資料](../../live2d/kurumi/development/v01/README.md#6表情) · [Live2D v03のまぶたと口](../../live2d/kurumi/development/v03/README.md) · [VRM 1.0 Expression](https://vrm.dev/vrm1/expression/)
-4. **書き出したVRMで確認する。** 制作ツールと別のローダーとして、pixivのthree-vrmサンプルを使い、モデルの読込、三面表示、手振り、まばたき、視線、全表情を確認する。四国めたん（ノーマル）の既存台本・調声で短い口同期試写を作り、口形と音声のタイミングを確認する。[three-vrmサンプル](https://github.com/pixiv/three-vrm/tree/release/packages/three-vrm/examples) · [台本と調声](../../live2d/kurumi/development/v01/audio/README.md)
+3. **Live2Dの演技を3Dで作り直す。** まぶた・口・視線は3Dのシェイプキーやボーンで組む。通常・嬉しい・驚き・ひらめき・意気込み・気づきを既存の演技資料と照合する。VRMの `neutral`・`happy`・`surprised` を対応させ、残る3表情はカスタム表情とする。まばたきと母音5種（`aa`・`ih`・`ou`・`ee`・`oh`）を別に割り当て、笑顔と発話が重なった状態も確認する。[表情資料](https://github.com/tyamada/kurumi-live2d/blob/main/development/v01/README.md#6表情) · [Live2D v03のまぶたと口](https://github.com/tyamada/kurumi-live2d/blob/main/development/v03/README.md) · [VRM 1.0 Expression](https://vrm.dev/vrm1/expression/)
+4. **書き出したVRMで確認する。** 制作ツールと別のローダーとして、pixivのthree-vrmサンプルを使い、モデルの読込、三面表示、手振り、まばたき、視線、全表情を確認する。四国めたん（ノーマル）の既存台本・調声で短い口同期試写を作り、口形と音声のタイミングを確認する。[three-vrmサンプル](https://github.com/pixiv/three-vrm/tree/release/packages/three-vrm/examples) · [台本と調声](https://github.com/tyamada/kurumi-live2d/blob/main/development/v01/audio/README.md)
 
 手元にあるこよみv01のPython生成スクリプト（`vrmodel/koyomi/build_vrm.py`）は、同じ出力形式で骨格・表情・プレビューを早く試す場合に使える。使う場合は出力先をくるみ用に分け、髪型、衣装、体格と表情を新規に調整する。
 
@@ -83,4 +86,4 @@ VRM対応アプリでの読込、髪と衣装の実動作・貫通、母音の�
 
 ## クレジット
 
-キャラクター・採用原画は、こまいろ日和 / Komairo Hiyori。新規モデルに外部の衣装・テクスチャ・モーションを使う場合は、配布可能な条件とクレジットを素材ごとに確認する。試写に音声を使用する場合は **VOICEVOX:四国めたん** と表記し、音声の利用条件を別途適用する。[プロジェクトのライセンス](../../LICENSE.md) · [既存素材・音声の利用条件](../../live2d/kurumi/development/v01/README.md#利用条件)
+キャラクター・採用原画は、こまいろ日和 / Komairo Hiyori。新規モデルに外部の衣装・テクスチャ・モーションを使う場合は、配布可能な条件とクレジットを素材ごとに確認する。試写に音声を使用する場合は **VOICEVOX:四国めたん** と表記し、音声の利用条件を別途適用する。[プロジェクトのライセンス](../../LICENSE.md) · [既存素材・音声の利用条件](https://github.com/tyamada/kurumi-live2d/blob/main/development/v01/README.md#利用条件)

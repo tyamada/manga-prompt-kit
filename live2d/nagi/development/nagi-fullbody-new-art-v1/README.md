@@ -44,4 +44,4 @@ Mac版VTube Studio、実カメラ・実マイク、物理キーボードは未�
 
 WindowsのCubism Editor 5.3、JDK 17以降、Python 3を用意し、Pythonに `numpy`、`Pillow`、`opencv-python-headless`、`psd-tools` を入れます。`source/build.ps1 -BuildDirectory <作業フォルダー> -Javac <javacのパス>` を実行してください。Cubism Core確認には `source/check_core.py`、ナレーション付き比較には既存v17の収録済みクリップと発音時刻、FFmpeg、`source/preview_runtime.py` を使います。API確認は `websocket-client` と、ローカルのVTube Studio APIで許可済みの接続を使います。
 
-工程は[三輪くるみ 原画修正版v1](../../../kurumi/development/art-revision-v1/)を参照しました。キャラクター・映像は こまいろ日和 / Komairo Hiyori、CC BY 4.0。音声は VOICEVOX:波音リツ。[利用条件と音声の規約](../../LICENSE.md)
+工程は[三輪くるみ 原画修正版v1](https://github.com/tyamada/kurumi-live2d/tree/main/development/art-revision-v1)を参照しました。キャラクター・映像は こまいろ日和 / Komairo Hiyori、CC BY 4.0。音声は VOICEVOX:波音リツ。[利用条件と音声の規約](../../LICENSE.md)
