@@ -8,8 +8,8 @@ v38の正面〜45度の顔立ち・採用音声I・既存6表情と、v39で改�
 
 ## 確認動画
 
-- [45度→右80度の切り替え・音声・まばたき・口・後半の6表情](preview/right80-turn-30s.mp4)／[無音版](preview/right80-turn-30s-silent.mp4)
-- [右80度を保持した音声同期確認・後半の既存6表情](preview/right80-voice-30s.mp4)／[無音版](preview/right80-voice-30s-silent.mp4)
+- [45度→右80度の切り替え・音声・まばたき・口・後半の6表情](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v40-right80-switching/preview/right80-turn-30s.mp4)／[無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v40-right80-switching/preview/right80-turn-30s-silent.mp4)
+- [右80度を保持した音声同期確認・後半の既存6表情](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v40-right80-switching/preview/right80-voice-30s.mp4)／[無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v40-right80-switching/preview/right80-voice-30s-silent.mp4)
 - [4回の切り替え前後のフレーム](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/preview/transition-frames.jpg)／[6表情](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/preview/right80-turn-six-expressions.jpg)
 - [v39から保持した開閉形状](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v40-right80-switching/preview/blink-mouth-states.jpg)
 
@@ -79,6 +79,6 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ### 音声の例外
 
-`preview/right80-voice-30s.mp4` と `preview/right80-turn-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。この公開用配布物には単体WAVを含みません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v40-right80-switching/CREDITS.md)を確認してください。
+[`preview/right80-voice-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v40-right80-switching/preview/right80-voice-30s.mp4) と [`preview/right80-turn-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v40-right80-switching/preview/right80-turn-30s.mp4) の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も新公開元に収録しています。この公開用配布物には単体WAVを含みません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v40-right80-switching/CREDITS.md)を確認してください。
 
 クレジット例：『ためし部』小坂こよみ Live2D v40・採用音声I／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

@@ -6,7 +6,7 @@
 
 ![右45度の6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v32-profile-rig/preview/profile-r45-six-expressions.jpg)
 
-[右45度・音声付き30秒](preview/showcase-r45-30s.mp4) · [右45度・無音](preview/showcase-r45-30s-silent.mp4) · [通常向き・音声付き30秒](preview/showcase-30s.mp4) · [通常向き・無音](preview/showcase-30s-silent.mp4)
+[右45度・音声付き30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v32-profile-rig/preview/showcase-r45-30s.mp4) · [右45度・無音](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v32-profile-rig/preview/showcase-r45-30s-silent.mp4) · [通常向き・音声付き30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v32-profile-rig/preview/showcase-30s.mp4) · [通常向き・無音](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v32-profile-rig/preview/showcase-30s-silent.mp4)
 
 音声：**VOICEVOX:春日部つむぎ**。Cubism Viewerでの再生を収録しました。動画の音声と映像を別々にずらす補正や、録音後の音声差し替えはしていません。先頭の待ち時間は音声・映像を一緒にカットしています。
 
@@ -40,7 +40,7 @@ v31の目・眉・口・閉眼線・笑顔目・視線・6表情を横顔へ配�
 
 ## 利用条件
 
-独自のモデル・原画・文書・動画の映像部分はCC BY 4.0です。AI生成・補完部分を含み、権利の存在と保有の範囲で提供します。合成音声は対象外で、VOICEVOX・春日部つむぎの規約に従います。音声付き2動画を映像も音声も一律にCC BY 4.0として再配布しないでください。無音版も同梱しています。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は含みません。
+独自のモデル・原画・文書・動画の映像部分はCC BY 4.0です。AI生成・補完部分を含み、権利の存在と保有の範囲で提供します。合成音声は対象外で、VOICEVOX・春日部つむぎの規約に従います。音声付き2動画を映像も音声も一律にCC BY 4.0として再配布しないでください。無音版も新公開元に収録しています。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は含みません。
 
 元のv31モデルとReleasesの安定版ZIPは保持しています。次の工程は左向き・80度の原画整備、隠れ部分と毛束の最終分割、途中角度の連続変形です。
 
@@ -84,6 +84,6 @@ AI生成・補完部分を含みます。著作権が成立しない部分につ
 
 ### 音声の例外
 
-`preview/showcase-30s.mp4` と `preview/showcase-r45-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。音声のない同名の `-silent.mp4` 版も同梱しています。単体WAVは同梱しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v32-profile-rig/CREDITS.md)を確認してください。
+[`preview/showcase-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v32-profile-rig/preview/showcase-30s.mp4) と [`preview/showcase-r45-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v32-profile-rig/preview/showcase-r45-30s.mp4) の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。音声のない同名の `-silent.mp4` 版も新公開元に収録しています。単体WAVは同梱しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v32-profile-rig/CREDITS.md)を確認してください。
 
 クレジット例：『ためし部』小坂こよみ Live2D v32右45度試作／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

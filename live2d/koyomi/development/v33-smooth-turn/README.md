@@ -6,11 +6,11 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 
 ![連続右向きの5段階](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v33-smooth-turn/preview/smooth-turn-comparison.jpg)
 
-[音声付き・連続右向き30秒](preview/showcase-turn-30s.mp4) · [同じ動画の無音版](preview/showcase-turn-30s-silent.mp4) · [途中の口・閉眼を低速確認](preview/smooth-turn-check.mp4)
+[音声付き・連続右向き30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v33-smooth-turn/preview/showcase-turn-30s.mp4) · [同じ動画の無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v33-smooth-turn/preview/showcase-turn-30s-silent.mp4) · [途中の口・閉眼を低速確認](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v33-smooth-turn/preview/smooth-turn-check.mp4)
 
 ![右向きの6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v33-smooth-turn/preview/profile-r45-six-expressions.jpg)
 
-[音声付き・右向き終点の6表情30秒](preview/showcase-r45-30s.mp4) · [終点の無音版](preview/showcase-r45-30s-silent.mp4)
+[音声付き・右向き終点の6表情30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v33-smooth-turn/preview/showcase-r45-30s.mp4) · [終点の無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v33-smooth-turn/preview/showcase-r45-30s-silent.mp4)
 
 音声：**VOICEVOX:春日部つむぎ**。Cubism Viewerの実際の再生を収録しています。動画の音声・映像を別々にずらす補正や、録音後の音声差し替えはしていません。先頭の待ち時間は音声と映像を一緒にカットしています。
 
@@ -49,7 +49,7 @@ v31の顔立ちを保ちながら、v32で二重輪郭が出ていた途中の�
 
 ## 利用条件
 
-独自のモデル・原画・文書・動画の映像部分は **CC BY 4.0**、合成音声は対象外です。[LICENSE.md](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/LICENSE.md)と[CREDITS.md](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/CREDITS.md)を確認してください。音声付き2動画を映像も音声も一律にCC BY 4.0として扱わないでください。無音版も同梱しています。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は含みません。
+独自のモデル・原画・文書・動画の映像部分は **CC BY 4.0**、合成音声は対象外です。[LICENSE.md](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/LICENSE.md)と[CREDITS.md](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/CREDITS.md)を確認してください。音声付き2動画を映像も音声も一律にCC BY 4.0として扱わないでください。無音版も新公開元に収録しています。単体WAV、個人パスが映る全画面録画、SDK・アプリ本体は含みません。
 
 ## 編集原本の保存差の修正（2026-11-24）
 
@@ -93,6 +93,6 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ### 音声の例外
 
-`preview/showcase-turn-30s.mp4` と `preview/showcase-r45-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/CREDITS.md)を確認してください。
+[`preview/showcase-turn-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v33-smooth-turn/preview/showcase-turn-30s.mp4) と [`preview/showcase-r45-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v33-smooth-turn/preview/showcase-r45-30s.mp4) の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も新公開元に収録しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v33-smooth-turn/CREDITS.md)を確認してください。
 
 クレジット例：『ためし部』小坂こよみ Live2D v33連続右向き／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

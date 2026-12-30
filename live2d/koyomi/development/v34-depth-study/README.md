@@ -6,13 +6,13 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 
 ![5段階の顔向き](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v34-depth-study/preview/smooth-turn-comparison.jpg)
 
-[音声付き・連続向き30秒](preview/showcase-turn-30s.mp4) · [無音版](preview/showcase-turn-30s-silent.mp4) · [途中角度の低速確認](preview/smooth-turn-check.mp4)
+[音声付き・連続向き30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v34-depth-study/preview/showcase-turn-30s.mp4) · [無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v34-depth-study/preview/showcase-turn-30s-silent.mp4) · [途中角度の低速確認](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v34-depth-study/preview/smooth-turn-check.mp4)
 
 ![v33との右向き比較](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v34-depth-study/preview/v33-v34-right-comparison.jpg)
 
 ![右向きの6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v34-depth-study/preview/profile-r45-six-expressions.jpg)
 
-[音声付き・右向き終点30秒](preview/showcase-r45-30s.mp4) · [無音版](preview/showcase-r45-30s-silent.mp4)
+[音声付き・右向き終点30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v34-depth-study/preview/showcase-r45-30s.mp4) · [無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v34-depth-study/preview/showcase-r45-30s-silent.mp4)
 
 音声：**VOICEVOX:春日部つむぎ**。Viewerの実再生を録画し、音声と映像を別々にずらす補正・録音後の音声差し替えは行っていません。待ち時間は音声と映像を一緒にカットしています。今回の口面積と元モーションの比較では、音声に対する口の遅れは連続向き約0.008秒、右向き終点約0.006秒（30fpsの測定分解能は約0.033秒）でした。録画中はViewerを1画面だけ動かし、動画変換などの重い処理を停止しています。
 
@@ -91,6 +91,6 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ### 音声の例外
 
-`preview/showcase-turn-30s.mp4` と `preview/showcase-r45-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v34-depth-study/CREDITS.md)を確認してください。
+[`preview/showcase-turn-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v34-depth-study/preview/showcase-turn-30s.mp4) と [`preview/showcase-r45-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v34-depth-study/preview/showcase-r45-30s.mp4) の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も新公開元に収録しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v34-depth-study/CREDITS.md)を確認してください。
 
 クレジット例：『ためし部』小坂こよみ Live2D v33連続右向き／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

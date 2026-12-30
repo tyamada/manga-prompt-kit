@@ -6,7 +6,7 @@
 
 ![Viewerの4状態](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v37-right80-study/viewer-states.jpg)
 
-[Viewer確認動画（無音）](right80-states-check.mp4)・[原画の4状態](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v37-right80-study/right80-states.jpg)
+[Viewer確認動画（無音）](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v37-right80-study/right80-states-check.mp4)・[原画の4状態](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v37-right80-study/right80-states.jpg)
 
 元の正面デザインを参照し、画面右へ大きく向いた頭部、顔の下塗り、閉眼・発話口を作成。後髪／顔・耳・首／前髪・髪留め／眉／開眼／閉じ口／閉眼／開き口の8層へ分けました。角度は作画上の目安で計測値ではありません。
 

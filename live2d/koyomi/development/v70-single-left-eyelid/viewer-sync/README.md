@@ -22,4 +22,4 @@ KOYOMI_V70_RUNTIME="/path/to/v70-single-left-eyelid/runtime" bash start-viewer.s
 
 録画した標準版では音声の途中で約0.33秒の遅れの増加も見られました。修正版の12秒の録画ではこの増加は検出されませんでした。増加の発生箇所は個別に特定できていません。
 
-[同期確認動画](../preview/viewer-v70-synchronized.mp4) · [測定結果](../viewer-sync-fixed.json)
+[同期確認動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v70-single-left-eyelid/preview/viewer-v70-synchronized.mp4) · [測定結果](../viewer-sync-fixed.json)

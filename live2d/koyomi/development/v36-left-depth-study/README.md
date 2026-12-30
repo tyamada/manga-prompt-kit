@@ -6,13 +6,13 @@ v35の左右向きを基に、左向きで遠くなる目の幅、鼻筋側の�
 
 ![左向き5段階](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/preview/smooth-left-comparison.jpg)
 
-[左右連続・音声付き30秒](preview/showcase-both-30s.mp4) · [無音版](preview/showcase-both-30s-silent.mp4) · [途中角度の低速確認](preview/smooth-left-check.mp4)
+[左右連続・音声付き30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v36-left-depth-study/preview/showcase-both-30s.mp4) · [無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v36-left-depth-study/preview/showcase-both-30s-silent.mp4) · [途中角度の低速確認](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v36-left-depth-study/preview/smooth-left-check.mp4)
 
 ![v35との比較](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/preview/v35-v36-left-comparison.jpg)
 
 ![左向きの6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/preview/profile-l45-six-expressions.jpg)
 
-[左終点・音声付き30秒](preview/showcase-l45-30s.mp4) · [無音版](preview/showcase-l45-30s-silent.mp4)
+[左終点・音声付き30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v36-left-depth-study/preview/showcase-l45-30s.mp4) · [無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v36-left-depth-study/preview/showcase-l45-30s-silent.mp4)
 
 ![閉眼と口の確認](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v36-left-depth-study/preview/blink-mouth-check.jpg)
 
@@ -92,6 +92,6 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ### 音声の例外
 
-`preview/showcase-both-30s.mp4` と `preview/showcase-l45-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v36-left-depth-study/CREDITS.md)を確認してください。
+[`preview/showcase-both-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v36-left-depth-study/preview/showcase-both-30s.mp4) と [`preview/showcase-l45-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v36-left-depth-study/preview/showcase-l45-30s.mp4) の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も新公開元に収録しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v36-left-depth-study/CREDITS.md)を確認してください。
 
 クレジット例：『ためし部』小坂こよみ Live2D v36左斜め細部／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

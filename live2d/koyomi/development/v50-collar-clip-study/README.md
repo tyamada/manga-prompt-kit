@@ -4,8 +4,8 @@
 
 v49のv42中間向きリグに、首の下側を徐々に透過させる反転マスクを追加しました。衣装側の首へなじませ、首を横切っていた線を目立ちにくくしています。襟の端には短い線が残ります。編集用のマスク素材は新公開元からPSDで取得できます。
 
-- [顔向きの往復・まばたき・口・6表情の音声付き動画](preview/study-turn-30s.mp4)
-- [中間向き固定の音声付き動画](preview/study-voice-30s.mp4)
+- [顔向きの往復・まばたき・口・6表情の音声付き動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v50-collar-clip-study/preview/study-turn-30s.mp4)
+- [中間向き固定の音声付き動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v50-collar-clip-study/preview/study-voice-30s.mp4)
 - [Cubism編集原本](source/koyomi-v50.cmo3)・[実行用モデル](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v50-collar-clip-study/runtime/koyomi.model3.json)
 - [マスク素材](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v50-collar-clip-study/source/collar-clip.psd)・[検証記録（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v50-collar-clip-study/verification)
 

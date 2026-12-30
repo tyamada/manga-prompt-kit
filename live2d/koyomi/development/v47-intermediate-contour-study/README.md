@@ -4,8 +4,8 @@
 
 v46を基に、既存の肌パーツにv42の中間向きの輪郭を参照したキーを追加し、鼻先側と顎を調整しました。深く向いた終点では鼻先側の2頂点を調整し、顎はv46の形へ戻しました。顎を寄せた試行では段差が見つかりました。v42のリグ自体の移植、鼻先の突出と首の描画の仕上げは制作中です。
 
-- [採用音声I付きのViewer確認動画](preview/study-turn-speaker-30s.mp4)
-- [顔向き・まばたき・口・6表情のViewer確認動画（無音）](preview/study-turn-30s-silent.mp4)
+- [採用音声I付きのViewer確認動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v47-intermediate-contour-study/preview/study-turn-speaker-30s.mp4)
+- [顔向き・まばたき・口・6表情のViewer確認動画（無音）](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v47-intermediate-contour-study/preview/study-turn-30s-silent.mp4)
 - [6表情の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v47-intermediate-contour-study/preview/study-turn-six-expressions.jpg)
 - [Cubism編集データ](source/koyomi-v47.cmo3)
 - [実行用モデル](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v47-intermediate-contour-study/runtime/koyomi.model3.json)

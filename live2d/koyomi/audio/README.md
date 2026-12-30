@@ -1,6 +1,6 @@
 # 採用音声Iを自分の環境で再生成する
 
-配布モデルとZIPにはWAVを含みません。音声付き確認は[動画](../preview/showcase-30s.mp4)を使用してください。音声：VOICEVOX:春日部つむぎ。
+配布モデルとZIPにはWAVを含みません。音声付き確認は[動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-30s.mp4)を使用してください。音声：VOICEVOX:春日部つむぎ。
 
 採用Iの調声値は [`self-introduction.audio-query.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/audio/self-introduction.audio-query.json)、台本は [`script.txt`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/audio/script.txt)。ノーマル（speaker8）、話速1.05、音高+0.02。確認時はVOICEVOXエンジン0.26.1、音源0.16.1、44100Hz、398429サンプル、約9.034671秒でした。JSONは合成用クエリであり、VOICEVOX Editor用vvprojではありません。
 

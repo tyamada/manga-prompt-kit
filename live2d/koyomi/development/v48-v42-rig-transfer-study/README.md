@@ -4,8 +4,8 @@
 
 v47のCubismモデルへ、v42の頭部、両目、眉、口の17描画パーツとその変形を移しました。中間位置でv42の目と口が動きます。既存と移植側の画像を1枚のテクスチャアトラスに再配置しました。
 
-- [採用音声I付きのViewer確認動画](preview/study-turn-30s.mp4)
-- [中間向き固定での音声と開閉の確認動画](preview/study-voice-30s.mp4)
+- [採用音声I付きのViewer確認動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v48-v42-rig-transfer-study/preview/study-turn-30s.mp4)
+- [中間向き固定での音声と開閉の確認動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v48-v42-rig-transfer-study/preview/study-voice-30s.mp4)
 - [45度側での6表情](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v48-v42-rig-transfer-study/preview/study-turn-six-expressions.jpg)
 - [Cubism編集原本](source/koyomi-v48.cmo3)・[実行用モデル](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v48-v42-rig-transfer-study/runtime/koyomi.model3.json)
 - [移植したパーツ・マスク・開閉形状の照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v48-v42-rig-transfer-study/verification/rig-transfer-verification.json)

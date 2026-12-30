@@ -2,7 +2,7 @@
 
 [v71](../v71-left-eyelid-curve/README.md)を基準に、左の笑い目が半目でもまぶたと白目のクリッピングに効くようにしました。開きが小さくなるにつれてまぶたの変形量を減らし、閉眼付近ではv71と同じ一本の線につなぎます。既定値とパラメータ範囲は同じです。
 
-[実行用モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v72-half-open-smile/runtime) · [モデル設定](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v72-half-open-smile/runtime/koyomi-v72.model3.json) · [Cubism編集データ](koyomi-v72.cmo3) · [音声付き比較動画](preview/koyomi-v71-v72-smile-comparison.mp4) · [静止画比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v72-half-open-smile/preview/comparison.jpg) · [測定結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v72-half-open-smile/verification.json)
+[実行用モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v72-half-open-smile/runtime) · [モデル設定](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v72-half-open-smile/runtime/koyomi-v72.model3.json) · [Cubism編集データ](koyomi-v72.cmo3) · [音声付き比較動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v72-half-open-smile/preview/koyomi-v71-v72-smile-comparison.mp4) · [静止画比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v72-half-open-smile/preview/comparison.jpg) · [測定結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v72-half-open-smile/verification.json)
 
 再生には、新公開元の `runtime` フォルダーを階層ごと取得し、フォルダー内の `koyomi-v72.model3.json` を開いてください。
 

@@ -6,7 +6,7 @@
 
 ![6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v23-expression-study/preview/six-expressions.jpg)
 
-[30秒の音声付き実機録画](preview/showcase-30s.mp4) · [無音版](preview/showcase-30s-silent.mp4)
+[30秒の音声付き実機録画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v23-expression-study/preview/showcase-30s.mp4) · [無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v23-expression-study/preview/showcase-30s-silent.mp4)
 
 ## 試し方
 

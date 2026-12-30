@@ -35,11 +35,22 @@
 
 ![6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/preview/six-expressions.jpg)
 
-[採用音声I付き30秒](preview/showcase-30s.mp4) · [無音版](preview/showcase-30s-silent.mp4) · [左斜め・音声付き](preview/showcase-l45-30s.mp4) · [左斜め・無音版](preview/showcase-l45-30s-silent.mp4)
+[採用音声I付き30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-30s.mp4) · [無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-30s-silent.mp4) · [左斜め・音声付き](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-l45-30s.mp4) · [左斜め・無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-l45-30s-silent.mp4)
 
 音声：**VOICEVOX:春日部つむぎ**。最初の約9秒が自己紹介、後半が6表情です。動画と音声を別々にずらす同期補正や収録後の音声差し替えはありません。待ち時間は映像と音声を一緒にカットしました。
 
 [モデル・PSD・CMO3・確認動画の配布ZIP](https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-live2d-v38-20261125)
+
+### 過去の自己紹介と部位別の確認動画
+
+[自己紹介（9.5秒・音声付き）](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/self-introduction.mp4) · [無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/self-introduction-silent.mp4)
+
+部位別の確認動画はすべて無音です。
+
+- 顔と表情　[顔向き](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/head-turn-check.mp4) · [視線](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/gaze-check.mp4) · [眉](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/brow-check.mp4) · [眉の角度](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/brow-angle-check.mp4) · [口](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/mouth-check.mp4) · [表情](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/expression-test.mp4)
+- 髪と物理演算　[髪の動き](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/hair-test.mp4) · [毛束](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/hair-strands-check.mp4) · [物理演算あり](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/physics-on.mp4) · [物理演算なし](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/physics-off.mp4)
+
+確認動画は新公開元の固定版に移行しました。[音声の出典と利用条件](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/VOICE.md)と[動画の照合値](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/SHA256SUMS)も参照できます。
 
 ## 再生・編集
 
@@ -65,7 +76,7 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 ## 利用条件
 
-独自モデル・編集素材・画像・モーション・調声設定・文書・動画の映像部分は、権利の存在と保有の範囲で **CC BY 4.0**。**合成音声は例外**で、音声付き動画全体をCC BY 4.0のみで再利用できると解釈しないでください。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)。無音版も同梱。単体WAV・個人パスが映る全画面録画・SDKやアプリ本体は含みません。
+独自モデル・編集素材・画像・モーション・調声設定・文書・動画の映像部分は、権利の存在と保有の範囲で **CC BY 4.0**。**合成音声は例外**で、音声付き動画全体をCC BY 4.0のみで再利用できると解釈しないでください。[利用条件](LICENSE.md)・[クレジット](CREDITS.md)。無音版も新公開元に収録。単体WAV・個人パスが映る全画面録画・SDKやアプリ本体は含みません。
 
 
 ## 右80度の開発版 v39
@@ -102,7 +113,7 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 [v47の中間輪郭と顎の調整](development/v47-intermediate-contour-study/README.md)に無音のViewer確認動画と編集データを収録しました。v42リグの移植と右80度の仕上げは制作中です。
 
 
-[v47の採用音声I付き確認動画](development/v47-intermediate-contour-study/preview/study-turn-speaker-30s.mp4)を追加しました。Viewerでの内蔵出力による再録画です。
+[v47の採用音声I付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v47-intermediate-contour-study/preview/study-turn-speaker-30s.mp4)を追加しました。Viewerでの内蔵出力による再録画です。
 
 
 [v48のv42中間リグの移植](development/v48-v42-rig-transfer-study/README.md)に採用音声I付きのViewer確認動画と編集データを収録しました。v42のリグを移植し、中間位置で開閉を確認しました。連続変形・中間側の6表情・右80度の仕上げは制作中です。

@@ -6,7 +6,7 @@
 
 - [Cubism編集用モデル](source/koyomi-v53.cmo3)
 - [実行用モデル](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v53-far-eye-study/runtime/koyomi-v53.model3.json)
-- [採用音声I付き確認動画](preview/study-voice-30s.mp4)と[無音版](preview/study-voice-30s-silent.mp4)
+- [採用音声I付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v53-far-eye-study/preview/study-voice-30s.mp4)と[無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v53-far-eye-study/preview/study-voice-30s-silent.mp4)
 - [修正前後の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v53-far-eye-study/preview/far-eye-before-after.jpg)と[中間向きの6表情](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v53-far-eye-study/preview/six-expressions.jpg)
 - [まばたきとマスクの検証記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v53-far-eye-study/verification/far-eye.json)と[口の動きと音声の同期記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v53-far-eye-study/verification/video-sync.json)
 

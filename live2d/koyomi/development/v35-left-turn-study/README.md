@@ -6,11 +6,11 @@ v34を基に左斜め向きの頭部・髪の追従を追加した開発版で�
 
 ![左向きの5段階](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/preview/smooth-left-comparison.jpg)
 
-[左右を行き来する音声付き30秒](preview/showcase-both-30s.mp4) · [無音版](preview/showcase-both-30s-silent.mp4) · [左向きの低速確認](preview/smooth-left-check.mp4)
+[左右を行き来する音声付き30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v35-left-turn-study/preview/showcase-both-30s.mp4) · [無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v35-left-turn-study/preview/showcase-both-30s-silent.mp4) · [左向きの低速確認](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v35-left-turn-study/preview/smooth-left-check.mp4)
 
 ![左向きでの6表情](https://raw.githubusercontent.com/tyamada/koyomi-live2d/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/preview/profile-l45-six-expressions.jpg)
 
-[左斜め終点・音声付き30秒](preview/showcase-l45-30s.mp4) · [無音版](preview/showcase-l45-30s-silent.mp4)
+[左斜め終点・音声付き30秒](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v35-left-turn-study/preview/showcase-l45-30s.mp4) · [無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v35-left-turn-study/preview/showcase-l45-30s-silent.mp4)
 
 音声：**VOICEVOX:春日部つむぎ**。Viewerの実再生を録画しています。動画と音声を別々にずらす補正、収録後の音声差し替えは行っていません。待ち時間は映像と音声を一緒にカットしています。録画中は重い動画変換を止め、確認用Viewerを1画面だけ動かしました。測定結果は[連続向き](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/verification/both-video-verification.json)・[左終点](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v35-left-turn-study/verification/l45-video-verification.json)に記録しています。今回の測定では、音声に対する口の遅れは左右の連続向き約0.020秒、左終点約0.012秒でした。30fpsの測定分解能は約0.033秒です。
 
@@ -75,6 +75,6 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ### 音声の例外
 
-`preview/showcase-both-30s.mp4` と `preview/showcase-l45-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も同梱しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v35-left-turn-study/CREDITS.md)を確認してください。
+[`preview/showcase-both-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v35-left-turn-study/preview/showcase-both-30s.mp4) と [`preview/showcase-l45-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v35-left-turn-study/preview/showcase-l45-30s.mp4) の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。各動画の無音版も新公開元に収録しています。単体WAVは配布しません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v35-left-turn-study/CREDITS.md)を確認してください。
 
 クレジット例：『ためし部』小坂こよみ Live2D v35左右向き／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。

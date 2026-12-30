@@ -4,7 +4,7 @@
 
 v48に移植したv42のリグを基に、手前の眉を既存の表情パラメーターに連動させました。眉の設定値が0のときはv48と同じ形で、上下の端では眉がそれぞれ移動します。目と口、ほかのパーツの形はその操作で変わりません。
 
-- [中間向き固定の採用音声I付きViewer動画](preview/study-voice-30s.mp4)
+- [中間向き固定の採用音声I付きViewer動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v49-mid-rig-expression-study/preview/study-voice-30s.mp4)
 - [中間向きの表情比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v49-mid-rig-expression-study/preview/study-voice-six-expressions.jpg)
 - [Cubism編集原本](source/koyomi-v49.cmo3)・[実行用モデル](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v49-mid-rig-expression-study/runtime/koyomi.model3.json)
 - [眉の動きの照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v49-mid-rig-expression-study/verification/rig-transfer-verification.json)・[同期測定](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v49-mid-rig-expression-study/verification/video-sync.json)

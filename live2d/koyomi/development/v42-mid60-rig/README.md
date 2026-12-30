@@ -8,8 +8,8 @@ v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動か�
 
 ## 確認動画
 
-- [採用音声I・まばたき・口の同期確認（30秒）](preview/mid60-voice-30s.mp4)／[無音版](preview/mid60-voice-30s-silent.mp4)
-- [目と口の低速開閉・途中形状（12秒・無音）](preview/mid60-states-12s.mp4)
+- [採用音声I・まばたき・口の同期確認（30秒）](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v42-mid60-rig/preview/mid60-voice-30s.mp4)／[無音版](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v42-mid60-rig/preview/mid60-voice-30s-silent.mp4)
+- [目と口の低速開閉・途中形状（12秒・無音）](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v42-mid60-rig/preview/mid60-states-12s.mp4)
 
 音声：**VOICEVOX:春日部つむぎ**。既存v40の両目開閉と口開閉の動作曲線3本を、時刻・値・補間ごと変更せず使用しました。音声は採用音声Iです。動画は映像と音声を同じ時間だけ切り出し、音声単独の同期補正はしていません。収録音声と原音の相関は0.996、口内面積と動作曲線から求めた音声に対する口の差は約12msでした。30fpsと面積測定による限界があります。[同期測定](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/verification/video-sync.json)・[収録記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/verification/audio-capture.json)。
 
@@ -70,6 +70,6 @@ SPDX-License-Identifier: CC-BY-4.0
 
 ### 音声の例外
 
-`preview/mid60-voice-30s.mp4` の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。音声付き動画の無音版も同梱しています。この公開用配布物には単体WAVを含みません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v42-mid60-rig/CREDITS.md)を確認してください。
+[`preview/mid60-voice-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v42-mid60-rig/preview/mid60-voice-30s.mp4) の合成音声はCC BY 4.0対象外で、VOICEVOXおよび春日部つむぎの規約に従います。音声を含めた動画全体をCC BY 4.0のみで利用できると解釈しないでください。音声付き動画の無音版も新公開元に収録しています。この公開用配布物には単体WAVを含みません。[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v42-mid60-rig/CREDITS.md)を確認してください。
 
 クレジット例：『ためし部』小坂こよみ Live2D v42・採用音声I／©こまいろ日和／校内くらし試作部／出典 https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi ／CC BY 4.0 https://creativecommons.org/licenses/by/4.0/ ／改変内容（改変した場合）。
