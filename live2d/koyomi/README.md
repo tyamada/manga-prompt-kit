@@ -131,12 +131,12 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 ## v68とVTube Studio版v1の制作・確認記録
 
-v68の編集原本は新公開元に収録しました。VTS版v1の編集原本は制作環境に保管しており、下表のパスは `live2d/koyomi/` からの相対パスです。
+v68の編集原本は新公開元に収録しました。VTS版v1の編集原本は非公開で保管しています。VTube Studioでの利用には、下表の導入手順にある設定付きZIPを使用してください。
 
 | 版と新公開元の手順 | 編集原本の保管場所 |
 |---|---|
 | [v68の復元・起動と10件の照合](https://github.com/tyamada/koyomi-live2d/blob/6733b6f9d1a6eba6efc6e7172e0a6e2ef504871f/development/v68-introduction-rig/README.md) | [`koyomi-v68.cmo3`](https://github.com/tyamada/koyomi-live2d/blob/6733b6f9d1a6eba6efc6e7172e0a6e2ef504871f/development/v68-introduction-rig/koyomi-v68.cmo3) |
-| [VTS版v1の導入と13件の照合](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md) | `development/vts-sdk50-v1/koyomi-vts-v1.cmo3` |
+| [VTS版v1の導入と13件の照合](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md) | 非公開。制作の基になった[通常版v38の編集原本](https://github.com/tyamada/koyomi-live2d/blob/6733b6f9d1a6eba6efc6e7172e0a6e2ef504871f/README.md#通常版-v38-の編集原本を復元する)は新公開元で取得できます。 |
 
 ### v68　紹介用の表情と体の傾き
 
