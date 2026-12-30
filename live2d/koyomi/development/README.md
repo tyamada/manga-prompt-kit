@@ -21,7 +21,7 @@
 
 - [v34：鼻筋・遠い目・耳の重なりと口線の表示切替](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v34-depth-study/README.md)
 
-- [v35：左斜め向きの土台と左右連続確認](v35-left-turn-study/README.md)
+- [v35：左斜め向きの土台と左右連続確認](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v35-left-turn-study/README.md)
 
 - [v36：左向きの目・鼻・耳と閉眼の仕上げ](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v36-left-depth-study/README.md)
 
@@ -35,18 +35,18 @@
 
 - [v42：固定中間向きのまばたき・口・採用音声Iの確認モデル](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v42-mid60-rig/README.md)（連続モーフ・6表情は未統合）
 
-- [v43：v38の顔を使った連続変形の検証試作](v43-face-turn-study/README.md)（80度未合格・v42リグ未統合）
+- [v43：v38の顔を使った連続変形の検証試作](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v43-face-turn-study/README.md)（80度未合格・v42リグ未統合）
 
 - [v44：奥側の目と肌の下塗りの修正試作](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v44-eye-skin-study/README.md)（80度未合格・v42リグ未統合）
 
-- [v45 横向きの鼻先側の輪郭調整](v45-nose-contour-study/README.md)（右80度とv42統合は制作中）
+- [v45 横向きの鼻先側の輪郭調整](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v45-nose-contour-study/README.md)（右80度とv42統合は制作中）
 
-- [v46 横髪と頬の重なり調整](v46-side-hair-study/README.md)（右80度とv42統合は制作中）
+- [v46 横髪と頬の重なり調整](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v46-side-hair-study/README.md)（右80度とv42統合は制作中）
 
-- [v47 中間輪郭と顎の調整](v47-intermediate-contour-study/README.md)
+- [v47 中間輪郭と顎の調整](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v47-intermediate-contour-study/README.md)
 
-- [v48 v42中間リグの移植](v48-v42-rig-transfer-study/README.md)
+- [v48 v42中間リグの移植](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v48-v42-rig-transfer-study/README.md)
 
-- [v49 中間リグの眉調整](v49-mid-rig-expression-study/README.md)
+- [v49 中間リグの眉調整](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v49-mid-rig-expression-study/README.md)
 
 - [v50 中間向きの襟元調整](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v50-collar-clip-study/README.md)

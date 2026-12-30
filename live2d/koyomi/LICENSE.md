@@ -86,7 +86,7 @@ v49と組み合わせる採用音声Iには[音声の例外](https://github.com/
 v50と組み合わせる採用音声Iには[音声の例外](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v50-collar-clip-study/LICENSE.md)を適用します。
 
 
-v53の独自素材と動画の映像部分には[個別の利用条件](development/v53-far-eye-study/README.md#creative-commons-attribution-40-international)が適用されます。v53の確認動画に含まれる合成音声はCC BY 4.0の対象外です。
+v53の独自素材と動画の映像部分には[個別の利用条件](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v53-far-eye-study/LICENSE.md)が適用されます。v53の確認動画に含まれる合成音声はCC BY 4.0の対象外です。
 
 v69の [比較試写](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v69-smile-blink/preview/koyomi-v68-v69-comparison.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。
 

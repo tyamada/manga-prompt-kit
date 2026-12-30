@@ -347,7 +347,7 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 ![こよみの人物紹介](examples/01-character/assets/adopted.jpg)
 
 - [鼻筋・遠い目・耳の重なりを調整したv34（開発版）](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v34-depth-study/README.md)
-- [左斜め向きの土台を追加したv35（開発版）](live2d/koyomi/development/v35-left-turn-study/README.md)
+- [左斜め向きの土台を追加したv35（開発版）](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v35-left-turn-study/README.md)
 - [左向きの目・鼻・耳を調整したv36（開発版）](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v36-left-depth-study/README.md)
 - [右80度の専用原画と開閉終点を確認するv37（独立試作）](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v37-right80-study/README.md)
 
@@ -359,7 +359,7 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 その原画を17パーツへ分割した[v42の固定中間向きモデル・編集データ・採用音声I付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v42-mid60-rig/README.md)を追加しました。まばたきと口開閉を実行環境で確認済みです。45〜80度の連続モーフと6表情の統合は未完了です。
 
-[こよみv43の連続変形の検証試作](live2d/koyomi/development/v43-face-turn-study/README.md)を保存しました。v38の顔と音声I・開閉・6表情を使う試作で、右80度の輪郭とv42リグの統合は未完了です。
+[こよみv43の連続変形の検証試作](https://github.com/tyamada/koyomi-live2d/blob/d3608bd1f453d9197b8a44edb63130842e20f374/development/v43-face-turn-study/README.md)を保存しました。v38の顔と音声I・開閉・6表情を使う試作で、右80度の輪郭とv42リグの統合は未完了です。
 
 [こよみv44の目と肌の修正試作](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v44-eye-skin-study/README.md)を保存しました。採用音声I付き確認動画と編集モデルを収録。右80度とv42リグ統合は引き続き制作中です。
 
