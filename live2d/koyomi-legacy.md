@@ -7,33 +7,61 @@
 
 [Live2D制作依頼の原文と画像生成指示（Qiita「マンガ制作」第12回の参照資料）](koyomi/handoff-prompts.md)
 
-**自己紹介 開発版v50（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v50-video) · [6.017秒以降の検証結果](koyomi/development/phase-2-5/point-intro-v50/README.md#6017秒以降の追加確認) · [実機のコマ送り画像](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50/native-skirt-tail.jpg)
+**自己紹介 開発版v50（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v50-video) · [6.017秒以降の検証結果](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/point-intro-v50/README.md#6017秒以降の追加確認) · [実機のコマ送り画像](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50/native-skirt-tail.jpg)
 
 自己紹介の6.0秒付近でスカート脇に現れる袖の断片を修正しました。Mac版VTube Studioの録画202コマで、6.017秒以降から待機姿勢に戻るまで断片が再び現れないことを確認しました。比較動画のv50側では約17.31秒が修正箇所です。
 
 モデル・素材・検証資料・動画の映像部分には、権利を有する範囲で [CC BY 4.0](#license) を適用します。動画の **VOICEVOX:春日部つむぎ（採用音声I）** の音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用されます。
 
-**指立てをほどく手の動き 開発版v23（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/phase-2-5/point-intro-v23/README.md)
+**指立てをほどく手の動き 開発版v23（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/point-intro-v23/README.md)
 
 自己紹介の4.50〜4.52秒で、指の内側の線を調整しました。v22とv23をMac版VTube Studioの同じ画角で比較できます。修正後の該当箇所は動画の約16秒です。
 
 モデル・原画・動画の映像部分には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。**VOICEVOX:春日部つむぎ（採用音声I）** の音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用されます。
 
-**おじぎの影の濃さを調整した開発版（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/showcase-shadow-density/runtime/koyomi-phase25-shadow-density) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-showcase-shadow-density) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/phase-2-5/showcase-shadow-density/README.md)
+**おじぎの影の濃さを調整した開発版（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/showcase-shadow-density/runtime/koyomi-phase25-shadow-density) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-showcase-shadow-density) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/showcase-shadow-density/README.md)
 
 「説明・お礼の通し」の胸元の影を採用原画に近づけました。動画の20.73秒から修正後、35.29秒付近が最も深いおじぎです。モデルと映像には権利を有する範囲でCC BY 4.0を適用し、音声の **VOICEVOX:春日部つむぎ（採用音声I）** は適用範囲外です。
 
-**全身原画修正版 v24（開発版）** · [音声付き紹介動画（YouTube、15.7秒）](https://www.youtube.com/watch?v=9oYV-6olwFk) · [編集データ・VTube Studio用モデル・検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/art-revision-v24/README.md)
+**全身原画修正版 v24（開発版）** · [音声付き紹介動画（YouTube、15.7秒）](https://www.youtube.com/watch?v=9oYV-6olwFk) · [編集データ・VTube Studio用モデル・検証結果](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/art-revision-v24/README.md)
 
 紹介動画の映像部分には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。**VOICEVOX:春日部つむぎ（採用音声I）** の合成音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) に従います。
 
-**VTube Studio用 全身原画版 v9** · [モデル詳細](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/illustration-fullbody-v9/README.md) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) · [音声付き紹介動画（19.4秒）](https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction) · [MP4](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [実機確認動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video)
+**VTube Studio用 全身原画版 v9** · [モデル詳細](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/illustration-fullbody-v9/README.md) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v9/koyomi-illustration-v9-vts-sdk50-migration-r1.zip.sha256) · [音声付き紹介動画（19.4秒）](https://tyamada.github.io/manga-prompt-kit/#koyomi-v9-introduction) · [MP4](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) · [実機確認動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-fullbody-v9-video)
 
-[VTube Studio用 v3（左右の眉・胴体・呼吸）](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/vts-sdk50-v3-tracking/README.md) · [比較動画と採用音声Iの通し再生](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)
+[VTube Studio用 v3（左右の眉・胴体・呼吸）](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/vts-sdk50-v3-tracking/README.md) · [比較動画と採用音声Iの通し再生](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)
 
 [MacのVTube Studio用 SDK 5.0開発版v1](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md)に、導入用ZIP、割り当て表、採用音声Iの比較動画と追従確認の計測CSVをまとめています。[v2の短いまばたき修正版](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/development/vts-sdk50-v2-short-blink/README.md)では、130 msの閉眼を修正しています。
 
 [制作・確認記録（v21〜v44）](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/guides/production.md)は新公開元に統合しました。[v68](https://github.com/tyamada/koyomi-live2d/blob/6733b6f9d1a6eba6efc6e7172e0a6e2ef504871f/development/v68-introduction-rig/README.md)・[v70](https://github.com/tyamada/koyomi-live2d/blob/8e822858c44e3ef0ec3df3982dd8584b2f9b7e86/development/v70-single-left-eyelid/README.md)・[VTS版v1](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md)・[VTS版v2](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/README.md)の移行資料は、[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/8e822858c44e3ef0ec3df3982dd8584b2f9b7e86/SHA256SUMS)で確認できます。
+
+## 移行した開発版の入手先
+
+各版の制作記録と導入手順を新公開元にまとめました。改訂版ZIPでは同梱の利用条件の参照先を更新しました。モデルとモーションは旧ZIPと同じです。各版のREADMEにある改訂版のSHA-256で照合してください。
+
+| 制作記録 | 配布ファイル |
+|---|---|
+| [3Dボーンv2 r13](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/3d-bone-v2-r13/README.md) | [改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/3d-bone-v2-r13/koyomi-bone-v2-rebuilt-r13-VTS-tail-migration-r1.zip) |
+| [3Dボーンv2 r22](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/3d-bone-v2-r22/README.md) | [改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/3d-bone-v2-r22/koyomi-bone-v2-rebuilt-r22-migration-r1.zip) |
+| [r22 紹介動画と検証記録](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/3d-bone-v2-r22/introduction/README.md) | [全身紹介](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-introduction.mp4) · [構造比較](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/3d-bone-v2-r22/introduction/koyomi-3d-bone-v2-r22-structure.mp4) |
+| [VTS版 v27](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) | [改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity-sdk50-migration-r1.zip) |
+| [VTS版 v3](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/vts-sdk50-v3-tracking/README.md) | [改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/vts-sdk50-v3-tracking/koyomi-vts-v3-sdk50-migration-r1.zip) |
+| [VTS版 v5](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/vts-sdk50-v5-full-body-gestures/README.md) | [改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures-sdk50-migration-r1.zip) |
+
+### 関連する制作資料
+
+- [全身原画修正版 v24](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/art-revision-v24/README.md)
+- [v24 紹介動画の再生成](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/art-revision-v24/introduction/README.md)
+- [全身原画版 v3](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/illustration-fullbody-v3/README.md)
+- [全身原画版 v6](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/illustration-fullbody-v6/README.md)
+- [全身原画版 v9](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/illustration-fullbody-v9/README.md)
+- [表情の中間原画](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/expression-bridge-middle-refined/README.md)
+- [手のひら返し v5](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/palm-return-v5/README.md)
+- [自己紹介 v23](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/point-intro-v23/README.md)
+- [自己紹介 v50](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/point-intro-v50/README.md)
+- [おじぎの影](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/showcase-shadow-density/README.md)
+
+r22の2本は公開時のMP4と同一です。音声は **VOICEVOX:春日部つむぎ**（採用音声I）で、CC BY 4.0の対象外です。[音声の出典と利用条件](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/VOICE.md)を参照してください。
 
 ## 通常配布版 v38
 
@@ -76,7 +104,7 @@
 
 採用Iは元の音声と音素長・間・総サンプル数が同一で、既存の動作曲線を維持しました。アトラス配置済みの確認済み編集原本から再出力し、MOC3・PNG・物理JSONの完全一致も確認しています。[編集原本の再出力](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/verification/editor-roundtrip.json)・[採用と保持の記録](https://github.com/tyamada/koyomi-live2d/blob/79a12364f3b2d14fdf6253e7085890a4f116deb3/verification/v38-adoption.json)。測定には録画フレーム間隔などの限界があります。
 
-[v24の紹介動画の再生成手順](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/art-revision-v24/introduction/README.md#制作環境で紹介動画を再生成する)に、旧公開元の固定版から描画スクリプトを取得する方法と、採用記録・音声の照合方法をまとめています。再生成には別途、制作時の `art-revision-v1/source/check_core.py`、採用音声Iの単体WAV、Cubism Coreなどが必要です。
+[v24の紹介動画の再生成手順](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/art-revision-v24/introduction/README.md#制作環境で紹介動画を再生成する)に、旧公開元の固定版から描画スクリプトを取得する方法と、採用記録・音声の照合方法をまとめています。再生成には別途、制作時の `art-revision-v1/source/check_core.py`、採用音声Iの単体WAV、Cubism Coreなどが必要です。
 
 45度は作画上の目安で、物理角度の計測値ではありません。80度への移行と同角度での自然な開閉・6表情、全身・手・VTube Studio追従は残作業です。旧版はリポジトリ履歴と過去Releasesに保持しています。
 
@@ -222,8 +250,8 @@ AI生成・補完部分を含みます。著作権が成立しない部分につ
 - [全身原画修正版v24の紹介動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/art-revision-v24/introduction/koyomi-v24-introduction-voice-i.mp4)（採用音声I）
 - `development/phase-2-5/expression-bridge-middle-refined/verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4`（採用音声I）
 - `development/phase-2-5/showcase-shadow-density/shadow-density-vts-comparison-voice-i.mp4`（採用音声I）。GitHub Pages掲載版 `docs/media/koyomi-shadow-density-vts-comparison.mp4` にも同じ利用条件が適用されます。
-- `development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4`（採用音声I）。[開発版の確認結果と利用条件](koyomi/development/phase-2-5/point-intro-v23/README.md)。GitHub Pages掲載版 `docs/media/koyomi-point-intro-v23-vts-comparison-voice-i.mp4` にも同じ利用条件が適用されます。
-- `development/phase-2-5/point-intro-v50/koyomi-point-intro-v50-vts-comparison-voice-i.mp4`（採用音声I、VOICEVOX:春日部つむぎ）。[開発版の確認結果と利用条件](koyomi/development/phase-2-5/point-intro-v50/README.md)。 GitHub Pages掲載版 `docs/media/koyomi-point-intro-v50-vts-comparison-voice-i.mp4` にも同じ利用条件が適用されます。
+- `development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-vts-comparison-voice-i.mp4`（採用音声I）。[開発版の確認結果と利用条件](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/point-intro-v23/README.md)。GitHub Pages掲載版 `docs/media/koyomi-point-intro-v23-vts-comparison-voice-i.mp4` にも同じ利用条件が適用されます。
+- `development/phase-2-5/point-intro-v50/koyomi-point-intro-v50-vts-comparison-voice-i.mp4`（採用音声I、VOICEVOX:春日部つむぎ）。[開発版の確認結果と利用条件](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/phase-2-5/point-intro-v50/README.md)。 GitHub Pages掲載版 `docs/media/koyomi-point-intro-v50-vts-comparison-voice-i.mp4` にも同じ利用条件が適用されます。
 - [`preview/showcase-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-30s.mp4)
 - [`preview/showcase-l45-30s.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-l45-30s.mp4)
 - [`preview/self-introduction.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/self-introduction.mp4)
@@ -302,7 +330,7 @@ v71の [Viewer比較動画](https://github.com/tyamada/koyomi-live2d/blob/804543
 
 v72の [半目とまばたきの比較動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v72-half-open-smile/preview/koyomi-v71-v72-smile-comparison.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。
 
-全身原画版v3の [VTube Studio実機動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.mp4) に含まれる **VOICEVOX:春日部つむぎ（採用音声I）** の合成音声もCC BY 4.0の対象外です。[v3の利用条件とクレジット](koyomi/development/illustration-fullbody-v3/README.md#mac版vtube-studioの実機録画)を確認してください。
+全身原画版v3の [VTube Studio実機動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.mp4) に含まれる **VOICEVOX:春日部つむぎ（採用音声I）** の合成音声もCC BY 4.0の対象外です。[v3の利用条件とクレジット](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/illustration-fullbody-v3/README.md#mac版vtube-studioの実機録画)を確認してください。
 全身原画版v6の [VTube Studio実機動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v6/preview/koyomi-illustration-v6-native-voice-i.mp4) に含まれる **VOICEVOX:春日部つむぎ（採用音声I）** の合成音声もCC BY 4.0の対象外です。
 
 全身原画版v9の [VTube Studio実機動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/preview/koyomi-v9-vts-native-voice-i.mp4) に含まれる **VOICEVOX:春日部つむぎ（採用音声I）** の合成音声もCC BY 4.0の対象外です。
@@ -469,7 +497,7 @@ print('復元・照合完了', len(original), '新公開元から', moved)
 
 制作・検証処理29件と版別照合表4件は保管済みです。[削除直前の固定版](https://github.com/tyamada/manga-prompt-kit/tree/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development)では、688件を移行した後の版別照合表を確認できます。上の復元コードで得られる移行前の版には、その時点の照合表を使用してください。
 
-現在の旧公開元に残る52件は[ルート照合表](../SHA256SUMS)にまとめました。リポジトリ直下で次のコマンドを実行し、52件がすべて OK になることを確認してください。
+現在の旧公開元に残る29件は[ルート照合表](../SHA256SUMS)にまとめました。リポジトリ直下で次のコマンドを実行し、29件がすべて OK になることを確認してください。
 
 ```sh
 grep '  live2d/koyomi/' SHA256SUMS | shasum -a 256 -c -

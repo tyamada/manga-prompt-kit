@@ -27,7 +27,7 @@
 
 | 候補 | 資料からわかる注意点 | 初回試作に加える検査 |
 |---|---|---|
-| [小坂こよみ](koyomi/development/art-revision-v24/README.md) | おじぎの可動上限を広げたとき、手や袖が胴の後ろに隠れた履歴がある | 肩・肘・袖口・手の描画順を、実際に使うパラメータの端まで走査する |
+| [小坂こよみ](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/art-revision-v24/README.md) | おじぎの可動上限を広げたとき、手や袖が胴の後ろに隠れた履歴がある | 肩・肘・袖口・手の描画順を、実際に使うパラメータの端まで走査する |
 | [三輪くるみ](https://github.com/tyamada/kurumi-live2d/blob/main/development/art-revision-v1/mouth-vts-v1/README.md) | 開閉口の参照原画が異なり、深いおじぎでは髪が口を覆う | 口形と髪の遮蔽を別に確認し、ガッツポーズなど固有動作を追加候補にする |
 | [折原すみれ](sumire/README.md) | 全身原画版に20姿勢と既存の紹介動作がある | 既存姿勢を時刻と画角で整理し、掌の返し・肘の短縮など不足する姿勢を洗い出す |
 

@@ -10,7 +10,7 @@ Qiita「マンガ制作」シリーズ第12回の参照資料。日時はすべ�
 <a name="new-reference-illustrations"></a>
 ## 新しい参考イラストを描く方法に変更
 
-2026年12月6日。対象はVTube Studio全身版v27を照合対象とした新規開発と、全身原画版v5からv6にかけての40ポーズです。全身立ち絵を新規に描く際、v5の描画は比較用として扱い、作画にはポーズの演技意図を使うよう指定しました。[照合対象のv27](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v27-sleeve-elbow-continuity) · [v6の公開コミット](https://github.com/tyamada/manga-prompt-kit/commit/3209276)
+2026年12月6日。対象はVTube Studio全身版v27を照合対象とした新規開発と、全身原画版v5からv6にかけての40ポーズです。全身立ち絵を新規に描く際、v5の描画は比較用として扱い、作画にはポーズの演技意図を使うよう指定しました。[照合対象のv27](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) · [v6の公開コミット](https://github.com/tyamada/manga-prompt-kit/commit/3209276)
 
 ### 18:45 筆者が送った当初の依頼（全文）
 
@@ -19,7 +19,7 @@ Qiita「マンガ制作」シリーズ第12回の参照資料。日時はすべ�
 
 
 
-まずMacの作業ブランチと公開版を照合してください。公開資料ではこよみのVTube Studio全身版v27まで確認できます。Macに後続版があれば、その版の編集用CMO3と検証結果を確認したうえで基準版を決めてください。すでにできている工程は確認して引き継ぎ、未完了の工程から進めてください。[こよみ全身版v27の資料](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v27-sleeve-elbow-continuity) · [凪の全身版の開発履歴](https://tyamada.github.io/manga-prompt-kit/#nagi-live2d)
+まずMacの作業ブランチと公開版を照合してください。公開資料ではこよみのVTube Studio全身版v27まで確認できます。Macに後続版があれば、その版の編集用CMO3と検証結果を確認したうえで基準版を決めてください。すでにできている工程は確認して引き継ぎ、未完了の工程から進めてください。[こよみ全身版v27の資料](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/vts-sdk50-v27-sleeve-elbow-continuity/README.md) · [凪の全身版の開発履歴](https://tyamada.github.io/manga-prompt-kit/#nagi-live2d)
 
 ### 制作手順
 
@@ -65,7 +65,7 @@ v27版を使わないで、イラストを元に必要なパーツを切り出�
 <a name="approved-art-revision"></a>
 ## 採用原画を基準に原画修正版を開始
 
-2026年12月11日。対象は、こよみの全身原画版v9を動作・追従の出発点にした原画修正版v1と、全姿勢を描き直したv2です。筆者が三輪くるみの制作チャットで引き継ぎを依頼し、ChatGPTが作った文面がこよみの制作チャットに送信されました。原画修正版の公開版はv24です。[出発点の全身原画版v9](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/illustration-fullbody-v9/README.md) · [参考にしたくるみ原画修正版v1](https://github.com/tyamada/manga-prompt-kit/blob/a8e9f6a60c6a5ead7b5a64407c6c327ea6ecba71/live2d/kurumi/development/art-revision-v1/README.md) · [こよみ原画修正版v24の公開コミット](https://github.com/tyamada/manga-prompt-kit/commit/a20472d890c07c61ebaebfa5db7508e465943f98)
+2026年12月11日。対象は、こよみの全身原画版v9を動作・追従の出発点にした原画修正版v1と、全姿勢を描き直したv2です。筆者が三輪くるみの制作チャットで引き継ぎを依頼し、ChatGPTが作った文面がこよみの制作チャットに送信されました。原画修正版の公開版はv24です。[出発点の全身原画版v9](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/illustration-fullbody-v9/README.md) · [参考にしたくるみ原画修正版v1](https://github.com/tyamada/manga-prompt-kit/blob/a8e9f6a60c6a5ead7b5a64407c6c327ea6ecba71/live2d/kurumi/development/art-revision-v1/README.md) · [こよみ原画修正版v24の公開コミット](https://github.com/tyamada/manga-prompt-kit/commit/a20472d890c07c61ebaebfa5db7508e465943f98)
 
 ### 17:02 筆者がくるみ制作チャットで送った引き継ぎ依頼（全文）
 
@@ -85,7 +85,7 @@ v27版を使わないで、イラストを元に必要なパーツを切り出�
 5. **書き出しと検証を行う。** 編集原本（CMO3）、SDK 5.0のVTube Studio用データ、採用原画と再生成手順をまとめてください。Cubism Coreで入力・中間姿勢・終端を確認し、VTube Studioで各動作の入り、再生中、終了直後と待機復帰を確認してください。実カメラ・マイクの確認ができる場合は、入力値・モデル出力・画面上の反応を記録し、未確認項目にはその旨を記載してください。原画の重ね合わせ、動作の修正前後の比較動画、制作履歴を保存してください。公開・プッシュについては、この依頼と別にユーザーから指定がある場合に進めてください。
 
 参照資料
-- こよみ全身原画版v9 https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/illustration-fullbody-v9/README.md
+- こよみ全身原画版v9 https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/development/illustration-fullbody-v9/README.md
 - くるみ原画修正版v1の全身原画・編集原本・再生成手順 https://github.com/tyamada/manga-prompt-kit/blob/a8e9f6a60c6a5ead7b5a64407c6c327ea6ecba71/live2d/kurumi/development/art-revision-v1/README.md
 - くるみの表情の合成方法 https://github.com/tyamada/manga-prompt-kit/blob/a8e9f6a60c6a5ead7b5a64407c6c327ea6ecba71/live2d/kurumi/development/art-revision-v1/six-expressions/README.md
 - くるみの重心移動と待機復帰の実機記録 https://github.com/tyamada/manga-prompt-kit/blob/a8e9f6a60c6a5ead7b5a64407c6c327ea6ecba71/live2d/kurumi/development/illustration-fullbody-history.md#art-revision-weight-shift-idle-return-vts-check
