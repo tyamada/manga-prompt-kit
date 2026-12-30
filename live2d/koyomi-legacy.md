@@ -63,6 +63,20 @@
 
 r22の2本は公開時のMP4と同一です。音声は **VOICEVOX:春日部つむぎ**（採用音声I）で、CC BY 4.0の対象外です。[音声の出典と利用条件](https://github.com/tyamada/koyomi-live2d/blob/c5800c25cc6d6ac705c7cacc79532103cc837e90/VOICE.md)を参照してください。
 
+### 版別の利用条件と原画資料
+
+各版の利用条件は新公開元で確認できます。動画に含まれる合成音声 **VOICEVOX:春日部つむぎ** は CC BY 4.0 の対象外です。[音声の出典と利用条件](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/VOICE.md)もご確認ください。
+
+| 系列 | 利用条件 |
+|---|---|
+| 3Dボーンv2 | [r13](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/3d-bone-v2-r13/koyomi-bone-v2-rebuilt-r13/LICENSE.md) · [r22](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/3d-bone-v2-r22/koyomi-bone-v2-rebuilt-r22/LICENSE.md) |
+| 全身原画版 | [v3](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/illustration-fullbody-v3/runtime/koyomi-illustration-v3/LICENSE.md) · [v6](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/illustration-fullbody-v6/runtime/koyomi-illustration-v6/LICENSE.md) · [v9](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/illustration-fullbody-v9/runtime/koyomi-illustration-v9/LICENSE.md) |
+| 全身原画修正版 | [v24](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/art-revision-v24/runtime/koyomi-art-revision-v24/LICENSE.md) |
+| フェーズ2.5 | [表情の中間原画](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/phase-2-5/expression-bridge-middle-refined/runtime/koyomi-phase-2-5-expression-bridge-middle-refined/LICENSE.md) · [手のひら返し v5](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/phase-2-5/palm-return-v5/runtime/koyomi-animated-refs-v5/LICENSE.md) · [自己紹介 v23](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/LICENSE.md) · [自己紹介 v50](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50/LICENSE.md) · [おじぎの影](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/phase-2-5/showcase-shadow-density/runtime/koyomi-phase25-shadow-density/LICENSE.md) |
+| VTube Studio版 | [v2](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/vts-sdk50-v2-short-blink/LICENSE.md) · [v3](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/vts-sdk50-v3-tracking/koyomi-vts-v3/LICENSE.md) · [v5](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/vts-sdk50-v5-full-body-gestures/koyomi-vts-v5-full-body-gestures/LICENSE.md) · [v27](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/vts-sdk50-v27-sleeve-elbow-continuity/koyomi-vts-v27-sleeve-elbow-continuity/LICENSE.md) |
+
+原画資料は、[両腕を開いたときの上袖の作画資料](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/full-body-hands/arms-open-upper-sleeve-reference/README.md)と[全身原画版v5のポーズ資料](https://github.com/tyamada/koyomi-live2d/blob/03b7e5dbf4df203b02d0e0448f9301f8beccea72/development/illustration-fullbody-v5/intent-pose-sheets/README.md)を参照してください。
+
 ## 通常配布版 v38
 
 『ためし部』小坂こよみの**採用音声Iを反映したv38**です。確認済みv36の顔立ち・左右上下の顔向き・傾き・まばたき・口・6表情・髪揺れを保持しています。右80度の独立試作v37は統合していません。
@@ -497,7 +511,7 @@ print('復元・照合完了', len(original), '新公開元から', moved)
 
 制作・検証処理29件と版別照合表4件は保管済みです。[削除直前の固定版](https://github.com/tyamada/manga-prompt-kit/tree/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development)では、688件を移行した後の版別照合表を確認できます。上の復元コードで得られる移行前の版には、その時点の照合表を使用してください。
 
-現在の旧公開元に残る29件は[ルート照合表](../SHA256SUMS)にまとめました。リポジトリ直下で次のコマンドを実行し、29件がすべて OK になることを確認してください。
+現在の旧公開元に残る12件は[ルート照合表](../SHA256SUMS)にまとめました。リポジトリ直下で次のコマンドを実行し、12件がすべて OK になることを確認してください。
 
 ```sh
 grep '  live2d/koyomi/' SHA256SUMS | shasum -a 256 -c -
