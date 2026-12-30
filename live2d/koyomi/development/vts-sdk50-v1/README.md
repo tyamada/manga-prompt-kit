@@ -4,7 +4,7 @@
 
 設定付きZIP（`koyomi-vts-v1-sdk50-configured.zip`） · 書き出し時のZIP（`koyomi-vts-v1-sdk50.zip`） · [復元と起動](VTube-Studio.md) · Cubism編集原本のコピー（`koyomi-vts-v1.cmo3`）
 
-旧版の `runtime` と `configured` には一部のファイルしか残っていません。起動には次の復元先を使ってください。
+実行用ファイルはお手元の旧版ZIPから復元してください。通常版と設定付き版では表情04〜06の内容が異なるため、別々のフォルダーに展開します。
 
 - Cubism Viewerでは書き出し時のZIPを展開し、`koyomi-vts-v1/koyomi-vts-v1.model3.json` を開きます。
 - VTube Studioでは設定付きZIPを展開し、`koyomi-vts-v1-configured` フォルダーごと配置します。[導入手順と割り当て表](VTube-Studio.md)を参照してください。
