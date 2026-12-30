@@ -14,4 +14,25 @@ VTube Studioでは実際のカメラ映像の代わりに公式APIから入力�
 
 ## 移行先のファイル照合
 
-[新公開元の固定版](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/README.md)から取得した1件を[版別照合表](migration-SHA256SUMS)で確認できます。表のパスは新公開元のルートを基準とします。表を手元に保存し、固定版のルートで `shasum -a 256 -c /path/to/migration-SHA256SUMS` を実行してください。表の保存先に合わせてパスを変更してください。
+[新公開元の固定版](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/README.md)のうち、下記の1件を確認します。[ルートの SHA256SUMS](https://raw.githubusercontent.com/tyamada/koyomi-live2d/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/SHA256SUMS) を作業フォルダー直下に保存し、対象ファイルは `development/vts-sdk50-v2-short-blink/` 以下の階層を保って配置してください。固定版全体を取得した場合は、そのルートで実行できます。
+
+Python 3 を使い、照合表自体と各ファイルの SHA-256 を確認します。`OK` が1件表示されれば一致です。
+
+```sh
+python3 - <<'PY'
+from hashlib import sha256
+from pathlib import Path
+
+folder = Path("development/vts-sdk50-v2-short-blink")
+files = '''koyomi-vts-v2-short-blink.zip'''.splitlines()
+checks = Path("SHA256SUMS").read_bytes()
+if sha256(checks).hexdigest() != "35292c120fac5bd7266891617f1d9a06a22a69247025ec4aea5f9169b4211a7e":
+    raise SystemExit("固定版の SHA256SUMS を使用してください")
+expected = {line[66:]: line[:64] for line in checks.decode().splitlines()}
+for name in files:
+    path = folder / name
+    if not path.is_file() or sha256(path.read_bytes()).hexdigest() != expected.get(str(path)):
+        raise SystemExit(f"ファイルがないか、内容が一致しません　{path}")
+    print("OK", path)
+PY
+```
