@@ -384,7 +384,8 @@ def configure_vrm(document, indices):
     vrm["meta"].update(name="三輪くるみ / Kurumi Miwa", version=VERSION,
                        authors=["こまいろ日和 / Komairo Hiyori"],
                        references=[SOURCE + "examples/published/kurumi-profile",
-                                   SOURCE + "live2d/kurumi"])
+                                   "https://github.com/tyamada/manga-prompt-kit/tree/f424e24a35c3dabfb02f3bf73e18684a6d748f20/live2d/kurumi",
+                                   "https://github.com/tyamada/kurumi-live2d"])
     bones = vrm["humanoid"]["humanBones"]
     for name in PONY:
         del bones[name]
