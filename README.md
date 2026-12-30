@@ -665,23 +665,25 @@ VTube StudioのAPIから顔・視線・口などの入力を送りながら、3�
 
 ## 三輪くるみLive2Dモデル
 
-**原画修正版・口元修正版 v1（VTube Studio用開発版）** · [モデル詳細と検証](live2d/kurumi/development/art-revision-v1/mouth-vts-v1/README.md) · [SDK 5.0 モデルZIP](live2d/kurumi/development/art-revision-v1/mouth-vts-v1/kurumi-art-mouth-vts-v1-sdk50.zip) · [音声付き紹介動画（YouTube）](https://youtu.be/B9i5WSX_iX0)
+[くるみの配布ページ](https://tyamada.github.io/kurumi-live2d/) · [モデルと制作資料](https://github.com/tyamada/kurumi-live2d)
 
-**全身原画版 v38（開発版）** · [モデル詳細](live2d/kurumi/development/illustration-fullbody-v38/README.md) · [SDK 5.0 モデルZIP](live2d/kurumi/development/illustration-fullbody-v38/kurumi-illustration-v38-sdk50.zip) · [全身比較動画](https://tyamada.github.io/manga-prompt-kit/#kurumi-v38-motion-comparison) · [音声付き紹介動画（YouTube）](https://youtu.be/NGcZAJI45_M)
+**原画修正版・口元修正版 v1（VTube Studio用開発版）** · [モデル詳細と検証](https://github.com/tyamada/kurumi-live2d/blob/main/development/art-revision-v1/mouth-vts-v1/README.md) · [SDK 5.0 モデルZIP](https://github.com/tyamada/kurumi-live2d/releases/download/migration-2026-12-29/art-revision-v1--mouth-vts-v1--kurumi-art-mouth-vts-v1-sdk50.zip) · [音声付き紹介動画（YouTube）](https://youtu.be/B9i5WSX_iX0)
+
+**全身原画版 v38（開発版）** · [モデル詳細](https://github.com/tyamada/kurumi-live2d/blob/main/development/illustration-fullbody-v38/README.md) · [SDK 5.0 モデルZIP](https://github.com/tyamada/kurumi-live2d/releases/download/migration-2026-12-29/illustration-fullbody-v38--kurumi-illustration-v38-sdk50.zip) · [全身比較動画](https://raw.githubusercontent.com/tyamada/kurumi-live2d/main/development/illustration-fullbody-v38/preview/kurumi-v38-motion-comparison.mp4) · [音声付き紹介動画（YouTube）](https://youtu.be/NGcZAJI45_M)
 
 あいさつ・紹介・おじぎの袖や裾の隙間を調整しました。Cubism Coreで全身の比較と標準姿勢への復帰を確認しました。v38のVTube Studio再生は未確認です。
 
-**VTube Studio用開発版 v5（顔の追従）** · [モデル詳細](live2d/kurumi/development/vts-sdk50-v5-forehead/README.md) · [配布ZIP](live2d/kurumi/development/vts-sdk50-v5-forehead/vts-sdk50-v5-forehead.zip) · [音声付き紹介動画（v4）](https://tyamada.github.io/manga-prompt-kit/#kurumi-v4-introduction)
+**VTube Studio用開発版 v5（顔の追従）** · [モデル詳細](https://github.com/tyamada/kurumi-live2d/blob/main/development/vts-sdk50-v5-forehead/README.md) · [配布ZIP](https://github.com/tyamada/kurumi-live2d/releases/download/migration-2026-12-29/vts-sdk50-v5-forehead--vts-sdk50-v5-forehead.zip) · [音声付き紹介動画（v4）](https://tyamada.github.io/kurumi-live2d/#kurumi-v4-introduction)
 
 <details>
 <summary>過去版と開発履歴</summary>
 
 VTube Studio用開発版 v4は、SDK 5.0対応です。左右の眉と胴体X・Yの追従を調整し、MacのSteam版で公式API入力を確認しました。
 
-- [設定付きモデルZIP](https://github.com/tyamada/manga-prompt-kit/raw/refs/heads/main/live2d/kurumi/development/vts-sdk50-v4-tracking/kurumi-vts-sdk50-v4-tracking.zip)
-- [導入手順・編集用CMO3・API検証記録](live2d/kurumi/development/vts-sdk50-v4-tracking/README.md)
-- [追従比較動画と四国めたんの音声付き紹介](https://tyamada.github.io/manga-prompt-kit/#kurumi-v4-tracking)
-- [利用条件](live2d/kurumi/development/vts-sdk50-v4-tracking/LICENSE.md)
+- [設定付きモデルZIP](https://github.com/tyamada/kurumi-live2d/releases/download/migration-2026-12-29/vts-sdk50-v4-tracking--kurumi-vts-sdk50-v4-tracking.zip)
+- [導入手順・編集用CMO3・API検証記録](https://github.com/tyamada/kurumi-live2d/blob/main/development/vts-sdk50-v4-tracking/README.md)
+- [追従比較動画と四国めたんの音声付き紹介](https://tyamada.github.io/kurumi-live2d/#kurumi-v4-tracking)
+- [利用条件](https://github.com/tyamada/kurumi-live2d/blob/main/development/vts-sdk50-v4-tracking/LICENSE.md)
 
 </details>
 
