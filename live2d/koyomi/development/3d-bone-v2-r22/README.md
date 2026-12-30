@@ -1,9 +1,11 @@
 # 小坂こよみ 3Dボーンv2 全パーツ再制作版 r22
 
+> [現在の照合表](https://github.com/tyamada/manga-prompt-kit/blob/main/SHA256SUMS) · [固定版の照合表](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/3d-bone-v2-r22/SHA256SUMS)（33件削除直前の版専用）
+
 > [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/3d-bone-v2-r22) · [制作時の配置を復元する手順](../../../koyomi-legacy.md#restore-koyomi-688)
 > 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
 
-[実行用ZIP](koyomi-bone-v2-rebuilt-r22.zip) ／ [全身紹介・構造比較の動画2本と公開記録](introduction/README.md) ／ [SHA-256](SHA256SUMS)
+[実行用ZIP](koyomi-bone-v2-rebuilt-r22.zip) ／ [全身紹介・構造比較の動画2本と公開記録](introduction/README.md) ／ [移行前のSHA-256](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/3d-bone-v2-r22/SHA256SUMS)
 
 [実行モデル](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/3d-bone-v2-r22/koyomi-bone-v2-rebuilt-r22/koyomi-bone-v2-rebuilt-r22.model3.json) ／ [編集用](koyomi-bone-v2-rebuilt-r22.cmo3) ／ [PSD](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/3d-bone-v2-r22/koyomi-bone-v2-rebuilt-r22.psd) ／ [モデル構成](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/3d-bone-v2-r22/r22-tree.csv)
 

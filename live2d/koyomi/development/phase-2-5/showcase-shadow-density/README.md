@@ -1,6 +1,10 @@
 # 「説明・お礼の通し」のおじぎの影の濃さを調整した開発版
 
-> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/showcase-shadow-density) · [制作時の配置を復元する手順](../../../../koyomi-legacy.md#restore-koyomi-688)
+> [現在の照合表](https://github.com/tyamada/manga-prompt-kit/blob/main/SHA256SUMS)
+> 制作処理は[削除前の固定版](https://github.com/tyamada/manga-prompt-kit/tree/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/showcase-shadow-density)から取得できます。実行前に[制作時の配置と依存関係](../../../../koyomi-legacy.md#restore-koyomi-688)を確認してください。
+> [source/check_shadow_density.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/showcase-shadow-density/source/check_shadow_density.py) · [source/refine_shadow_density.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/showcase-shadow-density/source/refine_shadow_density.py)
+
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/showcase-shadow-density)
 > 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
 
 2026年12月14日 JST。下段の影の境目を整えた前版（制作記録 `98d06502`）の比較動画35.36秒に対応する、「説明・お礼の通し」4.35秒のおじぎを調整した。上段・下段それぞれの左右の布地で採用原画と前版の色を測り、影の内側だけに色を加減した。ボタンや布の折り目と影の境目付近への色の影響を抑えた。

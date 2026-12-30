@@ -1,6 +1,10 @@
 # こよみ VTube Studio全身版 v27
 
-> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v27-sleeve-elbow-continuity) · [制作時の配置を復元する手順](../../../koyomi-legacy.md#restore-koyomi-688)
+> [現在の照合表](https://github.com/tyamada/manga-prompt-kit/blob/main/SHA256SUMS)
+> 制作処理は[削除前の固定版](https://github.com/tyamada/manga-prompt-kit/tree/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity)から取得できます。実行前に[制作時の配置と依存関係](../../../koyomi-legacy.md#restore-koyomi-688)を確認してください。
+> [source/SleeveCutouts.java](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/vts-sdk50-v27-sleeve-elbow-continuity/source/SleeveCutouts.java)
+
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v27-sleeve-elbow-continuity)
 > 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
 
 v26（ローカルの基準コミット `3040aaa`）のMac版VTube Studio録画で8.657〜8.692秒に見えた右肘の段差を調整しました。曲げ方が近い[中間姿勢の全身立ち絵](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v27-sleeve-elbow-continuity/reference/koyomi-fist-contour-between.png)から袖を切り出し、肩と袖口の絵を残して、各姿勢での肘の位置を個別にそろえました。27枚を独立したArtMeshとして配置し、各素材の表示中は形を固定しています。

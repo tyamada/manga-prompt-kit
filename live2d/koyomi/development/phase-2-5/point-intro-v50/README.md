@@ -1,6 +1,10 @@
 # 小坂こよみ 自己紹介 開発版v50
 
-> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50) · [制作時の配置を復元する手順](../../../../koyomi-legacy.md#restore-koyomi-688)
+> [現在の照合表](https://github.com/tyamada/manga-prompt-kit/blob/main/SHA256SUMS)
+> 制作処理は[削除前の固定版](https://github.com/tyamada/manga-prompt-kit/tree/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v50)から取得できます。実行前に[制作時の配置と依存関係](../../../../koyomi-legacy.md#restore-koyomi-688)を確認してください。
+> [source/audit_sleeve_fragments.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v50/source/audit_sleeve_fragments.py) · [source/check_skirt_tail.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v50/source/check_skirt_tail.py) · [source/remove_sleeve_fragments.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v50/source/remove_sleeve_fragments.py)
+
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50)
 > 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
 
 v49（ローカルコミット `50c32beb`）の6.0秒前後を、全身描画と右腕だけの描画で比較した。原因は6.000秒と6.017秒で表示される右腕の絵 `FistArmArt42` と `FistArmArt43` のテクスチャに残っていた、腕本体から離れたコーラル色の画素のかたまりだった。動作中にこの2枚へ切り替わると、かたまりがスカートの前に描画された。

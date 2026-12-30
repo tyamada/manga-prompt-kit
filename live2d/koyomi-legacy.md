@@ -463,4 +463,16 @@ print('復元・照合完了', len(original), '新公開元から', moved)
 | フェーズ2.5 | 版ごとに原画、実行モデル、検証資料を同じ階層に戻します。指立てv23の2処理とv50の3処理が読み込む `point_frame_review` はこの一式に含まれません。使用時は当時のモジュールを別途用意してください。 |
 | VTS版v27 | 袖の切り出し処理には、引数で指定する元モデル、画像と `cutouts/`、CubismとJavaの環境が必要です。既存モデルへの上書きを避け、復元先の作業用コピーで実行してください。 |
 
-復元先で旧版の照合表を使う際は、各表のあるフォルダーから `shasum -a 256 -c SHA256SUMS` を実行します。分割された編集原本の照合は結合・展開後に行います。現在の旧公開元に残るファイルは現在の照合表で確認してください。
+復元先で旧版の照合表を使う際は、各表のあるフォルダーから `shasum -a 256 -c SHA256SUMS` を実行します。分割された編集原本の照合は結合・展開後に行います。
+
+### 制作処理と照合表の保管後に確認する方法
+
+制作・検証処理29件と版別照合表4件は保管済みです。[削除直前の固定版](https://github.com/tyamada/manga-prompt-kit/tree/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development)では、688件を移行した後の版別照合表を確認できます。上の復元コードで得られる移行前の版には、その時点の照合表を使用してください。
+
+現在の旧公開元に残る52件は[ルート照合表](../SHA256SUMS)にまとめました。リポジトリ直下で次のコマンドを実行し、52件がすべて OK になることを確認してください。
+
+```sh
+grep '  live2d/koyomi/' SHA256SUMS | shasum -a 256 -c -
+```
+
+分割ZIPは各断片のままで照合します。結合・展開したCMO3は[展開後の照合表](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/expression-bridge-middle-refined/editable/SHA256SUMS)を使います。

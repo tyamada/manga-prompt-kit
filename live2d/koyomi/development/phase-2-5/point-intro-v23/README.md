@@ -1,6 +1,10 @@
 # 小坂こよみ 自己紹介の指の線 開発版v23
 
-> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23) · [制作時の配置を復元する手順](../../../../koyomi-legacy.md#restore-koyomi-688)
+> [現在の照合表](https://github.com/tyamada/manga-prompt-kit/blob/main/SHA256SUMS)
+> 制作処理は[削除前の固定版](https://github.com/tyamada/manga-prompt-kit/tree/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23)から取得できます。実行前に[制作時の配置と依存関係](../../../../koyomi-legacy.md#restore-koyomi-688)を確認してください。
+> [source/audit_lowering.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/audit_lowering.py) · [source/compose_point_rise.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/compose_point_rise.py) · [source/install_intro_point.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/install_intro_point.py) · [source/native_closeup.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/native_closeup.py) · [source/package_native.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/package_native.py) · [source/record_intro.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/record_intro.py) · [source/retouch_fingers.py](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/phase-2-5/point-intro-v23/source/retouch_fingers.py)
+
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23)
 > 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
 
 開発版v22（ローカルコミット `d7fb2530`）を基に、指立てをほどく4.483〜4.550秒の5コマを調整した。採用原画28.23秒の曲げた指と28.45秒の緩めた指を参照し、4.500〜4.517秒で二重に見えていた指の内側3本を描き直した。前後コマにも線の向きと太さを配分した。

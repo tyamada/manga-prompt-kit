@@ -1,5 +1,7 @@
 # 小坂こよみ 3Dボーンv2 全パーツ再制作版 r13
 
+> [現在の照合表](https://github.com/tyamada/manga-prompt-kit/blob/main/SHA256SUMS) · [固定版の照合表](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/3d-bone-v2-r13/SHA256SUMS)（33件削除直前の版専用）
+
 > [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/3d-bone-v2-r13) · [制作時の配置を復元する手順](../../../koyomi-legacy.md#restore-koyomi-688)
 > 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
 
@@ -11,6 +13,6 @@ ZIPを展開し、中の koyomi-bone-v2-rebuilt-r13 フォルダーをVTube Stud
 
 おじぎは冒頭0.4秒、動き2.1秒、末尾の待機0.5秒。末尾の待機により動きが終わってからフェードする。実機試験ではしわの番号が130まで進んで待機状態に復帰した。動作割り込み、実カメラ・マイク、高解像度配信は未検証。
 
-[編集モデル](koyomi-bone-v2-rebuilt-r13.cmo3) ／ [レイヤー原稿](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/3d-bone-v2-r13/koyomi-bone-v2-rebuilt-r13.psd) ／ [パーツ階層](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/3d-bone-v2-r13/tree.csv) ／ [SHA-256](SHA256SUMS)
+[編集モデル](koyomi-bone-v2-rebuilt-r13.cmo3) ／ [レイヤー原稿](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/3d-bone-v2-r13/koyomi-bone-v2-rebuilt-r13.psd) ／ [パーツ階層](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/3d-bone-v2-r13/tree.csv) ／ [移行前のSHA-256](https://github.com/tyamada/manga-prompt-kit/blob/3630f56434eb6263dd4e3f4d7d0e61261a67d394/live2d/koyomi/development/3d-bone-v2-r13/SHA256SUMS)
 
 © 2026 こまいろ日和／校内くらし試作部。独自素材の権利を有する範囲でCC BY 4.0。[出典・利用条件](koyomi-bone-v2-rebuilt-r13/LICENSE.md)。音声は含まない。
