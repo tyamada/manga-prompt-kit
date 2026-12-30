@@ -29,7 +29,7 @@ Viewerの `StudyTurn` は最初の約10秒で往復し、後半で中間形状�
 
 **音声：VOICEVOX:春日部つむぎ**（採用音声I）。既存の目・口・表情・傾き・髪の動作曲線と6表情JSON・髪物理を保持しています。[動作曲線照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/verification/motion-preservation.json)。映像と音声を同じ時間だけ切り出し、音声単独の同期補正は行っていません。[録画の同期測定](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v44-eye-skin-study/verification/video-sync.json)。30fpsでの測定限界があります。
 
-公開モデルには単体WAVとSound参照を含めません。[音声の利用案内](../../audio/README.md)に従って各自の環境で組み合わせてください。個人パスが映る全画面・ウィンドウ録画、アプリ・SDKも公開物に含めません。
+公開モデルには単体WAVとSound参照を含めません。[音声の利用案内](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)に従って各自の環境で組み合わせてください。個人パスが映る全画面・ウィンドウ録画、アプリ・SDKも公開物に含めません。
 
 ## 利用条件
 

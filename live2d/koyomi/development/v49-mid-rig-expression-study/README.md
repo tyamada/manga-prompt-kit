@@ -11,7 +11,7 @@ v48に移植したv42のリグを基に、手前の眉を既存の表情パラ�
 
 二重輪郭と襟元の境目、右80度の鼻先と顎から首の形は未完成です。衣装を手前に重ねる試行は首に新たな段差が出たため取り除きました。眉が既存の表情に連動する一方、移植先での6表情の仕上げは制作中です。
 
-音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。Viewerを内蔵スピーカー経由で再生し、映像と音声は同じ時刻で切り出しました。動画側の同期補正は行っていません。[採用音声Iの利用案内](../../audio/README.md)
+音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。Viewerを内蔵スピーカー経由で再生し、映像と音声は同じ時刻で切り出しました。動画側の同期補正は行っていません。[採用音声Iの利用案内](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)
 
 独自モデル・編集素材・モーション・文書・映像部分は権利の保有範囲でCC BY 4.0です。合成音声は対象外で、VOICEVOXと春日部つむぎの利用条件に従います。単体WAVと全画面録画は公開物から除外しています。[利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v49-mid-rig-expression-study/LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v49-mid-rig-expression-study/CREDITS.md)
 

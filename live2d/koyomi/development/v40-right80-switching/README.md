@@ -21,7 +21,7 @@ v38の正面〜45度の顔立ち・採用音声I・既存6表情と、v39で改�
 
 Viewerでは `Right80Turn` の `showcase-r80.motion3.json` を再生すると移行を確認できます。`Right80Voice` は右80度の音声確認、`Right80States` は低速の開閉確認です。動画の後半には既存の6表情が入っています。右80度専用の6表情を新たに完成させた版ではありません。
 
-配布物にWAVとSound参照は含みません。音声を再生成して自分の環境で組み合わせる場合は、[採用音声Iの案内](../../audio/README.md)を参照し、対象モーションへSoundを設定してください。
+配布物にWAVとSound参照は含みません。音声を再生成して自分の環境で組み合わせる場合は、[採用音声Iの案内](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を参照し、対象モーションへSoundを設定してください。
 
 ### 表示切り替えの条件
 

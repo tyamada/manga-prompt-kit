@@ -10,7 +10,7 @@
 - [修正前後の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v53-far-eye-study/preview/far-eye-before-after.jpg)と[中間向きの6表情](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v53-far-eye-study/preview/six-expressions.jpg)
 - [まばたきとマスクの検証記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v53-far-eye-study/verification/far-eye.json)と[口の動きと音声の同期記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v53-far-eye-study/verification/video-sync.json)
 
-Cubism Viewerで実行用モデルを開くと、モーションと6表情を確認できます。音声は確認動画で聴けます。Viewerでも音を出す場合は[採用音声Iの再生成手順](../../audio/README.md)を参照し、再生成したWAVをローカルのみに保存して、発話モーションの `Sound` にその相対パスを設定してください。
+Cubism Viewerで実行用モデルを開くと、モーションと6表情を確認できます。音声は確認動画で聴けます。Viewerでも音を出す場合は[採用音声Iの再生成手順](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を参照し、再生成したWAVをローカルのみに保存して、発話モーションの `Sound` にその相対パスを設定してください。
 
 独自素材と動画の映像部分には、権利の存在と保有の範囲で[CC BY 4.0](#creative-commons-attribution-40-international)を適用します。合成音声は適用範囲外です。[音声クレジットと利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v53-far-eye-study/CREDITS.md)を確認してください。音声：VOICEVOX:春日部つむぎ。
 

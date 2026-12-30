@@ -29,7 +29,7 @@
 
 [VTube Studio用 v3（左右の眉・胴体・呼吸）](development/vts-sdk50-v3-tracking/README.md) · [比較動画と採用音声Iの通し再生](https://tyamada.github.io/manga-prompt-kit/#koyomi-v3-tracking)
 
-[MacのVTube Studio用 SDK 5.0開発版](development/vts-sdk50-v1/README.md)の導入用ZIP・採用音声Iの比較動画・割り当て表は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v1/README.md)に移行しました。MacのSteam版で読み込みと公式API入力による追従を確認し、計測CSVも新公開元に収録しています。 [v2の短いまばたき修正版](development/vts-sdk50-v2-short-blink/README.md)では、130 msの閉眼を修正しています。
+[MacのVTube Studio用 SDK 5.0開発版](development/vts-sdk50-v1/README.md)の導入用ZIP・採用音声Iの比較動画・割り当て表は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v1/README.md)に移行しました。MacのSteam版で読み込みと公式API入力による追従を確認し、計測CSVも新公開元に収録しています。 [v2の短いまばたき修正版](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/development/vts-sdk50-v2-short-blink/README.md)では、130 msの閉眼を修正しています。
 
 [制作・確認記録（v21〜v44）](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/guides/production.md)は新公開元に統合しました。[v68](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/README.md)・[v70](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v70-single-left-eyelid/README.md)・[VTS版v1](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v1/README.md)・[VTS版v2](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/README.md)の移行資料は、[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/SHA256SUMS)で確認できます。
 
@@ -62,7 +62,7 @@
 2. 自動目パチ・カーソル追従・呼吸・アイドリング・手動表情を解除し、パラメータを初期値へ戻します。髪の物理演算をオンにして `ShowcaseBoth`（左右連続）または `ShowcaseL45`（左斜め）を再生します。
 3. 手動表情は6種類。`HairStrandsCheck`の直接駆動検査では物理演算をオフにします。
 4. 編集原本は [CMO3](source/koyomi-v38.cmo3)、原画は新公開元の [39層PSD](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd)。新公開元の[層一覧と編集原本の復元先](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/source/layers.json)も参照してください。分割素材を再編集する場合は、新公開元の[原画パーツ](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/parts)、[毛束](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/strands)、[鼻筋と耳の補完素材](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/source)から必要なPNG・SVGを取得し、作業用コピーの `source/` 以下に同じ階層で配置してください。
-5. 自分の環境で音声を加える場合は [採用Iの調声JSONと手順](audio/README.md)を使用してください。単体WAVは同梱しません。
+5. 自分の環境で音声を加える場合は [採用Iの調声JSONと手順](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を使用してください。単体WAVは同梱しません。
 
 ## 確認した範囲
 

@@ -3,8 +3,8 @@
   "files": [
     {
       "path": "CREDITS.md",
-      "bytes": 6819,
-      "sha256": "590d8ee6ea65c5ccc76b42fa1166c4c8331fb36073531b6049f1c48e08337d9d"
+      "bytes": 6906,
+      "sha256": "6cdd52c7caa8105aac7f52c34dbfaf75e641d6ce9fc5d95969b7a4d5bbac4768"
     },
     {
       "path": "LICENSE.md",
@@ -13,13 +13,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 22107,
-      "sha256": "9b8b291c8da9120d1a65c57d88cbe993483feed90fbafd02360686212f74fbc0"
-    },
-    {
-      "path": "audio/README.md",
-      "bytes": 1984,
-      "sha256": "ae94355a8a297f383d8352e74ae19c8f364a7d1fd77e995bca4abd2b6dd9cd9e"
+      "bytes": 22281,
+      "sha256": "914bd350a3fb295242e2de423794a1a11897d61abfc15314252d5b6d9a60fe2a"
     },
     {
       "path": "development/README.md",
@@ -43,8 +38,8 @@
     },
     {
       "path": "development/v33-smooth-turn/README.md",
-      "bytes": 13297,
-      "sha256": "0108b9959504b31b46383c2f334802d1a1a955cc06a2d1e5a245904d307425d1"
+      "bytes": 13316,
+      "sha256": "6f177ac798a9bab815536a1702d4a6873a15e20a00f7e66b244f5094122edda2"
     },
     {
       "path": "development/v33-smooth-turn/source/koyomi-v33.cmo3",
@@ -53,8 +48,8 @@
     },
     {
       "path": "development/v34-depth-study/README.md",
-      "bytes": 13541,
-      "sha256": "504f6d5f57fc3df841ec9f29b9439d30f6db1ba08237b3d5b977f742026a2e8e"
+      "bytes": 13560,
+      "sha256": "8d3653edc0e9ad0caa4af84578693cca478b294bc7692d98128607cd468b0fce"
     },
     {
       "path": "development/v34-depth-study/source/koyomi-v34.cmo3",

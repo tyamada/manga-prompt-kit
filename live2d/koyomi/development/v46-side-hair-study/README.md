@@ -11,7 +11,7 @@ v45を基に、画面右の横髪の内縁を、横を向くにつれて外へ�
 
 101段階の向きと3通りの開閉で新たな表示面の反転は0件でした。v45との比較で、位置が変わる描画パーツは対象の横髪1点です。モーション・表情・髪の物理設定は同一です。[検証記録（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v46-side-hair-study/verification)
 
-確認動画の音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。映像と音声はViewerで同時に収録し、同じ時刻で切り出しました。再生環境で音声と組み合わせる方法は[採用音声Iの案内](../../audio/README.md)を参照してください。
+確認動画の音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。映像と音声はViewerで同時に収録し、同じ時刻で切り出しました。再生環境で音声と組み合わせる方法は[採用音声Iの案内](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を参照してください。
 
 独自モデル・編集素材・モーション・文書・映像部分は、権利の保有範囲でCC BY 4.0です。合成音声にはVOICEVOXと春日部つむぎの利用条件が適用されます。[利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v46-side-hair-study/LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v46-side-hair-study/CREDITS.md)
 

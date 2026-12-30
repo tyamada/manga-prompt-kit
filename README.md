@@ -328,7 +328,7 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 MacのSteam版向けの開発版です。130 msの短いまばたきで白目と虹彩が残る問題を修正し、公式APIで正面と左右8度の両目・片目の閉眼、採用音声Iの口パク同期を確認しました。
 
 - [v2のRelease](https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-vts-v2-short-blink) · [SDK 5.0対応モデルZIP](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/koyomi-vts-v2-short-blink.zip)
-- [導入手順](live2d/koyomi/development/vts-sdk50-v2-short-blink/README.md) · [測定結果（JSON）](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/verification.json) · [修正前後のAPI出力（CSV）](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/blink-api-comparison.csv)
+- [導入手順](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/development/vts-sdk50-v2-short-blink/README.md) · [測定結果（JSON）](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/verification.json) · [修正前後のAPI出力（CSV）](https://github.com/tyamada/manga-prompt-kit/releases/download/koyomi-vts-v2-short-blink/blink-api-comparison.csv)
 
 ### v38の配布と再生手順
 
@@ -338,7 +338,7 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 - 採用音声Iを反映。口との測定差は約12ms。モデル本体は確認済みv36の顔立ち・6表情・髪揺れを保持。
 - [音声付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-30s.mp4)／[無音版動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-30s-silent.mp4)
 - **CC BY 4.0**：独自のモデル、編集素材、画像、モーション、文章、動画の映像部分。[適用範囲](live2d/koyomi/LICENSE.md)を参照してください。
-- **音声の例外**：音声付き動画の「VOICEVOX:春日部つむぎ」の音声部分はCC BY 4.0の対象外です。公式規約に従います。音声単体WAVは同梱せず、配布モデルは無音で再生します。[音声の追加手順](live2d/koyomi/audio/README.md)を用意しています。
+- **音声の例外**：音声付き動画の「VOICEVOX:春日部つむぎ」の音声部分はCC BY 4.0の対象外です。公式規約に従います。音声単体WAVは同梱せず、配布モデルは無音で再生します。[音声の追加手順](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を用意しています。
 
 <details>
 <summary>人物紹介と顔向きの開発履歴</summary>

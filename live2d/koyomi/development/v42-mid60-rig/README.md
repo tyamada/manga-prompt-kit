@@ -22,7 +22,7 @@ v41の中間原画候補Cを17パーツに分け、Cubismで目と口を動か�
 - 読み込み用PSD：[`source/right60-rig-parts.psd`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v42-mid60-rig/source/right60-rig-parts.psd)（17層）
 - [各パーツのPNG・作画用SVG（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/source)・[素材情報](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v42-mid60-rig/source/parts.json)
 
-Viewerで `Mid60States` を再生すると低速開閉、`Mid60Voice` を再生すると音声に合わせた開閉を確認できます。公開モデルは無音です。単体WAVとSound参照は含めません。手元で音声を組み合わせる場合は[採用音声Iの案内](../../audio/README.md)を参照してください。
+Viewerで `Mid60States` を再生すると低速開閉、`Mid60Voice` を再生すると音声に合わせた開閉を確認できます。公開モデルは無音です。単体WAVとSound参照は含めません。手元で音声を組み合わせる場合は[採用音声Iの案内](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を参照してください。
 
 原画内部の透明度と微小な独立画素は、元画像を保持した別コピーで調整しました。残した画素のRGBは変更していません。白目・虹彩の画像は固定し、変形する開口マスクで隠します。上下まぶたと閉じ線は別パーツです。両目の開度0で虹彩と開口の不透明度が0、専用閉じ線が1になること、途中形状で開口が単調に広がることを実行用Coreで確認しました。口内・舌・上下唇は一つのワープで開閉し、閉じ口が消えない厚さに調整しました。開閉中も頭部の頂点は変わりません。[検証記録](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v42-mid60-rig/verification/core-verification.json)。
 

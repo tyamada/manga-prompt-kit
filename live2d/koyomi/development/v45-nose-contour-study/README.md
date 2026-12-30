@@ -11,7 +11,7 @@ v44を基に、横向きの終点で肌の輪郭を作る4頂点を調整しま�
 
 通常〜45度・開閉・6表情の頂点位置はv38との差が1e-6未満です。101段階の向きと3通りの開閉で、新たな表示面の反転は0件でした。口・目・表情のモーション、6表情設定、髪の物理設定はv44と同一です。[検証記録（新公開元）](https://github.com/tyamada/koyomi-live2d/tree/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v45-nose-contour-study/verification)
 
-確認動画の音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。音声と映像を同時に収録し、同じ位置で切り出しました。公開モデルでの音声の組み合わせ方は[採用音声Iの案内](../../audio/README.md)を参照してください。
+確認動画の音声は **VOICEVOX:春日部つむぎ**（採用音声I）です。音声と映像を同時に収録し、同じ位置で切り出しました。公開モデルでの音声の組み合わせ方は[採用音声Iの案内](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を参照してください。
 
 独自モデル・編集素材・モーション・文書・映像部分には、権利の保有範囲でCC BY 4.0を適用します。合成音声は適用対象外で、VOICEVOXと春日部つむぎの利用条件に従います。[利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v45-nose-contour-study/LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v45-nose-contour-study/CREDITS.md)
 

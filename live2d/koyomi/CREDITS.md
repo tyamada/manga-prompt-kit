@@ -31,7 +31,7 @@ Live2DのSDK・Core・Editor・Viewerおよび改変Viewerの実行ファイル�
 
 [`preview/self-introduction.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/self-introduction.mp4) 内の合成音声はCC BY 4.0対象外です。VOICEVOXと春日部つむぎの利用規約に従ってください。公式規約のVOICEVOX節には「二次配布、自作発言」の禁止があるため、合成音声WAV単体は公開物に同梱しません。動画作品としての利用と音声素材の配布を分けています。独自映像を自由に再利用する場合は無音版 [`preview/self-introduction-silent.mp4`](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/self-introduction-silent.mp4) を利用できます。
 
-利用者自身の音声生成手順は[音声の追加](audio/README.md)を参照してください。
+利用者自身の音声生成手順は[音声の追加](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を参照してください。
 
 - [VOICEVOX ソフトウェア利用規約](https://voicevox.hiroshiba.jp/term/)
 - [VOICEVOX Q&A](https://voicevox.hiroshiba.jp/qa/)

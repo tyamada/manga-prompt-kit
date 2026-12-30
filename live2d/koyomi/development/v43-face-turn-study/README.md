@@ -13,7 +13,7 @@
 - 実行モデル：[`runtime/koyomi.model3.json`](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v43-face-turn-study/runtime/koyomi.model3.json)
 - [編集箇所・未合格理由](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v43-face-turn-study/source/editing-notes.json)
 
-音声：**VOICEVOX:春日部つむぎ**（採用音声I）。映像と音声を同じ時間だけ切り出し、音声単独の同期補正は行っていません。単体WAVとSound参照は公開物に含めません。音声の再生成・自分の環境での組み合わせは[採用音声Iの案内](../../audio/README.md)を参照してください。
+音声：**VOICEVOX:春日部つむぎ**（採用音声I）。映像と音声を同じ時間だけ切り出し、音声単独の同期補正は行っていません。単体WAVとSound参照は公開物に含めません。音声の再生成・自分の環境での組み合わせは[採用音声Iの案内](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を参照してください。
 
 ## 操作と検証範囲
 

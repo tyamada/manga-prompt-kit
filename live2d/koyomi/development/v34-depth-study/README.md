@@ -29,7 +29,7 @@ v33の同じ原画と連続変形を基に、遠い目の幅、鼻の位置・�
 2. 自動目パチ・カーソル追従・呼吸・アイドリングモーション・手動表情を解除し、パラメータをデフォルトへ戻します。
 3. `ShowcaseTurn` は連続向き、`ShowcaseR45` は終点、`Showcase` は通常向きの30秒シーンです。元の毛束物理演算も使うため、物理演算をオンにします。
 4. `SmoothTurnCheck` は途中の5段階で口・閉眼を確認する20秒シーンです。この比較動画は物理演算オフです。
-5. 配布モデルは無音です。音声付き確認は動画を利用してください。音声を自分で追加する場合は[安定版の案内](https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/koyomi/audio/README.md)を参照してください。
+5. 配布モデルは無音です。音声付き確認は動画を利用してください。音声を自分で追加する場合は[安定版の案内](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を参照してください。
 
 連続向きは `ParamProfileR45`（0〜1、初期値0）。元の顔向き・傾き・視線・まばたき・口・6表情と併用します。
 
