@@ -1,8 +1,8 @@
 # 小坂こよみ v70 左目の閉眼線
 
-[v69](https://github.com/tyamada/koyomi-live2d/blob/cb010fedd45a5180eb126c175fa0d7342cc95815/development/v69-smile-blink/README.md) をCubism Viewer 5.3.05で再生し、閉眼直前の左目に通常線と笑い目の線が重なることを確認しました。v70は閉眼線のメッシュを細分化し、同じ一本の線を `ParamEyeLSmile` に応じて曲げます。左目は右の専用笑い目より細い線に見えます。既存のパラメータID、既定値、範囲は維持しました。
+[v69](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v69-smile-blink/README.md) をCubism Viewer 5.3.05で再生し、閉眼直前の左目に通常線と笑い目の線が重なることを確認しました。v70は閉眼線のメッシュを細分化し、同じ一本の線を `ParamEyeLSmile` に応じて曲げます。左目は右の専用笑い目より細い線に見えます。既存のパラメータID、既定値、範囲は維持しました。
 
-[実行用モデル一式（新公開元・7件）](https://github.com/tyamada/koyomi-live2d/tree/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v70-single-left-eyelid/runtime) · [Cubism編集データ](koyomi-v70.cmo3) · [Viewerでの閉眼直前の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v70-single-left-eyelid/preview/viewer-closure.jpg) · [音声付きの比較試写](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v70-single-left-eyelid/preview/koyomi-v69-v70-comparison.mp4)
+[実行用モデル一式（新公開元・7件）](https://github.com/tyamada/koyomi-live2d/tree/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v70-single-left-eyelid/runtime) · [Cubism編集原本（新公開元）](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v70-single-left-eyelid/koyomi-v70.cmo3) · [Viewerでの閉眼直前の比較](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v70-single-left-eyelid/preview/viewer-closure.jpg) · [音声付きの比較試写](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/development/v70-single-left-eyelid/preview/koyomi-v69-v70-comparison.mp4)
 
 Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左笑い目0.65、呼吸1、体Z＋2、開口0.45です。v70では左目が一本の線で表示されました。実行用モデルの `SmileBlinkCheck` には、呼吸、体の傾き、開口とまばたきを重ねた12秒の確認モーションを登録しています。
 
@@ -10,7 +10,7 @@ Viewerで両版に同じ姿勢を適用しました。左目の開き0.008、左
 
 独自素材と映像は権利の存在と保有の範囲で [CC BY 4.0](../../LICENSE.md) を適用します。試写の音声は **VOICEVOX:春日部つむぎ**（ノーマル）で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)・[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
 
-編集原本のPSD参照は相対パスに変更しました。[保存・表示・再出力の確認結果](../../README.md#editor-v69-v72)を参照してください。
+新公開元の[編集原本の取得・照合手順](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v70-single-left-eyelid/README.md#cmo3編集原本の復元)に従い、作業用コピーを開いてください。[保存・表示・再出力の確認結果](../../README.md#editor-v69-v72)を参照してください。
 
 ## Viewerでの音声同期
 

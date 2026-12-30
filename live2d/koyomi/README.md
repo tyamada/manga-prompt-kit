@@ -159,7 +159,11 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 ## v69〜v72の編集原本
 
-[v69](development/v69-smile-blink/koyomi-v69.cmo3) · [v70](development/v70-single-left-eyelid/koyomi-v70.cmo3) · [v71](development/v71-left-eyelid-curve/koyomi-v71.cmo3) · [v72](development/v72-half-open-smile/koyomi-v72.cmo3)
+以下の編集原本は新公開元から取得できます。各版のフォルダーにあるREADMEと同じ場所にCMO3を保存し、[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/SHA256SUMS)でSHA-256を確認してください。
+
+[v69](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v69-smile-blink/koyomi-v69.cmo3) · [v70](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v70-single-left-eyelid/koyomi-v70.cmo3) · [v71](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v71-left-eyelid-curve/koyomi-v71.cmo3) · [v72](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v72-half-open-smile/koyomi-v72.cmo3)
+
+外部PSDの未確認範囲と配布用テクスチャとの色差は、各版の検証記録（[v69](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v69-smile-blink/README.md)・[v70](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v70-single-left-eyelid/README.md)・[v71](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v71-left-eyelid-curve/README.md)・[v72](https://github.com/tyamada/koyomi-live2d/blob/1e71f43977f1b7bd12831165b8f1e2bd241b2590/development/v72-half-open-smile/README.md)）を参照してください。
 
 各版のPSD参照13件を番号付きの相対パスに変更し、個人パスと一時フォルダーの記録を除きました。各版の埋め込みPNG 638枚は変更前と同一です。外部PSD一式は同梱していません。原本を複製してから開いてください。
 
