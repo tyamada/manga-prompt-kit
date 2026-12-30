@@ -104,3 +104,9 @@ v72の [半目とまばたきの比較動画](https://github.com/tyamada/koyomi-
 全身原画版v9の [VTube Studio実機動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/preview/koyomi-v9-vts-native-voice-i.mp4) に含まれる **VOICEVOX:春日部つむぎ（採用音声I）** の合成音声もCC BY 4.0の対象外です。
 
 全身原画版v9の [音声付き紹介動画](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v9/introduction/koyomi-v9-introduction-tsumugi.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。
+
+v68の [比較試写](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/preview/koyomi-v67-v68-comparison.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。
+
+v70の [Viewer実録画](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v70-single-left-eyelid/preview/viewer-v70-audio-check.mp4) に含まれる **VOICEVOX:春日部つむぎ** の合成音声もCC BY 4.0の対象外です。
+
+VTube Studio用開発版v1の [比較動画](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v1/preview/koyomi-v38-vts-comparison.mp4) に含まれる **VOICEVOX:春日部つむぎ**（採用音声I）の合成音声もCC BY 4.0の対象外です。

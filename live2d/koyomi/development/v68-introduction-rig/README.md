@@ -3,15 +3,15 @@
 `fc06d69` の [v67](../v67-breathing/README.md) を基にした開発版です。右の笑い目は既存の専用画を右専用の操作に割り当て、浅い笑顔では開口をわずかに狭めます。体の傾きは肩・胸元を中心に効かせ、頭と首の上端を固定し、腰から下にかけて弱めます。
 
 - [復元して起動する](#復元して起動する)
-- Cubism編集データ（`koyomi-v68.cmo3`）
-- 同画角・同音声の比較試写（`preview/koyomi-v67-v68-comparison.mp4`）（左 v67、右 v68）
-- 正面・左右の軽い斜め（`preview/combination-check.jpg`）・右45度・中間・右80度（`preview/profile-check.jpg`）・測定結果（`verification.json`）
+- 編集原本 `koyomi-v68.cmo3`（手元で保管）
+- [同画角・同音声の比較試写](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/preview/koyomi-v67-v68-comparison.mp4)（左 v67、右 v68）
+- [正面・左右の軽い斜め](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/preview/combination-check.jpg)・[右45度・中間・右80度](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/preview/profile-check.jpg)・[測定結果](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/verification.json)
 
 ## 復元して起動する
 
-この手順はv68の元データをお持ちの方向けです。このページにモデル本体や検証素材は同梱していません。手元の `runtime` に `koyomi-v68.model3.json` と `koyomi-v68.moc3` を用意してください。次の手順で2件をコピーし、[新公開元の固定版](https://github.com/tyamada/koyomi-live2d/tree/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff)から呼吸・テクスチャ・表示情報・物理設定の4件を元の名前で復元します。
+新公開元の[固定版](https://github.com/tyamada/koyomi-live2d/tree/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/runtime)に[モデル定義](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/runtime/koyomi-v68.model3.json)・[MOC3](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/runtime/koyomi-v68.moc3)を含む実行用の6件が揃っています。新公開元のリポジトリを取得し、次のコマンドで指定版の `runtime` を新しいフォルダーに取り出します。編集用CMO3は別管理です。
 
-このREADMEがあるフォルダーで次のコマンドを実行します。両リポジトリは同じ親フォルダーに置く想定です。別の場所にある場合は第1引数を変更してください。第2引数はまだ存在しない出力先です。
+このREADMEのあるフォルダーで実行してください。第1引数には新公開元のローカルリポジトリ、第2引数には未作成の出力先を指定します。
 
 ```bash
 python3 - ../../../../../koyomi-live2d "$HOME/koyomi-v68-restored" <<'PY'
@@ -19,43 +19,23 @@ from pathlib import Path
 import hashlib, subprocess, sys
 
 repo, dest = map(Path, sys.argv[1:])
-revision = "57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff"
-sources = {
-    "breathing.motion3.json": [
-        "development/v69-smile-blink/runtime/breathing.motion3.json",
-        "0e582b182d58993a5a3670982340985827a0465b774dc953b212a25a873e09a1"
-    ],
-    "koyomi-v68.2048/texture_00.png": [
-        "development/v66-profile-runtime/runtime/koyomi-v65.2048/texture_00.png",
-        "2b3e6c9b89ca49937519b37e64e84c47bb7fc6662dae251abd88fc5c1367a1d3"
-    ],
-    "koyomi-v68.cdi3.json": [
-        "development/v69-smile-blink/runtime/koyomi-v69.cdi3.json",
-        "d2baf3c2ddcf2f230d070598b0724bfc5361ea752f2e5db034745ffe5e96a317"
-    ],
-    "koyomi-v68.moc3": [
-        "live2d/koyomi/development/v68-introduction-rig/runtime/koyomi-v68.moc3",
-        "00511a7667a938017da4d1cae04f9d1ab75f1f6e0125ba01c87d24c98a8c9108"
-    ],
-    "koyomi-v68.model3.json": [
-        "live2d/koyomi/development/v68-introduction-rig/runtime/koyomi-v68.model3.json",
-        "01797ded8f96e8a64b59d2fa21191180f6218b07ee38a14b2867af4714f46d2c"
-    ],
-    "koyomi-v68.physics3.json": [
-        "development/v40-right80-switching/runtime/koyomi.physics3.json",
-        "845a8490d16d6ebabde515df8e22eb0ad3168a9fdf6e7cee4d372ffdbb887af0"
-    ]
-}
+revision = "4ccb142e614e88d186bb8a478864b0af7d8d6ba8"
+prefix = "development/v68-introduction-rig/runtime/"
 data = {}
-for name, (path, digest) in sources.items():
-    if path.startswith("live2d/"):
-        content = (Path("runtime") / name).read_bytes()
-    else:
-        content = subprocess.check_output(["git", "-C", repo, "show", revision + ":" + path])
+for line in Path("migration-SHA256SUMS").read_text().splitlines():
+    digest, path = line.split("  ", 1)
+    if not path.startswith(prefix):
+        continue
+    name = path[len(prefix):]
+    if Path(name).is_absolute() or ".." in Path(name).parts:
+        raise SystemExit("不正な出力先")
+    content = subprocess.check_output(["git", "-C", repo, "show", revision + ":" + path])
     if hashlib.sha256(content).hexdigest() != digest:
         raise SystemExit(f"照合不一致 {name}")
     data[name] = content
 
+if len(data) != 6:
+    raise SystemExit("実行用ファイルの不足")
 dest.mkdir(parents=True, exist_ok=False)
 for name, content in data.items():
     file = dest / name
@@ -83,3 +63,7 @@ Cubism Coreで顔X 0・±8度と右45度・中間・右80度に、体の傾き�
 比較試写は12秒間の抜粋です。同じ春日部つむぎの音声から同じ時刻の開口値を求め、双方のモデルに適用して作成しました。閉じかけの一部では、既存の左目の開閉線と笑い目の線の重なりが残ります。復元後にCubism Viewer 5.3.05で呼吸の再生を確認しました。配信アプリでの再生、推奨する体の傾き範囲外の組み合わせ、大きく横を向いたときに使う専用の目への右笑い目の追加は未検証です。右の大きな横向きでは既存の専用の目と切り替えを使用します。
 
 独自素材と比較試写の映像は、権利の存在と保有の範囲で [CC BY 4.0](../../LICENSE.md) です。試写の音声は **VOICEVOX:春日部つむぎ**（ノーマル）で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)・[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
+
+## 移行先のファイル照合
+
+[新公開元の固定版](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/README.md)から取得した10件を[版別照合表](migration-SHA256SUMS)で確認できます。表のパスは新公開元のルートを基準とします。表を手元に保存し、固定版のルートで `shasum -a 256 -c /path/to/migration-SHA256SUMS` を実行してください。表の保存先に合わせてパスを変更してください。

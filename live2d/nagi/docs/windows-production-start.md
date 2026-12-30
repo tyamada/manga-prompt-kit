@@ -29,7 +29,7 @@
 | v23 表情試作 | exp3と30秒モーション、Viewer上の6表情比較、肩の移動量測定 | 6プリセットを実機再生。専用目・独立眉・視線・全身・手は未完 |
 | 全身・手3ポーズ資料 | 肩まで含む差し替え作画と切替試験 | 作画資料段階 |
 
-[こよみの制作記録](../../koyomi/docs/production.md) ・ [こよみのロードマップ](../../koyomi/docs/roadmap.md)
+[こよみの制作記録](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/guides/production.md) ・ [こよみのロードマップ](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/guides/roadmap.md)
 
 ## Windows制作環境
 
