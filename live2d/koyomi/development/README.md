@@ -10,34 +10,34 @@
   - [7層PSD](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v22-hair-profile/source/hair-seven-layers.psd)は `source/hair-seven-layers.psd` に、[分割PNGと境界SVG](https://github.com/tyamada/koyomi-live2d/tree/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v22-hair-profile/source/hair-parts)は `source/hair-parts/` に配置します。Cubism Editorで再インポートするときは、既存の原画 `こよみ_毛束7枚_v22_追加用.psd` を選んで差し替えてください。
 - [v23：6表情・30秒シーンの実機試作](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/v23-expression-study/README.md)。再生には[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/b6579a6473d4221860dbc00c72d5c66301212275/development/v23-expression-study/runtime)をフォルダー構成ごと取得し、`koyomi.model3.json` を開きます。編集する場合は[旧版のv21編集原本](../source/koyomi-v21.cmo3)を基に、v23の表情とモーションを再設定してください。
 - [v32：45〜80度の横顔専用原画候補（未分割・未リグ）](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-art/README.md) · [画像と確認資料](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v32-profile-art)
-- [v32：右45度のCubism組込み試作・音声付き確認動画](v32-profile-rig/README.md)
+- [v32：右45度のCubism組込み試作・音声付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v32-profile-rig/README.md)
 - [全身・手3ポーズの作画資料](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/full-body-hands/README.md)
 
 単体WAV・個人パスが映る全画面録画は含めません。[CC BY 4.0の範囲と音声の例外](../LICENSE.md)を維持します。
 
 
-- [v33：v31の顔立ちを保つ連続右向き・確認動画・編集データ](v33-smooth-turn/README.md)
+- [v33：v31の顔立ちを保つ連続右向き・確認動画・編集データ](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v33-smooth-turn/README.md)
 
 
-- [v34：鼻筋・遠い目・耳の重なりと口線の表示切替](v34-depth-study/README.md)
+- [v34：鼻筋・遠い目・耳の重なりと口線の表示切替](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v34-depth-study/README.md)
 
 - [v35：左斜め向きの土台と左右連続確認](v35-left-turn-study/README.md)
 
-- [v36：左向きの目・鼻・耳と閉眼の仕上げ](v36-left-depth-study/README.md)
+- [v36：左向きの目・鼻・耳と閉眼の仕上げ](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v36-left-depth-study/README.md)
 
-- [v37：右80度の専用原画・開閉終点の独立試作](v37-right80-study/README.md)
+- [v37：右80度の専用原画・開閉終点の独立試作](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v37-right80-study/README.md)
 
-- [v39：右80度の連続まばたき・口リグ（移行は未完成）](v39-right80-continuous/README.md)
+- [v39：右80度の連続まばたき・口リグ（移行は未完成）](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v39-right80-continuous/README.md)
 
-- [v40：閉眼中の排他的な表示切り替えで二重輪郭を解消した確認モデル](v40-right80-switching/README.md)（連続モーフではありません）
+- [v40：閉眼中の排他的な表示切り替えで二重輪郭を解消した確認モデル](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v40-right80-switching/README.md)（連続モーフではありません）
 
 - [v41：連続モーフ用の中間原画候補と仮分割PSD](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v41-intermediate-art/README.md)（Cubism未組み込み、動作確認未完了）。作業用コピーでは、原画・仮分割PSD・配置記録を新公開元の `source/` 以下と同じファイル名・フォルダー構成で配置してください。
 
-- [v42：固定中間向きのまばたき・口・採用音声Iの確認モデル](v42-mid60-rig/README.md)（連続モーフ・6表情は未統合）
+- [v42：固定中間向きのまばたき・口・採用音声Iの確認モデル](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v42-mid60-rig/README.md)（連続モーフ・6表情は未統合）
 
 - [v43：v38の顔を使った連続変形の検証試作](v43-face-turn-study/README.md)（80度未合格・v42リグ未統合）
 
-- [v44：奥側の目と肌の下塗りの修正試作](v44-eye-skin-study/README.md)（80度未合格・v42リグ未統合）
+- [v44：奥側の目と肌の下塗りの修正試作](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v44-eye-skin-study/README.md)（80度未合格・v42リグ未統合）
 
 - [v45 横向きの鼻先側の輪郭調整](v45-nose-contour-study/README.md)（右80度とv42統合は制作中）
 
@@ -49,4 +49,4 @@
 
 - [v49 中間リグの眉調整](v49-mid-rig-expression-study/README.md)
 
-- [v50 中間向きの襟元調整](v50-collar-clip-study/README.md)
+- [v50 中間向きの襟元調整](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v50-collar-clip-study/README.md)

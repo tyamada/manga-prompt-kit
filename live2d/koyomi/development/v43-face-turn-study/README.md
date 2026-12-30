@@ -2,7 +2,7 @@
 
 再生するには、新公開元の[実行モデル一式](https://github.com/tyamada/koyomi-live2d/tree/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/v43-face-turn-study/runtime)をフォルダー構成を保ったまま取得し、`koyomi.model3.json` を開いてください。
 
-**45度から右80度までを完成させたモデルではありません。** v38の顔と既存の開閉・6表情の階層を使い、v42の中間向きの比率を参考に、同じ描画パーツを連続変形させる試作を行いました。v42の17パーツのリグそのものは未統合です。鼻の突出・遠い目の隠れ方・顎と首の接続が右80度の条件を満たさず、終点は未合格です。通常配布[v38](../../README.md)・[v40](../v40-right80-switching/README.md)・[v42](../v42-mid60-rig/README.md)は保持します。完成版のReleaseは更新していません。
+**45度から右80度までを完成させたモデルではありません。** v38の顔と既存の開閉・6表情の階層を使い、v42の中間向きの比率を参考に、同じ描画パーツを連続変形させる試作を行いました。v42の17パーツのリグそのものは未統合です。鼻の突出・遠い目の隠れ方・顎と首の接続が右80度の条件を満たさず、終点は未合格です。通常配布[v38](../../README.md)・[v40](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v40-right80-switching/README.md)・[v42](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v42-mid60-rig/README.md)は保持します。完成版のReleaseは更新していません。
 
 ## 確認動画と編集原本
 
@@ -21,7 +21,7 @@ Viewerの `StudyTurn` は最初の約10秒で45度基準と試作の終点を往
 
 変更したモーションは顔向き3曲線だけです。目・口・表情・傾き・髪の動作曲線、6表情JSON、髪物理JSON、採用音声Iを保持しました。[動作曲線の照合](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v43-face-turn-study/verification/motion-preservation.json)。顔向き追加を使わない通常状態・正面〜45度・閉眼・開口・6表情は、v38と頂点差1e-6未満でした。101段階×3通りの開閉で、既存状態に対する表示中の面の反転は0です。[Coreの検証](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/v43-face-turn-study/verification/core-verification.json)。これらの検査を、80度の作画や自然さの合格根拠にはしていません。
 
-原画の再描画・新規画像生成はしていません。基礎PSDは[通常配布](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd)、中間原画と分割素材は[v42](../v42-mid60-rig/README.md)、右80度の素材は[v39](../v39-right80-continuous/README.md)を参照してください。首補正用の `R43_NeckFollow` は恒等変形の補助枠のみで、首の仕上げが完了したことを意味しません。
+原画の再描画・新規画像生成はしていません。基礎PSDは[通常配布](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/source/koyomi-v38.psd)、中間原画と分割素材は[v42](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v42-mid60-rig/README.md)、右80度の素材は[v39](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v39-right80-continuous/README.md)を参照してください。首補正用の `R43_NeckFollow` は恒等変形の補助枠のみで、首の仕上げが完了したことを意味しません。
 
 ## 残る作業
 

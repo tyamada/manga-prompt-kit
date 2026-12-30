@@ -83,17 +83,17 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 ## 右80度の開発版 v39
 
-[右80度のまばたき・口の途中形状を改善した開発版](development/v39-right80-continuous/README.md)を保存しました。採用音声Iと既存6表情を保持していますが、45度→80度の接続中に二重輪郭が残るため、通常配布のv38は維持します。確認動画・編集原本・実行モデルと未解決フレームはリンク先から取得できます。単体WAV・全画面録画は含みません。
+[右80度のまばたき・口の途中形状を改善した開発版](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v39-right80-continuous/README.md)を保存しました。採用音声Iと既存6表情を保持していますが、45度→80度の接続中に二重輪郭が残るため、通常配布のv38は維持します。確認動画・編集原本・実行モデルと未解決フレームはリンク先から取得できます。単体WAV・全画面録画は含みません。
 
 
 ## v40：右80度への表示切り替え
 
-[v40の実行モデル・編集原本・確認動画](development/v40-right80-switching/README.md)を追加しました。v38の顔立ち・採用音声I・既存6表情とv39の開閉を保持し、閉眼中に表示する側を切り替えて二重輪郭を解消した確認モーションです。全角度の連続モーフではありません。通常配布のv38と過去のReleasesは維持します。
+[v40の実行モデル・編集原本・確認動画](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v40-right80-switching/README.md)を追加しました。v38の顔立ち・採用音声I・既存6表情とv39の開閉を保持し、閉眼中に表示する側を切り替えて二重輪郭を解消した確認モーションです。全角度の連続モーフではありません。通常配布のv38と過去のReleasesは維持します。
 
 
 ## v42：固定中間向きの開閉試作
 
-[v42のモデル・編集原本・確認動画](development/v42-mid60-rig/README.md)を追加しました。v41の原画候補を17パーツへ分割し、約60度でのまばたき・口開閉と採用音声Iの同期をViewerで確認しています。45〜80度の連続モーフと既存6表情・髪揺れへの統合は未完了です。通常配布はv38を維持します。
+[v42のモデル・編集原本・確認動画](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v42-mid60-rig/README.md)を追加しました。v41の原画候補を17パーツへ分割し、約60度でのまばたき・口開閉と採用音声Iの同期をViewerで確認しています。45〜80度の連続モーフと既存6表情・髪揺れへの統合は未完了です。通常配布はv38を維持します。
 
 
 ## v43：顔立ちを保つ連続変形の検証試作
@@ -103,7 +103,7 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 ## v44：奥側の目と肌の下塗りの修正試作
 
-[v44の編集原本・実行モデル・採用音声I付き確認動画](development/v44-eye-skin-study/README.md)を保存しました。奥側の目と肌画像の表示切り替えを修正し、v38の通常〜45度の形と既存の開閉・6表情を保持しています。**右80度とv42リグの統合は未完成です。** 通常配布とReleasesはv38を維持します。
+[v44の編集原本・実行モデル・採用音声I付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v44-eye-skin-study/README.md)を保存しました。奥側の目と肌画像の表示切り替えを修正し、v38の通常〜45度の形と既存の開閉・6表情を保持しています。**右80度とv42リグの統合は未完成です。** 通常配布とReleasesはv38を維持します。
 
 
 [v45の鼻先側の輪郭調整](development/v45-nose-contour-study/README.md)に、Viewer確認動画・編集データ・検証結果を収録しました。右80度の完成とv42の統合は引き続き制作中です。
@@ -124,7 +124,7 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 [v49の中間リグの眉調整](development/v49-mid-rig-expression-study/README.md)に採用音声I付きのViewer確認動画と編集データを収録しました。v42側の手前の眉を既存の表情に連動させました。連続変形・襟元・右80度の仕上げは制作中です。
 
 
-[v50の中間向きの襟元調整](development/v50-collar-clip-study/README.md)に採用音声I付きのViewer確認動画と編集データを収録しました。v42側の襟元に透過マスクを追加しました。二重輪郭・襟端・右80度の仕上げは制作中です。
+[v50の中間向きの襟元調整](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v50-collar-clip-study/README.md)に採用音声I付きのViewer確認動画と編集データを収録しました。v42側の襟元に透過マスクを追加しました。二重輪郭・襟端・右80度の仕上げは制作中です。
 
 
 [v53の中間向きの奥目調整](development/v53-far-eye-study/README.md)に、Cubism編集データ、実行用モデル、採用音声I付き確認動画と6表情の比較を収録しました。

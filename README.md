@@ -346,22 +346,22 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 ![こよみの人物紹介](examples/01-character/assets/adopted.jpg)
 
-- [鼻筋・遠い目・耳の重なりを調整したv34（開発版）](live2d/koyomi/development/v34-depth-study/README.md)
+- [鼻筋・遠い目・耳の重なりを調整したv34（開発版）](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v34-depth-study/README.md)
 - [左斜め向きの土台を追加したv35（開発版）](live2d/koyomi/development/v35-left-turn-study/README.md)
-- [左向きの目・鼻・耳を調整したv36（開発版）](live2d/koyomi/development/v36-left-depth-study/README.md)
-- [右80度の専用原画と開閉終点を確認するv37（独立試作）](live2d/koyomi/development/v37-right80-study/README.md)
+- [左向きの目・鼻・耳を調整したv36（開発版）](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v36-left-depth-study/README.md)
+- [右80度の専用原画と開閉終点を確認するv37（独立試作）](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v37-right80-study/README.md)
 
-こよみの[右80度開閉の開発版v39](live2d/koyomi/development/v39-right80-continuous/README.md)も保存しています。45度からの接続は未完成で、通常配布はv38を維持します。
+こよみの[右80度開閉の開発版v39](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v39-right80-continuous/README.md)も保存しています。45度からの接続は未完成で、通常配布はv38を維持します。
 
-[こよみv40の右80度への切り替え確認モデル](live2d/koyomi/development/v40-right80-switching/README.md)を追加しました。まばたき中の排他的な表示切り替えで二重輪郭を解消し、v38の顔立ち・採用音声I・6表情とv39の開閉を保持しています。連続モーフとは区別しています。
+[こよみv40の右80度への切り替え確認モデル](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v40-right80-switching/README.md)を追加しました。まばたき中の排他的な表示切り替えで二重輪郭を解消し、v38の顔立ち・採用音声I・6表情とv39の開閉を保持しています。連続モーフとは区別しています。
 
 連続モーフ用の[中間原画候補・仮分割PSD v41](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v41-intermediate-art/README.md)は新公開元でご覧いただけます。原画準備の段階で、Cubismへの組み込みと動作確認は未完了です。
 
-その原画を17パーツへ分割した[v42の固定中間向きモデル・編集データ・採用音声I付き確認動画](live2d/koyomi/development/v42-mid60-rig/README.md)を追加しました。まばたきと口開閉を実行環境で確認済みです。45〜80度の連続モーフと6表情の統合は未完了です。
+その原画を17パーツへ分割した[v42の固定中間向きモデル・編集データ・採用音声I付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v42-mid60-rig/README.md)を追加しました。まばたきと口開閉を実行環境で確認済みです。45〜80度の連続モーフと6表情の統合は未完了です。
 
 [こよみv43の連続変形の検証試作](live2d/koyomi/development/v43-face-turn-study/README.md)を保存しました。v38の顔と音声I・開閉・6表情を使う試作で、右80度の輪郭とv42リグの統合は未完了です。
 
-[こよみv44の目と肌の修正試作](live2d/koyomi/development/v44-eye-skin-study/README.md)を保存しました。採用音声I付き確認動画と編集モデルを収録。右80度とv42リグ統合は引き続き制作中です。
+[こよみv44の目と肌の修正試作](https://github.com/tyamada/koyomi-live2d/blob/bb2f1a41f7bd31dd85da2e14f41106979e22f098/development/v44-eye-skin-study/README.md)を保存しました。採用音声I付き確認動画と編集モデルを収録。右80度とv42リグ統合は引き続き制作中です。
 
 </details>
 
