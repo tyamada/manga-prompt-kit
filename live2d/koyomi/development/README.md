@@ -31,7 +31,7 @@
 
 - [v40：閉眼中の排他的な表示切り替えで二重輪郭を解消した確認モデル](v40-right80-switching/README.md)（連続モーフではありません）
 
-- [v41：連続モーフ用の中間原画候補と仮分割PSD](v41-intermediate-art/README.md)（Cubism未組み込み、動作確認未完了）
+- [v41：連続モーフ用の中間原画候補と仮分割PSD](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v41-intermediate-art/README.md)（Cubism未組み込み、動作確認未完了）。作業用コピーでは、原画・仮分割PSD・配置記録を新公開元の `source/` 以下と同じファイル名・フォルダー構成で配置してください。
 
 - [v42：固定中間向きのまばたき・口・採用音声Iの確認モデル](v42-mid60-rig/README.md)（連続モーフ・6表情は未統合）
 

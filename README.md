@@ -354,7 +354,7 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 
 [こよみv40の右80度への切り替え確認モデル](live2d/koyomi/development/v40-right80-switching/README.md)を追加しました。まばたき中の排他的な表示切り替えで二重輪郭を解消し、v38の顔立ち・採用音声I・6表情とv39の開閉を保持しています。連続モーフとは区別しています。
 
-連続モーフ用の[中間原画候補・仮分割PSD v41](live2d/koyomi/development/v41-intermediate-art/README.md)も追加しました。原画準備の段階で、Cubismへの組み込みと動作確認は未完了です。
+連続モーフ用の[中間原画候補・仮分割PSD v41](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v41-intermediate-art/README.md)は新公開元でご覧いただけます。原画準備の段階で、Cubismへの組み込みと動作確認は未完了です。
 
 その原画を17パーツへ分割した[v42の固定中間向きモデル・編集データ・採用音声I付き確認動画](live2d/koyomi/development/v42-mid60-rig/README.md)を追加しました。まばたきと口開閉を実行環境で確認済みです。45〜80度の連続モーフと6表情の統合は未完了です。
 

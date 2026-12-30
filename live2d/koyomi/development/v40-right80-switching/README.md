@@ -41,7 +41,7 @@ Viewerでは `Right80Turn` の `showcase-r80.motion3.json` を再生すると移
 独自モデル・編集素材・文書・検証記録・動画の映像部分は、権利の存在と保有の範囲で **CC BY 4.0**。**合成音声は例外**で、VOICEVOXと春日部つむぎの規約に従います。[利用条件](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v40-right80-switching/LICENSE.md)・[クレジット](https://github.com/tyamada/koyomi-live2d/blob/57d053836cf6b169c1e3cdc5e6a3a9b3f9d341ff/development/v40-right80-switching/CREDITS.md)。単体WAV・全画面録画・アプリやSDK本体は公開に含みません。
 
 
-連続モーフに向けた次工程として、[v41の中間原画候補と仮分割PSD](../v41-intermediate-art/README.md)を保存しています。v41は原画準備版で、Cubismへの組み込みは未完了です。本v40の実行モデルは変更していません。
+連続モーフに向けた次工程の[v41の中間原画候補と仮分割PSD](https://github.com/tyamada/koyomi-live2d/blob/f75b762a0747fb94fc5b3f8cd7120c4af7885f2f/development/v41-intermediate-art/README.md)は新公開元にあります。v41は原画準備版で、Cubismへの組み込みと動作確認は未完了です。本v40の実行モデルは変更していません。
 
 再インポートする場合は、新公開元から差し替え用PSDを取得し、この版の作業用コピーの `source/right80/` に元の名前で保存してください。Cubism Editorでは、取得したPSDと同名の既存原画を選んで差し替えてください。
 
