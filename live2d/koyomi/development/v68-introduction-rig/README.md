@@ -11,7 +11,7 @@
 
 新公開元の[固定版](https://github.com/tyamada/koyomi-live2d/tree/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/runtime)に[モデル定義](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/runtime/koyomi-v68.model3.json)・[MOC3](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/runtime/koyomi-v68.moc3)を含む実行用の6件が揃っています。新公開元のリポジトリを取得し、次のコマンドで指定版の `runtime` を新しいフォルダーに取り出します。編集用CMO3は別管理です。
 
-このREADMEのあるフォルダーで実行してください。第1引数には新公開元のローカルリポジトリ、第2引数には未作成の出力先を指定します。
+GitとPython 3を使います。新公開元の固定コミットを含むリポジトリを用意し、このREADMEのあるフォルダーで実行してください。次の例は両リポジトリが同じ親フォルダーにある場合です。固定版のルート照合表と実行用ファイルをGitから直接読み取るので、作業中のブランチを切り替える必要はありません。第1引数には新公開元のローカルリポジトリ、第2引数には未作成の出力先を指定します。
 
 ```bash
 python3 - ../../../../../koyomi-live2d "$HOME/koyomi-v68-restored" <<'PY'
@@ -22,7 +22,10 @@ repo, dest = map(Path, sys.argv[1:])
 revision = "4ccb142e614e88d186bb8a478864b0af7d8d6ba8"
 prefix = "development/v68-introduction-rig/runtime/"
 data = {}
-for line in Path("migration-SHA256SUMS").read_text().splitlines():
+checks = subprocess.check_output(["git", "-C", repo, "show", revision + ":SHA256SUMS"])
+if hashlib.sha256(checks).hexdigest() != "35292c120fac5bd7266891617f1d9a06a22a69247025ec4aea5f9169b4211a7e":
+    raise SystemExit("固定版の照合表が一致しません")
+for line in checks.decode("utf-8").splitlines():
     digest, path = line.split("  ", 1)
     if not path.startswith(prefix):
         continue
@@ -66,4 +69,30 @@ Cubism Coreで顔X 0・±8度と右45度・中間・右80度に、体の傾き�
 
 ## 移行先のファイル照合
 
-[新公開元の固定版](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v68-introduction-rig/README.md)から取得した10件を[版別照合表](migration-SHA256SUMS)で確認できます。表のパスは新公開元のルートを基準とします。表を手元に保存し、固定版のルートで `shasum -a 256 -c /path/to/migration-SHA256SUMS` を実行してください。表の保存先に合わせてパスを変更してください。
+上の復元処理では、実行に必要な6件だけを照合して取り出します。比較動画1件、確認画像2件、測定結果1件も含めて確認するには、[新公開元の固定版](https://github.com/tyamada/koyomi-live2d/tree/4ccb142e614e88d186bb8a478864b0af7d8d6ba8)を展開し、[SHA256SUMS](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/SHA256SUMS) があるルートで次を実行してください。個別に取得した場合も、固定版の照合表と `development/v68-introduction-rig/` 以下の階層を保ってください。
+
+```sh
+python3 - <<'PY'
+from hashlib import sha256
+from pathlib import Path
+
+checks = Path("SHA256SUMS").read_bytes()
+if sha256(checks).hexdigest() != "35292c120fac5bd7266891617f1d9a06a22a69247025ec4aea5f9169b4211a7e":
+    raise SystemExit("固定版の SHA256SUMS を使用してください")
+prefix = "development/v68-introduction-rig/"
+targets = {}
+for line in checks.decode("utf-8").splitlines():
+    digest, name = line.split("  ", 1)
+    if name.startswith(prefix) and name != prefix + "README.md":
+        targets[name] = digest
+if len(targets) != 10:
+    raise SystemExit("照合対象が10件そろっていません")
+for name, digest in targets.items():
+    path = Path(name)
+    if not path.is_file() or sha256(path.read_bytes()).hexdigest() != digest:
+        raise SystemExit(f"ファイルがないか、内容が一致しません　{name}")
+    print("OK", name)
+PY
+```
+
+`OK` が10件表示されれば一致です。照合表が一致しない場合は、取得したファイルと照合表の両方が同じ固定版（`4ccb142`）か確認してください。
