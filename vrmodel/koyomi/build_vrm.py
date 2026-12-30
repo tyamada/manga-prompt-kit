@@ -13,7 +13,7 @@ import zlib
 
 ROOT = Path(__file__).resolve().parent
 TAU = 2 * math.pi
-SOURCE = "https://github.com/tyamada/manga-prompt-kit/tree/main/live2d/koyomi"
+SOURCE = "https://github.com/tyamada/koyomi-live2d"
 
 COLORS = {
     "skin": "#ffcfb5", "ear": "#ed9e87", "blush": "#efa896",
