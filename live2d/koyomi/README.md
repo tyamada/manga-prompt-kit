@@ -31,7 +31,7 @@
 
 [MacのVTube Studio用 SDK 5.0開発版v1](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md)に、導入用ZIP、割り当て表、採用音声Iの比較動画と追従確認の計測CSVをまとめています。[v2の短いまばたき修正版](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/development/vts-sdk50-v2-short-blink/README.md)では、130 msの閉眼を修正しています。
 
-[制作・確認記録（v21〜v44）](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/guides/production.md)は新公開元に統合しました。[v68](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/v68-introduction-rig/README.md)・[v70](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v70-single-left-eyelid/README.md)・[VTS版v1](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md)・[VTS版v2](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/README.md)の移行資料は、[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/SHA256SUMS)で確認できます。
+[制作・確認記録（v21〜v44）](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/guides/production.md)は新公開元に統合しました。[v68](https://github.com/tyamada/koyomi-live2d/blob/6733b6f9d1a6eba6efc6e7172e0a6e2ef504871f/development/v68-introduction-rig/README.md)・[v70](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/v70-single-left-eyelid/README.md)・[VTS版v1](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md)・[VTS版v2](https://github.com/tyamada/koyomi-live2d/blob/4ccb142e614e88d186bb8a478864b0af7d8d6ba8/development/vts-sdk50-v2-short-blink/README.md)の移行資料は、[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/6733b6f9d1a6eba6efc6e7172e0a6e2ef504871f/SHA256SUMS)で確認できます。
 
 『ためし部』小坂こよみの**採用音声Iを反映したv38**です。確認済みv36の顔立ち・左右上下の顔向き・傾き・まばたき・口・6表情・髪揺れを保持しています。右80度の独立試作v37は統合していません。
 
@@ -131,14 +131,16 @@ v24の紹介動画を再生成する場合、`development/art-revision-v24/intro
 
 ## v68とVTube Studio版v1の制作・確認記録
 
-編集原本は制作環境の `live2d/koyomi/` 以下に保管しています。下表は手元での相対パスです。両版のCMO3は公開用の実行データに含まれません。
+v68の編集原本は新公開元に収録しました。VTS版v1の編集原本は制作環境に保管しており、下表のパスは `live2d/koyomi/` からの相対パスです。
 
 | 版と新公開元の手順 | 編集原本の保管場所 |
 |---|---|
-| [v68の復元・起動と10件の照合](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/v68-introduction-rig/README.md) | `development/v68-introduction-rig/koyomi-v68.cmo3` |
+| [v68の復元・起動と10件の照合](https://github.com/tyamada/koyomi-live2d/blob/6733b6f9d1a6eba6efc6e7172e0a6e2ef504871f/development/v68-introduction-rig/README.md) | [`koyomi-v68.cmo3`](https://github.com/tyamada/koyomi-live2d/blob/6733b6f9d1a6eba6efc6e7172e0a6e2ef504871f/development/v68-introduction-rig/koyomi-v68.cmo3) |
 | [VTS版v1の導入と13件の照合](https://github.com/tyamada/koyomi-live2d/blob/1ad702bec5bb0f0c501e5c5ed90bf2443b82d40a/development/vts-sdk50-v1/README.md) | `development/vts-sdk50-v1/koyomi-vts-v1.cmo3` |
 
 ### v68　紹介用の表情と体の傾き
+
+[編集原本の復元手順と検証範囲](https://github.com/tyamada/koyomi-live2d/blob/6733b6f9d1a6eba6efc6e7172e0a6e2ef504871f/development/v68-introduction-rig/README.md#cmo3編集原本の復元)に、外部PSDの対応と読み込み時の自動復旧を記載しています。FREE版の制限により、保存後の再読み込みとMOC3の再出力は未検証です。
 
 [v67](https://github.com/tyamada/koyomi-live2d/blob/cb010fedd45a5180eb126c175fa0d7342cc95815/development/v67-breathing/README.md)（`fc06d69`）を基に、右の笑い目を独立して操作できるようにし、浅い笑顔では開口を少し狭めました。体の傾きは肩と胸元を中心に反映し、頭と首の上端を固定しました。
 
