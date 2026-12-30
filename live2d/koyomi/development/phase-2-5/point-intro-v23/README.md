@@ -1,16 +1,19 @@
 # 小坂こよみ 自己紹介の指の線 開発版v23
 
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23) · [制作時の配置を復元する手順](../../../../koyomi-legacy.md#restore-koyomi-688)
+> 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
+
 開発版v22（ローカルコミット `d7fb2530`）を基に、指立てをほどく4.483〜4.550秒の5コマを調整した。採用原画28.23秒の曲げた指と28.45秒の緩めた指を参照し、4.500〜4.517秒で二重に見えていた指の内側3本を描き直した。前後コマにも線の向きと太さを配分した。
 
-- [VTube Studio実行モデル](runtime/koyomi-point-intro-v23/) · [model3.json](runtime/koyomi-point-intro-v23/koyomi-point-intro-v23.model3.json)
-- [指の内側の拡大比較](finger-detail.jpg)
-- [Cubism Coreによる袖と手の比較](intro-fingers-frames.jpg) · [測定結果](intro-fingers-measurements.json)
+- [VTube Studio実行モデル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23) · [model3.json](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/koyomi-point-intro-v23.model3.json)
+- [指の内側の拡大比較](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/finger-detail.jpg)
+- [Cubism Coreによる袖と手の比較](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/intro-fingers-frames.jpg) · [測定結果](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/intro-fingers-measurements.json)
 
 編集した中間絵ではアルファ値を保ち、袖口と手首・指先の輪郭には描画を加えていない。Cubism Coreでは対象コマの腕のシルエットをv22と照合し、240 Hzで右腕の二重表示が出ないことを確認した。対象5コマは腕のシルエットが一致し、右手の肌領域の中心差は最大0.68 pxだった。口パク・表情・まばたきなどの29曲線と、自己紹介以外のモーションはv22と一致した。
 
 ## Mac版VTube Studioによる確認
 
-[採用音声I付きのv22・v23比較動画](koyomi-point-intro-v23-vts-comparison-voice-i.mp4) · [実機のコマ送り](koyomi-point-intro-v23-native-closeup.jpg) · [録画と同期の測定](native-verification.json)
+[採用音声I付きのv22・v23比較動画](koyomi-point-intro-v23-vts-comparison-voice-i.mp4) · [実機のコマ送り](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/koyomi-point-intro-v23-native-closeup.jpg) · [録画と同期の測定](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/native-verification.json)
 
 同じ固定画角とAPI入力で再撮影した。修正後のテイクは約10.87秒から。主な確認箇所は比較動画の約16.0秒。実機のコマ送りでは手首と袖口の接続を確認し、指の細い線は上記の拡大比較で照合した。4.483秒付近の指先の輪郭にはv22由来の薄いにじみが残る。測定した3区間の口パクと音声の差は最大9 msで、動画側で同期補正は行っていない。実カメラ・マイクは使用していない。
 

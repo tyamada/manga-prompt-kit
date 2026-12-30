@@ -1,6 +1,9 @@
 # 小坂こよみ VTube Studio用開発版 v3
 
-[SDK 5.0の配布ZIP](koyomi-vts-v3-sdk50.zip) · [ランタイム入口](koyomi-vts-v3/koyomi-vts-v3.model3.json) · [編集用CMO3](koyomi-vts-v3.cmo3) · [公式API計測](vts-api-check.json) · [Cubism Core描画比較](cubism-core-check.csv) · [130 ms閉眼のAPI出力](vts-blink-check.csv)
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v3-tracking) · [制作時の配置を復元する手順](../../../koyomi-legacy.md#restore-koyomi-688)
+> 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
+
+[SDK 5.0の配布ZIP](koyomi-vts-v3-sdk50.zip) · [ランタイム入口](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v3-tracking/koyomi-vts-v3/koyomi-vts-v3.model3.json) · [編集用CMO3](koyomi-vts-v3.cmo3) · [公式API計測](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v3-tracking/vts-api-check.json) · [Cubism Core描画比較](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v3-tracking/cubism-core-check.csv) · [130 ms閉眼のAPI出力](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/vts-sdk50-v3-tracking/vts-blink-check.csv)
 
 基準は[公開済みのVTube Studio用v2](https://github.com/tyamada/manga-prompt-kit/tree/06e4fdb976c8ca0d6bb948e4a055758dc6216c28/live2d/koyomi/development/vts-sdk50-v2-short-blink)（`06e4fdb976c8ca0d6bb948e4a055758dc6216c28`）です。v2が引き継いだv1の編集データ（`f533b45b583de1fd9cebf75b1e8e8acc36e4365b`）から、Cubism Editor 5.3.05でSDK 5.0として書き出しました。通常配布v38、Viewer向け公開開発版v70、全身の作業版v72（`fb8b5df8361afe72b16d65d7436503f39c46a58a`）を確認し、VTube Studioで実測済みのv2を選びました。
 

@@ -7,19 +7,19 @@
 
 [Live2D制作依頼の原文と画像生成指示（Qiita「マンガ制作」第12回の参照資料）](koyomi/handoff-prompts.md)
 
-**自己紹介 開発版v50（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](koyomi/development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v50-video) · [6.017秒以降の検証結果](koyomi/development/phase-2-5/point-intro-v50/README.md#6017秒以降の追加確認) · [実機のコマ送り画像](koyomi/development/phase-2-5/point-intro-v50/native-skirt-tail.jpg)
+**自己紹介 開発版v50（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50/runtime/koyomi-point-intro-v50) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v50-video) · [6.017秒以降の検証結果](koyomi/development/phase-2-5/point-intro-v50/README.md#6017秒以降の追加確認) · [実機のコマ送り画像](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v50/native-skirt-tail.jpg)
 
 自己紹介の6.0秒付近でスカート脇に現れる袖の断片を修正しました。Mac版VTube Studioの録画202コマで、6.017秒以降から待機姿勢に戻るまで断片が再び現れないことを確認しました。比較動画のv50側では約17.31秒が修正箇所です。
 
 モデル・素材・検証資料・動画の映像部分には、権利を有する範囲で [CC BY 4.0](#license) を適用します。動画の **VOICEVOX:春日部つむぎ（採用音声I）** の音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用されます。
 
-**指立てをほどく手の動き 開発版v23（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](koyomi/development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/phase-2-5/point-intro-v23/README.md)
+**指立てをほどく手の動き 開発版v23（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/phase-2-5/point-intro-v23/README.md)
 
 自己紹介の4.50〜4.52秒で、指の内側の線を調整しました。v22とv23をMac版VTube Studioの同じ画角で比較できます。修正後の該当箇所は動画の約16秒です。
 
 モデル・原画・動画の映像部分には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用します。**VOICEVOX:春日部つむぎ（採用音声I）** の音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用されます。
 
-**おじぎの影の濃さを調整した開発版（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](koyomi/development/phase-2-5/showcase-shadow-density/runtime/koyomi-phase25-shadow-density/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-showcase-shadow-density) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/phase-2-5/showcase-shadow-density/README.md)
+**おじぎの影の濃さを調整した開発版（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/showcase-shadow-density/runtime/koyomi-phase25-shadow-density) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-showcase-shadow-density) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/phase-2-5/showcase-shadow-density/README.md)
 
 「説明・お礼の通し」の胸元の影を採用原画に近づけました。動画の20.73秒から修正後、35.29秒付近が最も深いおじぎです。モデルと映像には権利を有する範囲でCC BY 4.0を適用し、音声の **VOICEVOX:春日部つむぎ（採用音声I）** は適用範囲外です。
 
@@ -391,3 +391,76 @@ v37の3枚の右横顔素材は組み込み画像生成ツールで作成し、8
 
 
 現在配布のv38は採用音声I（VOICEVOX:春日部つむぎ）を確認動画に使用。音声はCC BY 4.0対象外で、単体WAVは同梱しません。調声JSONと独自映像・モデル等の適用範囲は[現在の利用条件](#license)と[クレジット](#credits)を参照してください。
+
+<a id="restore-koyomi-688"></a>
+## 開発版の素材と制作処理を同じ作業フォルダーに戻す
+
+実行モデルや原画、検証結果は[新公開元の固定版](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development)から取得できます。モデルを使う場合は各版のフォルダー一式とその版の利用条件を確認してください。旧版の配布ZIPに同梱された条件は、旧版の文書で確認してください。
+
+制作時の相対パスが必要な場合は、以下を `restore.py` として保存し、Python 3 と Git のある環境で実行します。引数は順に、旧リポジトリ、新リポジトリ、まだ存在しない復元先です。両方のリポジトリに下記の固定コミットが必要です。履歴を省略したコピーやダウンロードしたZIPだけでは実行できません。
+
+```sh
+python3 restore.py ./manga-prompt-kit ./koyomi-live2d ./koyomi-work
+```
+
+新側の同一パス・同一内容の688件と、[移行前の旧版](https://github.com/tyamada/manga-prompt-kit/tree/7c8ebc1d63e7c040cf020839a6741d49ec2b3dd4/live2d/koyomi)の85件を `koyomi-work/live2d/koyomi/` に復元します。引継ぎ文書は旧版を使います。各ファイルを読み戻して旧版のGitオブジェクトIDと照合します。途中で止まった場合は原因を確認し、別の空きパスを指定してください。
+
+<details>
+<summary>復元用のPythonコード</summary>
+
+```python
+from pathlib import Path
+import subprocess, sys
+
+old, new, dest = map(Path, sys.argv[1:])
+before = '7c8ebc1d63e7c040cf020839a6741d49ec2b3dd4'
+published = '33557dd1f8d58ab2c6560c94f8538d3e4f25fff9'
+prefix = 'live2d/koyomi/'
+
+def git(repo, *args):
+    return subprocess.check_output(['git', '-C', repo, *args])
+
+def files(repo, ref, *paths):
+    for row in git(repo, 'ls-tree', '-rz', ref, '--', *paths).split(b'\0'):
+        if row:
+            meta, name = row.split(b'\t', 1)
+            mode, kind, oid = meta.decode().split()
+            if kind == 'blob':
+                yield name.decode(), (mode, oid)
+
+source = dict(files(new, published))
+original = dict(files(old, before, prefix))
+dest.mkdir()
+moved = 0
+for name, (mode, oid) in original.items():
+    rel = name[len(prefix):]
+    use_new = rel != 'handoff-prompts.md' and source.get(rel, ('',''))[1] == oid
+    data = git(new if use_new else old, 'cat-file', 'blob', oid)
+    file = dest / name
+    file.parent.mkdir(parents=True, exist_ok=True)
+    with file.open('xb') as f:
+        f.write(data)
+    if mode == '100755':
+        file.chmod(0o755)
+    if git(old, 'hash-object', '--no-filters', str(file.resolve())).decode().strip() != oid:
+        raise ValueError(name)
+    moved += use_new
+if (len(original), moved) != (773, 688):
+    raise ValueError('対象件数を確認してください')
+print('復元・照合完了', len(original), '新公開元から', moved)
+```
+
+</details>
+
+### 制作処理を使う前の確認
+
+復元先の `development/` を基準にします。元の公開ファイル773件の配置と内容を照合済みです。以下の処理の再実行や、Cubism・VTube Studioでの再検証は行っていません。
+
+| 対象 | 入力と注意点 |
+|---|---|
+| 全身原画版v3・v6・v9 | 各版の `source/layers/` を同じ版の処理と一緒に使います。v6・v9の実行モデル組み立てには、それぞれv5・v8の元モデルも必要です。 |
+| 全身原画修正版v24 | `art-revision-v24/build.sh` はv3・v6・v9のレイヤーとv24の `verification/edge-fit.tsv` を使います。別途、原画修正版v1の部品表、v5の前処理、v23の実行モデル、必要に応じて全身原画版v8の手の素材を用意します。検証には原画修正版v1の `check_core.py` やv4の比較処理も必要です。CubismとJavaの場所は `CUBISM_DIR` と `JAVA_BIN` で指定できます。 |
+| フェーズ2.5 | 版ごとに原画、実行モデル、検証資料を同じ階層に戻します。指立てv23の2処理とv50の3処理が読み込む `point_frame_review` はこの一式に含まれません。使用時は当時のモジュールを別途用意してください。 |
+| VTS版v27 | 袖の切り出し処理には、引数で指定する元モデル、画像と `cutouts/`、CubismとJavaの環境が必要です。既存モデルへの上書きを避け、復元先の作業用コピーで実行してください。 |
+
+復元先で旧版の照合表を使う際は、各表のあるフォルダーから `shasum -a 256 -c SHA256SUMS` を実行します。分割された編集原本の照合は結合・展開後に行います。現在の旧公開元に残るファイルは現在の照合表で確認してください。

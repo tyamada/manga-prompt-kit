@@ -1,5 +1,8 @@
 # フェーズ2.5 20 pxの中間幅を入れた再調整版の実機確認
 
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/expression-bridge-middle-refined) · [制作時の配置を復元する手順](../../../../koyomi-legacy.md#restore-koyomi-688)
+> 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
+
 2026年12月13日 JST。試作版（比較動画の左側）と、20 pxの直後の口幅を抑えた再調整版を比較した。Mac版VTube Studio 1.35.10で画角、0.13秒のフェード、表情の合図、採用音声Iの自己紹介モーションをそろえた。
 
 | 版 | 実機録画でのコマ時刻 | 口幅 |
@@ -12,9 +15,9 @@
 16秒台で発話中の驚きの丸口と口内色を確認した。18.572秒の閉眼では白目と虹彩が隠れている。採用音声Iは再調整版の実機録画の音声を使った。AAC 1,145パケットの時刻と内容を照合し、動画側で同期補正は行っていない。音声開始とモーション開始のAPI記録との差は、照合した3区間で約33 msだった。実カメラとマイクの追従は未検証。
 
 - [採用音声I付き実機比較動画](verification/koyomi-surprise-idea-middle-retake-vts-comparison.mp4)
-- [口幅のコマ送り比較](verification/native-transition-frames.jpg) · [各コマの口幅と高さ](verification/native-mouth-transition.csv)
-- [驚きの丸口・発話・閉眼の比較](verification/native-round-mouth-frames.jpg) · [録画と音声の検証](verification/native-verification.json)
-- [SDK 5.0ランタイム](runtime/koyomi-phase-2-5-expression-bridge-middle-refined/koyomi-phase-2-5-expression-bridge-middle-refined.model3.json) · [編集用CMO3の分割ZIPと照合用ハッシュ](editable/) · [Cubism Coreの検証結果](verification/core-short-fade-verification.json)
+- [口幅のコマ送り比較](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/expression-bridge-middle-refined/verification/native-transition-frames.jpg) · [各コマの口幅と高さ](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/expression-bridge-middle-refined/verification/native-mouth-transition.csv)
+- [驚きの丸口・発話・閉眼の比較](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/expression-bridge-middle-refined/verification/native-round-mouth-frames.jpg) · [録画と音声の検証](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/expression-bridge-middle-refined/verification/native-verification.json)
+- [SDK 5.0ランタイム](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/expression-bridge-middle-refined/runtime/koyomi-phase-2-5-expression-bridge-middle-refined/koyomi-phase-2-5-expression-bridge-middle-refined.model3.json) · [編集用CMO3の分割ZIPと照合用ハッシュ](editable/) · [Cubism Coreの検証結果](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/expression-bridge-middle-refined/verification/core-short-fade-verification.json)
 
 分割ZIPは `editable` で `cat koyomi-phase-2-5-expression-bridge-middle-cmo3.zip.part-* > koyomi-phase-2-5-expression-bridge-middle-cmo3.zip` として結合できる。展開後に `shasum -a 256 -c SHA256SUMS` で照合する。分割ZIPに編集原本を収録した。 `source/ease_middle.py` は、制作時に前版の `BuildFresh.java` へ適用した変更を記録したファイル。
 

@@ -1,6 +1,9 @@
 # 小坂こよみ 全身原画版 v6
 
-[編集用CMO3](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/development/illustration-fullbody-v6/koyomi-illustration-v6.cmo3) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256) · [ランタイム入口](runtime/koyomi-illustration-v6/koyomi-illustration-v6.model3.json) · [導入手順](runtime/koyomi-illustration-v6/INSTALL.md)
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/illustration-fullbody-v6) · [制作時の配置を復元する手順](../../../koyomi-legacy.md#restore-koyomi-688)
+> 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
+
+[編集用CMO3](https://raw.githubusercontent.com/tyamada/koyomi-live2d/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/development/illustration-fullbody-v6/koyomi-illustration-v6.cmo3) · [VTube Studio用 SDK 5.0 改訂版ZIP](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip) · [SHA-256](https://raw.githubusercontent.com/tyamada/koyomi-live2d/bc689166f1b9cf25bb48416e043e8de85f407443/development/illustration-fullbody-v6/koyomi-illustration-v6-vts-sdk50-migration-r1.zip.sha256) · [ランタイム入口](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/illustration-fullbody-v6/runtime/koyomi-illustration-v6/koyomi-illustration-v6.model3.json) · [導入手順](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/illustration-fullbody-v6/runtime/koyomi-illustration-v6/INSTALL.md)
 
 編集原本は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/development/illustration-fullbody-v6/README.md)に移行しました。Mac版Cubism Editor 5.3.05 FREE版でコピーを開いた際、全32メッシュの原画参照が自動復旧されました。FREE版の保存制限により、復旧後の保存と再読み込みは未検証です。原本のSHA-256は[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/c3c3177f3a4a55f374269692337e2fb40b4fd8e3/SHA256SUMS)で確認できます。
 
@@ -40,4 +43,4 @@ Steam版VTube Studio 1.35.10で公式APIにより、モーション、6表情の
 
 モデル・独自の素材・モーション・映像部分は権利を有する範囲で[CC BY 4.0](../../../koyomi-legacy.md#license)です。動画の音声は **VOICEVOX:春日部つむぎ（採用音声I）** で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [春日部つむぎの利用規約](https://tsumugi-official.studio.site/rule)
 
-[リグとモーションの作成元](source/)には、立ち絵から切り出した手のひらと下向きの目を同梱しています。
+[制作処理](source/BuildFresh.java)で使う[原画と部品表](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/illustration-fullbody-v6/source)には、立ち絵から切り出した手のひらと下向きの目を同梱しています。

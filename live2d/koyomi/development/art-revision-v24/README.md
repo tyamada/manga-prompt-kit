@@ -1,5 +1,8 @@
 # 小坂こよみ 全身原画修正版 v24 おじぎの描画順
 
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/art-revision-v24) · [制作時の配置を復元する手順](../../../koyomi-legacy.md#restore-koyomi-688)
+> 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
+
 全身原画修正版v23（`f27499a2d832b9bef87ef5809ade30ffe1bdd6e0`）のおじぎでは、`ParamRigBowTorso` の上限を1.5まで広げた際、両前腕袖・袖口・手の描画順のキーが1.0までのままでした。Mac版VTube Studioでは1.0を超える区間で、これらのパーツが胴体やスカートの裏に隠れました。
 
 v24では1.5にも1.0と同じ手前側の描画順キーを追加しました。モーションは8本すべてv23とバイト単位で一致します。Cubism Coreでおじぎ257点と他のモーション1,086点を比較し、頂点位置がv23とすべて一致しました。[Cubism Coreの検証結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/verification/core-continuity.json)
@@ -13,9 +16,9 @@ v24では1.5にも1.0と同じ手前側の描画順キーを追加しました�
 | 約0.64〜1.27秒 | v23で前腕と手が隠れた区間です。v24では切り替えの前後を含むコマ送りで、両手が見えることを確認しました。 |
 | 1.43〜2.10秒 | 両手が太ももの前から体の脇へ戻り、待機姿勢に復帰しました。足裏下端の高さは全区間で一定でした。 |
 
-[コマ送り画像](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/preview/native-bow-contact.jpg) · [実機の測定結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/verification/native-bow/native-bow-verification.json) · [API測定ログ](verification/native-bow/api-log.json) · [利用条件](runtime/koyomi-art-revision-v24/LICENSE.md)
+[コマ送り画像](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/preview/native-bow-contact.jpg) · [実機の測定結果](https://github.com/tyamada/koyomi-live2d/blob/08ce42fbf63c363aab1ab7360b94e6803e68e904/development/art-revision-v24/verification/native-bow/native-bow-verification.json) · [API測定ログ](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/art-revision-v24/verification/native-bow/api-log.json) · [利用条件](runtime/koyomi-art-revision-v24/LICENSE.md)
 
-[Cubism編集用CMO3](https://raw.githubusercontent.com/tyamada/koyomi-live2d/391e752ceae40c38a98fe2301a01b90523bf2bf8/development/art-revision-v24/koyomi-art-revision-v24.cmo3) · [SDK 5.0 model3.json](runtime/koyomi-art-revision-v24/koyomi-art-revision-v24.model3.json)
+[Cubism編集用CMO3](https://raw.githubusercontent.com/tyamada/koyomi-live2d/391e752ceae40c38a98fe2301a01b90523bf2bf8/development/art-revision-v24/koyomi-art-revision-v24.cmo3) · [SDK 5.0 model3.json](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/art-revision-v24/runtime/koyomi-art-revision-v24/koyomi-art-revision-v24.model3.json)
 
 編集原本は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/391e752ceae40c38a98fe2301a01b90523bf2bf8/development/art-revision-v24/README.md)に移行しました。Mac版Cubism Editor 5.3.05 FREE版でコピーを開いた際、全106メッシュの原画参照が自動復旧されました。FREE版の保存制限により、復旧後の保存と再読み込みは未検証です。制作素材一式は含まれません。原本のSHA-256は[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/391e752ceae40c38a98fe2301a01b90523bf2bf8/SHA256SUMS)で確認できます。
 

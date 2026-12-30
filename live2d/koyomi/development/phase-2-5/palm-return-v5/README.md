@@ -1,12 +1,15 @@
 # 小坂こよみ 手のひら返しから待機への戻り 開発版v5
 
+> [この版の移行済みファイル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5) · [制作時の配置を復元する手順](../../../../koyomi-legacy.md#restore-koyomi-688)
+> 以下の相対パスや制作コマンドは復元した作業フォルダーを基準にしています。旧版の動画・配布ZIP・編集原本・利用条件は、このページの個別リンクも確認してください。
+
 2026年12月15日 JST。全身モデルの「説明・お礼の通し」で、手のひらを返してから待機に戻る右腕の動きを調整した。v4の比較動画35.78〜35.80秒前後を中心に、手を下ろしきった後まで確認した。
 
-- [SDK 5.0実行モデル](runtime/koyomi-animated-refs-v5/) · [model3.json](runtime/koyomi-animated-refs-v5/koyomi-animated-refs-v5.model3.json)
-- [変更した「説明・お礼の通し」のモーション](runtime/koyomi-animated-refs-v5/motions/gestures-showcase.motion3.json)
+- [SDK 5.0実行モデル](https://github.com/tyamada/koyomi-live2d/tree/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/runtime/koyomi-animated-refs-v5) · [model3.json](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/runtime/koyomi-animated-refs-v5/koyomi-animated-refs-v5.model3.json)
+- [変更した「説明・お礼の通し」のモーション](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/runtime/koyomi-animated-refs-v5/motions/gestures-showcase.motion3.json)
 - [採用音声I付きのMac版VTube Studio実機比較動画](koyomi-palm-return-v5-vts-comparison-voice-i.mp4)
-- [実機の連続コマ1](frame-by-frame/return-frames-01.jpg) · [連続コマ2](frame-by-frame/return-frames-02.jpg) · [連続コマ3](frame-by-frame/return-frames-03.jpg) · [待機に戻るまで](frame-by-frame/return-frames-04.jpg)
-- [Cubism Coreによる輪郭の測定](core-verification.json) · [実機録画と音声の測定](native-verification.json) · [各コマの記録](frame-sequence.json) · [待機に戻る切り替えの記録](reset.json)
+- [実機の連続コマ1](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/frame-by-frame/return-frames-01.jpg) · [連続コマ2](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/frame-by-frame/return-frames-02.jpg) · [連続コマ3](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/frame-by-frame/return-frames-03.jpg) · [待機に戻るまで](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/frame-by-frame/return-frames-04.jpg)
+- [Cubism Coreによる輪郭の測定](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/core-verification.json) · [実機録画と音声の測定](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/native-verification.json) · [各コマの記録](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/frame-sequence.json) · [待機に戻る切り替えの記録](https://github.com/tyamada/koyomi-live2d/blob/33557dd1f8d58ab2c6560c94f8538d3e4f25fff9/development/phase-2-5/palm-return-v5/reset.json)
 
 ## 変更と検証
 
