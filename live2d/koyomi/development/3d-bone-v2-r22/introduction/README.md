@@ -28,7 +28,7 @@
 
 [全942コマの手と口](hands.csv)で左右それぞれの手が常に1姿勢だけを表示し、指の半透明表示なし。口はOralの単独表示を維持。r22の手の切り替えの調整を反映した。中央の骨格は工程2の軌道を使用しており、r22で加えた指の変形は左右のLive2D表示で確認できる。
 
-© 2026 こまいろ日和／校内くらし試作部。小坂こよみv24の紹介動画と3Dボーンv2 r22の独自素材を使用。映像部分は権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。音声は **VOICEVOX:春日部つむぎ**（採用音声I）。音声はCC BY 4.0の対象外。[利用条件](../../../LICENSE.md)・[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)・[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
+© 2026 こまいろ日和／校内くらし試作部。小坂こよみv24の紹介動画と3Dボーンv2 r22の独自素材を使用。映像部分は権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。音声は **VOICEVOX:春日部つむぎ**（採用音声I）。音声はCC BY 4.0の対象外。[利用条件](../../../../koyomi-legacy.md#license)・[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)・[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)
 
 ## 公開記録
 

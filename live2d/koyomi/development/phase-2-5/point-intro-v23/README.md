@@ -22,4 +22,4 @@
 
 ## 利用条件
 
-モデル・原画・映像・資料には権利を有する範囲で[既存の利用条件](../../../LICENSE.md)のCC BY 4.0を適用する。音声は **VOICEVOX:春日部つむぎ（採用音声I）**。音声はCC BY 4.0の対象外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)が適用される。単体WAVと全画面録画は収録していない。
+モデル・原画・映像・資料には権利を有する範囲で[既存の利用条件](../../../../koyomi-legacy.md#license)のCC BY 4.0を適用する。音声は **VOICEVOX:春日部つむぎ（採用音声I）**。音声はCC BY 4.0の対象外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)が適用される。単体WAVと全画面録画は収録していない。

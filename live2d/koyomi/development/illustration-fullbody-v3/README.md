@@ -38,6 +38,6 @@ Steam版VTube Studio 1.35.10で採用音声I付きの自己紹介を再生し、
 
 採用音声Iは **VOICEVOX:春日部つむぎ** です。アプリのウィンドウと音声を同時に収録し、映像と音声の時刻を補正せず録画ファイルを保存しました。[音声クレジット字幕](https://raw.githubusercontent.com/tyamada/koyomi-live2d/45b1724c029d682c75918399cc0f0813c18f3201/development/illustration-fullbody-v3/preview/koyomi-illustration-v3-native-voice-i.vtt) · [角度と音声照合の記録](verification/verification-native-sleeve.json) · [比較に使ったコマの時刻](verification/v2-v3-native-comparison.json)
 
-独自の立ち絵、モデル、モーションと映像部分は権利を有する範囲で[CC BY 4.0](../../LICENSE.md)です。Cubism Coreの比較動画と配布ZIPは無音です。
+独自の立ち絵、モデル、モーションと映像部分は権利を有する範囲で[CC BY 4.0](../../../koyomi-legacy.md#license)です。Cubism Coreの比較動画と配布ZIPは無音です。
 
 実機動画の合成音声は **CC BY 4.0 の対象外**です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎの利用規約](https://tsumugi-official.studio.site/rule) が適用されます。

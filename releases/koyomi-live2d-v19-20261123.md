@@ -23,7 +23,7 @@ Viewerでは対象モデルだけを開いて再生してください。負荷�
 
 作者：こまいろ日和（Komairo Hiyori）／校内くらし試作部
 
-[ライセンスと適用範囲](https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/koyomi/LICENSE.md) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
+[ライセンスと適用範囲](../live2d/koyomi-legacy.md#license) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
 
 **音声付き確認動画の合成音声はCC BY 4.0対象外です。** 音声：VOICEVOX:春日部つむぎ。[VOICEVOX規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)に従ってください。無音版動画はCC BY 4.0で利用できます。
 

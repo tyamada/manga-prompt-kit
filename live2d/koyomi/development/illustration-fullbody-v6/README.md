@@ -38,6 +38,6 @@ Cubism Coreでv5とv6を同じ固定画角・倍率・モーション時刻で�
 
 Steam版VTube Studio 1.35.10で公式APIにより、モーション、6表情の切り替えと解除、待機への復帰を確認しました。2本の通しモーションの口パク・左右のまばたき・呼吸のカーブはv5と同一です。実機動画はウィンドウとアプリ音声の同時録画原本で、動画側で同期補正を行っていません。採用音声Iの冒頭・中盤・終盤を収録音声と波形照合しました。実カメラ、マイク、物理キーの入力は未検証です。
 
-モデル・独自の素材・モーション・映像部分は権利を有する範囲で[CC BY 4.0](../../LICENSE.md)です。動画の音声は **VOICEVOX:春日部つむぎ（採用音声I）** で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [春日部つむぎの利用規約](https://tsumugi-official.studio.site/rule)
+モデル・独自の素材・モーション・映像部分は権利を有する範囲で[CC BY 4.0](../../../koyomi-legacy.md#license)です。動画の音声は **VOICEVOX:春日部つむぎ（採用音声I）** で、CC BY 4.0の対象外です。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) · [春日部つむぎの利用規約](https://tsumugi-official.studio.site/rule)
 
 [リグとモーションの作成元](source/)には、立ち絵から切り出した手のひらと下向きの目を同梱しています。

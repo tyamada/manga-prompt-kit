@@ -18,4 +18,4 @@
 
 分割ZIPは `editable` で `cat koyomi-phase-2-5-expression-bridge-middle-cmo3.zip.part-* > koyomi-phase-2-5-expression-bridge-middle-cmo3.zip` として結合できる。展開後に `shasum -a 256 -c SHA256SUMS` で照合する。分割ZIPに編集原本を収録した。 `source/ease_middle.py` は、制作時に前版の `BuildFresh.java` へ適用した変更を記録したファイル。
 
-[既存の利用条件](../../../LICENSE.md)に従い、原画と比較動画の映像部分にはCC BY 4.0を適用する。採用音声Iは **VOICEVOX:春日部つむぎ**。音声には [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用される。
+[既存の利用条件](../../../../koyomi-legacy.md#license)に従い、原画と比較動画の映像部分にはCC BY 4.0を適用する。採用音声Iは **VOICEVOX:春日部つむぎ**。音声には [VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用される。

@@ -22,4 +22,4 @@ MacのSteam版VTube Studioで採用音声I付きの紹介モーションを再�
 
 編集原本は[新公開元](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/development/vts-sdk50-v27-sleeve-elbow-continuity/README.md)に移行しました。Mac版Cubism Editor 5.3.05 FREE版でコピーを開いた際、原画参照171件とパラメータ階層2件が自動復旧されました。FREE版の保存制限により、復旧後の保存と再読み込みは未検証です。制作素材一式は含まれません。原本のSHA-256は[新公開元の照合表](https://github.com/tyamada/koyomi-live2d/blob/82b89daec16cac482723a39b8d7e3cbfac7f674a/SHA256SUMS)で確認できます。
 
-独自の立ち絵、モデル、モーション、映像部分は権利の存在と保有の範囲で[CC BY 4.0](../../LICENSE.md)です。確認動画の合成音声は **VOICEVOX:春日部つむぎ（採用音声I）** です。音声には[モデル同梱の利用条件](koyomi-vts-v27-sleeve-elbow-continuity/LICENSE.md)に記載したVOICEVOXと春日部つむぎの規約が適用されます。
+独自の立ち絵、モデル、モーション、映像部分は権利の存在と保有の範囲で[CC BY 4.0](../../../koyomi-legacy.md#license)です。確認動画の合成音声は **VOICEVOX:春日部つむぎ（採用音声I）** です。音声には[モデル同梱の利用条件](koyomi-vts-v27-sleeve-elbow-continuity/LICENSE.md)に記載したVOICEVOXと春日部つむぎの規約が適用されます。

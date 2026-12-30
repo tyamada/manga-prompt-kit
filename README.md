@@ -288,7 +288,7 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 
 自己紹介の6.0秒付近でスカート脇に現れる袖の断片を修正しました。Mac版VTube Studioの録画202コマで、6.017秒以降から待機姿勢に戻るまで断片が再び現れないことを確認しました。比較動画のv50側では約17.31秒が修正箇所です。
 
-モデル・素材・検証資料・動画の映像部分には、権利を有する範囲で [CC BY 4.0](live2d/koyomi/LICENSE.md) を適用します。動画の **VOICEVOX:春日部つむぎ（採用音声I）** の音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用されます。
+モデル・素材・検証資料・動画の映像部分には、権利を有する範囲で [CC BY 4.0](live2d/koyomi-legacy.md#license) を適用します。動画の **VOICEVOX:春日部つむぎ（採用音声I）** の音声は適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) が適用されます。
 
 **指立てをほどく手の動き 開発版v23（フェーズ2.5）** · [VTube Studio用の実行モデル（SDK 5.0）](live2d/koyomi/development/phase-2-5/point-intro-v23/runtime/koyomi-point-intro-v23/) · [採用音声I付きの実機比較動画](https://tyamada.github.io/manga-prompt-kit/#koyomi-point-intro-v23) · [導入手順と検証結果](https://github.com/tyamada/koyomi-live2d/blob/bf58983c62ee2c39a27735335e292dc88b8f7777/development/phase-2-5/point-intro-v23/README.md)
 
@@ -312,7 +312,7 @@ pixivの投稿と告知は[公開記録](releases/pixiv-publication-status.md)�
 
 [返す途中のコマ送り](live2d/koyomi/development/illustration-fullbody-v9/preview/v8-v9-native-palm-turn.jpg) · [戻す途中のコマ送り](live2d/koyomi/development/illustration-fullbody-v9/preview/v8-v9-native-palm-return.jpg) · [指差しの測定結果](live2d/koyomi/development/illustration-fullbody-v9/verification/verification-v9-core.json)
 
-独自のモデル・編集素材・映像は権利を有する範囲でCC BY 4.0を適用します。動画の **VOICEVOX:春日部つむぎ（採用音声I）** は適用対象外です。[利用条件](live2d/koyomi/LICENSE.md)
+独自のモデル・編集素材・映像は権利を有する範囲でCC BY 4.0を適用します。動画の **VOICEVOX:春日部つむぎ（採用音声I）** は適用対象外です。[利用条件](live2d/koyomi-legacy.md#license)
 
 <details>
 <summary>過去版と開発履歴</summary>
@@ -338,7 +338,7 @@ MacのSteam版向けの開発版です。130 msの短いまばたきで白目と
 - [モデル・PSD・CMO3・確認動画をZIPでダウンロード](https://github.com/tyamada/manga-prompt-kit/releases/tag/koyomi-live2d-v38-20261125)
 - 採用音声Iを反映。口との測定差は約12ms。モデル本体は確認済みv36の顔立ち・6表情・髪揺れを保持。
 - [音声付き確認動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-30s.mp4)／[無音版動画](https://github.com/tyamada/koyomi-live2d/blob/804543a4720d95f1b318138336ce4f962e1cec5f/preview/showcase-30s-silent.mp4)
-- **CC BY 4.0**：独自のモデル、編集素材、画像、モーション、文章、動画の映像部分。[適用範囲](live2d/koyomi/LICENSE.md)を参照してください。
+- **CC BY 4.0**：独自のモデル、編集素材、画像、モーション、文章、動画の映像部分。[適用範囲](live2d/koyomi-legacy.md#license)を参照してください。
 - **音声の例外**：音声付き動画の「VOICEVOX:春日部つむぎ」の音声部分はCC BY 4.0の対象外です。公式規約に従います。音声単体WAVは同梱せず、配布モデルは無音で再生します。[音声の追加手順](https://github.com/tyamada/koyomi-live2d/blob/bd3376b02a7b0ff1bca86903e3ba0b891ed6aff1/audio/README.md)を用意しています。
 
 <details>

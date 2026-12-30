@@ -114,6 +114,6 @@ python build_vrm.py --preview
 
 ## 出典と利用条件
 
-- キャラクター・原画：『ためし部』小坂こよみ © こまいろ日和（Komairo Hiyori）／せろくらしこーず。[こよみ Live2D v38](../../live2d/koyomi/README.md)、[全身原画と手の作画資料](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/full-body-hands/README.md)、[横顔原画候補](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/v32-profile-art/README.md)を参照し、3D形状、配色、リグ、表情を新規制作しました。
-- 本フォルダーの独自部分は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。再利用時は作者・出典・ライセンスを表示し、改変した場合はその旨を記載してください。[原資料の利用条件](../../live2d/koyomi/LICENSE.md)
+- キャラクター・原画：『ためし部』小坂こよみ © こまいろ日和（Komairo Hiyori）／せろくらしこーず。[こよみ Live2D v38](../../live2d/koyomi-legacy.md)、[全身原画と手の作画資料](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/full-body-hands/README.md)、[横顔原画候補](https://github.com/tyamada/koyomi-live2d/blob/b6579a6473d4221860dbc00c72d5c66301212275/development/v32-profile-art/README.md)を参照し、3D形状、配色、リグ、表情を新規制作しました。
+- 本フォルダーの独自部分は [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)。再利用時は作者・出典・ライセンスを表示し、改変した場合はその旨を記載してください。[原資料の利用条件](../../live2d/koyomi-legacy.md#license)
 - プレビュー画像は本モデルを描画したものです。VRMに合成音声は含まれていません。

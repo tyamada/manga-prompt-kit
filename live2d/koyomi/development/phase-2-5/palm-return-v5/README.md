@@ -20,6 +20,6 @@ Cubism Coreで隣り合うコマの右袖・手の輪郭変化を測定し、対
 
 ## 利用条件
 
-© 2026 こまいろ日和（Komairo Hiyori）／校内くらし試作部。モデル、テクスチャ、モーション、映像部分、コマ送り資料、文書には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用する。作者名・作品名・出典・ライセンスを示し、改変した場合はその旨を明記する。[既存の利用条件](../../../LICENSE.md)
+© 2026 こまいろ日和（Komairo Hiyori）／校内くらし試作部。モデル、テクスチャ、モーション、映像部分、コマ送り資料、文書には、権利を有する範囲で [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) を適用する。作者名・作品名・出典・ライセンスを示し、改変した場合はその旨を明記する。[既存の利用条件](../../../../koyomi-legacy.md#license)
 
 音声は **VOICEVOX:春日部つむぎ（採用音声I）**。動画の音声はCC BY 4.0の適用範囲外で、[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/) と [春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule) に従う。単体WAVと全画面録画は収録していない。

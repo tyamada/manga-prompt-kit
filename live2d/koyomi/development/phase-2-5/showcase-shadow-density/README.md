@@ -26,4 +26,4 @@
 
 `source/` には今回の影の色調整と原画比較のPythonソースを収録。再生成には制作環境のCubism Coreアダプター、前版のランタイムと影補正PNG、登録原画が必要。制作側のコミットは `efa0ebf2`。
 
-映像・比較資料は[既存の利用条件](../../../LICENSE.md)に従い、権利を有する範囲でCC BY 4.0。音声は **VOICEVOX:春日部つむぎ** で、CC BY 4.0の適用範囲外。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)が適用される。単体WAVと全画面録画は含めていない。
+映像・比較資料は[既存の利用条件](../../../../koyomi-legacy.md#license)に従い、権利を有する範囲でCC BY 4.0。音声は **VOICEVOX:春日部つむぎ** で、CC BY 4.0の適用範囲外。[VOICEVOX利用規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)が適用される。単体WAVと全画面録画は含めていない。

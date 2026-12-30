@@ -24,7 +24,7 @@ GitHubが自動表示するSource codeのZIP/TARはリポジトリ全体です�
 
 作者：こまいろ日和（Komairo Hiyori）／校内くらし試作部
 
-[適用範囲とクレジット例](https://github.com/tyamada/manga-prompt-kit/blob/main/live2d/koyomi/LICENSE.md) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
+[適用範囲とクレジット例](../live2d/koyomi-legacy.md#license) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja)
 
 **例外：`preview/self-introduction.mp4` の合成音声はCC BY 4.0対象外です。** 音声：VOICEVOX:春日部つむぎ。音声付き動画の音声利用には[VOICEVOX規約](https://voicevox.hiroshiba.jp/term/)と[春日部つむぎ公式規約](https://tsumugi-official.studio.site/rule)が適用されます。音声部分までCC BY 4.0だけで再利用できるものではありません。
 
