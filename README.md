@@ -10,9 +10,15 @@
 
 ## マンガPDF
 
+### 2027年1月2日 『なんで部？』第25話「時計が三つ、時間も三つ」公開
+
+4月の放課後。隣の教室まで歩いたら、時間が四分戻った？　ひより、しおん、あかり、ゆきの。出会ったばかりの新入生四人が、校内の三つの時計を見比べます。
+
+[第25話のPDF](https://github.com/tyamada/manga-prompt-kit/releases/tag/manga-pdf-20270102-ep25-v1) · [Viewer向け](https://github.com/tyamada/MihirakiPDFViewer_Android/releases/tag/manga-pdf-20270102-ep25-v1) · [Utility向け](https://github.com/tyamada/MihirakiPDFUtility_Android/releases/tag/manga-pdf-20270102-ep25-v1)
+
 ### サンプルPDFをダウンロード
 
-『ためし部』第1〜24話を、各話17言語・地域版、計408冊のPDFで配布しています。
+『ためし部』第1〜24話と『なんで部？』第25話を、各話17言語・地域版、計425冊のPDFで配布しています。
 
 [日本語のダウンロードページ](https://tyamada.github.io/manga-prompt-kit/samples/ja/)・[English](https://tyamada.github.io/manga-prompt-kit/samples/en/)・[全14言語](https://tyamada.github.io/manga-prompt-kit/samples/)。各ページで話数・言語地域・容量を確認してPDFを選べます。PDFはGitHub Releasesの固定URLから配布し、両Androidアプリは[共通カタログ](releases/pdf-manifest.json)を参照します。
 

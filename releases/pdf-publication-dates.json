@@ -2752,5 +2752,90 @@
     "first_published_on": "2026-12-19",
     "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20261219-ep24-v1/tameshibu_episode24_zh_tw.pdf",
     "current_sha256": "010380b8707baf0fac7b256d56587b3740bb325047cb3901a580ebdfd5984e6b"
+  },
+  "ep25_de": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_de.pdf",
+    "current_sha256": "320e3513c143e1e9c596533d79a112d75c9a1e1561ed652861e619b1973a2b47"
+  },
+  "ep25_en": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_en.pdf",
+    "current_sha256": "63bb283210e8dfb9eecd97ac4e600b9431f65d439c54e098254a9e9053a93bd7"
+  },
+  "ep25_es": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_es.pdf",
+    "current_sha256": "8cce6564f1c2e1661bf71f4b83b8a29d5b5c752abf24ddc6ea973463e8f8c498"
+  },
+  "ep25_es_419": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_es_419.pdf",
+    "current_sha256": "473cddb9c6520d050fb54ede0f42411a0b1ef6ddd04c0aebe3154ed40472786f"
+  },
+  "ep25_fr": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_fr.pdf",
+    "current_sha256": "608d6c19a74a369345656856afa8715a6072cb146ea2c7b46ce819f2c9c44dc9"
+  },
+  "ep25_id": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_id.pdf",
+    "current_sha256": "c6eb8f6c480360d6b916095fabc93db8c9043f3c3652ef18ffaba68b3dc8fb61"
+  },
+  "ep25_it": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_it.pdf",
+    "current_sha256": "5b1f96979829528a41ad087d9203222c1cc4933f8a028991477286f40da6be09"
+  },
+  "ep25_ja": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_ja.pdf",
+    "current_sha256": "950b8151dee87bbbc630dcf7b2389b52e77007aea676cdfe9281b6bc3b5c7fde"
+  },
+  "ep25_ko": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_ko.pdf",
+    "current_sha256": "d855f11d2ffc354f19e8c52506a992c46ace8c0b149893f519bccf4a48e888ca"
+  },
+  "ep25_ne": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_ne.pdf",
+    "current_sha256": "4e71d3b4dce7111f83bc257b9a9847057e7d094576a2c59a4851b710cceadaf6"
+  },
+  "ep25_pt": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_pt.pdf",
+    "current_sha256": "7e0bd933c5ee13f133efe38f9deec88d702648e77fa583dd8181c3aba36a46d0"
+  },
+  "ep25_pt_pt": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_pt_pt.pdf",
+    "current_sha256": "74bf0cde518fc6a829552c89c8a99ff5dceb4fcda787948ee00553453ac57d9c"
+  },
+  "ep25_fil": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_tl.pdf",
+    "current_sha256": "3010c95e449dd5c3e6dee1605b5db2cd472d6b5738c9b392f092379a758a8cba"
+  },
+  "ep25_vi": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_vi.pdf",
+    "current_sha256": "b657ade878fdc0f0f4513f1f42ab64c04258625acf806b764b8549216523b17b"
+  },
+  "ep25_zh_cn": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_zh_cn.pdf",
+    "current_sha256": "7bab2a9211a10442277c2dac21ec54c6b3b81b7f9315918cf78dc84378f9a719"
+  },
+  "ep25_zh_hk": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_zh_hk.pdf",
+    "current_sha256": "af800cbcf7da7c9752d0042ec612c1e36f1cc03f122f71b823f294c9128f7389"
+  },
+  "ep25_zh_tw": {
+    "first_published_on": "2027-01-02",
+    "first_source": "https://github.com/tyamada/manga-prompt-kit/releases/download/manga-pdf-20270102-ep25-v1/nandebu_episode25_zh_tw.pdf",
+    "current_sha256": "755899b0fab5c2fe4e743ea47b6cd3c207cccefde3e06e9279dc3a452d40ecdc"
   }
 }
